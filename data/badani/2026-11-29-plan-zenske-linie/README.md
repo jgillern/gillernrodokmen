@@ -61,3 +61,8 @@ Jen online prameny. Na rukopisné matriky Opus, na rejstříky, katalogy a tisk 
 | `zadani_lokalni_kochova.md` | Opus, střední | B – Kochová |
 | `zadani_lokalni_nerlich_hlohov_opus.md` | Opus, střední | A – Nerlichová (sňatky sester v Hlohově) |
 | `zadani_lokalni_nerlich_tisk_sonnet.md` | Sonnet, vysoké | A – Nerlichová (rejstříky a tisk) |
+
+---
+
+## Výsledek A – rejstříky a tisk (29. 11., deník č. 984)
+Rejstřík FamilySearch nemá křest Cathariny ani sňatky sester, ale **v Hlohově jsou indexovány Clara Teresia (3. 10. 1673) a Maria Elisabeth (21. 11. 1675), dcery Johanna/Jacoba Adama Nerlicha a (Marie) Eleonory** – hlavní stopa k Catharininu otci. Rache: děti v Hlohově 1702 a 1716 → sňatek s Marií Elisabeth asi 1695–1702 (ne až 1705–1728). Zadání `zadani_lokalni_nerlich_hlohov_opus.md` upraveno 29. 11.: nejdřív originály křtů 1670–1700, pak sňatky 1660–1705.

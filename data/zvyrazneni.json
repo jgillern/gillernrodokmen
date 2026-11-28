@@ -4978,5 +4978,77 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1852_robousy_kapel_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1827_popovice_kozakova_katerina": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1678_preichau_giller_anna_regina": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1681_kuncice_susanna_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1701_kuncice_anna_justina_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1696_medlice_franz_leopold_giller_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -36,7 +36,7 @@
     },
     {
       "rok": "1678",
-      "text": "Lánová vizitace uvádí v Hořejších Kunčicích „Christoff Giller, Erbrichter“ s mlýnem o dvou složeních. V červnu téhož roku se v Preichau ve Slezsku žení „Christoph Giller, úředník vratislavského biskupského úřadu“ – pravděpodobně náš Christoph Heinrich.",
+      "text": "Lánová vizitace uvádí v Hořejších Kunčicích „Christoff Giller, Erbrichter“ s mlýnem o dvou složeních. V červnu téhož roku se v Preichau ve Slezsku žení „Christoph Giller, úředník vratislavského biskupského úřadu“, s Annou Reginou, dcerou bývalého preichauského hejtmana – pravděpodobně náš Christoph Heinrich.",
       "zdroj": "MZA, Lánové rejstříky D 1, sign. 96, f. 140r; matrika Preichau D 969b, s. 47 (FamilySearch)"
     },
     {
@@ -349,7 +349,7 @@
         "r": 0,
         "jmeno": "Christoph Giller, rychtář",
         "roky": "Kunčice 1678–1701, † 1704",
-        "pozn": "možná tentýž jako Johann Christof",
+        "pozn": "1. žena Susanna; = Johann Christof?",
         "stav": "doc",
         "profil": "christoph_kuncice"
       },
@@ -2130,11 +2130,12 @@
     },
     "franz_leopold": {
       "jmeno": "Franz Leopold Giller",
-      "roky": "otec již 1690, podle městských dějin purkmistr 1693–1720",
+      "roky": "doložen od 1683; purkmistr Dvorců asi 1693/1696–1720",
       "stav": "doc",
       "vazba": "poštmistr a purkmistr ve Dvorcích u Bruntálu; nejspíš otec Karla Josefa, pána Koryčan, a blízký příbuzný Friedricha Wilhelma I.",
       "fakta": [
-        "Ve Dvorcích byl otcem již 6. 2. 1690. Dne 7. 9. 1705 se vdávala jeho dcera Maria Elisabeth. Narození kolem poloviny 60. let 17. století nebo dříve je odhadem podle rodinné chronologie. Jeho pohřeb nebyl určen.",
+        "Ve Dvorcích byl otcem již 6. 2. 1690. Dne 7. 9. 1705 se vdávala jeho dcera Maria Elisabeth. Roku 1683 byl už „učeným“ kmotrem v Hořejších Kunčicích, narodil se tedy nejspíš před rokem 1660. Jeho pohřeb nebyl určen.",
+        "V sousední farnosti Hořejší Kunčice byl kmotrem 29. 3. 1683 („der Ehrbahre gelehrte H. Frantz Giller“), 17. 11. 1686 a 23. 11. 1690 („Hoffmeister vom Hoff“ – správce ve Dvorcích) a 27. 8. 1696 jako „Franciscus Leopold Giller, Hoffmeister und der Stadt Hoff Herr und Burgermeister“. 4. 3. 1703 tam byla kmotrou jeho dcera Elisabeth (patrně Maria Elisabeth, × 1705). „Susanna, Hofmeisterin vom Hoff“, kmotra 1684–1693, byla nejspíš jeho manželka.",
         "Manželka Susanna, uváděná u křtů dětí v letech 1690–1709. Susanna Gillerová, která zemřela ve Dvorcích 25. 4. 1724 ve věku 60 let, mohla být ona.",
         "Děti: Maria Elisabeth (× 7. 9. 1705 Martinus Maximilianus Sefftig (?), hejtman šternberského panství), Hans Carl (* 6. 2. 1690), Anna Rosina (* 1694, × 18. 1. 1712 Johann Anton Knapp, hejtman v Opavě), Joanna Theresia (* 1697), Maria Johanna (* 8. 7. 1706, zemřela hned druhý den) a Frantz Philipp (* 2. 5. 1709).",
         "Do roku 1700 je v matrikách bez titulu; roku 1705 je měšťanem a poštmistrem, roku 1709 poštmistrem a roku 1712 „poštmistrem Jeho římského císařského Veličenstva a zdejším purkmistrem“.",
@@ -2174,6 +2175,7 @@
         }
       ],
       "zaznamy": [
+        "n_1696_medlice_franz_leopold_giller_kmotr",
         "n_1690_giller_hans_carl",
         "o_1705_sefftig_gillerova",
         "n_1709_giller_frantz_philipp",
@@ -5452,15 +5454,20 @@
       "fakta": [
         "Hořejší Kunčice (Kuntzendorf, okr. Opava) leží na šternberském panství karloveckého dílu – téže vrchnosti (vévodové Württembersko-Olešničtí, Silvius Nimrod a Silvius Friedrich), u níž byl Friedrich Wilhelm I. Giller do roku 1693 správcem na Karlovci. Ves přímo sousedí s Deštným, které se v 17. století psalo „Dorff Deschna“ a jehož kostel spravovali v letech asi 1635–1675 kunčičtí faráři.",
         "Lánová vizitace 1678 (MZA, D 1, sign. 96, f. 140r): „Christoff [G]iller, Erbrichter, hat ein Mühl mit 2 Gang“ – dědičný rychtář s mlýnem o dvou složeních. Pozdější výpis z urbáře (J. Novotný) uvádí rychtáře Christofa Gillera už k roku 1648 (?) a povolení dvou zahrad od knížete Silvia Nimroda 12. 7. 1659.",
-        "V kunčické matrice: 28. 10. 1681 svědek „Christof Giller bey Kuntzdorff“; 19. 9. 1684 křest a 21. 9. pohřeb syna Františka Antonína (matka Mariana); 16. 1. 1689 svědek „Christoff Giller, Erbrichter“; 6. 12. 1691 pohřeb synka Hanse Christopha (4 roky); 17. 1. 1701 sňatek dcery Anny Justiny s Johannem Georgem Heinrichem, synem rychtáře v Úvalně, který rychtu převzal (1704 dědičný rychtář).",
-        "17. 4. 1704 pohřeb „Herr Christof Killer, gewesener Erb Richter in Kuntzendorff“, zapsáno 98 let a 4 týdny (* asi 1606). Pokud je věk správný, šlo spíš o dva muže téhož jména – otce (* asi 1606) a syna (otce dětí z let 1684–1691).",
+        "V kunčické matrice (přečtena souvisle 1681–1704): první manželka Susanna – kmotra 2. 7. 1681, pohřbena 2. 4. 1681 nebo 1682 jako „H. Christoph Gillers Haußwirtin (?) Susanna“, 63 let (* asi 1618/19). Druhá manželka Marianna (1690 „Erbrichterin“, 1698 „Frau Marianna Teresia Gillerin, Erbrichterin“). Děti s Mariannou: Franciscus Antonius (* 19. 9., † 21. 9. 1684), Anna Justina (* 12. 12. 1685) a Johann Christoph (* 27. 7. 1687, † 6. 12. 1691 ve 4 letech). Kmotry byli hejtman panství Velké Heraltice a úředník z Opavy. Christoph byl svědkem na svatbách 1681 a 1689 a kmotrem 1683 a 1688. Patřila mu krčma (1691), masný krám a mlýn „auff der Mora“ – na Moravici (1698, 1699). V lednu 1701 se Anna Justina vdala za Johanna Georga Heinricha, syna dědičného rychtáře u Lobensteinu (Úvalna), který rychtu převzal (1702 a 1704 „Erbrichter“).",
+        "17. 4. 1704 pohřeb „Herr Christoph Giller, gewesener Erbrichter in Kuntzendorff“, zaopatřený svátostmi, ve věku 98 let a 7 (nebo 4) týdnů (* asi 1606). Všechny zápisy 1681–1704 ukazují na jednoho muže: otcem dětí z let 1684–1687 je „Erbrichter“ a rychtu po něm převzal manžel jeho dcery. Otcem by tedy byl v 78–81 letech – věk při pohřbu je proto nejspíš nadsazený.",
+        "Shoda jmen: první manželka rychtáře Susanna (* asi 1618) nese totéž jméno jako manželka rytmistra Johanna Christofa (Susanne roz. Bartsch), kterého rodopis 1884 uvádí jako otce Christopha Heinricha a Friedricha Wilhelma I.; synové takového páru by se narodili kolem 1640–1651. Příjmení Susanny zápis neuvádí – je to indicie, ne doklad.",
+        "Další Gillerové ve farnosti: Friedrich Giller jen jednou (1687, otec nevěsty, „Ambtmann bey Carlsberg“), Franz (Franciscus Leopold) Giller jako kmotr 1683–1696 (1683 „učený“, od 1686 správce ve Dvorcích, 1696 i purkmistr) a 1703 jeho dcera Elisabeth. Žádný z nich není kmotrem ani svědkem u rychtářovy rodiny a Christoph Heinrich se v kunčických matrikách 1681–1704 nevyskytuje. Ve farnosti žili i selští Gillerové z Moravice: 1702 se ženil Hans Giller, syn Andrease Gillera z Moravice, svědkem byl Thomas Giller.",
         "Na olomoucké univerzitě studovali Joannes Giller (logika 1656, magistr 1659) a Christophorus Giller (logika 1657, promoce 1659), oba „Moravus Kuntzendorffensis“. Christoph Heinrich, předek naší linie, byl roku 1678 „úředníkem vratislavského biskupského úřadu“, tedy vzdělaným úředníkem – studentem z roku 1657 mohl být, pokud se narodil kolem 1640 (rodopisný rok 1646 by byl příliš pozdní).",
         "Hypotéza projektu: kunčičtí Gillerové jsou „semeništěm“ rodu – starší rychtář (* asi 1606) by generačně odpovídal otci Christopha Heinricha a Friedricha Wilhelma I. (rodopis 1884 ho nazývá rytmistrem Johannem Christofem); k témuž okruhu by patřil i dvorecký poštmistr Franz Leopold (otec Karla Josefa) a Christian Giller ve Dvorcích. Pro to mluví sousedství s „Deschnou“, společná vrchnost s Karlovcem, svatba dcery karloveckého správce v Kunčicích 1687 a studenti z Kunčic. Jmenovitý doklad příbuzenství zatím chybí.",
         "Na téže olomoucké univerzitě studovali i Gillerové z Dvorců („Hoffensis“, 1697–1707), z Karlovce („Karlsbergensis“, 1712) a z Preichau („Preichensis“, 1698) – syn Christopha Heinricha. Edice ale u „Kuntzendorffensis“ uvádí jen „Kunčice, místo nejisté“."
       ],
       "zaznamy": [
         "j_1678_kuncice_christoff_giller_rychtar",
+        "z_1681_kuncice_susanna_giller",
         "o_1687_kuncice_mariana_giller",
+        "o_1701_kuncice_anna_justina_giller",
+        "n_1696_medlice_franz_leopold_giller_kmotr",
         "z_1704_kuncice_christof_killer"
       ],
       "vztahy": [
@@ -5471,7 +5478,7 @@
       ],
       "zdroje": [
         {
-          "nazev": "Podrobné podklady projektu: data/badani/2026-11-27-hlohov-kuncice, 2026-11-27-navazani, 2026-11-28-primarni-prameny/rychta"
+          "nazev": "Podrobné podklady projektu: data/badani/2026-11-27-hlohov-kuncice, 2026-11-27-navazani, 2026-11-28-primarni-prameny/rychta, 2026-11-29-kuncice-preichau"
         }
       ]
     }

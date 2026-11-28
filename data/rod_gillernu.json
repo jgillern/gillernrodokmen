@@ -4,8 +4,8 @@
   "lead": "Všechno, co víme o celém rodu z Gillernů – nejen o naší přímé linii, kterou dnes umíme sledovat až do Slezska 17. století. Šlechtický rod, jeho dvě slezské větve, Koryčany na Moravě, pruští baroni, Vídeň a lesníci kolem Poděbrad a Orlíka. Stránka roste s každým nálezem.",
   "uvod": [
     "Gillernové jsou starý slezský rod. Rodová tradice (dopis badatele Karla Vyšína z roku 1978) ho odvozuje od Matouše Gillera, který roku 1568 dostal český erbovní list s přídomkem „von Lilienfeld“ – že jde o předka slezských Gillerů, ale doloženo není. Jistá jsou povýšení od roku 1700: bratři Christoph Heinrich a Friedrich Wilhelm Gillerové dostali český šlechtický stav, jejich potomci se psali „von Gillern“, stali se rytíři a od roku 1732 svobodnými pány (barony). Rod se rozvětvil do Slezska a Pruska, na Moravu (panství Koryčany), do Čech a do Vídně.",
-    "Naše přímá linie je doložená matrikami a listinami od dnešních Gillernů přes lesníky na Orlíku, revírníka Františka (1785–1840) a myslivce Josefa († 1799 Býchory) až k Maximiliánovi z Gillernů (1719–1789), nadlesnímu komorních panství Poděbrady a Brandýs. Maximilián byl pokřtěn 4. 3. (?) 1719 v Krehlau u Volova ve Slezsku jako syn Carla Heinricha von Giller, pána na Hammeru, a Cathariny Barbary Eleonory roz. Nerlichové. Že český nadlesní je týž muž, potvrzuje i závěť jeho příbuzného Karla z Rache z Hlohova (1777): jmenuje ho mezi Catharininými dětmi spolu se sourozenci – pruským generálem Ernstem Heinrichem, c. k. majorem Friedrichem (kmotrem Maximiliánových dětí), Ignácem v Nise a sestrami Josephou, Charlottou a Filipínou. Maximiliánův děd Christoph Heinrich byl roku 1683 hejtmanem biskupského panství Preichau – je to nejstarší doložený předek naší linie. V Čechách se rod psal „Giller (Edler) von Gillern“; tak je zapsán i Františkův vnuk Čeněk (1854).",
-    "Otevřené zůstávají hlavně tři otázky: kde Maximilián žil v letech 1736–1749 a kde se oženil s Johannou, kde se narodil jeho syn Josef – a odkud pocházel Christoph Heinrich. K nejstarší generaci vede nejslibnější stopa do Hořejších Kunčic u Deštného na Opavsku, kde byl v letech 1678–1701 dědičným rychtářem Christoph Giller (viz profil a otázky níže)."
+    "Naše přímá linie je doložená matrikami a listinami od dnešních Gillernů přes lesníky na Orlíku, revírníka Františka (1785–1840) a myslivce Josefa († 1799 Býchory) až k Maximiliánovi z Gillernů (1719–1789), nadlesnímu komorních panství Poděbrady a Brandýs. Maximilián byl pokřtěn 4. 3. (?) 1719 v Krehlau u Volova ve Slezsku jako syn Carla Heinricha von Giller, pána na Hammeru, a Cathariny Barbary Eleonory roz. Nerlichové. Že český nadlesní je týž muž, potvrzuje i závěť jeho příbuzného Karla z Rache z Hlohova (1777): jmenuje ho mezi Catharininými dětmi spolu se sourozenci – pruským generálem Ernstem Heinrichem, c. k. majorem Friedrichem (kmotrem Maximiliánových dětí), Ignácem v Nise a sestrami Josephou, Charlottou a Filipínou. Maximiliánův děd Christoph Heinrich byl roku 1683 hejtmanem biskupského panství Preichau – nejstarší předek naší linie doložený matrikami. Jeho otcem byl velmi pravděpodobně Christoph Giller, od roku 1646 dědičný rychtář v Hořejších Kunčicích na Opavsku. V Čechách se rod psal „Giller (Edler) von Gillern“; tak je zapsán i Františkův vnuk Čeněk (1854).",
+    "Otevřené zůstávají hlavně tři otázky: kde Maximilián žil v letech 1736–1749 a kde se oženil s Johannou, kde se narodil jeho syn Josef – a zda je Christoph Heinrich opravdu synem kunčického rychtáře. U jeho bratra Friedricha Wilhelma I. to sirotčí registr z roku 1688 dokládá výslovně („jménem svého otce Christopha Gillera“) a jeho matka byla podle dědictví z roku 1700 rozená Bartschová z Bílčic – přesně jak uvádí rodopis z roku 1884 (viz profil rychtáře a otázky níže)."
   ],
   "erb": {
     "obrazek": "/erb/gillern-600.webp",
@@ -18,6 +18,11 @@
       "rok": "1568",
       "text": "Matouš Giller dostává ve Vídni (10. 4.) český erbovní list s přídomkem „von Lilienfeld“ – podle rodové tradice; že jde o předka slezských Gillerů, doloženo není.",
       "zdroj": "Vyšín 1978; Wikipedie"
+    },
+    {
+      "rok": "1646",
+      "text": "Na šternberském hradě je kunčická dědičná rychta s mlýnem a kovárnou prodána za 1100 slezských tolarů Christophu Gillerovi, zeti bílčického rychtáře (16. 3.) – nejstarší dobový doklad rodu v Kunčicích.",
+      "zdroj": "ZA Opava, VS Karlovec, Kunčice – registra sirotčí, f. 108r (FamilySearch DGS 7253613, sn. 106)"
     },
     {
       "rok": "1654",
@@ -33,6 +38,11 @@
       "rok": "1659",
       "text": "Kníže Silvius Nimrod Württembersko-Olešnický povoluje kunčickému rychtáři dvě zahrady (12. 7.); podle pozdějšího výpisu z urbáře byl rychtářem Christof Giller.",
       "zdroj": "J. Novotný, výpisy z urbáře 1664 (MZA); profil Christopha Gillera z Kunčic"
+    },
+    {
+      "rok": "1664",
+      "text": "Nový urbář šternberského panství vede v Kunčicích „Christopha Gillera, dědičného rychtáře“ s povinností vypravit za války ozbrojeného jezdce.",
+      "zdroj": "ZA Opava, VS Šternberk, inv. 49, f. 489r"
     },
     {
       "rok": "1678",
@@ -56,6 +66,11 @@
       "zdroj": "ZA Opava, matriky Dvorce (Dv I 1 O 2, Dv I 1, Dv I 2, rejstříky Dv I 19–21)"
     },
     {
+      "rok": "1688",
+      "text": "Friedrich Wilhelm Giller, správce na Karlovci, splácí kunčickou rychtu „jménem svého otce Christopha Gillera“ (28. 5.) – první doklad, že je synem kunčického rychtáře.",
+      "zdroj": "Kunčice – registra sirotčí, f. 116r (FamilySearch DGS 7253613, sn. 114)"
+    },
+    {
       "rok": "1696",
       "text": "V Karlovci u Dvorců je 25. 9. pokřtěn Carl Joseph, syn Friedricha Wilhelma Gillera, „zdejšího hejtmana“, a Anny Marie. Není to pozdější Karel Josef svobodný pán z Gillernů, pán Koryčan: roku 1723 byl Carl Joseph (Joseph Carl) lichtenštejnským sekretářem a na jeho svatbě ve Vídni svědčil jeho starší příbuzný, dvorní rada Carolus Josephus von Giller – pozdější pán Koryčan, nejspíš Hans Carl, syn Franze Leopolda (pokřtěn 1690 ve Dvorcích).",
       "zdroj": "ZA Opava, matrika Dvorce Dv I 1 O 2, snímek 80"
@@ -64,6 +79,11 @@
       "rok": "1700",
       "text": "Bratři Christof Heinrich a Friedrich Wilhelm I. Gillerové dostávají ve Vídni (20. 8.) český šlechtický stav. Od nich vedou dvě větve rodu – 1. větev (Dvorce, Koryčany) a 2. větev (statky ve Slezsku – i naše linie).",
       "zdroj": "Gotha 1884; Sinapius 1728"
+    },
+    {
+      "rok": "1700",
+      "text": "Při dělení dědictví po bílčickém rychtáři Christophu Bartschovi dostává Friedrich Wilhelm Giller podíl „za svou zesnulou matku“; za dědice jedná Georg Anton Bartsch von Sterneck (17. 7.). Matka bratří Gillerů byla tedy Bartschová – jak píše rodopis.",
+      "zdroj": "ZA Opava, VS Karlovec, Bílčice – registra sirotčí, f. 154r (FamilySearch DGS 7253597)"
     },
     {
       "rok": "1703",
@@ -295,7 +315,7 @@
       "nazev": "Kmen rodu (do roku 1700)",
       "obdobi": "16.–17. století",
       "barva": "#7a6a55",
-      "text": "Roku 1568 erbovní list pro Matouše Gillera („von Lilienfeld“) – jak navazuje na pozdější slezské Gillery, nevíme. Gothajský kalendář (1884) začíná posloupnost podplukovníkem Heinrichem Christofem Gillerem („ve vsi Deschna“), jeho synem rytmistrem Johannem Christofem (× Susanne roz. Bartsch, „von Sternegg“) a dvěma syny, kteří roku 1700 dostali český šlechtický stav; první dvě generace ale dobový pramen zatím nedokládá. Novou stopou jsou Hořejší Kunčice u Deštného (Deschna) na Opavsku: tam byl v letech 1678–1701 dědičným rychtářem Christoph Giller, „bývalý rychtář“ zemřel roku 1704 v 98 letech a roku 1687 se tu vdávala dcera karloveckého správce Friedricha Gillera. Jmenovitý doklad příbuzenství chybí.",
+      "text": "Roku 1568 erbovní list pro Matouše Gillera („von Lilienfeld“) – jak navazuje na pozdější slezské Gillery, nevíme. Gothajský kalendář (1884) začíná posloupnost podplukovníkem Heinrichem Christofem Gillerem („ve vsi Deschna“), jeho synem rytmistrem Johannem Christofem (× Susanne roz. Bartsch, „von Sternegg“) a dvěma syny, kteří roku 1700 dostali český šlechtický stav; první dvě generace ale dobový pramen zatím nedokládá. Dobové prameny ukazují kořen rodu v Hořejších Kunčicích u Deštného (Deschna) na Opavsku: 16. 3. 1646 tam koupil svobodnou dědičnou rychtu Christoph Giller, zeť bílčického rychtáře Lorentze Bartsche; rychtářem byl do roku 1701 a zemřel 1704. Jeho syn Friedrich Wilhelm I. platil roku 1688 „jménem svého otce Christopha Gillera“ a roku 1700 dědil po Bartschových „za svou zesnulou matku“. Christoph Heinrich je podle rodopisu Friedrichův bratr – přímý doklad u něj zatím chybí.",
       "vazba": "Společní předci obou slezských větví – a naši: Maximilián je vnuk Christopha Heinricha.",
       "profil": "rodopis"
     },
@@ -342,21 +362,11 @@
         "id": "jc",
         "s": 2,
         "r": 0,
-        "jmeno": "Johann Christof Giller",
-        "roky": "17. století",
-        "pozn": "rytmistr; děd obou větví",
-        "stav": "lit",
-        "osoba": "johann-christof-giller"
-      },
-      {
-        "id": "kuncice",
-        "s": 3,
-        "r": 0,
-        "jmeno": "Christoph Giller, rychtář",
-        "roky": "Kunčice 1678–1701, † 1704",
-        "pozn": "1. žena Susanna; = Johann Christof?",
+        "jmeno": "Christoph Giller",
+        "roky": "rychtář v Kunčicích 1646–1701, † 1704",
+        "pozn": "× Susanna Bartsch; rodopis: rytmistr Johann Christof",
         "stav": "doc",
-        "profil": "christoph_kuncice"
+        "osoba": "christoph-giller-1606"
       },
       {
         "id": "fw1",
@@ -523,20 +533,14 @@
       {
         "z": "jc",
         "do": "fw1",
-        "typ": "lit",
-        "popis": "syn (Gotha)"
+        "typ": "doc",
+        "popis": "syn (doloženo 1688)"
       },
       {
         "z": "jc",
         "do": "ch",
-        "typ": "lit",
-        "popis": "syn (Gotha)"
-      },
-      {
-        "z": "jc",
-        "do": "kuncice",
         "typ": "nejiste",
-        "popis": "tentýž? (hypotéza)"
+        "popis": "syn (rodopis; velmi pravděp.)"
       },
       {
         "z": "fw1",
@@ -818,7 +822,7 @@
     "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? Možnou kandidátkou je Johanna Susanna Nerlichová ze Stínavy, dcera radního Johanna Bernharda (jeho další dcera Theresia byla ve Stínavě kmotrou ještě 1750–1756, Johanna Susanna tam po roce 1750 už není) – zatím neověřeno.",
     "Je Catharina Barbara Eleonora vlastní dcerou hlohovského biskupského dvorního soudce Johanna (Hanse) Adama Nerlicha († před 1699)? Jeho dcery Maria Elisabeth (× 1699 Rache) a Clara Theresia (× 1695 Langmittel, × 1704 Mattuschka) jsou podle závěti Karla z Rache jejími sestrami; rozhodne její křest (asi 1680–1695, Hlohov).",
     "Byl „Franz von Gillern“ († 1817 Malejovice, * asi 1747) synem Maximiliána a bratrem Josefa – třeba František Ludvík Alexandr (* 1753)?",
-    "Byli kunčičtí Gillerové (dědičný rychtář Christoph Giller v Hořejších Kunčicích u Deštného – „Deschny“, 1678–1704) otcem nebo blízkými příbuznými Christopha Heinricha a Friedricha Wilhelma I.? Rozhodl by jmenovitý doklad příbuzenství (urbář 1664, kupní smlouvy 1659/1661, list na šlechtictví 1700).",
+    "Je Christoph Heinrich vlastním synem kunčického rychtáře Christopha Gillera a Susanny Bartschové jako jeho bratr Friedrich Wilhelm I.? Rozhodl by jeho křest (asi 1640–1650) nebo listina o povýšení z roku 1700 se jmény rodičů.",
     "Byl dvorecký poštmistr Franz Leopold Giller (otec Karla Josefa z Koryčan) bratrem, nebo synem Friedricha Wilhelma I.?",
     "Je JUDr. Karel Gillern (1888–1953) opravdu syn Čeňka z Gillernů?"
   ],
@@ -1447,7 +1451,7 @@
         "Jeho syn Johann Christof Giller, podle Gothajského kalendáře císařský rytmistr Gallasova pluku, se oženil se Susanne roz. Bartsch. Rodopis z roku 1884 ji uvádí jako „Bartsch von Sternegg“. Povýšení z 25. února 1695 se týká hlubčického starosty Jiřího Antonína Bartsche. Její příbuzenský vztah k němu neznáme. Je to poslední společný předek obou slezských větví.",
         "Dvorská válečná rada 8. 5. 1647 vyzvala muže jménem Giller, aby i po kolínském příměří zůstal věrný a udržel svůj post. Jeho totožnost zůstává nejistá.",
         "Synové Johanna Christofa – Christoph Heinrich a Friedrich Wilhelm – dostali 20. 8. 1700 český šlechtický stav (Gotha 1884 a Doerr uvádějí Vídeň, katalog opisu listu Neustadt). Od nich vedou dvě větve rodu.",
-        "Rodiče obou bratrů ani roky jejich narození zatím žádný dobový pramen nedokládá; první dvě generace známe jen z rodopisu 1884. Projekt hledá původ v Hořejších Kunčicích u Deštného (Deschna) – viz profil Christopha Gillera, dědičného rychtáře v Kunčicích.",
+        "Rodiče obou bratrů rodopis 1884 jmenuje jako Johanna Christofa Gillera a Susanne Bartsch. Dobové prameny dokládají u Friedricha Wilhelma I. otce Christopha Gillera, od 1646 dědičného rychtáře v Hořejších Kunčicích (1688), a matku z bílčické rychtářské rodiny Bartschů (1700); u Christopha Heinricha zatím jen nepřímo – viz profil rychtáře.",
         "1. větev – Friedrich Wilhelm I. (uváděno 1651–1728, obě data neověřena), správce a hejtman v Karlovci u Dvorců u Bruntálu, později císařský rada a vrchní účetní knížectví Lehnického, Břežského a Volovského. Ve Dvorcích se mu v letech 1688–1699 narodilo nejméně osm dětí, mezi nimi Friedrich Wilhelm II. (1688 – pravděpodobně 1750, podplukovník, otec Friedricha a Kristiána). Do jeho rodiny patří i Karel Josef svobodný pán z Gillernů (asi 1692–1762), pán Koryčan. Friedrich Wilhelm I. byl roku 1719 kmotrem našeho Maximiliána.",
         "2. větev – Christoph Heinrich (uváděno 1646–1717, obě data neověřena), roku 1678 úředník vratislavského biskupského úřadu (pravděpodobně), od 1683 hejtman biskupského panství Preichau, zastánce protireformace ve Volovském knížectví a od 1706 zemský starší Stínavského kraje. Jeho synové měli statky v Dolním Slezsku: Carl Heinrich, Johann Christoph a Franz Joseph.",
         "Carl Heinrich (1686–1752), pán na Hammeru a Nieder-Krehlau, dvorský soudce a zemský starší Stínavska, × Catharina Barbara Eleonora roz. Nerlich. V letech 1711–1736 se jim v Krehlau narodilo nejméně šestnáct dětí, mezi nimi Maximilián Josef Emanuel (1719) – náš předek –, Johann Friedrich Rudolph (1724, nejspíš pozdější c. k. kapitán a major Friedrich, „Jan Bedřich“) a Ernst Heinrich (1730–1792), pruský generálmajor. Závěť Karla z Rache (1777) jmenuje jako žijící děti Cathariny Barbary Josephu, Maximiliána, Ignáce, Ernsta, Friedricha, Charlottu a Filipínu.",
@@ -1464,7 +1468,7 @@
         },
         {
           "vztah": "předek – rytmistr",
-          "osoba": "johann-christof-giller"
+          "osoba": "christoph-giller-1606"
         },
         {
           "vztah": "předek – zakladatel 2. větve",
@@ -1624,6 +1628,7 @@
       "stav": "lit",
       "vazba": "bratr našeho předka Christopha Heinricha a zakladatel 1. větve rodu; prastrýc a kmotr našeho Maximiliána",
       "fakta": [
+        "Syn Christopha Gillera, od 1646 dědičného rychtáře v Hořejších Kunčicích, a jeho první ženy Susanny roz. Bartschové z Bílčic: 28. 5. 1688 splácel kunčickou rychtu „im nahmen seines Vatters Christoph Gillers“ a 17. 7. 1700 dostal podíl z dědictví po bílčickém rychtáři Christophu Bartschovi „statt seiner Seel. Mutter“ – za svou zesnulou matku.",
         "Syn Johanna Christofa Gillera, císařského rytmistra, a Susanne roz. Bartsch (rodopis 1884: „von Sternegg“); rok narození (asi 1651) je nejistý.",
         "Roku 1700 dostal spolu s bratrem Christophem Heinrichem český šlechtický stav.",
         "Byl správcem (Amtmann) a od roku 1694 hejtmanem na Karlovci (Carlsberg) u Dvorců u Bruntálu. Karlovec byl tehdy samostatným dílem šternberského panství: do 13. 5. 1693 patřil Silviu Friedrichovi, vévodovi Württembersko-Olešnickému, pak hraběti Strattmannovi a od roku 1699 Lichtenštejnům. Rodopis ho uvádí i jako bývalého císařského hejtmana.",
@@ -1634,13 +1639,12 @@
         "Roku 1719 byl v Krehlau kmotrem našeho Maximiliána, syna svého synovce Carla Heinricha.",
         "Rok úmrtí 1728 se uvádí bez dobového dokladu. Sinapiova zpráva se vztahuje k roku 1723. Při sňatku syna 5. 2. 1743 je Friedrich Wilhelm I. výslovně zesnulý.",
         "Jeho syn Johann Carl Ludwig se 5. 2. 1743 oženil v Trachenbergu (Żmigród) s Johannou Leonorou, dcerou zesnulého radního města Winzig Johanna Carla Eberta (?); otec je v zápisu „weyland“ (zesnulý) rytíř Friedrich Wilhelm von Giller, bývalý císařsko-královský účetní a rada.",
-        "21. 1. 1687 se v Hořejších Kunčicích (farnost, k níž patřily i vsi karlovského panství) vdávala „Jungfrau Mariana deß Edell Vesten Herrn Fridrich Gillers wohl verordneten Herrn Ambtmanns bey Carlsberg Eheleibliche Tochter“ za Michaela Roßmanka (?), vdovce a svobodného dvořáka z Razové (?). Místo správcovy služby čte projekt jako Carlsberg (Karlovec; v kmenových listech jeho syna Friedricha Wilhelma II. „Carlsburg in Mähren“). Pokud jde o dceru Friedricha Wilhelma I., narodil se on nejspíš už kolem roku 1640–1645, ne 1651 (Hořejší Kunčice, Dv IV 1, oddaní, sn. 5).",
-        "Hořejší Kunčice, kde se dcera vdávala, sousedí s Deštným („Dorff Deschna“) – místem, které rodopis 1884 uvádí u nejstaršího předka Heinricha Christofa. V Hořejších Kunčicích byl v letech 1678–1701 dědičným rychtářem Christoph Giller (Killer); viz profil „Christoph Giller, dědičný rychtář v Hořejších Kunčicích“."
+        "21. 1. 1687 se v Hořejších Kunčicích (farnost, k níž patřily i vsi karlovského panství) vdávala „Jungfrau Mariana deß Edell Vesten Herrn Fridrich Gillers wohl verordneten Herrn Ambtmanns bey Carlsberg Eheleibliche Tochter“ za Michaela Roßmanka (?), vdovce a svobodného dvořáka z Razové (?). Místo správcovy služby čte projekt jako Carlsberg (Karlovec; v kmenových listech jeho syna Friedricha Wilhelma II. „Carlsburg in Mähren“). Pokud jde o dceru Friedricha Wilhelma I., narodil se on nejspíš už kolem roku 1640–1645, ne 1651 (Hořejší Kunčice, Dv IV 1, oddaní, sn. 5)."
       ],
       "vztahy": [
         {
           "vztah": "otec",
-          "osoba": "johann-christof-giller"
+          "osoba": "christoph-giller-1606"
         },
         {
           "vztah": "bratr",
@@ -1684,6 +1688,8 @@
         }
       ],
       "zaznamy": [
+        "j_1700_bilcice_fw_giller_za_matku",
+        "j_1688_kuncice_fw_giller_jmenem_otce",
         "n_1688_giller_friedrich_wilhelm",
         "n_1696_giller_carl_joseph",
         "n_1719_giller_maximilian",
@@ -5456,40 +5462,51 @@
       ]
     },
     "christoph_kuncice": {
-      "jmeno": "Christoph Giller (Killer), dědičný rychtář v Hořejších Kunčicích",
-      "roky": "doložen 1678–1701; „bývalý rychtář“ † 1704 (98 let ?)",
+      "jmeno": "Christoph Giller, dědičný rychtář v Hořejších Kunčicích",
+      "roky": "rychtářem 1646–1701, † 1704",
       "stav": "doc",
-      "vazba": "možný předek nebo blízký příbuzný přímé linie – vazba zatím nedoložena (hypotéza „Deschna“)",
+      "vazba": "otec Friedricha Wilhelma I. (doloženo 1688) a velmi pravděpodobně i Christopha Heinricha – praotec obou slezských větví a naší linie",
       "fakta": [
-        "Hořejší Kunčice (Kuntzendorf, okr. Opava) leží na šternberském panství karloveckého dílu – téže vrchnosti (vévodové Württembersko-Olešničtí, Silvius Nimrod a Silvius Friedrich), u níž byl Friedrich Wilhelm I. Giller do roku 1693 správcem na Karlovci. Ves přímo sousedí s Deštným, které se v 17. století psalo „Dorff Deschna“ a jehož kostel spravovali v letech asi 1635–1675 kunčičtí faráři.",
-        "Lánová vizitace 1678 (MZA, D 1, sign. 96, f. 140r): „Christoff [G]iller, Erbrichter, hat ein Mühl mit 2 Gang“ – dědičný rychtář s mlýnem o dvou složeních. Pozdější výpis z urbáře (J. Novotný) uvádí rychtáře Christofa Gillera už k roku 1648 (?) a povolení dvou zahrad od knížete Silvia Nimroda 12. 7. 1659.",
+        "16. 3. 1646 koupil na šternberském hradě svobodnou dědičnou rychtu v Hořejších Kunčicích po zesnulém Hansi Eusertovi – s mlýnem o dvou složeních na Moravici, svobodnou kovárnou, poli a loukami – za 1100 slezských tolarů (kvůli válečným časům levněji). V zápisu je „Christoff Giller, deß Richters Eÿdam von Heidenpiltsch“ – zeť rychtáře z Bílčic; ručil za něj Lorentz Bartsch, bílčický rychtář. Splácel až do roku 1688.",
+        "1665 ho sirotčí registr výslovně nazývá zetěm „Lorentze Bartsche, starého rychtáře v Bílčicích“. Jeho první manželkou byla tedy Bartschova dcera – nejspíš Susanna, pohřbená 1681/82 v 63 letech.",
+        "28. 5. 1688 zaplatil poslední splátku za rychtu „pan Friedrich Wilhelm Giller, amtmann z Karlovce, jménem svého otce Christopha Gillera“ – první jmenovitý doklad otcovství. 17. 7. 1700 dědil Friedrich Wilhelm po bílčickém rychtáři Christophu Bartschovi „za svou zesnulou matku“; za bílčické dědice jednal Georg Anton Bartsch von Sterneck. To odpovídá rodopisu 1884, podle něhož byli Christoph Heinrich a Friedrich Wilhelm I. synové „Johanna Christofa“ a „Susanne Bartsch von Sternegg“.",
+        "Urbář šternberského panství 1664 (a jeho opis 1694) ho vede jako dědičného rychtáře se svobodnou rychtou: pečuje o sirotky, vybírá dávky, dohlíží na roboty a za války musí vypravit ozbrojeného muže s koněm. Dekretem vévody Silvia Nimroda z 12. 7. 1659 smí užívat dva zahradníky k vlastní práci; roku 1661 koupil pole medlického dvora nad svým mlýnem.",
+        "Roku 1701 předal rychtu zeti Johannu Georgovi Heinrichovi z Úvalna, manželovi dcery Anny Justiny z druhého manželství (gruntovní kniha 1664, fol. 1).",
         "V kunčické matrice (přečtena souvisle 1681–1704): první manželka Susanna – kmotra 2. 7. 1681, pohřbena 2. 4. 1681 nebo 1682 jako „H. Christoph Gillers Haußwirtin (?) Susanna“, 63 let (* asi 1618/19). Druhá manželka Marianna (1690 „Erbrichterin“, 1698 „Frau Marianna Teresia Gillerin, Erbrichterin“). Děti s Mariannou: Franciscus Antonius (* 19. 9., † 21. 9. 1684), Anna Justina (* 12. 12. 1685) a Johann Christoph (* 27. 7. 1687, † 6. 12. 1691 ve 4 letech). Kmotry byli hejtman panství Velké Heraltice a úředník z Opavy. Christoph byl svědkem na svatbách 1681 a 1689 a kmotrem 1683 a 1688. Patřila mu krčma (1691), masný krám a mlýn „auff der Mora“ – na Moravici (1698, 1699). V lednu 1701 se Anna Justina vdala za Johanna Georga Heinricha, syna dědičného rychtáře u Lobensteinu (Úvalna), který rychtu převzal (1702 a 1704 „Erbrichter“).",
         "17. 4. 1704 pohřeb „Herr Christoph Giller, gewesener Erbrichter in Kuntzendorff“, zaopatřený svátostmi, ve věku 98 let a 7 (nebo 4) týdnů (* asi 1606). Všechny zápisy 1681–1704 ukazují na jednoho muže: otcem dětí z let 1684–1687 je „Erbrichter“ a rychtu po něm převzal manžel jeho dcery. Otcem by tedy byl v 78–81 letech – věk při pohřbu je proto nejspíš nadsazený.",
-        "Shoda jmen: první manželka rychtáře Susanna (* asi 1618) nese totéž jméno jako manželka rytmistra Johanna Christofa (Susanne roz. Bartsch), kterého rodopis 1884 uvádí jako otce Christopha Heinricha a Friedricha Wilhelma I.; synové takového páru by se narodili kolem 1640–1651. Příjmení Susanny zápis neuvádí – je to indicie, ne doklad.",
         "Další Gillerové ve farnosti: Friedrich Giller jen jednou (1687, otec nevěsty, „Ambtmann bey Carlsberg“), Franz (Franciscus Leopold) Giller jako kmotr 1683–1696 (1683 „učený“, od 1686 správce ve Dvorcích, 1696 i purkmistr) a 1703 jeho dcera Elisabeth. Žádný z nich není kmotrem ani svědkem u rychtářovy rodiny a Christoph Heinrich se v kunčických matrikách 1681–1704 nevyskytuje. Ve farnosti žili i selští Gillerové z Moravice: 1702 se ženil Hans Giller, syn Andrease Gillera z Moravice, svědkem byl Thomas Giller.",
         "Na olomoucké univerzitě studovali Joannes Giller (logika 1656, magistr 1659) a Christophorus Giller (logika 1657, promoce 1659), oba „Moravus Kuntzendorffensis“. Christoph Heinrich, předek naší linie, byl roku 1678 „úředníkem vratislavského biskupského úřadu“, tedy vzdělaným úředníkem – studentem z roku 1657 mohl být, pokud se narodil kolem 1640 (rodopisný rok 1646 by byl příliš pozdní).",
-        "Hypotéza projektu: kunčičtí Gillerové jsou „semeništěm“ rodu – starší rychtář (* asi 1606) by generačně odpovídal otci Christopha Heinricha a Friedricha Wilhelma I. (rodopis 1884 ho nazývá rytmistrem Johannem Christofem); k témuž okruhu by patřil i dvorecký poštmistr Franz Leopold (otec Karla Josefa) a Christian Giller ve Dvorcích. Pro to mluví sousedství s „Deschnou“, společná vrchnost s Karlovcem, svatba dcery karloveckého správce v Kunčicích 1687 a studenti z Kunčic. Jmenovitý doklad příbuzenství zatím chybí.",
         "Na téže olomoucké univerzitě studovali i Gillerové z Dvorců („Hoffensis“, 1697–1707), z Karlovce („Karlsbergensis“, 1712) a z Preichau („Preichensis“, 1698) – syn Christopha Heinricha. Edice ale u „Kuntzendorffensis“ uvádí jen „Kunčice, místo nejisté“."
       ],
       "zaznamy": [
+        "j_1646_kuncice_koupe_rychty",
+        "j_1665_kuncice_giller_zet_bartsch",
+        "j_1664_urbar_kuncice_rychtar",
         "j_1678_kuncice_christoff_giller_rychtar",
         "z_1681_kuncice_susanna_giller",
-        "o_1687_kuncice_mariana_giller",
+        "j_1688_kuncice_fw_giller_jmenem_otce",
+        "j_1700_bilcice_fw_giller_za_matku",
+        "j_1664_kuncice_gruntbuch_rychta",
         "o_1701_kuncice_anna_justina_giller",
         "n_1696_medlice_franz_leopold_giller_kmotr",
         "z_1704_kuncice_christof_killer"
       ],
       "vztahy": [
         {
-          "vztah": "možný otec nebo příbuzný (hypotéza)",
+          "vztah": "syn (doloženo 1688)",
           "profil": "fw1"
+        },
+        {
+          "vztah": "syn (velmi pravděpodobně)",
+          "osoba": "christoph-heinrich-von-giller-christophorus-henricus-1646"
         }
       ],
       "zdroje": [
         {
-          "nazev": "Podrobné podklady projektu: data/badani/2026-11-27-hlohov-kuncice, 2026-11-27-navazani, 2026-11-28-primarni-prameny/rychta, 2026-11-29-kuncice-preichau"
+          "nazev": "Podrobné podklady projektu: data/badani/2026-11-27-hlohov-kuncice, 2026-11-27-navazani, 2026-11-28-primarni-prameny/rychta, 2026-11-29-kuncice-preichau, 2026-11-29-urbar-kuncice"
         }
-      ]
+      ],
+      "osoba": "christoph-giller-1606"
     }
   },
   "rodokmen": {
@@ -6391,7 +6408,7 @@
                   }
                 ],
                 "nase": true,
-                "osoba": "johann-christof-giller"
+                "osoba": "christoph-giller-1606"
               }
             ],
             "nase": true,

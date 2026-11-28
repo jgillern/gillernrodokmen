@@ -5218,5 +5218,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1678_preichau_lyres_abraham": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1677_preichau_anna_regina_lyri_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

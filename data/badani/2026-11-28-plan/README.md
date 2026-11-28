@@ -85,3 +85,6 @@ Výřezy jsou v `data/badani/2026-11-27-beranovi-kozakovi/doklady/` (např. `070
 | `zadani_lokalni_preichau_manzelky.md` | Opus, střední | Anna Regina, Catharina Juliana, Anna Victoria – pohřby a oddavky Preichau 1665–1684, rodina hejtmana Lyriho (?) |
 | `zadani_lokalni_dvorce_franz_leopold.md` | Opus, střední | Franz Leopold Giller – Dvorce Dv I 1 do 1705, městská kniha 1697–1721 |
 | `zadani_lokalni_urbar_sternberk_kuncice.md` | Opus, střední | kunčická rychta v urbáři 1664/1694, Novotného výpis, karlovecké pozemkové knihy |
+
+## Výsledek Preichau (29. 11., deník č. 988)
+Anna Regina = dcera hejtmana Abrahama Lyrese / Cyrese (?), hejtman od 1674, † 3/1678; pohřeb Anny Reginy ani sňatek s Catharinou Julianou v Preichau nejsou (sňatek jinde). Svatba 1684: dispens kvůli sešvagření, **svědci dva Nerlichové** (Andreas, sekretář v Hlohově; Joannes Georgius, purkmistr v Guhrau). Navazuje `zadani_lokalni_nerlich_hlohov_2.md`.

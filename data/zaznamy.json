@@ -2858,8 +2858,8 @@
   "svazek": "preichau_8258892",
   "strana": "D972 Seite 6, levá strana, zápis č. 10",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS59-239J-W",
-  "pozn": "FamilySearch, film 8258892, snímek 253 (lokální Claude, kolo 3). Strana vybledlá, den nejistý; příjmení čteno nejistě.",
-  "shrnuti": "V říjnu 1684 oddán v Preichau (s dispenzí konzistoře) velmi urozený pan Christoph Giller, hejtman v Preichau, s urozenou pannou Annou Victorií, dcerou velmi urozeného pana Marca Hertzela (?), registrátora (císařské) komory ve Vratislavi. Druhý sňatek Christopha Heinricha; Carl Heinrich (* 1686) je syn z tohoto manželství."
+  "pozn": "FamilySearch, film 8258892, snímek 253, levá strana, č. 10. Celý zápis přečten znovu 28. 11. 2026 (data/badani/2026-11-29-preichau-manzelky). „Affinitas“ = sešvagření: Anna Victoria byla pokrevní příbuznou ve 3. stupni některé z Christophových dřívějších manželek. Svědky byli dva Nerlichové – Joannes Georgius Nerlich byl 1680 písařem na zámku v Preichau (sňatek 11. 11. 1680). Rodina Nerlichů tak byla s Christophem Heinrichem spjata už 26 let před sňatkem jeho syna Carla Heinricha s Catharinou Nerlichovou (1710).",
+  "shrnuti": "V říjnu 1684 (mezi 15. a 29.) oddal preichauský farář s dispensí kardinála a nuncia u císařského dvora (Buonvisi ?) a na příkaz konzistoře, po jediné ohlášce, urozeného pana Christopha Gillera, hejtmana preichovského okrsku, s urozenou pannou Annou Victorií, s níž byl ve třetím stupni sešvagřen (affinitas), dcerou urozeného pana Marca Hertzela (?), registrátora císařské komory ve Vratislavi. Svědci: urozený pan Andreas (?) Nerlich, sekretář královského úřadu v Hlohově, a urozený pan Joannes Georgius Nerlich, purkmistr v Guhrau (?). Carl Heinrich (* 1686) je syn z tohoto manželství."
  },
  {
   "klic": "z_1683_giller_catharina_juliana",
@@ -4453,5 +4453,27 @@
   "strana": "D 221, Seite 281 rechts, snímek 143",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS6H-T3D4",
   "pozn": "Pozdější Maria Elisabetha Aloysia × 1699 George Rache. Nalezl pomocník 28.–29. 11. 2026 (data/badani/2026-11-29-nerlich-hlohov)."
+ },
+ {
+  "klic": "z_1678_preichau_lyres_abraham",
+  "svazek": "preichau_8218293",
+  "druh": "Z",
+  "datum": "2. (?) 3. 1678",
+  "nazev": "Preichau: pohřeb Abrahama Lyrese / Cyrese (?), hejtmana preichovského okrsku",
+  "shrnuti": "V březnu 1678 (den 2 nebo 21 ?) byl v Preichau pohřben urozený a slovutný pan Abraham Lyres / Cyres (?), hejtman preichovského okrsku.",
+  "strana": "D 969 (Nomina Mortuorum), snímek 263, pravá strana, pravý sloupec, 2. zápis roku 1678",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGD-RFBM",
+  "pozn": "Otec Anny Reginy, kterou si v červnu 1678 vzal Christoph Giller. Hejtmanem byl nejpozději od října 1674 (předtím Franciscus Klobuzinski 1651–1674); v křtech 1650–1674 se v Preichau nevyskytuje. První písmeno příjmení: L nebo C (1674 „Cyri“, 1677 „Lyri“). Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-preichau-manzelky), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "n_1677_preichau_anna_regina_lyri_kmotra",
+  "svazek": "preichau_8218293",
+  "druh": "N",
+  "datum": "1. 11. 1677",
+  "nazev": "Preichau: kmotrou Anna Regina, dcera hejtmana Abrahama Lyriho (?)",
+  "shrnuti": "1. listopadu 1677 byla v Preichau pokřtěna Kateřina, dcera zámeckého kočího Kaspara Rodewaldta a Kateřiny. Kmotři: krčmář Georg Kubisch, panna Anna Regina, dcera pana Abrahama Lyriho (?), toho času hejtmana, a Rosina, manželka Paula Gnibische (?).",
+  "strana": "D 969a, s. 161, snímek 165, pravá strana, poslední zápis",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGD-RN8J",
+  "pozn": "Anna Regina byla kmotrou jako „dcera pana hejtmana“ už 8. (?) 10. 1674 („Cyri“), 8/1675, 1676, 28. 6. 1677 a 1/1678. Manželka hejtmana se 1676 jmenovala Catharina (bez příjmení). Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-preichau-manzelky), výřez ověřen v cloudu."
  }
 ]

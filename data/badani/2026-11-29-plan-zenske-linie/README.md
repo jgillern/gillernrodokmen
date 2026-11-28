@@ -78,3 +78,7 @@ Zadání k dalšímu kroku: `zadani_lokalni_solnarovi_ruzkovi.md` (Opus, 29. 11.
 **Další kroky:** křest Johany – Nymburk 06 (10405) 1720–1736 jen zápisy z Chvalovic a Hořátve; Matěj Lauženský 1720–1736 (kde sloužil jako ovčák); první manželka Jakuba Kocha (sňatek asi 1738–1742 mimo Poděbrady, úmrtí před 1743) a úmrtí Anny Šťastné (1743–1748).
 
 Zadání k dalšímu kroku: `zadani_lokalni_lauzensti_nymburk.md` (Opus, 29. 11.).
+
+## Výsledek A – Hlohov (29. 11., deník č. 987)
+✓ Sňatky sester nalezeny v **městské farnosti Hlohov**: Clara Theresia × 1695 Langmittel, × 1704 Mattuschka; Maria Elisabetha Aloysia × 1699 George Rache – otec obou **Johann (Hans) Adam Nerlich, biskupský dvorní soudce, † před 11/1699**, matka Maria Eleonora. Zapsáni jako pravděpodobní rodiče Cathariny (č. 1026, 1027).
+**Další kroky:** křest Cathariny – Hlohov Stadtpfarrkirche, Taufen 1677–1695 (DGS 007993886-2 za D 221, levé strany DGS 007993887); sňatek Hanse Adama a Marie Eleonory (asi 1665–1670, Heiraten DGS 007993897 před sn. 225) a jeho pohřeb (asi 1692–1699); jeho původ (Adam Nerlich, radní a dvorský soudce 1654 – otec?).

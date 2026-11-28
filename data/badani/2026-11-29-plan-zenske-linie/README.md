@@ -76,3 +76,5 @@ Zadání k dalšímu kroku: `zadani_lokalni_solnarovi_ruzkovi.md` (Opus, 29. 11.
 ## Výsledek B – Kochová (29. 11., deník č. 986)
 ✓ Johana = dcera Matěje Lauženského z **Chvalovic** (fara Nymburk); Jakub Koch (* 1716 nebo 1718 Kluk) = syn Jakuba Kocha × Lidmily Dobiášové (× 1714); Jakub byl 1743 už vdovec (× 2) Anna Šťastná), Johana jeho 3. manželka; Matěj pravděpodobně × 1719 Anna Procházková, syn ovčáka Šimona. Úmrtí Anny Kochové 8. 11. 1822 potvrzeno. Linie o 1–2 generace dál: č. 516–519, 1036, 1038.
 **Další kroky:** křest Johany – Nymburk 06 (10405) 1720–1736 jen zápisy z Chvalovic a Hořátve; Matěj Lauženský 1720–1736 (kde sloužil jako ovčák); první manželka Jakuba Kocha (sňatek asi 1738–1742 mimo Poděbrady, úmrtí před 1743) a úmrtí Anny Šťastné (1743–1748).
+
+Zadání k dalšímu kroku: `zadani_lokalni_lauzensti_nymburk.md` (Opus, 29. 11.).

@@ -810,7 +810,7 @@
   "otazky": [
     "Kde byl Maximilián (* 1719 Krehlau ve Slezsku) mezi lety 1736 a 1749 – kde se oženil s Johannou a kde se narodil syn Josef? Proč přešel ze Slezska do Čech (rakouská služba po válce o Slezsko 1740–1742?)",
     "Kdy se narodil Josef z Gillernů – asi 1738 (48 let při sňatku 1786), nebo asi 1746/47 (52 let při úmrtí 1799)? V druhém případě byla jeho matkou nejspíš Maximiliánova manželka Johanna.",
-    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? Možnou kandidátkou je Johanna Susanna Nerlichová ze Stínavy, dcera radního Johanna Bernharda – zatím neověřeno.",
+    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? Možnou kandidátkou je Johanna Susanna Nerlichová ze Stínavy, dcera radního Johanna Bernharda (jeho další dcera Theresia byla ve Stínavě kmotrou ještě 1750–1756, Johanna Susanna tam po roce 1750 už není) – zatím neověřeno.",
     "Jaký přesně byl příbuzenský vztah Maximiliána ke Karlu z Rache z Hlohova? Byly jejich matky – Catharina Barbara a Maria Elisabeth roz. Nerlichovy – sestry?",
     "Byl „Franz von Gillern“ († 1817 Malejovice, * asi 1747) synem Maximiliána a bratrem Josefa – třeba František Ludvík Alexandr (* 1753)?",
     "Byli kunčičtí Gillerové (dědičný rychtář Christoph Giller v Hořejších Kunčicích u Deštného – „Deschny“, 1678–1704) otcem nebo blízkými příbuznými Christopha Heinricha a Friedricha Wilhelma I.? Rozhodl by jmenovitý doklad příbuzenství (urbář 1664, kupní smlouvy 1659/1661, list na šlechtictví 1700).",
@@ -1863,6 +1863,7 @@
       "fakta": [
         "Pokřtěn 6. 9. 1710 v Preichau jako Josephus Antonius Leopoldus, syn Johanna Christopha von Giller, správce panství Preichau, a Marie Marthy.",
         "Slezská lenní tabulka z roku 1752 uvádí na statcích Rettkau a Priedemost Josepha Antona von Giller, narozeného podle této tabulky roku 1720, s dvouletým synem Carlem. Místní přehled držby Priedemostu jmenuje Josepha Antona také roku 1757. Jeho ztotožnění s dítětem narozeným roku 1710 zůstává otevřené.",
+        "15. 4. 1751 byl ve Stínavě kmotrem jako „Joseph Anton Freyherr von Giller Erbherr auf Rettkau und antheil Priedemost“ – svobodný pán, dědičný pán na Rettkau a podílu Priedemostu, tedy týž muž jako v lenní tabulce 1752.",
         "V Priedemostu je roku 1765 uváděna vdova Maria Franziska von Gillern, rozená hraběnka von Osteschau. V rettkauské domácnosti roku 1750 je jako manžel Franzisky rozené von Osteschau výslovně jmenován Franz Joseph von Giller. Posloupnost držitelů Priedemostu neurčuje manžela vdovy ani datum úmrtí Josepha Antona.",
         "V rejstříku sňatku Carla Josepha s Antonií von Nerlich roku 1785 je jako ženichův otec zapsán Joseph Anton. Zda je ženich dvouletým Carlem z lenního soupisu, zůstává otevřené. U dítěte pokřtěného 21. 3. 1751 v Rettkau je otec výslovně Franz Joseph. V roce 1752 by tomuto dítěti byl nejvýše jeden rok.",
         "Otec v rettkauském křtu 21. 4. 1740 je mladší baron Joseph von Güller, manžel Marie Antonie von Rüffer. Zápis neuvádí jeho další jméno ani rodiče. Totožnost s Josephem Antonem zůstává otevřená."
@@ -1902,6 +1903,9 @@
           "nazev": "K odlišení domácností. Křest syna Franze Josepha v Rettkau, 21. 3. 1751",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-G32X-G?view=explore&groupId=TH-909-75352-98992-36&lang=en"
         }
+      ],
+      "zaznamy": [
+        "n_1751_stinava_joseph_anton_giller_kmotr"
       ]
     },
     "carl_joseph": {

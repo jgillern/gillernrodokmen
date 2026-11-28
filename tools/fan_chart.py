@@ -44,6 +44,8 @@ SIDE_COL = {0: "#E9DFCF", 1: "#D6E2EC"}          # father / mother half, generat
 EMPTY, FONT = "#ECE8E0", "Helvetica Neue, Helvetica, Arial, sans-serif"
 MINF = {g: 10 for g in range(5, 13)}
 MAXF = {5: 30, 6: 27, 7: 25, 8: 23, 9: 22, 10: 21, 11: 20, 12: 20}
+MAXPODIL = 0.6   # nejvyšší podíl jednoho rodiče na úhlu dítěte – delší linie dostane víc místa, ale otec a matka
+                 # zůstanou srovnatelně širocí (dřív 85 : 15 vypadalo, jako by žena byla „vedlejší“)
 EMPTY_W = 0.35   # váha neznámého rodiče při dělení úhlu (prázdný sektor zůstane vidět, ale úzký)
 
 
@@ -135,7 +137,8 @@ def angles(k):
     else:
         wf = vaha(2 * par) if 2 * par in P else EMPTY_W
         wm = vaha(2 * par + 1) if 2 * par + 1 in P else EMPTY_W
-        m = a0 + (a1 - a0) * wf / (wf + wm)
+        podil = min(max(wf / (wf + wm), 1 - MAXPODIL), MAXPODIL)   # otec i matka mají aspoň 40 %
+        m = a0 + (a1 - a0) * podil
     ANG[2 * par], ANG[2 * par + 1] = (a0, m), (m, a1)
     return ANG[k]
 

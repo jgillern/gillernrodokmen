@@ -39,7 +39,7 @@ Výřezy jsou v `data/badani/2026-11-27-beranovi-kozakovi/doklady/` (např. `070
 
 **Kroky:**
 1. **„Fořt z Ostrova“ (1752) = Ostrov u Záp na komorním panství Brandýs** (log 784, 789). Tatáž stopa vede na panství, kde Maximilián sloužil i na konci života. Nejdřív (Sonnet) ze Schallera 1788 a dobových soupisů určit farnost Ostrova a Záp kolem 1740 a knihy pro ni. Potom (Opus) přečíst souvisle křty 1737–1747 a oddavky 1744–1749 této farnosti; hledat Gillera a Johannu, u křtů i fořty z Ostrova. *Proč:* první místní vodítko k Maximiliánově službě před Borem, tedy přesně podmínka, kterou plán z 27. 11. stanovil pro novou farnost.
-2. **Johanna Susanna Nerlichová ze Stínavy** (plán krok 38) – FamilySearch rejstřík sňatků „Nerlich“ 1744–1752 pro Slezsko a Čechy (Sonnet); zásahy pak ověřit na snímcích (Opus). Stínavské oddavky mají mezeru 10/1748–1/1750 – hledat povolení k oddavkám jinde. *Proč:* jediná konkrétní kandidátka na Josefovu matku.
+2. ✗ **29. 11. (deník č. 978, 983)** – rejstřík FamilySearch 1740–1755 bez sňatku; Hlohov kolegiáta 1744–1750 bez Gillera i Nerlicha; Hlohov sv. Mikuláš 1736–1757 nenafilmován, Lissa zamčená; ve Stínavě 1750–1756 kmotrou jen sestra Theresia, dcera † radního Bernarda Nerlicha. **Johanna Susanna Nerlichová ze Stínavy** (plán krok 38) – FamilySearch rejstřík sňatků „Nerlich“ 1744–1752 pro Slezsko a Čechy (Sonnet); zásahy pak ověřit na snímcích (Opus). Stínavské oddavky mají mezeru 10/1748–1/1750 – hledat povolení k oddavkám jinde. *Proč:* jediná konkrétní kandidátka na Josefovu matku.
 3. **Nymburk 03, 18. 3. 1738 – František Josef, syn Roziny, otec N. N.** Křest jen se zapsanou matkou, bez vazby na Gillery. Vracet se k němu jen tehdy, když krok B1 nebo B2 přinese jméno Rozina nebo pobyt v Nymburce. Zatím nic nedělat.
 
 ---
@@ -78,3 +78,10 @@ Výřezy jsou v `data/badani/2026-11-27-beranovi-kozakovi/doklady/` (např. `070
 **29. 11. – výsledek A2/A3 (deník č. 977):** Nedražice a Kostelec bez Anglů; Kaplové doloženi jako pastýři kladrubského panství. Navazuje `zadani_lokalni_anglovi_kladruby.md` (Opus) – křest Jana 1799–1802 na celé faře Kladruby, sňatek Augustina, křest Evy.
 
 **29. 11. – výsledek B1 (deník č. 980):** Brandýs 1737–1753 bez Gillera, bez fořta z Ostrova u Záp; Brandýsko vyřazeno. Otevřené: který Ostrov měl písař v Chlebích 1752 na mysli (jiný Ostrov v okolí Nymburka / Poděbrad?).
+
+## Zadání k nejstarší generaci (29. 11.)
+| Zadání | Model | Cíl |
+|---|---|---|
+| `zadani_lokalni_preichau_manzelky.md` | Opus, střední | Anna Regina, Catharina Juliana, Anna Victoria – pohřby a oddavky Preichau 1665–1684, rodina hejtmana Lyriho (?) |
+| `zadani_lokalni_dvorce_franz_leopold.md` | Opus, střední | Franz Leopold Giller – Dvorce Dv I 1 do 1705, městská kniha 1697–1721 |
+| `zadani_lokalni_urbar_sternberk_kuncice.md` | Opus, střední | kunčická rychta v urbáři 1664/1694, Novotného výpis, karlovecké pozemkové knihy |

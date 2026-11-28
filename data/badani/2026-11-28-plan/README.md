@@ -88,3 +88,6 @@ Výřezy jsou v `data/badani/2026-11-27-beranovi-kozakovi/doklady/` (např. `070
 
 ## Výsledek Preichau (29. 11., deník č. 988)
 Anna Regina = dcera hejtmana Abrahama Lyrese / Cyrese (?), hejtman od 1674, † 3/1678; pohřeb Anny Reginy ani sňatek s Catharinou Julianou v Preichau nejsou (sňatek jinde). Svatba 1684: dispens kvůli sešvagření, **svědci dva Nerlichové** (Andreas, sekretář v Hlohově; Joannes Georgius, purkmistr v Guhrau). Navazuje `zadani_lokalni_nerlich_hlohov_2.md`.
+
+## Zadání k nejstarší generaci (29. 11., po urbáři)
+`zadani_lokalni_christoph_heinrich_puvod.md` (Opus) – bílčický sirotčí registr (Lorentz Bartsch, dědicové 1683/1700), starší matriky 1635–1680, šlechtický list 1700.

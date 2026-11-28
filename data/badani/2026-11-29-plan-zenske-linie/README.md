@@ -72,3 +72,7 @@ Rejstřík FamilySearch nemá křest Cathariny ani sňatky sester, ale **v Hloho
 **Další kroky:** křest Jana ml. (* asi 1770/71, mimo Uhl. Janovice?) a sňatek Jana st. s Kristinou (asi 1765–1772, Uhl. Janovice a okolní fary); sňatek Václava Růžka s Annou před 1771 (Vlašim 13759 sn. ~170–181, Domašín, Načeradec); úmrtí Jana Solnaře 1839–1851 jinde než v oddílu Mitrov nebo u syna Vincence.
 
 Zadání k dalšímu kroku: `zadani_lokalni_solnarovi_ruzkovi.md` (Opus, 29. 11.).
+
+## Výsledek B – Kochová (29. 11., deník č. 986)
+✓ Johana = dcera Matěje Lauženského z **Chvalovic** (fara Nymburk); Jakub Koch (* 1716 nebo 1718 Kluk) = syn Jakuba Kocha × Lidmily Dobiášové (× 1714); Jakub byl 1743 už vdovec (× 2) Anna Šťastná), Johana jeho 3. manželka; Matěj pravděpodobně × 1719 Anna Procházková, syn ovčáka Šimona. Úmrtí Anny Kochové 8. 11. 1822 potvrzeno. Linie o 1–2 generace dál: č. 516–519, 1036, 1038.
+**Další kroky:** křest Johany – Nymburk 06 (10405) 1720–1736 jen zápisy z Chvalovic a Hořátve; Matěj Lauženský 1720–1736 (kde sloužil jako ovčák); první manželka Jakuba Kocha (sňatek asi 1738–1742 mimo Poděbrady, úmrtí před 1743) a úmrtí Anny Šťastné (1743–1748).

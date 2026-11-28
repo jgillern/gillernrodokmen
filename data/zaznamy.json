@@ -2278,7 +2278,8 @@
   "nazev": "Sňatek Jakuba Kocha z Kluku a Johany, dcery Matěje Lauženského (?) z Chvalovic, Poděbrady",
   "shrnuti": "7. 7. 1748 oddáni po trojím ohlášení (16., 23. a 29.) v kostele sv. Kříže v Poděbradech: Jakub Koch z Kluku × Johana, dcera Matěje Lauženského (?) z Chvalovic, oba poddaní; svědci František Eliáš, Václav Hájek a Anna, dcera † Františka Kredla (?) z Poděbrad; oddal P. Jan Reichl, kaplan.",
   "strana": "pag. 313, 1. zápis pod Julius (snímek 315)",
-  "odkaz": "https://ebadatelna.soapraha.cz/d/11837/315"
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11837/315",
+  "pozn": "Příjmení psáno „Lauzensky“ s obloučkem nad u (háček nad z nejistý; rejstřík 19. stol. „Laučenský“, křty v Nymburce 1737 a 1740 „Laužensky“); obec jednoznačně „Chwalowitz“ (čtení „Kralowitz“ chybné). Věk, stav ani matku nevěsty zápis neuvádí; stav ženicha (1743 už vdovec) také ne. Přečteno znovu pomocníkem 28. 11. 2026 (data/badani/2026-11-29-kochova)."
  },
  {
   "klic": "z_1782_koch_jakub",
@@ -4331,5 +4332,71 @@
   "strana": "s. 225, sn. 125, levá strana, 4. zápis v září",
   "odkaz": "https://ebadatelna.soapraha.cz/d/13758/125",
   "pozn": "Jediná Anna s otcem Růžkem ve vlašimských křtech 8/1772–1785. Sourozenci: Antonín (5. 5. 1774), Karolína Kateřina (4. 11. 1779), Václav (14. 8. 1781), vždy dům č. 48. Nalezl pomocník 28. 11. 2026, výřez ověřen v cloudu."
+ },
+ {
+  "klic": "o_1743_podebrady_koch_stastna",
+  "svazek": "podebrady_07",
+  "druh": "O",
+  "datum": "27. 10. 1743",
+  "nazev": "Sňatek Jakuba Kocha z Kluku, vdovce, a Anny, vdovy po Vojtěchu Šťastném, Poděbrady",
+  "shrnuti": "Po trojích ohláškách (29. 9., 6. a 13. 10.) byl 27. 10. 1743 v kostele sv. Kříže v Poděbradech oddán Jakub Koch ze vsi Kluk, vdovec, s Annou, vdovou po zemřelém Vojtěchu Šťastném z téže vsi, oba královští poddaní. Svědci Matěj Kozák, Jan Jeřábek (?) a Alžběta, dcera Matěje Kozáka, všichni z Kluku; oddal kaplan P. Ferdinand Lohotitz (?).",
+  "strana": "fol. 287, sn. 289, pravá strana, 4. zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11837/289",
+  "pozn": "Rejstřík O (11880, sn. 53) má „27“ pod říjnem (ne listopad). Jakub byl tedy roku 1743 už vdovec a Johana (× 1748) nejméně jeho třetí manželka; totožnost obou ženichů velmi pravděpodobná (v rejstříku K 1702–1752 žádný jiný Jakub Koch). Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-kochova), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "o_1714_podebrady_koch_dobiasova",
+  "svazek": "podebrady_05",
+  "druh": "O",
+  "datum": "13. 8. 1714",
+  "nazev": "Sňatek Jakuba Kocha z Kluku a Lidmily Dobiášové, Poděbrady",
+  "shrnuti": "13. srpna 1714 byl oddán Jakub Koch z Kluku s Lidmilou Dobiášovou „z Wdowati (?)“ (místo, nebo „vdovou“ – nerozhodnuto). Svědci Jan Mladý (?) z …, Lidmila Chrborová (?) a Dorota Vrozejová (?), obě z Kluku; oddal P. Jan Placzek.",
+  "strana": "fol. 361, sn. 362, pravá strana, poslední zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11835/362",
+  "pozn": "Rejstřík O (11880, sn. 51): „Koch Jakob – Dobiáš Ludmilla, 13 August, IV 361“. Rodiče Jakuba Kocha pokřtěného 1716 nebo 1718. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-kochova), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "n_1716_kluk_koch_jakub",
+  "svazek": "podebrady_05",
+  "druh": "N",
+  "datum": "8. 6. 1716",
+  "nazev": "Křest Jakuba, syna Jakuba Kocha a Ludmily, Kluk",
+  "shrnuti": "8. června 1716 pokřtil P. Daniel Linhart Jakuba, syna manželů Jakuba Kocha a Ludmily z Kluku. Kmotr pan Vojtěch Lokšan, svědci Václav Menšík (?) a Rosina Landianová (?), všichni z Poděbrad.",
+  "strana": "fol. 40, sn. 43, pravá strana, 2. zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11835/43",
+  "pozn": "Týmž rodičům se 30. 4. 1718 narodil další Jakub; úmrtí prvního v rejstříku zemřelých 1716–1720 není. Který z nich je Jakub, manžel Johany († 1782, „70 let“), nelze rozhodnout. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-kochova), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "n_1718_kluk_koch_jakub",
+  "svazek": "podebrady_05",
+  "druh": "N",
+  "datum": "30. 4. 1718",
+  "nazev": "Křest Jakuba, syna Jakuba Kocha a Lidmily, Kluk",
+  "shrnuti": "30. dubna 1718 byl pokřtěn Jakub, syn manželů Jakuba Kocha a Lidmily z Kluku. Kmotr Jan Madaurek (?), svědci Lukáš (?) Králíček (?) a … (?), manželka Pavla Skovraty (?); křtil P. František Herbst (?). Jména kmotrů silně nejistá.",
+  "strana": "fol. 60, sn. 63, pravá strana, poslední zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11835/63",
+  "pozn": "Druhý Jakub týchž rodičů (první * 8. 6. 1716). Rejstřík N (11877, sn. 41): „Koch Jakob, Kluk, 30 April, IV 60“. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-kochova), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "o_1719_podebrady_lauzensky_prochazkova",
+  "svazek": "podebrady_05",
+  "druh": "O",
+  "datum": "3. 11. 1719",
+  "nazev": "Sňatek Matěje Lauženského (?), syna ovčáka Šimona, a Anny Procházkové, Poděbrady",
+  "shrnuti": "Po trojích ohláškách (20. a 27. 10. a 1. 11.) byl 3. 11. 1719 oddán Matěj Lauž[enský ?], rodem syn ovčáka Šimona Lauž[enského ?], s Annou, dcerou Jiřího Procházky ze vsi … (?). Svědci Martin Dureš (?), Tobiáš Vosecký (?), Magdalena, manželka Václava Derbese (?), Alžběta, dcera Jakuba San… (?), a Marie, dcera zemřelého Jakuba Malka, všichni z Kl… (?); oddal P. Karel Schiel (?).",
+  "strana": "fol. 376v, sn. 378, levá strana, 2. zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11835/378",
+  "pozn": "Rejstřík O (11880, sn. 57): „Lauč Mathias – Procházka Anna, 3 Novbr 1719, IV 377“. Příjmení je v zápisu zkrácené. Že jde o otce Johany Kochové (× 1748), je hypotéza: shoduje se jméno, manželka Anna (Hořátev 1737, 1740) a poddanství poděbradské; Malkovi byli z Chvalovic. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-kochova), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "n_1740_horatev_lauzenska_anna",
+  "svazek": "nymburk_06",
+  "druh": "N",
+  "datum": "29. 2. 1740",
+  "nazev": "Křest Anny, dcery Matěje Lauženského a Anny, Hořátev (fara Nymburk)",
+  "shrnuti": "29. února 1740 byla pokřtěna Anna, dcera Matěje Lauženského a Anny, z Hořátve (?), poddaných poděbradských. Kmotři Kateřina Marešová (?), Anna Hlaváčková (?) a Matěj Wagner (?); křtil P. Václav Molitor (?).",
+  "strana": "pag. 336, sn. 337, pravá strana, 2. zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/10405/337",
+  "pozn": "Další dítě téhož páru: Kateřina, pokřtěná v prosinci 1737 (pag. 303, sn. 304). Chvalovice i Hořátev patřily k faře Nymburk. Sestra Johany Kochové, pokud je Matěj tentýž jako v jejím sňatku 1748. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-kochova), výřez ověřen v cloudu."
  }
 ]

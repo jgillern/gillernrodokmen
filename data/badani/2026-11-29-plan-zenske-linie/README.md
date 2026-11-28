@@ -70,3 +70,5 @@ Rejstřík FamilySearch nemá křest Cathariny ani sňatky sester, ale **v Hloho
 ## Výsledek C – Solnařová (29. 11., deník č. 985)
 ✓ Sňatek rodičů nalezen: **20. 2. 1792 Vlašim** – Jan, syn Jana Solnaře z Mitrova (21) × Anna, dcera Václava Růžka, hostinského a souseda ve Vlašimi (16). Anna Terezie * 19. 9. 1775 potvrzena, kandidát Jan 1763 vyvrácen. Linie o generaci dál: č. 260 Jan Solnař (× 261 Kristina, Mitrov 3), č. 262 Václav Růžek × 263 Anna.
 **Další kroky:** křest Jana ml. (* asi 1770/71, mimo Uhl. Janovice?) a sňatek Jana st. s Kristinou (asi 1765–1772, Uhl. Janovice a okolní fary); sňatek Václava Růžka s Annou před 1771 (Vlašim 13759 sn. ~170–181, Domašín, Načeradec); úmrtí Jana Solnaře 1839–1851 jinde než v oddílu Mitrov nebo u syna Vincence.
+
+Zadání k dalšímu kroku: `zadani_lokalni_solnarovi_ruzkovi.md` (Opus, 29. 11.).

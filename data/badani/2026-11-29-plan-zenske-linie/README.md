@@ -66,3 +66,7 @@ Jen online prameny. Na rukopisné matriky Opus, na rejstříky, katalogy a tisk 
 
 ## Výsledek A – rejstříky a tisk (29. 11., deník č. 984)
 Rejstřík FamilySearch nemá křest Cathariny ani sňatky sester, ale **v Hlohově jsou indexovány Clara Teresia (3. 10. 1673) a Maria Elisabeth (21. 11. 1675), dcery Johanna/Jacoba Adama Nerlicha a (Marie) Eleonory** – hlavní stopa k Catharininu otci. Rache: děti v Hlohově 1702 a 1716 → sňatek s Marií Elisabeth asi 1695–1702 (ne až 1705–1728). Zadání `zadani_lokalni_nerlich_hlohov_opus.md` upraveno 29. 11.: nejdřív originály křtů 1670–1700, pak sňatky 1660–1705.
+
+## Výsledek C – Solnařová (29. 11., deník č. 985)
+✓ Sňatek rodičů nalezen: **20. 2. 1792 Vlašim** – Jan, syn Jana Solnaře z Mitrova (21) × Anna, dcera Václava Růžka, hostinského a souseda ve Vlašimi (16). Anna Terezie * 19. 9. 1775 potvrzena, kandidát Jan 1763 vyvrácen. Linie o generaci dál: č. 260 Jan Solnař (× 261 Kristina, Mitrov 3), č. 262 Václav Růžek × 263 Anna.
+**Další kroky:** křest Jana ml. (* asi 1770/71, mimo Uhl. Janovice?) a sňatek Jana st. s Kristinou (asi 1765–1772, Uhl. Janovice a okolní fary); sňatek Václava Růžka s Annou před 1771 (Vlašim 13759 sn. ~170–181, Domašín, Načeradec); úmrtí Jana Solnaře 1839–1851 jinde než v oddílu Mitrov nebo u syna Vincence.

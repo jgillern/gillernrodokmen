@@ -5062,5 +5062,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1792_vlasim_solnar_ruzkova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1775_vlasim_ruzkova_anna_terezie": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

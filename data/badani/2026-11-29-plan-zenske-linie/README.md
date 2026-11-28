@@ -84,3 +84,7 @@ Zadání k dalšímu kroku: `zadani_lokalni_lauzensti_nymburk.md` (Opus, 29. 11.
 **Další kroky:** křest Cathariny – Hlohov Stadtpfarrkirche, Taufen 1677–1695 (DGS 007993886-2 za D 221, levé strany DGS 007993887); sňatek Hanse Adama a Marie Eleonory (asi 1665–1670, Heiraten DGS 007993897 před sn. 225) a jeho pohřeb (asi 1692–1699); jeho původ (Adam Nerlich, radní a dvorský soudce 1654 – otec?).
 
 Zadání k dalšímu kroku: `zadani_lokalni_nerlich_hlohov_2.md` (Opus, 29. 11.) – křest Cathariny, sňatek a pohřeb Hanse Adama, starší generace.
+
+## Výsledek C2 – Solnařovi a Růžkovi (29. 11., deník č. 990)
+✗ Bez nového předka. Křest Jana Solnaře ml. ani sňatek Jana st. s Kristinou v Uhl. Janovicích a Vlašimi nejsou; v knize Uhl. Janovice 03 chybí zápisy z Mitrova 1768–1772 (oddíl vesnic až od 1773). Sňatek Václava Růžka není ve Vlašimi 1759–1774, Domašíně ani Načeradci; „Václav × Ludmila 1768“ byl Pavel Růžek. Úmrtí Jana Solnaře ml. není v Uhl. Janovicích 1839–1860.
+**Další kroky:** (1) kde jsou křty Mitrova 1765–1772 (jiná kniha / filiálka?) a okolní fary nevěsty Kristiny (Kostelec nad Černými lesy, Zásmuky, Sázava, Kácov); (2) Jakub Růžek, hostinský × Anna (1771) – totožný s Václavem? Křty jeho dětí a sňatek před 1759 (Vlašim O před sn. 160); (3) úmrtí Jana Solnaře po 1860 nebo u dětí mimo faru (Vincenc † před 1860, dcera Anna v Kostelci n. Vlt.).

@@ -127,3 +127,6 @@ Pomocník (Winzig/Gimmel) bral seznam titulů z interního API katalogu FamilySe
 
 ## 29. 11. 2026 – FamilySearch zastavil pomocníka kvůli rychlému listování
 Pomocník (Gillerové v kraji) nedodržoval pauzu mezi snímky a automatický filtr FamilySearch ho zastavil uprostřed práce. Do zadání nestačí „pauza 5–10 s“ – psát i „po zastavení filtrem počkej aspoň 30 minut a pokračuj pomaleji; nikdy nenačítej snímky v dávkách“.
+
+## 29. 11. 2026 – Acta Publica (MZA) blokuje i Janův prohlížeč
+Pomocníci dostávají od actapublica.eu „Sorry, you have been blocked“ (Cloudflare, HTTP 403) ve vestavěném prohlížeči i v Janově Chromu – nejspíš blokace IP adresy po dřívějších pokusech. Moravské matriky (MZA) tak teď nejdou číst. Do skillu: u MZA počítat s touto blokací a nechat Jana zkusit ruční otevření z jiné sítě.

@@ -130,3 +130,20 @@ Opačný údaj Sinapia (syn Friedricha Wilhelma I.) se vysvětluje záměnou s J
 - Olomoucká edice (Sonnet, tisk a rejstřík).
 
 Body 4 a 5 lze přidat jako čtvrté zadání (Opus, Bílčice + erby).
+
+---
+
+## Oprava po kontrole deníku (29. 11. 2026, při psaní zadání)
+
+Některé kroky plánu už byly dříve hotové:
+- **2c olomoucká matrika** – celá edice 1590–1729 prošla (deník č. 978). Navíc z ní známe **Joanna Gillera, Kuntzendorffensis** (1656–1659), dalšího pravděpodobného syna rychtáře. Nově proto hledáme v **jiných univerzitách** (Vídeň, Graz, Vratislav, Praha) a Joannův další osud.
+- **2d Pilnáček** – heslo přečteno (deník č. 634). Pilnáček píše, že Gillernové jsou s opavskými Gillery z Lilienfeldu „omylem ztotožňováni“ a mají jiný erb. Krok **3a (erby)** tím ztrácí váhu a vypouští se.
+- **3c Ignác Leopold** – je syn dvoreckého krejčího Augustina Gillera (deník č. 633–634). Otevřený zůstává Augustinův původ, ten je v zadání Bílčice–Dvorce.
+- **1b Stínava** – Johanna Susanna mezi kmotry 1750–1756 není (deník č. 983). Zapadá to do toho, že odešla, ale nic to nedokazuje. Krok je hotový.
+- **1a Ostrov** – Ostrov z let 1750–1752 patřil k nymburské faře a nymburské křty 1744–1756 jsou prošlé (deník č. 651). Krok se vypouští.
+
+**Zadaná čtyři zadání (29. 11.):**
+- `zadani_lokalni_kuncice_1701.md` (Opus) – Kunčice 1701, Medlice, Beroun;
+- `zadani_lokalni_hlohov_catharina.md` (Opus) – Hlohov 1694–1710 a dóm 1690–1693;
+- `zadani_lokalni_univerzity_sonnet.md` (Sonnet) – univerzity a Joannes Giller;
+- `zadani_lokalni_bilcice_dvorce.md` (Opus) – Bartschové 1588–1650, dědici 1700, Dvorce 1706–1755 (Franz Leopold, Augustin).

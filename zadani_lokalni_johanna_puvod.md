@@ -1,4 +1,4 @@
-# Úkol: rodné příjmení Johanny, manželky Maximiliána z Gillernů (samostatné zadání)
+# Úkol: rodné příjmení Johanny, manželky Maximiliána z Gillernů (samostatné zadání; opraveno 29. 11.)
 
 **Model:** Opus se středním úsilím (latinské matriky 18. století, nejisté čtení příjmení).
 
@@ -15,7 +15,7 @@ Pravidla:
 **Proč:**
 - Janovi předci jsou **Maximilián Josef Emanuel z Gillernů** (* 1719 Krehlau ve Slezsku, † 7. 6. 1789 Stará Boleslav), nadlesní v Poděbradech a Brandýse, a jeho manželka **Johanna** (Anna Johanna, Maria Johanna; † 18. 2. 1782 Poděbrady, 59 let). Jejich syn Josef (* asi 1745–1749) je Janův předek.
 - **Johannino rodné příjmení ani původ neznáme.** Vzali se asi 1744–1749, sňatek se nenašel (přes 40 far prošlo).
-- Jediná stopa: při křtu dcery 1751 (Nymburk 07) je za jménem matky slovo čtené „**M. Maria Johan-na P(?)omine(c/t)z, Liber.**“. Jisté je „omine“, první písmeno podobné P (horní část přeškrtnutá tahem z řádku výš), 7. písmeno c/t/r, konec kurentní z s kličkou, za slovem čárka. Hledání „Pominetz“ v rejstřících bylo bez výsledku. Kandidátka ze Slezska: Johanna Susanna Nerlichová ze Stínavy (sestřenice Maximiliána).
+- Slovo za jménem matky při křtu dcery 1751 (Nymburk 07), dříve čtené „Pominetz“, je podle srovnání písma **„homines Liberi“** (svobodní lidé), nikoli příjmení. Rodné příjmení Johanny tedy zatím **nemáme žádné**. Kandidátka ze Slezska: Johanna Susanna Nerlichová ze Stínavy (sestřenice Maximiliána), nedoloženo.
 
 ## Pravidla výstupu
 - Výstup ulož do **nového souboru `Johanna_puvod.md`**. Výřezy dej do **nové složky `Johanna_puvod_snimky`** (ZIP).
@@ -23,13 +23,10 @@ Pravidla:
   - knihu, snímek, stranu a odkaz;
   - **doslovný přepis** a český překlad.
 - Nejisté čtení označ (?) přímo u slova. Nic nedomýšlej.
-- U slova „P?ominetz“ uveď **všechny možné čtení písmeno po písmenu** a porovnej je s tvary stejných písmen u téhož písaře na stejné a sousední stránce. Ulož výřezy srovnávaných písmen.
+- Kde je za jménem matky nebo svědkyně jakékoli slovo navíc, uveď možná čtení a porovnej písmena s tvary téhož písaře; ulož výřezy srovnávaných písmen.
 
-## Úkol 1 – znovu přečíst zápis z roku 1751
-- Nymburk 07, eBadatelna **https://ebadatelna.soapraha.cz/d/10406/55**, str. 98, 7. zápis v září: křest Marie Johanny Constantie, * 25. 9., pokřtěna 26. 9. 1751, Bor Bobnický.
-- Přepiš celý zápis. Slovo za jménem matky čti v co největším zvětšení.
-  - Je to příjmení, místo („z …“), nebo jiné slovo (např. zkratka stavu)?
-  - Nestojí před ním „nata“ či „geb.“?
+## Úkol 1 – nejdřív sňatky Maximiliánových dcer (mohou jmenovat matku i s rodným jménem)
+Viz úkol 3 níže – **začni jím**, má největší naději.
 
 ## Úkol 2 – všechny zápisy, kde vystupuje Johanna (porovnat, jak ji farář zapsal)
 U každého zápisu přepiš **celé označení matky nebo svědkyně** a hledej jakékoli příjmení, původ nebo „nata/geborne“:
@@ -59,7 +56,6 @@ U každého zápisu přepiš **celé označení matky nebo svědkyně** a hledej
    - **Filipína** (* 1759).
 
 ## Shrnutí na konec
-- Nejpravděpodobnější čtení slova z roku 1751 a alternativy, se srovnáním písmen.
 - Zda některý zápis uvádí Johannino rodné příjmení nebo původ (přesná citace).
 - Oddavky Eleonory × Clanner: datum, místo, rodiče nevěsty.
 - Prošlé snímky a co nešlo přečíst.

@@ -21,7 +21,7 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 
 | Krok | Pramen | P | V |
 | --- | --- | --- | --- |
-| 1a | Znovu přečíst nejisté rodné příjmení „Maria Johanna P(?)ominetz, Liber.“ (Nymburk 07, 1751) a porovnat zápisy matky u všech dětí 1750–1761 (Bor, Nymburk, Hradištko, Kladruby, Čelákovice) | eBadatelna | nízká | velký |
+| 1a | Oddavky Maximiliánových dcer (Eleonora × Jan Clanner asi 1780–1784 aj.) – mohou jmenovat matku s rodným jménem; zápisy matky u všech dětí 1750–1761. („Pominetz“ z roku 1751 je „homines Liberi“, č. 665.) | eBadatelna | nízká–střední | velký |
 | 1b | Sňatek: Stínava má mezeru 10/1748–1/1750 a kandidátka Johanna Susanna Nerlichová tam po roce 1750 není. Hledat nepřímé doklady (kmotrovství Maximiliánových sourozenců ve Stínavě a v Hlohově 1749–1752) | FamilySearch | nízká | velký |
 | 1c | Jen s novým vodítkem: Josefův křest | – | – | velký |
 
@@ -105,7 +105,7 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 5 | 3b, 4 (Bartsch), 2 | **Lilienfeld + Zukal** (opavský dům 1644; Zukalova Genealogische Sammlung a výpisky inv. 198 – zdroj Pilnáčka pro Gillery z Lilienfeldu i Bartsche ze Šterneku) | nízká | velký | k zadání – stoupá, slouží dvěma tématům |
 | 6 | 5, 6 | krátké katalogové kontroly | – | – | **hotovo** (deník č. 1012): Karel Josef bez rodiště; Franz Niklas bez původu; Joseph Edward = pruský Giller († Poznaň); lehnická rodina 1793–1798 doložena, Moritz Eduard Alexander ne; zbývá 5d (akt 1707) |
 | 7 | 4 (Hertzel), 2 | Hertzel – Vratislav 1684–1688 | nízká–střední | střední | později |
-| 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
+| 8 | 1 | Johanna – oddavky dcer (Eleonora × Clanner) | nízká–střední | velký | připraveno |
 | 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |
 
 ## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Lilienfeld – tisk)
@@ -117,7 +117,7 @@ Pravidlo: **na ZA Opava jen jeden pomocník najednou**. **P** = šance online, *
 | 1 | Hlohov – Catharina | 4a | střední | velký | FamilySearch | Opus | **běží** |
 | 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | **předáno** |
 | 8 | Rychtář před 1646 – 2. kolo (`zadani_lokalni_rychtar_pred_1646_kolo2.md`) | 2, 3b | nízká | velký | FamilySearch | Opus | **připraveno** |
-| 7 | Johanna – „Pominetz“ a oddavky dcer (`zadani_lokalni_johanna_puvod.md`) | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | **připraveno** |
+| 7 | Johanna – oddavky dcer (Eleonora × Clanner aj.) a všechny zápisy s Johannou (`zadani_lokalni_johanna_puvod.md`; „Pominetz“ vyvráceno už v č. 665 – „homines Liberi“) | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | **připraveno (opraveno)** |
 | 3 | Lilienfeld – tisk a katalogy + akt 1707 | 3b, 4d, 5 | – | – | – | – | **hotovo** (č. 1017): tisk vyčerpán, bez spojení s Kunčicemi; akt 1707 neurčen |
 | 5 | **Lilienfeld – rukopisy** (upraveno): katalog ZA Opava – fond Zukal (Zukalova genealogická sbírka, zdroj Pilnáčka) a trhové knihy města Opavy 1640–1647 (originál prodeje domu 1644 se spoludědici Matyáše; regestář 2013 online není); pokud digitalizováno, přečíst. + pohřeb Georga Antona v Krnově | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |
 | 10 | **Nové: Karel Josef v lichtenštejnských pramenech** – e-archiv.li (edice Hausarchiv Liechtenstein, dopisy 1720–1729 s Gillernem jako komisařem), Tschugmell 1947 (Jb. HVFL 47, eliechtensteinensia.li), lichtenštejnská úřednická služba Franze Leopolda/Friedricha Wilhelma I. (Karlovec patřil Lichtenštejnům od 1699) | 5 | nízká–střední | střední | e-archiv.li, eliechtensteinensia.li | Sonnet | **může hned** |

@@ -16,6 +16,8 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 
 ## ▶ Platný plán: [data/badani/2026-11-28-plan/README.md](badani/2026-11-28-plan/README.md) – A. Kaplovi (ověřit a zapsat 8 osob z podkladů ChatGPT, pak Nedražice, Popovice, Labouň), B. Ostrov u Záp / Johanna / Josef, C. Kunčice
 
+## ▶ CELKOVÝ PLÁN GILLERNŮ (29. 11. 2026, platí přednostně): [pět témat a pořadí podle pravděpodobnosti × významu](badani/2026-11-29-plan-celkovy/README.md) – začít Kunčice 1701 (předání rychty), Catharina v Hlohově (kmotrovství 1697–1710, dóm), olomoucká matrika všech tvarů jména
+
 ## ▶ Plán ženských linií u Gillernů (29. 11. 2026): [Nerlichová, Kochová, Solnařová](badani/2026-11-29-plan-zenske-linie/README.md)
 
 ## ⏳ Odložené otázky na později (Jan: „teď to rozvíjet nebudeme“)

@@ -1,0 +1,132 @@
+# Celkový plán výzkumu Gillernů – 29. 11. 2026
+
+Plán vznikl po klidném projití celého dosavadního stavu (profily, deník, zprávy z 25.–29. 11.). Pokrývá pět témat, která Jan zadal. Platí pravidla z `CLAUDE.md`: pracovat jen s online prameny, nikoho nekontaktovat a nic neobjednávat.
+
+Značení:
+- **P** = pravděpodobnost úspěchu (vysoká / střední / nízká);
+- **V** = význam pro rodokmen (velký / střední / malý). Velký význam má hlavně to, co potvrdí nebo prodlouží **přímou linii** Jan → … → Josef → Maximilián → Carl Heinrich → Christoph Heinrich → rychtář Christoph.
+
+## Kostra přímé linie a míra jistoty
+
+| Generace | Osoba | Jistota spojení s dítětem | O co se opírá |
+| --- | --- | --- | --- |
+| 128 | Josef z Gillernů (asi 1738/1746 – 1799) | doloženo | sňatek 1786: „syn pana Maximiliána de Giller, nejvyššího myslivce“ |
+| 256 | Maximilián (1719–1789) | doloženo | křest Krehlau 1719, závěť Rache 1777, trojí jméno |
+| 257 | Johanna (asi 1723–1782) | pravděpodobné | jen „manželka fořta“ 1752, úmrtí 1782; rodné jméno a původ neznáme |
+| 512 | Carl Heinrich (1686–1752) | doloženo | Maximiliánův křest |
+| 513 | Catharina Barbara Eleonora Nerlichová (asi 1692–1736) | doloženo | Maximiliánův křest („gebohrne Nerlichin“) |
+| 1024 | Christoph Heinrich | doloženo | Preichau 1705: Carl Heinrich „filius … Christophori Henrici“ |
+| 1025 | Anna Victoria Hertzel (?) | pravděpodobné | sňatek 10/1684, Carlův křest (1686) chybí |
+| 1026/1027 | Johann Adam Nerlich × Maria Eleonora Heysiger (?) | velmi pravděpodobné | závěť Rache (sestry), druhý sňatek do 4/1691 vyloučen; Catharinin křest chybí |
+| 2048 | Christoph Giller, rychtář v Kunčicích (asi 1606–1704) | pravděpodobné | Christoph Heinrich je podle Sinapia a Doerra (1700) bratr Friedricha Wilhelma I., u něhož je otcovství rychtáře doloženo (1688, 1700) |
+| 2049 | Susanna Bartschová | pravděpodobné | „Richterin zu Kuntzendorf“ 1680; matka Friedricha Wilhelma I. (1700) |
+| 4098 | Lorentz Bartsch, rychtář v Bílčicích | pravděpodobné | rychtář 1628–1651 |
+
+**Nová zjištění z rozboru:**
+
+1. **Josefův věk: věk 48 let u sňatku je skoro jistě chybný.** Johanna se narodila asi 1723. Při narození Josefa 1738 by jí bylo 15 let a Maximiliánovi 19. Věk při úmrtí (52 let → 1746/47) zapadá i do řady sourozenců 1750–1761. Josefa proto hledáme v letech **1745–1749** a sňatek rodičů asi v letech **1744–1748**. Pro starší rok mluví jen věk zapsaný u sňatku.
+2. **Catharina Nerlichová se nejspíš narodila v Hlohově právě v mezeře městské matriky (4/1691–12/1692).** Matka Maria Eleonora byla ještě v prosinci 1690 kmotrou a druhý sňatek otce do 4/1691 je vyloučen. Ve městské farnosti proto její křest už nenajdeme. Zbývají kolegiátní (dómská) matrika a nepřímé doklady.
+3. **Rychtář je dědem Karla Josefa – a s tím sedí i opavská intimace 1726.** Ta mluví o vojenské službě děda ve švédské válce. Gotha 1884 dělá z otce obou bratří „rytmistra Gallasova pluku“, tedy vojáka třicetileté války. Rychtář koupil rychtu 1646 „kvůli válečným časům“, což s tím dobře souhlasí. Platí to bez ohledu na to, zda byl otcem Karla Josefa Friedrich Wilhelm I. nebo Franz Leopold. Další nepřímé potvrzení rychtáře jako praotce šlechtické větve.
+4. **Christoph Heinrich ani další synové nemuseli v bílčickém dědictví 1700 vystupovat.** Za podíl zesnulé Susanny převzal peníze jen Friedrich Wilhelm I. („statt seiner Seel. Mutter“), což je obvyklé zastoupení celé větve jedním dědicem. Jejich nepřítomnost proto nic nevyvrací. Rychtáři bylo při koupi rychty 40 let, takže nelze vyloučit ani dřívější manželství a nevlastní sourozence.
+
+---
+
+## 1) Maximilián, Johanna a Josef
+
+**Prošlo bez výsledku** (neopakovat): Krehlau (křty, sňatky, pohřby 1718–1757), Hlohov, Stínava (sňatky do 10/1748, pohřby 1744–1758), Vídeň (rejstříky 1735–1750), Koryčany 1742–1750, Dvorce (rejstřík G), pěší pluk 15 (1745), polské databáze, Polabí: Nymburk, Poděbrady, Kolín, Křinec, Chotusice, Všejany, Činěves, Brandýs nad Labem 1737–1753 a další (seznam v `data/badani/2026-11-28-puvod-johanny/audit-johanna.md`).
+
+**Kroky online:**
+
+| # | Krok | Pramen | P | V |
+| --- | --- | --- | --- | --- |
+| 1a | **Určit, ke které faře patřil „Ostrov“ z let 1750–1752 (fořt Josef Giller z Ostrova)** a projít její křty 1745–1750. Okolí: Bor, Bobnice, Chleby. | Staré mapy (I. vojenské mapování, oldmaps), Sommer 1835 a Schaller 1788 pro Poděbradsko, pak matriky na eBadatelně | určení vysoká, nález křtu nízká | velký |
+| 1b | **Vylučovací test stínavské kandidátky Johanny Susanny Nerlichové:** hledat ji jako kmotru nebo nevěstu ve Stínavě 1745–1756. Kdyby tam po roce 1750 žila dál, není to naše Johanna. | Stínava, křty 1745–1756 (FamilySearch) | střední | střední |
+| 1c | **Katalog Národního archivu (digitální badatelna) – heslo Gillern/Giller 1740–1800:** Maximiliánova pozůstalost 1789 (komorní panství Brandýs), služební spisy. Popisy spisů někdy jmenují dědice. | digitalnibadatelna.nacr.cz (jen katalog) | střední | střední |
+| 1d | **Pluk bratra Friedricha 1741–1753** a případné vojenské matriky (Matricula – vojenské fary). Jen pokud se pluk podaří určit z tisku (Wiener Diarium, schematismy). | ANNO, Matricula | nízká | velký |
+
+**Hodnocení:** téma je z velké části vyčerpané. Bez nového místního vodítka má další plošné procházení far malou naději. Dává smysl udělat jen 1a a 1b, které jsou levné.
+
+## 2) Nejstarší linie – potvrzení a prodloužení
+
+**Co chybí:** přímý zápis „Christoph Heinrich, syn rychtáře“ a cokoli o rychtářově původu před rokem 1646. Gotha 1884 uvádí jeho otce: **podplukovníka Heinricha Christofa Gillera „ve vsi Deschna“**. Dobový doklad o něm zatím nemáme.
+
+| # | Krok | Pramen | P | V |
+| --- | --- | --- | --- | --- |
+| 2a | **Kunčice 1701: zápis o předání rychty zeti Johannu Georgu Heinrichovi z Lobensteinu.** Kupní smlouva často vyjmenuje rychtářovy děti a jejich podíly. V gruntovní knize je zatím přečtena jen poznámka na fol. 1. | Kunčice, gruntovní kniha DGS 7253013 a sirotčí registr DGS 7253613 (FamilySearch) | střední | **velký** |
+| 2b | **Kontrola na FamilySearch: co z panství Šternberk/Karlovec je starší než rok 1646** (gruntovní a sirotčí knihy, urbáře Deštného a Kunčic). Hledat Heinricha Christofa a rychtářův původ. Lepší je mít kupní zápis 1646 přečtený celý, protože může uvádět, odkud zeť pocházel. | katalog FamilySearch: ZA Opava, velkostatky Karlovec a Šternberk | nízká | **velký** |
+| 2c | **Olomoucká univerzita (edice 2023) – projít všechny tvary jména:** Giller, Güller, Gyller, Killer, Giler, v letech 1630–1700, i s místy Kuntzendorf, Deschna a Hof. Máme zatím jen Christopha 1657 a Carla 1704. Hledáme hlavně Franze, Christiana a Friedricha. | edice matriky (PDF online) | střední | střední |
+| 2d | **Pilnáček, heslo Giller z Lilienfeldu, celé znění.** | Národní digitální knihovna (případně vzdálený přístup po přihlášení) | vysoká | střední |
+
+## 3) Propojení s Dvoreckými a Lilienfeldy
+
+**Stav:** Franz Leopold (poštmistr, purkmistr ve Dvorcích, * před 1660) byl 1683–1696 kmotrem v Kunčicích u rychtáře, roku 1683 jako „učený“. Christian st. (asi 1643–1711) je jiná měšťanská rodina ve Dvorcích, bez doložené vazby. Dvorecký Ignác Leopold se roku 1771 psal „von Lilienfeld“. Erb z roku 1700 připomíná lilienfeldský erb z roku 1568.
+
+| # | Krok | Pramen | P | V |
+| --- | --- | --- | --- | --- |
+| 3a | **Porovnání erbů:** lilienfeldský erb 1568 (Doerr, Siebmacher), náhled erbu 1700 (ÖStA, náhled je online), pečeť nebo erb dvoreckých Gillerů 1771. Shoda by podpořila společný původ všech tří skupin. | Siebmacher (digitalizované svazky), ÖStA – náhled | vysoká | střední |
+| 3b | **Původ Franze Leopolda** přes Olomoucký krok 2c a případně přes vídeňskou univerzitní matriku. Zápis „Kuntzendorffensis“ by ho zařadil k rychtářovi. | edice matrik | střední | velký |
+| 3c | **Ignác Leopold 1771 „von Lilienfeld“: z jaké dvorecké větve pocházel** (Christian st. nebo Franz Leopold). Ukáže, kdo si lilienfeldskou tradici nesl. | Dvorce, matriky od 1706 (ZA Opava, online) | vysoká | střední |
+| 3d | **Bílčice 1700, „paní ze Dvorců (Hof) s dětmi“:** znovu přečíst v plném rozlišení. Zjistit, zda jde o Gillerovou, nebo o měšťanku z Dvorců. | DGS 7253597 W144 a DGS 7254148 sn. 19 (snímky už známe) | střední | střední |
+
+**Hodnocení:** přímé spojení s Matoušem Gillerem z roku 1568 bude jen nepřímé (erb, jméno, místo). Pro Opavu chybí online matriky před rokem 1627. Kroky 3a, 3c a 3d jsou levné.
+
+## 4) Ženské linie – Nerlich, Heysiger, Hertzel, Bartsch
+
+| # | Krok | Pramen | P | V |
+| --- | --- | --- | --- | --- |
+| 4a | **Catharina – kmotrovství 1697–1710 v Hlohově:** „Jungfrau Catharina … H. Johann Adam Nerlichs Tochter“, hlavně u dětí sester Rache a Langemichel. Kmotrovské zápisy svobodných dívek často jmenují otce. | Hlohov, městská farnost D 223, D 224 (od 9/1697) | střední | **velký** |
+| 4b | **Catharina – kolegiátní (dómská) farnost Hlohov:** křty 1691–1692 a pohřby 1695–1699 (Johann Adam). Otec byl biskupský dvorní soudce, dítě mohl dát pokřtít i v dómu. | DGS 7993885 a další svazky kolegiáty (FamilySearch) | nízká–střední | **velký** |
+| 4c | **Heysiger – nejdřív jisté čtení příjmení:** znovu přečíst oddavky 1669 a hledat tvary Heysiger, Heisiger, Haysiger, Heyssiger v Hlohově 1655–1700 (kmotři). Teprve potom Břeh. | Hlohov, oddavky 1669 (DGS 7993897), rejstříky | vysoká (čtení), nízká (Břeh) | střední |
+| 4d | **Hertzel – křest Carla Heinricha 1686 a sňatek 10/1684:** vratislavské katolické fary 1684–1688 (dóm, sv. Vojtěch, sv. Matěj, Písek, Božího Těla, sv. Vincenc). Kde se Christoph Heinrich ženil, tam se mohl Carl narodit. | FamilySearch, Vratislav | nízká–střední | střední |
+| 4e | **Bartsch před 1628:** bílčický sirotčí registr začíná rokem 1588. Prošly se jen nadpisy. Hledat koupi rychty Lorentzem nebo jeho otcem. | DGS 7253597, snímky W4–W70 celé | střední | střední (prodloužení do 16. století) |
+
+## 5) Karel Josef (Koryčany) – jeho vazba
+
+**Stav:** vazba je z velké části vyřešená. Karel Josef je nejspíš syn Franze Leopolda ze Dvorců, tedy bratranec Carla Heinricha. Svědčí pro to čtyři nezávislé údaje:
+- křest Hanse Carla 6. 2. 1690 ve Dvorcích;
+- vídeňské ohlášky 1722 „narozen v Hofu na Moravě“;
+- věk 70 let při úmrtí 1762;
+- olomoucký zápis „Carolus Güller, Moravus, Hoffensis“ (1704).
+
+Opačný údaj Sinapia (syn Friedricha Wilhelma I.) se vysvětluje záměnou s Josephem Carlem, synem Friedricha Wilhelma I. Ten se narodil 1696 a byl také lichtenštejnským sekretářem. Kristián Matyáš, „Vetter“ ze závěti 1759, je vnuk Friedricha Wilhelma I. To k oběma variantám sedí.
+
+**Otevřené zůstává jediné:** zda byl Franz Leopold synem rychtáře. To je otázka 3b, tedy téma 3 a 5 se tady spojují.
+
+| # | Krok | Pramen | P | V |
+| --- | --- | --- | --- | --- |
+| 5a | Úmrtní zápis Karla Josefa, Vídeň 11. 8. 1762, sv. Štěpán nebo Wiener Diarium: věk a případně místo narození. | Matricula (sv. Štěpán), ANNO | vysoká | malý (posílí 1690) |
+| 5b | Společné povýšení do stavu svobodných pánů 1732 s Johannem Christophem (synem Christopha Heinricha, * 1683): hledat v tisku (Ledebur, Doerr, Schimon) údaj o příbuzenském poměru. | tisk | nízká | střední |
+
+---
+
+## Co online není (jen pro úplnost, nic neobjednávat)
+
+- šlechtický list 1700 (NA, Česká dvorská kancelář IV D 1, kart. 433; ÖStA RAA 143.33);
+- hlohovská městská matrika křtů 4/1691–12/1692 a pohřby 1679–1710;
+- opavské matriky před rokem 1627;
+- Dvorce před rokem 1688, Kunčice a Deštné před rokem 1681;
+- vratislavské konzistorní dispenzy;
+- osobní spisy dvorské komory k Maximiliánově službě;
+- plné znění intimace 1726 (známe jen výtah Modelharta).
+
+---
+
+## Pořadí: čím začít (pravděpodobnost × význam)
+
+| Pořadí | Krok | P | V | Proč teď |
+| --- | --- | --- | --- | --- |
+| 1 | **2a Kunčice 1701 – předání rychty** | střední | velký | jediný známý online pramen, který může přímo vyjmenovat rychtářovy děti; snímky leží na FamilySearch |
+| 2 | **4a + 4b Catharina v Hlohově** (kmotrovství 1697–1710, dóm 1691–1699) | střední | velký | jediná cesta k přímému doložení Nerlichových jako předků |
+| 3 | **2c + 3b Olomoucká matrika, všechny tvary jména** | střední | střední–velký | levné, může zařadit Franze Leopolda (a tím i Karla Josefa) ke Kunčicím |
+| 4 | **3a + 3c + 3d Erby, Ignác Leopold, Bílčice 1700** | vysoká | střední | rychlé; připraví půdu pro Lilienfeldy |
+| 5 | **4e Bartschové 1588–1628** | střední | střední | snímky už známe, prodloužení do 16. století |
+| 6 | **1a + 1b Ostrov a Stínava** | střední | velký / střední | levné testy, jediné nové vodítko k Josefovi a Johanně |
+| 7 | **2b Kunčice a Deštné před 1646** | nízká | velký | nejdřív jen kontrola katalogu FamilySearch |
+| 8 | 4c Heysiger, 4d Hertzel, 2d Pilnáček, 1c katalog NA, 5a, 5b | různé | střední / malý | doplňkové |
+
+**Doporučení:** začít body 1–3, ideálně třemi souběžnými zadáními:
+- Kunčice 1701 (Opus, rukopis);
+- Hlohov kmotrovství a dóm (Opus, rukopis);
+- Olomoucká edice (Sonnet, tisk a rejstřík).
+
+Body 4 a 5 lze přidat jako čtvrté zadání (Opus, Bílčice + erby).

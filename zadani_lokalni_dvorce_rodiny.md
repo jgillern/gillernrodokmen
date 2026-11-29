@@ -23,7 +23,7 @@ Archiv dnes jednoho pomocníka zablokoval asi na 1–1,5 hodiny („DOČASNĚ BL
 7. **Na ZA Opava pracuj sám.** Jan nemá souběžně spouštět jiného pomocníka na tomto archivu (zadání Rychtář před 1646 už skončilo a ZA Opava nepoužilo).
 
 **Proč – co už je doloženo:**
-- Kunčická gruntovní kniha (1706–1735) jmenuje mezi dětmi kunčického rychtáře Christopha Gillera (asi 1606–1704) **Christiana „auff Hoff“** a **Franze Leopolda Gillera**, poštmistra a purkmistra ve Dvorcích (Hof). Franz Leopold je „gewesten Postmeistern in Hoff“ a roku 1724 už nežil. Jeho manželka Susanna zemřela 25. 4. 1724 (60 let). Děti: Maria Elisabeth (× 1705 Sefftig), Hans Carl (* 6. 2. 1690), Anna Rosina (* 1694, × 18. 1. 1712 Johann Anton Knapp), Joanna Theresia (* 1697), Maria Johanna (1706) a Frantz Philipp (* 1709).
+- Kunčická gruntovní kniha (1706–1735) jmenuje mezi dětmi kunčického rychtáře Christopha Gillera (* 1606/18 – † 1704) **Christiana „auff Hoff“** a **Franze Leopolda Gillera**, poštmistra a purkmistra ve Dvorcích (Hof). Franz Leopold je „gewesten Postmeistern in Hoff“ a roku 1724 už nežil. Jeho manželka Susanna zemřela 25. 4. 1724 (60 let). Děti: Maria Elisabeth (× 1705 Sefftig), Hans Carl (* 6. 2. 1690), Anna Rosina (* 1694, × 18. 1. 1712 Johann Anton Knapp), Joanna Theresia (* 1697), Maria Johanna (1706) a Frantz Philipp (* 1709).
 - **Karel Josef svobodný pán z Gillernů** (pán Koryčan, † 11. 8. 1762 Vídeň, 70 let; ve Vídni 1722 „narozen v Hofu“) je **pravděpodobně** totožný s Hansem Carlem z roku 1690, tedy synem Franze Leopolda. Výslovný doklad chybí.
 - **Franciscus (Leopold) Giller** × Elisabeth má ve Dvorcích děti v letech 1712–1732 (mezi nimi Augustin, * 30. 7. 1732, a Jan Karel, * 1718). Pravděpodobně je to měšťan pohřbený 20. 5. 1771 v č. 31 ve věku 87 let (* asi 9/1683). **Hypotéza:** nejstarší syn poštmistra Franze Leopolda (narozen před začátkem matriky v roce 1688). Jeho otce neznáme.
 - Christian st. († 7. 7. 1711, 68 let) měl syny Christiana ml., Franze Ignatze, Andrease a Carla.
@@ -52,6 +52,9 @@ Přepiš celý zápis: stav, dům č. 31, věk 87 let 8 měsíců 13 dní, a zda
 
 ## Úkol 3 – navazující městská kniha Dvorců (od roku 1721) na FamilySearch
 V katalogu FamilySearch najdi další městskou knihu Dvorců (Hof, NAD 90, Archiv města Dvorce). Hledej zápisy o domě, který získal **Franciscus Giller** (později č. 31), a o pozůstalosti **poštmistra Franze Leopolda** (asi 1720–1725): komu dům a majetek přešly a zda je zmíněn **Carl Joseph / Karel Josef** jako dědic.
+
+## Úkol 4 – krátká kontrola: Christoff Keller
+V knize kupních smluv Dvorců 1636–1665 (FamilySearch DGS 5119866) je 1634–1636 doložen **Christoff Keller** (dům na rynku). Je to jiný muž než náš Christoph Giller? Podívej se, zda se Christoph Keller ve Dvorcích objevuje **i po roce 1646** – v téže knize od sn. 95 (rejstřík, pokud je) nebo v Dv I 1 a v opisu 1688–1705 jako kmotr či při pohřbu. Stačí jedna věta s citací; pokud ano, stopa je uzavřena.
 
 ## Shrnutí na konec
 - Kdo byl otcem Franciscus Leopolda (přesná citace)?

@@ -1,4 +1,4 @@
-# Úkol: rodné příjmení Johanny, manželky Maximiliána z Gillernů (samostatné zadání; opraveno 29. 11.)
+# Úkol: rodné příjmení Johanny, manželky Maximiliána z Gillernů (samostatné zadání; opraveno 29. 11., roky upraveny podle revize Fable)
 
 **Model:** Opus se středním úsilím (latinské matriky 18. století, nejisté čtení příjmení).
 
@@ -15,7 +15,7 @@ Pravidla:
 **Proč:**
 - Janovi předci jsou **Maximilián Josef Emanuel z Gillernů** (* 1719 Krehlau ve Slezsku, † 7. 6. 1789 Stará Boleslav), nadlesní v Poděbradech a Brandýse, a jeho manželka **Johanna** (Anna Johanna, Maria Johanna; † 18. 2. 1782 Poděbrady, 59 let). Jejich syn Josef (* asi 1745–1749) je Janův předek.
 - **Johannino rodné příjmení ani původ neznáme.** Vzali se asi 1744–1749, sňatek se nenašel (přes 40 far prošlo).
-- Slovo za jménem matky při křtu dcery 1751 (Nymburk 07), dříve čtené „Pominetz“, je podle srovnání písma **„homines Liberi“** (svobodní lidé), nikoli příjmení. Rodné příjmení Johanny tedy zatím **nemáme žádné**. Kandidátka ze Slezska: Johanna Susanna Nerlichová ze Stínavy (sestřenice Maximiliána), nedoloženo.
+- Slovo za jménem matky při křtu dcery 1751 (Nymburk 07), dříve čtené „Pominetz“, je podle srovnání písma **„homines Liberi“** (svobodní lidé), nikoli příjmení. Rodné příjmení Johanny tedy zatím **nemáme žádné**. Kandidátka ze Slezska (Johanna Susanna Nerlichová ze Stínavy) stojí jen na shodě křestního jména. Ve všech známých zápisech jsou rodiče psáni jen jako svobodní lidé, bez „nata“ – Johanna nejspíš nebyla šlechtična.
 
 ## Pravidla výstupu
 - Výstup ulož do **nového souboru `Johanna_puvod.md`**. Výřezy dej do **nové složky `Johanna_puvod_snimky`** (ZIP).
@@ -49,11 +49,15 @@ U každého zápisu přepiš **celé označení matky nebo svědkyně** a hledej
 | 18. 2. 1782 | úmrtí Johanny z Gillernů, Poděbrady | Poděbrady 37 (s. 83, 5. zápis) |
 
 ## Úkol 3 – sňatky Maximiliánových dcer (mohou jmenovat matku i s rodným jménem)
-1. **Marie Eleonora** (* 1757) se provdala za **Jana Clannera z Engelshofenu**, lesníka komorního panství Poděbrady († 1806, 78 let). Jejich syn Maximilián se narodil 8. 11. 1784 v Poděbradech. Do roku 1780 byla ještě svobodná. Najdi jejich **oddavky** (asi 1780–1784), nejdřív přes rejstříky oddaných Poděbrad, pak v knize. Přepiš celý zápis, hlavně rodiče nevěsty.
+1. **Marie Eleonora** (* 1757) se provdala za **Jana Clannera z Engelshofenu**, lesníka komorního panství Poděbrady († 1806, 78 let). Jejich syn Maximilián se narodil 8. 11. 1784 v Poděbradech. Do roku 1780 byla ještě svobodná a **první dítě s Clannerem měli už roku 1781** (Marie Anna Apolonie, Poděbrady 10–11/1781). Najdi jejich **oddavky 1780–1781**, nejdřív přes rejstříky oddaných Poděbrad, pak v knize (Poděbrady, případně Čelákovice, Brandýs, Stará Boleslav). Přepiš celý zápis, hlavně rodiče nevěsty.
 2. Pokud zbude čas, hledej oddavky dalších dcer v letech 1765–1800 (Poděbrady, Čelákovice, Brandýs nad Labem, Stará Boleslav, přes rejstříky):
    - **Anna Barbora** (* 1750);
    - **Johanna** (* 1751; 1789 ještě svobodná);
    - **Filipína** (* 1759).
+3. Pokud zbude čas, hledej **sňatky Maximiliánových synů** v Polabí po roce 1775 (přes rejstříky oddaných Poděbrad, Brandýsa, Staré Boleslavi, Čelákovic, Kolína) – u ženicha bývá otec, někdy i matka:
+   - **Jan Křtitel** (* 1761);
+   - **Jan Bedřich** (* 1766);
+   - **František Ludvík Alexandr** (* 1753).
 
 ## Shrnutí na konec
 - Zda některý zápis uvádí Johannino rodné příjmení nebo původ (přesná citace).

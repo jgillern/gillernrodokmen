@@ -266,7 +266,7 @@ def main():
             continue
         yv = (p.get("y") or "").strip()
         ys = [] if yv.startswith(("?", "†")) else re.findall(r"\d{4}", yv)   # rok úmrtí do adresy nedávat
-        s = slugify(p["n"] + (" " + ys[0] if ys else ""))
+        s = p.get("slug") or slugify(p["n"] + (" " + ys[0] if ys else ""))   # slug= drží starou adresu při změně roků
         if s in used or not s:
             s = f"{s}-{k}"
         used.add(s)

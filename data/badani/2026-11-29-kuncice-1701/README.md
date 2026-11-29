@@ -1,5 +1,7 @@
 # Kunčice 1701: předání rychty zeti a rychtářovy děti
 
+> **Oprava 29. 11. (revize Fable, ověřeno v cloudu na výřezech `11_fol10r_Preichau.jpg` a `15_fol13v_1734.png`):** místo za „in“ zní **„in Schlesien“** (ve Slezsku), ne Preichau. Roku 1734: „Herrn Christoph Güllern in S[chlesien], so nach Ihme die Freundschafft … der Theillung herauß gangen“ – díl po něm si vybralo příbuzenstvo, Christoph Heinrich tedy už nežil.
+
 Zpracováno 29. 11. 2026 z FamilySearch, čteno v plném rozlišení (`dist.jpg`, výřezy na plátně).
 Výřezy jsou ve složce `Kuncice_1701_snimky` (ZIP). Názvy souborů začínají číslem snímku.
 
@@ -74,7 +76,7 @@ Překlad klíčové věty: „…svému zeti, který si vzal jeho **nejmladší 
 Výřezy: `11_fol9v_a.jpg`, `11_fol9v_b.jpg`.
 
 ### 1c. Splátky dědických dílů (Jahrgelder) 1705–1714, fol. 10r (snímek 11, ark 3:1:3QS7-994V-TFH)
-> A. 1706. Abermahlen ließe ihme Gerichts Inhaber bescheinen, eine Jahrgülden, die Er **dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern in P…sch…(?)**, vor A. 1705 bezahlt mit … 100 …
+> A. 1706. Abermahlen ließe ihme Gerichts Inhaber bescheinen, eine Jahrgülden, die Er **dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern in P…sch…(?)** [opraveno: „in Schlesien“], vor A. 1705 bezahlt mit … 100 …
 >
 > 1707. Den 15 Aprilis mit einer Quittung erweisen, dz er **der Marianna ihren Kindern zu Kreitz(?)berg** eine Jahr gülde gezahlt, betreff(end) 1706 … 100 …
 >

@@ -45,7 +45,7 @@ Podklad: soupisy [audit_tema1_maximilian.md](audit_tema1_maximilian.md) a [audit
 - Nepřečtené zůstaly zápisy kunčické gruntovní knihy 1637–1646 a těla kunčického oddílu berounské knihy – rychtář se tam mohl objevit ještě před koupí (svědek, ručitel, věřitel).
 - Nevyužitá stopa: **Joannes Carolus Giller „Moravus Altstadiensis“** (Olomouc 1652, * asi 1635) – Giller z „Altstadtu“ jen o generaci mladší než rychtář. Dále Jeremiáš Giller v Jaktaři (1657/1676), Urban …iler v Opavě (1646/1650), Jacob „gilgen“ ve Vítkově (1651), kolář Gillger ve Šternberku (1650).
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Slezské knihy online)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Komorní panství 2. kolo)
 
 Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku. Pořadí v rámci tématu = doporučené.
 
@@ -58,7 +58,6 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T1-5 | Dvorský a státní kalendář 1742–1747 a 1749 – lovecké a lesní oddíly | 1 | nízká | střední | ANNO, Google Books | Sonnet | nové |
 | T1-6 | Stínava – pohřby 1728–1744 (kandidátka Johanna Nerlichová * 1724) | 1 | nízká | střední | FamilySearch | Opus | nové |
 | T1-7 | Zbylé slezské mezery: Nisa křty 1744–1749 (zbytek), Hlohov sv. Mikuláš D 227/D 228 (vložky), Prausnitz O 1746–1749, Krnov rejstřík O 1740–1749 | 1 | nízká | velký | FamilySearch, ZA Opava | Opus | nové |
-| T1-8 | Komorní panství 1743–1749 – zbytky (`zadani_lokalni_komorni_panstvi_kolo2.md`) | 1 | velmi nízká | velký | ARON, eBadatelna, AHMP | Opus | připraveno |
 | T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
 | T1-10 | „Fořt z Ostrova“ 1752 – benátecké panství (Čilec, Zdonín) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T2-1b | **Intimát vratislavského Oberamtu z 1. 10. 1732** (Karel Josef, „děd sloužil ve švédské válce“) – je fond intimátů (Faszikel I–XIII, ZA Opava) digitalizován? Jen katalog, ručně; + Manuscriptorium a eBadatelna NA (Saalbuch CV 333, CLIV 221, CLXIII 26) | 2, 3b | nízká | velký | ZA Opava (katalog – ručně), NA | Jan ručně / Sonnet | nové |
@@ -91,3 +90,4 @@ Tschammer a Gallas (stojí na rodopisu 1884, který se u otce mýlí); akt 1707 
 | Arcidiecézní archiv Vratislav (AAWr) | dispens 1684 (Hentschel); originály Krehlau MB.289 (O 1736–1759, N 1736–1773), Deutsch Lissa MB.505.TR.b (O 1750–1766), Głogów MB.188 (O 1725–1794) – jen čítárna nebo placená rešerše |
 | FamilySearch jen ve středisku: Hlubčice 1648–1679; Lissa 1750–1766 | Georg Anton Bartsch; Nerlichové |
 | ZA Opava: fond Zukal, opavské kupní knihy 1640–1647 | Lilienfeldové |
+| Rohovládova Bělá O 7/1745–12/1746; Bubeneč N 1733–1783; Liboc/Ruzyně hlavní kniha 1726–1762 a rejstřík O (podle č. 1038 nejsou ve skenech ani v digitalizovaném katalogu AHMP/ARON) | Maximiliánův sňatek / Josefův křest, kdyby se ukázala vazba na tato místa |

@@ -27,7 +27,7 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Štít a Joannes)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Rychtář – zbytky)
 
 Tabulka se po každém výstupu aktualizuje v této podobě.
 
@@ -35,7 +35,9 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Úklid plánu a dat podle revize (čtení „in Schlesien“, roky narození, stupně jistoty, historie plánu zvlášť) | vše | vysoká | střední | – | cloud | **hotovo** (č. 1021) |
 | 2 | Rychtář před 1646 – 2. kolo (Bílčice, Beroun, Šternberk, Dvorce 1597–1622) | 4d, 2, 3b | – | – | FamilySearch | Opus | **hotovo, negativní** (č. 1026): Giller před 1646 nikde; Balcar → Lorentz výslovně nedoloženo → Balcar a Manda jen domněnka; téma 2 zůstává otevřené – další online cesty viz 2b |
-| 2b | Zbytky k rychtáři: Ondrášov (berounská kniha sn. 9–31), sirotčí registry Herčivaldu a Roudna 1620–1646, Dvorce 1622–1625 (sn. 313–522) | 2 | velmi nízká | velký | FamilySearch | Opus | **připraveno** (`zadani_lokalni_rychtar_zbytky.md`; FamilySearch – může souběžně) |
+| 2b | Zbytky k rychtáři: Ondrášov, Herčivald, Roudno, Dvorce 1622–1640, šternberský Gillger | 2 | – | – | FamilySearch | Opus | **hotovo, v prošlých knihách negativní** (č. 1030); „Michel Bilg“ ověřen jako B; nová síť Bartschů (Ondrášov, Dvorce) |
+| 2c | Roudno sirotčí sn. 7–130 (oddíly 1590–1618, platby 1620–1646) | 2 | velmi nízká | velký | FamilySearch | Opus | nové, k zadání |
+| 2d | Šternberk – matriky 1640–1670 (sňatek koláře Christopha Gillgera 12/1650, křty jeho dětí; Gillerové před 1646, sahají-li matriky tak daleko) | 2 | nízká | střední | ZA Opava (až po kroku 9) | Opus | nové, k zadání |
 | 3 | **Nerlichové o generaci výš**: Hans Adam jako svobodný kmotr nebo ženich se jménem otce (Hlohov město 1650–1669); jeho křest v dómu od 1646; pohřeb radního Adama 7. 12. 1667 celý | 4a | střední | střední | FamilySearch | Opus | **připraveno** (`zadani_lokalni_nerlich_generace_vys.md`) |
 | 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – otázka tématu 5 zodpovězena dokladem; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Keller uzavřen; ZA Opava zablokoval na sn. 858 |
 | 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání, po 3 |

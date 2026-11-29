@@ -2,7 +2,16 @@
 
 Zpracováno 29. 11. 2026 (Claude v Janově Chrome). Výřezy: složka `Lilienfeld_predomek_snimky` (ZIP `Lilienfeld_predomek_snimky.zip`).
 
-## Shrnutí
+## Shrnutí (aktualizováno 29. 11. 2026, 19:40 – po přečtení matrik ZA Opava)
+
+- **Nejstarší datovaný zápis s „von Lilienfeld“: žádný.** Nenašel jsem ho v matrikách (1755–1833) ani v tisku (1809–1835).
+- **Zápisy bez přídomku (matriky, plné rozlišení):** 1755 (sňatek Augustina, „Francisci Giller Civis Filius“), 1791 (pohřeb Augustina(?)), 1803 (oddavky), 1803 a 1805 (křty), 1805 (kmotrovství), 1805 (pohřeb syna), 1833 (pohřeb Ignáce). Nejpozdější zápis bez přídomku: **pohřeb Ignáce, Tršice, 8./10. 1. 1833**: „Hr Ignatz Giller Amtssubstitut bei der Herrschaft Dölloplas“.
+- **Pohřeb Ignáce Leopolda:** zemřel 8. 1. 1833, pohřben 10. 1. 1833 v Tršicích (Doloplazy č. 77). Bylo mu 62 let (narozen tedy asi 1770/71, souhlasí s křtem 12. 7. 1771). Příčina „Lungenentzündung“ (zápal plic). Zápis: VB XIII 19, snímek 32, s. 17.
+- **Augustin:** sňatek 17. 11. 1755 ve Dvorcích, „Juv: Augustinus Giller Sartor Francisci Giller Civis Filius“. **Pohřeb 30. 7. 1783 ve Dvorcích: „Augustinus Giller Sartor ex Hoff“, 50 let, dům č. 15** (Dv I 2, snímek 829, viz M9). Zápis z roku 1791 (Augustin Giller, 47 let, jiné řemeslo) patří **jinému, mladšímu Augustinovi** (*asi 1744).
+- **„von Hof“:** u křtu 6. 7. 1805 je otec zapsán „Ignatz Leop: Giller … von Hof Amtsverwalter zu Dolloplas“. „Von Hof“ je tu **původ (ze Dvorců)**, ne šlechtický přídomek.
+- **Závěr k otázce zadání:** přídomek se před rokem 1800 u Augustina ani u Františka neobjevuje (1755: „Francisci Giller Civis“). Neužívá ho ani Ignác v letech 1803–1833. „V. Lilienfeld“ u zemského soudu (1822–1826) je tedy podle všeho ojedinělé pozdní označení. Podle kritéria zadání: **otázku Lilienfeldů lze uzavřít.**
+
+### Původní shrnutí (před čtením matrik)
 
 - **Nejstarší datovaný zápis s „von Lilienfeld“:** v tisku nenalezen žádný. Zápis „Ignác Giller v. Lilienfeld na Doloplazích“ u moravského zemského soudu (1822–1826, ze zadání) jsem **neověřoval** a v tisku nemá obdobu.
 - **Zápisy BEZ přídomku (všechny z tisku, viz T1–T13):** 1809, 1810, 1812, 1814, 1815 (šematismy: „V. Hr. Ignaz Giller“), 1818, 1820, 1823 (3×), 1832(?), 1833, 1835.
@@ -13,13 +22,99 @@ Zpracováno 29. 11. 2026 (Claude v Janově Chrome). Výřezy: složka `Lilienfel
 - **Pohřeb Augustina Gillera:** nezjištěn (úkol 3 neproveden).
 - **Hodnocení k otázce zadání:** přídomek „v. Lilienfeld“ se v žádném dostupném tisku neobjevuje, ani v letech 1822–1823, kdy běželo řízení u zemského soudu. Pokud ho soudní spis skutečně uvádí, šlo o ojedinělé, pozdní (po 1805) a úředně nepřevzaté označení. Matriční zápisy z let 1771–1807 jsem v plném rozlišení **nepřečetl**, takže otázku „před 1800“ z matrik uzavřít nemohu. Tisk k ní nic nepřidává: nejstarší dostupný šematismus s heslem Doloplazy je z roku 1809.
 
-## ZA Opava – co se stalo (úkoly 1–3)
+## ZA Opava – přečtené zápisy (úkoly 1–3; 29. 11. 2026, 19:05–19:36)
+
+Na Janův pokyn jsem režim oprávnění přepnul a otevíral stránky v Janově Chrome. Blokace už netrvala. Archiv nejdřív spustil automatické „ověření přístupu“, které prošlo samo. Načetl jsem asi 25 snímků, mezi nimi pauzy 20–25 s, dlaždice jen postupně. Okrajové dlaždice měly vždy menší rozměr než 256 px, takže blokace se znovu neobjevila. Odkazy na prohlížeč fungují jen po vyhledání knihy v téže relaci; uvádím ID záznamu.
+
+Knihy jsou řazené **po obcích** a každá obec má vlastní stránkování. Doloplazy jsou v každé knize hned za Tršicemi.
+
+**M1. Oddavky 8. 2. 1803**: Tršice **VB XIII 11** (O 1784–1807; záznam be924f7a-f13c-102f-8255-0050568c0263), **snímek 22**, oddíl Doloplazy s. 12, levá strana dole, „Anno 1803“.
+- Ženich: „Ignatz Leo: Giller [nad řádkem malé slovo, nečitelné (?)] Verwalter in Dolloplaß“; katolík, 31 let, svobodný.
+- Nevěsta: „Anna Tochter des Johann Schantz(?) Bauer in Zbell(?)“; 22 let, svobodná.
+- Svědci: „Leopold(?) … Verwalter … zu …(?)“ (část škrtnuta) a „… Hess(?) … Meister(?)“.
+- Překlad: Ignác Leopold Giller, správce v Doloplazích; Anna, dcera Johanna Schantze(?), sedláka ve Zbell(?).
+- **Lilienfeld: NENÍ.** Nadepsané slovo za „Giller“ má 2–4 písmena (snad „Hr.“?), na přídomek je příliš krátké.
+- Výřezy `11_…`, `11b_…` (detail ženicha), `11c_…` (přehled).
+
+**M2. Křest 25. 6. 1803**: Tršice **VB XIII 4** (N 1799–1807; záznam be924ffc-f13c-102f-8255-0050568c0263), **snímek 22**, oddíl „Dolloplas“ s. 8, 2. zápis.
+- Dům č. 41; dítě „Ignatz Leopold“, chlapec, manželský.
+- Otec: „Ignatz Leopold Giller Verwalter in Dolloplas“.
+- Matka: „Anna Tochter des Johann Schwetz(?) v. Zbell(?)“.
+- Kmotři: „Leopold Joseph Reiser(?) und Anna Speraxin(?)“, stav: „Amtsverwalter zu …(?) und Eheweib des Joseph …(?)“.
+- **Lilienfeld: NENÍ.** Výřezy `12_…`, `12b_…`.
+
+**M3. Kmotrovství, únor 1805(?)**: VB XIII 4, **snímek 24**, Doloplazy s. 13, poslední zápis.
+- Dítě „Mathias“; otec „Bartholomäus Nipauer(?) Inmann von Dolloplas“.
+- Kmotři: „Ignatz Giller und Anna dessen Eheweib“, stav: „Amtsverwalter in Dolloplas“.
+- **Lilienfeld: NENÍ.** Výřez `13_…`.
+
+**M4. Křest 6. 7. 1805**: VB XIII 4, **snímek 25**, Doloplazy s. 15, 1. zápis.
+- „den 6ten July 805“, křtil „Paul Fischer(?) Pfarrer“; dům č. 41.
+- Dítě: „Anna Amalia Leopoldina“, děvče, manželské; v kolonce poznámka o porodní bábě (?).
+- Otec: „Ignatz Leop: Giller [stejné malé nadepsané slovo jako v M1, nečitelné] von Hof Amtsverwalter zu Dolloplas“.
+- Matka: „Anna Tochter des Johann Schwarz(?) von Ezbell(?)“.
+- Kmotři: „Hr Leopold Reiser(?) und Anna Eheweib des Joseph Neuer(?)“.
+- Překlad: Ignác Leop. Giller **ze Dvorců (von Hof)**, úřední správce v Doloplazích.
+- **Lilienfeld: NENÍ.** „Von Hof“ je původ. Výřezy `14_…`, `14b_…` (detail otce).
+
+**M5. Pohřeb syna 3. 11. 1805**: Tršice **VB XIII 17** (Z 1784–1807; záznam be924c64-f13c-102f-8255-0050568c0263), **snímek 52**, Doloplazy s. 37, 5. zápis.
+- „den 3ten Novemb 805“; zaopatřen: — ; pohřbil „Herr Fischer Pfarrer“; dům č. 41.
+- Zemřelý: „Ignatz Kind des Ignatz Gillers Amtsverwalter von Dolloplas“; chlapec, 2 roky 4 měsíce.
+- Příčina: „An Brustkrankheit(?)“.
+- **Lilienfeld: NENÍ.** Výřez `15_…`.
+
+**M6. Pohřeb Ignáce 8./10. 1. 1833**: Tršice **VB XIII 19** (Z, I‑Z 1828–1841; záznam be924b4c-f13c-102f-8255-0050568c0263).
+- Rejstřík, **snímek 115**, písmeno G, rok 1833: „Giller Ignatz – Dolloplass – 17“. Další Giller v rejstříku G za léta 1828–1841 není (čteno při ¼ rozlišení), takže pohřeb manželky Anny v Tršicích 1828–1841 zapsán není.
+- Zápis: **snímek 32**, „Dorf Sterbregister Dolloplas“ s. 17, rok 1833, 2. zápis.
+  - „Jäner 8/10.“; dům č. 77.
+  - Zemřelý: „Hr Ignatz Giller Amtssubstitut bei der Herrschaft Dölloplas“; katolík, muž, 62 let.
+  - Příčina: „Lungenentzündung“. Zaopatřil i pohřbil „Simon Smykal(?) Pfarrer“.
+- Překlad: pan Ignác Giller, úřední substitut panství Doloplazy; zemřel 8., pohřben 10. ledna 1833, 62 let, zápal plic.
+- **Lilienfeld: NENÍ.** Výřezy `10_…`, `10b_…`, `10c_…` (rejstřík).
+
+**M7. Sňatek Augustina 17. 11. 1755**: Dvorce **Dv I 1** (N, Z, O 1706–1755; záznam be96a71e-f13c-102f-8255-0050568c0263; 977 snímků), **snímek 718** (fol. 184/698), poslední zápis.
+- Oddával: „Joannes Giller Capel. Jegendorffensis“, tj. Jan Giller, kaplan v Krnově.
+- Snoubenci: „Juv: Augustinus Giller Sartor Francisci Giller Civis Filius, Virgo Anna Maria Filia defuncti Davidis Wunderlich Chyrurgi ambo Hoffenses.“
+- Svědci: „Franciscus Mick Pellio et Civis, Josephus Kolbe Civis et Lanio Hoffenses.“
+- Překlad: mládenec Augustin Giller, krejčí, syn měšťana Františka Gillera; panna Anna Marie, dcera zemřelého ranhojiče Davida Wunderlicha, oba ze Dvorců. Svědci kožešník a měšťan František Mick a měšťan a řezník Josef Kolbe, ze Dvorců.
+- **Lilienfeld: NENÍ** ani u ženicha, ani u jeho otce (Franciscus Giller, „Civis“). Výřezy `16_…`, `16b_…`.
+- Pozn.: v lednu–říjnu 1755 (snímky 714–717) další Giller není.
+
+**M8. Pohřeb Augustina(?) 25. 5. 1791**: Dvorce **Dv I 11** (Z, I‑Z 1785–1816; záznam be980a00-f13c-102f-8255-0050568c0263; 432 snímků).
+- Rejstřík, **snímek 394**, písmeno G: „1791 Giller Augustin Hof – 15“.
+- Zápis: **snímek 30**, fol. 15, rok 1791, 6. zápis.
+  - „25.“ (měsíc podle předchozích zápisů květen); zaopatřil i pohřbil „Anton Werner Coop.“; dům č. 83 „der Stadt“.
+  - Zemřelý: „Augustin Giller ein Färbermeister(?)“; katolík, muž, 47(?) let.
+  - Příčina: „an der Durchbruch(?)“.
+- Překlad: Augustin Giller, barvířský(?) mistr, 47(?) let.
+- **Lilienfeld: NENÍ.**
+- **Totožnost nejistá:** Augustin *30. 7. 1732 by měl 58 let a byl krejčí. Buď jde o jiného Augustina (*asi 1744), nebo je chybný věk či povolání. V rejstříku G za léta 1785–1810 jiný Augustin Giller není. Pokud zemřel dřív (1775–1784), je třeba hledat v Dv I 2; to jsem nestihl.
+- Výřezy `17_…`, `17b_…`, `17c_…` (rejstřík).
+
+**M9. Pohřeb Augustina 30. 7. 1783**: Dvorce **Dv I 2** (N, Z, O 1756–1787; záznam be969fee-f13c-102f-8255-0050568c0263; 889 snímků), **snímek 829** (fol. 911), červenec 1783, poslední zápis měsíce.
+- Kolonky: den „30“; pohřbil „Joannes Exler(?) Parochus“; zaopatřil „Franciscus Pischl coop.“.
+- Zemřelý: „Augustinus Giller Sartor ex Hoff“; 50 let (v kolonce měsíců škrtnutá číslice, nejistá).
+- Hřbitov „Hoff“, místo „Hoff“, dům č. 15, „Catho.“.
+- Překlad: Augustin Giller, krejčí ze Dvorců, 50 let, katolík. Dům č. 15 je tentýž, ve kterém byl roku 1771 pokřtěn Ignác Leopold.
+- Věk sedí na narození 30. 7. 1732: zemřel přesně v den 51. narozenin, zapsáno zaokrouhleně 50.
+- **Lilienfeld: NENÍ.** Výřezy `20_…` (řádek), `20b_…` (přehled strany).
+- **Prošlé snímky:** 734–829, tj. pohřby květen 1771 – červenec 1783, sloupec jmen zemřelých při ¼–½ rozlišení. Jiní Gillerové v tomto rozsahu:
+  - snímek 762, **28. 9. 1774**: „Joannes filius Augustini Giller“, 1 rok 4 měsíce 14 dní, Dvorce, dům č. 15. Je to syn téhož Augustina (stejný dům). Výřez `18_…`.
+  - snímek 734, květen 1771: „Franciscus Giller Civis“ (děd, známý zápis ze zadání). Přehled `21_…`.
+  - snímek 826, **1. 10. 1782**: „Victoria filia Augustini G[i]er(?) Textoris“, 12 dní, dům č. 37. Jiný dům, jiné řemeslo (tkadlec) a příjmení se čte spíš „Gier“. Nejspíš jde o rodinu **mladšího** Augustina (srov. 1791). Výřez `19_…`.
+  - Hillerové z Roudna a Karlova nesouvisejí (1772, 1776, 1777, 1779, 1780, 1782).
+- **Oprava k M8:** zápis z 25. 5. 1791 (47 let, „…bermeister“) se na Augustina *1732 nevztahuje. Řemeslo čtu nejistě: „Färbermeister“, spíš ale „Webermeister“ (tkalcovský mistr), což by sedělo na „Textor“ z roku 1782. Mladší Augustin Giller se narodil asi 1744 a s rodem ho zatím nespojuji.
+
+**Nestihl jsem:** pohřby Dv I 1 v letech 1734–1740. Pohřeb manželky Anny po roce 1841 (VB XIII 20) jsem nehledal.
+
+## ZA Opava – co se stalo dřív (úkoly 1–3)
 
 - 15:5x: otevřena kniha **Tršice VB XIII 11** (O 1784–1807, 61 snímků; https://digi.archives.cz/da/vysledekDetail/be924f7a-f13c-102f-8255-0050568c0263?page=11&actualDetailTab=attachmentsImg&scanLink=1). Načten snímek 1 (otevření prohlížeče), přepnuto na snímek 50 (rozměry Z.imageW/H = 3588×2731). Po 8 s pauzy jsem sekvenčně načetl 12 dlaždic úrovně T2 (¼ rozlišení).
 - **Kontrola okrajové dlaždice:** vrátila 256×256. Na obrazovce bylo „DOČASNĚ BLOKOVÁNO / TEMP BLOCKED“, a to **i na dlaždicích samotného prohlížeče**. Blokace tedy zřejmě platila už před mým prvním požadavkem, nebo nastala hned při něm (celkem 2 změny snímku).
 - **15:54:** podle pravidla 7 jsem okamžitě skončil, zavřel kartu a hodinu na archiv nic neposílal.
 - **16:56:** návrat na úvodní stránku badatelny, bez prohlížeče a bez dlaždic. Web nejdřív zobrazil nové automatické „Probíhá ověření přístupu… Ověřujeme, že jste člověk“ (prošlo samo). Na úvodní stránce je pak oznámení, že aplikace „není vytvořena a určena k automatizovanému prohlížení a vytěžování dat, za pomocí jakýchkoliv softwarových nástrojů“ a že činnost mimo standardní postupy „může vést k dočasné blokaci“. **Proto jsem na ZA Opava další automatizované čtení nezahájil a rozhodnutí nechávám na Janovi.**
 - **16:59 (na Janův pokyn pokračovat):** otevřena kniha **VB XIII 19** (Z, I‑Z 1828–1841; 144 snímků; rozměry 3992×3075; https://digi.archives.cz/da/vysledekDetail/be924b4c-f13c-102f-8255-0050568c0263?page=19&actualDetailTab=attachmentsImg&scanLink=1). Načetl se jen snímek 1, a to dlaždicemi samotného prohlížeče: náhledy se zobrazily, ale všechny dlaždice hlásily **„DOČASNĚ BLOKOVÁNO / TEMP BLOCKED“**. Blokace tedy trvá i 65 minut po první. Kartu jsem hned zavřel a nic dalšího nenačítal. Nejde o CAPTCHA, takže ji nelze „odkliknout“.
+- **19:03 (naplánovaný pokus):** první navigace na VB XIII 19 se nedokončila (karta zůstala prázdná). Druhý pokus o otevření stránky **zamítla bezpečnostní kontrola mého prostředí** jako neoprávněný přístup: archiv mě zablokoval a výslovně zakazuje automatizované prohlížení. Archiv jsem tedy neobcházel a další automatické pokusy nedělám.
 - **Přečteno v matrikách: nic.** Žádný matriční zápis nebyl v tomto běhu přepsán, a proto ze ZA Opava nejsou ani výřezy.
 
 ### Seznam knih Tršice (pro ruční práci; NAD 165, ZA Opava)

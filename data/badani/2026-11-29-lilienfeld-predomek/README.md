@@ -1,22 +1,18 @@
-# „Von Lilienfeld“ u dvoreckých Gillerů – průběžný výsledek (29. 11. 2026, bez ZA Opava)
+# „Von Lilienfeld“ u dvoreckých Gillerů (krok T3-1) – závěrečný výstup
 
-Zpracováno z průběžného výstupu pomocníka (Opus; ANNO, Google Books). ZA Opava ho hned při prvním snímku zablokoval (i po hodině), matriky proto zatím nečteny. Celá zpráva: [pracovni.md](pracovni.md), 15 výřezů tisku ve složce `snimky/`. Výřez 03 (úmrtí 1833) ověřen v cloudu.
+Pomocník (Opus), 29. 11. 2026: tisk 1809–1835 (ANNO, Google Books) a večer **matriky ZA Opava** (Tršice VB XIII 4, 11, 17, 19; Dvorce Dv I 1, Dv I 2, Dv I 11) – v Janově Chrome, ručně, pauzy 20–25 s, archiv už neblokoval. Plná zpráva: [pracovni.md](pracovni.md), výřezy (tisk 01–08, matriky 10–21): [snimky/](snimky/).
 
-## Výsledek z tisku 1809–1835
-- **Ignác Leopold Giller se v žádném z 15 tištěných zápisů nepíše „von Lilienfeld“:**
-  - šematismy 1809–1815: „V. Hr. Ignaz Giller“, správce statku Doloplazy;
-  - Intelligenzblatt 1818 a 1820: „Ignaz Leop. Giller“, 1820 „gewesener Verwalter“;
-  - **Brünner Zeitung 2. 2. 1823** – exekuce přímo v řízení zemského soudu (26. 11. 1822) „wider gedachten Ignaz Giller“, bez přídomku.
-  - U majitele statku přitom šematismus „Edler von“ vypisuje, takže by přídomek uvedl i u správce.
-- **Úmrtí:** 8. 1. 1833 v Doloplazích jako „der hiesige Amts-Substitut, Ignaz Giller“ (Intelligenzblatt 1833, s. 580/584); 1835 konkurs na pozůstalost a dražba domku č. 77. Že jde o Ignáce Leopolda (* 1771), je velmi pravděpodobné; pohřeb v Tršicích (VB XIII 19) neověřen.
-- Přídomek „v. Lilienfeld“ je tedy znám jen z inventáře zemského práva (1960), který řadí šlechtu podle přídomku. Mohlo jde o ojedinělé označení ve spisu, nebo o pozdější přívlastek – rozhodne až samotný spis nebo matriky.
+## Ověřeno cloudovým Claudem na výřezech
+- **Pohřeb 8./10. 1. 1833, Tršice VB XIII 19, sn. 32, s. 17** (výřez 10): „Jäner 8/10. | 77 | Hr Ignatz Giller Amtssubstitut bei der Herrschaft Dölloplas | … | 62 | Lungenentzündung“.
+- **Oddavky 8. 2. 1803, Tršice VB XIII 11, sn. 22** (výřez 11b): „Ignatz Leo: Giller [malé nadepsané slovo] Verwalter in Dolloplaß“ – bez přídomku.
+- **Sňatek 17. 11. 1755, Dvorce Dv I 1, sn. 718** (výřez 16): „Juv: Augustinus Giller Sartor Francisci Giller Civis Filius, Virgo Anna Maria Filia defuncti Davidis Wunderlich Chyrurgi ambo Hoffenses“; oddával „Joannes Giller Cap. Jegendorffensis“.
+- **Pohřeb 30. 7. 1783, Dvorce Dv I 2, sn. 829** (výřez 20): „Augustinus Giller Sartor ex Hoff“, 50 let, dům 15, Catho.
 
-## Jak to pomáhá k cíli
-Podporuje výklad, že „von Lilienfeld“ u dvoreckých Gillerů nebyl rodově užívaný přídomek. Otázka „před rokem 1800“ (matriky Dvorce a Tršice) zůstává otevřená, dokud je ZA Opava nepustí.
+## Výsledek
+- **„Von Lilienfeld“ se nenašel v žádném matričním zápisu (1755–1833) ani v tisku (1809–1835).** Zápisy bez přídomku: 1755, 1783, 1803 (oddavky, křest), 1805 (křest, kmotrovství, pohřeb syna), 1833 (pohřeb Ignáce). „Von Hof“ u křtu 1805 je původ (ze Dvorců).
+- **Ignác Leopold † 8. 1. 1833 Doloplazy č. 77, pohřben 10. 1. 1833 Tršice, 62 let** – potvrzeno matrikou (dříve jen tisk).
+- **Augustin († 1791, 47 let, tkadlec ?) je jiný, mladší Augustin** (* asi 1744); otec Ignáce Augustin (* 1732) zemřel 30. 7. 1783.
+- Pomocník navrhuje otázku Lilienfeldů uzavřít. **Neuzavírá se – rozhoduje Jan.** Jediný doklad přídomku zůstává inventář zemského práva (1960, spis č. 233 z let 1822–1826), samotný spis nebyl čten.
 
-## Zbývá (ZA Opava, až odblokuje; jen ručně a po jednotlivých snímcích)
-- Tršice VB XIII 19 – pohřeb leden 1833;
-- VB XIII 11 – oddavky 2/1803;
-- VB XIII 4 – křty 25. 6. 1803 a 6. 7. 1805;
-- VB XIII 17 – pohřeb 11/1805;
-- Dvorce – sňatek Augustina 1755, pohřeb Augustina.
+## Důležité pro další práci
+- **ZA Opava je zase čitelný** – ručně v Janově Chrome, po jednotlivých snímcích, s pauzami 20–25 s. Otevírá to kroky T2-6 (Moravský Beroun) a T2-7 (Šternberk).

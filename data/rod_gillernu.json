@@ -5593,207 +5593,25 @@
             "manzel": "× 1) … roz. von Tschammer",
             "deti": [
               {
-                "jmeno": "Johann Christof Giller",
-                "stav": "lit",
-                "roky": "17. století",
-                "pozn": "císařský rytmistr pluku Gallas – společný děd obou větví",
-                "manzel": "× Susanne roz. Bartsch (rodopis 1884: „von Sternegg“)",
+                "jmeno": "Christoph Giller, rychtář v Kunčicích",
+                "stav": "doc",
+                "roky": "asi 1606 – † 17. 4. 1704 Kunčice",
+                "pozn": "dědičný rychtář v Hořejších Kunčicích 1646–1701, praotec všech větví rodu; rodopis 1884: „Johann Christof, rytmistr pluku Gallas“",
+                "manzel": "× 1) Susanna Bartschová z Bílčic († 1681/82), × 2) Marianna († asi do 1708)",
                 "deti": [
                   {
-                    "jmeno": "Friedrich Wilhelm I. Giller",
-                    "stav": "lit",
-                    "roky": "1651?–1728?",
-                    "pozn": "správce (Amtmann) v Karlovci, od 1694 „Haubtman“ (vojenská hodnost – Gotha: „vormals kaiserl. Hauptmann“); Karlovec patřil do 1693 vévodovi Silviu Friedrichovi Württembersko-Olešnickému, pak Strattmannům, od 1699 Lichtenštejnům; děti křtěny ve Dvorcích 1688–1699 (kmotry byli komtuři řádu)",
-                    "manzel": "× Anna Marie",
-                    "popis": "1. větev",
-                    "deti": [
-                      {
-                        "jmeno": "Magdalena",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "manzel": "× 27. 1. 1692 Karlovec Frantz Hon (?), syn Johanna Hanse ze Šternberka",
-                        "profil": "magdalena_1692"
-                      },
-                      {
-                        "jmeno": "Friedrich Wilhelm II.",
-                        "stav": "doc",
-                        "roky": "křest 6. 4. 1688 – † pravděpodobně do 5. 5. 1750",
-                        "pozn": "císařský podplukovník; totožnost s křtěncem 1688 velmi pravděpodobná",
-                        "manzel": "× Anna Marie",
-                        "deti": [
-                          {
-                            "jmeno": "Kristián Matyáš Antonín z Gillernů",
-                            "stav": "doc",
-                            "roky": "* 16. 5. 1723 Lodi – † 25. 7. 1793 Koryčany",
-                            "pozn": "podplukovník; rytíř 1764, svobodný pán 1766; po Karlu Josefovi zdědil Koryčany",
-                            "profil": "kristian",
-                            "deti": [
-                              {
-                                "jmeno": "Maria Theresia Carolina",
-                                "stav": "doc",
-                                "vazba": "doc",
-                                "roky": "* 31. 5. 1766 – † 15. 7. 1766 Vídeň",
-                                "profil": "maria_theresia_1766"
-                              },
-                              {
-                                "jmeno": "Marie Josefa z Gillernů",
-                                "stav": "doc",
-                                "pozn": "zdědila Koryčany (1793)",
-                                "manzel": "× Konstantin svobodný pán Münch von Bellinghausen",
-                                "roky": "* 9. 7. 1767 Vídeň",
-                                "vazba": "doc",
-                                "profil": "marie_josefa_1767"
-                              },
-                              {
-                                "jmeno": "Maria Antonia Josepha",
-                                "stav": "doc",
-                                "vazba": "doc",
-                                "roky": "* 24. 8. 1769 Vídeň",
-                                "profil": "maria_antonia_1769"
-                              },
-                              {
-                                "jmeno": "Carolus Borromaeus („Karl Jos.“)",
-                                "stav": "doc",
-                                "vazba": "doc",
-                                "roky": "* 29. 4. 1773 Vídeň – † 21. 11. 1783 (?)",
-                                "profil": "carolus_borromaeus_1773"
-                              }
-                            ],
-                            "manzel": "× Karolina z Locella († 1805 Koryčany)"
-                          }
-                        ],
-                        "id": "fw2",
-                        "vazba": "doc",
-                        "profil": "fw2"
-                      },
-                      {
-                        "jmeno": "Johanna",
-                        "stav": "prob",
-                        "vazba": "prob",
-                        "roky": "křest 29. 11. 1689",
-                        "pozn": "snad totožná s Johannou Charlottou St…ngerovou (?), rozenou von Gyllar (?), pohřbenou 15. 5. 1747 v Trachenbergu, kde se 1743 ženil její bratr Carl Ludwig – nejisté",
-                        "profil": "johanna_1689"
-                      },
-                      {
-                        "jmeno": "Maria Apollonia",
-                        "stav": "prob",
-                        "vazba": "prob",
-                        "roky": "křest 21. 8. 1691",
-                        "profil": "maria_apollonia_1691"
-                      },
-                      {
-                        "jmeno": "Maria R. Josepha",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "křest 17. 3. 1694",
-                        "pozn": "kmotr Maximilian Rudolph Freiherr von Westernach (?), rytíř a komtur řádu německých rytířů",
-                        "profil": "maria_r_1694"
-                      },
-                      {
-                        "jmeno": "Maria Theresia",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "křest 20. 11. 1695",
-                        "profil": "maria_theresia_1695"
-                      },
-                      {
-                        "jmeno": "Carl Joseph (Joseph Carl) Giller",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "křest 25. 9. 1696 Karlovec",
-                        "pozn": "1723 sekretář knížete z Lichtenštejna ve Vídni (Sinapius: v Opavě a Krnově); nezaměňovat s příbuzným Karlem Josefem, pánem Koryčan",
-                        "manzel": "× duben 1723 Vídeň Joanna Magdalena von Mohr z Bolzana",
-                        "profil": "carl_joseph_1696"
-                      },
-                      {
-                        "jmeno": "Maria Elisabeth",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "křest 23. 2. 1698",
-                        "profil": "maria_elisabeth_1698"
-                      },
-                      {
-                        "jmeno": "Hans Peter",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "křest 19. 1. 1699 Karlovec",
-                        "pozn": "v matrice „Hans Peter“ (dříve čteno Hans Wilhelm); nejspíš Johann Peter, roku 1723 praporčík pluku barona Geyera (Sinapius)",
-                        "profil": "hans_peter_1699"
-                      },
-                      {
-                        "jmeno": "Johann Carl Ludwig",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "pozn": "1723 dobrovolník v armádě (Sinapius)",
-                        "manzel": "× 5. 2. 1743 Trachenberg Johanna Leonora, dcera radního z Winzigu Johanna Carla Eberta (?)",
-                        "profil": "johann_carl_1743"
-                      },
-                      {
-                        "jmeno": "Franz Leopold Giller",
-                        "stav": "doc",
-                        "vazba": "nejiste",
-                        "pozn": "Otec již 1690. Roku 1705 měšťan a poštmistr, roku 1712 císařský poštmistr a purkmistr. Podle K. Bergera úřadoval jako purkmistr 1693–1720. Vztah k Friedrichu Wilhelmovi I. nejistý. Sinapius jmenuje jako syna stejnojmenného zemského písaře.",
-                        "manzel": "× Susanna (doložena 1690–1709)",
-                        "deti": [
-                          {
-                            "jmeno": "Maria Elisabeth",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "manzel": "× 7. 9. 1705 Martinus Maximilianus Sefftig (?), hejtman šternberského panství",
-                            "profil": "maria_elisabeth_1705"
-                          },
-                          {
-                            "jmeno": "Karel Josef (Johann Karl Joseph) svobodný pán z Gillernů",
-                            "stav": "doc",
-                            "vazba": "prob",
-                            "roky": "křest 6. 2. 1690 Dvorce (?) – † 11. 8. 1762 Vídeň",
-                            "pozn": "lichtenštejnský a císařský dvorní rada, svobodný pán 1732, od 1742 pán Koryčan; jediný syn zemřel mladý. Že je totožný s Hansem Carlem pokřtěným 1690, je pravděpodobné (jméno Johann Karl, věk 70 let při úmrtí)",
-                            "manzel": "× Maria Josefa roz. von Fellner",
-                            "profil": "karel_josef"
-                          },
-                          {
-                            "jmeno": "Anna Rosina",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "roky": "křest 27. 2. 1694",
-                            "manzel": "× 18. 1. 1712 Johann Anton Knapp, hejtman v Opavě",
-                            "profil": "anna_rosina_1694"
-                          },
-                          {
-                            "jmeno": "Joanna Theresia",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "roky": "křest 11. 7. 1697",
-                            "pozn": "snad × 1716 J. S. Schirmer, lesní jezdec ve Šternberku",
-                            "profil": "joanna_theresia_1697"
-                          },
-                          {
-                            "jmeno": "Maria Johanna",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "roky": "8. 7. 1706 – † 9. 7. 1706",
-                            "profil": "maria_johanna_1706"
-                          },
-                          {
-                            "jmeno": "Frantz Philipp",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "roky": "křest 2. 5. 1709",
-                            "profil": "frantz_philipp_1709"
-                          }
-                        ],
-                        "profil": "franz_leopold"
-                      }
-                    ],
-                    "id": "fw1",
-                    "profil": "fw1"
+                    "jmeno": "Joannes Giller",
+                    "stav": "prob",
+                    "vazba": "prob",
+                    "roky": "* asi 1637–1639",
+                    "pozn": "„Moravus, Kuntzendorffensis“, Olomouc 1656 logika, magistr 1659; mezi dědici 1706 už není"
                   },
                   {
                     "jmeno": "Christoph Heinrich von Giller",
                     "stav": "doc",
                     "roky": "1646?–1717?",
                     "pozn": "biskupský hejtman, zemský starší Stínavska",
-                    "popis": "2. větev – naše",
+                    "popis": "starší syn (1706)",
                     "deti": [
                       {
                         "jmeno": "Carl Heinrich von Giller",
@@ -6471,9 +6289,336 @@
                     ],
                     "id": "ch",
                     "nase": true,
-                    "vazba": "lit",
+                    "vazba": "doc",
                     "osoba": "christoph-heinrich-von-giller-christophorus-henricus-1646",
                     "manzel": "× 1) Catharina Juliana († 1683), × 2) 10/1684 Anna Victoria Hertzel (?)"
+                  },
+                  {
+                    "jmeno": "Christian Giller st.",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "asi 1643 – † 7. 7. 1711 Dvorce",
+                    "deti": [
+                      {
+                        "jmeno": "Elisabeth",
+                        "stav": "prob",
+                        "vazba": "prob",
+                        "manzel": "× 15. 11. 1688 Michael Titz (?)",
+                        "profil": "elisabeth_1688"
+                      },
+                      {
+                        "jmeno": "Susanna",
+                        "stav": "prob",
+                        "vazba": "prob",
+                        "manzel": "× 15. 11. 1689 Hans Georg Klebl (?)",
+                        "profil": "anna_1689"
+                      },
+                      {
+                        "jmeno": "Christian Giller ml.",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "asi 1681 – † 17. 8. 1755",
+                        "pozn": "měšťan ve Dvorcích",
+                        "manzel": "× 1) 1708 Maria Magdalena Wunderlich, × 2) 1749 Rosina, vdova Krone z Májůvky",
+                        "deti": [
+                          {
+                            "jmeno": "Maria Elisabeth",
+                            "stav": "doc",
+                            "vazba": "doc",
+                            "roky": "křest 30. 11. 1709",
+                            "profil": "maria_elisabeth_1709"
+                          },
+                          {
+                            "jmeno": "Anna Maria",
+                            "stav": "prob",
+                            "vazba": "prob",
+                            "roky": "1711–1713",
+                            "profil": "anna_maria_1711"
+                          },
+                          {
+                            "jmeno": "Joannes Caspar Giller",
+                            "stav": "prob",
+                            "vazba": "prob",
+                            "roky": "křest 22. 11. 1713 – † 30. 7. 1770",
+                            "pozn": "tkadlec; křest čten „Franz (?) Caspar“",
+                            "manzel": "× 1) Anna Maria († 1757), × 2) 1751 (?) Anna Maria Krumpholtz, × 3) 1757 Anna Rosa Krones",
+                            "deti": [
+                              {
+                                "jmeno": "Anna Maria",
+                                "stav": "prob",
+                                "vazba": "prob",
+                                "manzel": "× 1770 Franz Kolbe, tkadlec",
+                                "profil": "anna_maria_1770"
+                              },
+                              {
+                                "jmeno": "Carl Joseph",
+                                "stav": "prob",
+                                "vazba": "prob",
+                                "roky": "† 1759",
+                                "profil": "carl_joseph_1759"
+                              },
+                              {
+                                "jmeno": "Maria Magdalena",
+                                "stav": "prob",
+                                "vazba": "prob",
+                                "roky": "† 1762",
+                                "profil": "maria_magdalena_1762"
+                              },
+                              {
+                                "jmeno": "dcera",
+                                "stav": "prob",
+                                "vazba": "prob",
+                                "roky": "† 1763",
+                                "profil": "dcera_1763"
+                              }
+                            ],
+                            "profil": "joannes_caspar_1713"
+                          },
+                          {
+                            "jmeno": "Anna Rosina",
+                            "stav": "doc",
+                            "vazba": "doc",
+                            "roky": "1716",
+                            "profil": "anna_rosina_1716"
+                          }
+                        ],
+                        "profil": "christian_ml_1681"
+                      }
+                    ],
+                    "profil": "christian_st_1643",
+                    "popis": "syn (1708)",
+                    "pozn": "měšťan ve Dvorcích, 1676 přísežný mladé rady; syn kunčického rychtáře – dědický díl 1708 „dem Christian Güller auff Hoff“, 1717 jeho dědicové, 1727 vdova",
+                    "manzel": "× Anna Maria († 1741, 96 let ?)"
+                  },
+                  {
+                    "jmeno": "Friedrich Wilhelm I. Giller",
+                    "stav": "lit",
+                    "roky": "1651?–1728?",
+                    "pozn": "správce (Amtmann) v Karlovci, od 1694 „Haubtman“ (vojenská hodnost – Gotha: „vormals kaiserl. Hauptmann“); Karlovec patřil do 1693 vévodovi Silviu Friedrichovi Württembersko-Olešnickému, pak Strattmannům, od 1699 Lichtenštejnům; děti křtěny ve Dvorcích 1688–1699 (kmotry byli komtuři řádu)",
+                    "manzel": "× Anna Marie",
+                    "popis": "syn (1688, 1706)",
+                    "deti": [
+                      {
+                        "jmeno": "Magdalena",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "manzel": "× 27. 1. 1692 Karlovec Frantz Hon (?), syn Johanna Hanse ze Šternberka",
+                        "profil": "magdalena_1692"
+                      },
+                      {
+                        "jmeno": "Friedrich Wilhelm II.",
+                        "stav": "doc",
+                        "roky": "křest 6. 4. 1688 – † pravděpodobně do 5. 5. 1750",
+                        "pozn": "císařský podplukovník; totožnost s křtěncem 1688 velmi pravděpodobná",
+                        "manzel": "× Anna Marie",
+                        "deti": [
+                          {
+                            "jmeno": "Kristián Matyáš Antonín z Gillernů",
+                            "stav": "doc",
+                            "roky": "* 16. 5. 1723 Lodi – † 25. 7. 1793 Koryčany",
+                            "pozn": "podplukovník; rytíř 1764, svobodný pán 1766; po Karlu Josefovi zdědil Koryčany",
+                            "profil": "kristian",
+                            "deti": [
+                              {
+                                "jmeno": "Maria Theresia Carolina",
+                                "stav": "doc",
+                                "vazba": "doc",
+                                "roky": "* 31. 5. 1766 – † 15. 7. 1766 Vídeň",
+                                "profil": "maria_theresia_1766"
+                              },
+                              {
+                                "jmeno": "Marie Josefa z Gillernů",
+                                "stav": "doc",
+                                "pozn": "zdědila Koryčany (1793)",
+                                "manzel": "× Konstantin svobodný pán Münch von Bellinghausen",
+                                "roky": "* 9. 7. 1767 Vídeň",
+                                "vazba": "doc",
+                                "profil": "marie_josefa_1767"
+                              },
+                              {
+                                "jmeno": "Maria Antonia Josepha",
+                                "stav": "doc",
+                                "vazba": "doc",
+                                "roky": "* 24. 8. 1769 Vídeň",
+                                "profil": "maria_antonia_1769"
+                              },
+                              {
+                                "jmeno": "Carolus Borromaeus („Karl Jos.“)",
+                                "stav": "doc",
+                                "vazba": "doc",
+                                "roky": "* 29. 4. 1773 Vídeň – † 21. 11. 1783 (?)",
+                                "profil": "carolus_borromaeus_1773"
+                              }
+                            ],
+                            "manzel": "× Karolina z Locella († 1805 Koryčany)"
+                          }
+                        ],
+                        "id": "fw2",
+                        "vazba": "doc",
+                        "profil": "fw2"
+                      },
+                      {
+                        "jmeno": "Johanna",
+                        "stav": "prob",
+                        "vazba": "prob",
+                        "roky": "křest 29. 11. 1689",
+                        "pozn": "snad totožná s Johannou Charlottou St…ngerovou (?), rozenou von Gyllar (?), pohřbenou 15. 5. 1747 v Trachenbergu, kde se 1743 ženil její bratr Carl Ludwig – nejisté",
+                        "profil": "johanna_1689"
+                      },
+                      {
+                        "jmeno": "Maria Apollonia",
+                        "stav": "prob",
+                        "vazba": "prob",
+                        "roky": "křest 21. 8. 1691",
+                        "profil": "maria_apollonia_1691"
+                      },
+                      {
+                        "jmeno": "Maria R. Josepha",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 17. 3. 1694",
+                        "pozn": "kmotr Maximilian Rudolph Freiherr von Westernach (?), rytíř a komtur řádu německých rytířů",
+                        "profil": "maria_r_1694"
+                      },
+                      {
+                        "jmeno": "Maria Theresia",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 20. 11. 1695",
+                        "profil": "maria_theresia_1695"
+                      },
+                      {
+                        "jmeno": "Carl Joseph (Joseph Carl) Giller",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 25. 9. 1696 Karlovec",
+                        "pozn": "1723 sekretář knížete z Lichtenštejna ve Vídni (Sinapius: v Opavě a Krnově); nezaměňovat s příbuzným Karlem Josefem, pánem Koryčan",
+                        "manzel": "× duben 1723 Vídeň Joanna Magdalena von Mohr z Bolzana",
+                        "profil": "carl_joseph_1696"
+                      },
+                      {
+                        "jmeno": "Maria Elisabeth",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 23. 2. 1698",
+                        "profil": "maria_elisabeth_1698"
+                      },
+                      {
+                        "jmeno": "Hans Peter",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 19. 1. 1699 Karlovec",
+                        "pozn": "v matrice „Hans Peter“ (dříve čteno Hans Wilhelm); nejspíš Johann Peter, roku 1723 praporčík pluku barona Geyera (Sinapius)",
+                        "profil": "hans_peter_1699"
+                      },
+                      {
+                        "jmeno": "Johann Carl Ludwig",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "pozn": "1723 dobrovolník v armádě (Sinapius)",
+                        "manzel": "× 5. 2. 1743 Trachenberg Johanna Leonora, dcera radního z Winzigu Johanna Carla Eberta (?)",
+                        "profil": "johann_carl_1743"
+                      }
+                    ],
+                    "id": "fw1",
+                    "profil": "fw1",
+                    "vazba": "doc"
+                  },
+                  {
+                    "jmeno": "Franz Leopold Giller",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "pozn": "Otec již 1690. Poštmistr a purkmistr ve Dvorcích (podpisy 1698–1720); 1735 „bývalý poštmistr ve Dvorcích“. Syn kunčického rychtáře – dědický díl 1713.",
+                    "manzel": "× Susanna (doložena 1690–1709)",
+                    "deti": [
+                      {
+                        "jmeno": "Maria Elisabeth",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "manzel": "× 7. 9. 1705 Martinus Maximilianus Sefftig (?), hejtman šternberského panství",
+                        "profil": "maria_elisabeth_1705"
+                      },
+                      {
+                        "jmeno": "Karel Josef (Johann Karl Joseph) svobodný pán z Gillernů",
+                        "stav": "doc",
+                        "vazba": "prob",
+                        "roky": "křest 6. 2. 1690 Dvorce (?) – † 11. 8. 1762 Vídeň",
+                        "pozn": "lichtenštejnský a císařský dvorní rada, svobodný pán 1732, od 1742 pán Koryčan. Že je totožný s Hansem Carlem pokřtěným 1690 jako synem Franze Leopolda, je velmi pravděpodobné (Vídeň 1722 „narozen v Hofu“, věk 70 let při úmrtí 1762, Olomouc 1704 „Hoffensis“); výslovný doklad otcovství chybí.",
+                        "manzel": "× Maria Josefa roz. von Fellner",
+                        "profil": "karel_josef"
+                      },
+                      {
+                        "jmeno": "Anna Rosina",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 27. 2. 1694",
+                        "manzel": "× 18. 1. 1712 Johann Anton Knapp, hejtman v Opavě",
+                        "profil": "anna_rosina_1694"
+                      },
+                      {
+                        "jmeno": "Joanna Theresia",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 11. 7. 1697",
+                        "pozn": "snad × 1716 J. S. Schirmer, lesní jezdec ve Šternberku",
+                        "profil": "joanna_theresia_1697"
+                      },
+                      {
+                        "jmeno": "Maria Johanna",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "8. 7. 1706 – † 9. 7. 1706",
+                        "profil": "maria_johanna_1706"
+                      },
+                      {
+                        "jmeno": "Frantz Philipp",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 2. 5. 1709",
+                        "profil": "frantz_philipp_1709"
+                      }
+                    ],
+                    "profil": "franz_leopold",
+                    "popis": "syn (1713)",
+                    "roky": "† 1720–1724"
+                  },
+                  {
+                    "jmeno": "Marianna",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "pozn": "† před 1706; děti v Kreuzbergu (1716 přes rychtáře Carla Ochs… z Creutzbergu)"
+                  },
+                  {
+                    "jmeno": "Elisabeth",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "manzel": "× Georg Hampel, rychtář v Raudenbergu"
+                  },
+                  {
+                    "jmeno": "Susanna",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "pozn": "rychtářka; 1720 „Hauschiltin (?) Erben“"
+                  },
+                  {
+                    "jmeno": "Barbara",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "pozn": "rychtářka v Petersdorfu"
+                  },
+                  {
+                    "jmeno": "Magdalena",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "manzel": "× Lorentz Schl… (Schneider ?), Lautsch"
+                  },
+                  {
+                    "jmeno": "Anna Justina",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "křest 12. 12. 1685 Kunčice – doložena 1741",
+                    "pozn": "nejmladší dcera, z 2. manželství (matka Marianna)",
+                    "manzel": "× 1) 1701 Johann Georg Heinrich, rychtář v Kunčicích; × 2) Heinrich Werner"
                   }
                 ],
                 "nase": true,
@@ -6487,103 +6632,9 @@
         ]
       },
       {
-        "nadpis": "Gillerové ve Dvorcích – měšťané a řemeslníci",
-        "text": "Matriky Dvorců u Bruntálu 1688–1787. U hlavních rodin jsou zápisy doložené, u ostatních vazeb jde o pravděpodobné spojení. Měšťanští Gillerové tvořili jednu rodinnou a kmotrovskou síť s poštmistrem Franzem Leopoldem (svědectví, společní kmotři Loserthovi, Poltzerovi a Zimmerovi); s rodinou Friedricha Wilhelma I. ze sousedního Karlovce, která si brala za kmotry komtury Řádu německých rytířů, spojeni nebyli. Jak spolu obě rodiny souvisejí, zatím nevíme.",
+        "nadpis": "Další Gillerové ve Dvorcích – zatím nenapojení",
+        "text": "Matriky Dvorců u Bruntálu 1688–1787. Christian st. a poštmistr Franz Leopold jsou podle kunčické gruntovní knihy (1706–1735) synové kunčického rychtáře a jsou proto v hlavním stromu. Zde zůstávají dvorečtí Gillerové, jejichž otce zatím neznáme – nejspíš vnuci rychtáře po Christianovi nebo Franzi Leopoldovi: Franciscus Leopold (doložen 1712–1732, otec Augustina a děd Ignáce Leopolda „von Lilienfeld“), František ml. a další.",
         "uzly": [
-          {
-            "jmeno": "Christian Giller st.",
-            "stav": "prob",
-            "vazba": "prob",
-            "roky": "asi 1643 – † 7. 7. 1711 Dvorce",
-            "deti": [
-              {
-                "jmeno": "Elisabeth",
-                "stav": "prob",
-                "vazba": "prob",
-                "manzel": "× 15. 11. 1688 Michael Titz (?)",
-                "profil": "elisabeth_1688"
-              },
-              {
-                "jmeno": "Susanna",
-                "stav": "prob",
-                "vazba": "prob",
-                "manzel": "× 15. 11. 1689 Hans Georg Klebl (?)",
-                "profil": "anna_1689"
-              },
-              {
-                "jmeno": "Christian Giller ml.",
-                "stav": "doc",
-                "vazba": "doc",
-                "roky": "asi 1681 – † 17. 8. 1755",
-                "pozn": "měšťan ve Dvorcích",
-                "manzel": "× 1) 1708 Maria Magdalena Wunderlich, × 2) 1749 Rosina, vdova Krone z Májůvky",
-                "deti": [
-                  {
-                    "jmeno": "Maria Elisabeth",
-                    "stav": "doc",
-                    "vazba": "doc",
-                    "roky": "křest 30. 11. 1709",
-                    "profil": "maria_elisabeth_1709"
-                  },
-                  {
-                    "jmeno": "Anna Maria",
-                    "stav": "prob",
-                    "vazba": "prob",
-                    "roky": "1711–1713",
-                    "profil": "anna_maria_1711"
-                  },
-                  {
-                    "jmeno": "Joannes Caspar Giller",
-                    "stav": "prob",
-                    "vazba": "prob",
-                    "roky": "křest 22. 11. 1713 – † 30. 7. 1770",
-                    "pozn": "tkadlec; křest čten „Franz (?) Caspar“",
-                    "manzel": "× 1) Anna Maria († 1757), × 2) 1751 (?) Anna Maria Krumpholtz, × 3) 1757 Anna Rosa Krones",
-                    "deti": [
-                      {
-                        "jmeno": "Anna Maria",
-                        "stav": "prob",
-                        "vazba": "prob",
-                        "manzel": "× 1770 Franz Kolbe, tkadlec",
-                        "profil": "anna_maria_1770"
-                      },
-                      {
-                        "jmeno": "Carl Joseph",
-                        "stav": "prob",
-                        "vazba": "prob",
-                        "roky": "† 1759",
-                        "profil": "carl_joseph_1759"
-                      },
-                      {
-                        "jmeno": "Maria Magdalena",
-                        "stav": "prob",
-                        "vazba": "prob",
-                        "roky": "† 1762",
-                        "profil": "maria_magdalena_1762"
-                      },
-                      {
-                        "jmeno": "dcera",
-                        "stav": "prob",
-                        "vazba": "prob",
-                        "roky": "† 1763",
-                        "profil": "dcera_1763"
-                      }
-                    ],
-                    "profil": "joannes_caspar_1713"
-                  },
-                  {
-                    "jmeno": "Anna Rosina",
-                    "stav": "doc",
-                    "vazba": "doc",
-                    "roky": "1716",
-                    "profil": "anna_rosina_1716"
-                  }
-                ],
-                "profil": "christian_ml_1681"
-              }
-            ],
-            "profil": "christian_st_1643"
-          },
           {
             "jmeno": "Franciscus Leopold Giller",
             "stav": "doc",

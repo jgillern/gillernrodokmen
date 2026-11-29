@@ -243,3 +243,28 @@ Některé kroky plánu už byly dříve hotové:
 5. Josef a Johanna: přečíst „Pominetz“.
 6. Heisig/Heysiger v Břehu.
 7. Dvorce (doplněk).
+
+---
+
+## Doplněk k tématu 5 – jak potvrdit, že Karel Josef byl synem Franze Leopolda (29. 11. 2026)
+
+**Co máme:**
+- křest „Hans Carl“ 6. 2. 1690 ve Dvorcích, syn Franze Leopolda (jen pozdější opis matriky);
+- vídeňské ohlášky 1722 „narozen v Hofu na Moravě“;
+- věk 70 let při úmrtí 1762 (Wiener Diarium);
+- Olomouc 1704–1707 „Carolus Güller, Hoffensis“.
+
+**Proti** stojí Sinapius 1728 (syn Friedricha Wilhelma I.) a jedna věcná námitka: roku 1721 si Karel Josef nechal potvrdit šlechtictví podle listu z roku 1700. Ten byl vydán jen bratřím Christophu Heinrichovi a Friedrichu Wilhelmovi I., ne Franzi Leopoldovi.
+- Proti Sinapiovi mluví to, že Friedrich Wilhelm I. měl vlastního syna Carla Josepha (* 1696, roku 1723 lichtenštejnský sekretář ve Vídni, svědkem na jeho svatbě byl právě Karel Josef). Křest Hans Carla (únor 1690) se navíc nevejde mezi děti Friedricha Wilhelma (Johanna 29. 11. 1689).
+- Opřít potvrzení šlechtictví o list strýců mohl i synovec. Plné znění spisu RAA 143.33 online není.
+
+**Online cesty k výslovnému doloženému otcovství:**
+
+| Krok | Pramen | P | V |
+| --- | --- | --- | --- |
+| a | **Dvorce, Dv I 1 (1706–1755):** pohřeb Franze Leopolda (1720–1724, může jmenovat syna), svatba sestry Anny Rosiny × Johann Anton Knapp (18. 1. 1712, svědek „der Braut Bruder“?), křty dětí sourozenců a Franciscus Leopold (1712–1732) – Karel Josef jako kmotr či svědek s označením „Bruder“, „Vetter“ | ZA Opava (prohlížeč; dnes dočasně blokováno) | střední | střední |
+| b | **Vídeňský protokol ohledání mrtvých 1762** (Totenbeschauprotokoll, Wiener Stadt- und Landesarchiv) – zda je online a zda uvádí rodiště | WStLA / FamilySearch | nízká–střední | střední |
+| c | **Katalog ÖStA k RAA 143.33** (1721) – zda popis jmenuje otce nebo odkaz na strýce | archivinformationssystem.at | nízká | střední |
+| d | **„Franciscus Giller, Moravus, Hoffensis“** (Olomouc 1697–1705) – bratr Karla Josefa? Kmotrovství nebo zápis ve Dvorcích | Dv I 1, edice | nízká | malý |
+
+**Doporučení:** spojit krok a s Dvorci (Augustin, pohřby Gillerů) do jednoho zadání, až archiv ZA Opava zase pustí. Kroky b a c jsou krátké, zvládne je Sonnet.

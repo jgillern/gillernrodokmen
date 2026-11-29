@@ -51,7 +51,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1-2 | **Zbytek válečné rady a dvorské komory:** Hoffinanz 1740–1745 rubriky Brandeis, Kladrub, Zbirow, Böhmen, Jägerei/Forst; HF 1747–1748 pod G; HKR Justiz-Protokolle 1744–1749 (povolení sňatku); HKR rejstříky „Daun“ a „Königsegg“ 1745–1749 | 1 | nízká | střední | Hungaricana | Opus | **připraveno** (`zadani_lokalni_hofkriegsrat_zbytek_1740_1749.md`) |
+| T1-17 | **Personální stav české komorní myslivosti 1743–1750** (Poděbrady, Brandýs, Pardubice, Zbiroh): jsou online seznamy myslivců a lesníků, platové listy, „Statum“ 1743? – NA Praha (Česká komora, eBadatelna NA, VadeMeCum), SOA Praha (velkostatky Poděbrady, Brandýs), SOA Zámrsk (Pardubice), literatura (Kopecký 1924, Hellich, dějiny poděbradských lesů) | 1 | nízká až střední | malý až střední | katalogy NA a SOA, Kramerius | Sonnet | nové |
 | T1-3b | Drobné zbytky ke kmotrům: dvě Johanny z vesnic nymburské farnosti (rejstřík knihy D: „Hlaw…čková“ 1721, „Hlawsová“ 1722); lékárnice Barbora Englová (Nymburk, 1795); oddavky Poděbrady 1756–1770 bez rejstříku (Alžběta Hoffmannová) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
 | T1-6 | Stínava – pohřby 1728–1744 (kandidátka Johanna Nerlichová * 1724) | 1 | nízká | střední | FamilySearch | Opus | nové |

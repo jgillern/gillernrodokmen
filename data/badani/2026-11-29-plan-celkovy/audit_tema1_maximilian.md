@@ -213,7 +213,8 @@ Zkratky metod:
 | Stínava – pohřby | D1492 s. 129–133, 157–167 | 1/1724–4/1728; 2/1744–12/1758 | S | Bez obou Johann. **Strany 134–156 (1728–1744) nečteny. Strany 146–147 (pohřeb J. Bernharda 1741) nečitelné.** | 867, „pohreby-vitkov“ |
 | Lissa (Leśnice) | DGS 8019018 | oddavky 1750–1766 | zamčeno | – | 983, „stinava-vitkov“ |
 | Köben, Guhrau (2 filmy), Guhren, Steinau | DGS 8099898, 8244717, 8244797, 8086252, 8240995, 8241028 | sňatky 1743–1748 | S (obě strany) | Bez Gillera. Nečitelné Köben 1746 č. 16–19 a Guhren č. 6. | 643 |
-| **Heinzendorf, Thiergarten (kat.), Wohlau (ev.)** – doplněno 29. 11. (č. 1042) | DGS 7993698 (Tr. 1718–1749/1750, otevřené), DGS 102649857 (ev. 1568–1749, otevřené) | – | K | **Nečteno** – tvrzení č. 643, že katolické fary okolí jsou prošlé, neplatí; krok T1-11 | 1042 |
+| **Heinzendorf, Thiergarten (kat.)** | DGS 7993698 | sňatky 1738 – 1747/48 (H) a 4/1749 (T); křty 1738–1743; pohřby 1738–1750 | S | Bez Gillera (č. 1047). Křty končí 1743. | 1047 |
+| Wohlau (ev.) | DGS 102649857 | jen 1568–1734 | K | 1735–1749 na FS zatím nenalezeno → T1-13 | 1047 |
 | Herrnstadt | D 391, DGS 7993881 | křty 1737–1750 | S | Bez Josefa. Zjištěn lesní personál: Leinert, Habony, Strauß, Frentzel, fořt ve Woydnigu. Sňatky a pohřby se na filmu najít nepodařilo. | 822, 830, 831; 823, 826 (inventáře) |
 | Leubus, Raudten, Stroppen, Auras | – | – | K / nečteno | Leubus nemá na FS pro tato léta sňatky. Ostatní nečteny (revize 7, 4.1). | 638, revize 7 |
 | **Velký Hlohov** – kolegiáta (Dóm) | D 218, DGS 7993885 | **oddavky 1736 – I/1750** | S | Bez Gillera i Nerlicha | 650, 983, 27-11 hlohov-kuncice, 27-11 navazani |

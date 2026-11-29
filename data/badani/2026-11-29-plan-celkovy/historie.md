@@ -11,7 +11,6 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T2-1 | **Text šlechtického listu 1700 – je online?** Saalbuch CV (105) a majestátní knihy NA, ÖStA RAA 143.33 a 143.35 – jen ověřit digitalizaci, nic neobjednávat | 2, 3b | nízká | rozhodující | NA, ÖStA (katalogy) | Sonnet | **hotovo** (č. 1035): v prověřených místech text online není; nový pramen – intimát 1. 10. 1732 |
 | 2c | Roudno sirotčí sn. 7–130 (oddíly 1590–1618, platby 1620–1646) | 2 | velmi nízká | velký | FamilySearch | Opus | nové, k zadání |
 | 2d | Šternberk – matriky 1640–1670 (sňatek koláře Christopha Gillgera 12/1650, křty jeho dětí; Gillerové před 1646, sahají-li matriky tak daleko) | 2 | nízká | střední | ZA Opava (až po kroku 9) | Opus | nové, k zadání |
 | 3b | Hlohov před 1646 – existují v katalogu FS starší knihy (křest Johanna Adama, sňatek Adama × Hedwig)? Dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | nové, k zadání |
@@ -38,6 +37,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-1 | **Text šlechtického listu 1700 – je online?** Saalbuch CV (105) a majestátní knihy NA, ÖStA RAA 143.33 a 143.35 – jen ověřit digitalizaci, nic neobjednávat | 2, 3b | nízká | rozhodující | NA, ÖStA (katalogy) | Sonnet | **hotovo** (č. 1035): v prověřených místech text online není; nový pramen – intimát 1. 10. 1732 |
 | 1 | Úklid plánu a dat podle revize (čtení „in Schlesien“, roky narození, stupně jistoty, historie plánu zvlášť) | vše | vysoká | střední | – | cloud | **hotovo** (č. 1021) |
 | 2 | Rychtář před 1646 – 2. kolo (Bílčice, Beroun, Šternberk, Dvorce 1597–1622) | 4d, 2, 3b | – | – | FamilySearch | Opus | **hotovo, negativní** (č. 1026): Giller před 1646 nikde; Balcar → Lorentz výslovně nedoloženo → Balcar a Manda jen domněnka; téma 2 zůstává otevřené – další online cesty viz 2b |
 | 2b | Zbytky k rychtáři: Ondrášov, Herčivald, Roudno, Dvorce 1622–1640, šternberský Gillger | 2 | – | – | FamilySearch | Opus | **hotovo, v prošlých knihách negativní** (č. 1030); „Michel Bilg“ ověřen jako B; nová síť Bartschů (Ondrášov, Dvorce) |

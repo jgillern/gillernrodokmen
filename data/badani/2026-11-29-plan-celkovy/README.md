@@ -45,13 +45,13 @@ Podklad: soupisy [audit_tema1_maximilian.md](audit_tema1_maximilian.md) a [audit
 - Nepřečtené zůstaly zápisy kunčické gruntovní knihy 1637–1646 a těla kunčického oddílu berounské knihy – rychtář se tam mohl objevit ještě před koupí (svědek, ručitel, věřitel).
 - Nevyužitá stopa: **Joannes Carolus Giller „Moravus Altstadiensis“** (Olomouc 1652, * asi 1635) – Giller z „Altstadtu“ jen o generaci mladší než rychtář. Dále Jeremiáš Giller v Jaktaři (1657/1676), Urban …iler v Opavě (1646/1650), Jacob „gilgen“ ve Vítkově (1651), kolář Gillger ve Šternberku (1650).
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu List 1700 online)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Slezské knihy online)
 
 Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku. Pořadí v rámci tématu = doporučené.
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1-1 | **Chybějící slezské knihy – jsou online jinde?** Hlohov městská fara a sv. Mikuláš (O, N 1736–1757), Winzig kat. i ev. (1713–1765), Wohlau 40. léta, Lissa O 1750; szukajwarchiwach, metryki.genealodzy.pl, Matricula, AAWr | 1 | střední (že něco je) | velký | polské archivy online | Sonnet | **připraveno** (`zadani_lokalni_slezske_knihy_online_sonnet.md`) |
+| T1-1b | **Winzig a Gimmel – kde jsou knihy dnes?** Katalog FamilySearch (a filmy z Berlína / Lipska): Winzig kat. 1708–1765, Winzig ev. a Gimmel ev. 1736–1750, Kunzendorf (Kr. Glogau) ev. 1741–; sousední kat. fary Heinzendorf, Thiergarten, Wischütz 1736–1758; ověřit „fehlt“ na skenu soupisu 1902 (Wohlau s. 76, Glogau s. 17, Winzig s. 75) | 1 | nízká až střední | velký | FamilySearch, SBC | Sonnet | nové |
 | T1-2 | **Dvorská válečná rada 1740–1749 a Hoffinanz 1740–1745 – roční rejstříky G/Gi/Gy:** Maximilián a Friedrich Giller → pluk → plukovní matriky | 1 | nízká až střední | velký | Hungaricana | Opus | **připraveno** (`zadani_lokalni_hofkriegsrat_1740_1749.md`) |
 | T1-3 | **Kmotři jako klíč k Johanně** – rozbor z dat hotov (cloud); ověřit: rodina lesmistra Jana Hoffmanna (Alžběta 2× kmotra), nymburské kmotry Knoblochová (1753) a Englová (1795), kmotry u Josefa 1791 a 1797, „panna Anna“ 1759 | 1 | nízká | velký | eBadatelna, ARON | Opus | **připraveno** (`zadani_lokalni_kmotri_johanna.md`) |
 | T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
@@ -88,6 +88,6 @@ Tschammer a Gallas (stojí na rodopisu 1884, který se u otce mýlí); akt 1707 
 | NA, Česká dvorská kancelář IV D 1, kart. 433 („Giller 1700, Gillern 1726, 1732“); ÖStA RAA 143.33 a 143.35 | text šlechtických listů: zásluhy a původ otce a děda (témata 2, 3b, 5) |
 | NA, Zemský soud: pozůstalost Maxmiliána z Gillern (V 157, kart. 856), „Josef z Gillern VII A 385“ | dědici s věkem, možná svatební smlouva (téma 1) |
 | NA, Česká finanční prokuratura inv. 1199 | dědictví 1778 a 1783 |
-| Arcidiecézní archiv Vratislav | dispens 1684 (Hertzel), případně Maximiliánův sňatek |
+| Arcidiecézní archiv Vratislav (AAWr) | dispens 1684 (Hentschel); originály Krehlau MB.289 (O 1736–1759, N 1736–1773), Deutsch Lissa MB.505.TR.b (O 1750–1766), Głogów MB.188 (O 1725–1794) – jen čítárna nebo placená rešerše |
 | FamilySearch jen ve středisku: Hlubčice 1648–1679; Lissa 1750–1766 | Georg Anton Bartsch; Nerlichové |
 | ZA Opava: fond Zukal, opavské kupní knihy 1640–1647 | Lilienfeldové |

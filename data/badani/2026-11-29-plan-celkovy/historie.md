@@ -37,6 +37,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-1 | **Chybějící slezské knihy – jsou online jinde?** Hlohov městská fara a sv. Mikuláš (O, N 1736–1757), Winzig kat. i ev. (1713–1765), Wohlau 40. léta, Lissa O 1750; szukajwarchiwach, metryki.genealodzy.pl, Matricula, AAWr | 1 | střední (že něco je) | velký | polské archivy online | Sonnet | **hotovo** (č. 1037): online mimo FS nic; Wohlau 1722–1755 a Glogau městská fara O 1736–1758 chyběly už 1902; Krehlau, Lissa, Głogów MB.188 jen v AAWr offline |
 | T2-1 | **Text šlechtického listu 1700 – je online?** Saalbuch CV (105) a majestátní knihy NA, ÖStA RAA 143.33 a 143.35 – jen ověřit digitalizaci, nic neobjednávat | 2, 3b | nízká | rozhodující | NA, ÖStA (katalogy) | Sonnet | **hotovo** (č. 1035): v prověřených místech text online není; nový pramen – intimát 1. 10. 1732 |
 | 1 | Úklid plánu a dat podle revize (čtení „in Schlesien“, roky narození, stupně jistoty, historie plánu zvlášť) | vše | vysoká | střední | – | cloud | **hotovo** (č. 1021) |
 | 2 | Rychtář před 1646 – 2. kolo (Bílčice, Beroun, Šternberk, Dvorce 1597–1622) | 4d, 2, 3b | – | – | FamilySearch | Opus | **hotovo, negativní** (č. 1026): Giller před 1646 nikde; Balcar → Lorentz výslovně nedoloženo → Balcar a Manda jen domněnka; téma 2 zůstává otevřené – další online cesty viz 2b |

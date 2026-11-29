@@ -51,7 +51,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1-18 | **Rejstříky Národního archivu ke komorním panstvím** (VadeMeCum, skeny otevře Jan klikem): NAD 184 IV/2 jmenný a věcný rejstřík 1523–1749 (89 skenů); NAD 178 rejstřík Culkové pro 1740–1749; inventář ČG-Cam 1748–1835 (254 skenů) – hledat Giller, Poděbrady, Brandýs, myslivost 1743–1750 | 1 | nízká až střední | malý | NA VadeMeCum (Jan klikne) | Sonnet | nové |
+| T1-18 | **Rejstříky Národního archivu ke komorním panstvím** (VadeMeCum, skeny otevře Jan klikem): NAD 184 IV/2 jmenný a věcný rejstřík 1523–1749 (89 skenů); NAD 178 rejstřík Culkové pro 1740–1749; inventář ČG-Cam 1748–1835 (254 skenů) – hledat Giller, Poděbrady, Brandýs, myslivost 1743–1750 | 1 | nízká až střední | malý | NA VadeMeCum (Jan klikne) | Sonnet | **připraveno** (`zadani_lokalni_na_rejstriky_komora_sonnet.md`) |
 | T1-3b | Drobné zbytky ke kmotrům: dvě Johanny z vesnic nymburské farnosti (rejstřík knihy D: „Hlaw…čková“ 1721, „Hlawsová“ 1722); lékárnice Barbora Englová (Nymburk, 1795); oddavky Poděbrady 1756–1770 bez rejstříku (Alžběta Hoffmannová) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
 | T1-6 | Stínava – pohřby 1728–1744 (kandidátka Johanna Nerlichová * 1724) | 1 | nízká | střední | FamilySearch | Opus | nové |

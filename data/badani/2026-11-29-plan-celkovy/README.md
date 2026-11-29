@@ -25,7 +25,7 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Dvorce)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupech Dvorce a Johanna)
 
 Tabulka se po každém výstupu aktualizuje v této podobě.
 
@@ -37,8 +37,9 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 | 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – téma 5 uzavřeno; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Keller uzavřen; ZA Opava zablokoval na sn. 858 |
 | 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání, po 3 |
 | 6 | **Hertzel – Vratislav** (`zadani_lokalni_hertzel_vratislav.md`): nejdřív jisté čtení příjmení, jmenný rejstřík a tisk; souvislé čtení křtů 1685–1688 jen tam, kam ukáže rejstřík | 4c | nízká (10–15 %) | střední | FamilySearch, tisk | Opus | **běží** |
-| 7 | **Johanna – oddavky dětí** (`zadani_lokalni_johanna_puvod.md`, roky opraveny): Eleonora × Clanner **1780–1781**; sňatky synů Jana Křtitele, Jana Bedřicha, Františka Ludvíka | 1 | nízká (asi 8 %) | velký | eBadatelna (prohlížeč), ARON | Opus | **běží** |
-| 8 | **Rejstříky far ostatních komorních panství 1743–1749**, jen G a K (Pardubicko, Zbirožsko aj. – které byly komorní, ověřit): křty Josef a Franz, oddavky Maximilián | 1 | nízká | velký | ARON, Porta fontium, eBadatelna | Sonnet | k zadání |
+| 7 | Johanna – oddavky dětí (`zadani_lokalni_johanna_puvod.md`) | 1 | – | – | eBadatelna, ARON | Opus | **hotovo, negativní** (č. 1023): rodné jméno v 14 zápisech není; oddavky Eleonory ani synů v Poděbradech, Nymburce, Kladrubech, Brandýse, St. Boleslavi nejsou |
+| 7b | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 (kde sloužil? šematismy, křty jeho dětí z 1. manželství) | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
+| 8 | **Rejstříky far ostatních komorních panství 1743–1749** (teď hlavní cesta k tématu 1), jen G a K (Pardubicko, Zbirožsko aj. – které byly komorní, ověřit): křty Josef a Franz, oddavky Maximilián | 1 | nízká | velký | ARON, Porta fontium, eBadatelna | Sonnet | k zadání |
 | 9 | **Lilienfeld – kdy se přídomek poprvé objeví:** Ignác Leopold Giller (* 1771 Dvorce, × 1803 Tršice, děti 1803–1805, úmrtí) a otec Augustin – „v. Lilienfeld“ před rokem 1822? K tomu jen pohřby Dv I 1 5/1734–1740 (Gillerové) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník; pauza 20–30 s mezi snímky) | Opus | **další na ZA Opava** – k zadání |
 | 10 | ~~Karel Josef – Tschugmell 1947~~ | 5 | – | – | – | – | **zbytečné** – otec doložen 1724 |
 | 10b | **Otec Franciscus Gillera ze Dvorců** (děd Ignáce Leopolda „v. Lilienfeld“): kniha kupních smluv Dvorců 1743–1776 (DGS 5121115) – převody domu č. 31 a „Frantz Giller der Ältere“; syn Christiana st. Franz Ignatz? | 3a | nízká | malý | FamilySearch | Opus | volitelné |

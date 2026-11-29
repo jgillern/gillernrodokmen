@@ -4415,8 +4415,8 @@
   "svazek": "hlohov_mesto_7993897",
   "druh": "O",
   "datum": "18. 5. 1695",
-  "nazev": "Velký Hlohov: sňatek Johanna Georga Langmittela (?), radního, a Kláry Terezie, dcery Jana Adama Nerlicha",
-  "shrnuti": "18. května 1695 byli na Dómu v kostele sv. Anny oddáni pan Johann Georg Langmittel (Langmüttel ?), doktor práv, přísežný královský úřední advokát, radní a městský hejtman Velkého Hlohova, a panna Clara Theresia, manželská dcera pana Joannese Adama Nerlicha, královského i knížecího biskupského dvorního soudce (?) Hlohovského knížectví. Svědek … Tränckel (?), registrátor dómské kapituly.",
+  "nazev": "Velký Hlohov: sňatek Johanna Georga Langemichela, radního, a Kláry Terezie, dcery Jana Adama Nerlicha",
+  "shrnuti": "18. května 1695 byli na Dómu v kostele sv. Anny oddáni pan Johann Georg Langemichel, doktor práv, přísežný královský úřední advokát, radní a městský hejtman Velkého Hlohova, a panna Clara Theresia, manželská dcera pana Joannese Adama Nerlicha, královského i knížecího biskupského dvorního soudce (?) Hlohovského knížectví. Svědek … Tränckel (?), registrátor dómské kapituly.",
   "strana": "D 236, Seite 170 rechts (Maius), snímek 276",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-JHXB",
   "pozn": "Index FamilySearch chybně uvádí rok 1795. Úřad otce je zkrácený („Hoffrichter“ nejisté, možné i „Hofmeister“); křty 1673 a 1675 ho jmenují „Bischöfflicher Hoffrichter“. Nalezl pomocník 28.–29. 11. 2026 (data/badani/2026-11-29-nerlich-hlohov). Výřez ověřen v cloudu."
@@ -4426,8 +4426,8 @@
   "svazek": "hlohov_mesto_7993897",
   "druh": "O",
   "datum": "15. 5. 1704",
-  "nazev": "Velký Hlohov: sňatek Ernsta Rudolfa z Mattuschky a Kláry Terezie, vdovy po Langmittelovi (roz. Nerlichové)",
-  "shrnuti": "15. května 1704 byli ve Velkém Hlohově oddáni vysoce urozený pan Ernst Rudolph von Mattuschka, vládní rada v Lehnici, a urozená paní Clara Theresia, vdova po panu Johannu Georgovi Langmittelovi, bývalém seniorovi rady tamtéž. Svědci nevyplněni.",
+  "nazev": "Velký Hlohov: sňatek Ernsta Rudolfa z Mattuschky a Kláry Terezie, vdovy po Langemichelovi (roz. Nerlichové)",
+  "shrnuti": "15. května 1704 byli ve Velkém Hlohově oddáni vysoce urozený pan Ernst Rudolph von Mattuschka, vládní rada v Lehnici, a urozená paní Clara Theresia, vdova po panu Johannu Georgovi Langemichelovi, bývalém seniorovi rady tamtéž. Svědci nevyplněni.",
   "strana": "D 237, Seite 71 rechts, snímek 354",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-JH7R",
   "pozn": "Otce nevěsty zápis neuvádí; totožnost s Klárou Terezií Nerlichovou plyne z jejího prvního sňatku 1695. Index FamilySearch chybně čte nevěstu „Cangrin“. Nalezl pomocník 28.–29. 11. 2026 (data/badani/2026-11-29-nerlich-hlohov)."
@@ -4574,5 +4574,27 @@
   "strana": "fol. 13v–14r, snímek 14",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94K-8CXR",
   "pozn": "Doklad, že Susanna, první manželka kunčického rychtáře Christopha Gillera († 1681/82), byla dcerou bílčického rychtáře Lorentze Bartsche a sestrou Christopha Bartsche – podíly ze splátek za otcovu rychtu. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-bilcice-bartschove), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "o_1669_hlohov_nerlich_heysiger",
+  "svazek": "hlohov_mesto_7993897",
+  "druh": "O",
+  "datum": "19. 2. 1669",
+  "nazev": "Velký Hlohov: sňatek Hanse Adama Nerlicha, biskupského dvorního soudce, a Eleonory Marie Heysigerové (?)",
+  "shrnuti": "19. února 1669 byli v městské farnosti ve Velkém Hlohově oddáni pan Hans Adam Nerlich, biskupský dvorní soudce, a panna Eleonora Maria, manželská dcera pana Christopha Maximiliana Heysigera (?), řádně ustanoveného úředníka (Amtmann) v Břehu. Svědci: pan Joachim Franz Grosser, purkmistr, a pan doktor Samuel Brechtel (?), městský lékař.",
+  "strana": "D 235 (oddaní 1651–1678), Seite 44",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-JZ88",
+  "pozn": "Pravděpodobní rodiče Cathariny Barbary Eleonory Nerlichové, matky Maximiliána z Gillernů. Rodiče ženicha zápis neuvádí. Příjmení nevěsty psáno „Heyßigers“ (?). Přečetl pomocník 28.–29. 11. 2026 (data/badani/2026-11-29-nerlich-hlohov-rodina), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "n_1695_hlohov_catharina_eleonora_nerlich_kmotra",
+  "svazek": "hlohov_mesto_7993887",
+  "druh": "N",
+  "datum": "21. 1. 1695",
+  "nazev": "Velký Hlohov: kmotrou „Catharina Eleonora geborene Nerlichin“",
+  "shrnuti": "21. ledna 1695 byla ve Velkém Hlohově pokřtěna dvojčata nádeníka Tomáše Zibschütze (?) a Kateřiny. U druhého dítěte byli kmotry „Catharina Eleonora geborene Nerlichin“, paní Maria Clara Feldová, manželka radního, a [pan] von Schliebenheim (?), císařský vrchní fiskál; u prvního mj. pan Heinrich Nerlich, praktikující advokát.",
+  "strana": "D 223, Seite 26 links, snímek 360 (DGS 7993887)",
+  "odkaz": "https://www.familysearch.org/search/catalog/8753",
+  "pozn": "Jediný dosud nalezený výskyt jména Catharina Eleonora Nerlich v Hlohově – jména sedí na Catharinu Barbaru Eleonoru, matku Maximiliána z Gillernů. Zápis neuvádí, čí je dcera; pokud by se narodila kolem 1692, byla by kmotrou ve dvou letech, takže se spíš narodila dřív, než udává věk při pohřbu (1736, 44 let). Stopa, ne důkaz. Přečetl pomocník 28.–29. 11. 2026 (data/badani/2026-11-29-nerlich-hlohov-rodina), výřez ověřen v cloudu."
  }
 ]

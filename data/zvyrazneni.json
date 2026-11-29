@@ -5350,5 +5350,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1669_hlohov_nerlich_heysiger": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1695_hlohov_catharina_eleonora_nerlich_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

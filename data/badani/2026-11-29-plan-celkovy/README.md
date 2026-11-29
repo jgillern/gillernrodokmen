@@ -171,3 +171,24 @@ Některé kroky plánu už byly dříve hotové:
 | 4 | **Nové: Bartschové von Sternegg** – vztah Jiřího Antonína (šlechtictví 1695) a Heinricha Honoria k bílčickým Bartschům, hlubčické a krnovské matriky, list 1695 (katalog ÖStA/NA) | střední | střední–velký | navazuje na erb; může nepřímo propojit obě gillerovské větve s Susanninou rodinou |
 | 5 | Augustin Giller a Lilienfeld ve Dvorcích | střední | malý–střední | téma 3 ztratilo na váze |
 | 6 | Univerzity | nízká | střední | online končí, dál jen Jan v knihovně (HathiTrust, rejstříky Vídeň IV–VI) |
+
+---
+
+## Přehodnocení po 2. výstupu (Bílčice a Dvorce) – 29. 11. 2026
+
+**Co přibylo:**
+- **Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Christopha Bartsche**, vedle jeho dcer (Magdalena výslovně „Christoph Bartsch Tochter“). Je tedy nejspíš Susannin synovec a bratranec Friedricha Wilhelma I.
+- Tím se vysvětluje shoda erbů i kmotrovství 1718. Téma 4 (Bartsch) je v podstatě rozluštěné o generaci dopředu. Pro téma 2 je to další nepřímá podpora, že rodina Christopha Heinricha byla s Bartschi úzce svázaná.
+- Starší bílčičtí fojtové: Balcar Borž (?) 1589–1609 a jeho děti. Jestli je Lorentz Bartsch synem Balcara (Wawra = Vavřinec), zůstává otevřené. Rozhodne převod rychty 1619–1628 na snímcích W55–W73.
+- Dvorce: archiv dočasně blokoval. Úkol zůstává.
+
+**Nové pořadí:**
+
+| Pořadí | Krok | P | V | Poznámka |
+| --- | --- | --- | --- | --- |
+| 1 | Kunčice 1701 (běží) | střední | velký | beze změny, stále nejbližší přímý doklad pro Christopha Heinricha |
+| 2 | Catharina v Hlohově (běží) | střední | velký | beze změny |
+| 3 | Bartschové von Sternegg (zadání) | **vysoká** | střední | posunuto: hledá už jen výslovné potvrzení (pohřeb Georga Antona) a jeho rodinu; doplněk do zadání vložen |
+| 4 | **Bílčice W55–W73 (a W11–W45): převod rychty 1619–1628, Lorenz Borž × Lorentz Bartsch** | střední | střední | prodloužení ženské linie do 1580; malé, levné zadání |
+| 5 | Dvorce Dv I 1 – Franz Leopold, Augustin (zopakovat, až archiv pustí) | střední | střední | nepřečteno kvůli blokaci |
+| 6 | Univerzity | nízká | střední | online končí |

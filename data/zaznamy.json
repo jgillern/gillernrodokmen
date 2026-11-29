@@ -4515,10 +4515,10 @@
   "druh": "J",
   "datum": "17. 7. 1700",
   "nazev": "Bílčice: dědictví po rychtáři Christophu Bartschovi – Friedrich Wilhelm Giller dědí „za svou zesnulou matku“",
-  "shrnuti": "17. července 1700 vyplatil nový bílčický rychtář podle kvitance z 10. 7. 1700, jménem všech dědiců Christopha Bartsche, pana Georga A. B. von Sterneck (Georg Anton Bartsch von Sterneck), všechny další dědice: na prvním místě „H. Friedrich Wilhelm Gillern, statt seiner Seel. Mutter“ – pana Friedricha Wilhelma Gillera za jeho zesnulou matku – 35 tolarů; dále Petera Schmida, Rosinu Kirchovou (?), dědice z Raudenbergu a Hertzogwaldu, paní ze Dvorců (Hof) s dětmi, rychtáře z Křišťanovic aj.",
+  "shrnuti": "17. července 1700 nechal nový bílčický rychtář přečíst kvitanci z 10. 7. 1700, podepsanou „im Nahmen der gesambten Christoph bartschischen 6 Erben, Herrn Georg A. B. v: Sterneck“ (jménem všech šesti dědiců Christopha Bartsche pan Georg Anton Bartsch von Sterneck), a vyplatil: „H: Friedrich Wilhelm Güllern, statt seiner sel: Mutter“ – pana Friedricha Wilhelma Gillera za jeho zesnulou matku – 35 tolarů; Petera Schmieda 25; Rosinu Kürschin (?) 25; Georga Rosse (?) z Roudna a Martina Hausottera z Lesů za jejich ženy 14; pana von Sterneck 56; dědice paní „von Hoffer (?)“ s dětmi 56; Rosinu Lostrin (?) ze Dvorců, Georga Hartela, rychtáře z Pfaffendorfu a Georga Hamplera (?) po 28 – celkem 379 tolarů.",
   "strana": "f. 154r, snímek W144 (oddíl „D. S. Christoph Bartschen Erbrichters Erben“ od f. 152, snímek W142: prodej rychty 15. 6. 1683)",
   "odkaz": "https://www.familysearch.org/search/film/007253597?i=143",
-  "pozn": "Matka Friedricha Wilhelma I. byla tedy z bílčické rychtářské rodiny Bartschů a roku 1700 už nežila. Jménem dědiců jednal Georg Anton Bartsch, roku 1695 povýšený „von Sterneck“ (hlubčický starosta) – odtud rodopisné „Susanne Bartsch von Sternegg“. Vztah Christopha Bartsche k Lorentzovi (nejspíš syn) zápis neuvádí. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-urbar-kuncice), výřez a čtení „Georg A. B. v. Sterneck“ ověřeny v cloudu."
+  "pozn": "Matka Friedricha Wilhelma I. byla tedy z bílčické rychtářské rodiny Bartschů a roku 1700 už nežila. Kromě Friedricha Wilhelma tu žádný Giller není. Šest vlastních dědiců Christopha Bartsche jmenuje gruntovní kniha (j_1700_bilcice_dedici_christopha_bartsche): Georg Anton von Sterneck je jedním z nich, vedle Christophovy dcery Magdaleny – nejspíš tedy Christophův syn. Nalezl pomocník 28. 11. 2026, přečteno znovu celé 29. 11. 2026 (data/badani/2026-11-29-bilcice-dvorce, výřezy 01–10); výřezy ověřeny v cloudu."
  },
  {
   "klic": "j_1664_urbar_kuncice_rychtar",
@@ -4640,5 +4640,27 @@
   "strana": "s. 645, sn. 328",
   "odkaz": "https://ebadatelna.soapraha.cz/d/10406/328",
   "pozn": "Týž Jan jako ženich z roku 1749 (Lautzenský); nejspíš Johanin bratr. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-lauzensti)."
+ },
+ {
+  "klic": "j_1700_bilcice_dedici_christopha_bartsche",
+  "svazek": "bilcice_grunt_7254148",
+  "druh": "J",
+  "datum": "1700–1709",
+  "nazev": "Bílčice: šest dědiců rychtáře Christopha Bartsche – mezi nimi Georg Anton Bartsch von Sterneck a dcera Magdalena",
+  "shrnuti": "V gruntovní knize Bílčic je pod kupní smlouvou rychty seznam „Erben“ (dědiců Christopha Bartsche, rychtáře do roku 1683): „Herr von Sterneckh“ 64, „Frau V: Hofferin und ihre Kinder“ 64, „Frau Rossina Losterin (?)“ (nadepsáno Stadtschreiber…, „in Hoff“ – ve Dvorcích) 95, „Frau Mariana Hartlin“ 95, „Frau Richterin von Pfaffendorff“ 95, „Georg Hampel wegen seinem Weibe“ 95, zbytek kupci Eliasi Göttigerovi. Na protější straně jsou splátky: 1704 „dem H: von Sterneck“; 1705 „dem H: Georg Antoni Bartsch von Sterneck, wegen Nacherbinnen deß sel: Contralors“ (za dědičky zesnulého kontrolora); 1704 Mariana Hartlová nebo její muž Georg; 1706 rychtář v Pfaffendorfu; 1707 „dem Georg Hampel Müllnern, wegen seines Weibs Magdalena nach dem Verst: Christoph Bartsch Tochter“ – mlynáři Jiřímu Hampelovi za jeho ženu Magdalenu, dceru zesnulého Christopha Bartsche; 1708 Elias Göttiger; 1709 „der Frau Sterneckin“. Sirotčí registr (W144) mluví o „gesambten Christoph bartschischen 6 Erben“, za něž kvitanci podepsal „Herr Georg A. B. v: Sterneck“.",
+  "strana": "sn. 19, levá strana (seznam dědiců) a fol. 19 (splátky 1702–1709)",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-8CCW",
+  "pozn": "Georg Anton Bartsch von Sterneck (purkmistr Hlubčic 1687, šlechtic 1695) stojí v řadě šesti dědiců vedle žen, z nichž Magdalena je výslovně „dcera Christopha Bartsche“ – velmi pravděpodobně byl tedy Christophovým synem, a tím synovcem Susanny Gillerové a bratrancem Friedricha Wilhelma I. Výslovné slovo „Sohn“ zápis nemá. Z toho plyne i shoda erbů Bartschů (1695) a Gillernů. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-bilcice-dvorce, výřezy 11–17), klíčové výřezy ověřeny v cloudu."
+ },
+ {
+  "klic": "j_1609_bilcice_balcar_borz_fojt",
+  "svazek": "bilcice_sirotci_7253597",
+  "druh": "J",
+  "datum": "10. 7. 1609",
+  "nazev": "Bílčice: po fojtovi Balcarovi Boržovi (?) – rychta s mlýnem prodána synovi Hanzlovi",
+  "shrnuti": "10. července 1609 na hradě Šternberku oznámili konšelé, že zesnulý fojt Balcar Borž (?) poručil rychtu s mlýnem o dvou kolech na Moravici dětem a matce; ti ji prodali jednomu z dětí, Hanzlovi, za 2000 zlatých (závdavek 500). Děti: synové Urban, Hanzl a Wawra (Vavřinec, Lorenz), dcery Dorota (manžel Anders Schindler) a Maryna (manžel Andres Mik (?)); vdova Manda má doživotní výměnek. Balcar je fojtem doložen 1589 a 1590. 22.–24. 2. 1619 skupuje díly sourozenců Hanzla, Doroty a Maryny „Lorenz Borž (?), fogt“.",
+  "strana": "W46 (f. 48v–49r), W48 (f. 50v–51r); W7, W9 (1589–1590)",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-F7C9",
+  "pozn": "Česky psané příjmení Borž/Berž (samohláska nejistá). Zda je fojt Lorenz Borž z roku 1619 totožný s Lorentzem Bartschem, rychtářem 1628–1651 (otcem Susanny Gillerové), není jisté: německý zápis z 22. 2. 1619 (W54) jmenuje v téže větě rychtáře „Lorenz ?orsch (?)“ a přísežného „Lorentz Bartsch“ jako dvě osoby. Převod rychty mezi lety 1619 a 1628 zatím přečten nebyl. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-bilcice-dvorce, výřezy 18–42)."
  }
 ]

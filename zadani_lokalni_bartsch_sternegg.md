@@ -21,7 +21,7 @@ Pravidla:
   - „H. Friedrich Wilhelm Gillern, statt seiner Seel. Mutter“, 35 tl.;
   - „Herrn von Sterneck“, 56 tl.;
   - „der Frauen von Hoff mit ihren Kindern“, 56 tl.;
-  - „**Georg Hartel von Löbschütz (?)**“, tedy z Hlubčic, 28 tl.;
+  - „Georg Hartel von Tröbschütz (?)“, 28 tl. (manžel Mariany Hartlové; spojení s Hlubčicemi se nepotvrdilo);
   - další.
 - **Georg Anton Bartsch:**
   - 1687 purkmistr v **Hlubčicích (Leobschütz, Głubczyce)**, podle herbáře 15 let v radě, pak zemský komisař v Krnově;
@@ -37,6 +37,16 @@ Pravidla:
 - olomoucká univerzitní matrika;
 - Bílčice W142–W146 (W144 znovu čte jiné zadání);
 - hlubčická farní kniha 1648–1679: na FamilySearch (DGS 008201914, 008022196) byla dosud zamčená nebo neověřená.
+
+**DOPLNĚK 29. 11. (po zadání Bílčice–Dvorce):** Bílčická gruntovní kniha (DGS 7254148, sn. 19) jmenuje **šest dědiců Christopha Bartsche**:
+- „Herr von Sterneckh“;
+- „Frau V: Hofferin und ihre Kinder“ (1705 „Nacherbinnen deß sel: Contralors“, peníze vybírá Georg Antoni Bartsch von Sterneck);
+- Rosina Losterin (?), „Stadtschreiber…“ ve Dvorcích;
+- Mariana Hartlin;
+- Richterin von Pfaffendorff;
+- Georg Hampel za ženu Magdalenu, „Christoph Bartsch Tochter“.
+
+Georg Anton je tedy **velmi pravděpodobně Christophův syn**. Chybí jen výslovné slovo. Úkol 1 proto hlavně hledá **výslovný doklad**: pohřeb s věkem a rodištěm („von Heidenpiltsch“) nebo údaj v literatuře. Hledej také jméno manžela „Hofferin“ a „kontrolora“.
 
 ## Pravidla výstupu
 - Výstup ulož do **nového souboru `Bartsch_Sternegg.md`**. Výřezy dej do **nové složky `Bartsch_Sternegg_snimky`** (ZIP, nejvýš 30 MB). MD posílej zvlášť.

@@ -9,6 +9,7 @@ Pravidla:
 - Když web chce CAPTCHA nebo přihlášení, požádej Jana. Nic neobcházej.
 - **Nic nekupuj, neobjednávej ani neodesílej a nikoho nekontaktuj.**
 - Mezi snímky dělej pauzu 5–10 vteřin. Nic hromadně nestahuj.
+- **Katalog a filmy otevírej jen ručně v prohlížeči, stránku po stránce. Žádná volání interního rozhraní (API) FamilySearch.**
 - Čti v plném rozlišení.
 - Na ZA Opava (digi.archives.cz) **nechoď**. Opavské matriky čti jen v kopiích na FamilySearch. Když je kniha jen na ZA Opava, zapiš ji (signaturu a roky) a pokračuj dál.
 

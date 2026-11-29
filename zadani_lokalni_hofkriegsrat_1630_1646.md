@@ -9,6 +9,7 @@ Pravidla:
 - Když web chce CAPTCHA nebo přihlášení, požádej Jana. Nic neobcházej.
 - **Nic nekupuj, neobjednávej ani neodesílej a nikoho nekontaktuj.**
 - Mezi stránkami dělej pauzu 5–10 vteřin. Nic hromadně nestahuj.
+- Stránky otevírej jen ručně v prohlížeči, jednu po druhé. Žádná volání interního rozhraní (API) a žádné skripty.
 - Na ZA Opava (digi.archives.cz) **nechoď**.
 
 **Proč – co víme:**

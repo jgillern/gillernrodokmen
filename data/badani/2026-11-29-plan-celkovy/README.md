@@ -1,4 +1,4 @@
-# Celkový plán výzkumu Gillernů – PLATNÁ VERZE (29. 11. 2026, po revizi Fable 8. kolo a po výstupu Dvorce)
+# Celkový plán výzkumu Gillernů – PLATNÁ VERZE (29. 11. 2026, po revizi Fable 8. kolo a výstupech Dvorce, Johanna, Hentschel, Rychtář 2)
 
 Jediná platná verze. Starší verze jsou v [historie.md](historie.md) a **neplatí**. Platí pravidla z `CLAUDE.md`: jen online prameny, nic neobjednávat, nikoho nekontaktovat. Na ZA Opava jen jeden pomocník najednou.
 
@@ -11,13 +11,14 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 | --- | --- | --- | --- |
 | Josef | * 1744–1749, † 1799 Býchory | doloženo (otec Maximilián) | jen věk 52 při úmrtí (věk 48 při sňatku není samostatný údaj) |
 | Maximilián × Johanna | 1719–1789 × asi 1723–1782 | Maximilián doložen; Johanna jako Josefova matka pravděpodobně | křest 1719 |
-| Carl Heinrich × Catharina Nerlichová | 1686–1752 × asi 1692–1736 | doloženo (Catharina dcera J. A. Nerlicha – dóm 1702) | Catharina jen věk 44 při úmrtí |
-| Christoph Heinrich × Anna Victoria Hertzel (?) | asi 1640 (1638–1642) – asi 1717 | doloženo: „starší syn“ rychtáře, „in Schlesien“ (1706), roku 1734 mrtev | pořadí sourozenců a studium 1657 |
+| Carl Heinrich × Catharina Nerlichová | 1687–1752 × asi 1692–1736 | doloženo (Catharina dcera J. A. Nerlicha – dóm 1702) | křest Carla Heinricha Vratislav 24. 1. 1687; Catharina jen věk 44 při úmrtí |
+| Christoph Heinrich × Anna Victoria Hentschelová (* 1662) | asi 1640 (1638–1642) – asi 1717 | doloženo: „starší syn“ rychtáře, „in Schlesien“ (1706), roku 1734 mrtev | pořadí sourozenců a studium 1657 |
 | **Christoph Giller, rychtář v Kunčicích** × Susanna Bartschová | * 1606–1618, † 1704 | rychtář doložen; Susanna jako matka Christopha Heinricha pravděpodobně (asi 85 %) | věk 98 je nadsazený |
 | Lorentz Bartsch | † 1665/69 | doložen jako Susannin otec | – |
-| Balcar Borž × Manda | † před 1609 | pravděpodobně (asi 70 %) | – |
+| Marcus Augustinus Hentschel × Anna Regina (rodiče Anny Victorie) | † 1691 × † 1698 | doloženo (křest Vratislav 1662) | – |
+| ~~Balcar Borž × Manda~~ | † před 1609 | **jen domněnka** – přesunuti mezi možné předky (č. 1026) | – |
 
-Ženské linie: Johann Adam Nerlich × Maria Eleonora Heysiger (?) – otec doložen, matka téměř jistě; Heysiger „Ambtman zum Brig“ – místo neurčeno; Marcus (Augustin) Hertzel (?) – čtení příjmení nejisté.
+Ženské linie: Johann Adam Nerlich × Maria Eleonora Heysiger (?) – otec doložen, matka téměř jistě; Heysiger „Ambtman zum Brig“ – místo neurčeno; Hentschel – doloženo (č. 1025), rodné jméno Anny Reginy neznámé (oddavky se nedochovaly).
 
 ## Hlavní odhady (revize Fable, 29. 11.)
 - Christoph Heinrich = syn rychtáře **98 %**; Karel Josef = syn Franze Leopolda **doloženo** (kupní smlouva Dvorce 15. 2. 1724; dřív 90 %); Georg Anton Bartsch syn 60 % / zeť 25 %.
@@ -25,18 +26,20 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupech Dvorce a Johanna)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupech Hentschel a Rychtář 2)
 
 Tabulka se po každém výstupu aktualizuje v této podobě.
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Úklid plánu a dat podle revize (čtení „in Schlesien“, roky narození, stupně jistoty, historie plánu zvlášť) | vše | vysoká | střední | – | cloud | **hotovo** (č. 1021) |
-| 2 | **Rychtář před 1646 – 2. kolo: Bílčice a Beroun** (`zadani_lokalni_rychtar_pred_1646_kolo2.md`, zúženo): Borž → Bartsch (W11–W48, sn. 181–195 vč. protismlouvy sn. 193); bílčické zápisy 1620–1646 celé (Giller jako ručitel, svědek); rejstříky všech zbylých oddílů berounské knihy | 4d, 2, 3b | střední (Borž, 50 %) / nízká (Giller, asi 8 %) | velký | FamilySearch | Opus | **běží** |
+| 2 | Rychtář před 1646 – 2. kolo (Bílčice, Beroun, Šternberk, Dvorce 1597–1622) | 4d, 2, 3b | – | – | FamilySearch | Opus | **hotovo, negativní** (č. 1026): Giller před 1646 nikde; Balcar → Lorentz výslovně nedoloženo → Balcar a Manda jen domněnka; téma 2 odloženo (do textu listu 1700) |
+| 2b | Zbytky k rychtáři: Ondrášov (berounská kniha sn. 9–31), sirotčí registry Herčivaldu a Roudna 1620–1646, Dvorce 1622–1625 (sn. 313–522) | 2 | velmi nízká | velký | FamilySearch | Opus | volitelné, odloženo |
 | 3 | **Nerlichové o generaci výš**: Hans Adam jako svobodný kmotr nebo ženich se jménem otce (Hlohov město 1650–1669); jeho křest v dómu od 1646; pohřeb radního Adama 7. 12. 1667 celý | 4a | střední | střední | FamilySearch | Opus | **připraveno** (`zadani_lokalni_nerlich_generace_vys.md`) |
 | 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – téma 5 uzavřeno; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Keller uzavřen; ZA Opava zablokoval na sn. 858 |
 | 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání, po 3 |
-| 6 | **Hertzel – Vratislav** (`zadani_lokalni_hertzel_vratislav.md`): nejdřív jisté čtení příjmení, jmenný rejstřík a tisk; souvislé čtení křtů 1685–1688 jen tam, kam ukáže rejstřík | 4c | nízká (10–15 %) | střední | FamilySearch, tisk | Opus | **běží** |
+| 6 | Hertzel → **Hentschel** – Vratislav | 4c | – | – | FamilySearch | Opus | **hotovo ★** (č. 1025): křest Carla Heinricha 24. 1. 1687 a Anny Victorie 26. 12. 1662 (Vratislav, sv. Matěj); nová generace Marcus Augustinus Hentschel × Anna Regina |
+| 6b | Hentschel o generaci výš: odkud Marcus Augustinus (ingrosista 1662) a rodné jméno Anny Reginy – sv. Matěj pohřby 1633–1664 a 1665–1683, kmotr „Joannes Hentschel“ 1662; tisk (Google Books – CAPTCHA řeší Jan) | 4c | nízká | střední | FamilySearch, tisk | Opus | volitelné |
 | 7 | Johanna – oddavky dětí (`zadani_lokalni_johanna_puvod.md`) | 1 | – | – | eBadatelna, ARON | Opus | **hotovo, negativní** (č. 1023): rodné jméno v 14 zápisech není; oddavky Eleonory ani synů v Poděbradech, Nymburce, Kladrubech, Brandýse, St. Boleslavi nejsou |
 | 7b | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 (kde sloužil? šematismy, křty jeho dětí z 1. manželství) | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
 | 8 | **Komorní panství 1743–1749 – 2. kolo** (`zadani_lokalni_komorni_panstvi_kolo2.md`): jen zbytky – Pardubicko a Zbirožsko z velké části prošly už 22. 11. (č. 659, 661); zbývá Žebrák O, Lázně Bohdaneč 1747–1749, Rohovládova Bělá O, pražské obory Bubeneč a Hvězda, Týnec n. L. | 1 | velmi nízká | velký | ARON, eBadatelna, AHMP | Opus | **připraveno** |
@@ -48,7 +51,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 | 13 | **Zatím nezařazení – zbytek** (Franz Anton, Franz Niklas, pruští baroni, vídeňská větev) | 6 | nízká | malý | – | – | odloženo, až po přímé linii |
 
 **Co z výsledků vyplyne:**
-- **2:** Borž ano → osoby 8196 a 8197 doloženy, ve W11–W45 může být i Balcarův otec. Giller v Bílčicích nebo v jiném oddílu před 1646 → víme, kde se narodil Christoph Heinrich, a Lilienfeldové odpadají. Ne → původ rychtáře odložit, dokud nebude text listu z roku 1700.
+- **2:** splněno negativně – původ rychtáře odložen; Balcar jen domněnka. (Původně: Borž ano → osoby 8196 a 8197 doloženy, ve W11–W45 může být i Balcarův otec. Giller v Bílčicích nebo v jiném oddílu před 1646 → víme, kde se narodil Christoph Heinrich, a Lilienfeldové odpadají. Ne → původ rychtáře odložit, dokud nebude text listu z roku 1700.
 - **3:** zápis nazve Hanse Adama synem radního Adama → o generaci výš. Ne → Adam zůstává pravděpodobný.
 - **4:** splněno – Karel Josef doložen (1724), téma 5 uzavřeno.
 - **5:** místo určeno → víme, kterou matriku číst; přibudou předci 2054–2055.

@@ -23,6 +23,8 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 - **Rychtář se narodil mezi 1606 a 1618** (věk 98 při úmrtí je nadsazený) – nepsat „asi 1606“. Christoph Heinrich * asi 1640 (1638–1642), Friedrich Wilhelm I. * asi 1645–1648.
 - **Karel Josef (Koryčany) je doloženě syn poštmistra Franze Leopolda** – kupní smlouva Dvorce 15. 2. 1724 („dero … seelig ruhenden Herrn Vattern Leopold von Giller“; deník č. 1022). Téma 5 uzavřeno.
 - Otevřené: původ rychtáře před 1646 (nejspíš žil v Bílčicích u tchána); Josef a Johanna; Lilienfeldové (asi 4 %); otec Franciscus Gillera ze Dvorců.
+- **Hentschelové (dříve „Hertzel (?)“):** Carl Heinrich pokřtěn **24. 1. 1687 ve Vratislavi u sv. Matěje** (ne 1686); matka Anna Victoria Hentschelová * 26. 12. 1662 tamtéž, dcera Marca Augustina Hentschela (ingrosista, pak registrátor slezské komory, † 1691) a Anny Reginy († 1698) – deník č. 1025.
+- **Rychtář před 1646:** v Bílčicích, na panství Moravský Beroun ani ve Šternberku není → téma odloženo; Balcar Borž a Manda jen domněnka (přesunuti mezi boční) – č. 1026.
 - **ZA Opava 29. 11. znovu zablokoval** (časté obnovování karty) – příště pauza 20–30 s mezi snímky, žádné opakované obnovování.
 
 - **Plán dalších kroků (Jan 29. 11. 2026):** po každém výstupu pomocníka aktualizovat tabulku „Návrh dalších kroků“ v `data/badani/2026-11-29-plan-celkovy/README.md` **vždy ve stejné podobě** – sloupce #, Zadání, Téma, **P (šance)**, **V (význam)**, Archiv, Model, Stav – a celou ji dát Janovi do chatu.

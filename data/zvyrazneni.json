@@ -5326,5 +5326,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1651_bilcice_prodej_rychty_bartsch": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1680_bilcice_susanna_sestra_bartsch": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

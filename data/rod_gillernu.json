@@ -5472,7 +5472,7 @@
       "vazba": "otec Friedricha Wilhelma I. (doloženo 1688) a velmi pravděpodobně i Christopha Heinricha – praotec obou slezských větví a naší linie",
       "fakta": [
         "16. 3. 1646 koupil na šternberském hradě svobodnou dědičnou rychtu v Hořejších Kunčicích po zesnulém Hansi Eusertovi – s mlýnem o dvou složeních na Moravici, svobodnou kovárnou, poli a loukami – za 1100 slezských tolarů (kvůli válečným časům levněji). V zápisu je „Christoff Giller, deß Richters Eÿdam von Heidenpiltsch“ – zeť rychtáře z Bílčic; ručil za něj Lorentz Bartsch, bílčický rychtář. Splácel až do roku 1688.",
-        "1665 ho sirotčí registr výslovně nazývá zetěm „Lorentze Bartsche, starého rychtáře v Bílčicích“. Jeho první manželkou byla tedy Bartschova dcera – nejspíš Susanna, pohřbená 1681/82 v 63 letech.",
+        "1665 ho sirotčí registr výslovně nazývá zetěm „Lorentze Bartsche, starého rychtáře v Bílčicích“. Jeho první manželkou byla Lorentzova dcera Susanna: bílčická gruntovní kniha zapisuje, že jí bratr Christoph Bartsch vyplácel podíl ze splátek za otcovu rychtu – 1680 „seiner Schwester Susanna, Richterin zu Kuntzendorf“. Pohřbena byla 1681/82 v 63 letech.",
         "28. 5. 1688 zaplatil poslední splátku za rychtu „pan Friedrich Wilhelm Giller, amtmann z Karlovce, jménem svého otce Christopha Gillera“ – první jmenovitý doklad otcovství. 17. 7. 1700 dědil Friedrich Wilhelm po bílčickém rychtáři Christophu Bartschovi „za svou zesnulou matku“; za bílčické dědice jednal Georg Anton Bartsch von Sterneck. To odpovídá rodopisu 1884, podle něhož byli Christoph Heinrich a Friedrich Wilhelm I. synové „Johanna Christofa“ a „Susanne Bartsch von Sternegg“.",
         "Urbář šternberského panství 1664 (a jeho opis 1694) ho vede jako dědičného rychtáře se svobodnou rychtou: pečuje o sirotky, vybírá dávky, dohlíží na roboty a za války musí vypravit ozbrojeného muže s koněm. Dekretem vévody Silvia Nimroda z 12. 7. 1659 smí užívat dva zahradníky k vlastní práci; roku 1661 koupil pole medlického dvora nad svým mlýnem.",
         "Roku 1701 předal rychtu zeti Johannu Georgovi Heinrichovi z Úvalna, manželovi dcery Anny Justiny z druhého manželství (gruntovní kniha 1664, fol. 1).",
@@ -5485,6 +5485,8 @@
       "zaznamy": [
         "j_1646_kuncice_koupe_rychty",
         "j_1665_kuncice_giller_zet_bartsch",
+        "j_1680_bilcice_susanna_sestra_bartsch",
+        "j_1651_bilcice_prodej_rychty_bartsch",
         "j_1664_urbar_kuncice_rychtar",
         "j_1678_kuncice_christoff_giller_rychtar",
         "z_1681_kuncice_susanna_giller",

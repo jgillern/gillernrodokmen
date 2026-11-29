@@ -19,6 +19,7 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 ## ▶ Plán ženských linií u Gillernů (29. 11. 2026): [Nerlichová, Kochová, Solnařová](badani/2026-11-29-plan-zenske-linie/README.md)
 
 ## ⏳ Odložené otázky na později (Jan: „teď to rozvíjet nebudeme“)
+- **Anglovi / Kaplovi – původ Jana Angla (pozastaveno 29. 11. 2026, Jan: „další výzkum k této linii zatím pozastavíme“):** v Kladrubech 1750–1802 není křest Jana, Evy ani Augustina Angla ani sňatek Augustin × Anna Marklová (deník č. 995; předtím Nedražice/Kostelec). Stopy pro návrat: kladrubští Englové, biřici z čp. 170 (Matěj † před 1773, „quondam Merensis“ ?, a Ignác, děti 1772–1776) – zemřelí Kladruby 32 (1771–1784), Kladruby 03 (1700–1749), Stříbro 1760–1785; Martin (Jan ?) Angele, prstenář × 1765 Ludmila; pastýři Kapl (Martin, Jakub, Ondřej, Benedikt, Adam, Matěj) a „Raggl“ v Brodu. Porta fontium byl pomalý.
 - **Hasmanová × Pondělíček (29. 11. 2026):** Anna Hasmanová (* 31. 12. 1860 Komárov čp. 54, č. 57) je nemanželská dcera Josefy Hasmanové (č. 115); k otcovství se podpisem přihlásil Josef Pondělíček z Tlustic (č. 114). Ověřit, zda se Josefa a Josef později vzali (oddavky Komárov, Tlustice po 1860) a co bylo s Josefou dál (další sňatek, úmrtí). Anna se 1880 vdávala jako Hasmanová – legitimace spíš nebyla.
 
 ## ▶ Další kroky online – uloženo 28. 11. 2026 (Jan: „ještě se k tomu vrátíme“)

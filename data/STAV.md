@@ -21,12 +21,13 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 - **Bartschové von Sternegg:** Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Susannina bratra Christopha Bartsche (vedle jeho dcery Magdaleny) → syn, nebo zeť Susannina bratra (Pilnáček: rodák z Hlubčic); vysvětluje shodu erbů (deník č. 1001, 1003, 1011).
 - **Catharina Nerlichová** je doložená dcera Johanna Adama Nerlicha (Hlohov, dóm 15. 6. 1702; deník č. 1019).
 - **Rychtář se narodil mezi 1606 a 1618** (věk 98 při úmrtí je nadsazený) – nepsat „asi 1606“. Christoph Heinrich * asi 1640 (1638–1642), Friedrich Wilhelm I. * asi 1645–1648.
-- **Karel Josef (Koryčany) je doloženě syn poštmistra Franze Leopolda** – kupní smlouva Dvorce 15. 2. 1724 („dero … seelig ruhenden Herrn Vattern Leopold von Giller“; deník č. 1022). Téma 5 uzavřeno.
+- **Karel Josef (Koryčany) je doloženě syn poštmistra Franze Leopolda** – kupní smlouva Dvorce 15. 2. 1724 („dero … seelig ruhenden Herrn Vattern Leopold von Giller“; deník č. 1022). Otázka tématu 5 zodpovězena.
 - Otevřené: původ rychtáře před 1646 (nejspíš žil v Bílčicích u tchána); Josef a Johanna; Lilienfeldové (asi 4 %); otec Franciscus Gillera ze Dvorců.
 - **Hentschelové (dříve „Hertzel (?)“):** Carl Heinrich pokřtěn **24. 1. 1687 ve Vratislavi u sv. Matěje** (ne 1686); matka Anna Victoria Hentschelová * 26. 12. 1662 tamtéž, dcera Marca Augustina Hentschela (ingrosista, pak registrátor slezské komory, † 1691) a Anny Reginy († 1698) – deník č. 1025.
-- **Rychtář před 1646:** v Bílčicích, na panství Moravský Beroun ani ve Šternberku není → téma odloženo; Balcar Borž a Manda jen domněnka (přesunuti mezi boční) – č. 1026.
+- **Rychtář před 1646:** v Bílčicích, na panství Moravský Beroun ani ve Šternberku není → téma otevřené, hledá se dál (krok 2b); Balcar Borž a Manda jen domněnka (přesunuti mezi boční) – č. 1026.
 - **ZA Opava 29. 11. znovu zablokoval** (časté obnovování karty) – příště pauza 20–30 s mezi snímky, žádné opakované obnovování.
 
+- **Pravidlo (Jan 29. 11. 2026, důrazně): nic neuzavírat ani neodkládat bez Janova výslovného pokynu.** „Nedohledatelné online“ smí zaznít jen tehdy, když je opravdu důkladně ověřeno, že online nic není; jinak psát „v dosud prošlých pramenech není“ a navrhnout další online cesty.
 - **Plán dalších kroků (Jan 29. 11. 2026):** po každém výstupu pomocníka aktualizovat tabulku „Návrh dalších kroků“ v `data/badani/2026-11-29-plan-celkovy/README.md` **vždy ve stejné podobě** – sloupce #, Zadání, Téma, **P (šance)**, **V (význam)**, Archiv, Model, Stav – a celou ji dát Janovi do chatu.
 
 ## ▶ JEDINÝ PLATNÝ PLÁN GILLERNŮ (29. 11. 2026, po revizi Fable 8. kolo): [kostra, odhady, tabulka dalších kroků](badani/2026-11-29-plan-celkovy/README.md) – stav jednotlivých zadání je jen v tabulce plánu; [historie plánu](badani/2026-11-29-plan-celkovy/historie.md) neplatí

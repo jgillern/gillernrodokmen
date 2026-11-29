@@ -27,7 +27,7 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Rychtář – zbytky)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Nerlichové o generaci výš)
 
 Tabulka se po každém výstupu aktualizuje v této podobě.
 
@@ -40,8 +40,8 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 | 2d | Šternberk – matriky 1640–1670 (sňatek koláře Christopha Gillgera 12/1650, křty jeho dětí; Gillerové před 1646, sahají-li matriky tak daleko) | 2 | nízká | střední | ZA Opava (až po kroku 9) | Opus | nové, k zadání |
 | 3 | Nerlichové o generaci výš | 4a | – | – | FamilySearch | Opus | **hotovo** (č. 1031): pravděpodobní rodiče Johanna Adama = radní a dvorní soudce **Adam Nerlich († 1667) × Hedwig († 1670)**; výslovné „syn“ chybí |
 | 3b | Hlohov před 1646 – existují v katalogu FS starší knihy (křest Johanna Adama, sňatek Adama × Hedwig)? Dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | nové, k zadání |
-| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – otázka tématu 5 zodpovězena dokladem; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Keller uzavřen; ZA Opava zablokoval na sn. 858 |
-| 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání, po 3 |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – otázka tématu 5 zodpovězena dokladem; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Christoff Keller po 1646 nenalezen; ZA Opava zablokoval na sn. 858 |
+| 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání (krok 3 hotov) |
 | 6 | Hertzel → **Hentschel** – Vratislav | 4c | – | – | FamilySearch | Opus | **hotovo ★** (č. 1025): křest Carla Heinricha 24. 1. 1687 a Anny Victorie 26. 12. 1662 (Vratislav, sv. Matěj); nová generace Marcus Augustinus Hentschel × Anna Regina |
 | 6b | Hentschel o generaci výš: odkud Marcus Augustinus (ingrosista 1662) a rodné jméno Anny Reginy – sv. Matěj pohřby 1633–1664 a 1665–1683, kmotr „Joannes Hentschel“ 1662; tisk (Google Books – CAPTCHA řeší Jan) | 4c | nízká | střední | FamilySearch, tisk | Opus | volitelné |
 | 7 | Johanna – oddavky dětí (`zadani_lokalni_johanna_puvod.md`) | 1 | – | – | eBadatelna, ARON | Opus | **hotovo, negativní** (č. 1023): rodné jméno v 14 zápisech není; oddavky Eleonory ani synů v Poděbradech, Nymburce, Kladrubech, Brandýse, St. Boleslavi nejsou |

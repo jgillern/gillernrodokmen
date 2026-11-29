@@ -1272,8 +1272,9 @@
       "stav": "lit",
       "vazba": "moravská (koryčanská) větev; vnuk Friedricha Wilhelma I. – bratranec našeho Maximiliána z druhého kolena (u Torgavy 1760 stál proti Maximiliánovu bratru Ernstu Heinrichovi); podle Gothy 1884 předek pruských baronů – to je ale nejisté (jediný jeho známý syn zemřel jako dítě)",
       "fakta": [
-        "Podle Gothajského kalendáře (1884) se narodil 16. 5. 1723 v Lodi jako syn Friedricha Wilhelma II. a Anny Marie. Dne 18. 7. 1752 žádal nadporučík Christian Giller od pluku Sincère o pozůstalost po svém otci, podplukovníkovi Gillerovi od Platzova pluku.",
+        "Podle Gothajského kalendáře (1884) se narodil 16. 5. 1723 v Lodi jako syn Friedricha Wilhelma II. a Anny Marie. Dne 18. 7. 1752 žádal nadporučík Christian Giller od pluku Sincère o pozůstalost po svém otci, podplukovníkovi Gillerovi od Platzova pluku. Kmenové listy pluku Alt-Königsegg (č. 54) z let 1750–1751 ho ale čtyřikrát shodně uvádějí jako rodáka ze Sedmihradska: „Christian von Güllern, gebürtig auß Siebenbürgen von Fogeras, alt 27½ Jahr, Cath., ledig, dient 10 Jahr“ (Făgăraș; otec tehdy sloužil v Sedmihradsku). Věk odpovídá narození v polovině roku 1723, služba asi od roku 1740.",
         "Srpen 1745: „Christian und Friderich v. Giller, beede Fähnrich unterm Daunischen Regiment“ – nejspíš on jako praporčík pluku Leopolda Dauna (Hoffinanz 1745, fol. 414r). Peníze, o které šlo, zdědil roku 1742 mimo jiné major Giller od pluku Platz, tedy jeho otec.",
+        "V pluku Alt-Königsegg (č. 54, od 1751 Sincère) byl 1750–1760 nadporučíkem a hejtmanem v setnině barona de Cervelly; 3. 11. 1760 padl u Torgavy do zajetí (kartotéka důstojníků). Praporčík „Gillern“ u téhož pluku z února 1745 je nejspíš on.",
         "c. k. podplukovník pluku O'Kelly (?); ze služby odešel 16. 5. 1763",
         "4. 11. 1767 byl s manželkou Karolínou kmotrem dcery kapitána Friedricha barona z Gillernů (bratra našeho Maximiliána) v matrice pluku Pallavicini ve Vídni – obě větve rodu se tedy znaly a stýkaly.",
         "rytířský stav „von Gillern“ 27. 3. 1763 (Gotha) / 1764 (Rakouský státní archiv), český inkolát 29. 3. 1764",
@@ -1333,6 +1334,10 @@
         {
           "nazev": "H. Neuwirth, dějiny pluku (1894), s. 150",
           "odkaz": "https://ndk.cz/uuid/uuid:e03128e0-0ed1-11e5-ae7e-001018b5eb5c"
+        },
+        {
+          "nazev": "Kmenové listy pluku Alt-Königsegg (č. 54), 1750, FamilySearch DGS 7609292, sn. 265",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99VW-6GQ7"
         }
       ],
       "zaznamy": [
@@ -1776,7 +1781,7 @@
     },
     "fw2": {
       "jmeno": "Friedrich Wilhelm II. Giller",
-      "roky": "1688 – † pravděpodobně do 5. 5. 1750",
+      "roky": "1688 – 6. 4. 1750",
       "stav": "doc",
       "vazba": "1. větev rodu; bratranec Carla Heinricha, otce našeho Maximiliána",
       "fakta": [
@@ -1784,7 +1789,7 @@
         "Roku 1723 hejtman pěšího pluku barona Geyera v Sedmihradsku; v témže pluku sloužil jako praporčík jeho bratr Johann Peter.",
         "Kmenové listy Platzova pěšího pluku (pozdější č. 43) ho uvádějí jako majora v Sibiu v červnu 1742 a od 4. 2. 1744 jako podplukovníka a velitele setniny. Pocházel z Karlovce na Moravě, byl katolík a sloužil přibližně od roku 1706. V srpnu 1749 byl s plukem v Lucemburku, odkud dostal dovolenou do Budína a lázní.",
         "Dne 13. 3. 1750 byl veden jako nemocný, od 7. 4. místo zastával jiný podplukovník. V dubnu se jednalo o jeho penzionování pro nezpůsobilost k polní službě.",
-        "Zemřel velmi pravděpodobně nejpozději 5. 5. 1750. Toho dne řešila Dvorská válečná rada s plukovníkem Guldenhoffem ochranu vdovy a dětí podplukovníka Gillera. Stejnému plukovníkovi v červenci 1752 postoupila žádost o pozůstalost po podplukovníkovi Gillerovi od Platze. Přesný den a místo úmrtí zůstávají neznámé. Gothajský kalendář (1884, s. 276) uvádí rok 1751 a Lucemburk.",
+        "Zemřel 6. 4. 1750 – podle kartotéky důstojníků vídeňského Kriegsarchivu (karta „Giller Friedrich Wilhelm, von“, 43. pěší pluk, major a podplukovník 1741–1750: „gestorben 6.4.1750“, odkaz na kmenový list 1750 II z Itálie). Shoduje se s tím, že od 7. 4. 1750 místo zastával jiný podplukovník a 5. 5. 1750 řešila Dvorská válečná rada ochranu vdovy a dětí. Gothajský kalendář (1884, s. 276) uvádí rok 1751 a Lucemburk.",
         "V červnu 1752 požádal o vyřízení otcovy pozůstalosti Friedrich, bývalý nadporučík Platzova pluku. Dne 18. 7. 1752 žádal o tutéž pozůstalost nadporučík Christian Giller od pluku Sincère. Protokol z 28. 8. 1752 jmenuje podplukovníka Friedricha Wilhelma von Giller. Friedrich byl velmi pravděpodobně starší syn a dědic.",
         "Gothajský kalendář uvádí manželku Annu Marii a syna Kristiána Matyáše Antonína narozeného roku 1723 v Lodi. Kmenové listy z let 1742–1749 podplukovníka označují jako svobodného. Zápis jeho stavu z března 1750 je opravený a čte se nejistě. V květnu 1750 se v pozůstalostním jednání mluví o vdově.",
         "V únoru 1750 v Lucemburku kmotroval synovi mladšího Friedricha (Wilhelma) von Giller, bývalého důstojníka Platzova pluku, a Heleny Delomme. Tento důstojník je velmi pravděpodobně Friedrich, který roku 1752 jednal o otcově pozůstalosti."
@@ -1849,6 +1854,10 @@
         {
           "nazev": "Dvorská válečná rada, 876 (1752J), fol. 717v, č. 502",
           "odkaz": "https://library.hungaricana.hu/en/view/KA_HKR_876_1752J/?pg=201"
+        },
+        {
+          "nazev": "Kartei für Musterlisten und Standestabellen 1740–1820, karta Giller Friedrich Wilhelm von (FamilySearch DGS 7683698, sn. 139)",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T5-B361"
         }
       ],
       "zaznamy": [

@@ -1,0 +1,216 @@
+PRACOVNI LOG (Nerlich_Hlohov_2) - shots in C:\Users\jgill\.claude\projects\C--Users-jgill-OneDrive-Desktop-claude\c5499873-4b67-4c6f-b775-83ef7356af80\tool-results\mcp-Claude_Browser-blob-*.jpg
+Reader: dist.jpg canvas, pg(f,n,half) crop 4400x3300 y600/3900 -> ~5.5x; zoom 1800x1350.
+D222 Seite N rechts = 7993886 img 480+N ; Seite N links = 7993887 img N+1 (img2 = target). Order: rechts N then links N.
+
+HITS
+- D222 s.2 li (7993887 #3), Feb 1677, "Den 8": Franciscus Antoni, Vatt. Christof Hönig(?) ..., Mutt. Rosina Barbara, patt. H. George von Schönaich(?)..., H. Johan Nerlich, frau Barbara Ottilia... [shots vfml1w, z5risq]
+- same page, Eodem: Caspar Melchior, Vatt. Martin Lorentz(?), Mutt. Anna, patt. H. ..., H. Johannes Adam Nerlich(?), Jungfrau Anna Catharina Niemerin(?) [k1vd0t, hbpwtl]
+- same page, 18.: Hans Baltzer, Vatt. Baltzer Narlich, Mutt. Ursula (Balthasar branch)
+
+- s.3 re (#483) ~7 Feb 1677: Eodem Friedrich Christian, Vatt. Hans Taschman(?), Mutt. Dorothea, patt. ... H. Johan Carolus Zahn Dechant, H. Johan Adam Nerlich, frau Eleonora Dinstlebin [z5xfcy]
+- s.3 li (#4) 17 Feb 1677: Matthäus, Vatt. George ..., Mutt. Catharina, patt. Caspar ..., Hans Riedel(?), frau Leonora Nerlichin [1kbchc]
+- s.4 li (#5) Apr/May 1677: 22. Anna Catharina, Vatt. H. Matthäus Fissel(?) Stadtschreiber, Mutt. Dorothea, patt. H. Christian Friedrich Dinstleben Bürgermeister, Jungfrau Anna Francisca Nerlichin, frau Barbara ... [w8dnhf]
+- s.4 li bottom: Eodem Soldatenkind Hans Thomas, Vatt. Hans Mika(?) Corporal, Mutt. Regina, patt. H. Johan Nerlich, Thomas ... Corporal, frau Dorothea ... [mts5sh]
+- s.5 re (#485) 5 Jun 1677: Dorothea Helena(?), Vatt. H. Johannes Ignatius Pülsch(?)..., Mutt. Barbara, patt. ... Michael Sartori(?) ambt Secretari, frau Eleonora Catharina Dinstlebin, frau Leonora Nerlichin [dj30ni]
+- s.5 re bottom (Jun 1677): Eodem Anna Catharina, Vatt. Hans George ... Corporal, Mutt. Barbara, patt. ..., frau Barbara Nerlichin [ndkc56]
+- s.6 re (#486) 20 Jul 1677: Johan Friedrich, Vatt. Friedrich Morgenroth(?), Mutt. Rosina, patt. H. Johan Nerlich, George ..., Jungfrau Anna Rosina [3pzeb7]
+- s.6 li (#7) 25 Jul 1677: Joh. Christian, Vatt. H. Adam ..., Mutt. Barbara, patt. H. Heinrich Michael Sartori ambt Secretarius, H. Christian Friedrich Dinstleben Bürgermeister, frau Regina Teresia H. Paul Friedrich Nerlichs Wittib [rf1xuy]
+- s.6 li 29 Jul 1677: Johannes Paulus, Vatt. titul. H. Heinrich Michael Sartorius Königl. Ambts Secretari, Mutt. Catharina Hedwigis, patt. H. Friedrich Krause(?), H. Johan ..., frau Regina Teresia H. Paul Friedrich Nerlichs Bürgermeisters Wittib [rf1xuy]
+- s.7 li (#8) 1 Aug 1677: Johann Benjamin, Vatt. H. George Schmidt(?), Mutt. Judith, patt. titul. H. Heinrich Sartorius..., H. Johan Draschke(?), Jungfrau Anna Francisca Nerlichin [j1tzc9]
+
+- s.8 li (#9) ~8 Sep 1677: Eodem aus Glogau Michael, Vatt. Wolfgang Drösche(?), patt. H. Johannes Datze(?), H. Paul Rösler(?), Magd.(?) Teresia H. Paul Friedrich Nerlichs Wittib [p4rw6s]
+- s.8 li 9 Sep 1677: Hans Christof, Vatt. George ..., Mutt. Magdalena, patt. H. Johan Weymar(?), H. Johan Nerlich, frau Elisabeth ... [p4rw6s]
+- s.9 re (#489) Sep 1677 (heavy bleed): ..gregori, Vatt. George ..., patt. H. Jacob Narlich(?), H. ... [lq21js, ui5w8b]
+- s.9 li (#10) 14 Oct 1677: Anna Hedwigis, Vatt. Matthäus Kreischel(?), Mutt. Dorothea, patt. Johan ..., frau Eleonora Narlichin(?), frau Barbara ... [f5z1k4]
+
+- s.11 re (#491) 1 Feb 1678: Ignatius, Vatt. Hans Schmidt(?)..., patt. H. Christian Dinstleben, H. ... Goltz(?), Jungfrau Anna Francisca Narlichin [crdl53]
+- *** s.11 li (#12) 21 [Dec 1677]: "21. Barbara Eleonora. Vatter H. Hanß Adam Närlich Bischöfflicher Hoferichter, Mutt. Eleonora, Patten der wohlEhrwürdige Herr Johannes Carolus Zahn Dechant und Pfarr allhier, Frau Catharina [..?] Sartoris V. Weisenthal, Frau Barbara Grossin." (month: page between "December" heading on s.10 re and "Anno 1678 Januarius" lower on s.11 li) [shots ylqed2 overview, 4bbc8s name, gfe8d7 + 3lnf8f halves, f7p8zi, dghki9]
+- s.11 li 28 [Dec 1677]: Ein Soldaten kindt Joseph, Vatt. Samuel ..., patt. H. Johan Adam N(ä)rlich(?), ... [1lai1w]
+- ORDER NOTE: s.10 li (Nov 4..) -> s.10 re (Nov 29, Dec..18) -> s.11 li (Dec 19..31, Jan 1678) -> s.11 re (Jan-Feb 1678). i.e. LEFT N before RIGHT N.
+
+- s.12 li (#13) 27 Feb 1678: George Valentin(?), Vatter Herr ..., Mutter Hedwig(?) Sabina, Patten Zahn Dechant, titul. H. Christian Friedrich Dinstleben Bürgermeister, frau Regina Theresia Närlichin Wittib [hn16ey]
+- s.13 li (#14) 21 Mar 1678: Anna Catharina, Vatt. Andreas ..., Mutt. Rosina, patt. H. Johann ..., frau Leonora Narlichin, frau Barbara Handelmann Wittib [qsrlo0]
+
+- s.14 li (#15) 4 May 1678: Anna Catharina, Vatt. Michel Dalmann(?), Mutt. Anna Margaretha, patt. Friedrich Krause, frau Leonora Catharina Dinstlebin, frau Regina Teresia Nerlichin Wittib [hx9c1c]
+- s.15 li (#16) Jun 1678: Eodem Soldatenkind Johannes, Vatt. Lorentz ..., Mutt. Susanna, patt. H. Simon ..., H. Johan ..., frau Barbara Narlichin [w0v7zo/cyl5ev]
+- s.15 re (#495) 4 Jul 1678: Anna Maria, Vatt. Matthäus ..., Mutt. Eva, patt. Hans ..., Jungfrau Barbara Elisabeth ..., frau Leonora Narlichin(?) [5zyd7d]
+
+- s.16 li (#17) 22 Jul 1678: Maria Magdalena, Vatt. Paul ..., patt. ..., frau Eleonora Catharina Dinstlebin, frau Regina Teresia Narlichin Wittfrau [mnuzen]; 23. ... patt. titul. H. George ..., H. Ferdinand ..., Jungfrau Anna Regina Narlichin [y7twv4]
+- s.16 re (#496) 28 Jul 1678: Johannes Adamus(?), Vatt. H. Friedrich Weissbader(?), Mutt. Clara, patt. H. Johann Adam Narlich, H. Matthäus Fissel(?), frau Barbara Grossin(?) [11g0jz]
+- s.16 re 7 Aug 1678: Anna Catharina, Vatt. H. Christian Friedrich Dinstleben Bürgermeister, Mutt. Eleonora Catharina, patt. ..., H. Maximilianus ..., H. Johan ..., frau Regina Teresia Narlichin Wittib [11g0jz]
+- s.17 li (#18) 23 Aug 1678: Barbara Elisabeth, Vatt. Marcus ..., patt. H. Johan ..., frau Barbara Ottilia ..., frau Barbara Narlichin [mtwy2j]; Eodem Anna Clara, Vatt. Daniel Lehman(?), patt. H. Caspar Augustinus Goltz, Jungfrau Anna Regina Narlichin [7wens7]; 8 Sep 1678 Anna Maria, Vatt. Baltzar Maschel(?) Brauer, patt. H. Andreas ... Cantor, frau Regina Teresia [..] Wittfrau, frau Eleonora Narlichin [7wens7]
+- s.17 re (#497) ~18 Sep 1678: Eodem Anna Clara, Vatt. Baltzer Kirchner(?), patt. titul. H. Christian Friedrich Dinstleben Bürgermeister, Jungfrau Maria Francisca ..., Jungfrau Anna Regina Narlichin [vkgkx2]
+
+- s.18 li (#19) 3 Oct 1678: Anna, Vatt. George ..., Mutt. Barbara, patt. H. Johann Narlich, frau Maria ..., frau Rosina ... Wittib [kksba6]
+- s.18 re (#498) ~14 Oct 1678: ..., patt. ..., frau Regina Teresia Narlichin, frau Rosina ... [fbm527]
+- s.19 re (#499) 6 Dec 1678: Soldatenkind Johannes, patt. ..., Jungfrau Anna Regina Narlichin [hkqa6n]
+- s.19 re 4 Jan 1679: Johan Daniel, Vatt. Martin Lorentz(?), Mutt. Anna, patt. der wohlehrw. H. Gottfried(?) ..., H. Johann Adam Narlich, frau Sabina ... [5tntvl]
+
+- s.21 li (#22) ~17 Mar 1679: Eodem Johannes Christof, Vatt. Matthäus Kreischel(?), Mutt. Dorothea, patt. H. Johann Adam Narlich, Johan ..., frau Barbara ... [66al6g]
+
+- s.22 li (#23) Apr 1679: Eodem Johannes ..., patt. Christof ..., Hans ..., Jungfrau Anna Narlichin(?) [aaxrui]; 9. ..., patt. H. Johann George ..., frau Anna(?) Teresia Narlichin Wittib [aaxrui]
+- s.22 re (#502) ~23 Apr 1679: Eodem die George ..., Vatt. Baltzar Narlich, Mutt. Ursula, patt. der wohlehrw. H. Johann Franciscus Lorentz(?)..., H. Matthäus Fissel ... [3t9emi]
+- s.22 re 25 Apr 1679: Eodem Anna Sabina, Vatt. Wolfgang Kröse(?) Schlosser, patt. H. Johan Datze(?), frau Regina Teresia Narlichin Wittib, frau Ursula ... [rsy17w]
+- s.23 li (#24) 24 May 1679: Antoni Ignati (Hans Adam's son, known) [yfb636]
+
+- s.24 re (#504) ~Aug 1679: Anna(?) Eleonora, Vatt. H. George Joseph(?) ..., Mutt. Anna Rosina Magdalena, patt. H. Johann ..., frau Regina Teresia Narlichin Wittib, frau Barbara ... [joxe5m]
+- s.25 re (#505) 21 Sep(?) 1679: Soldatenkind Johan Franciscus, Vatt. Johann ..., Mutt. Barbara, patt. ..., H. Johann Narlich, frau Anna ... [3m8r6g]
+
+- s.26 re (#506) ~Oct 1679: Eodem die Barbara, Vatt. George ..., Mutt. Anna, patt. H. Martin ..., Jungfrau Magdalena ..., frau Leonora Narlichin [eig037]
+
+- s.28 li (#29) 6 Jan 1680: Anna Maria, Vatt. Baltzar ..., Mutt. Ursula, patt. H. Johann Datzer(?), Jungfrau Anna Regina Narlichin, frau Eleonora Dinstlebin [7fw2jp]
+- s.28 re (#508) ~28 Jan 1680: Eodem die Hans Baltzer, Vatt. Friedrich Morgenroth(?), Mutt. Rosina, patt. H. Johann Narlich(?) ... [4o41jq]
+
+- s.30 re (#510) 20 Mar 1680: Joseph, Vatt. Michel Dalman(?), Mutt. Anna Margaretha, patt. titul. H. Christian Friedrich Dinstleben Bürgermeister, H. Johann George Damasch(?), frau Regina Teresia Narlichin Wittib [jm6fz6]; 25(?) Mar 1680 Paul, Vatt. Paul ... Ziegelstreicher(?), patt. Adam ..., George ..., frau Maria Narlichin(?) [jm6fz6]
+- s.31 li (#32) 6 Apr 1680: Rosina, Vatt. Hans ..., patt. Johann ..., frau Rosina ..., frau Anna Narlichin [uxdpkr]
+- s.31 re (#511) May 1680: Eodem Hans George, Vatt. Hans George ..., patt. Caspar ..., Jungfrau Maria ...(?) Narlichin(?) [8tfjuw]; ~27 May: ..., Jungfrau Anna Maria Lorentzin, frau Anna Maria Eleonora(?) Narlichin [pn8s49]
+
+- s.32 li (#33) 19 May 1680: Anna Juliana, Vatt. titul. H. Heinrich Michael Sartorius Königl. Ambt Secretari, Mutt. Catharina Hedwigis, patt. H. Johann Schmiller(?), frau Regina Teresia Narlichin Wittib, frau Barbara Krausin [ulmvin]
+- s.32 re (#512) 25 Jun 1680: George, Vatt. George ..., Mutt. Ursula, patt. Simon ..., Johann ..., frau Anna Narlichin [3jw4ak]; 27 Jun 1680 Anna Regina, Vatt. Johann ..., patt. titul. H. Christian Friedrich Dinstleben Bürgermeister, Jungfrau Regina Teresia(?) Narlichin, frau Rosina ... [3jw4ak]
+- s.33 li (#34) = Johan Jacob 19 Jul 1680 (read by previous session; not re-read)
+- s.33 re (#513) 22 Jul 1680: Ignatius Maximilianus, Vatt. titul. H. Christian Friedrich Dinstleben Bürgermeister, Mutt. Eleonora Catharina, patt. ..., H. Maximilianus ..., H. Johann Schmiller(?), frau Regina Teresia Narlichin Wittib [q54ueq]
+- s.34 li (#35) 2 Aug 1680: Barbara, Vatt. Matthäus Wendler(?), Mutt. Eva, patt. H. Johann Adam Narlich, Jungfrau Barbara Elisabeth ..., Jungfrau Anna Narlichin [rddnyo]
+- NOTE: left s.35-73 (#36-74) read by previous session -> now reading only right pages 514-553 for 1680-84
+
+- s.34 re (#514) 30 Aug 1680: Franciscus, Vatt. Baltzar Marschel(?) Brauer, Mutt. Regina, patt. H. Johann Adam Narlich, H. Matthäus Fissel(?), frau Regina Teresia Narlichin Wittib [ntnczt]
+- s.36 re (#516) 25 Nov 1680: Soldatenkind ..., Mutt. Barbara, patt. George Müller, ..., frau (Anna?) Barbara Narlichin Wittib(?) [sz5kma]
+
+- s.38 re (#518) 14 Jan 1681: Helena, Vatt. Jacob ..., Mutt. Helena, patt. H. Dominicus Müller, Jungfrau Anna Francisca Narlichin, frau Barbara ... [834juh]
+- s.38 re 15 Jan 1681 (Eodem die): "Maria Teresia, Vatt. H. Jacob Närlich Concipist, Mutt. Elisabeth, patt. [škrtnuto ...] der wohlEhrwürdige H. Martinus Carolus Schindler Capellanus, titul. frau Catharina von Lisenthal(?), frau Teresia Närlichin Wittib" [834juh, o22bed, o6x4hs]  (= Jacob Ernst Närlich, Ambts Concipist)
+- s.40 re (#520) 7 Apr 1681: Martinus, Vater Martinus ..., Mutter Anna Maria, Paten H. Joannes ..., H. Balthasar Narlich, Frau Theodora(?) ... [pqgbzv]
+
+- s.42 re (#522) 31 Jul 1681: Anna Maria, Vater ..., Mutter Dorothea, Pathen ..., Frau Barbara ..., und Jungfrau Anna Francisca Närlichin [w47dna]; 10 Aug 1681: Kind aus der Ziegelscheune(?) Anna, Vater Hans ..., Pathen George ..., Catharina ..., und Maria(?) Närlichin [w47dna]
+
+- s.46 re (#526) 16 Jan 1682: Anna Regina, Vater George ..., Mutter Mariana, Pathen H. Matthäus Fissel Stadtschreiber, Frau Anna Sibilla ... hinterlassene Wittib, und Frau Maria Eleonora, Herrn Johann Adam Närlichs [Eheweib?] [a60sw5]
+- s.46 re 19 Feb 1682: Eva Elisabeth, Vater George ..., Mutter Anna Catharina, Pathen H. ..., Elisabeth Maximiliana H. Jacob Närlichs Concipistens [Eheweib?], und Barbara H. George ... [8l0du1]
+- s.48 re (#528) 9 Apr 1682: George, Vater Matthäus Engler(?), Mutter Eva, Pathen Herr Johann Adam Närlich bischöfl. Hofrichter(?), H. Johannes Fink(?) ..., H. Johannes Riedel ..., Jungfrau Barbara Elisabeth H. Simon ... Rathsverwandten Tochter [zkxjz1]
+- s.49 re (#529) ~May 1682: Eodem die Johannes Joseph, Vater Herr Christian Friedrich von Dinstleben ... Bürgermeister, Mutter Catharina Eleonora, Pathen ..., H. Maximilian Roth(?) ..., Frau Regina Theresia, weyland Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene Wittib [d5kuiy]
+
+- s.50 re (#530) late Jun 1682: Eodem die ein Soldatenkind Christoph(?): Vater Hans Michael ..., Mutter Rosina: Pathen Herr Johann Adam Närlich bischöfl. Hofrichter, Herr Johann George ...müller, und Jungfrau Barbara Veronica ... [501lm6]
+- *** s.50 re (#530) 4 Jul 1682: "Den 4.ten Maria Eleonora: Vater Herr Johann Adam Närlich bischöfl. Hofrichter: Mutter Maria Eleonora: Pathen Ihro Hochwürden (titul.) Herr Johann Carl Zahn Dechant und Pfarr alhier, Frau Eleonora Catharina, Herrn Christian Friedrich von Dinstleben Bürgermeisters Ehe(?)frau" [501lm6, f8opt5, bweahb] (page header 1682, heading Julius)
+- s.51 re (#531) Aug 1682: no Nerlich (Riedel, Dinstleben, Lion)
+- s.53 re (#533) ~Sep/Oct 1682: "Jungfrau Sidonia Eleonora, weyl. Herrn Adami Mottels gewesenen Königl. Ambts Secretarij hinterlassene Tochter" (verified zoom: Mottel, NOT Nerlich) [khfhom, pz3d4c]
+
+- s.55 re (#535) 10 Nov(?) 1682: aus Glogau Maria Clara: Vater H. Johann Jacob Närlich Königl. Ambts Concipist, Mutter Elisabeth Maximiliana: Pathen der wohlEhrw. H. Martinus Carolus Schindler ältester Capellan, Frau Catharina [Hedwig?] ... von Weissenthal(?) Wittib, und Frau Regina Theresia Närlichin Wittib [sncvdz]
+- s.55 re 20 Nov(?) 1682: Johannes Peter, Vater Johannes Peter ..., Mutter Ursula, Pathen Hans ..., Daniel ..., und Jungfrau Eva Närlichin [9kduel]
+- s.57 re (#537) 26 Jan 1683: Rosina, Vater George ..., Pathen H. Caspar Augustin Goltz Rathsverw., Frau Catharina Hedwig von Weissenthal(?) Wittib, Fr. Barbara Theresia H. Adam Philipp ...s Eheweib [e5nzhx] (Catharina Hedwig Sartorius = widow by 1683?)
+
+- s.58 re (#538) ~Feb 1683: Eodem die Johannes Christophorus: Vater Martin Lorentz Hufschmied, Mutter Anna Maria: Pathen Herr Johann Weissner(?) Stadtbuchhalter, Hans George Otto ..., und Frau Maria Eleonora, Herrn Johann Adam Närlichs bischöfl. Hofrichters Eheweib [1f4x43]
+- s.60 re (#540) end Mar 1683: ..., Mutter Eva: Pathen Herr Johannes George von Rothenfeld(?) ..., Frau Maria Eleonora, Herrn Johann Adam Närlichs [Eheweib], und Fr. Anna Johannes Riedels Eheweib [ddzrsp]
+
+- s.64 re (#544) 5 Aug 1683: Adamus, Vater Baltzer Ma..(?) [zoom: NOT clearly Närlich, reads like "Mathbig/Wachsky"] ein Gärtner [24ktz9] -> not counted
+
+- s.68 re (#548) -> s.69 li (#70) 10 Nov 1683: "Den 10. aus Glogau das Kindt Casparus: Vater Balthasar | Märtel(?) Brauer(?): Mutter Regina: Pathen Herr Johann Adam Närlich bischöfl. Hofrichter, Herr Matthäus Küssel Stadtschreiber, und Frau Regina Teresia, weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene Wittib" [5vm87f, i2yf6t]  (completes prev. session's item 12; ORDER right N -> left N+1)
+
+- s.70 re (#550) Dec 1683: ..., frau Regina Teresia Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene Wittib, und Fr. Rosina H. Johann Franz Kessel(?)... [50jc3i]; another entry bottom: ... Fr. Regina Theresia weyland Herrn Paul Friedrich Närlichs auch gewesenen Bürgermeisters hinterl. Wittib [6xal4f]
+- s.71 re (#551) 6 Feb 1684: Florentina, Vater H. Dominicus Müller Bildhauer, Mutter Anna Rosina, Pathen Herr Johann Schmiller(?) Rathsverwandter, Frau Regina Teresia weyland Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterl. Wittib [i05vzh]
+- right pages #514-553 (s.34-73 re, 8/1680-3/1684) all read.
+
+- s.74 li (#75) Mar 1684: [child ...], Vater Herr Philipp Jacob Felbiger Königl. Ambts Advocat ... Syndicus, Mutter Frau Anna Francisca, Pathen Herr Christian Friedrich Dinstleben ..., Herr Bartholomäus Ansborg(?) Stadt Physicus, und Frau Anna Catharina, Herrn Andreä Jacob Närlichs Königl. Ambts Secretary Eheweib [n5onx3]
+- s.75 re (#555) 15 Apr 1684: ... Elisabeth, Vater H. ..., Pathen ... Johann Carolus Zahn Dechant, Frau Anna Catharina Herrn Andreä Jacob Närlichs Königl. Ambts Secretary [Eheweib], und Frau Eleonora Catharina Herrn Christian Friedrich Dinstleben Bürgermeisters Eheweib [h4714c, v18rgt]
+- s.75 re (#555) 19 Apr 1684: "das Kindt Johannes Adamus: Vater Adam Närlich ein Schneider: Mutter Rosina: Pathen Herr ... Rathsverwandter, George ..., und Jungfrau Sidonia Eleonora weyland Herrn Adami Mottels ... gewesenen Königl. Ambts Secretary hinterlassene eheleibliche Tochter" [c9gspv, 693a0j] (tailor family)
+
+- s.78 re (#558) 2 Sep 1684: Johannes Georgius, Vater George ..., Mutter Anna, Pathen Herr Jacob Ernst(?) Närlich Königl. Ambts Concipist, Herr George Rose(?) ..., Frau Dorothea Herrn Martini Kolbe(?) Notary Eheweib [o4y3tt]
+
+- s.80 li (#81) -> s.80 re (#560) 26 Sep 1684: Johannes Friedrich, Vater weyl.(?) Herr Christian Friedrich Dinstleben gewesener Bürgermeister, Mutter Frau Eleonora Catharina, Pathen Herr Johann Schmiller Rathsverw., Ihro Hochw. Herr Maximilianus Roth ... Praepositus, und Regina Theresia weyland Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterl. Wittib [jolwpc, 9l29pz]
+- s.81 li (#82) ~Oct 1684: Eodem die ... Catharina, Vater Hans Kreis(?) Ziegelstreicher, Mutter Anna, Pathen George ..., Catharina ..., und Maria Närlichin [j2uqqy]
+
+- s.83 re (#563) Jan 1685: Eodem die Anna Clara, Vater Herr Bartholomäus Antoni(?) Medicinae Doctor und Stadt Physicus, Mutter Theodora, Pathen Ihro Hochw. Johannes Carolus Zahn Dechant, Frau Regina Teresia weyland H. Paul Friedrich Närlichs gew. Bürgermeisters hinterl. Wittib, und Frau Eleonora Catharina weyland H. Christian Friedrich von Dinstleben ... hinterl. Wittib [83ejap]
+- *** s.84 li (#85) 18 Jan 1685: "Den 18ten allhier aus Glogau das Kindt Georgius Antonius: Vater Herr Johannes Ignatius Buchell(?) Königl. Ambts Registrator: Mutter Frau Barbara gebohrne Närlichin: Pathen Herr Franz Julius von Weissenthal Königl. Ambts Advocat, und beym alhiesigen Dohm Capitul ...verordneter Notarius, Herr Johannes Adam Närlich bischöffl. Hofrichter, und Frau Eleonora Catharina, weyl. Herrn Christian Friedrich Dinstleben gewesenen Bürgermeisters hinterlassene Wittib" [jfjws9, skj4e7, oi2ox8]
+- s.85 re (#565) 20 Feb 1685: allhier aus Glogau das Kindt Johannes Carolus: Vater H. Balthasar Närlich Unterbau(?)...: Mutter Ursula: Pathen der WohlEhrw. Herr Gregorius Franciscus ... Pfarr zu Grambschütz(?), Herr Paul Kolle Rathsverw., und Frau Catharina Benedicta Herrn Matthäi Casimiri ... Eheweib [eitk1x, lhf1zj, 4pbcmp]
+
+- s.87 li (#88) 30 Mar 1685: Ferdinandus, Vater ... Matthäus ... Maurergesell, Mutter Anna, Pathen Herr Johannes Friedrich ... Königl. Ambts Advocat, George ... Maurermeister, und Jungfrau Clara(?) Hedwig(?), weyland Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene eheleibliche Tochter [eoslfk]
+
+- s.88 li (#89) 30 Apr 1685: "allhier aus Glogau das Kindt Anna Catharina: Vater George Zobitsch(?) bürger und Lederer(?): Mutter Mariana: Pathen Herr Philipp Jacob Felbiger Königl. Ambts Advocat und gesambter Weichbild Städte des Fürstenthumbs Glogau Syndicus, Jungfrau Anna Helena, Herrn Andreä Jacobi Närlichs Königl. Ambts Secretary, und Jungfrau Clara Theresia, Herrn Johann Adam Närlichs bischöffl. Hofrichters eheleibliche Töchter" [tpezjf, hgn8gr, ylrwxp]
+- s.88 re (#568) ~Apr 1685 (end of entry from s.88 li?): ..., Herr Balthasar Närlich Unterbau-Verwalter(?), und Frau Anna Mariana weyland Herrn Samuel ... gewesenen Weinschenks dahier hinterlassene Wittib [jxfbht]
+
+- *** s.90 li (#91) 16 Jun 1685 (s.89 re ends with heading Junius, 1 Jun): "Den 16. allhier aus Glogau das Kindt Johannes Franciscus: Vater Herr Johann Adam Närlich bischöffl. Hofrichter: Mutter Fr. Maria Eleonora: Pathen der Hochwürdige(?) Herr Johannes Carolus Zahn Dechant und Pfarr dahier(?), Herr [Andreas Jacob?] Närlich Königl. Ambts Secretarius, und Frau Catharina Hedwig, weyland Herrn Heinrich Michael [Sartorius?] von Weissenthal(?) auch gewesenen Königl. Ambts Secretary hinterlassene Wittib." (heavy bleed-through) [g4nabh, rbmti9, xc2gbz]
+- s.90 li (#91) 18 Jun 1685: ..., Vater ... Lorentz(?) ..., Pathen der Ehrw. Herr ..., Jungfrau Anna ..., [Jungfrau?] Clara Herrn Adam Philipp K..(?) Tochter(?), und Jungfrau Clara Theresia, Herrn Johann Adam Närlichs bischöfl. Hofrichters eheleibliche Tochter [4847b3, m3846l]
+- s.91 re (#571) 28(?) Aug 1685: Barbara Regina, Vater Herr Philipp Jacob Felbiger Königl. Ambts Advocat ... Syndicus, Mutter Fr. Anna Francisca, Pathen Herr Bartholomäus Antonius(?) Medicinae Doctor und Stadt Physicus, Frau Anna Catharina Herrn Andreä Jacob Närlichs Ober(?) Fiscals Eheweib, und Frau Eleonora Catharina weyl. H. Christian Friedrich von Dinstleben gew. Bürgermeisters hinterl. Wittib [gghn56]
+
+- s.93 li (#94) 30 Sep 1685: Dorothea, Vater Andreas ..., Mutter Eva, Pathen Martin ..., Frau Dorothea Herrn Martini Kolbe ... Eheweib, und Clara Hedwig, weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene eheleibliche Tochter [xlirk6]
+- s.93 li (#94) Oct 1685: Anna Catharina, ..., Frau Catharina Hedwig weyl. Herrn Heinrich Michael [Sartorius] von Weissenthal(?) gew. Königl. Ambts Secretary hinterl. Wittib ... [ng40ux] (no Nerlich name, but = Adam Nerlich's daughter per 1653 marriage index)
+
+- s.96 re (#576) Jan 1686: Eodem die Anna Barbara, Vater George ..., Pathen Herr Melchior(?) ..., Frau Anna Regina ..., und Jungfrau Barbara, weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters dahier hinterlassene eheleibliche Tochter [9d5a64]
+- s.97 li (#98) Feb 1686: Eodem die Johannes George, Vater Johannes Hofmann(?), Mutter Eva, Pathen Herr Johann George von Rothenfeld(?) Königl. Ambts ..., Johannes Riedel ein Melzer, und Jungfrau Clara Teresia, Herrn Johann Adam Närlichs bischöfl. Hofrichters eheleibliche Tochter [gg4mfd]
+
+- s.101 re (#581) May 1686: ..., Pathen Herr Friedrich Krause ..., Jungfrau Clara Teresia Herrn Johann Adam Närlichs bischöfl. Hofrichters, und Jungfrau Eleonora(?) Herrn Johann ... Königl. Ambts ... eheleibliche Töchter [axitmt]
+- s.103 re (#583) 26(?) Aug 1686: allhier aus Glogau das Kindt Anna Rosina: Vater Adam Närlich bürger und Schneider: Mutter Rosina: Pathen Herr Sigismund Wilhelm ..., Frau Catharina weyland George Hofmanns ... hinterl. Wittib, und Frau Anna Rosina ... [mesoqv] (tailor)
+
+- s.105 re (#585) 26 Aug 1686: Maria Elisabeth, Vater Paul Rothe bürger und Melzer, Mutter Eva Rosina, Pathen H. George Rose ..., Frau Anna Magdalena weyl. H. Johann George Sander gew. Königl. Ambts Advocatens und ... Notary hinterl. Wittib, und Fr. Maria Eleonora, Herrn Johann Adam Närlichs bischöffl. Hofrichters Eheweib [9klrpr]
+
+- s.111 re (#591) Feb 1687: Eodem die Paul Friedrich, Vater George Zobitsch(?) bürger und Lederer, Mutter Mariana, Pathen Herr Philipp Jacob Felbiger Königl. Ambts Secretarius, Herr Matthäus Küssel Rathsverwandter, und Jungfrau Clara Teresia, Herrn Johann Adam Närlichs bischöfl. Hofrichters eheleibliche Tochter [57vbw7]
+- s.106-110 (1686 autumn - Jan 1687): no Nerlich except none found [checked]
+
+- s.112 li (#113) Feb 1687: Barbara Eleonora, Vater Nicolaus Schröter(?) ein Corporal ..., Mutter Catharina, Pathen Herr Wolfgang Ignatius von Lichtenstein(?) Königl. Ambts Advocat, Jungfrau Eva Barbara, weyland Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene, und Jungfrau Eleonora, Herrn Johann ... Kgl. ...meisters eheleibliche Töchter [nzv288]
+- s.112 re (#592) end Feb 1687 -> s.113 li (#114): Anna Maria, Vater Michael Engler(?) bürger und Färber, Mutter Ursula, Pathen Herr Johannes Schmiller Rathsverw., Frau Anna Regina Herrn Johann Heinrich Bürmeisters(?) ... Eheweib, und Jungfrau Clara Hedwig, weyland Herrn Paul | Friedrich Närlichs gewesenen Bürgermeisters dahier hinterlassene eheleibliche Tochter [tejl55, g5frxx]
+- s.113 li (#114) early Mar 1687: ..., Pathen Herr Johann Friedrich Sander(?) Notarius und gesambter Weichbild Städte ... Syndicus, Jungfrau Mariana ... weyland Herrn Heinrich Michael von Weissenthal gewesenen Königl. Ambts Secretary [Tochter], und Jungfrau Dorothea Helena, Herrn Johannes Ignatius Buchell(?) Königl. Ambts Registratoris eheleibliche Tochter [g5frxx, 9qx62b]
+- *** s.113 re (#593) Mar 1687: ..., Pathen ..., Frau Elisabeth Herrn Hauptmann Matthiä Küssels [Ehefrau?], und Frau Eleonora, Herrn Johann Adam Närlichs bischöfl. Hofrichters Ehefrau [07w75p]
+- s.113 re 15 Mar 1687: Francisca Eleonora, Vater Johannes Theodor(?) ..., Mutter Rosina, Pathen ..., Jungfrau Maria Elisabeth von Schmieden(?), und Jungfrau Sidonia Eleonora Mottel(?) ... [07w75p]
+
+- s.115 re (#595) ~25 May 1687: Franciscus Ignatius, Vater Johannes Christoph Seele(?) ... Zuckerbäcker(?) ..., Mutter Catharina Rosina, Pathen Ihro Hochgebohren Herr Herr Johannes Carolus Graf von Welczek(?), Herr Johann Adam Närlich bischöfl. Hofrichter, und Frau Barbara Ottilia ... [yaq1ld]
+
+- s.116 li (#117) May 1687: Maria Magdalena, Vater George Kolb(?) ein Schallmeyer ..., Mutter Joanna Theresia, Pathen Herr Johann Adam Närlich bischöfl. Hofrichter, Frau Barbara Ottilia Herrn Hartmann Weiner hiesigen Kgl. Zeugwarthers Eheweib, und Frau Anna Elisabeth Herrn Martin Friedrich Dinstleben ... Eheweib [19zvt3, ucc3zb]
+
+- s.118 re (#598) 30 Jun 1687: Johannes Petrus, Vater Herr Johannes Ignatius Buchelt(?) Königl. Ambts Registrator, Mutter Frau Barbara gebohrne Närlichin, Pathen Herr Franciscus Julius von Weissenthal hiesigen Dohm Capitul bestellter Notarius, Herr Johannes Adam Närlich bischöfl. Hofrichter, und Frau Eleonora Catharina weyl. H. Christian Friedrich Dinstleben gewesenen Kays. Raths und Bürgermeisters dahier hinterlassene Wittib [c3s0wj]
+- s.119 li (#120) 1? Jul 1687: Ignatius Antonius, Vater Herr Philipp Jacob Felbiger Königl. Ambts Secretarius, Mutter Frau Anna Francisca gebohrne Närlichin, Pathen Herr Andreas Jacob Närlich Landt-bestellter(?) ... an statt dessen aber hat gestanden Herr Johannes Ignatius Buchelt(?) Königl. Ambts Registrator, Herr Bartholomäus Antonius(?) ... Doctor Medicinae ... Stadt Physicus, und Frau Eleonora Catharina weyland Herrn Christian Friedrich Dinstleben ... hinterlassene Wittib [nhwgkr]
+
+- s.120 re (#600) end Jul 1687: Anna Clara, Vater George Kolb(?) ein Kutscher bey dem Herrn Ambts Secretario, Mutter Anna, Pathen Johannes ... Contributions Einnehmer, Jungfrau Clara Hedwig, weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene eheleibl. Tochter, und Jungfrau Hedwig ... [rumgk7]; 27 Jul: ... Frau Catharina Hedwig weyl. Herrn Heinrich Michael von Weissenthal gewesenen Ambts Secretary nachgelassene Wittib, und Fr. Barbara Elisabeth Herrn Franz Julii von Weissenthal ... Notary Eheweib [qr8kwc]
+- NEW SCRIBE from ~Jul 1687
+
+- s.124 re (#604) 25 Sep 1687: Eva Maria, Vater Johannes Michael Witschke(?) ein Corporal ..., Mutter Rosina, Pathen Herr Christoph Friedrich Nerlich Studiosus, Frau Dorothea weyl. Herrn Matthäi Gemüller(?) gewesenen Gastwirths beim weissen Löwen hinterlassene Wittib, und Jungfrau Anna Veronica ... [63qkly]  (NEW: Christoph Friedrich = son of Hans Adam b.1672, student 1687)
+
+- s.127 li (#128) 28 Oct 1687: Barbara Mariana, Vater Herr Franz Julius von Weissenthal Königl. Ambts Advocat und ... Dohm Capitul ... Notarius, Mutter Fr. Barbara Elisabetha gebohrne Schmiedin(?), Pathen Ihro Hochw. (titul.) Herr Maximilianus Roth Dohm Probst, Fr. Anna Catharina Herrn Andreä Jacob Nerlichs Landes Bestellten(?) Eheweib, und Eleonora Catharina weyl. | Herrn Christian Friedrich Dinstleben gew. Bürgermeisters hinterl. Wittib [u9nw8t, y9cdyq]
+
+- s.128 re (#608) 24 Dec 1687: Clara Hedwig, Vater Johannes Hofmann(?) Contributions Einnehmer, Mutter Dorothea, Pathen Herr Jacob(?) Philipp Jacob Felbiger Königl. Ambts Secretarius, Fr. Anna Sibilla ..., und Jungfrau Clara Hedwig weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters dahier hinterlassene eheleibliche Tochter [3mvrg7]
+- s.129 re (#609) 9 Jan 1688: Antonius Josephus, Vater Carl Josephus Jozel(?) bürger und Barbier, Mutter Rosina Dorothea, Pathen Herr Elias Jatsch(?) Rathsverwandter, Herr Johann Adam Närlich bischöfl. Hofrichter, Fr. Barbara Elisabeth ... [b8eq90]
+
+- s.130 re (#610) Jan 1688: Eodem die Antonius, Vater Martin Lorentz bürger und Hufschmied, Mutter Elisabeth, Pathen Herr Johann Weissner ... Stadt Rentherey Buchhalter, Johannes Lorentz Schmied Knecht, und Jungfrau Clara Theresia, Herrn Johann Adam Närlichs bischöfl. Hofrichters eheleibliche Tochter [9drioy]; 17 Jan: Franciscus Antonius, Vater Adam Närlich bürger und Schneider, Mutter Rosina, Pathen Johannes Schwantzel(?), George Müller Schneider, und Frau Anna Regina weyl. Herrn Sigismund Wilhelm Hendelmann(?) gewesenen Stadt Vogts hinterl. Wittib [9drioy] (tailor)
+
+- s.134 re (#614) ~27 Feb 1688: Anna Clara, Vater Johannes Bebel(?) bürger und Brauer, Mutter Anna, Pathen Herr Johannes Friedrich Sander ... Syndicus und ... Notarius, Fr. Catharina George ...s Ehewirthin(?), und Jungfrau Clara Hedwig weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters hinterlassene eheleibliche Tochter [5yad5v, lq1qbc]; Feb 1688 Josephus Sigismundus: ..., Fr. Anna Francisca weyl. Herrn Philipp Jacob Felbiger gewesenen Königl. Ambts Secretary hinterlassene Wittib [5yad5v] (=> Felbiger died 1687/88)
+- s.134 re Mar 1688: Johannes Jacobus, Vater Wolfgang(?) Mayer ..., Mutter Maria, Pathen ..., Johannes Hofmann, und Jungfrau Anna Catharina Merkin(?) [zoom xhesee: reads Merkin, NOT clearly Närlich -> not counted]
+
+- s.137 li (#138) ~Apr 1688: ..., Pathen Herr Martin Kolbe gerichtl. Notarius, Fr. Elisabeth Maximiliana weyl. Herrn Jacob Ernst Närlichs gewesenen Königl. Ambts Concipistens hinterlassene Wittib, und Frau Barbara Herrn George Rose(?) ... Eheweib [8pgo33] (=> Jacob Ernst Närlich d. before Apr 1688)
+- *** s.137 li (#138) 10 Apr 1688: Barbara Eleonora, Vater Andreas Philipp(?) bürger und Melzer, Mutter Eleonora, Pathen Herr Johann Schmiller Rathsverwandter, Fr. Eleonora Herrn Johann Adam Närlichs bischöfl. Hofrichters Ehefrau, und Frau Barbara Krausin(?) Wittib [8pgo33]
+
+- s.142 re (#622) Jul 1688: ..., [Pathen ...] und Frau Barbara, Johann Närlichs Brandweinschenkens Ehewirthin [mn6ara, zoom i6zb63] (entry 14 Jul 1688 Christophorus Jacobus, Vater weyland Christoph König gewesener Kgl. Buchsenmeister(?), Mutter Maria Elisabeth; Pathen Martinus Carolus Schindler, Christianus Dolitz(?) Melzer und Kirchväter(?), und Frau Barbara Johann Närlichs Brandweinschenkens Ehewirthin) (another Johann Närlich, Branntweinschenk!)
+- s.142 re 16 Jul 1688: Paulus Josephus, Vater Herr Ferdinand(?) Hornich(?) hiesiger Stadt Renth Cammer Einnehmer, Mutter Catharina gebohrne Lischin(?), Pathen Herr Doctor Bartholomäus Antonius ..., Herr Johann Schmiller Rathsverw., und Frau Eleonora Catharina weyl. H. Christian Friedrich Dinstleben ... Wittib [mn6ara]
+- s.143 li (#144) 18 Jul 1688: Anna Barbara, Vater Georgius ... bürger und Glaser, Mutter Anna, Pathen ... Martinus Carolus Schindler ..., Frau Anna Regina Herrn Johann Heinrich Bürmeisters(?) ..., und Jungfrau Barbara, weyl. Herrn Paul Friedrich Närlichs gewesenen Bürgermeisters dahier hinterlassene eheleibliche Tochter [3ge9i5]
+
+- *** s.144 li (#145) ~Aug 1688: Eodem die Anna Eleonora, Vater Herr Johannes Frantz(?) Haggenauer(?) bürger und Contribution Einnehmer, Mutter Catharina Elisabeth, Pathen Herr Matthäus Casimirus Küssel(?) Rathsverwandter, Frau Eleonora Herrn Johann Adam Närlichs bischöfl. Hofrichters [Eheweib], und Frau Anna Regina Herrn Johann Heinrich Bürmeisters ... Verwalters Eheweib [x5i9d1]
+- s.144 li 12 Aug 1688: Anna Maria, Vater Christoph ... bürger und Hufschmied, Mutter Hedwig, Pathen Herr Paul Heinrich ... Studiosus, die Wohlehrwürdige(?) Frau Frau Regina M..., und Frau Anna Clara Herrn Gustavi Adolphi Feldt ... [x5i9d1]
+
+- s.146 li (#147) 18 Sep 1688: Susanna Eleonora, Vater Andreas Kustomovitz(?) ein ... in der Leibcomp., Mutter Catharina, Pathen ... Martinus Carolus Schindler ältester Capellan ..., Frau Anna Regina H. Johann Heinrich Bürmeisters ... Verwalters Ehefrau, und Jungfrau Elisabeth, Herrn Johann Adam Nerlichs bischöffl. Hofrichters eheleibliche Tochter [zsxppj]  (*** NEW daughter ELISABETH = Maria Elisabeth b.1675)
+- s.146 li (#147) end Sep 1688: Eodem die Johannes Caspar, Vater Christoph Lothal(?) ein Inwohner dahier, Mutter Maria, Pathen H. Caspar Joseph Leopoldus Sengler(?) Königl. Ambts Advocat, und des fürstl. bischöfl. Commissariat Ambts dahier verordneter Notarius, H. Christianus Scholz Glöckner ..., und Jungfrau Clara Hedwig weyl. H. Paul Friedrich Nerlichs gewesenen Bürgermeisters dahier hinterlassene Tochter [x2dzf5]
+
+- s.151 li (#152) 12 Feb 1689: Franciscus Florianus, Vater H. Sebastian Hedel(?) Königl. Ambts Registrator, Mutter Barbara, Pathen Ihro Hochw. (titul.) Herr Johannes Carolus Zahn Dechant und Pfarr dahier, H. Matthäus Casimirus Küssel Rathsverwandter, und Frau Barbara weyl. H. Johann Destler(?) gewesenen Weinschenkens dahier aufm Dohm hinterlassene Wittib [xu8i1j] (no Nerlich)
+- s.151 re (#631) 21 Feb 1689: Michael Valentin, Vater George Fabisch(?) bürger und Brauer, Mutter Mariana, Pathen H. Caspar Leopoldus Sengler Königl. Ambts Advocat, Christoph Eberth(?) bürger und Hufschmied, und Jungfrau Barbara weyl. H. Paul Friedrich Nerlichs gewesenen Bürgermeisters hinterlassene Tochter [9es6mh]
+
+- verified zoom (l6crlw, 8lac98): s.85 re & s.88 re "H. Balthasar Närlich Unterbau[verwalter]" (1685). In 1689 "Balthasar Meissner unter bau verwalter" appears (s.156 re, s.159 re) -> successor.
+- *** s.158 li (#159) ~25 Jun 1689: Eodem die Johannes Georgius, Vater George ... ein Schallmeyer(?) ..., Mutter Theresia, Pathen H. Hartman Weiner hiesiger Kays. Stückhauptman, Balthasar Voigt Melzer dahier, und Jungfrau Clara, Herrn Johann Adam Närlichs bischöflichen Hofrichters dahier eheleibliche Tochter [9a3h6o]
+- s.149-159 (Jan-Aug 1689) otherwise no Nerlich.
+
+- s.163 re (#643) 28 Oct 1689: Carolus Josephus, Vater H. Josephus Leopoldus Sengler(?) Königl. Ambts Advocat und des Hochfürstl. bischöfl. Commissariat Ambts dahier wohlverordneter Notarius, Mutter Clara Hedwig gebohrne Nerlichin, Pathen Ihro Hochwürden (titul.) Herr Johannes Carolus Zahn Decanus und Pfarrer alhier, Herr Andreas Jacobus Nerlich Landes Bestallter in Breslau, und Frau Eleonora Catharina weyl. (titul.) H. Christian Friedrich Dinstleben gewesenen Bürgermeisters und gewesenen Kays. Raths hinterlassene Wittib [4qcrvd] (=> Clara Hedwig, dau. of Paul Friedrich, m. Sengler/Fingler)
+
+- s.166 li (#167) 28 Dec 1689: "Den 28. ebenmässig Zwey Kinder getauft, das erstere Anna Theresia Joanna: Vater Johannes Christoph Breider(?) ein Kays. Büchsenmeister alhier: Mutter Pollexina: Pathen titul. H. Johann Adam Nerlich bischöflicher Hofrichter, die Hochwohlgebohrene Fräule Agatha Theresia Francisca gebohrne Fräule von Kniggin(?), und Frau Joanna verwittibte Hauptmanin Damerzin(?) gebohrne Meissin(?)" [i0sog6, 0i37qv, 7ysmy2]
+- s.167 re (#647) Jan 1690: Elisabetha, Vater H. Franz Julius von Weissenthal ... Notarius, Mutter Barbara Elisabeth, Pathen Ihro Hochw. H. Maximilianus Roth Dohm Probst, Frau Anna Catharina H. Andreä Jacobi Nerlichs Landes Bestallten in Breslau Ehefrau, und Frau Eleonora Catharina weyl. H. Christian Friedrich Dinstleben ... Wittib [wfn189]; top of #647 bottom: "... weyl. H. Paul Friedrich Nerlichs gewesenen Bürgermeisters hinterlassene eheleibliche Tochter" (continuation) [h5qymp]
+
+- s.170 re (#650) 13 Mar 1690: Maria Elisabeth, Vater Martin Lorentz bürger und Hufschmied, Mutter Elisabeth, Pathen H. Caspar Alexander Weissner(?) gerichtl. Advocat, Jungfrau Clara Teresia Herrn Johann Adam Nerlichs bischöfl. Hofrichters eheleibliche Tochter, und Jungfrau Anna Elisabeth Bauerin(?) [v3wx2g]
+- s.171 re (#651) 29 Mar 1690: Anna Catharina, Vater George Mönch(?) bürger und Schuhmacher, Mutter Ursula, Pathen H. Caspar Rothsfelder(?) Kirchvater und gerichtl. Beysitzer, Jungfrau Anna Catharina weyl. H. Christian Friedrich Dinstleben gewesenen Kays. Raths und Bürgermeisters dahier hinterlassene Tochter, und Jungfrau Clara Teresia, H. Johann Adam Nerlichs bischöfl. Hofrichters dahier eheleibliche Tochter [jbj2kt]
+
+- s.174 li (#175) 19 Jun 1690: Antonius, Vater George Rothsfeld(?) bürger und Glaser, Mutter Anna, Pathen ... Martinus Carolus Schindler Capellan ..., H. Johann Heinrich Bürmeister unterwirthschafts Verwalter, und Jungfrau Barbara, weyland H. Paul Friedrich Nerlichs gewesenen Bürgermeisters hinterlassene Tochter [yfp2q1]
+- *** s.175 re (#655) 18 Aug 1690: Joseph, Vater Andreas Philipp(?) bürger und Melzer, Mutter Eleonora, Pathen H. Friedrich Krause Gastwirth beym Weissen Rössel, H. Johann Schmiller Rathsverwandter, und Frau Maria Eleonora, H. Johann Adam Nerlichs bischöfl. Hofrichters Ehefrau [euhsb2]
+
+- s.176 li (#177) ~31 Jul 1690: Eodem die Ignatius Franciscus, Vater George Fabisch bürger und Brauer, Mutter Mariana, Pathen H. Johann Adam Nerlich bischöfl. Hofrichter, H. Johann George Langemichel Königl. Ambts und gerichtl. Advocat, und Frau Anna Francisca weyl. H. Philipp Jacob Felbigers gewesenen Ambts Secretarii hinterlassene Wittib [fdo3vq]
+
+- s.180 li (#181) ~Oct 1690: Anna Barbara, Vater Johann Georg Conrad ein Tuchmacher ..., Mutter Anna, Pathen H. Johann Bachmeister(?) bürger und Glaser dahier, und Fr. Anna Catharina weyl. H. Johann Adolph ... gewesenen Notarii zu Grünberg hinterlassene Wittib, und Jungfrau Eva Barbara weyl. H. Paul Friedrich Nerlichs gewesenen Bürgermeisters dahier hinterlassene eheleibliche Tochter [efvh7q]
+- s.181 li (#182) Nov 1690: ..., Frau Elisabeth Maximiliana Herrn Jacob Ernst Nerlichs gewesenen Concipisten auf dem alhiesigen Königl. Schloss hinterlassene Ehefrau(?), und Frau Dorothea Herrn Martin Kollat(?) hinterl. Wittib [mnuk6z]
+
+- s.182 re (#662) ~17 Dec 1690: Josephus Leopoldus, Vater H. Christian Leopold Krümüller(?) Barbirer(?) dahier, Mutter Anna Rosina, Pathen H. Martin ... Kaufmann ..., H. George Pohlen(?) alhiesiger bürger und Schu..., und Frau Maria Eleonora titul. Herrn Johann Adam Nerlichs bischöflichen Hofrichters Ehefrau [vyoelt]
+- s.183 li (#184) ~Dec 1690: Carl Joseph, Vater H. Andreas ... Organist ..., Pathen ... Johann Carl Zahn Decanus ..., Frau Eleonora Catharina titul. H. Wolfgangi Ignatii Agricola von Weissenberg(?) Ehefrau ... [hlhn2p] (Eleonora Catharina Dinstleben remarried Agricola)
+- s.183 re (#663) Jan 1691 headings Anno 1691.
+
+POORLY LEGIBLE (bleed-through) - check index later: 7993887 #99 top (s.98 li, Feb-Mar 1686), #87 top, #12 top part, #489 (s.9 re)
+
+READ (continuous):
+- 7993886 #481-482 (s.1-2 re, Jan-Feb 1677); 7993887 #3 (s.2 li)

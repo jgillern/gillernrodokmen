@@ -124,3 +124,6 @@ Třetí pomocník byl zablokován už při první změně snímku (12 dlaždic, 
 
 ## 29. 11. 2026 – FamilySearch: pomocník volal interní API katalogu
 Pomocník (Winzig/Gimmel) bral seznam titulů z interního API katalogu FamilySearch. První dávku rychlých dotazů zastavila automatická kontrola. Návrh: v zadáních výslovně psát „katalog jen ručně v prohlížeči, žádná volání API, jedna stránka po druhé“.
+
+## 29. 11. 2026 – FamilySearch zastavil pomocníka kvůli rychlému listování
+Pomocník (Gillerové v kraji) nedodržoval pauzu mezi snímky a automatický filtr FamilySearch ho zastavil uprostřed práce. Do zadání nestačí „pauza 5–10 s“ – psát i „po zastavení filtrem počkej aspoň 30 minut a pokračuj pomaleji; nikdy nenačítej snímky v dávkách“.

@@ -342,9 +342,9 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 | Joannes Giller × Susanna Tegel, oba z Großolbersdorf (Bílovecko), datum neznámé (Gessner 1963 s. 184) | č. 1000 | nesledováno |
 | ZVGMS 32 (1930) příl. s. 23 „137 Johann Giller“ | č. 1000 | zamčeno v NDK |
 | **Andreas Gillgen** (Šternberk 6. 11. 1664); kolář **Christoph Gillger/Gilly** (1650–1652); Johann Gambino a Georg Clerici 1651 | č. 1026, 1030 | sňatek 1650 a matriky Šternberka nečteny |
-| „Jacob gilgen“, voják (Vítkov 1651); „Christophorus Gilg…“, sedlák (Preichau 1654) | č. 693, 988 | tvar Gilg/Gilgen se opakuje – [úsudek] možná samostatné jméno (Gilg = Ägidius), netestováno |
+| „Jacob gilgen“, voják (Vítkov 1651); „Christophorus Gilg…“, sedlák (Preichau 1654) | č. 693, 988 | tvar Gilg/Gilgen se opakuje – [úsudek] možná samostatné jméno (Gilg = Ägidius), netestováno ; **29. 11. (č. 1045): čteno – Jakub Gilgen, voják „von Spanau (?)“, × Dorota; příjmení Gilgen** |
 | Opava: „Urban …iler“ kmotr 1646, 1650; Johannes Giller, vdovec, × 16. 5. 1707 Sophia Grinßa(?); „Giller Mathes ∞ Konczner Catharina“ 1749; Johann Baptist Gilner „von Troppau“ (Vídeň 1719); Barbara, vdova po Jacobu Gillenovi(?), 1638 | č. 578, 616, 624, 657, 702 | opavští neurození Gillerové (Fable: 20 % z „odjinud“) – soustavně nesledováni |
-| Jeremiáš Giller (Jaktař, lánský rejstřík 1657/1676); Georg Geller (Deštné 1603–1614) | č. 694, 696 | „nízká priorita“, nesledováno |
+| Jeremiáš Giller (Jaktař, lánský rejstřík 1657/1676); Georg Geller (Deštné 1603–1614) | č. 694, 696 | „nízká priorita“, nesledováno ; **29. 11. (č. 1045): Jeremiáš = Jeremiáš Gella, český sedlák a fojt Jaktaře 1637–1674 – s rychtářem nesouvisí** |
 | Jan Arnošt Giller, purkrabí biskupa Karla z Lichtenštejna v Kroměříži (28. 6. 1688) | č. 662 | biskupská služba – Christoph Heinrich byl 1678 biskupským úředníkem; nesledováno |
 | Bernhard Giller (Trevír, 1909/10) – předky doložené do 1666, „Stammland wohl Oest.-Schlesien, Troppau“ | č. 658 | nesledováno |
 | Johann Giller „von Breysdorff(?)“ × Maria Elisabeth Möller(?) 1715 Karlovec; Joan Franciscus Giller 1706 Raudnitz (Kr. Frankenstein) | č. 1022, 698 | nezařazení Gillerové 18. stol. |

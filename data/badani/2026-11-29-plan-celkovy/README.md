@@ -78,8 +78,9 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | Krok | Pramen | P | V |
 | --- | --- | --- | --- |
 | 5a | Dvorce Dv I 1: pohřeb Franze Leopolda, sňatek sestry Anny Rosiny 1712 (svědek „bratr nevěsty“?), Karel Josef jako kmotr nebo svědek | ZA Opava (spojit s 3a-1) | střední | střední |
-| 5b | Vídeňský protokol ohledání mrtvých 1762 (rodiště) | WStLA / FamilySearch | nízká–střední | střední |
-| 5c | Katalog ÖStA RAA 143.33 (1721) – zmínka o otci nebo strýcích | ÖStA AIS | nízká | střední |
+| 5b | ~~Vídeňský protokol ohledání mrtvých 1762~~ – **hotovo** (deník č. 1012): 11. 8. 1762, 70 let, rodiště ani rodiče neuvádí | FamilySearch | – | – |
+| 5c | ~~Katalog ÖStA~~ – **hotovo**: RAA 143.33 (1721) otce nejmenuje, obsahuje opis listu 1700; **RAA 143.35 (1726) obsahuje „opis nobilitace a titulů 1707, 1721, 1722, 1724“ – co je akt 1707?** (Doerr ho nemá; v uherských Libri regii 1706–1708 Giller není) | ÖStA | – | – |
+| 5d | **Akt z roku 1707:** hledat v tisku a katalozích jakékoli udělení z roku 1707 jménem Giller (Reichsadel, Wappenbrief, Hofpfalzgraf, lichtenštejnské povýšení) – mohl by patřit otci Karla Josefa | ÖStA AIS, archive.org, Frank (Standeserhebungen) | nízká | střední |
 
 ## 6) Vyčištění oddílu „Zatím nezařazení“
 | Položka | Stav | Krok | P | V |
@@ -102,7 +103,7 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 3 | 2, 3b, 4 (Bartsch, Susanna) | **Rychtář před 1646** (s Boržem a sňatkem Susanny) | nízká–střední | velký | připraveno |
 | 4 | 3a, 5 | **Dvorce Dv I 1** (Franciscus Leopold, pohřby, Karel Josef) + městská kniha | střední | střední | až ZA Opava pustí |
 | 5 | 3b, 4 (Bartsch), 2 | **Lilienfeld + Zukal** (opavský dům 1644; Zukalova Genealogische Sammlung a výpisky inv. 198 – zdroj Pilnáčka pro Gillery z Lilienfeldu i Bartsche ze Šterneku) | nízká | velký | k zadání – stoupá, slouží dvěma tématům |
-| 6 | 5, 6 | krátké katalogové kontroly (5b, 5c, Franz Niklas, Wanowitz) | nízká | malý–střední | Sonnet |
+| 6 | 5, 6 | krátké katalogové kontroly | – | – | **hotovo** (deník č. 1012): Karel Josef bez rodiště; Franz Niklas bez původu; Joseph Edward = pruský Giller († Poznaň); lehnická rodina 1793–1798 doložena, Moritz Eduard Alexander ne; zbývá 5d (akt 1707) |
 | 7 | 4 (Hertzel), 2 | Hertzel – Vratislav 1684–1688 | nízká–střední | střední | později |
 | 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
 | 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |

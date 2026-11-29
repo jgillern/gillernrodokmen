@@ -333,7 +333,7 @@
       "nazev": "1. větev – Dvorce a Koryčany",
       "obdobi": "1688–20. století",
       "barva": "#8f5b6e",
-      "text": "Friedrich Wilhelm I. Giller (* asi 1645–1648 podle pořadí dědických dílů; rodopis uvádí 1651–1728, obě data neověřena), správce (Amtmann) a pak „hejtman“ v Karlovci (Carlsberg) u Dvorců u Bruntálu (Hof) – Karlovec patřil do roku 1693 vévodovi Silviu Friedrichovi Württembersko-Olešnickému, od roku 1699 Lichtenštejnům. Ve Dvorcích dal v letech 1688–1699 pokřtít nejméně osm dětí, mezi nimi Friedricha Wilhelma II. (1688, podplukovník) a Carla Josepha (1696), roku 1723 lichtenštejnského sekretáře ve Vídni. Pánem Koryčan (od 1742) a svobodným pánem se stal jeho synovec Karel Josef (Johann Karl Joseph, asi 1690–1762) – pravděpodobně syn dvoreckého poštmistra Franze Leopolda (bratra Christopha Heinricha i Friedricha Wilhelma I.). Podle Sinapia měl i syny Johanna Petera a Carla Ludwiga. Karel Josef synovy nezanechal; Koryčany přešly na příbuzného Kristiána Matyáše (* 1723, podle rodopisu 1884 syn Friedricha Wilhelma II.), od něhož podle Gothy pocházejí i pruští baroni 19. století (to je nejisté – viz profil pruských baronů). Ve Dvorcích žili i jeho bratři Christian st. a poštmistr Franz Leopold se svými rodinami (doloženo dědickými díly 1706–1713); vazba dalších dvoreckých Gillerů (krejčí, tkalci, farář Jan Karel) zatím neznámá.",
+      "text": "Friedrich Wilhelm I. Giller (* asi 1645–1648 podle pořadí dědických dílů; rodopis uvádí 1651–1728, obě data neověřena), správce (Amtmann) a pak „hejtman“ v Karlovci (Carlsberg) u Dvorců u Bruntálu (Hof) – Karlovec patřil do roku 1693 vévodovi Silviu Friedrichovi Württembersko-Olešnickému, od roku 1699 Lichtenštejnům. Ve Dvorcích dal v letech 1688–1699 pokřtít nejméně osm dětí, mezi nimi Friedricha Wilhelma II. (1688, podplukovník) a Carla Josepha (1696), roku 1723 lichtenštejnského sekretáře ve Vídni. Pánem Koryčan (od 1742) a svobodným pánem se stal jeho synovec Karel Josef (Johann Karl Joseph, asi 1690–1762) – syn dvoreckého poštmistra Franze Leopolda (bratra Christopha Heinricha i Friedricha Wilhelma I.; doloženo 1724). Podle Sinapia měl i syny Johanna Petera a Carla Ludwiga. Karel Josef synovy nezanechal; Koryčany přešly na příbuzného Kristiána Matyáše (* 1723, podle rodopisu 1884 syn Friedricha Wilhelma II.), od něhož podle Gothy pocházejí i pruští baroni 19. století (to je nejisté – viz profil pruských baronů). Ve Dvorcích žili i jeho bratři Christian st. a poštmistr Franz Leopold se svými rodinami (doloženo dědickými díly 1706–1713); vazba dalších dvoreckých Gillerů (krejčí, tkalci, farář Jan Karel) zatím neznámá.",
       "vazba": "Vzdálení příbuzní: Friedrich Wilhelm I. byl bratr Maximiliánova děda Christopha Heinricha (a kmotr Maximiliána 1719), Karel Josef bratranec jeho otce, Kristián z Koryčan jeho bratranec z druhého kolena.",
       "profil": "fw1"
     },
@@ -653,8 +653,8 @@
       {
         "z": "franz_leopold",
         "do": "karel_josef",
-        "typ": "nejiste",
-        "popis": "syn (velmi pravděp. – Hans Carl * 1690 Dvorce)"
+        "typ": "doc",
+        "popis": "syn (doloženo 1724)"
       },
       {
         "z": "jc",
@@ -860,12 +860,12 @@
   ],
   "otazky": [
     "Kde byl Maximilián (* 1719 Krehlau ve Slezsku) mezi lety 1736 a 1749 – kde se oženil s Johannou a kde se narodil syn Josef? Proč přešel ze Slezska do Čech (rakouská služba po válce o Slezsko 1740–1742?)",
-    "Kdy se narodil Josef z Gillernů – asi 1738 (48 let při sňatku 1786), nebo asi 1746/47 (52 let při úmrtí 1799)? V druhém případě byla jeho matkou nejspíš Maximiliánova manželka Johanna.",
-    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? Možnou kandidátkou je Johanna Susanna Nerlichová ze Stínavy, dcera radního Johanna Bernharda (jeho další dcera Theresia byla ve Stínavě kmotrou ještě 1750–1756, Johanna Susanna tam po roce 1750 už není) – zatím neověřeno.",
-    "Kdo byla matka Johanna Adama Nerlicha a odkud pocházela jeho manželka Maria Eleonora, dcera Christopha Maximiliana Heysigera (?), úředníka v Břehu? (Že Catharina Barbara Eleonora byla dcerou Johanna Adama Nerlicha, dokládá hlohovský dóm 15. 6. 1702.)",
+    "Kdy a kde se narodil Josef z Gillernů? Nezávislý údaj je jen věk 52 let při úmrtí 1799 (narození asi 1744–1749); věk 48 při sňatku 1786 samostatný údaj není. Jeho matkou byla nejspíš Maximiliánova manželka Johanna.",
+    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? V žádném známém zápisu nemá rodné jméno ani „nata“ a rodiče dětí jsou psáni jen jako svobodní lidé – nejspíš nebyla šlechtična. Kandidátka Johanna Susanna Nerlichová ze Stínavy stojí jen na shodě křestního jména.",
+    "Kdo byla matka Johanna Adama Nerlicha a odkud pocházela jeho manželka Maria Eleonora, dcera Christopha Maximiliana Heysigera (?), správce („Ambtman“) v „Brig“ – Břeh, nebo spíš ves Brieg u Hlohova? (Že Catharina Barbara Eleonora byla dcerou Johanna Adama Nerlicha, dokládá hlohovský dóm 15. 6. 1702.)",
     "Byl „Franz von Gillern“ († 1817 Malejovice, * asi 1747) synem Maximiliána a bratrem Josefa – třeba František Ludvík Alexandr (* 1753)?",
-    "Byla matkou Christopha Heinricha Susanna Bartschová (* asi 1618, † 1681/82)? Že byl rychtářovým synem, je doloženo (1706); jako starší syn se narodil nejspíš kolem 1640–1643, tedy před rychtářovým druhým sňatkem – přímý zápis o matce ale chybí.",
-    "Odkud kunčický rychtář Christoph Giller (* asi 1606) pocházel a kdo byli jeho rodiče? V Kunčicích a Medlicích před rokem 1646 není.",
+    "Byla matkou Christopha Heinricha Susanna Bartschová (* asi 1618, † 1681/82)? Že byl rychtářovým synem, je doloženo (1706); jako starší syn se narodil asi 1640 (1638–1642), tedy před rychtářovým druhým sňatkem – přímý zápis o matce ale chybí.",
+    "Odkud kunčický rychtář Christoph Giller (* 1606–1618) pocházel a kdo byli jeho rodiče? V Kunčicích, Medlicích a ve Dvorcích před rokem 1646 není; zápis o koupi rychty ho určuje jen jako zetě bílčického rychtáře – nejspíš tedy žil v Bílčicích u tchána.",
     "Je JUDr. Karel Gillern (1888–1953) opravdu syn Čeňka z Gillernů?"
   ],
   "zdroje": [
@@ -1144,10 +1144,10 @@
     "karel_josef": {
       "jmeno": "Karel Josef svobodný pán z Gillernů",
       "roky": "asi 1690 – 11. 8. 1762",
-      "stav": "lit",
-      "vazba": "pán Koryčan; vnuk kunčického rychtáře Christopha Gillera a pravděpodobně syn poštmistra Franze Leopolda Gillera ze Dvorců – tedy bratranec Carla Heinricha, otce našeho Maximiliána",
+      "stav": "doc",
+      "vazba": "pán Koryčan; vnuk kunčického rychtáře Christopha Gillera a syn poštmistra Franze Leopolda Gillera ze Dvorců (doloženo kupní smlouvou 1724) – tedy bratranec Carla Heinricha, otce našeho Maximiliána",
       "fakta": [
-        "Nejspíš totožný s Hansem Carlem, pokřtěným 6. 2. 1690 ve Dvorcích u Bruntálu jako syn Franze Leopolda Gillera, pozdějšího poštmistra a purkmistra – tak to uvádí i Wikipedie. Plným jménem se psal Johann Karl Joseph a při úmrtí roku 1762 mu bylo 70 let. Jisté to není: Sinapius (1728) uvádí mezi syny Friedricha Wilhelma I. „Carla Josepha, sekretáře knížete z Lichtenštejna“ a Dvorce mají jen pozdější opis křtů, kde mohla být jména zkrácena.",
+        "Syn poštmistra a purkmistra Franze Leopolda Gillera ze Dvorců u Bruntálu a jeho manželky Susanny – doloženo: 15. 2. 1724 prodal „Reichs Ritter Herr Carl Joseph von Giller, der Röm. Kays. Mayt. Rath“, dvorní rada a ředitel pokladny vévody opavského a krnovského (knížete z Lichtenštejna), jako zplnomocněnec matky a dvou sester poštovní a měšťanský dům ve Dvorcích, který zůstal po „dero in Gott seelig ruhenden Herrn Vattern Leopold von Giller“ a byl určen „jüngsten … Bruder Herrn Philipp von Gillern“; smlouvu podepsali „Susanna Verwittibte Gillerin“ a „Carl Jos. v. Gillern“ (městská kniha Dvorců 1721–1743, fol. 17). Nejspíš je tedy totožný s Hansem Carlem, pokřtěným 6. 2. 1690 ve Dvorcích; plným jménem se psal Johann Karl Joseph a při úmrtí roku 1762 mu bylo 70 let. Sinapius (1728) ho zaměnil s jmenovcem Josephem Carlem, synem Friedricha Wilhelma I. (* 1696), který byl roku 1723 lichtenštejnským sekretářem.",
         "V dubnu 1722 se ve Vídni u sv. Štěpána oženil s Marií Josefou von Fellner, dcerou Jiřího von Fellner (Kadich a Blažek ji uvádějí jako „geb. von Tallern“ – rozpor zatím nevyřešen); ohlášky ho uvádějí jako knížecího dvorního radu (?) „narozeného v Hofu na Moravě“, tedy ve Dvorcích u Bruntálu – to podporuje jeho totožnost s Hansem Carlem z roku 1690.",
         "Roku 1721 dostal jako „Johann Karl Joseph Giller, sekretář a rada knížete z Lichtenštejna“ potvrzení šlechtictví a polepšení erbu. V dubnu 1723 byl už jako císařský rada a lichtenštejnský dvorní rada svědkem ve Vídni na svatbě svého mladšího příbuzného Josepha Carla von Giller, sekretáře téhož knížete – to byl Carl Joseph, syn Friedricha Wilhelma I. (pokřtěný 1696). Oba muže dřívější badatelé i Sinapius (1728) snadno zaměňovali.",
         "Spis o tomto potvrzení (Rakouský státní archiv, AVA Adel RAA 143.33) obsahuje opis šlechtického listu z 20. 8. 1700 (Neustadt) – Karel Josef tedy odvozoval svůj stav od povýšení bratří Christopha Heinricha a Friedricha Wilhelma I. Gillerových. Spis ani pražský protějšek (Národní archiv, Česká dvorská kancelář, IV D 1, kart. 433, „Giller 1700“) nejsou digitalizované.",
@@ -1166,7 +1166,7 @@
       ],
       "vztahy": [
         {
-          "vztah": "otec (nejspíš)",
+          "vztah": "otec (doloženo 1724)",
           "profil": "franz_leopold"
         },
         {
@@ -1253,6 +1253,7 @@
         }
       ],
       "zaznamy": [
+        "j_1724_dvorce_prodej_posty_karel_josef",
         "n_1690_giller_hans_carl",
         "o_1723_giller_mohr",
         "z_1762_gillern_carl_joseph",
@@ -1514,7 +1515,7 @@
         "Dvorská válečná rada 8. 5. 1647 vyzvala muže jménem Giller, aby i po kolínském příměří zůstal věrný a udržel svůj post. Kunčický rychtář to nejspíš nebyl – rychtu tehdy už splácel.",
         "Synové rychtáře – Christoph Heinrich a Friedrich Wilhelm – dostali 20. 8. 1700 český šlechtický stav (Gotha 1884 a Doerr uvádějí Vídeň, katalog opisu listu Neustadt). Od nich vedou dvě větve rodu.",
         "Rodiče obou bratrů rodopis 1884 jmenuje jako Johanna Christofa Gillera a Susanne Bartsch. Dobové prameny dokládají u Friedricha Wilhelma I. otce Christopha Gillera, od 1646 dědičného rychtáře v Hořejších Kunčicích (1688), a matku z bílčické rychtářské rodiny Bartschů (1700); u Christopha Heinricha otce dokládá kunčická gruntovní kniha roku 1706 („starší syn … pan Christoph von Güllern ve Slezsku“), matkou byla pravděpodobně také Susanna.",
-        "1. větev – Friedrich Wilhelm I. (* asi 1645–1648 podle pořadí dědických dílů; rodopis uvádí 1651–1728), správce a hejtman v Karlovci u Dvorců u Bruntálu, později císařský rada a vrchní účetní knížectví Lehnického, Břežského a Volovského. Ve Dvorcích se mu v letech 1688–1699 narodilo nejméně osm dětí, mezi nimi Friedrich Wilhelm II. (1688 – pravděpodobně 1750, podplukovník, otec Friedricha a Kristiána). Jeho synovcem byl Karel Josef svobodný pán z Gillernů (asi 1690–1762), pán Koryčan – pravděpodobně syn jeho bratra Franze Leopolda. Friedrich Wilhelm I. byl roku 1719 kmotrem našeho Maximiliána.",
+        "1. větev – Friedrich Wilhelm I. (* asi 1645–1648 podle pořadí dědických dílů; rodopis uvádí 1651–1728), správce a hejtman v Karlovci u Dvorců u Bruntálu, později císařský rada a vrchní účetní knížectví Lehnického, Břežského a Volovského. Ve Dvorcích se mu v letech 1688–1699 narodilo nejméně osm dětí, mezi nimi Friedrich Wilhelm II. (1688 – pravděpodobně 1750, podplukovník, otec Friedricha a Kristiána). Jeho synovcem byl Karel Josef svobodný pán z Gillernů (asi 1690–1762), pán Koryčan – syn jeho bratra Franze Leopolda (doloženo 1724). Friedrich Wilhelm I. byl roku 1719 kmotrem našeho Maximiliána.",
         "2. větev – Christoph Heinrich (* asi 1640, † asi 1717 – roku 1734 už nežil; rodopis uvádí 1646), roku 1678 úředník vratislavského biskupského úřadu (pravděpodobně), od 1683 hejtman biskupského panství Preichau, zastánce protireformace ve Volovském knížectví a od 1706 zemský starší Stínavského kraje. Jeho synové měli statky v Dolním Slezsku: Carl Heinrich, Johann Christoph a Franz Joseph.",
         "Carl Heinrich (1686–1752), pán na Hammeru a Nieder-Krehlau, dvorský soudce a zemský starší Stínavska, × Catharina Barbara Eleonora roz. Nerlich. V letech 1711–1736 se jim v Krehlau narodilo nejméně šestnáct dětí, mezi nimi Maximilián Josef Emanuel (1719) – náš předek –, Johann Friedrich Rudolph (1724, nejspíš pozdější c. k. kapitán a major Friedrich, „Jan Bedřich“) a Ernst Heinrich (1730–1792), pruský generálmajor. Závěť Karla z Rache (1777) jmenuje jako žijící děti Cathariny Barbary Josephu, Maximiliána, Ignáce, Ernsta, Friedricha, Charlottu a Filipínu.",
         "Johann Christoph, hejtman (správce) biskupského panství Preichau a pán na Schwebedowě u Milicze, roku 1732 svobodný pán spolu s bratrancem Karlem Josefem; × Maria Martha. Jejich syn Joseph Anton Leopold byl pokřtěn roku 1710 v Preichau. Otcem Carla Josepha, který se v roce 1785 oženil s Antonií von Nerlich, je podle sňatkového rejstříku Joseph Anton. Jeho totožnost s křtěncem z Preichau zůstává otevřená.",
@@ -2215,7 +2216,7 @@
       "jmeno": "Franz Leopold Giller",
       "roky": "doložen od 1683; purkmistr Dvorců asi 1693/1696–1720",
       "stav": "doc",
-      "vazba": "syn kunčického rychtáře Christopha Gillera (dědický díl 1713) a bratr Christopha Heinricha i Friedricha Wilhelma I.; poštmistr a purkmistr ve Dvorcích u Bruntálu, pravděpodobně otec Karla Josefa, pána Koryčan",
+      "vazba": "syn kunčického rychtáře Christopha Gillera (dědický díl 1713) a bratr Christopha Heinricha i Friedricha Wilhelma I.; poštmistr a purkmistr ve Dvorcích u Bruntálu, otec Karla Josefa, pána Koryčan (doloženo 1724)",
       "fakta": [
         "Ve Dvorcích byl otcem již 6. 2. 1690. Dne 7. 9. 1705 se vdávala jeho dcera Maria Elisabeth. Roku 1683 byl už „učeným“ kmotrem v Hořejších Kunčicích, narodil se tedy nejspíš před rokem 1660. Jeho pohřeb nebyl určen.",
         "V sousední farnosti Hořejší Kunčice byl kmotrem 29. 3. 1683 („der Ehrbahre gelehrte H. Frantz Giller“), 17. 11. 1686 a 23. 11. 1690 („Hoffmeister vom Hoff“ – správce ve Dvorcích) a 27. 8. 1696 jako „Franciscus Leopold Giller, Hoffmeister und der Stadt Hoff Herr und Burgermeister“. 4. 3. 1703 tam byla kmotrou jeho dcera Elisabeth (patrně Maria Elisabeth, × 1705). „Susanna, Hofmeisterin vom Hoff“, kmotra 1684–1693, byla nejspíš jeho manželka.",
@@ -2225,7 +2226,8 @@
         "Do roku 1700 je v matrikách bez titulu; roku 1705 je měšťanem a poštmistrem, roku 1709 poštmistrem a roku 1712 „poštmistrem Jeho římského císařského Veličenstva a zdejším purkmistrem“.",
         "Často šel za kmotra ve Dvorcích; roku 1699 kmotroval i na Karlovci, na téže straně matriky hned po křtu dítěte Friedricha Wilhelma Gillera. Na svatbě jeho dcery roku 1705 svědčil Christian Giller ze Dvorců.",
         "Karl Berger uvádí podle obecních účtů jeho purkmistrování v letech 1693–1720. Pro rok 1713 připomíná i funkci císařského poštmistra.",
-        "Jeho syn Hans Carl byl pravděpodobně pozdější vídeňský dvorní rada a baron Karel Josef (Johann Karl Joseph) z Gillernů, pán Koryčan.",
+        "Jeho synem byl vídeňský dvorní rada a baron Karel Josef (Johann Karl Joseph) z Gillernů, pán Koryčan – doloženo kupní smlouvou z 15. 2. 1724: syn prodal jako zplnomocněnec matky a sester poštovní a měšťanský dům „svého zesnulého pana otce Leopolda von Giller“ za 3500 zlatých rýnských Matteovi Antonovi Dubanimu, lichtenštejnskému výběrčímu na Karlovci; dům byl původně určen nejmladšímu synovi Philippovi (Frantz Philipp, * 1709), pro kterého se počítalo i s duchovním stavem. Podepsaly i dcery Maria Elisabetha Celinia (?) a Johanna Theresia Sirmerová (?), obě „rozené Gillerové“. Zbytek ceny dostali 25. 11. 1725 „dědici Franze Leopolda von Giller“.",
+        "Zemřel mezi lednem 1712 (sňatek dcery) a 15. 2. 1724; ve dvorecké matrice pohřben není (zemřelí 1712 – 4/1734 přečteni souvisle) – zemřel nebo byl pohřben jinde. Vdova Susanna zemřela ve Dvorcích 25. 4. 1724 ve věku 60 let, dva měsíce po prodeji domu.",
         "Ve stejné době žil Franz Leopold von Giller, zemský písař minstrberského knížectví a frankensteinského obvodu. Sinapius ho uvádí jako syna Friedricha Wilhelma I. Souběh úřadů a odlišná jména manželek ukazují spíše na dva muže.",
         "Ve Dvorcích mu 9. 7. 1706 zemřela dcerka Maria Johanna, krátce po křtu (Dv I 1, str. 5).",
         "Věkově se neslučuje s měšťanem z domu č. 31 pohřbeným roku 1771. Případný pozdější sňatek s Elisabeth zůstává otevřený, protože se u jejího manžela roku 1716 také dokládá jméno Leopold.",
@@ -2233,7 +2235,7 @@
       ],
       "vztahy": [
         {
-          "vztah": "syn (nejspíš)",
+          "vztah": "syn (doloženo 1724)",
           "profil": "karel_josef"
         },
         {
@@ -2264,7 +2266,9 @@
         "n_1690_giller_hans_carl",
         "o_1705_sefftig_gillerova",
         "n_1709_giller_frantz_philipp",
-        "o_1712_knapp_gillerova"
+        "o_1712_knapp_gillerova",
+        "n_1706_dvorce_giller_maria_johanna",
+        "j_1724_dvorce_prodej_posty_karel_josef"
       ]
     },
     "magdalena_1692": {
@@ -2663,7 +2667,7 @@
       "fakta": [
         "7. 9. 1705 se ve Dvorcích u Bruntálu vdala za urozeného pana Martina Maximiliána Sefftiga (?), hejtmana (správce) šternberského panství. V zápisu je „panna Maria Elisabeth, manželská dcera pana Franze Leopolda Gillera, měšťana a poštmistra“.",
         "Svědky byli Christian Giller ze Dvorců a Heinrich Hausern (?).",
-        "Jejím bratrem byl pravděpodobně Hans Carl (* 1690), pozdější vídeňský dvorní rada a svobodný pán Karel Josef z Gillernů, pán Koryčan."
+        "Jejím bratrem byl Karel Josef (nejspíš Hans Carl * 1690), pozdější vídeňský dvorní rada a svobodný pán z Gillernů, pán Koryčan – roku 1724 jednal jako zplnomocněnec matky a sester; ona podepsala jako „Maria Elisabetha Celinia (?) gebohrne Gillerin“."
       ],
       "zaznamy": [
         "o_1705_sefftig_gillerova"
@@ -2693,7 +2697,7 @@
       "fakta": [
         "Pokřtěna 27. 2. 1694 ve Dvorcích u Bruntálu jako dcera Franze Leopolda Gillera a jeho manželky Susanny.",
         "18. 1. 1712 se ve Dvorcích vdala za urozeného pana Johanna Antona Knappa, hejtmana v Opavě. Otec je v zápisu nazván „poštmistrem Jeho římského císařského Veličenstva a zdejším purkmistrem“. Svědky byli Ludwig Mayer (?) a Hans Georg Molußký (?).",
-        "Jejím starším bratrem byl pravděpodobně Hans Carl (* 1690), pozdější svobodný pán Karel Josef z Gillernů, pán Koryčan."
+        "Jejím starším bratrem byl Karel Josef (nejspíš Hans Carl * 1690), pozdější svobodný pán z Gillernů, pán Koryčan (doloženo smlouvou 1724)."
       ],
       "zaznamy": [
         "o_1712_knapp_gillerova"
@@ -4432,13 +4436,14 @@
       "jmeno": "Franciscus Leopold Giller",
       "roky": "doložen 1712–1732, pravděpodobně † 20. 5. 1771 Dvorce",
       "stav": "doc",
-      "vazba": "Manžel Elisabeth, otec dvoreckého měšťana a krejčího Augustina a pravděpodobně faráře Jana Karla. Vztah ke dvoreckému poštmistrovi Franzi Leopoldovi zůstává otevřený.",
+      "vazba": "Manžel Elisabeth, otec dvoreckého měšťana a krejčího Augustina a pravděpodobně faráře Jana Karla; děd Ignáce Leopolda „v. Lilienfeld“. Jeho otec není znám – mezi dědici poštmistra Franze Leopolda (1724) není.",
       "fakta": [
         "Při křtu dcery Johanny Theresie 24. 6. 1716 jsou uvedeni „Francisc. Leop. Giller“ a Elisabeth. Stejní kmotři, Carl Loserth a Elisabeth Tschamlerová, byli už u křtu Rosalie roku 1712.",
         "S Elisabeth měl ve Dvorcích v letech 1712–1728 osm dětí uvedených v matrice – Rosalii, Annu Marii, Johannu Theresii, Jana Karla, Magdalenu, Jana Filipa, Marii Elisabeth a Josefa. Dne 30. 7. 1732 byl pokřtěn jejich syn Augustin.",
         "Při Augustinově sňatku roku 1755 je ženich synem měšťana Francisca Gillera. Zápis uvádí úmrtí pouze u otce nevěsty.",
         "Pravděpodobným dokladem jeho pohřbu je zápis z 20. 5. 1771 o měšťanu Franciscovi Gillerovi v č. 31. Jeho věk 87 let, 8 měsíců a 13 dní odpovídá narození kolem září 1683. Pohřeb nejmenuje manželku ani děti.",
-        "Muži pohřbenému roku 1771 by při křtu poštmistrova syna roku 1690 bylo šest let. Pokud se poštmistr po roce 1709 oženil s Elisabeth, musel by pohřeb z č. 31 patřit jinému měšťanovi. Příbuznost obou mužů nebyla prokázána."
+        "Se dvoreckým poštmistrem Franzem Leopoldem jde o dva různé muže: poštmistrova manželka Susanna žila ještě v únoru 1724 jako vdova. Mezi poštmistrovými dědici (smlouva 15. 2. 1724: vdova, Karel Josef, dvě dcery a nejmladší Philipp) Franciscus není, takže jeho synem nejspíš nebyl. 17. 2. 1727 koupil za 1000 tolarů měšťanský dům Gottfrieda Lessera jako „Frantz Giller der Jüngere“ – ve Dvorcích tedy žil i starší Franz Giller (snad Franz Ignatz, syn Christiana st. – domněnka).",
+        "Dvě z jeho dětí zemřely malé: „Rosalia Gillerin“, 2 roky a 16 týdnů, pohřbena 5. 6. 1714, a „Philipp Giller“, 4 roky a 11 týdnů, pohřben 10. 7. 1727 – věky odpovídají Rosalii (* 1712) a Janu Filipovi (* 1723). Jeho sňatek s Elisabeth ve Dvorcích v letech 1706 až 8/1715 není; Elisabeth je kmotrou jako „Francisci Giller uxor“ 29. 6. 1715."
       ],
       "vztahy": [
         {
@@ -4495,6 +4500,10 @@
           "nazev": "Dv I 1, s. 107, sn. 109 – Franciscus Leopold a Elisabeth při křtu dcery roku 1716",
           "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=109&myEntityUuid=be96a71e-f13c-102f-8255-0050568c0263&myImageUuid=827c6163169a44778d40d91c9f9b7996"
         }
+      ],
+      "zaznamy": [
+        "j_1727_dvorce_frantz_giller_mladsi_koupe",
+        "z_1771_dvorce_franciscus_giller"
       ]
     },
     "rosalia_1712": {
@@ -6561,9 +6570,9 @@
                       {
                         "jmeno": "Karel Josef (Johann Karl Joseph) svobodný pán z Gillernů",
                         "stav": "doc",
-                        "vazba": "prob",
-                        "roky": "křest 6. 2. 1690 Dvorce (?) – † 11. 8. 1762 Vídeň",
-                        "pozn": "lichtenštejnský a císařský dvorní rada, svobodný pán 1732, od 1742 pán Koryčan. Že je totožný s Hansem Carlem pokřtěným 1690 jako synem Franze Leopolda, je pravděpodobné (Vídeň 1722 „narozen v Hofu“; potvrzení šlechtictví 1721 – syn Friedricha Wilhelma I. by ho nepotřeboval); výslovný doklad otcovství chybí.",
+                        "vazba": "doc",
+                        "roky": "* asi 1690 Dvorce – † 11. 8. 1762 Vídeň",
+                        "pozn": "lichtenštejnský a císařský dvorní rada, svobodný pán 1732, od 1742 pán Koryčan. Syn Franze Leopolda doloženě: roku 1724 prodal ve Dvorcích poštovní dům „svého zesnulého pana otce Leopolda von Giller“.",
                         "manzel": "× Maria Josefa roz. von Fellner",
                         "profil": "karel_josef"
                       },

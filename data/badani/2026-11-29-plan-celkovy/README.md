@@ -1,4 +1,4 @@
-# Celkový plán výzkumu Gillernů – PLATNÁ VERZE (29. 11. 2026, po revizi Fable 8. kolo)
+# Celkový plán výzkumu Gillernů – PLATNÁ VERZE (29. 11. 2026, po revizi Fable 8. kolo a po výstupu Dvorce)
 
 Jediná platná verze. Starší verze jsou v [historie.md](historie.md) a **neplatí**. Platí pravidla z `CLAUDE.md`: jen online prameny, nic neobjednávat, nikoho nekontaktovat. Na ZA Opava jen jeden pomocník najednou.
 
@@ -20,12 +20,12 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 Ženské linie: Johann Adam Nerlich × Maria Eleonora Heysiger (?) – otec doložen, matka téměř jistě; Heysiger „Ambtman zum Brig“ – místo neurčeno; Marcus (Augustin) Hertzel (?) – čtení příjmení nejisté.
 
 ## Hlavní odhady (revize Fable, 29. 11.)
-- Christoph Heinrich = syn rychtáře **98 %**; Karel Josef = syn Franze Leopolda **90 %** (potvrzení šlechtictví 1721 mluví pro, ne proti); Georg Anton Bartsch syn 60 % / zeť 25 %.
+- Christoph Heinrich = syn rychtáře **98 %**; Karel Josef = syn Franze Leopolda **doloženo** (kupní smlouva Dvorce 15. 2. 1724; dřív 90 %); Georg Anton Bartsch syn 60 % / zeť 25 %.
 - Rychtář z opavských Gillerů z Lilienfeldu **asi 4 %** (dřív 60 %): rychtářova rodina přídomek nikdy neužila, roku 1700 dostala nový stav a erb.
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po revizi Fable)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Dvorce)
 
 Tabulka se po každém výstupu aktualizuje v této podobě.
 
@@ -34,13 +34,14 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 | 1 | Úklid plánu a dat podle revize (čtení „in Schlesien“, roky narození, stupně jistoty, historie plánu zvlášť) | vše | vysoká | střední | – | cloud | **hotovo** (č. 1021) |
 | 2 | **Rychtář před 1646 – 2. kolo: Bílčice a Beroun** (`zadani_lokalni_rychtar_pred_1646_kolo2.md`, zúženo): Borž → Bartsch (W11–W48, sn. 181–195 vč. protismlouvy sn. 193); bílčické zápisy 1620–1646 celé (Giller jako ručitel, svědek); rejstříky všech zbylých oddílů berounské knihy | 4d, 2, 3b | střední (Borž, 50 %) / nízká (Giller, asi 8 %) | velký | FamilySearch | Opus | **běží** |
 | 3 | **Nerlichové o generaci výš**: Hans Adam jako svobodný kmotr nebo ženich se jménem otce (Hlohov město 1650–1669); jeho křest v dómu od 1646; pohřeb radního Adama 7. 12. 1667 celý | 4a | střední | střední | FamilySearch | Opus | k zadání |
-| 4 | **Dvorce** (`zadani_lokalni_dvorce_rodiny.md`; přidána kontrola Christoffa Kellera po 1646) | 3a, 5, 2 | střední (35 %) | malý až střední | ZA Opava (jediný pomocník), FamilySearch | Opus | **běží** |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – téma 5 uzavřeno; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Keller uzavřen; ZA Opava zablokoval na sn. 858 |
 | 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání, po 3 |
 | 6 | **Hertzel – Vratislav** (`zadani_lokalni_hertzel_vratislav.md`): nejdřív jisté čtení příjmení, jmenný rejstřík a tisk; souvislé čtení křtů 1685–1688 jen tam, kam ukáže rejstřík | 4c | nízká (10–15 %) | střední | FamilySearch, tisk | Opus | **běží** |
 | 7 | **Johanna – oddavky dětí** (`zadani_lokalni_johanna_puvod.md`, roky opraveny): Eleonora × Clanner **1780–1781**; sňatky synů Jana Křtitele, Jana Bedřicha, Františka Ludvíka | 1 | nízká (asi 8 %) | velký | eBadatelna (prohlížeč), ARON | Opus | **běží** |
 | 8 | **Rejstříky far ostatních komorních panství 1743–1749**, jen G a K (Pardubicko, Zbirožsko aj. – které byly komorní, ověřit): křty Josef a Franz, oddavky Maximilián | 1 | nízká | velký | ARON, Porta fontium, eBadatelna | Sonnet | k zadání |
-| 9 | **Lilienfeld – kdy se přídomek poprvé objeví:** Ignác Leopold Giller (* 1771 Dvorce, × 1803 Tršice, děti 1803–1805, úmrtí) a otec Augustin – „v. Lilienfeld“ před rokem 1822? | 3b | vysoká | malý až střední | ZA Opava (po kroku 4, týž pomocník) | Opus | k zadání, po 4 |
-| 10 | **Karel Josef – Tschugmell 1947** (s. 52) a poznámky e-archiv.li: původ nebo otec? | 5 | nízká (10 %) | malý | eliechtensteinensia.li | Sonnet | může hned (čtvrt hodiny) |
+| 9 | **Lilienfeld – kdy se přídomek poprvé objeví:** Ignác Leopold Giller (* 1771 Dvorce, × 1803 Tršice, děti 1803–1805, úmrtí) a otec Augustin – „v. Lilienfeld“ před rokem 1822? K tomu jen pohřby Dv I 1 5/1734–1740 (Gillerové) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník; pauza 20–30 s mezi snímky) | Opus | **další na ZA Opava** – k zadání |
+| 10 | ~~Karel Josef – Tschugmell 1947~~ | 5 | – | – | – | – | **zbytečné** – otec doložen 1724 |
+| 10b | **Otec Franciscus Gillera ze Dvorců** (děd Ignáce Leopolda „v. Lilienfeld“): kniha kupních smluv Dvorců 1743–1776 (DGS 5121115) – převody domu č. 31 a „Frantz Giller der Ältere“; syn Christiana st. Franz Ignatz? | 3a | nízká | malý | FamilySearch | Opus | volitelné |
 | 11 | **Joannes Giller, magistr 1659** – kněz nebo řeholník? (proto chybí mezi dědici 1706) | 2 | střední | malý | ČDK, NDK | Sonnet | volitelné |
 | 12 | **Štít Lilienfeldů 1568** – obrázek u Pilnáčka (díl 2, heslo č. 865): jsou v něm lilie? | 3b | vysoká | malý | NDK | Sonnet | k zadání (pět minut) |
 | 13 | **Zatím nezařazení – zbytek** (Franz Anton, Franz Niklas, pruští baroni, vídeňská větev) | 6 | nízká | malý | – | – | odloženo, až po přímé linii |
@@ -48,7 +49,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 **Co z výsledků vyplyne:**
 - **2:** Borž ano → osoby 8196 a 8197 doloženy, ve W11–W45 může být i Balcarův otec. Giller v Bílčicích nebo v jiném oddílu před 1646 → víme, kde se narodil Christoph Heinrich, a Lilienfeldové odpadají. Ne → původ rychtáře odložit, dokud nebude text listu z roku 1700.
 - **3:** zápis nazve Hanse Adama synem radního Adama → o generaci výš. Ne → Adam zůstává pravděpodobný.
-- **4:** Karel Josef ve Dvorcích jako syn nebo bratr → téma 5 doloženo. Ne → nechat „pravděpodobně“ a téma 5 uzavřít.
+- **4:** splněno – Karel Josef doložen (1724), téma 5 uzavřeno.
 - **5:** místo určeno → víme, kterou matriku číst; přibudou předci 2054–2055.
 - **6:** jisté příjmení a farnost z rejstříku → cílené čtení jedné farnosti. Nic → Vratislav dál nečíst.
 - **7, 8:** rodné jméno Johanny → hledat její rodinu, tam sňatek i Josefův křest. Nic → téma 1 odložit; zbytek leží v pramenech, které online nejsou.
@@ -56,7 +57,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 - **12:** lilie ve štítu → „lilie mohou být narážka“, odhad o trochu výš. Nejsou → „erb je jiný“ platí celé.
 
 ## Přestat (revize Fable)
-Tschammer a Gallas (stojí na rodopisu 1884, který se u otce mýlí); akt 1707 (nejspíš opis listu 1700, chyba roku); šternberské purkrechtní a bruntálské knihy; Lilienfeld – rukopisy fondu Zukal a prodej domu 1644; Stínava 1748–1750; další fary „po okolí“; Georg Anton syn/zeť; Karel Josef po krocích 4 a 10; Moravice („Gellerle“, jiná rodina).
+Tschammer a Gallas (stojí na rodopisu 1884, který se u otce mýlí); akt 1707 (nejspíš opis listu 1700, chyba roku); šternberské purkrechtní a bruntálské knihy; Lilienfeld – rukopisy fondu Zukal a prodej domu 1644; Stínava 1748–1750; další fary „po okolí“; Georg Anton syn/zeť; Karel Josef (uzavřeno 1724); Moravice („Gellerle“, jiná rodina).
 
 ## Co online není (nehledat jako úkol, nic neobjednávat)
 

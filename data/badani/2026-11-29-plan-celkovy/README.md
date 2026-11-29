@@ -108,17 +108,20 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
 | 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |
 
-## Návrh dalších kroků (29. 11. 2026, po výstupech Bartsch a Katalogy)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 večer
 
-| Vlna | Zadání | Téma | Model | Proč teď | Pozor |
+Pravidlo: **na ZA Opava jen jeden pomocník najednou** (blokace celé Janovy IP). Ostatní archivy (FamilySearch, eBadatelna, tisk) mohou běžet souběžně.
+
+| Pořadí | Zadání | Téma | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- |
-| 1 – hned | **Rychtář před 1646** (připraveno) | 2, 3b, 4 | Opus | největší význam, jediné prodloužení přímé linie | v ZA Opava jen úkol 3 (Altstadt) – podle postupu proti blokaci |
-| 1 – hned | **Lilienfeld + Zukal + akt 1707** (připravit) | 3b, 4d, 5 | Opus (Zukal, kupní kniha) + tisková část | Zukal je pramen Pilnáčka pro Lilienfeldy i Bartsche; akt 1707 může rozhodnout otce Karla Josefa | ZA Opava neběžet souběžně s jiným zadáním |
-| 1 – hned | Hlohov – Catharina (běží) | 4a | Opus | – | – |
-| 1 – hned (Jan: archiv už pustil) | **Dvorce** (`zadani_lokalni_dvorce_rodiny.md`: Dv I 1 1706–1755, Dv I 2 pohřeb 1771, městská kniha od 1721) | 3a, 5 | Opus | Franciscus Leopold, pohřeb Franze Leopolda, Karel Josef jako kmotr | jediný pomocník na ZA Opava; Rychtář před 1646 dělá úkol 3 (ZA Opava) až potom |
-| 2 – po Hlohově | **Hertzel – Vratislav 1684–1688** | 4c | Opus | křest Carla Heinricha, sňatek 10/1684 | podle výsledku Hlohova |
-| 3 – malé kroky | Johanna – „Pominetz“; pohřeb Georga Antona v Krnově v plném rozlišení | 1, 4d | Opus | levné, ale malá šance | – |
-| 4 – odloženo | Heisig v Břehu, Tschammerové, Gallas, nezařazení (Franz Niklas, Moritz Eduard Alexander) | 4b, 2, 6 | – | online slepé uličky nebo nízká šance | vrátit se při novém vodítku |
+| 1 | Hlohov – Catharina | 4a | FamilySearch | Opus | **běží** |
+| 2 | Rychtář před 1646 (na konci úkol 3 v ZA Opava) | 2, 3b, 4d, 4e | FamilySearch, pak ZA Opava | Opus | **běží** |
+| 3 | **Lilienfeld – tisk a katalogy + akt 1707** (Zukalovy tištěné práce, Pilnáček 1991 po přihlášení, katalog opavské kupní knihy inv. 272 a fondu Zukal – jen zda jsou digitalizované; akt 1707 v ÖStA a tisku) | 3b, 4d, 5 | NDK, ČDK, ÖStA, archive.org – **ne ZA Opava** | Sonnet | **může hned souběžně** |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | ZA Opava, FamilySearch | Opus | **po skončení Rychtáře** |
+| 5 | Zukalovy rukopisy (inv. 198) a opavská kupní kniha 1644, pokud jsou digitalizované (podle bodu 3); + pohřeb Georga Antona v Krnově 1700–1711 v plném rozlišení | 3b, 4d | ZA Opava | Opus | po Dvorcích |
+| 6 | Hertzel – Vratislav 1684–1688 | 4c | FamilySearch | Opus | po Hlohově (podle jeho výsledku) |
+| 7 | Johanna – „Pominetz“ (Nymburk 1751 a zápisy matky 1750–1761) | 1 | eBadatelna SOA Praha | Opus | kdykoli souběžně (malé) |
+| – | Heisig v Břehu, Tschammer, Gallas, Franz Niklas, Moritz Eduard Alexander, Karl Gillern | 4b, 2, 6 | – | – | odloženo do nového vodítka |
 
 ---
 

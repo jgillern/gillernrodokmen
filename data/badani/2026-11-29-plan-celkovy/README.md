@@ -45,14 +45,14 @@ Podklad: soupisy [audit_tema1_maximilian.md](audit_tema1_maximilian.md) a [audit
 - Nepřečtené zůstaly zápisy kunčické gruntovní knihy 1637–1646 a těla kunčického oddílu berounské knihy – rychtář se tam mohl objevit ještě před koupí (svědek, ručitel, věřitel).
 - Nevyužitá stopa: **Joannes Carolus Giller „Moravus Altstadiensis“** (Olomouc 1652, * asi 1635) – Giller z „Altstadtu“ jen o generaci mladší než rychtář. Dále Jeremiáš Giller v Jaktaři (1657/1676), Urban …iler v Opavě (1646/1650), Jacob „gilgen“ ve Vítkově (1651), kolář Gillger ve Šternberku (1650).
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po úplném soupisu obou témat)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po průběžném výstupu Lilienfeld – přídomek)
 
 Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku. Pořadí v rámci tématu = doporučené.
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1-1 | **Chybějící slezské knihy – jsou online jinde?** Hlohov městská fara a sv. Mikuláš (O, N 1736–1757), Winzig kat. i ev. (1713–1765), Wohlau 40. léta, Lissa O 1750; szukajwarchiwach, metryki.genealodzy.pl, Matricula, AAWr | 1 | střední (že něco je) | velký | polské archivy online | Sonnet | nové |
-| T1-2 | **Dvorská válečná rada 1740–1749 a Hoffinanz 1740–1745 – roční rejstříky G/Gi/Gy:** Maximilián a Friedrich Giller → pluk → plukovní matriky | 1 | nízká až střední | velký | Hungaricana | Opus | nové |
+| T1-1 | **Chybějící slezské knihy – jsou online jinde?** Hlohov městská fara a sv. Mikuláš (O, N 1736–1757), Winzig kat. i ev. (1713–1765), Wohlau 40. léta, Lissa O 1750; szukajwarchiwach, metryki.genealodzy.pl, Matricula, AAWr | 1 | střední (že něco je) | velký | polské archivy online | Sonnet | **připraveno** (`zadani_lokalni_slezske_knihy_online_sonnet.md`) |
+| T1-2 | **Dvorská válečná rada 1740–1749 a Hoffinanz 1740–1745 – roční rejstříky G/Gi/Gy:** Maximilián a Friedrich Giller → pluk → plukovní matriky | 1 | nízká až střední | velký | Hungaricana | Opus | **připraveno** (`zadani_lokalni_hofkriegsrat_1740_1749.md`) |
 | T1-3 | **Kmotři jako klíč k Johanně:** rozbor všech kmotrů a svědků 1750–1797 (cloud) + rodina lesmistra Jana Hoffmanna (děti, sňatky dcer, pohřby, kde sloužil před 1729) | 1 | nízká | velký | repozitář, eBadatelna | cloud + Opus | nové |
 | T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
 | T1-5 | Dvorský a státní kalendář 1742–1747 a 1749 – lovecké a lesní oddíly | 1 | nízká | střední | ANNO, Google Books | Sonnet | nové |
@@ -61,15 +61,15 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T1-8 | Komorní panství 1743–1749 – zbytky (`zadani_lokalni_komorni_panstvi_kolo2.md`) | 1 | velmi nízká | velký | ARON, eBadatelna, AHMP | Opus | připraveno |
 | T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
 | T1-10 | „Fořt z Ostrova“ 1752 – benátecké panství (Čilec, Zdonín) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
-| T2-1 | **Text šlechtického listu 1700 – je online?** Saalbuch CV (105) a majestátní knihy NA, ÖStA RAA 143.33 a 143.35 – jen ověřit digitalizaci, nic neobjednávat | 2, 3b | nízká | rozhodující | NA, ÖStA (katalogy) | Sonnet | nové |
-| T2-2 | **Kunčice před koupí:** kunčická gruntovní kniha (DGS 7253013) zápisy 1637–1646 celé + berounská kniha, kunčický oddíl fol. 541–587 celý | 2 | nízká až střední | velký | FamilySearch | Opus | nové |
+| T2-1 | **Text šlechtického listu 1700 – je online?** Saalbuch CV (105) a majestátní knihy NA, ÖStA RAA 143.33 a 143.35 – jen ověřit digitalizaci, nic neobjednávat | 2, 3b | nízká | rozhodující | NA, ÖStA (katalogy) | Sonnet | **připraveno** (`zadani_lokalni_list_1700_digitalizace_sonnet.md`) |
+| T2-2 | **Kunčice před koupí:** kunčická gruntovní kniha (DGS 7253013) zápisy 1637–1646 celé + berounská kniha, kunčický oddíl fol. 541–587 celý | 2 | nízká až střední | velký | FamilySearch | Opus | **připraveno** (`zadani_lokalni_kuncice_pred_1646.md`) |
 | T2-3 | **Gillerové v kraji 1600–1680:** kde je „Altstadiensis“ (1652) a matriky toho Starého Města; Jeremiáš Giller (Jaktař 1657/1676); Urban …iler a Barbara vdova po Jacobu Gillenovi (Opava 1638–1650); Jacob gilgen (Vítkov 1651) | 2 | nízká | velký | ZA Opava, FamilySearch | Opus | nové |
 | T2-4 | Rodinné vazby kolem roku 1646: ručitel Michel Hampel (oddíl „Michael Hampels Waisen“ Bílčice rozebrat), Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí, Bílčice W150–W293 (pozůstalost Lorentze Bartsche) | 2 | nízká | velký | FamilySearch | Opus | rozšířeno |
 | T2-5 | Dvorce, kupní kniha 1648–1665 (DGS 5119866, sn. 95–366): Gillerové ve Dvorcích, Christoff Keller po 1646 | 2, 3a | nízká | střední | FamilySearch | Opus | nové |
 | T2-6 | Moravský Beroun, matrika Dv VIII 1 (1651–1680): nejsou tam přece jen křty mladších rychtářových dětí a kmotři? | 2 | nízká | velký | ZA Opava (po kroku T3-1) | Opus | nové |
 | T2-7 | Šternberk – matriky 1640–1670 (kolář Gillger 1650, starší Gillerové) | 2 | nízká | střední | ZA Opava (po T2-6) | Opus | nové |
 | T2-8 | Dvorská válečná rada 1630–1646, rejstříky G – služba ve švédské válce (intimace 1726) | 2 | nízká | střední | Hungaricana | Opus | nové |
-| T3-1 | Lilienfeld – kdy se poprvé objeví přídomek (`zadani_lokalni_lilienfeld_predomek.md`) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník) | Opus | připraveno |
+| T3-1 | Lilienfeld – kdy se poprvé objeví přídomek (`zadani_lokalni_lilienfeld_predomek.md`) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník) | Opus | **běží** – tisk hotov (č. 1033: v tisku 1809–1835 bez přídomku; † 8. 1. 1833); matriky čekají, ZA Opava blokuje |
 | T3-2 | Otec Franciscus Gillera ze Dvorců (kupní kniha 1743–1776) | 3a | nízká | malý | FamilySearch | Opus | volitelné |
 | T4-1 | Heysiger – nejdřív určit „Brig“ | 4b | střední | střední | FamilySearch | Sonnet / Opus | k zadání |
 | T4-2 | Hlohov před 1646 (katalog FS) + dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | k zadání |

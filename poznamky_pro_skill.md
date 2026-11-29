@@ -118,3 +118,6 @@ Pomocník v Janově Chrome dostal asi na 1–1,5 h „DOČASNĚ BLOKOVÁNO / TEM
 
 ## 29. 11. 2026 – ZA Opava: druhá blokace i při sekvenčních dlaždicích
 I při správném postupu (dlaždice po jedné, rozměry z `Z`) archiv pomocníka znovu zablokoval (sn. 858, Dv I 1). Příčina: karta prohlížeče opakovaně zamrzala (CDP timeout, „renderer frozen“, zčásti kvůli kartě na pozadí), pomocník ji asi 15× znovu načetl a každá změna snímku nechá vlastní prohlížeč archivu stáhnout souběžně ~60 dlaždic, což pomocník neovlivní. Doporučení do zadání: mezi snímky 20–30 s, kartu držet v popředí, při zamrznutí nejdřív počkat a teprve pak jedno obnovení; po druhém zamrznutí práci na ZA Opava ukončit a pokračovat jinde. Zvážit, zda skill neumí číst obraz přímo z metadat bez prohlížeče (pomocníkovi systém nepovolil).
+
+## 29. 11. 2026 – ZA Opava: blokace hned při prvním snímku
+Třetí pomocník byl zablokován už při první změně snímku (12 dlaždic, sekvenčně) a blokace trvala i po 65 minutách; úvodní stránka badatelny nově ukazuje ověření „jste člověk“ a upozornění, že aplikace není určena k automatizovanému prohlížení. Vypadá to na blokaci podle IP/prohlížeče, ne podle rychlosti jednoho běhu. Doporučení: na ZA Opava zatím jen ruční prohlížení člověkem (cílené snímky), automatizované čtení odložit; zvážit v skillu výslovnou poznámku.

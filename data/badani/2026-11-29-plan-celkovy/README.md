@@ -147,3 +147,27 @@ Některé kroky plánu už byly dříve hotové:
 - `zadani_lokalni_hlohov_catharina.md` (Opus) – Hlohov 1694–1710 a dóm 1690–1693;
 - `zadani_lokalni_univerzity_sonnet.md` (Sonnet) – univerzity a Joannes Giller;
 - `zadani_lokalni_bilcice_dvorce.md` (Opus) – Bartschové 1588–1650, dědici 1700, Dvorce 1706–1755 (Franz Leopold, Augustin).
+
+---
+
+## Přehodnocení po 1. výstupu (univerzity) a po porovnání erbů – 29. 11. 2026
+
+**Co přibylo:**
+- Univerzity: tištěné matriky Vídně, Grazu, Vratislavi a Krakova pro roky 1630–1720 **online nejsou**. Otázka původu Franze Leopolda přes univerzity tím online končí. Vídeňské kodexy jsou na Phaidře jen jako obrazy bez rejstříku a dávají smysl jen pro konkrétní semestr.
+- Wittenberg 1556, „Benedictus Giller Oppaviensis“, potvrzuje Pilnáčkovu posloupnost opavských Lilienfeldů. K Kunčicím to nic nepřidává.
+- **Erby:**
+  - erb Lilienfeldů z roku 1568 byl jiný (klenot pelikán);
+  - erb Gillernů je téměř totožný s erbem **Bartschů von Sternegg**;
+  - je to nová nepřímá podpora, že i Christoph Heinrich byl synem Susanny Bartschové (téma 2 a 4);
+  - spojení s Lilienfeldy (téma 3) naopak slábne a zůstávají jen jméno a Opava.
+
+**Nové pořadí (čím pokračovat):**
+
+| Pořadí | Krok | P | V | Poznámka |
+| --- | --- | --- | --- | --- |
+| 1 | Kunčice 1701 (zadání běží) | střední | velký | beze změny |
+| 2 | Catharina v Hlohově (zadání běží) | střední | velký | beze změny |
+| 3 | Bílčice a Dvorce (zadání běží) | střední | střední | stoupá úkol Bartsch 1588–1650 (erb ukazuje na Bartsche jako klíčovou rodinu) |
+| 4 | **Nové: Bartschové von Sternegg** – vztah Jiřího Antonína (šlechtictví 1695) a Heinricha Honoria k bílčickým Bartschům, hlubčické a krnovské matriky, list 1695 (katalog ÖStA/NA) | střední | střední–velký | navazuje na erb; může nepřímo propojit obě gillerovské větve s Susanninou rodinou |
+| 5 | Augustin Giller a Lilienfeld ve Dvorcích | střední | malý–střední | téma 3 ztratilo na váze |
+| 6 | Univerzity | nízká | střední | online končí, dál jen Jan v knihovně (HathiTrust, rejstříky Vídeň IV–VI) |

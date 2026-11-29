@@ -121,3 +121,6 @@ I při správném postupu (dlaždice po jedné, rozměry z `Z`) archiv pomocník
 
 ## 29. 11. 2026 – ZA Opava: blokace hned při prvním snímku
 Třetí pomocník byl zablokován už při první změně snímku (12 dlaždic, sekvenčně) a blokace trvala i po 65 minutách; úvodní stránka badatelny nově ukazuje ověření „jste člověk“ a upozornění, že aplikace není určena k automatizovanému prohlížení. Vypadá to na blokaci podle IP/prohlížeče, ne podle rychlosti jednoho běhu. Doporučení: na ZA Opava zatím jen ruční prohlížení člověkem (cílené snímky), automatizované čtení odložit; zvážit v skillu výslovnou poznámku.
+
+## 29. 11. 2026 – FamilySearch: pomocník volal interní API katalogu
+Pomocník (Winzig/Gimmel) bral seznam titulů z interního API katalogu FamilySearch. První dávku rychlých dotazů zastavila automatická kontrola. Návrh: v zadáních výslovně psát „katalog jen ručně v prohlížeči, žádná volání API, jedna stránka po druhé“.

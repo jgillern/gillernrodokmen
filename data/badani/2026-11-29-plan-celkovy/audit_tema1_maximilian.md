@@ -214,7 +214,7 @@ Zkratky metod:
 | Lissa (Leśnice) | DGS 8019018 | oddavky 1750–1766 | zamčeno | – | 983, „stinava-vitkov“ |
 | Köben, Guhrau (2 filmy), Guhren, Steinau | DGS 8099898, 8244717, 8244797, 8086252, 8240995, 8241028 | sňatky 1743–1748 | S (obě strany) | Bez Gillera. Nečitelné Köben 1746 č. 16–19 a Guhren č. 6. | 643 |
 | **Heinzendorf, Thiergarten (kat.)** | DGS 7993698 | sňatky 1738 – 1747/48 (H) a 4/1749 (T); křty 1738–1743; pohřby 1738–1750 | S | Bez Gillera (č. 1047). Křty končí 1743. | 1047 |
-| Wohlau (ev.) | DGS 102649857 | jen 1568–1734 | K | 1735–1749 na FS zatím nenalezeno → T1-13 | 1047 |
+| Wohlau (ev.) | DGS 102649857, 102649855; Leipzig 21962 AS 1984–1986 | jen do 1734 | K | 1735–1765 v katalozích FS, Leipzig, EZA, AP Wrocław nenalezeno → T1-14 | 1047, 1050 |
 | Herrnstadt | D 391, DGS 7993881 | křty 1737–1750 | S | Bez Josefa. Zjištěn lesní personál: Leinert, Habony, Strauß, Frentzel, fořt ve Woydnigu. Sňatky a pohřby se na filmu najít nepodařilo. | 822, 830, 831; 823, 826 (inventáře) |
 | Leubus, Raudten, Stroppen, Auras | – | – | K / nečteno | Leubus nemá na FS pro tato léta sňatky. Ostatní nečteny (revize 7, 4.1). | 638, revize 7 |
 | **Velký Hlohov** – kolegiáta (Dóm) | D 218, DGS 7993885 | **oddavky 1736 – I/1750** | S | Bez Gillera i Nerlicha | 650, 983, 27-11 hlohov-kuncice, 27-11 navazani |
@@ -234,7 +234,7 @@ Zkratky metod:
 | Schabenau | D 1042, DGS 8245689 | křty 1737/38, 1744–1747 | S | – | 821, 897 |
 | Schlichtingsheim (evangelíci) | AP Zielona Góra 89/132/0/-/2 | 1697–1774 | K, snímky se neotevřely | **nečteno** | 898, 921 |
 | Beschine (evangelíci) | – | od 1734 | K: dnes „nezvěstné“ | – | 850 |
-| Piskorsine (evangelíci) | – | od 1746 | **nečteno** | – | 3. kolo, „Pořadí“ |
+| Piskorsine (evangelíci) | Archion, EZA 980/3869 | křty 1746–1770 | K | **nečteno** – jen placený přístup; Hammer patřil evangelicky k Wischütz (č. 743) | 1050 |
 | Lehnice | katolíci: FS do 1718; evangelíci: zamčeno | – | K | – | 650, 698 |
 | Lehnice – rytířská akademie (Wendt) | – | 1727–1766 | T | Maximilián není | 644, 802 |
 | **Nisa** – sv. Jakub | DGS 8245324–26 (sňatky), 8245301/02 (křty) | sňatky 1738–1750; křty 1746–10/1748 (levé), 1746–3/1747 (pravé) | S | Bez výsledku. Nejistá místa: 8245326 sn. 30–36, 168, 173, 179, 187; 8245324 sn. 385, 402–404, 411. **Křty 1744–1745, pravé 4/1747–1749 a levé 11/1748–1749 nečteny** (ukončeno po revizi). | 636 |

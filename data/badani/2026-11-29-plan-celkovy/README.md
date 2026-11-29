@@ -67,7 +67,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T2-5 | Dvorce, kupní kniha 1648–1665 (DGS 5119866, sn. 95–366): Gillerové ve Dvorcích, Christoff Keller po 1646 | 2, 3a | nízká | střední | FamilySearch | Opus | nové |
 | T2-6 | Moravský Beroun, matrika Dv VIII 1 (1651–1680): nejsou tam přece jen křty mladších rychtářových dětí a kmotři? | 2 | nízká | velký | ZA Opava (po kroku T3-1) | Opus | nové |
 | T2-7 | Šternberk – matriky 1640–1670 (kolář Gillger 1650, starší Gillerové) | 2 | nízká | střední | ZA Opava (po T2-6) | Opus | nové |
-| T2-9 | **Kdo je „reformierter Haubtman Giller“ (1637)?** Hoffinanz 1636–1638 (výplata 100 dukátů – křestní jméno, pluk); HKR 1620–1629 a 1636–1638 pod G; zápisy o rušení setnin 1636–1638; 1643 E „Gilge (?)“; K 1637–1643; 1642 R Gi | 2 | nízká až střední | střední | Hungaricana | Opus | **připraveno** (`zadani_lokalni_haubtman_giller_1637.md`) |
+| T2-10 | **Posádka Špilberku 1630–1640 a hejtman Giller:** online literatura (dějiny Špilberku, Kramerius/NDK), MZA a Archiv města Brna (katalogy), Hungaricana – další zápisy „Spilberg“ 1635–1640 (velitelé, reformace 1637, výplaty) | 2 | nízká až střední | střední | Kramerius, ARON, Hungaricana | Sonnet → Opus | nové |
 | T3-1 | Lilienfeld – kdy se poprvé objeví přídomek (`zadani_lokalni_lilienfeld_predomek.md`) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník) | Opus | **běží** – tisk hotov (č. 1033: v tisku 1809–1835 bez přídomku; † 8. 1. 1833); matriky čekají, ZA Opava blokuje |
 | T3-2 | Otec Franciscus Gillera ze Dvorců (kupní kniha 1743–1776) | 3a | nízká | malý | FamilySearch | Opus | volitelné |
 | T4-1 | Heysiger – nejdřív určit „Brig“ | 4b | střední | střední | FamilySearch | Sonnet / Opus | k zadání |

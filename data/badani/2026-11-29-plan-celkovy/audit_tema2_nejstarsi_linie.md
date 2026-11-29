@@ -223,7 +223,7 @@ Metoda: **R** = jen rejstřík/index, **S** = souvislé čtení, **V** = výběr
 | Pramen | Roky | Metoda | Výsledek | č. |
 |---|---|---|---|---|
 | ÖStA KA Hofkriegsrat (Hungaricana) sv. 292, 293 (rejstříky), 296 Expedit, 297 Registratur | 1645–1647 | R + vybraná folia | 8. 5. 1647 „Giller“ mezi adresáty výzvy k věrnosti (vestfálské posádky), bez jména/hodnosti/pluku; Wrbnův a Gallasovy pluky doloženy; „Guiller“ v Hradci Králové = Zeillner | 724, 734; SOL-06; 25-kolo2/vojsko1647 |
-| ÖStA KA Hofkriegsrat (Hungaricana) knihy 263–289 | 1630–1643 | R (G, K do 1636; od 1637 G) + vybraná folia | **7. 5. 1637 „reformierter Haubtman Giller“ – 100 dukátů** (kniha 278, f. 74v); jinak bez Gillera; odvody ze Šternberska v rejstřících nejsou | 1049 |
+| ÖStA KA Hofkriegsrat (Hungaricana) knihy 239–289; Hoffinanz 758–769 | 1618–1643; HF 1636–1638 | R (Gi, Ki; HF G) + vybraná folia | **7. 5. 1637 „reformierter Haubtman Giller“ – 100 dukátů, příkaz na hrad Špilberk v Brně** (kniha 278, f. 74v, č. 44; rejstřík „Spilbergische Guarnigion 74“); jméno a pluk neuvedeny; jinak bez Gillera; odvody ze Šternberska v rejstřících nejsou | 1049, 1055 |
 | Meiningen, Staatsarchiv, GHA II 4-10-1020, sign. 166 f. 22–23 – Sparrův seznam Gallasových důstojníků 1645 | 1645 | K | bez snímků; nečteno | 26-devate/desate-kolo |
 | DBBTI I, III–VII; Jelínek 1916; Wrede I a III/2; Theatrum Europaeum | 1615–1700 | fulltext/V | Giller ne; pluk Wrbna 1645–1647 | 662, 682, 683 |
 | archive.org, ČDK, NDK fulltext (Rittmeister/Oberstleutnant Giller, Wrbna, Gallas, Tschammer, Deschna) | – | fulltext | negativní | 656, 658, 662, 683, 694 |

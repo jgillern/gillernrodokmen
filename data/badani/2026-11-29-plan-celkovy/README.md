@@ -118,8 +118,8 @@ Pravidlo: **na ZA Opava jen jeden pomocník najednou**. **P** = šance online, *
 | 2 | Rychtář před 1646 | 2, 4d | – | – | – | – | **hotovo** (č. 1015): Giller před 1646 nenalezen; Lorentz Bartsch = Lorenz Borž, syn fojta Balcara → linie Bartschů k roku 1589 |
 | 3 | Lilienfeld – tisk a katalogy + akt 1707 | 3b, 4d, 5 | nízká / nízká–střední | velký / střední | NDK, ČDK, SBC, ÖStA | Sonnet | připraveno, může hned |
 | 7 | Johanna – „Pominetz“ a oddavky dcer | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | připraveno, může hned |
-| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | **může hned** (ZA Opava volný) |
-| 8 | **Nové: rychtář před 1646 – 2. kolo** (Šternberk purkrechtní knihy asi 1556–1678, Dvorce kupní 1597–1625, Bruntál městské knihy 1601–1661, sirotčí Herčivald a Roudno 1620–1646; i tvar Keller) | 2, 3b | nízká | velký | FamilySearch | Opus | po vlně (bez rejstříků je to pracné) |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | **předáno ke spuštění** |
+| 8 | **Rychtář před 1646 – 2. kolo** (`zadani_lokalni_rychtar_pred_1646_kolo2.md`: Dvorce kupní 1597–1625, Šternberk purkrechtní knihy, Herčivald, Roudno, případně Bruntál; i tvar Keller) | 2, 3b | nízká | velký | FamilySearch | Opus | **připraveno** |
 | 9 | **Nové: Bartsch/Borž před 1609** (Bílčice W11–W45 1590–1618; Beroun – starší bílčické zápisy fol. 356–366: kdy Balcar rychtu získal, jeho původ, Manda) | 4d | střední | střední | FamilySearch | Opus | po Hlohově nebo souběžně |
 | 5 | Zukalovy rukopisy a opavská kupní kniha 1644 + pohřeb Georga Antona v Krnově | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |
 | 6 | Hertzel – Vratislav 1684–1688 | 4c | nízká–střední | střední | FamilySearch | Opus | po Hlohově |

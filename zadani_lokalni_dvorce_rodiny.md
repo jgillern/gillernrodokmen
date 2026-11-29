@@ -20,7 +20,7 @@ Archiv dnes jednoho pomocníka zablokoval asi na 1–1,5 hodiny („DOČASNĚ BL
 4. **Nepřidávej do adresy dlaždice žádné parametry** (`?t=…`).
 5. **Mezi snímky 5–10 s** a počkej, až se změní `Z.imagePath`.
 6. **Kontrola:** dlaždice z posledního sloupce nebo řádku má mít menší rozměr než 256 px. Když vrací přesně 256 × 256 nebo nápis o blokaci, **okamžitě přestaň**, zavři kartu a 30–60 minut na archiv nic neposílej. Mezitím dělej úkoly na FamilySearch.
-7. **Na ZA Opava pracuj sám.** Jan nemá souběžně spouštět jiného pomocníka na tomto archivu (spouští se až po zadání Rychtář před 1646).
+7. **Na ZA Opava pracuj sám.** Jan nemá souběžně spouštět jiného pomocníka na tomto archivu (zadání Rychtář před 1646 už skončilo a ZA Opava nepoužilo).
 
 **Proč – co už je doloženo:**
 - Kunčická gruntovní kniha (1706–1735) jmenuje mezi dětmi kunčického rychtáře Christopha Gillera (asi 1606–1704) **Christiana „auff Hoff“** a **Franze Leopolda Gillera**, poštmistra a purkmistra ve Dvorcích (Hof). Franz Leopold je „gewesten Postmeistern in Hoff“ a roku 1724 už nežil. Jeho manželka Susanna zemřela 25. 4. 1724 (60 let). Děti: Maria Elisabeth (× 1705 Sefftig), Hans Carl (* 6. 2. 1690), Anna Rosina (* 1694, × 18. 1. 1712 Johann Anton Knapp), Joanna Theresia (* 1697), Maria Johanna (1706) a Frantz Philipp (* 1709).

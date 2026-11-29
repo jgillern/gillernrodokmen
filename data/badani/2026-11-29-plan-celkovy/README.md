@@ -45,7 +45,7 @@ Podklad: soupisy [audit_tema1_maximilian.md](audit_tema1_maximilian.md) a [audit
 - Nepřečtené zůstaly zápisy kunčické gruntovní knihy 1637–1646 a těla kunčického oddílu berounské knihy – rychtář se tam mohl objevit ještě před koupí (svědek, ručitel, věřitel).
 - Nevyužitá stopa: **Joannes Carolus Giller „Moravus Altstadiensis“** (Olomouc 1652, * asi 1635) – Giller z „Altstadtu“ jen o generaci mladší než rychtář. Dále Jeremiáš Giller v Jaktaři (1657/1676), Urban …iler v Opavě (1646/1650), Jacob „gilgen“ ve Vítkově (1651), kolář Gillger ve Šternberku (1650).
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Komorní panství 2. kolo)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Kmotři a Johanna)
 
 Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku. Pořadí v rámci tématu = doporučené.
 
@@ -53,7 +53,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1-1b | **Winzig a Gimmel – kde jsou knihy dnes?** Katalog FamilySearch (a filmy z Berlína / Lipska): Winzig kat. 1708–1765, Winzig ev. a Gimmel ev. 1736–1750, Kunzendorf (Kr. Glogau) ev. 1741–; sousední kat. fary Heinzendorf, Thiergarten, Wischütz 1736–1758; ověřit „fehlt“ na skenu soupisu 1902 (Wohlau s. 76, Glogau s. 17, Winzig s. 75) | 1 | nízká až střední | velký | FamilySearch, SBC | Sonnet | **připraveno** (`zadani_lokalni_winzig_gimmel_sonnet.md`) |
 | T1-2 | **Dvorská válečná rada 1740–1749 a Hoffinanz 1740–1745 – roční rejstříky G/Gi/Gy:** Maximilián a Friedrich Giller → pluk → plukovní matriky | 1 | nízká až střední | velký | Hungaricana | Opus | **připraveno** (`zadani_lokalni_hofkriegsrat_1740_1749.md`) |
-| T1-3 | **Kmotři jako klíč k Johanně** – rozbor z dat hotov (cloud); ověřit: rodina lesmistra Jana Hoffmanna (Alžběta 2× kmotra), nymburské kmotry Knoblochová (1753) a Englová (1795), kmotry u Josefa 1791 a 1797, „panna Anna“ 1759 | 1 | nízká | velký | eBadatelna, ARON | Opus | **připraveno** (`zadani_lokalni_kmotri_johanna.md`) |
+| T1-3b | Drobné zbytky ke kmotrům: dvě Johanny z vesnic nymburské farnosti (rejstřík knihy D: „Hlaw…čková“ 1721, „Hlawsová“ 1722); lékárnice Barbora Englová (Nymburk, 1795); oddavky Poděbrady 1756–1770 bez rejstříku (Alžběta Hoffmannová) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
 | T1-5 | Dvorský a státní kalendář 1742–1747 a 1749 – lovecké a lesní oddíly | 1 | nízká | střední | ANNO, Google Books | Sonnet | nové |
 | T1-6 | Stínava – pohřby 1728–1744 (kandidátka Johanna Nerlichová * 1724) | 1 | nízká | střední | FamilySearch | Opus | nové |

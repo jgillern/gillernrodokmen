@@ -215,3 +215,31 @@ Některé kroky plánu už byly dříve hotové:
 | 4 | Bílčice W55–W73: Lorenz Borž × Lorentz Bartsch (1619–1628) | střední | střední | prodloužení Susanniny linie do 1580 |
 | 5 | Dvorce: pohřeb Franze Leopolda, Augustin (až archiv pustí) | střední | malý | téma 3 vyřešeno, zbývají detaily |
 | 6 | Josef a Johanna | nízká | velký | bez nového vodítka |
+
+---
+
+## Důkladné přehodnocení všech pěti témat – 29. 11. 2026 (po Kunčicích 1701, Bílčicích a univerzitách)
+
+**Nové vstupy pro úvahu:**
+- Joannes a Christophorus Giller „Kuntzendorffensis“ byli v Olomouci 1656/57 ve **třídě logiky** (asi 17–19 let), narodili se tedy asi 1637–1640, **před koupí kunčické rychty**. Rodina žila před rokem 1646 jinde a sňatek se Susannou byl asi 1636–1638. Christoph Heinrich (= Christophorus) se tak narodil asi 1638–1640, Susanně bylo asi 20–22 let. Její mateřství je velmi pravděpodobné.
+- Oddavky 1669 (výřez sám přečten): „H. Christoff Maximilian Heyßigers (?) wohl Verordneten Ambtman zum Brig“. Čtení H-ey-ß-iger je dobré, tvar ale může zastupovat slezské příjmení **Heisig / Heysig**. Při hledání v Břehu se mají zkoušet obě podoby.
+
+| # | Téma | Stav | Další online krok | P | V | Doporučení |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Maximilián / Johanna / Josef | Maximilián doložen; Johanna jen „manželka“; Josef * nejspíš 1745–1749; přes 40 far bez výsledku | znovu přečíst „Maria Johanna P(?)ominetz, Liber.“ (Nymburk 1751) a porovnat zápisy matky u všech Maximiliánových dětí 1750–1761; jinak čekat na nové vodítko | nízká | velký | jen malý ověřovací krok |
+| 2 | Nejstarší linie | **potvrzeno k rychtáři** (1706) | **rychtář před 1646** (zadání `zadani_lokalni_rychtar_pred_1646.md`): Bílčice 1619–1650 (sňatek Susanny), Beroun – další obce, „Altstadiensis“ 1652, katalog panství | nízká–střední | velký | **teď** |
+| 3 | Dvorce a Lilienfeld | Dvorce vyřešeny (Christian, Franz Leopold = synové rychtáře); Lilienfeld: jiný erb 1568, jen tradice | Lilienfeld lze rozhodnout jen přes původ rychtáře → splývá s tématem 2; Dvorce (pohřeb Franze Leopolda, Augustin) jen doplněk | střední | malý | odložit |
+| 4a | Nerlich | Catharina: křest v mezeře 1691–1692; svědek sňatku 1710 Mattuschka = švagr | Hlohov D 223–D 224 (běží) | střední | velký | běží |
+| 4b | Heysiger / Heisig | jméno a úřad 1669 | Břeh (Brieg): úřednické seznamy a matriky kolem 1640–1670 pod Heisig/Heysiger; jen pokud budou online | nízká | střední | po Hlohově |
+| 4c | Hertzel | Anna Victoria, otec Marcus Augustin, registrátor vratislavské komory; křest Carla Heinricha 1686 chybí | Vratislav: katolické fary 1684–1688 (křest Carla Heinricha, sňatek 10/1684 jinde než Preichau?); tištěné seznamy úředníků vratislavské komory | nízká–střední | střední | další na řadě po Hlohově |
+| 4d | Bartsch | šest dědiců Christopha Bartsche, Georg Anton von Sterneck nejspíš syn; fojtové Borž 1589–1619 | Bartsch von Sternegg (běží); Borž × Bartsch je v zadání rychtář před 1646 | vysoká / střední | střední | běží |
+| 5 | Karel Josef | vazba vyřešena: syn Franze Leopolda, vnuk rychtáře | nic podstatného; případně úmrtní zápis 1762 jen pro jistotu | – | malý | uzavřít |
+
+**Pořadí práce:**
+1. Hlohov (běží).
+2. Bartsch von Sternegg (běží).
+3. **Rychtář před 1646 (nové zadání).**
+4. Hertzel ve Vratislavi (Carl Heinrich 1686).
+5. Josef a Johanna: přečíst „Pominetz“.
+6. Heisig/Heysiger v Břehu.
+7. Dvorce (doplněk).

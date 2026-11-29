@@ -51,7 +51,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1-2 | **Dvorská válečná rada 1740–1749 a Hoffinanz 1740–1745 – roční rejstříky G/Gi/Gy:** Maximilián a Friedrich Giller → pluk → plukovní matriky | 1 | nízká až střední | velký | Hungaricana | Opus | **běží** – rejstříky HKR 1740–1749 a Hoffinanz G 1740–1745 prošlé; 1745 praporčíci Christian a Friedrich v. Giller u pluku Leopold Daun, „Fähnrich Gillern (Alt-Königsegg?)“; Maximilián jménem ne (průběžně, podle pomocníka); pokračuje Hoffinanz – česká komorní panství a myslivost |
+| T1-2 | **Zbytek válečné rady a dvorské komory:** Hoffinanz 1740–1745 rubriky Brandeis, Kladrub, Zbirow, Böhmen, Jägerei/Forst; HF 1747–1748 pod G; HKR Justiz-Protokolle 1744–1749 (povolení sňatku); HKR rejstříky „Daun“ a „Königsegg“ 1745–1749 | 1 | nízká | střední | Hungaricana | Opus | 2 kola hotová (č. 1044): Maximilián jménem ne; 1745 praporčíci Christian a Friedrich v. Giller (L. Daun) a „Gillern“ (Alt-Königsegg ?) → T1-12; zbytek k zadání |
 | T1-3b | Drobné zbytky ke kmotrům: dvě Johanny z vesnic nymburské farnosti (rejstřík knihy D: „Hlaw…čková“ 1721, „Hlawsová“ 1722); lékárnice Barbora Englová (Nymburk, 1795); oddavky Poděbrady 1756–1770 bez rejstříku (Alžběta Hoffmannová) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
 | T1-5 | Dvorský a státní kalendář 1742–1747 a 1749 – lovecké a lesní oddíly | 1 | nízká | střední | ANNO, Google Books | Sonnet | nové |
@@ -60,6 +60,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
 | T1-10 | „Fořt z Ostrova“ 1752 – benátecké panství (Čilec, Zdonín) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T1-11 | **Heinzendorf a Thiergarten – sňatky 1740–1750, křty 1740–1744** (DGS 7993698, otevřené, nikdo nečetl) + **Wohlau ev. 1740–1749** (DGS 102649857): Maximilián × Johanna, Gillerové jako svědci a kmotři | 1 | nízká až střední | střední | FamilySearch | Opus | **připraveno** (`zadani_lokalni_heinzendorf_thiergarten.md`) |
+| T1-12 | **Kmenové listy pluků Leopold Daun a Alt-Königsegg 1744–1750** (FamilySearch, Musterlisten): kdo jsou praporčíci Friedrich v. Giller (Daun 1745) a „Gillern“ (Alt-Königsegg 1745) – rodiště, věk; je u některého z pluků Maximilián? → plukovní matriky | 1 | střední | střední | FamilySearch (Musterlisten ÖStA) | Opus | nové |
 | T2-1b | **Intimát vratislavského Oberamtu z 1. 10. 1732** (Karel Josef, „děd sloužil ve švédské válce“) – je fond intimátů (Faszikel I–XIII, ZA Opava) digitalizován? Jen katalog, ručně; + Manuscriptorium a eBadatelna NA (Saalbuch CV 333, CLIV 221, CLXIII 26) | 2, 3b | nízká | velký | ZA Opava (katalog – ručně), NA | Jan ručně / Sonnet | nové |
 | T2-3 | **Gillerové v kraji 1600–1680:** kde je „Altstadiensis“ (1652) a matriky toho Starého Města; Jeremiáš Giller (Jaktař 1657/1676); Urban …iler a Barbara vdova po Jacobu Gillenovi (Opava 1638–1650); Jacob gilgen (Vítkov 1651) | 2 | nízká | velký | FamilySearch, Acta Publica, edice (ZA Opava ne) | Opus | **připraveno** (`zadani_lokalni_gillerove_v_kraji.md`) |
 | T2-4 | Rodinné vazby 1646: Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí sn. 93–153, Bílčice W150–W293 (pozůstalost Lorentze Bartsche) – Hampel hotov (č. 1040) | 2 | nízká | velký | FamilySearch | Opus | k zadání |
@@ -72,7 +73,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T4-1 | Heysiger – nejdřív určit „Brig“ | 4b | střední | střední | FamilySearch | Sonnet / Opus | k zadání |
 | T4-2 | Hlohov před 1646 (katalog FS) + dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | k zadání |
 | T4-3 | Hentschel o generaci výš | 4c | nízká | střední | FamilySearch, tisk | Opus | volitelné |
-| T6-1 | Zatím nezařazení – zbytek | 6 | nízká | malý | – | – | nespuštěno, rozhodne Jan |
+| T6-1 | Zatím nezařazení – zbytek; nově poštmistr Severin v. Gillern (1740, 1745, „Gram…?“; Trnava 1743/1746?) | 6 | nízká | malý | – | – | nespuštěno, rozhodne Jan |
 
 **Pořadí na ZA Opava (vždy jen jeden pomocník):** T3-1 → T2-6 → T2-7 (a část T1-7 Krnov).
 

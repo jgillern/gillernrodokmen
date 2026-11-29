@@ -4961,5 +4961,27 @@
   "strana": "fol. 568v (sn. 433)",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94K-F8N9",
   "pozn": "Přečetl pomocník 29. 11. 2026 (data/badani/2026-11-29-kuncice-pred-1646), výřez 01 ověřen v cloudu."
+ },
+ {
+  "klic": "j_1745_hoffinanz_giller_christian_friedrich_daun",
+  "druh": "J",
+  "datum": "VIII/1745",
+  "nazev": "Dvorská komora: praporčíci Christian a Friedrich v. Giller od pluku Leopolda Dauna",
+  "svazek": "hf_1205_1745r",
+  "strana": "fol. 413v–414r (str. 356), č. 30; rejstřík 1206 str. 158",
+  "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1205_1745R_prot/?pg=356",
+  "pozn": "Hungaricana; přečetl pomocník, cloudový Claude ověřil výřez fol. 414r a rejstřík. Kdo je Friedrich, zápis neříká: buď Maximiliánův bratr Johann Friedrich Rudolph (* 1724, sloužil od 1741/43 u neznámého pluku), nebo mladší Friedrich (Wilhelm), syn podplukovníka F. W. II. – ten je ale v letech 1744–1749 doložen u pluku Platz. Christian je nejspíš Kristián Matyáš Antonín (* 1723), syn F. W. II.",
+  "shrnuti": "Srpen 1745, Hoffinanz: výplata zbytku 1500 zl. 52¼ kr. po proviantním vrchním komisaři Raichovi (?) – částka „vi cessionis“ připadla „H. Obristlieutenant v. Dieterich, und beyden Fähnrichen Christian und Friderich v. Giller, von Leopold Daunischen Regiment“; rejstřík: „Christian und Friderich v. Giller, beede Fähnrich unterm Daunischen Regiment“. Roku 1742 byli dědici téhož komisaře (jméno čteno „Lieblein ?“) major Giller od pluku Platz (F. W. II.) a hejtman Diderich."
+ },
+ {
+  "klic": "j_1745_hkr_gillern_fahnrich_alt_koenigsegg",
+  "druh": "J",
+  "datum": "II/1745",
+  "nazev": "Dvorská válečná rada: praporčík Gillern u pluku Alt-Königsegg (?)",
+  "svazek": "hkr_787_1745e",
+  "strana": "fol. 460r–460v, č. 526; rejstřík 786 str. 216: „Gillern fähnrich. 460.“",
+  "odkaz": "https://library.hungaricana.hu/en/view/KA_HKR_787_1745E/?pg=459",
+  "pozn": "Hungaricana; přečetl pomocník, cloudový Claude ověřil okraj a řádek na fol. 460v. Že fol. 460v pokračuje zápisem č. 526 (pluk Alt-Königsegg), plyne z obsahu, ne z výslovného záhlaví. Křestní jméno, věk ani původ zápis neuvádí – může jít o Maximiliána, jeho bratra Friedricha nebo jiného Gillera.",
+  "shrnuti": "Únor 1745: plukovník pluku Alt-Königsegg (?) hlásí, že pluku chybí 94 rekrutů z Čech nebo Moravy, a žádá, aby k pluku byli propuštěni uzdravení muži „und beede Fähnrich Giller(n), und Hormayer“ a poručík Hayder, který stojí někde odvelen. Okraj: „Hayder Leutt. / Gillern Fähnrich / Hormayer Fähnr.“"
  }
 ]

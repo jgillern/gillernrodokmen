@@ -718,7 +718,7 @@
     {
       "jmeno": "Ignác z Gillernů („Ignatius de Gillern“)",
       "roky": "1784 (ve Slezsku)",
-      "text": "Roku 1784 byl kmotrem (v zastoupení) Maximiliánova vnuka Maximiliána Clannera v Poděbradech, zapsán jako „Perillustris Dominus Ignatius de Güllern in Silesia Incola M…“ – obyvatel Slezska; poslední slovo se nedá jistě přečíst (snad Misnia – Míšeň, nebo ves Mösen u Otmuchova). Článek v Polabských novinách 1928 o něm píše jako o panském lesníkovi, který si vzal poděbradskou Rosálii Kroužkovou; matriky to nepotvrzují – Rosálie byla manželkou vojáka Josefa Gillara a autor článku je zřejmě zaměnil. Mezi Maximiliánovými sourozenci v Krehlau Ignác není; patřil nejspíš k některé ze slezských linií rodu.",
+      "text": "Roku 1784 byl kmotrem (v zastoupení) Maximiliánova vnuka Maximiliána Clannera v Poděbradech, zapsán jako „Perillustris Dominus Ignatius de Güllern in Silesia Incola M…“ – obyvatel Slezska; poslední slovo se nedá jistě přečíst (snad Misnia – Míšeň, nebo ves Mösen u Otmuchova). Článek v Polabských novinách 1928 o něm píše jako o panském lesníkovi, který si vzal poděbradskou Rosálii Kroužkovou; matriky to nepotvrzují – Rosálie byla manželkou vojáka Josefa Gillara a autor článku je zřejmě zaměnil. Byl to Maximiliánův bratr: závěť Karla z Rache (Hlohov 1777) ho jmenuje mezi dětmi Cathariny Barbary roz. Nerlichové jako „Ignatz von Giller“ v Nise; v Krehlau je nejspíš Ignatius Antonius, kmotr 1739.",
       "zdroj": "Poděbrady, křty 1784; Polabské noviny 18. 1. 1928, s. 5",
       "stav": "doc",
       "profil": "ignac_slezsko"
@@ -5482,7 +5482,7 @@
           "osoba": "karl-heinrich-von-giller-carl-heinrich-1686"
         },
         {
-          "vztah": "totožnost nepotvrzena",
+          "vztah": "týž člověk (závěť Rache 1777)",
           "profil": "ignac_slezsko"
         }
       ],
@@ -6924,15 +6924,6 @@
             "stav": "lit",
             "vazba": "lit",
             "profil": "franz_anton"
-          },
-          {
-            "jmeno": "Ignác z Gillernů „ve Slezsku“",
-            "stav": "doc",
-            "roky": "1784 ve Slezsku",
-            "pozn": "1784 kmotr (v zastoupení) Maximiliánova vnuka, „in Silesia Incola M…“; údaj novin 1928 o lesníkovi a sňatku s Rosálií Kroužkovou matriky nepotvrzují (spíš záměna s vojákem Josefem Gillarem)",
-            "vazba": "nejiste",
-            "popis": "příbuzný?",
-            "profil": "ignac_slezsko"
           }
         ],
         "mimo": true

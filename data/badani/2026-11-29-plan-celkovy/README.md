@@ -1,3 +1,116 @@
+# Celkový plán výzkumu Gillernů – AKTUÁLNÍ VERZE (29. 11. 2026, večer)
+
+Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako historie. Platí pravidla z `CLAUDE.md`: jen online prameny, nic neobjednávat, nikoho nekontaktovat.
+
+**P** = pravděpodobnost úspěchu online, **V** = význam pro rodokmen.
+
+**Stav zadání:**
+- **běží** Hlohov – Catharina (D 223 od s. 42, D 224) a Bartschové von Sternegg;
+- **připraveno** Rychtář před 1646 (`zadani_lokalni_rychtar_pred_1646.md`);
+- ostatní zatím jen v plánu.
+
+**Pevná kostra přímé linie (doloženo):** Jan → … → Josef (* asi 1745–1749) → Maximilián (1719–1789) → Carl Heinrich (1686–1752) × Catharina Nerlichová → Christoph Heinrich (* asi 1638–1640) → **Christoph Giller, rychtář v Kunčicích (asi 1606–1704)** × Susanna Bartschová.
+- Christoph Heinrich je doložen jako rychtářův „starší syn“ (Kunčice 1706).
+- Pravděpodobné zůstávají: Johanna, Anna Victoria Hertzel, Johann Adam Nerlich × Maria Eleonora Heysiger (?), Susanna jako matka Christopha Heinricha.
+
+---
+
+## 1) Maximilián, Johanna, Josef
+- **Víme:** Maximilián je doložený. Johanna (asi 1723–1782) je jen „manželka“. Josef se nejspíš narodil 1745–1749. Rodiče se vzali asi 1744–1749. Přes 40 far bez výsledku.
+- **Chybí:** Johannin původ, Josefův křest, místo sňatku.
+
+| Krok | Pramen | P | V |
+| --- | --- | --- | --- |
+| 1a | Znovu přečíst nejisté rodné příjmení „Maria Johanna P(?)ominetz, Liber.“ (Nymburk 07, 1751) a porovnat zápisy matky u všech dětí 1750–1761 (Bor, Nymburk, Hradištko, Kladruby, Čelákovice) | eBadatelna | nízká | velký |
+| 1b | Sňatek: Stínava má mezeru 10/1748–1/1750 a kandidátka Johanna Susanna Nerlichová tam po roce 1750 není. Hledat nepřímé doklady (kmotrovství Maximiliánových sourozenců ve Stínavě a v Hlohově 1749–1752) | FamilySearch | nízká | velký |
+| 1c | Jen s novým vodítkem: Josefův křest | – | – | velký |
+
+## 2) Nejstarší linie – potvrzení a prodloužení
+- **Víme:** linie je doložená k rychtáři. Synové Joannes a Christophorus „Kuntzendorffensis“ se narodili asi 1637–1640, tedy **před** koupí rychty roku 1646.
+- **Chybí:** kde rychtář žil před rokem 1646 a kdo byli jeho rodiče. Gotha uvádí „podplukovníka Heinricha Christofa ve vsi Deschna“ a matku von Tschammer, dobový doklad chybí.
+
+| Krok | Pramen | P | V |
+| --- | --- | --- | --- |
+| 2a | **Rychtář před 1646** (připraveno): Bílčice 1619–1650 (Susannina výbava a ženich), Beroun – oddíly dalších obcí, „Altstadiensis“ 1652, katalog panství | FamilySearch, ZA Opava | nízká–střední | velký |
+| 2b | Tschammerové: závěť 28. 4. 1635 a vklad v krnovských zemských deskách (inv. 947, sign. 3, fol. 24) – dcera provdaná za Gillera? | ZA Opava (pokud digitalizováno) | nízká | velký |
+| 2c | Seznam Gallasových důstojníků 1645 (Meiningen, GHA II 4-10-1020, sign. 166, f. 22–23) – jen pokud jsou online snímky | Archive in Thüringen | nízká | střední |
+
+## 3) Dvorce a Lilienfeldové
+### 3a) Dvorečtí Gillerové – nedořešené
+- **Víme:** Christian st. a poštmistr Franz Leopold jsou rychtářovi synové (Kunčice 1706–1735).
+- **Nenapojení:**
+  - **Franciscus Leopold** (doložen 1712–1732, † 20. 5. 1771 ve věku 87 let, tedy * asi 9/1683), otec Augustina a děd Ignáce Leopolda „von Lilienfeld“. **Hypotéza: nejstarší syn poštmistra Franze Leopolda.** Svědčí pro to stejné jméno, narození 1683 (poštmistr byl 1683 kmotrem v Kunčicích, jeho žena Susanna kmotrou od 1684) a „Franciscus Giller, Hoffensis“ v Olomouci 1697–1705. Mezi syny Christiana st. ho městská kniha (1708–1710) nejmenuje.
+  - **František ml.** (× 1725, † 1735 v 31 letech);
+  - další jednotlivci (Karel × 1716, Ondřej, Jan kaplan, Jan Bedřich z Roudna).
+
+| Krok | Pramen | P | V |
+| --- | --- | --- | --- |
+| 3a-1 | **Dvorce Dv I 1 (1706–1755):** sňatek Franciscus Leopolda s Elisabeth (asi 1710–1712; otec ženicha?), pohřeb poštmistra Franze Leopolda (1720–1724), pohřby všech Gillerů s věkem, kmotři a svědci v rodinách | ZA Opava (prohlížeč; ráno dočasně blokováno) | střední | střední |
+| 3a-2 | Pohřeb Franciscus Leopolda 1771 (Dv I 2 a další) – úplný zápis, zda jmenuje otce | ZA Opava | nízká–střední | střední |
+| 3a-3 | Městská kniha Dvorců 1697–1721 (DGS 5119867): převody domů na Franciscus Leopolda (kdo mu dům prodal nebo zanechal) | FamilySearch | střední | střední |
+
+### 3b) Lilienfeldové – malá šance, velký význam (neodkládat)
+- **Víme:** opavský měšťanský rod: Matouš (erb 1568) → Beneš (Wittenberg 1556) → Ezechiel, Gothard; dále Lukáš (* 1578), Matyáš († asi 1656) → Benedikt Josef (Krnov), Ignác.
+- Erb z roku 1568 je jiný (pelikán). Ignác Leopold ze Dvorců se ale v letech 1822–1826 psal „von Lilienfeld“, takže v rodině se tradice držela.
+- Rychtář (* asi 1606) by mohl být synem nebo synovcem Ezechiela, Gotharda či Lukáše.
+
+| Krok | Pramen | P | V |
+| --- | --- | --- | --- |
+| 3b-1 | **Prodej opavského domu U Zlatého prstenu 1644** (opavská kupní kniha, inv. 272): jména spoludědiců Matyáše Gillera – je mezi nimi Christoph? | ZA Opava / Archiv města Opavy – zjistit digitalizaci | nízká | velký |
+| 3b-2 | **Rukopisné výpisky Josefa Zukala** o Gillerech (ZA Opava, fond Josef Zukal, inv. 198) a jeho tištěné práce (Troppauer Ärztewesen aj.) – rodokmen Lilienfeldů, zmínka o Kunčicích nebo Christophovi | DA ZA Opava, ČDK/NDK | nízká | velký |
+| 3b-3 | Spor Ignáce Gillera v. Lilienfeld (MZA C 9, spis 233, 1822–1826) – jen katalog: zda uvádí doklad šlechtictví | MZA (katalog) | nízká | střední |
+| 3b-4 | Vyplyne i z 2a (původ rychtáře) | – | – | – |
+
+## 4) Ženské linie
+| Krok | Stav | Další krok | P | V |
+| --- | --- | --- | --- | --- |
+| 4a Nerlich | Catharina * asi 1692 v mezeře matriky; svědek sňatku 1710 Mattuschka = švagr | Hlohov D 223–D 224 (běží) | střední | velký |
+| 4b Heysiger / Heisig | 1669 „Christoff Maximilian Heyßiger (?), Ambtman zum Brig“ | Břeh: úřednické seznamy a matriky kolem 1640–1670, tvary Heisig/Heysig | nízká | střední |
+| 4c Hertzel | Anna Victoria, otec Marcus Augustin, registrátor vratislavské komory; křest Carla Heinricha (1686) chybí | vratislavské katolické fary 1684–1688; tištěné seznamy komory | nízká–střední | střední |
+| 4d Bartsch | šest dědiců Christopha Bartsche; Georg Anton von Sterneck nejspíš Susannin synovec; fojtové Borž 1589–1619 | Bartsch von Sternegg (běží); Borž × Bartsch v zadání 2a | vysoká / střední | střední |
+| 4e Susanna jako matka Christopha Heinricha | velmi pravděpodobné | sňatek kolem 1636–1638 v zadání 2a | nízká–střední | velký |
+
+## 5) Karel Josef (Koryčany) – NEPOTVRZENO
+- **Jisté:** je rychtářův vnuk, protože oba možní otcové jsou rychtářovi synové.
+- **Velmi pravděpodobné, ne doložené:** jeho otcem byl Franz Leopold. Pro to mluví křest Hanse Carla 1690 ve Dvorcích (jen opis), Vídeň 1722 „narozen v Hofu“, věk 70 let v roce 1762 a Olomouc „Hoffensis“.
+- **Proti:** Sinapius (syn Friedricha Wilhelma I.) a potvrzení šlechtictví 1721 podle listu strýců z roku 1700.
+
+| Krok | Pramen | P | V |
+| --- | --- | --- | --- |
+| 5a | Dvorce Dv I 1: pohřeb Franze Leopolda, sňatek sestry Anny Rosiny 1712 (svědek „bratr nevěsty“?), Karel Josef jako kmotr nebo svědek | ZA Opava (spojit s 3a-1) | střední | střední |
+| 5b | Vídeňský protokol ohledání mrtvých 1762 (rodiště) | WStLA / FamilySearch | nízká–střední | střední |
+| 5c | Katalog ÖStA RAA 143.33 (1721) – zmínka o otci nebo strýcích | ÖStA AIS | nízká | střední |
+
+## 6) Vyčištění oddílu „Zatím nezařazení“
+| Položka | Stav | Krok | P | V |
+| --- | --- | --- | --- | --- |
+| **Ignác z Gillernů „ve Slezsku“** (kmotr Poděbrady 1784) | už určen: bratr Maximiliána (závěť Rache 1777, Nisa) | **přesunout do stromu** pod Carla Heinricha (hned, bez hledání) | – | malý |
+| **Franz Anton Gillern** (IR 15, 1744–1746, „z Hammeru“, * 2/1725–1/1726) | otec neznámý; Carl Heinrich i Franz Joseph mají v tu dobu jiné děti | Krehlau křty 1724–1726 znovu na jméno Franz Anton (i jiný Hammer); pohřeb nebo sňatek po 1746 | nízká | malý |
+| **František Mikuláš (Franz Niklas)**, říšský rytíř 1703, uherský baron 1707, major v Chebu | **mezi rychtářovými dědici 1706 není**, nejspíš tedy není jeho syn; jiná rodina, nebo vzdálený příbuzný | katalog ÖStA RAA 143.32 a uherská Libri regii 1707 (už čteno) – zda uvádí původ | nízká | malý |
+| **Pruští baroni** (Goldberg 1827, Oswald 1828–1897 …) | Gotha je odvozuje od Kristiána, což je nejisté; pravděpodobnější jsou evangeličtí Gillernové v Lehnici (1793–1798) | sňatek Goldberg 1827 (rodiče ženicha), lehnické evangelické matriky (na FamilySearch zamčené) | nízká | malý |
+| **Vídeňská větev** (malíř Joseph Edward * 1794 Wanowitz u Hlubčic; Karl 1895–1971) | vazba neznámá | křest 1794 Wanowitz (Wojnowice), otec Johann – úředník; Karl: vídeňské matriky 1895 (Matricula) | nízká–střední | malý |
+| „Pruští Gillernové 18.–20. století“ | souhrnná položka | rozdělit podle výsledků výše | – | – |
+
+---
+
+## Pořadí (P × V)
+
+| # | Krok | P | V | Stav |
+| --- | --- | --- | --- | --- |
+| 1 | 4a Hlohov – Catharina | střední | velký | běží |
+| 2 | 4d Bartsch von Sternegg | vysoká | střední | běží |
+| 3 | **2a Rychtář před 1646** (s 4d Borž a 4e sňatkem Susanny) | nízká–střední | velký | připraveno |
+| 4 | **3a + 5a Dvorce Dv I 1** (Franciscus Leopold, pohřby, Karel Josef) + 3a-3 městská kniha | střední | střední | až ZA Opava pustí |
+| 5 | **3b Lilienfeld** (opavský dům 1644, Zukal) | nízká | velký | zadání Sonnet/Opus |
+| 6 | 6 – Ignác do stromu (hned) + krátké katalogové kontroly 5b, 5c, 6 (Franz Niklas, Wanowitz) | – / nízká | malý–střední | Sonnet |
+| 7 | 4c Hertzel – Vratislav 1684–1688 | nízká–střední | střední | později |
+| 8 | 1a Johanna – „Pominetz“ | nízká | velký | malý krok |
+| 9 | 4b Heisig v Břehu, 2b Tschammer, 2c Gallas | nízká | střední | později |
+
+---
+
+# Historie dřívějších verzí plánu (29. 11. 2026)
+
 # Celkový plán výzkumu Gillernů – 29. 11. 2026
 
 Plán vznikl po klidném projití celého dosavadního stavu (profily, deník, zprávy z 25.–29. 11.). Pokrývá pět témat, která Jan zadal. Platí pravidla z `CLAUDE.md`: pracovat jen s online prameny, nikoho nekontaktovat a nic neobjednávat.

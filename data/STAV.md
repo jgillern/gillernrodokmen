@@ -18,7 +18,7 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 
 ## ★ 29. 11. 2026 – průlom u nejstarší linie
 - **Christoph Heinrich je doloženě synem kunčického rychtáře Christopha Gillera:** kunčická gruntovní kniha 1706 „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern“ (`j_1706_kuncice_dedici_rychtare_giller`, deník č. 1004). Mezi deseti dědici také Friedrich Wilhelm I., **Christian „auff Hoff“** a **poštmistr Franz Leopold** ze Dvorců → dvorecká větev a Karel Josef (Koryčany) jsou rychtářovi potomci.
-- **Bartschové von Sternegg:** Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Susannina bratra Christopha Bartsche (vedle jeho dcery Magdaleny) → nejspíš Susannin synovec; vysvětluje shodu erbů (deník č. 1001, 1003).
+- **Bartschové von Sternegg:** Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Susannina bratra Christopha Bartsche (vedle jeho dcery Magdaleny) → syn, nebo zeť Susannina bratra (Pilnáček: rodák z Hlubčic); vysvětluje shodu erbů (deník č. 1001, 1003, 1011).
 - Otevřené: původ rychtáře před 1646; Catharina Nerlichová (Hlohov, zadání běží); Bartsch von Sternegg (zadání); Josef a Johanna.
 
 ## ▶ CELKOVÝ PLÁN GILLERNŮ (aktuální verze 29. 11. 2026 večer, platí přednostně): [šest témat, kroky a pořadí](badani/2026-11-29-plan-celkovy/README.md) – běží Hlohov a Bartsch von Sternegg, připraveno Rychtář před 1646

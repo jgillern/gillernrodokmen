@@ -67,7 +67,7 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 4a Nerlich | Catharina * asi 1692 v mezeře matriky; svědek sňatku 1710 Mattuschka = švagr | Hlohov D 223–D 224 (běží) | střední | velký |
 | 4b Heysiger / Heisig | 1669 „Christoff Maximilian Heyßiger (?), Ambtman zum Brig“ | Břeh: úřednické seznamy a matriky kolem 1640–1670, tvary Heisig/Heysig | nízká | střední |
 | 4c Hertzel | Anna Victoria, otec Marcus Augustin, registrátor vratislavské komory; křest Carla Heinricha (1686) chybí | vratislavské katolické fary 1684–1688; tištěné seznamy komory | nízká–střední | střední |
-| 4d Bartsch | šest dědiců Christopha Bartsche; Georg Anton von Sterneck nejspíš Susannin synovec; fojtové Borž 1589–1619 | Bartsch von Sternegg (běží); Borž × Bartsch v zadání 2a | vysoká / střední | střední |
+| 4d Bartsch | šest dědiců Christopha Bartsche; Georg Anton von Sterneck je jedním z nich – **syn, nebo zeť** (Pilnáček: rodák z Hlubčic, bratr Jindřich Zikmund; 1709 vyplácena „Frau Sterneckin“); fojtové Borž 1589–1619 | rozhodla by hlubčická kniha 1648–1679 (na FamilySearch jen v centru), sálbuch 101 fol. 184 (NA, offline) nebo **Zukalova Genealogische Sammlung** (zdroj Pilnáčka – viz 3b-2); Borž × Bartsch v zadání 2a; pohřeb Georga Antona v Krnově 1700–1711 v plném rozlišení | nízká / střední | střední |
 | 4e Susanna jako matka Christopha Heinricha | velmi pravděpodobné | sňatek kolem 1636–1638 v zadání 2a | nízká–střední | velký |
 
 ## 5) Karel Josef (Koryčany) – NEPOTVRZENO
@@ -98,10 +98,10 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | # | Téma | Krok | P | V | Stav |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 (Nerlich) | Hlohov – Catharina | střední | velký | běží |
-| 2 | 4 (Bartsch), 2 | Bartsch von Sternegg | vysoká | střední | běží |
+| 2 | 4 (Bartsch), 2 | Bartsch von Sternegg | – | střední | **hotovo** (deník č. 1011): Georg Anton = syn nebo zeť Christopha Bartsche; FW I. 1700 v Hlubčicích |
 | 3 | 2, 3b, 4 (Bartsch, Susanna) | **Rychtář před 1646** (s Boržem a sňatkem Susanny) | nízká–střední | velký | připraveno |
 | 4 | 3a, 5 | **Dvorce Dv I 1** (Franciscus Leopold, pohřby, Karel Josef) + městská kniha | střední | střední | až ZA Opava pustí |
-| 5 | 3b (2) | **Lilienfeld** (opavský dům 1644, Zukal) | nízká | velký | k zadání |
+| 5 | 3b, 4 (Bartsch), 2 | **Lilienfeld + Zukal** (opavský dům 1644; Zukalova Genealogische Sammlung a výpisky inv. 198 – zdroj Pilnáčka pro Gillery z Lilienfeldu i Bartsche ze Šterneku) | nízká | velký | k zadání – stoupá, slouží dvěma tématům |
 | 6 | 5, 6 | krátké katalogové kontroly (5b, 5c, Franz Niklas, Wanowitz) | nízká | malý–střední | Sonnet |
 | 7 | 4 (Hertzel), 2 | Hertzel – Vratislav 1684–1688 | nízká–střední | střední | později |
 | 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |

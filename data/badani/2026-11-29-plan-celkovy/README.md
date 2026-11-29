@@ -45,7 +45,7 @@ Podklad: soupisy [audit_tema1_maximilian.md](audit_tema1_maximilian.md) a [audit
 - Nepřečtené zůstaly zápisy kunčické gruntovní knihy 1637–1646 a těla kunčického oddílu berounské knihy – rychtář se tam mohl objevit ještě před koupí (svědek, ručitel, věřitel).
 - Nevyužitá stopa: **Joannes Carolus Giller „Moravus Altstadiensis“** (Olomouc 1652, * asi 1635) – Giller z „Altstadtu“ jen o generaci mladší než rychtář. Dále Jeremiáš Giller v Jaktaři (1657/1676), Urban …iler v Opavě (1646/1650), Jacob „gilgen“ ve Vítkově (1651), kolář Gillger ve Šternberku (1650).
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Kmotři a Johanna)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Kunčice před 1646)
 
 Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku. Pořadí v rámci tématu = doporučené.
 
@@ -61,9 +61,8 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
 | T1-10 | „Fořt z Ostrova“ 1752 – benátecké panství (Čilec, Zdonín) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T2-1b | **Intimát vratislavského Oberamtu z 1. 10. 1732** (Karel Josef, „děd sloužil ve švédské válce“) – je fond intimátů (Faszikel I–XIII, ZA Opava) digitalizován? Jen katalog, ručně; + Manuscriptorium a eBadatelna NA (Saalbuch CV 333, CLIV 221, CLXIII 26) | 2, 3b | nízká | velký | ZA Opava (katalog – ručně), NA | Jan ručně / Sonnet | nové |
-| T2-2 | **Kunčice před koupí:** kunčická gruntovní kniha (DGS 7253013) zápisy 1637–1646 celé + berounská kniha, kunčický oddíl fol. 541–587 celý | 2 | nízká až střední | velký | FamilySearch | Opus | **připraveno** (`zadani_lokalni_kuncice_pred_1646.md`) |
 | T2-3 | **Gillerové v kraji 1600–1680:** kde je „Altstadiensis“ (1652) a matriky toho Starého Města; Jeremiáš Giller (Jaktař 1657/1676); Urban …iler a Barbara vdova po Jacobu Gillenovi (Opava 1638–1650); Jacob gilgen (Vítkov 1651) | 2 | nízká | velký | ZA Opava, FamilySearch | Opus | nové |
-| T2-4 | Rodinné vazby kolem roku 1646: ručitel Michel Hampel (oddíl „Michael Hampels Waisen“ Bílčice rozebrat), Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí, Bílčice W150–W293 (pozůstalost Lorentze Bartsche) | 2 | nízká | velký | FamilySearch | Opus | rozšířeno |
+| T2-4 | Rodinné vazby 1646: Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí sn. 93–153, Bílčice W150–W293 (pozůstalost Lorentze Bartsche) – Hampel hotov (č. 1040) | 2 | nízká | velký | FamilySearch | Opus | k zadání |
 | T2-5 | Dvorce, kupní kniha 1648–1665 (DGS 5119866, sn. 95–366): Gillerové ve Dvorcích, Christoff Keller po 1646 | 2, 3a | nízká | střední | FamilySearch | Opus | nové |
 | T2-6 | Moravský Beroun, matrika Dv VIII 1 (1651–1680): nejsou tam přece jen křty mladších rychtářových dětí a kmotři? | 2 | nízká | velký | ZA Opava (po kroku T3-1) | Opus | nové |
 | T2-7 | Šternberk – matriky 1640–1670 (kolář Gillger 1650, starší Gillerové) | 2 | nízká | střední | ZA Opava (po T2-6) | Opus | nové |

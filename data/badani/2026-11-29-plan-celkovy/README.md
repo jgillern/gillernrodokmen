@@ -108,22 +108,22 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
 | 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Rychtář před 1646)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Lilienfeld – tisk)
 
 Pravidlo: **na ZA Opava jen jeden pomocník najednou**. **P** = šance online, **V** = význam. Tabulka se aktualizuje v této podobě po každém výstupu.
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Hlohov – Catharina | 4a | střední | velký | FamilySearch | Opus | **běží** |
-| 2 | Rychtář před 1646 | 2, 4d | – | – | – | – | **hotovo** (č. 1015): Giller před 1646 nenalezen; Lorentz Bartsch = Lorenz Borž, syn fojta Balcara → linie Bartschů k roku 1589 |
-| 3 | Lilienfeld – tisk a katalogy + akt 1707 | 3b, 4d, 5 | nízká / nízká–střední | velký / střední | NDK, ČDK, SBC, ÖStA | Sonnet | připraveno, může hned |
-| 7 | Johanna – „Pominetz“ a oddavky dcer | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | připraveno, může hned |
-| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | **předáno ke spuštění** |
-| 8 | **Rychtář před 1646 – 2. kolo** (`zadani_lokalni_rychtar_pred_1646_kolo2.md`: Dvorce kupní 1597–1625, Šternberk purkrechtní knihy, Herčivald, Roudno, případně Bruntál; i tvar Keller) | 2, 3b | nízká | velký | FamilySearch | Opus | **připraveno** |
-| 9 | **Nové: Bartsch/Borž před 1609** (Bílčice W11–W45 1590–1618; Beroun – starší bílčické zápisy fol. 356–366: kdy Balcar rychtu získal, jeho původ, Manda) | 4d | střední | střední | FamilySearch | Opus | po Hlohově nebo souběžně |
-| 5 | Zukalovy rukopisy a opavská kupní kniha 1644 + pohřeb Georga Antona v Krnově | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | **předáno** |
+| 8 | Rychtář před 1646 – 2. kolo (`zadani_lokalni_rychtar_pred_1646_kolo2.md`) | 2, 3b | nízká | velký | FamilySearch | Opus | **připraveno** |
+| 7 | Johanna – „Pominetz“ a oddavky dcer (`zadani_lokalni_johanna_puvod.md`) | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | **připraveno** |
+| 3 | Lilienfeld – tisk a katalogy + akt 1707 | 3b, 4d, 5 | – | – | – | – | **hotovo** (č. 1017): tisk vyčerpán, bez spojení s Kunčicemi; akt 1707 neurčen |
+| 5 | **Lilienfeld – rukopisy** (upraveno): katalog ZA Opava – fond Zukal (Zukalova genealogická sbírka, zdroj Pilnáčka) a trhové knihy města Opavy 1640–1647 (originál prodeje domu 1644 se spoludědici Matyáše; regestář 2013 online není); pokud digitalizováno, přečíst. + pohřeb Georga Antona v Krnově | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |
+| 10 | **Nové: Karel Josef v lichtenštejnských pramenech** – e-archiv.li (edice Hausarchiv Liechtenstein, dopisy 1720–1729 s Gillernem jako komisařem), Tschugmell 1947 (Jb. HVFL 47, eliechtensteinensia.li), lichtenštejnská úřednická služba Franze Leopolda/Friedricha Wilhelma I. (Karlovec patřil Lichtenštejnům od 1699) | 5 | nízká–střední | střední | e-archiv.li, eliechtensteinensia.li | Sonnet | **může hned** |
+| 9 | Bartsch/Borž před 1609 (Bílčice W11–W45, Beroun fol. 356–366) | 4d | střední | střední | FamilySearch | Opus | souběžně nebo po Hlohově |
 | 6 | Hertzel – Vratislav 1684–1688 | 4c | nízká–střední | střední | FamilySearch | Opus | po Hlohově |
-| – | Heisig v Břehu, Tschammer, Gallas, Franz Niklas, Moritz Eduard Alexander, Karl Gillern | 4b, 2, 6 | nízká | střední / malý | – | – | odloženo |
+| – | Heisig v Břehu, Tschammer, Gallas, Franz Niklas (Kempten 1712–1714), Moritz Eduard Alexander, Karl Gillern | 4b, 2, 6 | nízká | střední / malý | – | – | odloženo |
 
 ---
 

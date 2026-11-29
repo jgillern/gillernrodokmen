@@ -61,12 +61,12 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
 | T1-10 | „Fořt z Ostrova“ 1752 – benátecké panství (Čilec, Zdonín) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
 | T2-1b | **Intimát vratislavského Oberamtu z 1. 10. 1732** (Karel Josef, „děd sloužil ve švédské válce“) – je fond intimátů (Faszikel I–XIII, ZA Opava) digitalizován? Jen katalog, ručně; + Manuscriptorium a eBadatelna NA (Saalbuch CV 333, CLIV 221, CLXIII 26) | 2, 3b | nízká | velký | ZA Opava (katalog – ručně), NA | Jan ručně / Sonnet | nové |
-| T2-3 | **Gillerové v kraji 1600–1680:** kde je „Altstadiensis“ (1652) a matriky toho Starého Města; Jeremiáš Giller (Jaktař 1657/1676); Urban …iler a Barbara vdova po Jacobu Gillenovi (Opava 1638–1650); Jacob gilgen (Vítkov 1651) | 2 | nízká | velký | ZA Opava, FamilySearch | Opus | nové |
+| T2-3 | **Gillerové v kraji 1600–1680:** kde je „Altstadiensis“ (1652) a matriky toho Starého Města; Jeremiáš Giller (Jaktař 1657/1676); Urban …iler a Barbara vdova po Jacobu Gillenovi (Opava 1638–1650); Jacob gilgen (Vítkov 1651) | 2 | nízká | velký | FamilySearch, Acta Publica, edice (ZA Opava ne) | Opus | **připraveno** (`zadani_lokalni_gillerove_v_kraji.md`) |
 | T2-4 | Rodinné vazby 1646: Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí sn. 93–153, Bílčice W150–W293 (pozůstalost Lorentze Bartsche) – Hampel hotov (č. 1040) | 2 | nízká | velký | FamilySearch | Opus | k zadání |
 | T2-5 | Dvorce, kupní kniha 1648–1665 (DGS 5119866, sn. 95–366): Gillerové ve Dvorcích, Christoff Keller po 1646 | 2, 3a | nízká | střední | FamilySearch | Opus | nové |
 | T2-6 | Moravský Beroun, matrika Dv VIII 1 (1651–1680): nejsou tam přece jen křty mladších rychtářových dětí a kmotři? | 2 | nízká | velký | ZA Opava (po kroku T3-1) | Opus | nové |
 | T2-7 | Šternberk – matriky 1640–1670 (kolář Gillger 1650, starší Gillerové) | 2 | nízká | střední | ZA Opava (po T2-6) | Opus | nové |
-| T2-8 | Dvorská válečná rada 1630–1646, rejstříky G – služba ve švédské válce (intimace 1726) | 2 | nízká | střední | Hungaricana | Opus | nové |
+| T2-8 | Dvorská válečná rada 1630–1646, rejstříky G – služba ve švédské válce (intimace 1726) | 2 | nízká | střední | Hungaricana | Opus | **připraveno** (`zadani_lokalni_hofkriegsrat_1630_1646.md`) |
 | T3-1 | Lilienfeld – kdy se poprvé objeví přídomek (`zadani_lokalni_lilienfeld_predomek.md`) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník) | Opus | **běží** – tisk hotov (č. 1033: v tisku 1809–1835 bez přídomku; † 8. 1. 1833); matriky čekají, ZA Opava blokuje |
 | T3-2 | Otec Franciscus Gillera ze Dvorců (kupní kniha 1743–1776) | 3a | nízká | malý | FamilySearch | Opus | volitelné |
 | T4-1 | Heysiger – nejdřív určit „Brig“ | 4b | střední | střední | FamilySearch | Sonnet / Opus | k zadání |

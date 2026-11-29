@@ -22,11 +22,11 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 
 ## Hlavní odhady (revize Fable, 29. 11.)
 - Christoph Heinrich = syn rychtáře **98 %**; Karel Josef = syn Franze Leopolda **doloženo** (kupní smlouva Dvorce 15. 2. 1724; dřív 90 %); Georg Anton Bartsch syn 60 % / zeť 25 %.
-- Rychtář z opavských Gillerů z Lilienfeldu **asi 4 %** (dřív 60 %): rychtářova rodina přídomek nikdy neužila, roku 1700 dostala nový stav a erb.
+- Rychtář z opavských Gillerů z Lilienfeldu **asi 5 %** (dřív 60 %; štít 1568 měl také lilie, ale jinak uspořádané): rychtářova rodina přídomek nikdy neužila, roku 1700 dostala nový stav a erb.
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupech Hentschel a Rychtář 2)
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Štít a Joannes)
 
 Tabulka se po každém výstupu aktualizuje v této podobě.
 
@@ -46,8 +46,8 @@ Tabulka se po každém výstupu aktualizuje v této podobě.
 | 9 | **Lilienfeld – kdy se přídomek poprvé objeví:** Ignác Leopold Giller (* 1771 Dvorce, × 1803 Tršice, děti 1803–1805, úmrtí) a otec Augustin – „v. Lilienfeld“ před rokem 1822? K tomu jen pohřby Dv I 1 5/1734–1740 (Gillerové) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník; pauza 20–30 s mezi snímky) | Opus | **připraveno** (`zadani_lokalni_lilienfeld_predomek.md`; ZA Opava jen tento pomocník) |
 | 10 | ~~Karel Josef – Tschugmell 1947~~ | 5 | – | – | – | – | **zbytečné** – otec doložen 1724 |
 | 10b | **Otec Franciscus Gillera ze Dvorců** (děd Ignáce Leopolda „v. Lilienfeld“): kniha kupních smluv Dvorců 1743–1776 (DGS 5121115) – převody domu č. 31 a „Frantz Giller der Ältere“; syn Christiana st. Franz Ignatz? | 3a | nízká | malý | FamilySearch | Opus | volitelné |
-| 11 | **Joannes Giller, magistr 1659** – kněz nebo řeholník? (proto chybí mezi dědici 1706) | 2 | střední | malý | ČDK, NDK | Sonnet | **připraveno** spolu s 12 (`zadani_lokalni_lilienfeld_stit_joannes_sonnet.md`) |
-| 12 | **Štít Lilienfeldů 1568** – obrázek u Pilnáčka (díl 2, heslo č. 865): jsou v něm lilie? | 3b | vysoká | malý | NDK | Sonnet | **připraveno** (`zadani_lokalni_lilienfeld_stit_joannes_sonnet.md`) |
+| 11 | Joannes Giller, magistr 1659 – kněz? | 2 | – | – | NDK, BSB | Sonnet | **hotovo, negativní** (č. 1028): další osud neznámý; nově jen Matthäus Giller, farář kolem 1660 (jiný muž) |
+| 12 | Štít Lilienfeldů 1568 | 3b | – | – | NDK | Sonnet | **hotovo** (č. 1028): **lilie ano** (2 lilie nahoře, lví hlava dole) – jiné uspořádání než Gillernové; Lilienfeld ~5 % |
 | 13 | **Zatím nezařazení – zbytek** (Franz Anton, Franz Niklas, pruští baroni, vídeňská větev) | 6 | nízká | malý | – | – | odloženo, až po přímé linii |
 
 **Co z výsledků vyplyne:**

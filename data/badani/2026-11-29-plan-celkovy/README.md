@@ -95,17 +95,17 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 
 ## Pořadí (P × V)
 
-| # | Krok | P | V | Stav |
-| --- | --- | --- | --- | --- |
-| 1 | 4a Hlohov – Catharina | střední | velký | běží |
-| 2 | 4d Bartsch von Sternegg | vysoká | střední | běží |
-| 3 | **2a Rychtář před 1646** (s 4d Borž a 4e sňatkem Susanny) | nízká–střední | velký | připraveno |
-| 4 | **3a + 5a Dvorce Dv I 1** (Franciscus Leopold, pohřby, Karel Josef) + 3a-3 městská kniha | střední | střední | až ZA Opava pustí |
-| 5 | **3b Lilienfeld** (opavský dům 1644, Zukal) | nízká | velký | zadání Sonnet/Opus |
-| 6 | 6 – Ignác do stromu (hned) + krátké katalogové kontroly 5b, 5c, 6 (Franz Niklas, Wanowitz) | – / nízká | malý–střední | Sonnet |
-| 7 | 4c Hertzel – Vratislav 1684–1688 | nízká–střední | střední | později |
-| 8 | 1a Johanna – „Pominetz“ | nízká | velký | malý krok |
-| 9 | 4b Heisig v Břehu, 2b Tschammer, 2c Gallas | nízká | střední | později |
+| # | Téma | Krok | P | V | Stav |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 4 (Nerlich) | Hlohov – Catharina | střední | velký | běží |
+| 2 | 4 (Bartsch), 2 | Bartsch von Sternegg | vysoká | střední | běží |
+| 3 | 2, 3b, 4 (Bartsch, Susanna) | **Rychtář před 1646** (s Boržem a sňatkem Susanny) | nízká–střední | velký | připraveno |
+| 4 | 3a, 5 | **Dvorce Dv I 1** (Franciscus Leopold, pohřby, Karel Josef) + městská kniha | střední | střední | až ZA Opava pustí |
+| 5 | 3b (2) | **Lilienfeld** (opavský dům 1644, Zukal) | nízká | velký | k zadání |
+| 6 | 5, 6 | krátké katalogové kontroly (5b, 5c, Franz Niklas, Wanowitz) | nízká | malý–střední | Sonnet |
+| 7 | 4 (Hertzel), 2 | Hertzel – Vratislav 1684–1688 | nízká–střední | střední | později |
+| 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
+| 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |
 
 ---
 

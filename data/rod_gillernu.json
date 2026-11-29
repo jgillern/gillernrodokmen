@@ -6125,24 +6125,21 @@
                             "vazba": "prob",
                             "roky": "kmotr v Krehlau 1739; 1777 v Nise; 1784 „ve Slezsku“",
                             "pozn": "v závěti Karla z Rache 1777 jako „Ignatz von Giller“ v Nise mezi dětmi Cathariny Nerlichové",
-                            "profil": "ignatius_antonius_1738",
-                            "popis": "syn pána na Hammeru"
+                            "profil": "ignatius_antonius_1738"
                           },
                           {
                             "jmeno": "Charlotte, provdaná von Maxel (?)",
                             "roky": "žila 1777",
                             "stav": "doc",
                             "vazba": "doc",
-                            "popis": "sestra",
-                            "pozn": "v závěti Karla z Rache 1777 „Frau Lieutenantin Charlotte von Maxel (?)“, manželka poručíka dragounského pluku Althann; křest zatím neztotožněn"
+                            "pozn": "závěť Karla z Rache 1777: „Frau Lieutenantin“, manželka poručíka dragounů pluku Althann; křest neztotožněn"
                           },
                           {
                             "jmeno": "Philippine von Giller",
                             "roky": "žila 1777 ve Vratislavi – † před 1783",
                             "stav": "doc",
                             "vazba": "doc",
-                            "popis": "sestra",
-                            "pozn": "v závěti Karla z Rache 1777 svobodná ve Vratislavi; Maximilián po ní roku 1783 zdědil 1 000 rýnských tolarů; křest zatím neztotožněn (Maria Philippina * 1715 zemřela 1718)"
+                            "pozn": "závěť Rache 1777: svobodná ve Vratislavi; 1783 po ní Maximilián dědil 1 000 tolarů; křest neztotožněn"
                           }
                         ],
                         "nase": true,

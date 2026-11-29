@@ -21,6 +21,8 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 - **Bartschové von Sternegg:** Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Susannina bratra Christopha Bartsche (vedle jeho dcery Magdaleny) → syn, nebo zeť Susannina bratra (Pilnáček: rodák z Hlubčic); vysvětluje shodu erbů (deník č. 1001, 1003, 1011).
 - Otevřené: původ rychtáře před 1646; Catharina Nerlichová (Hlohov, zadání běží); Bartsch von Sternegg (zadání); Josef a Johanna.
 
+- **Plán dalších kroků (Jan 29. 11. 2026):** po každém výstupu pomocníka aktualizovat tabulku „Návrh dalších kroků“ v `data/badani/2026-11-29-plan-celkovy/README.md` **vždy ve stejné podobě** – sloupce #, Zadání, Téma, **P (šance)**, **V (význam)**, Archiv, Model, Stav – a celou ji dát Janovi do chatu.
+
 ## ▶ CELKOVÝ PLÁN GILLERNŮ (aktuální verze 29. 11. 2026 večer, platí přednostně): [šest témat, kroky a pořadí](badani/2026-11-29-plan-celkovy/README.md) – běží Hlohov a Bartsch von Sternegg, připraveno Rychtář před 1646
 
 ## ▶ Plán ženských linií u Gillernů (29. 11. 2026): [Nerlichová, Kochová, Solnařová](badani/2026-11-29-plan-zenske-linie/README.md)

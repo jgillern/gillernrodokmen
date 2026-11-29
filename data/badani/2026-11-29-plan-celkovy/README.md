@@ -108,21 +108,22 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
 | 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 večer
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Rychtář před 1646)
 
-Pravidlo: **na ZA Opava jen jeden pomocník najednou** (blokace celé Janovy IP). Ostatní archivy mohou běžet souběžně.
-**P** = pravděpodobnost úspěchu online, **V** = význam pro rodokmen. Tabulka se aktualizuje v této podobě po každém výstupu.
+Pravidlo: **na ZA Opava jen jeden pomocník najednou**. **P** = šance online, **V** = význam. Tabulka se aktualizuje v této podobě po každém výstupu.
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Hlohov – Catharina (D 223 od s. 42, D 224) | 4a | střední | velký | FamilySearch | Opus | **běží** |
-| 2 | Rychtář před 1646 (na konci úkol 3 v ZA Opava) | 2, 3b, 4d, 4e | nízká–střední | velký | FamilySearch, pak ZA Opava | Opus | **běží** |
-| 3 | Lilienfeld – tisk a katalogy + akt 1707 (`zadani_lokalni_lilienfeld_tisk_sonnet.md`) | 3b, 4d, 5 | nízká (Lilienfeld), nízká–střední (akt 1707) | velký / střední | NDK, ČDK, SBC, ÖStA (ZA Opava jen katalog) | Sonnet | **připraveno, může hned** |
-| 7 | Johanna – „Pominetz“ a oddavky dcer (`zadani_lokalni_johanna_puvod.md`) | 1 | nízká–střední (oddavky Eleonory × Clanner mohou jmenovat matku) | velký | eBadatelna, ARON | Opus | **připraveno, může hned** |
-| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | po skončení Rychtáře |
-| 5 | Zukalovy rukopisy a opavská kupní kniha 1644 (podle výsledku bodu 3) + pohřeb Georga Antona v Krnově 1700–1711 | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |
+| 1 | Hlohov – Catharina | 4a | střední | velký | FamilySearch | Opus | **běží** |
+| 2 | Rychtář před 1646 | 2, 4d | – | – | – | – | **hotovo** (č. 1015): Giller před 1646 nenalezen; Lorentz Bartsch = Lorenz Borž, syn fojta Balcara → linie Bartschů k roku 1589 |
+| 3 | Lilienfeld – tisk a katalogy + akt 1707 | 3b, 4d, 5 | nízká / nízká–střední | velký / střední | NDK, ČDK, SBC, ÖStA | Sonnet | připraveno, může hned |
+| 7 | Johanna – „Pominetz“ a oddavky dcer | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | připraveno, může hned |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5 | střední | střední | ZA Opava, FamilySearch | Opus | **může hned** (ZA Opava volný) |
+| 8 | **Nové: rychtář před 1646 – 2. kolo** (Šternberk purkrechtní knihy asi 1556–1678, Dvorce kupní 1597–1625, Bruntál městské knihy 1601–1661, sirotčí Herčivald a Roudno 1620–1646; i tvar Keller) | 2, 3b | nízká | velký | FamilySearch | Opus | po vlně (bez rejstříků je to pracné) |
+| 9 | **Nové: Bartsch/Borž před 1609** (Bílčice W11–W45 1590–1618; Beroun – starší bílčické zápisy fol. 356–366: kdy Balcar rychtu získal, jeho původ, Manda) | 4d | střední | střední | FamilySearch | Opus | po Hlohově nebo souběžně |
+| 5 | Zukalovy rukopisy a opavská kupní kniha 1644 + pohřeb Georga Antona v Krnově | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |
 | 6 | Hertzel – Vratislav 1684–1688 | 4c | nízká–střední | střední | FamilySearch | Opus | po Hlohově |
-| – | Heisig v Břehu, Tschammer, Gallas, Franz Niklas, Moritz Eduard Alexander, Karl Gillern | 4b, 2, 6 | nízká | střední / malý | – | – | odloženo do nového vodítka |
+| – | Heisig v Břehu, Tschammer, Gallas, Franz Niklas, Moritz Eduard Alexander, Karl Gillern | 4b, 2, 6 | nízká | střední / malý | – | – | odloženo |
 
 ---
 

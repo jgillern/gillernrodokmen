@@ -4661,7 +4661,7 @@
   "shrnuti": "10. července 1609 na hradě Šternberku oznámili konšelé, že zesnulý fojt Balcar Borž (?) poručil rychtu s mlýnem o dvou kolech na Moravici dětem a matce; ti ji prodali jednomu z dětí, Hanzlovi, za 2000 zlatých (závdavek 500). Děti: synové Urban, Hanzl a Wawra (Vavřinec, Lorenz), dcery Dorota (manžel Anders Schindler) a Maryna (manžel Andres Mik (?)); vdova Manda má doživotní výměnek. Balcar je fojtem doložen 1589 a 1590. 22.–24. 2. 1619 skupuje díly sourozenců Hanzla, Doroty a Maryny „Lorenz Borž (?), fogt“.",
   "strana": "W46 (f. 48v–49r), W48 (f. 50v–51r); W7, W9 (1589–1590)",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-F7C9",
-  "pozn": "Česky psané příjmení Borž/Berž (samohláska nejistá). Zda je fojt Lorenz Borž z roku 1619 totožný s Lorentzem Bartschem, rychtářem 1628–1651 (otcem Susanny Gillerové), není jisté: německý zápis z 22. 2. 1619 (W54) jmenuje v téže větě rychtáře „Lorenz ?orsch (?)“ a přísežného „Lorentz Bartsch“ jako dvě osoby. Převod rychty mezi lety 1619 a 1628 zatím přečten nebyl. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-bilcice-dvorce, výřezy 18–42)."
+  "pozn": "Česky psané příjmení Borž / Borč / Barč je pravopis německého Bortsch / Bartsch (Beroun, kniha smluv: 22. 2. 1619 „Lorentz Bortsch Richter“, týž den česky „Lorenz Borž, fogt“). Lorenz (Wawra = Vavřinec), syn fojta Balcara, koupil rychtu 15. 5. 1615 od Krygara Longera, 1619 vyplatil podíly sourozenců a od 1628 je doložen jako dědičný rychtář Lorentz Bartsch – otec Susanny Gillerové. Jiný Lorenz Bartsch (sedlák, přísežný, syn Bartel) žil v Bílčicích současně. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-bilcice-dvorce a 2026-11-29-rychtar-pred-1646)."
  },
  {
   "klic": "j_1701_kuncice_prodej_rychty_zeti",
@@ -4728,5 +4728,27 @@
   "strana": "snímek 143, pravá strana („Augusti 1762 den 10.“ – „den 11.“)",
   "odkaz": "https://www.familysearch.org/search/catalog/22998",
   "pozn": "Potvrzuje datum úmrtí 11. 8. 1762 a věk 70 (* asi 1692 ± 1–2 roky; slučitelné s křtem Hanse Carla 6. 2. 1690 ve Dvorcích). Německá Wikipedie má chybně rok úmrtí 1759. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-katalogy-nezarazeni, výřezy 04–08), výřez ověřen v cloudu."
+ },
+ {
+  "klic": "j_1615_bilcice_koupe_rychty_lorenc_borc",
+  "svazek": "beroun_smlouvy_7253594",
+  "druh": "J",
+  "datum": "15. 5. 1615",
+  "nazev": "Bílčice: fojt Krygar Longer prodává fojtství s mlýnem a kovárnou Lorencovi Borčovi (= Lorentz Bartsch)",
+  "shrnuti": "15. května 1615 na hradě Šternberku před úředníkem Janem starším Malaským (?) prodal bílčický fojt Krygar (Grygar) Longer své fojtství s poli, loukami, kovárnou s kovářským náčiním a mlýnem o dvou kolech „Lorengowi Borczowi“ z Bílčic za 1600 zlatých (závdavek 500, o Vánocích 1615 a 1616 po 225, od sv. Jiří 1616 ročně 50); kupci nechal koně, 3 krávy, 12 ovcí, 2 vozy, kozu, 6 slepic s kohoutem, brány a 3 prasata. Týž den dal Lorenc Borč Longerovi svůj sedlácký grunt. Rejstřík bílčického oddílu zná mezi lety 1609 a 1629 jen dva prodeje rychty: 1609 Hanzl Borž → Krygar Langer a 1615 Longer → Lorenc Borč.",
+  "strana": "fol. 368v–369r (snímek 192); rejstřík sn. 179",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FCGM",
+  "pozn": "Česká podoba Borž / Borč / Barč je pravopis německého Bortsch / Bartsch: 22. 2. 1619 je tentýž muž česky „Lorenz Borž, fogt“ (sirotčí registr W48) a německy „Lorentz Bortsch Richter von Heidenpiltsch“ (fol. 371), od 1628 „Lorenz Bartsch Erbrichter“. Je to tedy Lorentz Bartsch, otec Susanny Gillerové. Jiný Lorenz Bartsch, sedlák a přísežný, prodal 6. 11. 1620 usedlost synovi Bartlovi (fol. 372). Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-rychtar-pred-1646, výřezy 15–23), výřezy ověřeny v cloudu."
+ },
+ {
+  "klic": "j_1619_bilcice_lorenz_bortsch_richter",
+  "svazek": "beroun_smlouvy_7253594",
+  "druh": "J",
+  "datum": "22. 2. 1619",
+  "nazev": "Bílčice: rychtář Lorentz Bortsch kupuje grunt Jergera Langera",
+  "shrnuti": "22. února 1619 na hradě Šternberku podal Jerger (?) Langer z Bílčic hejtmanovi Hansi Malaskému zprávu, že svůj grunt prodal „dem Lorentz Bortschen Richtern von Heidenpiltsch“ za 600 zlatých. Téhož dne skupoval „Lorenz Borž, fogt“ díly svých sourozenců Hanzla, Doroty a Maryny, dětí fojta Balcara Borže (bílčický sirotčí registr W48).",
+  "strana": "fol. 371r (snímek 194)",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-FC93",
+  "pozn": "Spojuje českou podobu jména (Borž, fojt) s německou (Bortsch/Bartsch, Richter) a dokládá, že rychtář Lorentz Bartsch byl synem fojta Balcara Borže (díly sourozenců). Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-rychtar-pred-1646, výřezy 19–20), výřez ověřen v cloudu."
  }
 ]

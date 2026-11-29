@@ -91,3 +91,5 @@ Anna Regina = dcera hejtmana Abrahama Lyrese / Cyrese (?), hejtman od 1674, † 
 
 ## Zadání k nejstarší generaci (29. 11., po urbáři)
 `zadani_lokalni_christoph_heinrich_puvod.md` (Opus) – bílčický sirotčí registr (Lorentz Bartsch, dědicové 1683/1700), starší matriky 1635–1680, šlechtický list 1700.
+
+`zadani_lokalni_bilcice_bartschove.md` (Opus, 29. 11.) – bílčická gruntovní kniha a zbytek sirotčího registru: Bartschové a případně Christoph Heinrich.

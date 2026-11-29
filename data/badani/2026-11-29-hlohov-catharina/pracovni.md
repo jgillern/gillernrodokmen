@@ -1,0 +1,361 @@
+# Pracovní poznámky (průběh čtení) – Catharina Nerlich
+
+## Dóm D 209 (DGS 8244784): p N re = img N+6, p N li = img N+237. Pořadí čtení: li N → re N.
+Ark ID: img 220 = 3:1:3Q9M-CSPF-LSJ3-4? (NE – to je img 230). ID zjistit z mapy.
+
+- li 211 (img 448): 12/1689, bez Nerlich
+- re 211 (img 217): 26.–30.12.1689, "Anno 1690" č. 1–3; bez Nerlich
+- li 212 (img 449): č. 4–8 (1/1690); bez
+- re 212 (img 218): č. 9–12 (31.1.–6.2.1690); bez
+- li 213 (img 450): č. 13–17 (2/1690); bez
+- re 213 (img 219): č. 18–23 (1.–16.3.1690); bez
+- li 214 (img 451): č. 24–28 (23.3.–26.4.1690); bez
+- re 214 (img 220): č. 29–34 (29.4.–18.5.1690) – **č. 30, 2(?) Maij 1690: kmotry Jgfr. Anna Barbara, dcera † Paul Nerlich(?) purkmistra; Jgfr. Clara Theresia, dcera H. Johann Adam Nerlich bisch. Hofrichter** (výřezy D209_s214re_*)
+- li 215 (452) č. 35–38; re 215 (221) č. 39–43 (6–7/1690): bez
+- li 216 (453) č. 44–48; re 216 (222) č. 49–53 (7–8/1690): bez
+- li 217 (454) č. 54–58 (8–9/1690): bez
+- re 217 (223) č. 59–62: **č. 60, 29.9.1690, Mariana Clara (otec Lorentz Lindner(?), mušketýr) – kmotry Jgfr. Mariana Elisabeth dc. † H. Heinrich Michael v. Kreisenthal(?) Dombsecretarius; Jgfr. Clara Theresia dc. H. Johann Adam Nerlich bisch. Hofrichter zu Gr. Glogau; George Wilhelm Böhm(?) Tambor** (výřezy D209_s217re_*)
+- li 218 (455) č. 63–66; re 218 (224) č. 67–71 (10–11/1690): bez
+- li 219 (456) č. 72–76; re 219 (225) č. 77–80 (11–12/1690, konec 1690): bez
+- 1691: li 220 (457) č. 1–4; re 220 (226) č. 5–8 (1–2/1691): bez
+- li 221 (458) č. 9–13; re 221 (227) č. 14–18 (2–4/1691): bez (č. 10 kmotra Jgfr. Eleonora Catharina dc. † Christoph Hoffmann(?) Lieutenant – ne Nerlich)
+- li 222 (459) č. 19–23; re 222 (228) č. 24–28 (4–5/1691): bez
+- li 223 (460) č. 29–33; re 223 (229) č. 34–38 (5–6/1691): bez
+- li 224 (461) č. 39–43; re 224 (230) č. 44–47 (7/1691): bez
+- li 225 (462) č. 48–52; re 225 (231) č. 53–57 (7–9/1691): bez
+- li 226 (463) č. 58–62; re 226 (232) č. 63–67 (9–11/1691): bez
+- li 227 (464) č. 68–71 (11–12/1691, konec 1691): bez
+- 1692: re 227 (233) č. 1–5 (1/1692): bez; li 228 (465) č. 6–9; re 228 (234) č. 10–14 (2–3/1692): bez
+- li 229 (466) č. 15–19 (3–5/1692): **č. 17, 7.4.1692 (dítě Johann …(?), otec Paul Getz(?) Corporal) – kmotři H. Johann Heinrich v. Kreisenthal(?), Jgfr. Maria Elisabeth dc. H. Johann Adam Nerlich bisch. Hofrichter, Frau Hedwig ž. Baltzer Pumerendt(?)** (výřezy D209_s229li_*)
+- re 229 (235) č. 20–23 (5–6/1692): bez
+- li 230 (467) č. 24–28; re 230 (236) č. 29–33 (6–7/1692): bez
+- li 231 (468) č. 34–38; re 231 (237) č. 39–42 (8–9/1692): bez
+- li 232 (469) č. 43–46; re 232 (238) č. 47–51 (9–10/1692): bez (č. 45 kmotra Anna Eleonora Gräfin v. …(?); č. 51 Catharina dc. † … Hirzel(?) – ne Nerlich)
+- li 233 (470) č. 52–55; re 233 (239) č. 56–59 (10–12/1692): bez (č. 59 Jgfr. Anna Catharina dc. † George v. Schmerzheim(?) Notarius – ne Nerlich)
+- li 234 (471) č. 60–62 (17.–29.12.1692) – KONEC knihy D 209; bez. Sn. 240 = začátek levých stran (s. 2 li, 1665); sn. 472 = cílová karta.
+## Dóm D 212A (DGS 8244785; film: D 211 sn. 5–~158, D 212A od sn. 159): s. N re = sn. N+158, s. N li = sn. N+401; pořadí re 1 → li 2 → re 2 → li 3 …
+- re 1 (159) č. 1–5; li 2 (403) č. 6–10 (1–2/1693): bez (č. 4 kmotra Jgfr. Anna Juliana v. Kreisenthal)
+- re 2 (160) č. 11–15: bez (č. 14 Jgfr. Maria Elisabeth dc. Johann v. Fernwaldt(?) Lieutenant; č. 15 Jgfr. Anna Barbara dc. † Martin(?) [kaňka] měšťana a řezníka – jméno pod kaňkou nečitelné)
+- li 3 (404) č. 16–20; re 3 (161) č. 21–25; li 4 (405) č. 26–29; re 4 (162) č. 30–34; li 5 (406) č. 35–39 (3–6/1693): bez
+- re 5 (163) č. 40–44; li 6 (407) č. 45–49; re 6 (164) č. 50–54; li 7 (408) č. 55–58 (7–9/1693): bez
+- re 7 (165) č. 59–62: **č. 61, 2.10.1693, Anna Elisabeth (otec George Fischer(?) mušketýr, matka Blandina(?)) – kmotři H. Joann Christoph Hilliger Vicarius, Jgfr. Anna Elisabeth(?) dc. H. Joann Adam Nerlich bisch. Hofrichter, Frau Anna Barbara ž. Joann Christoph Kran…(?)** (výřezy D212A_s7re_*)
+- li 8 (409) č. 63–67 (10/1693): bez
+- re 8 (166) č. 68–72 (10–11/1693): bez
+- li 9 (410) č. 73–77: **č. 77, 10.12.1693, Maria Elisabeth (otec Michel Hürrmann(?) měšťan a vinopalník, matka Margaretha) – kmotři Titul H. Frantz Julius v. Kreisenthal (za něj manželka Barbara Elisabeth v. Kreisenthal(?)), Jgfr. Maria Elisabeth dc. H. Joann Adam Nerlich, Dorothea ž. Jacob Janatsch(?)** (výřezy D212A_s9li_*)
+- re 9 (167) č. 78–79 (17.–29.12.1693), pak "Anno 1694" č. 1–2: bez
+## Město D 223 (DGS 7993887): re N = sn. 190+N, li N = sn. 334+N. POZOR: pravé strany s. 15 = 1/1694, levé s. 13 = 11–12/1693 (levé zaostávají – dvě samostatné řady?)
+- re 15 (205): 1694 leden, Barbara Clara 16.1. (kmotr H. Johann Georg Langemichel des Raths), Anna Barbara 18.1., Anna Catharina, Christian …, Elisab., Christian Georg: bez Nerlich
+- li 13 (347): 1693 listopad–prosinec: bez
+- re 16 (206): 1694 leden (27.–31.) + únor 2.: **Eodem die (29.1.1694?) Hedwigis, otec Matthes Hönn…(?) Windmüller, matka Catharina; kmotři Jungfrau Hedwig Nerlichin(?), Anna Hönin(?) Bäurin, Christian Jobst(?) Bauer** – čtení příjmení nejisté, kontext rolnický (výřezy D223_s16re_*)
+- li 14 (348): 13.12.1693–24.12.? (1693): bez
+- **re 16→17 (206/207): 2.2.1694 Joannes Jacobus, otec H. Jacob Nickel(?) Burg. und Kretschmer(?), matka Eleonora; kmotři H. Joann Georg Rose(?) Königl. Amb…(?) "und Herr Joann Adam Nerlich bischöfl. Hofrichter"** (výřezy D223_s16re/s17re_*JAN_kmotr*) → JAN žije 2/1694
+- re 17 (207): 18.–27.2.1694: bez (H. Joh. Georg Langemichel des Raths kmotr 26.2.)
+- PŘEDNOST POŘADÍ: li N → re N. li 15 (349) = "Anno 1694 Januarius" 1.–11.1.1694: bez
+- li 16 (350) 21.–28.1.1694; li 17 (351) 2.–17.2.1694: bez (15.2. Jgfr. Mariana Elisabetha geb. v. Kreisenthal)
+- re 18 (208): 12.–24.2.1694: **15.2.1694 Maria Elisabeth, V: H. Christian Ehmüller(?) burger und gerber(?), M: Anna Rosina; Path: Jungfrau Maria Elisab. gebohrne Nerlichin, Fr. Maria Elisab. Ehmüllerin(?) Stattschöppin, Adm. Rdus Dnus Christoph Joseph Hillinger Vicarius am Dohm alhier** (výřezy D223_s18re_*)
+- li 18 (352): 24.2.–5.3.1694: **2.3.1694 Maria Josepha, V: Tit. Herr Franc. Julian von Kreisenthal Rdiss. Cap. alhier Syndicus(?), M: Barbara Elisabeth; Path: Rdiss. Dnus Godefrid Schönborn Praepositus alhier, Frau Eleonora Catharina verwitt.(?) Frau Burgermeister(in) Hempelin(?), Fr. Anna Helena Reimchen(?) gebohrne Nerlichin** (výřezy D223_s18li_*) – „Eleonora Catharina“ zde NENÍ Nerlich (vdova po purkmistrovi)
+- re 19 (209) 21.4.–8.5.1694: **29.4.1694 Maria Clara, V: H. Joan Michalitzki(?) gefreuter(?) Corporal unter der Leib Comp:, M: Rosina; Path: H. Frantz Joseph Schmidt V.J. Cand., Jungfr. Maria Elisabeth gebohrne Nerlichin, Jungfrau Anna Salome gebohrne Lan…chin(?)** (výřezy D223_s19re_*)
+- li 20 (354) 10.5.–6/1694: **28.5.(dito)1694 Anna Barbara, V: H. Adam Nerlich burger und Schneider, M: Anna Rosina; Path: Rdissimus Dnus Joan Christian Reich Erzpriester und Pfarrer in Fischbach(?), Frau Rosina Müllerin burgerin und Schneiderin, Fr. Anna Elisabeth Nülchin(?) burgerin und Mälzerin** – JINÝ Nerlich (krejčí Adam) (výřezy D223_s20li_*); 20.5. Jgfr. Marie Elisabeth gebohrne von Fiedlerstädt(?) – ne Nerlich
+- re 20 (210) 9.–27.6., 4.–12.7.1694: **18.6.1694 Anna Catharina, V: Hans …(?) Tagelöhner, M: Anna; Path: Fr. Anna Catharina Gorfeldin(?) …, Hedwig Knöblin(?) Tagelöhnerin, H. Adam Nerlich burger und Schneider** (výřezy D223_s20re_*)
+- li 21 (355) 7–8/1694: bez (31.7. Jgfr. Clara Barbara geb. Weisbachin; Jgfr. Anna Mariana Hanitzin)
+- re 21 (211) 8–9/1694: **26.8.1694 Maria Clara, V: Samuel Weinig(?) burger und Hutmacher(?), M: Maria Elisab.; Path: Jungfr. Clara Barbara gebohrne Weisbachin, Frau Salome(?) Kristina Bergmannin(?) …, H. Stanislaus Nerlich K. Ambts Registrator** (výřezy D223_s21re_*); 3.9.1694 Joannes Eberhardus – kmotři H. Johann Eberhard von Hösel(?) …, H. Georg Antonj Rache Königl. Ambts Advocat, Frau Eleonora Catharina verwittibte Frau Hempelin(?)
+- li 22 (356) 9/1694: bez (12.9. Jgfr. Anna Rosina geb. Lyonis(?); 18.9. Jgfr. Johanna geb. v. Stiebenheimb(?))
+- re 22 (212) 9–10/1694: **24.9.1694 Barbara Catharina, Vat: Matthes Ludwig(?) burger und Tuchmacher, M: Anna; P: Jungfr. Barbara gebohrne Nerlichin, Frau Helena Hedwig Kretschmerin(?) Rathsfrau, H. Elias Joseph Fetzer(?) burgermeister alhier** (výřezy D223_s22re_*); 8.10.1694 kmotra „Ihro Gestr. Fr. Catharina Eleonora verwittibte Fr. Burgermeisterin Hempelin(?)“ – NE Nerlich (vdova Hempel)
+- li 23 (357) 10/1694: **(pokrač. zápisu ze s. 22 li konec, říjen 1694) "Path: Jungfr. Maria Clara gebohrne Nerlichin, Jungfrau Anna Salome gebohrne Krausin(?), H. Friedrich Krause(?) …"; 15.10. Anna Hedwigis (kmotra Jgfr. Eleonora geb. Feldin); 18.10.1694 Barbara Elisabetha, V: H. Ignatius Scholtz burger und Becker, Mutt. Anna Catharina; P: Jungfr. Maria Elisab. gebohrne Nerlichin, Fr. Clara Hedwig Fenglerin gebohrne Nerlichin, Rdissimus et Doctissimus D. … Reiche Archipresb. et Paroch. in Fischbach(?)** (výřezy D223_s23li_*)
+- re 23 (213) 21.10.–17.11.1694: bez (21.10. Jgfr. Helena Theresia geb. v. Hobrau(?); 8.11. Jgfr. Eleonora geb. v. Stiebenheim; 10.11. Jgfr. Mariana Elisabeth geb. v. Kreisenthal)
+- re 23→li 24 (213/358): **17.11.1694 Antonius Leopoldus, Vat: Georg Fabisch(?) burger und Bräuer, M: Anna Rosina; Path: H. Johann Friedrich Kemmler(?) J.V. practicus und Stadt Syndicus, H. Johann Georg Langemichel Stadthauptmann und Rathsherr, Jungfr. Clara Theresia gebohrne [škrt] Nerlichin** (výřezy D223_s23re/s24li_*)
+- li 24 (358) 21.–30.11.1694; re 24 (214) 1.–8.12.1694: bez Nerlich
+- li 25 (359) 13.–28.12.1694; re 25 (215) 31.12.1694–19.1.1695: bez
+- ***li 26 (360, ark 3:1:3Q9M-CS64-VSD6-L) 21.1.1695: "Den 21. Jan: Zwillinge. der erste Joannes Josephus. V: Thomas Elsner(?) ein Tagelöhner. M: Catharina. P: Adm. Rdg. Dn. Martin Dreyrittner Vicarius am Dohm alhier, H. Heinrich Nerlich J.V. pratig, Jungfrau Mariana Elisab: gebohrne von Kreisenthalin. Das andere Kindt. [P:] Catharina Eleonora geboh: Nerlichin, Fr: Maria Clara Feldin Rathsfrau, [H. …] von Stibenheimb Kays. Ober Fiscal."*** Druhé dítě bez jména; jméno „Catharina Eleonora geboh:“ připsáno na konec řádku „Das andere Kindt.“, pokračuje „Nerlichin“ na dalším řádku. Bez „Jungfrau“ i bez otce. (výřezy D223_s26li_*CATHARINA*)
+- li 26 dál 23.–30.1.1695; re 26 (216) 1.–17.2.1695: bez
+- li 27 (361) 18.2.–2.3.1695; re 27 (217) 5.–12.3.1695: **12.3.1695 Anna Theresia Hedwigis, V: George Scholtz(?) …, M: Johanna Theresia; Path: Jungfr. Clara Nerlichin, [s. 28 li:] Frau Hedwig Krausin(?) Gastwirthin, und H. Balthasar Voigt burger und Mältzer** (výřezy D223_s27re_*, s28li_*); 7.3. Jgfr. Catharina Regina geb. Hermannin(?) – ne Nerlich
+- li 28 (362) 3/1695: bez (18.3. Jgfr. Theresia geb. Wittwerin(?); 25.3. Kreisenthal + Schönborn)
+- re 28 (218) 1.–23.4.1695: bez
+- li 29 (363) 4–5/1695; re 29 (219) 5–6/1695: bez
+- li 30 (364) 6/1695: bez (16.6. Jgfr. Anna Catharina geb. Goltzin(?); Jgfr. Anna Barbara geb. Romanin(?))
+- re 30 (220): **24.6.1695 (Joannes Antonius, V: H. Andreas Hamelsch(?) burger und Unterbau Verwalter, M: Elisab.) Path: H. Johann Georg Langemichel, H. Gustavus Adolph Held beyde des Raths, und Jungfrau Catharina Eleonora gebohrne Hemptlebin(?)** – NE Nerlich (příjmení nejisté, ale zjevně ne Nerlich; srov. „Fr. Eleonora Catharina verwittibte Burgermeisterin Hempt…“) (výřezy D223_s30re_*HEMPTLEBIN*)
+- re 30 (220): **8.7.1695 Henricus Christianus, Vatt: Heinrich Simon burger und Koch(?), Mutt: Hedwig; Path: H. Joseph Elias Fetzer burgermeister, H. Johann Adam Nerlich, Königl. und bischöffl. Hoffrichter, und Frau Regina Formeisterin(?) Rathsfrau** → JAN žije 7/1695 (výřezy D223_s30re_*JAN*)
+- li 31 (365) 17.–30.7.1695 (nová ruka): **30.7.1695 (Eodem die) Anna Catharina, Vatt: Christoph Köhler(?) Inwohner, Mutt: Maria; Path: Frau Anna Catharina verwittibte Frau Nerlichin (1. písmeno N/St nejisté), Frau Anna Clara Feldin Rathsfrau, Andreas Joseph Schüller(?) Bürger** (výřezy D223_s31li_*) – vdova Nerlich jménem Anna Catharina (ne Maria Eleonora; JAN v 7/1695 žije)
+- re 31 (221) 3.–13.8.1695: bez (12.8. Frau Maria Elisabeth Küntzlin geb. von Kreisenthal)
+- li 32 (366) 8/1695; re 32 (222) 8/1695; li 33 (367) 8–9/1695; re 33 (223) 9/1695; li 34 (368) 9/1695; re 34 (224) 9–10/1695: bez Nerlich (23.9. „Frau Eleonora Catharina Hempflebin“ – příjmení vdovy purkmistra čteno Hempfleb(in))
+- li 35 (369) 10/1695: bez; re 35 (225) 10/1695: 14.10.1695 Martinus (dvojčata) – kmotra „Frau Maria Clara Langemichlin Rathsfrau“ (= Clara Theresia Nerlich, vdaná Langemichel) (D223_s35re_*)
+- li 36 (370) 10/1695: bez
+- re 36 (226): **29.10.1695 Ignatius Simon, Vatt: H. Adam Nerlich Burger und Schneider, Mutt: Anna Rosina; Path: H. Johann Carl Nickel(?) burger und Mälzer, H. Georg Pöhel(?) burger und Weinschenk, Frau Rosina Müllerin Burgerin und Schneiderin** (D223_s36re_*)
+- li 37 (371) 11/1695: bez; re 37 (227) 11/1695: 14.11. dvojčata, 2. dítě Eleonora Francisca – kmotra Frau Maria Clara Langemichelin Rathsfrau; jinak bez
+- li 38 (372) 11–12/1695: **3.12.1695 Dorothea Elisabeth, Vat: H. Johan Michalitzki(?) gefreiter Corporal unter der Leib Comp:, M: Rosina; Path: Jungfrau Maria Elisabeth gebohrne Nerlichin, Jungfr. Anna Dorothea gebohrne Nerlichin, Tit. H. Ignatius Xaverius von Ramsen(?) Capitain Lieut.** (D223_s38li_*)
+- re 38 (228) 12/1695: bez (21.12. Jgfr. Anna Maria geb. Hanitzin)
+## POKRAČOVÁNÍ (2. sezení) od s. 42
+- li 42 (376, VSDZ-?) 21.–29.4.1696: **22.4. Anna Clara (V: Christian Ferdinand Hempfleben(?) …) – Path: Frau Clara Theresia Langemichlin, Frau Rosina Catharina Schmüllerin Rathsfrau, H. Johann Heinrich Formeister Rathsherr**; **dito Franciscus Georgius (V: Johann Matthias …(?) Schulhalter(?), M: Catharina) – Path: H. Johann Friedrich Kemmler Statt Syndic, H. Andreas Franc. Kakoschka Statt Voigt, Frau Helena Reimchin(?) gebohrne Nerlichin**; **26.4. Anna Catharina (V: Johann Joseph Kissel(?) burger und Schneider, M: Anna) – Path: Jungfrau Catharina gebohrne Fram…inin(?) [NE Nerlich], Frau Anna Francisca Ebersingerin(?) gebohrne Nerlichin, und Herr Franciscus Julius von Kreisenthal Capitel Syndicus** (D223_s42li_*)
+- re 42 (232) 1.–22.5.1696: **3.5.1696 Jacobus (V: Hans Fabisch burger und Bräuer, M: Anna Maria) – Path: Herr Johann Georg Langemichel Rathsherr, H. Johann Adam Nerlich Bischöffl. Hoffrichter, Fr. Helena Reimchin(?) gebohrne Nerlichin** (D223_s42re_*); 10.5. Jgfr. Dorothea Mallinckin(?) – ne
+- li 43 (377) 25.5.–11.6.1696: **LANGEMICHEL č.1: 11.6.1696 "Den 11ten Joannes Antonius. V: H. Joan Georg Langemichel Rathsherr, M: Fr. Clara Theresia. P: Tit. Ihro Gestrengen H. Johann Frantz Füllher(?) von Lamsfeld Röm. Kay. May. Obrist Wachtmeister, et Rdissimus Dnus Daniel Hamelwitzl(?) Canonicus et Decanus, und Frau Hedwig von Kreisenthal gebohrne Nerlichin."** (D223_s43li_*LANGEMICHEL*); 5.6. Jgfr. Elisabeth geb. Formeisterin(?) – ne
+- re 43 (233) 6/1696–5.7.1696: bez
+- li 44 (378), re 44 (234) 7–8/1696: bez (15.8. Jgfr. Catharina Francisca geb. Hempflebin – ne)
+- li 45 (379): **23.8.1696 Johanna Francisca, Vatt: H. Johann Christian Schmiller(?) burger und Gastwirth, M: Anna Rosina; Path: Jungfr. Maria Elisabeth gebohrne Nerlichin, Frau Anna Elisabeth Fennellin(?) Wittib, H. Martin Fohrer(?) … Kauffmann in Breslau** (D223_s45li_*); 28.8. „Fr. Eleonora Catharina Hempflebin, gebohrne von Kreisenthalin“ → vdova Hempflebová je rozená Kreisenthalová
+- re 45 (235) 8–9/1696: bez
+- li 46–49 (380–383), re 46–49 (236–239) 9–11/1696: bez Nerlich
+- li 50 (384): **22.11.1696 Martin Joseph, V: Ignat. Scholtz Becker, M: Anna Catharina; Patr: H. Balthasar Augustin Meissner(?) Einnehmer auf der Rentherey, H. Martin Gierl(?) Weinschenk, und Jungfr. Maria Elisabetha Nerlichin H. Hofrichter Nerlichs Jungfr. Tochter** (D223_s50li_*) – nová ruka, s otcem!
+- re 50 (240) 12/1696: bez (8.12. Jgfr. Maria Elisabeth Dürrbachin – ne)
+- li 51 (385), re 51 (241) 12/1696–1.1.1697; li 52 (386), re 52 (242) 1/1697; li 53 (387), re 53 (243) 1–2/1697: bez
+- li 54 (388): 24.2.1697 – Path. „fr: Clara Teresia Langmichelin Rathsfrau“; **1.3.1697 Maria Elisabetha, Par: Gottfried Lisle(?) Schuhmacher, M: Dorothea; Patrini: Jungfer Elisabeth Nerlichin, Jungfrau Theodora Günthern(?), Hr. Georg Anton Fentzel(?) Melber** (D223_s54li_*)
+- re 54 (244) 3/1697: bez
+- re 54→li 55 (244/389): **15.3.1697 Leopold Joseph, V: Johann Christoph Baier(?) Constabler, M: Anna Catharina; Patrini: Hr. Johann Adam Nerlich Hofrichter, Hr. Laurentius Croatsch(?) …, fr. Sidonia Eleonora von Mudelin(?)** → JAN žije 3/1697 (známo) (D223_s54re/s55li_*)
+- li 55 (389), re 55 (245), li 56 (390) 3–5/1697: bez
+- re 56 (246): 5.5.1697 Catharina Eleonora (V: H. Johann Heinrich v. Kreisenthal Lieutenant, M: Susanna Elisabeth) – kmotra Jgfr. Anna Juliana v. Kreisenthalin, Fr. Eleonora Catharina v. Hempfleben(?) – NE Nerlich; **7.5.1697 Clara Teresia, V: Hr. Frantz Ebert(?) Schneider, M: Hedwig; Patrini: fr. Clara Teresia Langmichelin, fr. Hedwig N…ichin(?) [Nerlichin? nejisté], Hr. Martin Gierl Weinschenck** (D223_s56re_*)
+- li 57→re 57 (391/247): **15.5.1697 Anna Francisca, P: Hr. Johann Gebauer Rentherey…, M: Dorothea; Patrini: Jungfer Eva Barbara Nerlichin, fr: Anna Francisca Felbigerin(?), Hr. Bartholomaeus Gierl(?) Raths Herr** (D223_s57li/re_*) – nová Nerlichová: Eva Barbara
+- re 57 (247), li 58 (392), re 58 (248) 5–7/1697: bez
+- li 59 (393), re 59 (249), li 60 (394), re 60 (250) 7–9/1697: bez Nerlich (13.7. Fr. Catharina von Kreisenthal Wittib)
+- li 61 (395): 4.9.1697 – Path. fr. Clara Teresia Langmichelin Rathsfr.; re 61 (251): bez
+- li 62 (396): **13.10.1697 Frantz Joseph, Vater Andreas Krom(?) Gärtner(?), M. Anna Catharina; P: Hr. Johann Georg Langmichel Raths Assessor, Jungfer Elisabeth Nerlichin, Jungfer Anna Catharina Francisca Hempflebin** (D223_s62li_*); 15.10. Fr. Eleonora Catharina v. Hempfleben Wittib
+- re 62 (252) 10/1697: bez
+- li 63 (397): (pokrač. zápisu z konce s. 62 re, ~26.10.1697, otec … Schneider, M: Rosina) **P: Jungfer Elisabeth Nerlich(in), Jungfer Joanna Francisca Formeisterin(?), Hr. Georg Müller Schneider** (D223_s63li_*); 8.11. Fr. Eleonora Catharina Agricolin(?) v. Weisenstein(?)
+- re 63 (253), li 64 (398), re 64 (254) 11–12/1697: bez
+- li 65 (399) 12/1697; re 65 (255) 12/1697–1/1698; li 66 (400), re 66 (256) 1/1698: bez Nerlich
+- li 67 (401): **19.1.1698 Hans Friedrich, Vater Paul Fuß(?) … Landhaubtmann(?), M. Anna Elisabeth; P: Tit. Hr. Hans Friedrich v. Eckwitz(?), Jungfer Elisabeth Nerlich(in), fr. Maria Elisabeth Weinertin(?) Büttnerin** (D223_s67li_*)
+- re 67 (257), li 68 (402), re 68 (258) 2–3/1698: bez
+- li 69 (403): 24.3.1698 Clara Teresia (V: Hans Christoph …), kmotra fr. Clara Teresia Langmichelin; re 69 (259), li 70 (404) 4/1698: bez
+- re 70 (260): **4.5.1698 Eva Rosina, P. Thomas Bartsch(?) Fischmann, M. Eva; P: Jungfer Maria Clara Teresia Nerlich(in), Fr. Maria Elisabeth Weinertin, George Walter Bräuer alhier** (D223_s70re_*) – Jgfr. Maria Clara Teresia Nerlich ≠ paní Langemichelová
+- li 71 (405) 5/1698: 13.5. fr. Clara Teresia Langmichelin; re 71 (261), li 72 (406), re 72 (262) 5–6/1698: bez Nerlich (17.5. H. Hans Georg Langemichel Rathsherr kmotr; 20.5. Eleonora Catharina Hempfleben gebohrne v. Kreisenthalin)
+- li 73 (407) 6–7/1698: bez Nerlich. re 73 (263) 7–8/1698: 2.8. „Jungfer Barbara Eleonora Zöblerin(?)" – NE Nerlich (výřez). 
+- li 74 (408) 8/1698: 8.8. Maria Elisabeth, d. Hans Peter Rumlau(?), kmotři „Jungfr. [Maria] Elisab. Nerlichin" (přepisováno, čtení (?)), Fr. Anna Elisabeth Saurin(?), H. Johann Christoph Kapitlantzky(?), Nomine Herrn Laurentij … Pfarrers zu Fürstfeld(?) (výřez). re 74 (264): 31.8.1698 Frantz Ignatz, s. Frantz Fischer, kmotr H. Andreas Walter(?) Raths Assessor, H. Andreas …, „Jungfer Maria Elisabeth Nerlichin" (výřez).
+- li 75 (409) 8–9/1698: 7.9. Anna Helena, kmotři Jgfr. Anna Catharina Ernstleben(?), „fr: Maria Elisabeth Nobelin(?)" (2. písmeno o, ne Nerlich? – nejisté, „fr." = vdaná; výřez), H. Ignatius Zwolicius(?). Jinak bez. re 75 (265) 9/1698: bez Nerlich (25.9. kmotra fr. Catharina v. Ebe…(?), fr. Maria Teresia v. Rest…(?)).
+- li 76 (410) 9–10/1698: bez Nerlich. re 76 (266) 10/1698: „dito Anton Raphael, S. Raphael Kolschitzky(?)… M. Maria; H. Andreas Kerbersbach(?) Rathsherr, H. Anton Krebs(?) nomine tit. Herrn Antoni Nerlichs, Notarii, [mezera] Nerlichin, nomine tit. Frauen Anna Maria Mereitzin(?) …" – Anton Nerlich, notář; křestní jméno ženy Nerlichin VYNECHÁNO (prázdné místo) (výřez).
+- li 77 (411) 10–11/1698: bez Nerlich (2.11. Jungfrau Maria Elisabeth Dierbachin(?) – jiné příjmení). re 77 (267) 11/1698: 19.11. Christian, S. Michel Scholtz; kmotr H. Hans Georg Langemichel Rathsherr anstatt …; jinak bez.
+- **li 78 (412) 30.11.1698 – LANGEMICHEL dítě č. 2**: „Den 30. Maria Elisabeth Parens Herr Hanß Georg Langmichel Rathsherr, fr: Mutter Clara Teresia. Patrini Rmus Dns Danielis Thalwentzel Decanus, tit. Herr Gerardi(?) Herr Obrist Wachtmeister von Lamsfeld anstatt seiner Frauen(?), fr: Catharina v. Kriesenthal(?)." (výřez + detail jména)
+- li 78 (412) 3.12.1698: „Den 3. huius Joseph Frantz, P. Stanislaus Joseph Groß(?) …, M. Anna Maria Teresia; P. Rmus Dns Godefridus Jacobus Urbanus Schönborn(?) Pres. et Gnlis Commissarius, Rmus Dns Godefridus Ignatius …(?) Canonicus et Cantor, Jungfrau Maria Elisabeth Nerlichin, Herr Adam Nerlichs Hofrichters Jungfrau Tochter." (výřez)
+- re 78 (268) 12/1698: 7.12. Anna Maria Elisabetha, S. Caspar Kordewald(?); kmotr H. Hanß Georg Langmichel Rathsherr; jinak bez Nerlich.
+- li 79 (413) 12/1698–1/1699: nahoře konec zápisu „… Nomine … fr: Eleonora Catharina Hempflebin(?) gebohrne v. Kriesenthalin, Wittib"; 23.12. Jgfr. Susanna Juliana …; 1/1699 „dito Joanna Mariana, P. H. Johann Ferdinand Hammerantzky(?) …, M. Joanna Mariana; Jungfrau Maria Elisabeth Nerlichin(?), fr. Anna Catharina …, H. Johann Baptista …" (výřez).
+- re 79 (269) 1/1699: 13.1. H. Frantz Julius v. Kriesenthal(?) vom Capitul Notarius kmotr; 20.1. Christian Gottfried, S. Christian Frömuller(?), kmotři H. Andreas Joseph Winter(?) Ober…, Jungfrau Anna Catharina v. Sandau(?), „Jungfrau Maria Elisabeth Nerlichin(?)" (výřez). Jinak bez.
+- li 80 (414) 1/1699: bez Nerlich. re 80 (270) 2/1699: 6.2. Jgfr. Catharina Elisabeth v. Kriesenthal(?), 23.2. Jgfr. Anna Juliana v. Kriesenthal(?) – rodina Kriesenthal, ne Nerlich; bez Nerlich.
+- li 81 (415) 2–3/1699: bez Nerlich (1.3. M. Catharina, kmotra fr. v. Kriesenthalin(?)). re 81 (271) 3/1699: bez Nerlich.
+- li 82 (416) 3/1699: „Den 19. eine Türkin(?) getaufft wurde Anna Maria Josepha. Pathen: Jungfer Maria Elisabetha Nerlichin, H. Johann Georg Langmichel Rathsherr, fr: Barbara Freindin(?) Wittib." (výřez) – křest Turkyně. re 82 (272) 3–4/1699: bez Nerlich.
+- li 83 (417) 4–5/1699: bez Nerlich. re 83 (273) 5/1699: 15.5. H. Johann Georg Langmichel Raths Assessor kmotr; 23.5. fr: Clara Teresa Langmichelin kmotra; 24.5. „Joanna Teresia, P. Johann Schneider Goldschmied, M. Anna Rosa. P. Jungfrau Maria Elisab. Nerlichin, fr: Anna Francisca Kalckreuter(?) Rathsfrau, H. Johann Hammerantzky(?) Goldschmied" (výřez).
+- li 84 (418) 5–6/1699: 31.5. „Joannes Josephus, P. … Viol(?) Contributions Einnehmer, M. Anna Elisab. Patrini titl. H. Anton Nerlich Hoffr…(?), H. Frantz Anton Kronmeister(?), Jungfer Catharina Elisabetha Unkorsky(?)" (výřez) – Catharina Elisabetha NENÍ Nerlich. 24.6. Joannes, S. Bernard(?) Scholtz Gärtner: kmotra „Catharina Neyseben(?)" – NE Nerlich (výřez). 
+- re 84 (274) 6–7/1699: 1.7. fr: Clara Teresa Langmichelin Rathsfrau kmotra; 10.7. fr: Theodora Langmichel(?) … kmotra (čtení (?)). Bez Nerlich.
+- li 85 (419) 7/1699: bez Nerlich. re 85 (275) 7–8/1699: 28.7. H. Johann Georg Langmichel des Raths kmotr; 29.7./… Jungfer Catharina Elisabetha von Kriesenthal(?) kmotra – NE Nerlich. 
+- li 86 (420) 8/1699: 20.8. fr: Clara Theresia Langmichelin kmotra; „dito Johann Bernhard, P. H. Johann Caspar Helwig(?) … M. Eleonora; H. Georg Anton …, H. Andreas Frantz Kalckreuter(?) des Raths, fr: Clara Teresia Langmichelin". Bez Nerlich.
+- re 86 (276) 8–9/1699: „Den 26. Augusti Anton Ludwig, P. Georg Fabisch(?) …, M. Anna Mariana; H. Johann Georg Langmichel des Raths, H. Anton Nerlich Bischöfl.(?) Hofrichter und Notarius, Jungfrau Maria Elisabetha Nerlichin." (výřez). 27.8. Jungfer Catharina v. Kriesenthal(?); 2.9. H. Frantz Julius v. Kriesenthal Capitul Notarius. 
+- li 87 (421) 9/1699: 16.9. fr. Clara Teresia Langmichelin kmotra; 21.9. H. Heinrich … von Kriesenthal(?); 23.9. „Balthasar Georg, P. Caspar Bründitz(?) …, M. Anna Catharina; H. Balthasar Georg Langmichel(?) … Notarius, H. Georg Anton Vhl(?) …, … Jungfer Eleonora Rothin(?)" – „Eleonora" bez Nerlich, příjmení nejisté, ne -lichin (výřez). re 87 (277) 9–10/1699: bez Nerlich.
+- li 88 (422) 10/1699: „Den 27. Hanß Matthes, P. Frantz Fischer Schneider, M. Rosina. P. Jungfrau Maria Elisabetha Nerlichin, H. Andreas Frantz Kalckreuter(?) des Raths, H. Johann Herbmigke(?) Glaser" (výřez) – poslední výskyt jako Jungfrau před sňatkem s Rache 19.11.1699. re 88 (278) 10–11/1699: bez Nerlich.
+- li 89 (423) 11/1699: „Den 14. Francisca Teresia, P. … Soldat(?) unter der Leib Compagnie, M. Rosina. Patrini: Jungfrau Barbara Nerlichin(?), Jungfrau Maria Elisabetha [škrtnuto …] Nerlichin, H. Johann Frantz Thalleman Capellan bey Ihro Excell. …" (výřez + detail) – „Barbara N…lichin(?)" příjmení částečně zakryto opravou; NOVÁ osoba (?). Dále 15.11. bez.
+- re 89 (279) 11–12/1699: 21.11. fr. Anna Catharina … gebohrne Ernstleben(?); 25.11. Catharina, … kmotr „Hanß Nerlich(?) … zu Breslau(?)" (selský zápis, čtení (?), výřez). Jinak bez.
+- li 90 (424) 12/1699–1/1700: 2.1.1700 fr: Eleonora Catharina Hempflebin(?) v. Kriesenthal gebohrne Wittfrau kmotra; 3.1. fr. Eleonora v. Ernstleben(?). Bez Nerlich.
+- re 90 (280) 1/1700: 8.1. „Den 8. … Gottfried Uhle(?) Färber(?) M. Anna Rosa. Patrini Jungfrau Eleonora Francisca R…/K…(?) …" – příjmení nečitelné, vybledlé (výřez); 20.1. „Jungfrau Eleonora Rothin(?), fr: Barbara Eleonora Römisch(?)" – ne Nerlich (výřez).
+- li 91 (425) 1–2/1700: 25.1. Jgfr. Maria Elisabeth Dierbachin(?) – jiná osoba; 29.1. Jgfr. Anna Juliana von Kriesenthal(?); bez Nerlich. 
+- re 91 (281) 2–3/1700: „Den 26. Martin, P. Caspar Dre…ittner(?) Fleischhauer, M. Anna Barbara. P. Herr Anton Nerlich Hofrichter, H. Caspar Kordewald, fr. Anna Dre…ittnerin(?) Fleischer Wittib" (výřez); 28.2. fr: Clara Langmichelin kmotra. Bez dalších Nerlich.
+- li 92 (426), re 92 (282) 3–4/1700: bez Nerlich (2.4. Jgfr. … von Kriesenthal(?); 7.4. fr. Catharina Hedwig von Kriesenthal(?)).
+- li 93 (427) 4–5/1700: 15.4. fr: Clara Theresia Langmichelin kmotra; bez Nerlich. re 93 (283) 5–6/1700: 16.5. fr: Catharina v. Kriesenthal(?) Wittib; bez Nerlich.
+- li 94 (428) 6/1700: „Den 6. Juny Johann Wentzel, P. Wentzel Fuchs(?) Bürger und Schneider, M. Rosina. Fr: Maria Elisabetha Aloysia Rachin, H. Johann Heinrich Kronmeister(?), H. Christian Ottinger(?)" (výřez) – M. E. A. Nerlich už jako paní Rache. Jinak bez.
+- re 94 (284) 6–7/1700: 29.6. fr. Maria Elisab. Wallin(?) Goldschmiedin – jiná; bez Nerlich.
+- li 95 (429) 7/1700: bez Nerlich (14.7. Jgfr. Juliana von Kriesenthal(?); Jgfr. Anna Catharina von Sandau(?)). re 95 (285) 7–8/1700: 1.8. „Jungfer Eleonora Francisca Kretschmerin(?)" – NE Nerlich (výřez; patrně táž osoba jako 8.1.1700); bez Nerlich.
+- li 96 (430) 8/1700: 15.8. fr. … Eleonora … v. Ernstleben(?); „dito Maria Elisabeth, P. Joachim(?) … Schneider, M. Anna Francisca. fr: Maria Elisabetha Rachin, fr. Catharina Krasslitzky(?) Wittib, H. Johann Georg Langmichel des Raths" (výřez); fr. Clara Teresia Langmichelin kmotra (vedle). re 96 (286) 8–9/1700: 12.9. fr: Clara Teresia Langmichelin kmotra; bez Nerlich.
+- li 97 (431) 9/1700: 12.9. Anton, kmotr H. Johann Georg Langmichel des Raths; 13.9. „dito Frantz Ignatz, P. frau Clara Teresia Langmichelin, fr: Anna Francisca Kalckreuter(?), H. Georg Anton Rasch(?) Syndicus" (rodiče neuvedeni; C. T. kmotra; výřez); 17.9. „… Praepositus … fr: Maria Elisabetha Aloysia Rachin" (výřez). Jinak bez.
+- re 97 (287) 9–10/1700: bez Nerlich (10/1700 fr. Hedwig … geb. …, fr. Barbara Dreßlerin(?) Wittib).
+- li 98 (432) 10–11/1700: bez Nerlich (2.11. Jgfr. Eleonora Magdalena Agricolin von Leichenstein(?)).
+- re 98 (288) 11/1700: 6.11. kmotry Maria Barbara …, Anna Maria Theresia geb. v. Hasslingen, Jgfr. Eleonora Magdalena Agricolin; „dito Hanß Michel, P. Herr Graff Hanß Christoph von Churschwand(?), Herr Georg Anton Rasch(?) Syndicus, Jungfrau Maria Elisab. …(?)" – příjmení nečitelné (výřez), ne jasně Nerlich. 
+- OPRAVA re 92 (282): 5.4.1700 večer „Johann Joseph getaufft worden, der Vater ist titl. Herr Ferdinand Leopold Wentzel(?) Königl. Ambts Advocat, M. Anna Francisca. P. H. Andreas Joseph Winter Oberstwachtmeister(?), H. Johann Abraham Küntzel, fr. Catharina Hedwig von Kriesenthalin" (výřez).
+- li 99 (433) 11–12/1700: bez Nerlich (27.11. Jgfr. Anna Juliana v. Kriesenthal; 1.12. frau Eleonora Catharina Agricolin von Leichenstein(?)).
+- **re 99 (289) 6.12.1700 – RACHE dítě č. 1**: „Den 6. Frantz Ludwig(?), P. Herr Georg Anton Rach Syndicus, M. Maria Elisabeth Aloysia Rachin gebohrne Nerlichin(?). P. Rmus Dns Godefridus Schönborn Praepositus und Gnlis Commissarius, H. Johann Georg Langmichel des Raths, und frau Catharina von Kriesenthal(in)." (2 výřezy)
+- re 99 (289) 13.12.1700: „Anna Magdalena, P. Martin Pain(?) Marckt…meister, M. Barb. Catharina. P. Rmus Dns Joachimus Franciscus Lehngrüber Canonicus et Parochus, fr: Catharina von Kriesenthal Not[arii], fr: Anna Magdalena von Sandau(?)" (výřez). 15.12. dvojčata – bez Nerlich.
+- li 100 (434) 12/1700–1/1701: bez Nerlich (8.1.1701 fr. Barbara Dreßlerin, frau Barbara Kolschin(?)). re 100 (290) 1/1701: 11.1. frau Catharina Elisabetha v. Kriesenthalin(?) kmotra; bez Nerlich.
+- li 101 (435) 1–2/1701: bez Nerlich (21.1. Jgfr. Anna Juliana von Kriesenthal(?)).
+- re 101 (291) 2/1701: „dito Anna Maria, P. Jacob(?) … Fenster(?)schütze, M. Anna Rosina. Jungfer Anna Maria Theresia Nerlichin, fr. Anna Elisabeth …(?)" (8.2.1701?, výřez) – nová Jungfer Nerlichin, otec neuveden. 12.2. Jgfr. Eleonora Francisca Kretschmerin(?). 
+- li 102 (436) 2/1701: bez Nerlich. re 102 (292) 2–3/1701: 8.3. fr. Eleonora Catharina Agricolin(?) v. Leichenstein(?); „dito Godefridus Joachimus, P. Stanislaus Joseph Groß(?) …, M. Anna Maria Theresia; P. Ihro Hochw. Herr Godefridus Schönborn Praepositus, Rmus Dns Joachimus Lehngrüber Parochus, frau Maria Elisabetha Aloysia Rachin" (výřez).
+- li 103 (437) 3–4/1701: bez Nerlich.
+- re 103 (293) 3–4/1701: 26.3. Jgfr. Juliana v. Kriesenthalin, fr. Catharina Lindin(?), H. Frantz Julius v. Kriesenthal; 30.3. Catharina Elisabeth, kmotra fr: Maria Elisabeth Rachin; 5.4. „Frantz Joseph, P. Ferdinand Hirsch(?) Schreiber, M. Anna. H. Georg Anton Rach, H. Anton Nerlich, fr. Ursula Catharina von Eisenberg(?)" (výřez).
+- li 104 (438) 4–5/1701: 26.4. „Carl Joseph, P. Raphael Kolschitzky(?) …, M. Maria. Ihro Gnaden(?) fr: Anna Maria von …(?), H. Anton Nerlich Hofrichter, H. Johann Kirchner(?)" (výřez). re 104 (294) 5/1701: bez Nerlich.
+- li 105 (439) 6/1701: bez Nerlich až do: **14.6.1701 „dito Josephus Antonius Marcellus, P. titl. Herr Anton Nerlich Bischöfl. Hofrichter, M. Constantia,"** → pokrač. re 105 (295): „Patrini Rmus Dns Godefridus Schönborn Praepositus, Rmus Dns Guilielmus de Balland Archidiaconus, fr: Eleonora Nerlichin von …au(?)" (2 výřezy). [poslední slovo nejisté: Grüssau/Ostrau(?)]
+- re 105 (295) 6/1701: dále 15.6. fr. Maria Elisabeth Wainreich(?) – jiná; 17.6. H. Johann Georg Langmichel des Raths kmotr; 18.6. Jgfr. Juliana Rosalia v. Kriesenthal(?). Bez dalších Nerlich.
+- li 106 (440) 6/1701, re 106 (296) 7/1701: bez Nerlich (30.6. Jgfr. Anna Juliana von Kriesenthalin).
+- **li 107 (441) 28.7.1701 – LANGEMICHEL dítě č. 3**: „dito Johann Frantz Thadaeus, P. titl. Herr Johann Georg Langmichel des Raths, M. Clara Theresia. P. titl. H. Frantz Huber von Lamsfeld Obrister Wachtmeister, fr: Catharina Hedwig von Kriesenthalin, H. Georg Anton Rach Syndicus." (výřez + přehled pásu). Jinak li 107: 30.7. kmotr H. Balthasar Langmichel Capitul Notarius; bez Nerlich.
+- re 107 (297) 8/1701: bez Nerlich. li 108 (442) 8/1701: 23.8. H. Balthasar Langmichel Capitul Notarius kmotr; 31.8. Jgfr. Catharina Elisabeth von Kriesenthalin; bez Nerlich.
+- re 108 (298) 9/1701: 6.9. „Frantz Anton, P. H. Gabriel Schwartz(?) Schuhmacher, M. Barbara Clara. H. Andreas Frantz Kalckreuter des Raths, H. Anton Nerlich Bischöfl. Hofrichter anstadt seiner Herr Georg Zahn Capellanus gestanden, fr: Elisabeth Wainreich(?)" (výřez).
+- **li 109 (443) 16.9.1701**: „Den 16. dito Zwillinge, das erster Anna Catharina Marcella, P. H. Leopold Ferdinand Küntzel Fiscalis, M. Anna Catharina Francisca. P. Rmus Dns Godefridus Schönborn Praepositus, fr: Catharina von Kriesenthalin, fr: Anna Catharina Nerlichin Landesbestellerin(?)." (2 výřezy). Druhé dvojče Maria Eleonora Francisca – kmotři H. Andreas Joseph Winter, fr. Catharina Benedicta Küntzelin, H. Johann Abraham Joseph Küntzel – bez Nerlich.
+- re 109 (299) 9–10/1701: 15.10. „Johann Georg, P. Georg … Büttner, Mater Rosina. Patrini Rmus Dns Joachimus Lehngrüber Canonicus et Parochus, anstatt seiner gestanden H. Georgius Ignatius(?) Zahn Capelan, H. Anton Taube(?) Contributions Einnehmer anstatt titl. Herr Anton Heinrich Nerlich Bischöfl. Hofrichters, und Jungfrau Catharina Elisabetha Kalckreuter(?)" (výřez).
+- li 110 (444) 10–11/1701: bez Nerlich (H. Balthasar Langmichel Capitul Notarius kmotr).
+- **re 110 (300) 21.11.1701**: „Maria Clara, P. titl. H. Frantz Julius v. Kriesenthal Vener. Capituli Notarius, M. fr: Barbara Elisabetha. Patrini Rmus D. Godefridus Schönborn Praepositus und Bischöfl. Commissarius, fr: Anna Catharina Nerlichin Landesbestellerin(?), fr: Eleonora Ernstlebin Wittib, und … Bürgermeisterin(?)" (výřez). → manželka F. J. v. Kriesenthala = Barbara Elisabetha (ne Catharina).
+- li 111 (445), re 111 (301) 10–12/1701: bez Nerlich (24.10. frau Eleonora v. Sappin(?); 29.12. H. Balthasar Langmichel Notarius).
+- li 112 (446) 1/1702: bez Nerlich. re 112 (302) 1–2/1702: 12.1. „Adam, P. Georg Wagner(?) …, M. Anna Cath.; Matthes Lischke, Hanß Goltz von …, Dorothea Nerlichin v. …(?)" (selský zápis, výřez); 19.1. fr. Catharina Eleonora Agricolin v. Leichenstein(?) – ne Nerlich. Jinak bez.
+- DOPLNĚK re 93 (283) 16.5.1700: „dito Helena Regina, P. Hr. Georg Friedrich Schmid, M. Anna Sophia [okraj: gebohrne Wollmanin – patří k matce]; fr: Catharina [škrt. …] v. Kriesenthal(?) Wittib, fr: Barbara Dreßlerin Wittib, H. Ferdinand Küntzel Advocat" (výřez) – Catharina v. K. zde VDOVA(?).
+- li 113 (447) 2/1702: 25.2. kmotra frau Anna Dorothea …in(?) gebohrne von Ehrenfeld(?) Ambts Secretarin – ne Nerlich. Bez Nerlich.
+- re 113 (303) 2–3/1702: 8.3. Anna Francisca – kmotři Herr Georg Anton Rach Syndicus, fr: Clara Theresia Langmichelin Rathsfrau, fr: Catharina …(?) Barbierin Wittib. Bez Nerlich.
+- li 114 (448) 3/1702: bez Nerlich.
+- re 114 (304) 4/1702: 18.4. „dito Georg Ludwig, P. H. Georg Friedrich Schmid Kauffmann, M. Anna Sophia [okraj: gebohrne Willmanin]; fr: Catharina von Kriesenthalin, Herr Andreas Winter Oberstwachtmeister(?), Herr Ferdinand Leopold Küntzel Fiscalis" (výřez). 13.4. Jgfr. Anna Catharina von Sandau(?). Bez Nerlich.
+- **li 115 (449) 24.4.1702 – JUNGFRAU CATHARINA BARBARA NERLICHIN**: „Den 24. Maria Joanna Catharina, P. Michel Manastko(?) Heyduck(?) beym(?) Graff Churschwand(?), M. Regina. P. H. Johann Christoph Deodatus Graff von Churschwand(?), Jungfrau Catharina Barbara Nerlichin, fr: Dorothea Jarchin(?)." (výřez + detail; tvar „Nerlichin" shodný s následujícím zápisem). Otec NEUVEDEN.
+- li 115 (449) 24.4.1702 (dito): „dito Maria Barbara, P. Stanislaus Joseph Gruber(?) Glöckner ad S. Nicolaum, M. Anna Maria Theresia. fr: Anna Barbara [nad řádkem Joanna] Winterin Oberstwachtmeisterin, fr: Maria Elisabetha Aloysia Rachin gebohrne Nerlichin, Rmus D. Parochus Joachimus Franciscus Lehngrüber." (výřez)
+- li 115 (449) dále: 25.4. H. Frantz Julius v. Kriesenthal kmotr; 30.4., 8.5. Jgfr. Anna Catharina von Sandau(?). 
+- re 115 (305), li 116 (450), re 116 (306) 5–6/1702: bez Nerlich (21.6. fr. Anna Catharina … v. Kriesenthal(?) anstatt …; 6.6. Jgfr. Catharina Genovefa Theresia v. Schliebenheim(?)).
+- li 117 (451), re 117 (307) 7–8/1702: bez Nerlich (11.7. P. H. Anton Weigand(?) Rector ad S. Nicolaum – ne Nerlich; 13.7. H. Georg Anton Rach Syndicus kmotr).
+- li 118 (452) 8/1702: 8.8. fr. Catharina Elisab. von Kriesenthalin(?) (Jgfr.); 14.8. „dito Maria Elisabetha Francisca, P. H. Johann Schneider Goldschmied, M. Rosina; fr: Maria Elisab. Rachin, frau Anna Francisca Kalckreuter, Herr Johann Hammerantzky(?) Goldarbeiter" (bez výřezu). re 118 (308) 8/1702: bez Nerlich (19.8. Jgfr. Catharina Elisab. von Kriesenthalin kmotra nalezence).
+- li 119 (453), re 119 (309) 9–10/1702: bez Nerlich (18.9. frau Clara Theresia Langmichelin Wittib(?) kmotra; 29.9. fr. Catharina v. Eisenberg(?); 1.10. Jgfr. Catharina Elisabeth v. Kriesenthalin).
+- **li 120 (454) 6.10.1702(dito) – RACHE dítě č. 2**: „dito Maria Eleonora, P. Herr Georg Anton Rach Syndicus, M. Maria Elisabetha. P. H. Johann Ludwig Graff v. Nostitz Woslauischer(?) Landeshauptmann, fr: Catharina v. Kriesenthalin, Rmus Dns Godefridus Schönborn Praepositus anstadt seiner H. Gulielmus v. Balland Archidiaconus gestanden." (2 výřezy + přehled; datum: řada „Den 6. … / den 6. dito … / dito … / dito Maria Eleonora", následuje „Den 8.")
+- re 120 (310) 10/1702: 27.10. „dito Joseph Benedict Thadeus, P. H. Gottfried Haugwitz(?), M. frau Anna Catharina Theresia. P. fr: Clara Theresia Langmichelin Wittib, H. Andreas Frantz Kalckreuter Rathsherr, …" (výřez) → C. T. Langmichel je 10/1702 VDOVA.
+- li 121 (455), re 121 (311), li 122 (456) 11–12/1702: bez Nerlich (14.12. fr. Catharina Elisab. v. Kriesenthal(?) …).
+- re 122 (312) 1/1703: 18.1.1703 kmotři fr: Clara Theresia Langmichelin Wittib, Herr Georg Anton Rach Syndicus, H. Andreas Frantz Kalckreuter; 16.1. Jgfr. Catharina Elisabeth von Kriesenthalin. Bez Nerlich.
+- li 123 (457) 1–2/1703: bez Nerlich. re 123 (313) 2–3/1703: „dito Joanna Mariana, P. H. Johann Gottfried Wüst(?), M. Anna Rosina; fr: Maria Elisabeth Rachin, fr: Anna Francisca Kalckreuter, Rmus Dns Joachimus Franciscus Lehngrüber" (bez výřezu); jinak bez.
+- li 124 (458), re 124 (314) 3/1703: bez Nerlich (29.3. fr. Catharina von Eisenberg(?)).
+- li 125 (459) 3–4/1703: bez Nerlich.
+- **re 125 (315) 21.4.1703**: „Den 21. Helena Catharina, P. Frantz Jüngling, M. Barbara Regina. P. fr: Catharina Constantia Josepha Nerlichin Hofrichterin, fr: Anna Juliana Fröhlin(?) Advocatin, Herr Georg … Rentschreiber(?)" (2 výřezy) → manželka Hofrichtera Antona Nerlicha (srv. 14.6.1701 „M. Constantia") – Catharina zde jako 1. jméno manželky, Nerlichin podle muže. Jinak re 125: 29.4. Jgfr. Anna Catharina von Sandau(?); bez dalších.
+- **li 126 (460) 16.5.1703**: „Den 16. dito Maria Clara, P. H. Christian Ottenhofer(?) Goldarbeiter, M. Anna Rosina. P. Jungfer Maria Clara Theresia Nerlichin, frau Anna Francisca Kalckreuter(?), H. Frantz Borgell(?)" (výřez). Dále „dito Anna Juliana Joanna, P. H. Christian Fröhl Advocat …: frau Eleonora Ernstlebin Wittib, frau Susanna Elisabetha Eleonora von Kriesenthalin Lieutenantin, Herr Frantz Julius von Kriesenthal Notarius Ven. Capituli" – ne Nerlich.
+- re 126 (316) 5–6/1703: 27.5. fr: Clara Teresia Langmichelin kmotra; 1.6. fr: Anna Catharina Francisca Küntzel(?), fr. Catharina von Kriesenthalin – bez Nerlich.
+- li 127 (461) 6/1703: 19.6. „Paul Friedrich, P. Paul Friedrich Wüst(?) Advocatus Regius, M. Alberta; frau Maria Elisabetha Aloysia Rachin, H. Frantz Mauritius Wagner(?) Quartiermeister, H. Alexander …" (přehled). Jinak bez.
+- re 127 (317) 7/1703: 21.7. „Ferdinand Joseph Anton, P. Herr Johann Frantz …(?) Cancelist, M. fr. Eva Sybilla; H. Ferdinand Graff von Nimptsch, H. Anton Heinrich Nerlich Bischöfl. Hofrichter, Fräule Maria Francisca von Eisenberg(?)"; „dito Joannes Joachimus, P. Hanß Matthes Bätz(?) …, M. Catharina Elisabetha; frau Catharina Constantia Nerlichin Hofrichterin, Rmus Dns Joachimus Franciscus Lehngrüber Canonicus et Parochus ad S. Nicolaum, H. Andreas Joseph Winter anstatt frauen Anna Helena Winterin" (přehledové výřezy).
+- li 128 (462) 7–8/1703: „dito Gabriel Godfried, P. Gabriel Schwartz(?) Schuhmacher, M. Barbara; Herr Anton Heinrich Nerlich Hofrichter, Samuel … Bürger(?), frau Anna Francisca Kalckreuter Rathsfrau" (přehled).
+- re 128 (318) 8/1703: bez Nerlich (19.8. Jgfr. Catharina Habischin(?) von Ziglitz – selský zápis; 23.8. Jgfr. Anna Catharina v. Sandau).
+- li 129 (463), re 129 (319), li 130 (464), re 130 (320) 8–10/1703: bez Nerlich (27.9. frau Clara Theresia Langmichelin kmotra; 2.10. Jgfr. Catharina Lindnerin(?), frau Catharina Malischin(?) von Ziglitz – selské; 8.10. H. Frantz Julius v. Kriesenthal).
+- li 131 (465), re 131 (321), li 132 (466), re 132 (322) 10–12/1703: bez Nerlich (20.11. frau Anna Juliana Fröhlin gebohrne v. Kriesenthalin(?); 22.11. fr. Catharina Ursula Lambin(?) Feldscherin).
+- li 133 (467), re 133 (323) 12/1703–1/1704: bez Nerlich (22.12.1703 Joanna Helena Francisca, P. H. Anton Taube(?) Contributions Einnehmer – ne Nerlich; 25.12. Jgfr. Maria Elisabetha Dierbachin – jiná).
+- **li 134 (468) 13.1.1704 (dito)**: „dito Hanß Joseph, P. Gottfried Lieb(?) Schuhmacher, M. Dorothea. P. Herr Matthes Mutius(?) B. und Kürschner(?), H. George Fenzel(?) B. und Mältzer, Jungfrau Catharina Barbara Eleonora Nerlichin." (výřez + detail + kontext; datum z řady „Den 13. Catharina … / dito … / dito … / dito Hanß Joseph"). Otec NEUVEDEN.
+- li 134 (468) dále: „dito Susanna Elisabetha, P. H. Johann Ernst Eggenfeld(?) …, M. Susanna Joanna; frau Hedwig Graupnerin(?), frau Eleonora Kretschmerin(?), Rmus Dns Joachimus Franciscus Lehngrüber" – ne Nerlich.
+- re 134 (324) 1–2/1704: bez Nerlich (9.2. Jgfr. Anna Maria … von Kriesenthal(?) …).
+- li 135 (469) 2/1704: bez Nerlich (14.2. H. Frantz Julius v. Kriesenthal Capituli Notarius).
+- re 135 (325) 2–3/1704: 28.2. frau Clara Teresia Langmichelin kmotra; **1.3.1704 – RACHE dítě č. 3**: „Den 1. Martij Johann Joseph Gottfried, P. titl. Herr Georg Anton Rach Syndicus, M. Maria Elisabetha Aloysia. Patrini Rmus Dns Godefridus Jacobus Urbanus Schönborn Praepositus et Gnlis Commissarius, Rmus Dns Joachimus Franciscus Lehngrüber Canonicus et Parochus ad S. Nicolaum, frau Catharina von Kriesenthalin Wittib." (výřez + přehled). 3.3. H. Frantz Julius von Kriesenthal kmotr.
+- li 136 (470), re 136 (326) 3–4/1704: bez Nerlich (7.4. Jgfr. Anna Eleonora Catharina Kaldilaren(?) – jiná).
+- li 137 (471), re 137 (327), li 138 (472), re 138 (328) 4–5/1704: bez Nerlich (6.4. Jgfr. Catharina Genovefa v. Schliebenheim(?); 18.5. fr. Anna Catharina v. Sandau(?)).
+- li 139 (473), re 139 (329), li 140 (474), re 140 (330) 5–8/1704: bez Nerlich (7.7. kmotr Herr Georg Anton Rach Syndicus; 3.7. Jgfr. Constantia Anna Marcella …(?) – ne Nerlich; 11.8. H. Frantz Julius v. Kriesenthal).
+- li 141 (475) 8/1704: bez Nerlich; 24.8. fr. Maria Elisabetha Rachin kmotra (Hedwig Regina …? – „frau Maria Elisabetha Rachin" na konci zápisu Frantz Ignatz, P. Johann Hammerantzky Goldarbeiter, přehled).
+- re 141 (331) 8–9/1704: 2.9. „Joannes Zacharias, P. Zacharias Sigmund Musquetier …, M. Dorothea; Jungfer Anna Francisca Marcella …, Jungfer Anna Barbara Gerbmüllerin(?), titl. Herr Anton Nerlich Bischöfl. Hofrichter" (přehled).
+- li 142 (476), re 142 (332) 9–10/1704: bez Nerlich (9.10. Jgfr. Eleonora Catharina Kretschmerin(?) – ne Nerlich).
+- li 143 (477), re 143 (333), li 144 (478), re 144 (334) 9–12/1704: bez Nerlich (16.10. fr. Catharina von Kriesenthalin kmotra u dítěte G. F. Schmida; 12.11. Jgfr. Barbara Eleonora Philippin(?) – ne Nerlich).
+- li 145 (479), re 145 (335) 12/1704: bez Nerlich. re 145 končí zápisem ~29.12.1704, zbytek strany prázdný. img 336 = D223 s. 2 links (začátek levé řady), img 480 = END OF ROLL. **D223 tím přečtena celá (od 1694 do 12/1704).**
+## DÓM D 212A (DGS 8244785, 646 snímků) 1694–1710 – s. N vpravo = sn. N+158, s. N vlevo = sn. N+401; pořadí li N → re N
+- li 10 (411), re 10 (168) 1–2/1694: bez Nerlich.
+- li 11 (412), re 11 (169), li 12 (413), re 12 (170), li 13 (414), re 13 (171) 2–9/1694: bez Nerlich. (27.8.1694 č. 25 kmotra „Jungfr. Barbara Eleonora weyl.(?) H. Matthes … Königl. Rentmeisters(?) Tochter“ – ne Nerlich.)
+- li 14 (415), re 14 (172), li 15 (416), re 15 (173), li 16 (417), re 16 (174), li 17 (418), re 17 (175), li 18 (419) 9/1694–7/1695 (1695 začíná li 15): bez Nerlich (17.9.1694 opět Jgfr. Barbara Eleonora, dcera Matthese …, Rentmeister(?) – ne Nerlich).
+- re 18 (176), li 19 (420) 7–9/1695: bez Nerlich.
+- re 19 (177) 10/1695: část stránky vybledlá, poslední zápis (~22.10.) celý přeškrtnutý (zrušený); čitelné zlomky („Anna Catharina … H. Johann George Hilliger(?) … Jungfr. … Heinrich … Tochter … Fr. Anna Rosina …“) – Nerlich nevidím.
+- li 20 (421), re 20 (178), li 21 (422), re 21 (179), li 22 (423), re 22 (180), li 23 (424), re 23 (181), li 24 (425) 10/1695–6/1696 (1696 začíná re 21): bez Nerlich (15.1.1696 Jgfr. Anna Juliana von Kreisenthal(?) – ne Nerlich; li 21 dole jen prosvítající rub).
+- re 24 (182), li 25 (426), re 25 (183), li 26 (427) 6–9/1696: bez Nerlich (li 25: Fr. Maria Elisabeth Samuel Weiners(?) Hausfrau – ne Nerlich).
+- **re 26 (184) 14.10.1696** (ark 3:1:3Q9M-CSPN-QP9G): „Den 14 taufte Herr Christoph Ketzke ein Kindt vom Steinwege, Nahmens Hans Michael(?), Vatter Michel Jünger(?) ein Brandtweinbrenner, Mutter Margaretha. Pathen titul Herr … Notarius von Kreisenthal und Jacob Vogt Bürger und Tuchscherer(?) auf dem Steinwege, Jungfrau Maria Elisabeth titul Herrn Hans Adam Nerlichs ehel. Jungfrau Tochter.“ (výřez DOM_D212A_s26re_img184_…) Dále 16.9.1696 kmotra „Titul Fr. Elisabeth Eleonora von Kreisenthal(?)“ – ne Nerlich.
+- li 27 (428) 10/1696: bez Nerlich.
+- **re 27 (185) 1.11.1696**: „Den 1. November taufte Herr Sebastian Frömisch(?) Vicarius ein Kindt aus den Baracken, Nahmens Maria Clara, Vatter Andreas Mader(?) Musquetier von Herrn …(?) Compagnie, Mutter Hedwig. Pathen Herr Augustin … Musterschreiber …, Jungfrau Maria Clara Teresia Herrn Jacobi(?) Nerlichs hinterlassene(?) Tochter, Fr. Anna Margaretha … Wolff(?) … Fleischhauers(?) …“ – otec kmotry čten nejistě (Jacobi?), NE Johann Adam. (výřezy DOM_D212A_s27re_img185_…)
+- li 28 (429), re 28 (186) 11–12/1696: bez Nerlich.
+- li 29 (430), re 29 (187), li 30 (431), re 30 (188), li 31 (432), re 31 (189) 12/1696–4/1697 (1697 začíná re 29; nová ruka): bez Nerlich (30.3.1697 kmotři Anna Juliana a Franz Julius(?) von Kreisenthal – ne Nerlich).
+- li 32 (433), re 32 (190), li 33 (434), re 33 (191), li 34 (435), re 34 (192), li 35 (436), re 35 (193), li 36 (437), re 36 (194), li 37 (438), re 37 (195) 5/1697–1/1698 (1698 začíná li 37 dole): bez Nerlich.
+- li 38 (439), re 38 (196), li 39 (440), re 39 (197), li 40 (441), re 40 (198) 1–4/1698: bez Nerlich (re 39 ~3/1698 „Jungfr. Maria Elisabeth Lentzkin(?)“ – ověřeno přiblížením, ne Nerlich).
+- li 41 (442), re 41 (199), li 42 (443) 4–5/1698: bez Nerlich (30.4.1698 kmotra „Frau Anna Catharina Constantia von …(?)“ – příjmení vybledlé, NE „Nerlich“, srov. pozdější Constantia Nerlichin, ale zde „von …“).
+- re 42 (200), li 43 (444), re 43 (201) 5–6/1698: bez Nerlich (16.6.1698 opět „Frau Anna Catharina Constantia von Ker…(?)/Kretschmer(?)“ – zjevně táž dáma „von …“, ne Nerlich; li 43 dolní třetina vybledlá/prázdná).
+- li 44 (445), re 44 (202), li 45 (446) 7–9/1698: bez Nerlich (písmo husté a místy vybledlé; jména kmotrů čitelná, Nerlich nevidím).
+- **re 45 (203) ~10/1698** (ark 3:1:3Q9M-CSPN-QG1S): „Item taufte obgemelter H. Vicarius ein Kindt aus den Baracken, Nahmens Anna(?) Heinricus(?), Vatter Andreas Mader Musquetier von H. Hauptman von …, Mater Hedwig. Pathen H. George Ge…hardt Musquetier …, George Voigt(?) …, Jungfr. Maria Clara weyl. H. Jacob Nerlichs … hinterlassene(?) Tochter.“ → **potvrzuje, že Maria Clara (Theresia) z 1.11.1696 je dcera zemřelého Jacoba Nerlicha, NE Johanna Adama** (výřez DOM_D212A_s45re_img203_…; ark 1.11.1696 = 3:1:3Q9M-CSPN-QPSX).
+- li 46 (447), re 46 (204) 10–11/1698: bez Nerlich.
+- li 47 (448), re 47 (205), li 48 (449) 11/1698–1/1699 (1699 začíná li 48): bez Nerlich (li 48 dole vybledlé, částečně nečitelné).
+- re 48 (206), li 49 (450), re 49 (207) 1–4/1699: bez Nerlich (li 49 ~3/1699 kmotra „Frau Anna Constantia von Rogin(?)/Kotzin(?)“ – „von …“, ne Nerlich; re 49 dole vybledlé).
+- **li 50 (451) 4–5/1699: ČÁSTEČNĚ NEČITELNÉ** – rub prosvítá a text je přeškrtaný/přetečený inkoustem. Čitelné: ~27.4. „…Maria…, Vatter Matthes N.N., Mater Anna; Pathen Martin Hoffman …, Hedwig Hoffmanin …“; 8.5. „Maria, Vatter …, Mater Barbara; Pathen Jungfr. Maria Elisabeth …(?)ndorfin(?) …, Frau Anna Helena … Fleischhauerin(?), George … Bauer …“ – příjmení kmotry nejisté, „Nerlich“ tam nečtu; 16.5. Hans …, Vatter Hans Mader Musquetier … – bez Nerlich.
+- re 50 (208), li 51 (452) 5–7/1699: bez Nerlich.
+- re 51 (209), li 52 (453), re 52 (210) 7–8/1699: bez Nerlich (re 52 30.8. kmotra „Frau Anna Clara Langmichelin …“ = Clara Theresia Nerlich, vdaná Langemichelová; jinak bez).
+- li 53 (454), re 53 (211), li 54 (455) 10–12/1699: bez Nerlich (re 53 ~6.11. „Jungfr. Maria Elisabeth Dirbachin(?)“ – ověřeno přiblížením, ne Nerlich).
+- re 54 (212), li 55 (456), re 55 (213) 12/1699–2/1700 (1700 začíná re 55): bez Nerlich (re 54 střed a dole částečně přetečený inkoust/vybledlý – jména kmotrů jen zčásti čitelná, Nerlich nevidím).
+- li 56 (457), re 56 (214), li 57 (458) 1–3/1700 (od 27.1.1700 nová ruka, zápis o vizitaci): bez Nerlich (re 56 13.2.1700 dlouhý zápis o křtu konvertitky „Anna Juliana“ – bez Nerlich).
+- re 57 (215), li 58 (459), re 58 (216) 3–5/1700: bez Nerlich.
+- li 59 (460), re 59 (217), li 60 (461) 5–7/1700: bez Nerlich (li 59 26.5. „Jungfr. Catharina Elisabeth von Kriesenthal(?)“ – ne Nerlich).
+- re 60 (218), li 61 (462), re 61 (219) 7–10/1700: bez Nerlich (re 60 dole hustě psané vpisky, čitelné; li 61 místy vybledlé).
+- li 62 (463), re 62 (220), li 63 (464) 11/1700–1/1701 (1701 začíná re 62): bez Nerlich (li 63 místy skvrnité, jména kmotrů čitelná).
+- re 63 (221), li 64 (465), re 64 (222) 2–3/1701: bez Nerlich (li 64 ~7.3. kmotra „Jungfr. Anna Rosalia Juliana … Heinrich Michael von Kreisenthal(?) … Tochter“ – ne Nerlich).
+- li 65 (466), re 65 (223), li 66 (467) 4–6/1701: bez Nerlich (re 65 a li 65 místy vybledlé, jména kmotrů většinou čitelná).
+- re 66 (224), li 67 (468) 6–7/1701: bez Nerlich (re 66 27.6. kmotra „Frau Barbara Elisabeth, H. Frantz Julii von Kreisenthal Ven. Cap. Notarii Ehewirthin“ – ne Nerlich).
+- **re 67 (225) 7/1701: STŘED STRÁNKY ŠPATNĚ ČITELNÝ** (silně prosvítající rub; zápisy ~10.–17.7.): čitelné zlomky bez Nerlich; zcela vyloučit nelze. Ostatní zápisy (7.7., 20.7.) bez Nerlich.
+- li 68 (469), re 68 (226), li 69 (470) 7–9/1701: bez Nerlich (re 68 13.8. „Jungfrau Maria Clara des … Martini Wöberle(?) … Tochter“ – ověřeno přiblížením, ne Nerlich; li 69 dolní polovina přeškrtnutá/vybledlá – zrušený zápis).
+- re 69 (227) 10/1701, li 70 (471), re 70 (228) 11/1701 (8.11. dítě „Anna Catharina“ otce Joseph Silvester – ne Nerlich), li 71 (472) 11–12/1701 (14.12. kmotra „Catharina Hedwigis … H. Johann Gottfried Müllberger(?) … Jungfrau Tochter“ – ne Nerlich), re 71 (229) 1/1702 (7.1. „Jungfrau Clara des … Martini(?) Krieger(?) gewesenen Fischers … hinterlassene Tochter“ – ne Nerlich), li 72 (473) 1–2/1702 (22.2. „Jungfrau Catharina Elisabeth Rackowitzin(?)“), re 72 (230) 3/1702: bez Nerlich.
+- **li 73 (474, ark 3:1:3Q9M-CSPN-QL22) 23.4.1702** – křest Anna Barbara, otec Andreas Klimgche(?) rybář, matka Hedwig. „Pathen: frau Hauptmännin(?) Eva …lerin(?) gebohrne Nerlichin(?)“, Jungfrau Barbara Regina Felbingerin weyl. H. Philippi Jacobi … Amts-Secretarii nachgelassene Tochter, H. Augustinus Reismüller vicarius … Silné prosvítání rubu, příjmení manžela nečitelné („…lerin“, snad Ulerin/Ehlerin?), „Nerlichin“ čteno (?). Ořez DOM_D212A_s73li_img474_1702-04-23_Eva_geb_Nerlichin.jpg. Ostatní zápisy li 73 (27.4., 4.5., 8.5.) bez Nerlich.
+- re 73 (231) 5/1702, li 74 (475) 5–6/1702: bez Nerlich.
+- **re 74 (232, ark 3:1:3Q9M-CSPN-QGRR) 15.6.1702 – KLÍČOVÝ NÁLEZ.** Křest Catharina, otec Michael Müller, inwohner ibidem (Herrngasse), matka Anna; křtil H. Augustin Frantz Reismiller. „Patrini: tit. Herr Joannes Henricus Hueber Vicedecan. allhier; Jungfrau Catharina Barbara Eleonora, des tit. Herrn Joannis Adami Nerlich königl. undt bischöffl. Hoffrichters hinterlassene Tochter; undt Barbara, Caspari Schinck(?) inwohners hinter der Ziegelgassen uxor.“ Text dobře čitelný. Ořezy DOM_D212A_s74re_img232_1702-06-15_*.jpg. Další zápisy re 74 (23.6., 27.6.) bez Nerlich.
+- [KONEC ČTENÍ DÓMU: souvisle li 10–74 (sn. 411–475), re 10–74 (sn. 168–232) = 1/1694 – 27.6.1702. Nečteno od li 75 (sn. 476) / re 75 (sn. 233), tj. 7/1702–1710.]
+
+## D 224 (DGS 7993888, Taufen 1704–1718) – s. N vpravo = sn. N+4, s. N vlevo = sn. N+237; pořadí re 1, li 2, re 2, li 3, re 3 …; sn. 238 = s. 234 vpravo (konec knihy), sn. 5 = s. 1 vpravo („Anno 1704 den 24ten Decembris ist der Anfang in diesem neuen Taufbuch gemacht worden“)
+- re 1 (5) 24.–29.12.1704: bez Nerlich (24.12. fr. Catharina …(?) Wittib Concipistin).
+- li 2 (239), re 2 (6) 12/1704–1/1705: bez Nerlich.
+- li 3 (240) 1/1705: bez Nerlich (29.1. Jgfr. Theresia Catharina von Schliebenheim(?)).
+- re 3 (7) 1/1705: 29.1. kmotr Herr Balthasar Langmichel Gerichts Notarius; „dito Georgius Benjamin, P. Christoph Adolph(?) …, M. Esther. Pathen H. Johann Caspar Schol(t)z(?) Rhetorices Studiosus, Martin Joseph Roth(?) Tischler, fr: Anna Rosina [škrt …] Weinkin(?), gebohrne Nerlichin." (výřez) – vdaná Anna Rosina, rozená Nerlichová; manželovo příjmení nejisté.
+- li 4 (241), re 4 (8), li 5 (242) 1–2/1705: bez Nerlich (13.2. Jgfr. Catharina Elisabetha von Kriesenthalin; 18.2. H. Balthasar Langmichel …).
+- re 5 (9) 2–3/1705: 4.3. „dito Frantz Elias, P. Georg Schwartz(?) …, M. Regina. P. Rmus Dns Joachimus Franciscus Lehngrüber Canonicus et Parochus, Herr Anton Heinrich Nerlich Hofrichter, Jungfrau Mariana Kalckreuterin" (přehled). Jinak bez.
+- li 6 (243) 3/1705: bez Nerlich (16.3. H. Balthasar Langmichel Gerichts Notarius kmotr).
+- **re 6 (10) 27.3.1705 – RACHE dítě č. 4**: „Den 27. dito Maria Elisabeth, P. Herr George Anton [příjmení nevypsáno] Syndicus, M. frau Maria Elisabeth. P. Ihro Excellenz Herr Graff Nostitz Woslauischer(?) Landeshauptmann, Rmus Dns Joachimus Franciscus Lehngrüber Canonicus et Parochus, frau Catharina von Kriesenthalin Wittib." (2 výřezy). Jinak re 6 bez Nerlich.
+- li 7 (244), re 7 (11) 4/1705: bez Nerlich (14.4. Jgfr. Catharina Elisabeth von Kriesenthalin).
+- li 8 (245), re 8 (12), li 9 (246), re 9 (13) 4–6/1705: bez Nerlich; 31.5.1705 kmotra „frau Maria Elisabeth Rachin" (li 9, přehled).
+- li 10 (247), re 10 (14), li 11 (248), re 11 (15) 6–8/1705: 25.6. „… anstatt H. Anton Heinrich Nerlich Bischöfl. Hofrichter, Fräule Helena Charlotta gebohrne von Kloppen(?)" (li 10); 9.7. fr. Catharina von Kriesenthalin kmotra (re 10); 31.7. „frau Constantia Nerlichin Hofrichterin" (li 11); jinak bez Nerlich.
+- li 12 (249), re 12 (16), li 13 (250), re 13 (17) 8–10/1705: 10.8. kmotr „Herr Anton Heinrich Nerlich Bischöfl. Hofrichter" (li 12); 14.9. „frau Constantia Nerlichin Hofrichterin" (li 13); 24.9. „frau Clara Theresia von Mattuschkin zu Breslau" (re 13; C. T. Langemichelová, znovu vdaná za Mattuschku); 22.8. fr. Catharina Ursula Lambin(?) – ne Nerlich. Žádná Catharina Nerlich.
+- li 14 (251), re 14 (18), li 15 (252), re 15 (19) 10–11/1705: 23.10. „fr: Anna Francisca Kalckreuter, fr. Constantia Nerlichin Hofrichterin, H. Hauptmann Menge(?)" (re 14); 17.10. Jgfr. Catharina Elisabeth von Kriesenthalin; jinak bez Nerlich. [D224 souvisle přečteno: re 1–15 (sn. 5–19), li 2–15 (sn. 239–252) = 24.12.1704 – 15.11.1705]
+- li 16 (253), re 16 (20), li 17 (254), re 17 (21) 11/1705–1/1706: 16.12.1705 „dito Joannes Joseph, P. H. Paul Wüst(?) Advocat, M. frau Anna Margaretha; frau Maria Elisabeth Rachin, frau Anna Constantia Nerlichin Hofrichterin, H. Alexander Kirchner(?) Stadtvoigt" (re 16); 29.12. „frau Maria Elisabeth Rachin" (li 17); 8.1.1706 „dito Johann Joseph, P. Hanß Adam Nerlich B. und Schneider, Mater Catharina. P. Herr George Anton Rach Syndicus, Samuel Weiner(?) Binder, Jungfrau Mariana Francisca Kalckreuterin" (re 17) – dítě krejčího Adama Nerlicha (jiná větev; Rache kmotrem). 
+- li 18 (255), re 18 (22), li 19 (256), re 19 (23) 1–3/1706: bez Nerlich (14.1. Jgfr. Catharina Elisab. von Kriesenthalin; 8.2. Jgfr. Catharina Elisabeth von Kriesenthalin).
+- li 20 (257), re 20 (24), li 21 (258), re 21 (25) 3–4/1706: bez Nerlich; 13.4. „frau Maria Elisabeth Rachin" kmotra (re 21); 12.3. fr. Catharina von Eisenberg(?).
+- li 22 (259), re 22 (26), li 23 (260), re 23 (27) 4–6/1706: 18.4. „… H. Benjamin Schmid Kauffmann, frau Constantia Nerlichin Hofrichterin" (li 22); 20.4. Herr Anton George Rach Syndicus kmotr (li 22); jinak bez Nerlich.
+- li 24 (261), re 24 (28), li 25 (262), re 25 (29) 6–8/1706: 26.6. Jgfr. Catharina Elisabeth von Kriesenthalin; 4.8. „… P. Herr Anton Heinrich Nerlich Bischöfl. Hofrichter, Herr Ignatz Maximilian Ernstleben Königl. Ambts Advocat, Ihro Hochwürd. Gnaden fräul. Judith von Nostitz(?)" (re 25); jinak bez Nerlich.
+- li 26 (263), re 26 (30), li 27 (264), re 27 (31) 8–9/1706: 24.8. dvojčata Gärtner – kmotr Herr George Anton Rach Syndicus (re 26); 17.9. „Carl Joseph, P. Christian Petersen(?) Bürger, M. Barbara Eleonora; P. Adm. Rdus Dns Matthaeus Wasser(?) Parochus in Grambschütz, titl. Herr Anton Heinrich Nerlich Bischöfl. Hofrichter, frau Maria Elisabetha Aloysia Rachin" (re 27); jinak bez Nerlich.
+- li 28 (265), re 28 (32), li 29 (266), re 29 (33) 9–10/1706: 25.9. „… Adm. Rdus Dns Thomas Wache(?) Vicarius, Herr George Anton Rache(?)" (li 28); 27.9. „frau Constantia Nerlichin Hofrichterin" (li 28); jinak bez Nerlich.
+- li 30 (267), re 30 (34), li 31 (268), re 31 (35) 10–12/1706: bez Nerlich (23.10. Jgfr. Catharina Rosalin(?); 8.11. Jgfr. Catharina Clara Pasbin(?); 8.12. Jgfr. Catharina Genovefa von Schliebenheim). [D224 souvisle: re 1–31, li 2–31 = 24.12.1704 – 18.12.1706]
+- li 32 (269), re 32 (36), li 33 (270), re 33 (37) 12/1706–1/1707: bez Nerlich (12.1.1707 Jgfr. Catharina Elisab. von Kriesenthalin; 15.1. Jgfr. Catharina Elisabetha von Kriesenthalin).
+- li 34 (271), re 34 (38), li 35 (272), re 35 (39) 1–3/1707: 2.2. Jgfr. Catharina Elisab. von Kriesenthalin; 27.2. „Antonius Ignatius, P. Herr Ferdinand Frantz Fuchs(?) Contributions Einnehmer, M. Anna Joanna; P. Herr George Anton Rach Syndicus, Herr Johann Frantz von Eisenberg, frau Anna Constantia Nerlichin Hofrichterin" (re 35); 4.3. dvojčata – „frau Maria Elisabetha …(?) Rachin" (re 35). Žádná Catharina Nerlich.
+- li 36 (273) 3/1707: bez Nerlich (13.3. „Ihro Excellenz frau Sibilla Catharina Baronessin von Haslingen …").
+- **re 36 (40) 19.3.1707 – RACHE dítě č. 5**: „Den 19. Abends Joseph Georg Anton, Parens titl. Herr George Anton Rach Syndicus, Mutter frau Maria Elisabetha Aloysia. Pathen Ihro Excellenz Herr Graff Nostitz Woslauischer Landeshauptmann, Ihro Hochwürden Herr Joachim Frantz Lehngrübner Praelat und Pfarrer, frau Anna Francisca Kalckreuterin(?)." (2 výřezy) – Catharina v. Kriesenthal tentokrát NENÍ kmotrou.
+- li 37 (274) 3–4/1707: bez Nerlich.
+- re 37 (41) → li 38 (275) 14.(?)4.1707: „dito Joseph Anton Johann Tiburtius, Parens titl. Herr Frantz Anton Jüngling(?) Königl. Ambts Concipist, Mater frau Maria Clara gebohrne Nerlichin. Pathen Rmus Dns Christophorus Ambrosius Erben(?) Canonicus et Concionator, Herr Anton Heinrich Nerlich Bischöfl. Hofrichter und Notarius, frau Eleonora Ernstlebin" (2 výřezy) – Maria Clara Nerlich provdaná Jüngling(?); otec nevěsty neuveden.
+- li 38 (275), re 38 (42) 4–5/1707: bez dalších Nerlich.
+- li 39 (276) 5–6/1707: 3.6. „Frantz Anton, P. Johann … Schneider(?), Mater Eva Rosina; frau [nad řádkem Catharina] Constantia Nerlichin Hofrichterin, Herr Frantz Anton Jüngling(?) Königl. Ambts Concipist, H. Andreas Frantz Kalckreuter des Raths" – manželka Hofrichtera, ne naše Catharina.
+- re 39 (43), li 40 (277) 6/1707: 29.6. „frau Maria Elisabetha Rachin" kmotra; bez dalších Nerlich.
+- re 40 (44), li 41 (278), re 41 (45) 6–7/1707: bez Nerlich.
+- li 42 (279), re 42 (46), li 43 (280) 7–9/1707: 29.7. „frau Maria Elisabetha Rachin" kmotra (re 42); 5.8. „Joannes Joseph, P. H. Paul Wüst(?) Königl. Ambts Advocat, M. Eva Margaretha; Herr George Anton Rach Syndicus, Herr Alexander Kirchner von Eisenberg(?) Stadtvoigt, frau Anna Constantia Nerlichin Hofrichterin" (re 42); jinak bez Nerlich.
+- re 43 (47), li 44 (281), re 44 (48) 9/1707 (4.–26. 7bris): re 44 21.9. Joannes Mattheus, kmotři „Rmus Dnus Joachimus Franciscus Lehngrübner Praepositus et Parochus ad St. Nicolaum, Herr Andreas Joseph … (?), frau Constantia Nerlichin(?) …“; jinak bez Nerlich, bez Catharina N.
+- li 45 (282), re 45 (49), li 46 (283), re 46 (50), li 47 (284), re 47 (51), li 48 (285), re 48 (52), li 49 (286) 30.9.1707–12.1.1708: bez Nerlich (6.11.1707 kmotr „Herr Frantz Anton Jüngling(?) Königl. Ambts Concipist“, re 46 – manžel Marie Clary N.).
+- re 49 (53) 1/1708: **18.1.1708** „Den 18. dito Maria Elisabetha, Parens Adam Ulrich(?) bürger und …(?), Mater Anna Catharina [REVIZE po 13.10.1710: tento písař píše velké N jako „Ul“ – stejně v „Anton Heinrich Nerlich“ ve stejném zápise; otec je tedy pravděpodobně Adam Nerlich(?), krejčí, tj. týž jako „Hanß Adam Nerlich, Schneider“ 8.1.1706], Pathen Jungfrau Mariana Rackoffin(?), frau Catharina Elisab(eth) … (?), … Herr Anton Heinrich Nerlich bischöfl. Hofrichter“ (výřez D224_re49_img53_…).
+- li 50 (287), re 50 (54) 1–2/1708: bez Nerlich.
+- li 51 (288), re 51 (55), li 52 (289) 2–3/1708: bez Nerlich. (re 51 3.3.: otec Zacharias Leopold Zwiegel(?) Königl. Ambts Advocat, matka Barbara Clara – ne Nerlich. li 52 13.3.: Catharina Eleonora, otec Michel Ulrich(?) bürger und …becker; kmotra „frau Catharina Elisabetha v(on) … gebohrne von Kriesenthalin“ – ne Nerlich.)
+- re 52 (56), li 53 (290) 3–4/1708: bez Nerlich.
+- re 53 (57) 11.4.1708: Johann Michael, otec Paul …, matka Barbara Eleonora; kmotr „Herr Anton Heinrich Nerlich bischöfl. Hofrichter“.
+- li 54 (291) 4/1708: bez Nerlich.
+- re 54 (58) 28.4.1708: „Anna Maria, Vatter Adam Ulrich(?) bürger und Tischmacher, Mater Anna Maria; Pathen frau Constantia Nerlichin Hofrichterin, frau Anna Francisca Marcella … Wittib, Hanß George Gamper(?) bürger und Tischmacher“. POZOR: příjmení otce psáno podobně jako „Nerlich“ 18.1.1708 (re 49) – čtení 18.1. proto jen Nerlich(?).
+- li 55 (292), re 55 (59), li 56 (293), re 56 (60) 5–6/1708: bez Nerlich.
+- li 57 (294) 26.6.1708: „Anna Maria, Vatter Michel Weber(?) … Mutter Anna; Pathen frau Constantia Nerlichin Hofrichterin, frau Anna Francisca Marcella … Wittib, Ihro Hochwürden Herr Joachim Franciscus Lehngrübner …“.
+- re 57 (61) **9.7.1708**: „Den 9. dito Maria Eleonora Constantia Margaretha, Vatter p. titul Herr Frantz Anton Jünger(?) Königl. Ambts Concipist, Mutter frau Maria Clara; Pathen frau Eleonora Catharina …lebin(?) Wittib, frau Catharina(?) Constantia Nerlichin Hofrichterin, Ihro Hochwürden Herr Christophorus Ambrosius … (?)“. (Výřezy D224_re57_img61_…)
+- li 58 (295), re 58 (62), li 59 (296) 7–8/1708: bez Nerlich (li 58 17.7.: matka „frau Catharina Elisabetha gebohrne von Kriesenthal(?)“, manželka Daniela Ignatia von …; kmotra „frau Eleonora Catharina …lebin Wittib“).
+- re 59 (63) 2.9.1708: kmotr „p. titul Herr Anton Heinrich Nerlich bischöfl. Hofrichter“ (vedle Ihro Excellenz frau Dorothea Gräfin von Nimbsch(?)).
+- li 60 (297), re 60 (64) 9/1708: bez Nerlich.
+- li 61 (298), re 61 (65), li 62 (299) 9–10/1708: bez Nerlich.
+- li 62→re 62 (299/66) 25.10.1708: Joannes Josephus, otec Hanß Christoph Frantz(?) …; kmotři „p. titul Herr George Anton Kirster(?) Hauptmann, H. Georg Bra…, frau Maria Clara Jüngerin Concipistin, anstatt der frau Maria(?) Constantia Nerlichin Hofrichterin“.
+- re 62 (66), li 63 (300), re 63 (67) 10–11/1708: jinak bez Nerlich (li 63 11.11.: kmotra „frau Catharina Elisabetha von …(?) gebohrne v. Kriesenthal“).
+- li 64 (301) 28.11.1708: kmotra „frau Maria Elisabetha Aloysia Rachin(?) Syndicin“; jinak bez Nerlich.
+- re 64 (68), li 65 (302) 11–12/1708: bez Nerlich.
+- re 65 (69), li 66 (303), re 66 (70) 12/1708–1/1709 (rok 1709 začíná li 66): bez Nerlich (li 66 11.1.1709 kmotra „frau Maria Elisabetha Rachin Landes-Syndicin“).
+- **li 67 (304) 1/1709 (cca 20.–28.1.): VELKÁ ČÁST NEČITELNÁ** – inkoust na filmu chybí (střed a pravá část stránky; kontrastní úprava nepomohla). Čitelné zlomky: „… Tobias …, Mutter … Clara(?) …, Pathen Herr Georg Tobias Anton …, frau Eva Margaretha …“; „23. … Joannes Ignatius …, Mutter Anna Rosina …, Rmus Dnus Martinus Erbel(?) Parochus …, frau Maria Barbara …“; „24. … Thomas …, … Catharina …“; „… Anna Eleonora, Vatter … Mutter Anna Catharina(?), Pathen Jungfrau Anna Barbara …“. Nerlich nelze ani potvrdit ani vyloučit. (výřez D224_li67_img304_…)
+- re 67 (71), li 68 (305) 1–2/1709: bez Nerlich (li 68 1.2.1709 kmotr „Herr Antonius Henricus Nerlich bischöfl. Hofrichter“ – ověřeno přiblížením; dítě Antonius, otec George …, matka Anna Justina).
+- re 68 (72), li 69 (306), re 69 (73) 2–3/1709: bez Nerlich.
+- li 70 (307) 2.–20.3.1709: bez Nerlich až po poslední zápis →
+- **li 70 (307) + re 70 (74) 20.3.1709 – NÁLEZ**: „Den 20. dito Franciscus Josephus, Vatter Gottfried Läufer(?) bürger und Tischmacher, Mutter Dorothea, Pathen H. Matthes Martius bürger | und Weißgerber(?), Herr George Seutschel(?) bürger und Mälzer, Jungfrau Catharina Barbara Nerlichin.“ Bez jména otce. ark: li 70 = 3:1:3Q9M-CS6H-89M9-N, re 70 = 3:1:3Q9M-CS6H-89MZ-H. (výřezy D224_li70_img307_… a D224_re70_img74_…)
+- re 70 (74) 27.3.1709: „Eva Rosina, Vatter H. Paul Wüst Königl. Ambts Advocat, Mutter frau Anna Margaretha; Pathen frau Anna Constantia Nerlichin Hofrichterin, frau Anna Maria …(?) von …, Ihro Gnaden Herr Johann Friedrich Graff(?) von …“.
+- li 71 (308) 3–4/1709: bez Nerlich.
+- re 71 (75) 15.4.1709: Catharina Rosina, otec Martin …; kmotra „frau Anna Constantia Nerlichin Hofrichterin“; jinak bez.
+- li 72 (309) 4/1709: bez Nerlich (světlé skvrny na snímku, text ale čitelný).
+- re 72 (76) 4.5.1709: kmotra „frau Anna Constantia Nerlichin bischöfl. Hofrichterin“; jinak bez.
+- li 73 (310) 13.5.1709: kmotr „Herr George Anton Rach Landes Syndicus“; jinak bez Nerlich.
+- re 73 (77) 19.5.1709: Antonius Coelestinus, otec Herr Anton Weigand Rector ad St. Nicolaum, matka Anna Maria; kmotři „Herr Anton Heinrich Nerlich Stadt Glogau Syndicus und bischöfl. Hofrichter, Herr Frantz Anton Jünger Königl. Ambts Concipist, frau Anna Francisca Marcella …(?) Wittib“.
+- li 74 (311) 5/1709: bez Nerlich.
+- re 74 (78) 5–6/1709: bez Nerlich.
+- li 75 (312) 9.6.1709: Antonius Abraham, otec H. Johann Abraham …, matka Eva Rosina; kmotři „Herr Antonius Heinrich Nerlich Syndicus und bischöfl. Hofrichter, Herr Andreas Rackoff des Raths Senior, frau Maria Clara Jüngerin Concipistin“.
+- re 75 (79) 6/1709: 2× kmotra „frau Maria Elisabetha Aloysia Rachin Landes Syndicin“; jinak bez.
+- li 76 (313), re 76 (80), li 77 (314), re 77 (81), li 78 (315), re 78 (82) 7–8/1709: bez Nerlich. (re 77 26.7.: kmotra „frau Catharina Elisabetha von Thalwentzel(?) gebohrne von Kriesenthal“.)
+- li 79 (316), re 79 (83) 8/1709: bez Nerlich.
+- li 80 (317) 4.9.1709: kmotra „frau Anna Elisabetha Aloysia, Herrn George Anton Rachs Landes Syndici frau“; jinak bez Nerlich.
+- re 80 (84), li 81 (318), re 81 (85) 9–10/1709: bez Nerlich; kmotři „frau Maria Clara Jüngerin Concipistin“ (re 81 nahoře), „frau Maria(?) Elisabetha Rachin Landes Syndicin“ (re 81, 30.9.), „Herr Frantz Antonius Jünger Concipist“ (re 81 dole).
+- li 82 (319), re 82 (86), li 83 (320), re 83 (87), li 84 (321), re 84 (88), li 85 (322), re 85 (89), li 86 (323) 10–12/1709: bez Nerlich.
+- re 86 (90) 12/1709–1.1.1710 („Ende des 1709. Jahres“, rok 1710 začíná re 86 dole): bez Nerlich.
+- li 87 (324), re 87 (91) 1/1710: bez Nerlich. Vpisky drobným písmem dole na obou stránkách (li 87: 22.1. Helena Jacobina Theresia, rodiče …; re 87: kmotři šlechtického dítěte – Helena Charlotta …, General Tobias Freyherr von Haßlingen, Gräfin … von Franckenberg, Eleonora von Stoppin) jen ČÁSTEČNĚ ČITELNÉ; slovo Nerlich v nich nevidím.
+- li 88 (325), re 88 (92), li 89 (326) 1–3/1710: bez Nerlich.
+- re 89 (93) ~20.3.1710: Josephus Benjamin, otec Herr … Gottfried(?) …; kmotra „frau Anna Constantia Nerlichin Hofrichterin“; jinak bez.
+- li 90 (327) 4/1710: bez Nerlich.
+- re 90 (94) 13.4.1710: kmotra „frau Maria Elisabetha Rachin(?)“; jinak bez Nerlich.
+- li 91 (328) 18.–29.4.1710: 3× kmotra „frau Anna Constantia Nerlichin Hofrichterin“ (18.4. Magdalena Constantia, otec p. titul Herr Andreas Frantz Rackoff des Raths; 21.4. Joannes Josephus, otec Herr Paul Joseph Wüst Königl. Ambts Advocat; ~29.4. Antonius, otec Martin …). Jinak bez.
+- re 91 (95), li 92 (329) 4–5/1710: bez Nerlich.
+- re 92 (96), li 93 (330), re 93 (97) 5–6/1710: bez Nerlich.
+- li 94 (331) 17.6.1710: Anna Elisabetha, otec George …; kmotr „Herr Antonius Henricus Nerlich bischöfl. Hofrichter, Syndicus et Notarius“. Dále pozn. „NB“: dodatečně zapsané křty od 25.1.1710 (provedené jiným knězem) – v nich bez Nerlich.
+- re 94 (98), li 95 (332) 2–7/1710: bez Nerlich.
+- re 95 (99), li 96 (333) 7/1710: bez Nerlich.
+- **re 96 (100) 2.8.1710**: „dito aus Glogau das Kindt Joannes Jacobus Ignatius, Vatter p. titul Herr Franciscus Antonius Jünger Königl. Ambts Concipist, Mutter frau Maria Clara gebohrne Nerlichin; Pathen Ihro Hochfreyherrliche Gnaden Herr Johann Ferdinand Baron von …(?) auf …(?), Herr Anton Heinrich Nerlich bischöfl. Hofrichter und Syndicus dahier, frau Eleonora Catharina …lebin(?) Wittib Bürgermeisterin.“ ark 3:1:3Q9M-CS6H-89MH-9. (výřezy D224_re96_img100_…)
+- li 97 (334), re 97 (101) 8/1710: bez Nerlich.
+- li 98 (335) 21.8. a ~9.9.1710: 2× kmotra „frau Anna Constantia Nerlichin Hofrichterin“; jinak bez.
+- re 98 (102), li 99 (336) 9/1710: bez Nerlich.
+- **re 99 (103) 22.9.1710 – RACH, dítě 6**: „Den 22. Septembris aus Glogau das Kindt Maria Elisabetha, Vatter p. titul Herr George Anton Rach Landes Syndicus, Mutter frau Maria Elisabetha gebohrne Nerlichin; Pathen frau Clara Theresia von Mattuschkin gebohrne Nerlichin, frau Anna Francisca …ingerin(?) … Secretarin, Ihro Excellenz H. Johann Ludwig Graf v. Nostitz Landeshauptmann des Fürstenthumbs Glogau, anstatt Ihro Excellenz gestanden Ihro Hochwürden H. Carl Ferdinand Schneider(?) zur Zeit Administrator der Pfarrkirchen(?) …“ ark 3:1:3Q9M-CS6H-89MH-D. (výřezy D224_re99_img103_…)
+- li 100 (337), re 100 (104) 9–10/1710: bez Nerlich (re 100 2.10.: matka „frau Catharina Elisabetha gebohrne von Kriesenthal“, otec Daniel Ignatius von Thalwentzel(?) V. Capituli Notarius).
+- **li 101 (338) 13.10.1710**: „Den 13. Octobris aus Glogau das Kindt Catharina Hedwigis, Vatter Adam Nerlich(?) bürger und Schneider, Mutter Anna Catharina; Pathen frau Anna Francisca Marcella …(?) Wittib, frau Catharina Elisabeth …(?) Wittib(?), …, p. titul Herr Anton Heinrich Nerlich Syndicus und bischöfl. Hofrichter.“ Příjmení otce podtrženo/přepsáno, písař píše N jako „Ul“ → Nerlich(?). ark 3:1:3Q9M-CS6H-89MM-F. (výřez D224_li101_img338_…)
+- re 101 (105), li 102 (339), re 102 (106) 10–11/1710: bez Nerlich (re 101 ~3.11.: dítě Catharina, otec Adam …(?) Schaffer zu …, matka Elisabetha – ne Nerlich).
+- li 19 (353) 30.3.–19.4.1694: bez
+- ARK: re16=206 VSDL-C, re17=207 VSDL-L, re18=208 VSDL-4, re19=209 VSD2-R, re20=210 VSD2-G, re21=211 VSD2-2, re22=212 VSD2-X, re23=213 VSD2-M, li18=352 VSD6-1, li20=354 VSDZ-T, li23=357 VSDZ-5, li24=358 VSDZ-2 (prefix 3:1:3Q9M-CS64-); D209: 220=3Q9M-CSPF-LSJQ-7, 223=LSJ3-D, 466=LSJN-Q; D212A: 165=3Q9M-CSPN-QPWP, 410=3Q9M-CSPN-QGS6 (Frau Eleonora Catharina verwittibte Frau Burgermeisterin Hempelin(?) 30.3. – ne Nerlich)
+=> D 212A 1693 souvisle sn. 159–167 a 403–410: žádný křest dítěte J. A. Nerlicha.
+=> D 209 souvisle 12/1689–12/1692 (sn. 217–239 a 448–471): žádný křest dítěte J. A. Nerlicha; Nerlich jen jako kmotry (č. 30/1690, č. 60/1690, č. 17/1692).

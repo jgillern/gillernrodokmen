@@ -13,7 +13,13 @@ Pravidla:
 - **Nic nekupuj, neobjednávej ani neodesílej.**
 - Mezi snímky dělej pauzu 5–10 vteřin. Nic hromadně nestahuj.
 - Čti v plném rozlišení.
-- **ZA Opava** dnes jednou ukázal „DOČASNĚ BLOKOVÁNO“. Když se to stane znovu, přestaň s ním pracovat a pokračuj jinde. Neobcházej to.
+- **ZA Opava (digi.archives.cz, images.archives.cz):** na tomto archivu smí v jednu chvíli pracovat jen jeden pomocník. Ten archiv teď používá zadání Dvorce, proto **úkol 3 (Staré Město) dělej až po něm**, nebo ho po dohodě s Janem vynech. Postup proti zablokování:
+  1. dlaždice obrazu načítej po jedné, ne souběžně (čekat na onload, asi 40 ms pauza);
+  2. rozměry snímku ber z objektu `Z` prohlížeče (`Z.imageW`, `Z.imageH`, `Z.imagePath`), nezkoušej dlaždice naslepo;
+  3. čti v asi ¼ rozlišení a plné rozlišení ber jen na ověřované řádky;
+  4. do adresy nepřidávej žádné parametry;
+  5. mezi snímky dělej pauzu 5–10 s;
+  6. při nápisu „DOČASNĚ BLOKOVÁNO“ nebo dlaždici přesně 256 × 256 na okraji okamžitě přestaň a 30–60 minut nic neposílej.
 
 **Proč – co už je doloženo:**
 - **Christoph Giller** (zapsán † 17. 4. 1704 v 98 letech, tedy * asi 1606) koupil 16. 3. 1646 na hradě Šternberku dědičnou rychtu v **Hořejších Kunčicích (Kuntzendorf)** u Deštného jako „deß Richters Eÿdam von Heidenpiltsch“, zeť bílčického rychtáře **Lorentze Bartsche**. Jeho manželka **Susanna Bartschová** byla * asi 1618, † 1681/82.

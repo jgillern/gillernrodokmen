@@ -3,6 +3,36 @@
 > Archiv dřívějších verzí celkového plánu. **Neplatí** – obsahuje přežité údaje (např. „Pominetz“, rychtář „asi 1606“, „Karel Josef vyřešen“, Dvorečtí „bez vazby“). Platí jen [README.md](README.md).
 
 
+## Předchozí tabulka a „Co z výsledků vyplyne“ (do 29. 11. večer)
+
+### Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Nerlichové o generaci výš)
+
+Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku.
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2c | Roudno sirotčí sn. 7–130 (oddíly 1590–1618, platby 1620–1646) | 2 | velmi nízká | velký | FamilySearch | Opus | nové, k zadání |
+| 2d | Šternberk – matriky 1640–1670 (sňatek koláře Christopha Gillgera 12/1650, křty jeho dětí; Gillerové před 1646, sahají-li matriky tak daleko) | 2 | nízká | střední | ZA Opava (až po kroku 9) | Opus | nové, k zadání |
+| 3b | Hlohov před 1646 – existují v katalogu FS starší knihy (křest Johanna Adama, sňatek Adama × Hedwig)? Dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | nové, k zadání |
+| 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání (krok 3 hotov) |
+| 6b | Hentschel o generaci výš: odkud Marcus Augustinus (ingrosista 1662) a rodné jméno Anny Reginy – sv. Matěj pohřby 1633–1664 a 1665–1683, kmotr „Joannes Hentschel“ 1662; tisk (Google Books – CAPTCHA řeší Jan) | 4c | nízká | střední | FamilySearch, tisk | Opus | volitelné |
+| 7b | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 (kde sloužil? šematismy, křty jeho dětí z 1. manželství) | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
+| 8 | **Komorní panství 1743–1749 – 2. kolo** (`zadani_lokalni_komorni_panstvi_kolo2.md`): jen zbytky – Pardubicko a Zbirožsko z velké části prošly už 22. 11. (č. 659, 661); zbývá Žebrák O, Lázně Bohdaneč 1747–1749, Rohovládova Bělá O, pražské obory Bubeneč a Hvězda, Týnec n. L. | 1 | velmi nízká | velký | ARON, eBadatelna, AHMP | Opus | **připraveno** |
+| 9 | **Lilienfeld – kdy se přídomek poprvé objeví:** Ignác Leopold Giller (* 1771 Dvorce, × 1803 Tršice, děti 1803–1805, úmrtí) a otec Augustin – „v. Lilienfeld“ před rokem 1822? K tomu jen pohřby Dv I 1 5/1734–1740 (Gillerové) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník; pauza 20–30 s mezi snímky) | Opus | **připraveno** (`zadani_lokalni_lilienfeld_predomek.md`; ZA Opava jen tento pomocník) |
+| 10b | **Otec Franciscus Gillera ze Dvorců** (děd Ignáce Leopolda „v. Lilienfeld“): kniha kupních smluv Dvorců 1743–1776 (DGS 5121115) – převody domu č. 31 a „Frantz Giller der Ältere“; syn Christiana st. Franz Ignatz? | 3a | nízká | malý | FamilySearch | Opus | volitelné |
+| 13 | **Zatím nezařazení – zbytek** (Franz Anton, Franz Niklas, pruští baroni, vídeňská větev) | 6 | nízká | malý | – | – | zatím nespuštěno (Jan rozhodne o pořadí) |
+
+**Co z výsledků vyplyne:**
+- **2:** v prošlých knihách negativní – původ rychtáře otevřený, hledá se dál (2b); Balcar jen domněnka. (Původně: Borž ano → osoby 8196 a 8197 doloženy, ve W11–W45 může být i Balcarův otec. Giller v Bílčicích nebo v jiném oddílu před 1646 → víme, kde se narodil Christoph Heinrich, a Lilienfeldové odpadají. Ne → původ rychtáře odložit, dokud nebude text listu z roku 1700.
+- **3:** zápis nazve Hanse Adama synem radního Adama → o generaci výš. Ne → Adam zůstává pravděpodobný.
+- **4:** splněno – Karel Josef doložen (1724).
+- **5:** místo určeno → víme, kterou matriku číst; přibudou předci 2054–2055.
+- **6:** jisté příjmení a farnost z rejstříku → cílené čtení jedné farnosti. Nic → Vratislav dál nečíst.
+- **7, 8:** rodné jméno Johanny → hledat její rodinu, tam sňatek i Josefův křest. Nic → navrhnout další online cesty (viz níže), nic neuzavírat.
+- **9:** přídomek až po roce 1805 → pozdní osvojení (o dalším postupu u Lilienfeldů rozhodne Jan). Už před rokem 1800 → odhad zvednout.
+- **12:** lilie ve štítu → „lilie mohou být narážka“, odhad o trochu výš. Nejsou → „erb je jiný“ platí celé.
+
+
 ## Hotové kroky celkového plánu (stav 29. 11. 2026)
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

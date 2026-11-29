@@ -27,32 +27,56 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 - Kde žil rychtář před 1646: Bílčice u tchána 60 %, Dvorce a okolí 15 %, jinde 25 %.
 - Maximiliánův sňatek: polovina váhy leží v knihách, které se nedochovaly (Winzig, Wohlau 18 %), nebo v místech, která neumíme pojmenovat (32 %). Další čtení far „po okolí“ nemá smysl, jen plošné rejstříky.
 
-## Návrh dalších kroků – aktualizace 29. 11. 2026 (po výstupu Nerlichové o generaci výš)
+## Úvaha po úplném soupisu (29. 11. 2026 večer)
 
-Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku.
+Podklad: soupisy [audit_tema1_maximilian.md](audit_tema1_maximilian.md) a [audit_tema2_nejstarsi_linie.md](audit_tema2_nejstarsi_linie.md) – co je doloženo, co se online prověřilo a jak důkladně, co ne.
+
+**Téma 1 – Maximilián, Johanna, Josef.**
+- Polabí a Volovsko jsou prošlé velmi důkladně, často dvakrát; další plošné čtení far tam přinese málo.
+- Proč přes 40 far nic nedalo? Jsou tři vysvětlení, která se dosud netestovala:
+  - **(a) Vojenská služba.** Bratr Friedrich přešel asi 1741/43 do rakouského vojska, když Slezsko připadlo Prusku. Pokud Maximilián sloužil také, oddavky a křty dětí jsou ve **vojenských (plukovních) matrikách**, ne ve farních. Pluk ukážou roční rejstříky dvorské válečné rady 1740–1749 – jsou online (Hungaricana) a nečetly se.
+  - **(b) Knihy, které chybějí jen na FamilySearch:** Hlohov – městská fara a sv. Mikuláš 1736–1757 (rodina matky Nerlich/Rache), Winzig, Lissa. Že se „nedochovaly“, je u nich jen nepřímý závěr. Ověřit v polských archivech online.
+  - **(c) Johannina rodina mezi kmotry.** Alžběta, dcera poděbradského lesmistra Jana Hoffmanna, byla kmotrou dvakrát (1754, 1756). Mohla to být Johannina sestra – to by vysvětlovalo i to, jak se Slezan roku 1749/50 dostal do služby u Poděbrad. Netestováno (domněnka).
+- **Josef:** v letech 1766–1784 není doložen nikde. Je-li to proto, že sloužil u vojska, uvádějí kmenové listy jeho **rodiště** – to by rozřešilo i místo sňatku rodičů.
+
+**Téma 2 – nejstarší linie.**
+- Christoph Heinrich, Marianna a Christian se narodili **před rokem 1646**, tedy tam, kde rodina žila před Kunčicemi. Matriky z té doby v okolí nejsou, odpověď mohou dát jen pozemkové a sirotčí knihy, rodinné vazby (ručitel Hampel) a jmenovci Gillerové v kraji.
+- **Nejlevnější možný „rozhodující“ krok:** ověřit, zda není online text šlechtického listu z roku 1700 (Saalbuch CV v Národním archivu, opis ve vídeňském spisu 1721). Bývá v něm původ a zásluhy otce. Nic neobjednávat – jen zjistit, zda je digitalizován.
+- Nepřečtené zůstaly zápisy kunčické gruntovní knihy 1637–1646 a těla kunčického oddílu berounské knihy – rychtář se tam mohl objevit ještě před koupí (svědek, ručitel, věřitel).
+- Nevyužitá stopa: **Joannes Carolus Giller „Moravus Altstadiensis“** (Olomouc 1652, * asi 1635) – Giller z „Altstadtu“ jen o generaci mladší než rychtář. Dále Jeremiáš Giller v Jaktaři (1657/1676), Urban …iler v Opavě (1646/1650), Jacob „gilgen“ ve Vítkově (1651), kolář Gillger ve Šternberku (1650).
+
+## Návrh dalších kroků – aktualizace 29. 11. 2026 (po úplném soupisu obou témat)
+
+Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevřené kroky; hotové jsou v [historie.md](historie.md) a v deníku. Pořadí v rámci tématu = doporučené.
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2c | Roudno sirotčí sn. 7–130 (oddíly 1590–1618, platby 1620–1646) | 2 | velmi nízká | velký | FamilySearch | Opus | nové, k zadání |
-| 2d | Šternberk – matriky 1640–1670 (sňatek koláře Christopha Gillgera 12/1650, křty jeho dětí; Gillerové před 1646, sahají-li matriky tak daleko) | 2 | nízká | střední | ZA Opava (až po kroku 9) | Opus | nové, k zadání |
-| 3b | Hlohov před 1646 – existují v katalogu FS starší knihy (křest Johanna Adama, sňatek Adama × Hedwig)? Dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | nové, k zadání |
-| 5 | **Heysiger – nejdřív určit „Brig“** (Brieg u Hlohova = Brzeg Głogowski, nebo Břeh?): rejstřík FamilySearch (Heysiger, Heisig, Heissig, Heusig) Hlohov a okolí 1640–1680; katalog knih pro Brieg, Kr. Glogau | 4b | střední (35 %) | střední | FamilySearch | Sonnet, čtení Opus | k zadání (krok 3 hotov) |
-| 6b | Hentschel o generaci výš: odkud Marcus Augustinus (ingrosista 1662) a rodné jméno Anny Reginy – sv. Matěj pohřby 1633–1664 a 1665–1683, kmotr „Joannes Hentschel“ 1662; tisk (Google Books – CAPTCHA řeší Jan) | 4c | nízká | střední | FamilySearch, tisk | Opus | volitelné |
-| 7b | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 (kde sloužil? šematismy, křty jeho dětí z 1. manželství) | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
-| 8 | **Komorní panství 1743–1749 – 2. kolo** (`zadani_lokalni_komorni_panstvi_kolo2.md`): jen zbytky – Pardubicko a Zbirožsko z velké části prošly už 22. 11. (č. 659, 661); zbývá Žebrák O, Lázně Bohdaneč 1747–1749, Rohovládova Bělá O, pražské obory Bubeneč a Hvězda, Týnec n. L. | 1 | velmi nízká | velký | ARON, eBadatelna, AHMP | Opus | **připraveno** |
-| 9 | **Lilienfeld – kdy se přídomek poprvé objeví:** Ignác Leopold Giller (* 1771 Dvorce, × 1803 Tršice, děti 1803–1805, úmrtí) a otec Augustin – „v. Lilienfeld“ před rokem 1822? K tomu jen pohřby Dv I 1 5/1734–1740 (Gillerové) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník; pauza 20–30 s mezi snímky) | Opus | **připraveno** (`zadani_lokalni_lilienfeld_predomek.md`; ZA Opava jen tento pomocník) |
-| 10b | **Otec Franciscus Gillera ze Dvorců** (děd Ignáce Leopolda „v. Lilienfeld“): kniha kupních smluv Dvorců 1743–1776 (DGS 5121115) – převody domu č. 31 a „Frantz Giller der Ältere“; syn Christiana st. Franz Ignatz? | 3a | nízká | malý | FamilySearch | Opus | volitelné |
-| 13 | **Zatím nezařazení – zbytek** (Franz Anton, Franz Niklas, pruští baroni, vídeňská větev) | 6 | nízká | malý | – | – | zatím nespuštěno (Jan rozhodne o pořadí) |
+| T1-1 | **Chybějící slezské knihy – jsou online jinde?** Hlohov městská fara a sv. Mikuláš (O, N 1736–1757), Winzig kat. i ev. (1713–1765), Wohlau 40. léta, Lissa O 1750; szukajwarchiwach, metryki.genealodzy.pl, Matricula, AAWr | 1 | střední (že něco je) | velký | polské archivy online | Sonnet | nové |
+| T1-2 | **Dvorská válečná rada 1740–1749 a Hoffinanz 1740–1745 – roční rejstříky G/Gi/Gy:** Maximilián a Friedrich Giller → pluk → plukovní matriky | 1 | nízká až střední | velký | Hungaricana | Opus | nové |
+| T1-3 | **Kmotři jako klíč k Johanně:** rozbor všech kmotrů a svědků 1750–1797 (cloud) + rodina lesmistra Jana Hoffmanna (děti, sňatky dcer, pohřby, kde sloužil před 1729) | 1 | nízká | velký | repozitář, eBadatelna | cloud + Opus | nové |
+| T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Sonnet → Opus | nové |
+| T1-5 | Dvorský a státní kalendář 1742–1747 a 1749 – lovecké a lesní oddíly | 1 | nízká | střední | ANNO, Google Books | Sonnet | nové |
+| T1-6 | Stínava – pohřby 1728–1744 (kandidátka Johanna Nerlichová * 1724) | 1 | nízká | střední | FamilySearch | Opus | nové |
+| T1-7 | Zbylé slezské mezery: Nisa křty 1744–1749 (zbytek), Hlohov sv. Mikuláš D 227/D 228 (vložky), Prausnitz O 1746–1749, Krnov rejstřík O 1740–1749 | 1 | nízká | velký | FamilySearch, ZA Opava | Opus | nové |
+| T1-8 | Komorní panství 1743–1749 – zbytky (`zadani_lokalni_komorni_panstvi_kolo2.md`) | 1 | velmi nízká | velký | ARON, eBadatelna, AHMP | Opus | připraveno |
+| T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |
+| T1-10 | „Fořt z Ostrova“ 1752 – benátecké panství (Čilec, Zdonín) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
+| T2-1 | **Text šlechtického listu 1700 – je online?** Saalbuch CV (105) a majestátní knihy NA, ÖStA RAA 143.33 a 143.35 – jen ověřit digitalizaci, nic neobjednávat | 2, 3b | nízká | rozhodující | NA, ÖStA (katalogy) | Sonnet | nové |
+| T2-2 | **Kunčice před koupí:** kunčická gruntovní kniha (DGS 7253013) zápisy 1637–1646 celé + berounská kniha, kunčický oddíl fol. 541–587 celý | 2 | nízká až střední | velký | FamilySearch | Opus | nové |
+| T2-3 | **Gillerové v kraji 1600–1680:** kde je „Altstadiensis“ (1652) a matriky toho Starého Města; Jeremiáš Giller (Jaktař 1657/1676); Urban …iler a Barbara vdova po Jacobu Gillenovi (Opava 1638–1650); Jacob gilgen (Vítkov 1651) | 2 | nízká | velký | ZA Opava, FamilySearch | Opus | nové |
+| T2-4 | Rodinné vazby kolem roku 1646: ručitel Michel Hampel (oddíl „Michael Hampels Waisen“ Bílčice rozebrat), Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí, Bílčice W150–W293 (pozůstalost Lorentze Bartsche) | 2 | nízká | velký | FamilySearch | Opus | rozšířeno |
+| T2-5 | Dvorce, kupní kniha 1648–1665 (DGS 5119866, sn. 95–366): Gillerové ve Dvorcích, Christoff Keller po 1646 | 2, 3a | nízká | střední | FamilySearch | Opus | nové |
+| T2-6 | Moravský Beroun, matrika Dv VIII 1 (1651–1680): nejsou tam přece jen křty mladších rychtářových dětí a kmotři? | 2 | nízká | velký | ZA Opava (po kroku T3-1) | Opus | nové |
+| T2-7 | Šternberk – matriky 1640–1670 (kolář Gillger 1650, starší Gillerové) | 2 | nízká | střední | ZA Opava (po T2-6) | Opus | nové |
+| T2-8 | Dvorská válečná rada 1630–1646, rejstříky G – služba ve švédské válce (intimace 1726) | 2 | nízká | střední | Hungaricana | Opus | nové |
+| T3-1 | Lilienfeld – kdy se poprvé objeví přídomek (`zadani_lokalni_lilienfeld_predomek.md`) | 3b, 3a | vysoká | malý až střední | ZA Opava (jediný pomocník) | Opus | připraveno |
+| T3-2 | Otec Franciscus Gillera ze Dvorců (kupní kniha 1743–1776) | 3a | nízká | malý | FamilySearch | Opus | volitelné |
+| T4-1 | Heysiger – nejdřív určit „Brig“ | 4b | střední | střední | FamilySearch | Sonnet / Opus | k zadání |
+| T4-2 | Hlohov před 1646 (katalog FS) + dómské pohřby 1650–1678 | 4a | nízká | střední | FamilySearch | Sonnet / Opus | k zadání |
+| T4-3 | Hentschel o generaci výš | 4c | nízká | střední | FamilySearch, tisk | Opus | volitelné |
+| T6-1 | Zatím nezařazení – zbytek | 6 | nízká | malý | – | – | nespuštěno, rozhodne Jan |
 
-**Co z výsledků vyplyne:**
-- **2:** v prošlých knihách negativní – původ rychtáře otevřený, hledá se dál (2b); Balcar jen domněnka. (Původně: Borž ano → osoby 8196 a 8197 doloženy, ve W11–W45 může být i Balcarův otec. Giller v Bílčicích nebo v jiném oddílu před 1646 → víme, kde se narodil Christoph Heinrich, a Lilienfeldové odpadají. Ne → původ rychtáře odložit, dokud nebude text listu z roku 1700.
-- **3:** zápis nazve Hanse Adama synem radního Adama → o generaci výš. Ne → Adam zůstává pravděpodobný.
-- **4:** splněno – Karel Josef doložen (1724).
-- **5:** místo určeno → víme, kterou matriku číst; přibudou předci 2054–2055.
-- **6:** jisté příjmení a farnost z rejstříku → cílené čtení jedné farnosti. Nic → Vratislav dál nečíst.
-- **7, 8:** rodné jméno Johanny → hledat její rodinu, tam sňatek i Josefův křest. Nic → navrhnout další online cesty (viz níže), nic neuzavírat.
-- **9:** přídomek až po roce 1805 → pozdní osvojení (o dalším postupu u Lilienfeldů rozhodne Jan). Už před rokem 1800 → odhad zvednout.
-- **12:** lilie ve štítu → „lilie mohou být narážka“, odhad o trochu výš. Nejsou → „erb je jiný“ platí celé.
+**Pořadí na ZA Opava (vždy jen jeden pomocník):** T3-1 → T2-6 → T2-7 (a část T1-7 Krnov).
 
 ## Fable doporučuje přestat (jen doporučení – rozhoduje Jan; zatím se jen nespouští nová zadání)
 Tschammer a Gallas (stojí na rodopisu 1884, který se u otce mýlí); akt 1707 (nejspíš opis listu 1700, chyba roku); šternberské purkrechtní a bruntálské knihy; Lilienfeld – rukopisy fondu Zukal a prodej domu 1644; Stínava 1748–1750; další fary „po okolí“; Georg Anton syn/zeť; Karel Josef (otec doložen 1724); Moravice („Gellerle“, jiná rodina).

@@ -1,0 +1,508 @@
+# Audit tématu 1: Maximilián – Johanna – Josef (stav repozitáře k 29. 11. 2026)
+
+Audit jsem dělal jen čtením souborů, nic jsem neměnil. Čísla „č.“ jsou čísla řádků deníku (`data/research_log.md`). Položky 761–783 a 792–966 jsou v dílčích denících `data/badani/2026-11-2x-*/denik.md` a `README.md`. Klíče typu `n_1750_…` jsou záznamy v `zaznamy.json` a `prepisy.json`.
+
+Jistotu značím takto:
+- **D** – doloženo,
+- **P** – pravděpodobně,
+- **H** – domněnka.
+
+Co sám vyvozuji a v souborech výslovně není, značím **[moje úvaha]**.
+
+Hlavní zdroje auditu:
+- deník č. 498–1030,
+- dílčí deníky 753–966,
+- `STAV.md`,
+- `osoby.py` (osoby 128, 129, 256, 257, 512, 513),
+- `rod_gillernu.json` (profily sourozenců),
+- revize Fable 1–8 (`revize_maximilian*_fable.md`, `revize_rod3`, `revize_plan*`),
+- `data/badani/2026-11-25 … 2026-11-29-*`,
+- `archivni_dotazy.md`,
+- plán `2026-11-29-plan-celkovy`.
+
+---
+
+## A. Co je zjištěno
+
+### A1. Maximilián (Maximilianus Joseph Emanuel) – datované události 1719–1789
+
+| Datum | Událost a doslovné jádro zápisu | Doklad | Jistota |
+|---|---|---|---|
+| 4. 3. (?) 1719 | **Křest v Krehlau** (dnes Krzelów, Kr. Wohlau). Rodiče: Carl Heinrich v. Giller, „Erb Herr auf Hamer“, a Catharina Barbara Eleonora roz. Nerlichová. Kmotři: Friedrich Wilhelm v. Giller (Camer Buchhalter v Lehnici, Břehu a Volově), Carolina v. Gillerin („Hauptmanin von Preichau“), Frantz Valentin Klinge (purkmistr Winzigu). Den je čten s otazníkem. | `n_1719_giller_maximilian`; FS DGS 8244728 sn. 435; č. 601 | D (zápis). Totožnost s českým Maximiliánem P→D: trojí jméno, jména dětí, bratr Friedrich „z Hammeru“ (č. 631, 648) a závěť 1777. |
+| 1719–1737 | V pohřbech Krehlau není, v dětství tedy nezemřel. | č. 613 | D |
+| 10. 9. 1736 | Pohřeb matky (44 let). Měsíc předtím porodila poslední dítě. Maximiliánovi bylo 17 let. | `z_1736_krehlau_giller_catharina_barbara`; č. 692 | D |
+| 1736–1750 | V Krehlau se jako ženich, otec ani kmotr nevyskytuje. Platí to jen pro čitelné strany, část knihy je vybledlá (viz B). | č. 613, 638, 645, 646, 672, 673, 688 | D (negativní, s mezerami) |
+| 1742/43–1748 | Otec Carl Heinrich je pruským soudním komisařem („Giller auf Hammer“) pro Wohlau–Steinau. Roku 1748 ho vystřídal Bibra. | č. 614, 832, 840 | D (otec) |
+| 9/1747 | Strýc Franz Joseph je „gewesener Erbherr auf Ober Krehlau“, ale ještě žije v Krehlau. | č. 646 | D |
+| 24. 11. 1747 | Sestra Maria Josepha Elisabeth se v Krehlau vdává za Philippa Augusta Nohu von Schwarzenfeld, radního ve Volově. Maximiliánova účast jako svědka doložena není. | `o_1747_krehlau_giller_maria_josepha`; č. 645, 687, 769, 900 | D |
+| 12/1749 | Horní (a Prostřední?) Krehlau drží Ertel. | č. 646 | D |
+| **23. 1. 1750** | **Nejstarší český doklad.** Bor Bobnický (farnost Nymburk). „Maximilian Jozef Emanuel von Gyller **Jagr**“, matka Anna Johanna, „Parentes Liberi“. | `n_1750_giller_anna_alexia`; Nymburk 07 sn. 47; č. 535, SOL-04 (č. 722) | D |
+| 22. 2. 1750 | Na stejném dvojlistu je Jan Wulman (?), pozdější „fořt z Ostrova“. | č. 800 | D (souvislost s Gillerem H) |
+| 1751 | 31. 5. kmotr „Maximilian Jozef Gyrl (?) Jagr“; 25. 8. „Jozef Gyller z Boru“; 25. 9. křest dcery Marie Johanny Constantie („homines Liberi“). | č. 666; `n_1751_giller_maria_johanna` | D |
+| **16. 7. 1752** | Chleby: svědek „P. Jozef Giller **Forzst z Wostrowa**“. Ostrov se zatím ztotožnit nepodařilo. | `n_1752_chleby_josef_giller_ostrov`; č. 784, 789, 799, 980 | D (zápis); ztotožnění s Maximiliánem P |
+| 15. 9. a 12/1752 | „Johana Manželka P. Jozefa Gillera Forsta z Boru Bobnickyho“. Jde o první výslovné označení manželství. | `n_1752_bobnice_johana_gillerova`, `n_1752_chleby_johana_gillerova`; č. 784 | D |
+| 29./30. 1. 1753 | Křest syna Františka Ludvíka Alexandra. Otec zapsán jako „Pan Jozef de Giller Jagr z Boru“ (č. 651 čte „Jan Jozef“), „oba Swobodny“. | `n_1753_giller_frantisek_ludvik` | D |
+| 6/1753 | Personální soupis panství podle Kopeckého a Hellicha: „Maximilián Josef z Gilernu, **myslivec polní** v Bohnicích“. Ve stejném soupisu je lesní pojezdný Baltazar Clanner. | č. 635, 762 | D (tisk podle pamětních listin) |
+| 8/1753–3/1754 | Přesun z Boru do Hradištka. V březnu 1754 je v Boru už fořt Ferdinand Richter. | č. 651 | D |
+| 20./23. 6. 1754 | Hradištko: „Praenobilis Dnus Josephus Maximilianus Emanuel de Güllern, venator seu vulgo obrforst Hradistiensis“. Kmotra Alžběta, dcera lesmistra Jana Hoffmanna. | `n_1754_gillern_maria_elisabeth_juliana`; č. 651 | D |
+| 1/1756 | Sadská 05 sn. 142: „Maximiliani Emanuelis de Güller … Obrforst Hradistiensis“. Kmotrou opět Alžběta Hoffmannová. | `n_1756_giller_marie_terezie` | D |
+| 1757–1761 | Kladruby n. L. (císařský hřebčín). Tituly: 1757 „Sylvanus Cladrubiensis“ a „Officialis Caesareus Venatorum (?)“, 1758 „officialis Silvarum“, 1759 „Sylvarum Hippo-Vivariensium off.“, 1761 „Venator Aulicus“. 27. 10. 1757 svědek u Gönttnerových, 1758 kmotr. Svědci kolem rodiny: Lambottová, Pailloux, Schültz, vdova Maria Maximiliana Bukovská. | `n_1757_…`, `n_1759_…`, `n_1761_…`; č. 535, 707, 914, 916, 931 | D |
+| 1761–1766 | Čelákovice a Čelákovský Hrádek, „Venator Aulicus“. V letech 1761–1767 se tu nenarodilo žádné další dítě. Kmotrovství: Maximilián 1763, 1765, 1766, Johanna 1761 a 1764, dcera Anna 1764–1766. | č. 535, 666 | D |
+| 1766 → 1782 | Nadlesní („nejvyšší myslivec“) komorního panství Poděbrady. Nástup roku 1766 je doložen jen literaturou (Kopecký 1924, s. 86, pozn. „býval revírníkem v Bobnicích“). Přímé zápisy od 1769/70 (nejistě), 23. 4. 1771 svědek „Perillustris D. Josephus de Giller“ (= otec), 1777–1778 „Josephus / Maximilianus Giller (Killer) Supremus Venator“, Vavák 1774 a 8. 5. 1780. | č. 512, 527, 576, 618, 619, 620, 635, 844 | D |
+| 4. 10. 1777 | **Závěť Karla z Rache** (Hlohov). Maximilián je mezi dětmi Cathariny Barbary roz. Nerlichové: „Maximilian v. Giller, Kayserl. Königl. ForstMeister oder Leib Jäger bey Chottusitz oder Collin in Böhmen“. | `j_1777_hlohov_zavet_rache`; č. 967, 968 | D |
+| 1778, 1783 | Česká finanční prokuratura inv. 1199: dědictví 2 400 zl. po strýci Karlu z Rache a 1 000 rýnských tolarů po sestře Filipíně (Vratislav). Archivní spisy samotné jsou nepřečtené. | `j_1778_…`, `j_1783_…`; č. 958–962 | D (katalog a vyhláška) |
+| 11. 10. 1781 | Jediný výskyt titulu „L. Baronis“: „Eleonora filia Perill. D. Maximiliani L. Baronis de Giller“. | `n_1781_klanner_marie_anna`; č. 506, 573, 1023 | D (titul je zdvořilostní, P) |
+| 18. 2. 1782 | Umírá manželka Johanna. Maximilián odchází z Poděbrad, nástupcem je Böser. Literatura (Kopecký, Háj 1909) chybně píše o jeho smrti roku 1782. | č. 619, 635 | D |
+| 4. 11. 1783 | Brandýs: „Perillustris Dominus Maximilianus de Giller Silvarum præfectus“ se žení s Terezií Holaubsovou (?), „Liberi“. Sirotčí správce Schmidl je svědkem. | `o_1783_giller_holaubsova`; č. 639, 644, 779, 845 | D |
+| 4.–5. 10. 1784 | Stará Boleslav: svědek „**Ferdinandus** Maximilianus de Gilern Ven. Praefect. in Dom. Caes. Brand.“, poslal za sebe varhaníka Ferdinanda Maternu. | `n_1784_stboleslav_gillern_svedek`; č. 639, 877 | D (jméno „Ferdinandus“ viz E) |
+| 1785–1789 | Stará Boleslav: kmotrovství dcery Johanny 1785–1786, Terezie 1787 a jeho samého 1. 4. 1789. Prášek uvádí dům č. 120 (později č. 14) v Brandýse 1787–1798. Šematismus 1789 ho vede jako nadlesního v Brandýse. | č. 639, 664, 723, 759 | D |
+| 17. 2. 1789 | Přítomen sňatku Halíř × Gelle spolu se „slečnou Jeanne (?)“ (asi dcerou Johannou). | `o_1789_stboleslav_gillernove_pritomni`; č. 664 | D |
+| **7. 6. 1789** | **Úmrtí** ve Staré Boleslavi č. 1: „Urozeny Wladika Pan Maximilian z Gillernu … dobře zaslaužily Oberforst“, zapsán věk 78 let (podle křtu asi 70), horká zimnice. Zaopatřil P. Franc. Knobloch. | `z_1789_gillern_maximilian`; č. 642 | D |
+| 1790–1793 | Vdova Terezie je kmotrou ještě 16. 6. 1790 a 26. 12. 1793. Pozůstalost: NA, Zemský soud V 157, kart. 856 (1790–1791). | č. 642, 730, 779 | D (pozůstalost jen katalog) |
+
+### A2. Johanna – všechny výskyty
+
+V žádném zápisu není rodné příjmení ani „nata …“. Doklad: č. 1023, kde je kontrolováno 14 zápisů, a `audit-johanna.md`.
+
+| Datum, místo | Forma | Doklad |
+|---|---|---|
+| 23. 1. 1750 Bor | „M. Anna Johanna“, „Parentes Liberi“ | Nymburk 07 sn. 47 |
+| 25. 9. 1751 Bor | „M. Maria Johanna **homines Liberi**“. Dřívější čtení „Pominecz/Pominetz“ revize vyvrátila. | č. 652→665, 666, 1023 |
+| 15. 9. 1752 Bobnice; 12/1752 Chleby | manželka fořta Josefa Gillera z Boru | č. 784 |
+| 9. 1. 1753 Budiměřice | svědkyně při křtu dítěte Kurkových | č. 777 |
+| 30. 1. 1753 | „M: Johanna, oba Swobodny“ | `n_1753_…` |
+| 8/1753 Bobnice | kmotra | `n_1753_bobnice_…` |
+| 5/1754 a 23. 6. 1754 Hradištko | svědkyně; „Maria Johanna“ | č. 651 |
+| 1/1756 Hradištko | „Matris Dnae Mariae Johannae Parent. Liberorum“ | Sadská 05 sn. 142 |
+| 1757, 1759, 1761 Kladruby | „Conthoralis ejus Joannae“, 1761 „ambo liberi“. V květnu 1760 svědkyně „Perill. Dna Joanna de Güller“. | č. 535, 655 |
+| 12. 9. 1761, 1764 Čelákovice; 9. 2. 1766 Čelákovský Hrádek | svědkyně a kmotra; matka („Parentum Liberorum“) | č. 666 |
+| 1772–1779 Poděbrady | kmotrovství (5×, výčet v č. 707) | č. 707 |
+| **18. 2. 1782 Poděbrady** | „Perillust. D[omi]na Johanna de Gillern, Conthoralis Perillust. D[omi]ni Maximiliani Venatorum Supremi Praefecti“, katolička, **59 let** (věk je ve sloupci Annorum, ověřeno), hřbitov u sv. Kříže, „in Suburbio Eccles.“. Vychází narození 19. 2. 1722 – 18. 2. 1723. | `z_1782_gillern_johanna`; č. 505, 834, 888 |
+
+Závěry o Johanně:
+- **D:** nikdy není zapsána jako šlechtična; oba manželé jsou osobně svobodní (Liberi).
+- **P:** byla matkou všech deseti dětí z let 1750–1766.
+- **P:** byla matkou Josefa (`osoby.py` 257 „prob“). Rod3 2.4 to odhaduje na asi 80 %. Přímý doklad chybí.
+- Revize 5 (5.3) považuje tvary „Anna Johanna“ a „Maria Johanna“ za písařovo přenesení jména dítěte. Jmenovala se tedy nejspíš prostě Johanna.
+
+### A3. Josef (náš předek) – výskyty
+
+| Datum | Událost | Doklad | Jistota |
+|---|---|---|---|
+| 1771 a 9. 8. 1772 | Kandidáti na Josefa: „Perillustris D. Josephus de Giller“ (1771) je spíš otec (č. 620). „Perillustris D. Josephus Hiller“ (1772) je buď otec, nebo syn. | č. 620, 707 | H |
+| asi 9/1784 | početí Františka (výpočet, ne zápis) | – | – |
+| 5. 6. 1785 | Poděbrady č. 56: křest Františka Josefa, matka Anna Kochová. Dodatkem zapsán otec „de Güller Joseph venator“, dítě legitimováno sňatkem. | `n_1785_giller_frantisek`; č. 503 | D |
+| **12. 6. 1786** | Poděbrady 33, fol. 4: „D. Josephus de Giller **filius D. Maximiliani de Giller supremi Venatoris**“, svobodný, **48 let**, × Anna Kochová. Matka ani rodiště nejsou uvedeny. Na téže straně je 31. 8. 1786 i invalida Josef Killar, rovněž „48 let“. | `o_1786_giller_kochova`; č. 503, 584, 665, 860, 959 | D (otec); věk není nezávislý údaj |
+| 1. 10. 1787 | křest Anny Rozálie, otec „Josephus Giller venator“ | č. 502 | D |
+| 21. 3. 1788 | Býchory: kmotra „Anna Güllerowa, Mysliwcowa“ | č. 720, 948 | P |
+| 17. 10. 1789 → 18. 8. 1798 | Fořt v Býchorech č. 11 (komorní panství Kolín, fara Ovčáry). 7. 11. 1789 kmotrem jako „Jozef Emanuel de Gillern, forst“. Děti 1789–1797; syn Josef Emanuel † 9. 5. 1790. | č. 530, 720, 721 | D |
+| **2. 2. 1799** | Býchory č. 11: „Pan Jozef z Gillern, Mysliwec a dworník (?)“, **52 let**, souchotiny (?) | `z_1799_gillern_josef`; č. 536 | D |
+| 1798 | NA, Zemský soud VII A 385 (poručenství „Josef z Gillern“), jen katalog | č. 730 | D (katalog) |
+
+Věkové údaje a rozpory:
+- Věk 52 při úmrtí dává narození 3. 2. 1746 – 2. 2. 1747.
+- Věk 48 při sňatku dává 13. 6. 1737 – 12. 6. 1738. Tento údaj ale není nezávislý: Killar má na téže straně stejný věk (č. 665, revize 6 6.1, revize 8 S10).
+- Bratr Franz zemřel 1817 v 70 letech, což dává také 1746/47. Aspoň jeden z obou věků je tedy o rok až dva vedle.
+- Platí okno **1744–1749** (plán 29. 11.).
+- Otci kněz při úmrtí přičetl 8 let. Věky v těchto knihách jsou proto nespolehlivé (č. 642).
+- Při starším okně by Johanně bylo 14–16 let (2026-11-26-desate-kolo). Mladší okno sedí na její věk.
+- Rozestupy křtů 1750–1761 (15–24 měsíců) dávají před lednem 1750 místo pro dvě děti, asi v polovině 1748 a na přelomu 1746/47. Sňatek by z toho vycházel asi na rok 1745 (revize 6, 6.2) [úvaha revize].
+- Čelákovická díra 1761–1766 byla ověřena a dítě v ní není (č. 666). Josef se tedy nenarodil 1753–1756 (č. 651) ani 1761–1767 (č. 666).
+
+### A4. Děti Maximiliána a Johanny (vše D)
+
+| Dítě | Narození a křest | Poznámka |
+|---|---|---|
+| Anna … Barbora | 23. 1. 1750 Bor | Prostřední jméno je nečitelné, „Alexia“ odvoláno (č. 644, 651). Kmotra 1764–1766. |
+| Marie Johanna Constantia | 25./26. 9. 1751 Bor | |
+| František Ludvík Alexandr | 29./30. 1. 1753 Bor | „Ludovicus de Gyller“ 1770, „Franciscus de Hiller“ 1773 (?) |
+| Marie Alžběta Juliana | 20./23. 6. 1754 Hradištko | |
+| Marie Terezie | 1/1756 Hradištko (Sadská) | † 2. 10. 1762, 6 let |
+| Marie Eleonora | 23. 4. 1757 Kladruby | × Jan Křtitel Clanner (sňatek 2–12/1780, místo nenalezeno); † 10. 9. 1820 Pardubice |
+| Marie Filipína Jenovéfa Karolína | 20. 1. 1759 Kladruby | „herula“ 1781 |
+| Jan Křtitel | 16./17. 1. 1761 Kladruby | Nejspíš totožný s „Fridericus Rudolphus junior“ † 31. 1. 1762 Čelákovice (č. 655, 666). |
+| Jan Bedřich Karel Vilém Vít | 9./10. 2. 1766 Čelákovský Hrádek | † 16. 5. 1766 |
+| **Josef (Emanuel)** | před 1750 | viz A3 |
+| ? Franz | asi 1747 (podle věku 70 let při úmrtí 24. 1. 1817 v Malejovicích) | Revize 6: samostatný syn 45 %, totožný s Františkem Ludvíkem 45 % (č. 556; revize 4, 6.5). |
+| ? Anna „starší“ | – | 17. 5. 1759 svědkyně sňatku v Kladrubech („Virgo Anna filia Perill. Dni Maximiliani“). Anně z roku 1750 by bylo 9 let, mohla tedy existovat starší dcera (č. 707, 722, 782). H |
+
+### A5. Sourozenci Maximiliána a kde žili
+
+Podklady: křty v Krehlau (č. 601, 613, 684, 685, 692) a závěť 1777 (č. 967, 968).
+
+| Sourozenec | Údaje | Stopa |
+|---|---|---|
+| Johann Christoph (Friedrich) 1711 | † 1719 | – |
+| **Alexander** | Jaro 1727 kmotr „der junge Herr vom Hammer Alexander von Giller“ (P syn Carla Heinricha). Křest 1710–1714 nenalezen. | Jméno Alexander dostal syn Maximiliána (1753). |
+| **Carl Wilhelm Vitus** 15. 6. 1714 | 1729 kmotr, další osud neznámý | Revize 4: byl-li dědicem on, vysvětlovalo by to Maximiliánův odchod. |
+| Maria Philippina Francisca 1715 | † 1718 | – |
+| **Maria Josepha Elisabetha** 1717 | × 24. 11. 1747 Noha von Schwarzenfeld (Volov); 1777 žije | Volov má mezeru v katolických křtech 1722–1755 (č. 769). |
+| Friedrich Bernhard Anton 1720 | † 1724 | – |
+| Maria Carolina Friderica 1722, Maria Catharina Theresia 1723 | zemřely v dětství | – |
+| **Johann Friedrich Rudolph** 29. 12. 1724 | = kapitán / major **Friedrich (Jan Bedřich) baron z Gillernů**, IR 15 (Pallavicini). Doložen 7/1751 jako granátnický nadporučík s dovolenou do Vratislavi; „H. 1753“; 1756 „dient 13 J.“ (od asi 1743); 1770 „dient 28½ Jahr“ (od asi 1741). Do roku 1753 sloužil u neznámého pluku, v IR 43 není (č. 714). × 17. 2. 1765 Pardubice Anna Nefka/Neška. 1771 Platz-Major Velký Varadín, 1777 žije. | č. 631, 648, 710, 711, 714, 728, 932 |
+| Maria Victoria 1726, Maria Catharina Hedwig 1731, Maria Scholastica 1733, Maria Sophia 1734 | další osud neznámý; nejspíš jde o Charlotte a Philippine ze závěti pod jinými jmény (č. 968) | – |
+| Joannes Nepomucenus 31. 8. 1728 | P syn | – |
+| **Ignác** | 1736 kmotr „Friedrich Igna[…] Giller“, 28. 6. 1739 kmotr „Ignatius Antonius Giller“ (oba výslovně synové pána na Hammeru). Rok 1738 opraven na 1739 (č. 828). 1777 „Ignatz v. Giller“ v **Nise**; 8. 11. 1784 kmotr v zastoupení „in Silesia Incola M…(Misnie?)“. Křest nenalezen. | č. 672, 695, 827, 828, 967 |
+| **Ernst Heinrich** 22. 1. 1730 | 1749 vstup do pruského pluku Tauentzien; 1773–1789 velitel granátnického praporu v Nise; † 1792 Královec | č. 593, 665 |
+| Charlotte | × poručík dragounů (von Maxel?) | závěť |
+| Philippine | Vratislav, svobodná, † před 1783 | závěť; č. 964 |
+| I…a Clara Susanna 10. 8. 1736 | † 23. 9. 1736 | č. 692 |
+
+Další příbuzní, kteří mohou sloužit jako vodítka:
+- Strýc Franz Joseph (Ober-Krehlau) × Leonora Hedwig Klinge (Winzig).
+- Strýc Johann Christoph (Preichau, Rettkau); jeho děti Joseph Anton (1751 kmotr ve Stínavě, č. 983) a Maria Anna Friderica × Unruh (č. 816–820).
+- Otcův bratranec Carl Ludwig × 5. 2. 1743 Trachenberg Johanna Leonora, dcera † Joanna Carla Eberta (?), radního ve Winzigu (č. 650).
+- Otcův bratranec Karel Josef (Vídeň, bankovní deputace 1746–1760; † 11. 8. 1762).
+- Otcův bratranec Friedrich Wilhelm II. (IR 43, Lucemburk, † nejpozději 5. 5. 1750, č. 729).
+- Rodina Racheových a Nerlichových v Hlohově (č. 963, 987, 1019).
+
+### A6. Lidé kolem rodiny po roce 1750 (kmotři, svědci, nadřízení)
+
+- **Bor 1750–1753:** Anna Hollanová (Bobnice), Ludmila Kudlová, Pavel Antoš (rychtář z Netřebic, fara Činěves), Kateřina Baštecká, František Kurka (rychtář z Budiměřic), panna Terezie Knoblochová z Nymburka. Dostupné doklady mezi nimi a Johannou žádné příbuzenství neukazují (č. 651, 777, 872, 876, 878).
+- **Hradištko 1754 a 1756:** Alžběta, dcera Jana Hoffmanna, poděbradského lesmistra „Praefectus venationum“. Hoffmann zemřel před 16. 4. 1756 (č. 843).
+- **Kladruby 1757–1761:** Anna Schültzová (manželka ředitele v Semíně), M. M. Lambottová, Guillaume Pailloux, vdova Maria Maximiliana Bukovská, Antonín de Puckowsky, Jan Heidler (zástupce Friedricha).
+- **Čelákovice:** děkan Jeník z Gemsendorfu, Ursula Josepha Jeníková, Jan Jablonský.
+- **Nadřízení a kolegové:**
+  - lesmistr Hoffmann, po něm 1756–1766 Šebestián von Stroh;
+  - nejvyšší lovčí Clary-Aldringen, fakticky Leopold Kinský, k tomu Toussaint a císař František Lotrinský;
+  - ředitel Rausenbach a hejtman Opelt;
+  - Baltazar Clanner, lesní Poděbrad a Kolína od asi 1747;
+  - v Brandýsu lesmistr Josef Kalivoda (1746–1753) a Aroh (od 1753).
+
+  Doklady: č. 632, 665 (N5), 762, 869, 980.
+
+### A7. Hlavní rozpory a nejistá místa
+
+1. Věky: Maximilián 78 proti 70, Josef 48 proti 52, Franz 70, Johanna 59 (viz A3).
+2. Literatura uvádí Maximiliánovu smrt roku 1782. Matrika dokládá rok 1789 (č. 619 → 635, 642).
+3. Jméno „Josef“ u Maximiliána v letech 1752–1753 a 1777–1778 a „Ferdinandus“ roku 1784. Ztotožnění „fořta z Ostrova“ s ním je proto jen P.
+4. Rok vstupu Friedricha do služby: 1741 (č. 710) nebo 1743 (č. 648), dříve uváděno 1745/46.
+5. Datum úmrtí Carla Heinricha „26. 10. 1752“ je jen z literatury (č. 690).
+6. Kladrubská Anna 1759 v devíti letech jako svědkyně sňatku.
+7. Prášek uvádí držbu domu do roku 1798, tedy po Maximiliánově smrti (č. 723).
+
+---
+
+## B. Inventář toho, co už bylo online prověřeno
+
+Zkratky metod:
+- **S** – souvislé čtení originálu,
+- **V** – výběr nebo sondy,
+- **R** – jen rejstřík (jmenný index),
+- **K** – jen katalog nebo inventář,
+- **T** – fulltext tisku nebo OCR.
+
+### B1. Slezsko – rodný kraj (Volovsko, Stínavsko, Hlohovsko)
+
+| Místo / farnost | Kniha, film, DGS | Roky | Metoda | Výsledek, mezery | č. |
+|---|---|---|---|---|---|
+| **Krehlau** – křty | D526, DGS 8244728 sn. 399–496 | 1707–8/1736 | S | Křest 1719, sourozenci. Roky 1720–1736 místy rozpité. Nečitelné části 1710–1714 (sn. 416, 421 L, 415 P, 417 L, 420 L), 1724–1730 (sn. 457, 463 L, 464 L). | 601, 684, 685, 687, 692 |
+| Krehlau – křty | D527a, DGS 8244729 (P sn. 6–55, L 204–253) | 8/1736–1752 | S (několikrát) | Bez Maximiliána a Josefa. Asi polovina stran 1736–1743 a čtvrtina celkem vybledlá. **Nečitelné:** sn. 39–41 (P, 1745/46, střed sn. 40 asi 6 křtů), 234–235, dolní třetina 234, dolní polovina 237, horní polovina 253, horní polovina 41. **Na filmu chybí levé strany 5/1741–1742** („Tomo … fol. 3–7“). Strany 1736–1742 doplněny v č. 672 a 829. | 613, 638, 645, 646, 672, 673, 676, 680, 829 |
+| Krehlau – sňatky | D525b, DGS 8244728 sn. 281–296 | 8/1715–1735 | S | bez Gillera | 684 |
+| Krehlau – sňatky | D527B, DGS 8244729 (P sn. 184–194, L sn. 377–392) | 1736/38–1759 | S (několikrát, s úpravou obrazu) | Jen sňatek sestry (1747). **Nečitelné:** sn. 188, 381, 382 (asi 1742–1745; třetí zápis na sn. 382 snad „… Jäger (?)“), část sn. 384, střed sn. 192. Pravé strany 1741 nenalezeny, levé 1749 nejisté. sn. 194 je 20. 4. 1752. | 613, 638, 645, 667, 673, 680, „puvod-johanny/krehlau“ |
+| Krehlau – pohřby | D525c, DGS 8244728 sn. 337–354 | 1718–1737 | S | Maximilián tu není | 613, 692 |
+| Krehlau – pohřby 1736–1780 a 2. filmování 1990 | DGS 8018561, 7769311 | 1736–1780 | **nedostupné z domu** (FamilySearch jen ve středisku nebo přidružené knihovně); mikrofiše 6305669–71 | – | 645, 808 |
+| Krehlau – jmenný rejstřík FS k DGS 7769311 | | křty 1736–1773, sňatky 1736–1759, pohřby 1736–1780 | R (s předložkou, podle křestních jmen) | Bez ženicha Maximiliána, bez nevěsty Johanny, bez otce Maximiliána nebo Emanuela. **Sňatky 1743: indexovány jen 4 (I, II, X).** Ze sňatků 1742–1744 je 12 z 26 indexováno jen z druhé, nestránkované knihy. Rejstřík vynechal křest a pohřeb z roku 1736 (pokrývá novou knihu). „Joanna von Lepin“ 1743 vyřešena jako cizí osoba (č. 699). | 687, 688, 698, 699 |
+| Krehlau – originály v AAWr | MB.289.TR.a (sňatky 1736–1759), MB.289.TF.a (křty 1736–1773) | – | K (bez skenů) | Dotaz na cenu odeslán 23. 11. Objednávka podle pokynu z 27. 11. odložena. | 674, 676, 680, 681 |
+| Wischütz | D1244/1245, DGS 8245851 | 1719–1758 | S | bez Gillerů | 613, 808 |
+| Hammer – evangelíci | farnosti Gimmel, Winzig, Kunzendorf (před 1766) | 1737/38, 1746/47 | K | Obraz pro Josefova léta nenalezen | 795 |
+| **Winzig** (katolíci) | FS a AAWr | – | K | FS má knihy až od 1766, AAWr od 1879. Knihy 1708/1713–1878, které uvádí soupis 1902, jsou „zřejmě ztraceny“. | 650, 674, `audit-johanna` |
+| **Wohlau/Volov** | katolické sňatky; pohřby D 1320-2, DGS 8241013 | sňatky jen 1685–1722; pohřby 1/1745–3/1756 | K / S (pohřby) | Sňatky ze 40. let nejsou. V pohřbech jen rodina Nohů a Rüfferová. Městské křty mají mezeru 1722–1755 (podle soupisu). Evangelická kniha jen do 1734. | 638, 650, 674, 749, 769, 771, 775, 776 |
+| **Steinau/Stínava** – křty | D1492, DGS 8241028 | 1721–1725 (s průsvitem), 1736–1756 | S | Bez dítěte Maximiliána. Johanna (dcera J. Georga) pokřtěna 5. 1. 1724. Johanna Susanna (dcera J. Bernharda) je kmotrou 1737 a 1738 a svobodná 3/1744. 1750–1756 kmotrou jen sestra Theresia. | 863, 864, 983, „puvod-johanny/stinava“, „stinava-vitkov“ |
+| Stínava – sňatky | D1492 s. 206–221; DGS 8241028 sn. 108–111, 253–255 | 1736–1742, 1743–1748, 1750–1760 | S | **Skok z 29. 10. 1748 rovnou na 25. 1. 1750** (mezera v knize). Povolení k sňatku Karoliny Nerlichové v Lisse 27. 1. 1750. | 643, 865, „stinava-vitkov“ |
+| Stínava – pohřby | D1492 s. 129–133, 157–167 | 1/1724–4/1728; 2/1744–12/1758 | S | Bez obou Johann. **Strany 134–156 (1728–1744) nečteny. Strany 146–147 (pohřeb J. Bernharda 1741) nečitelné.** | 867, „pohreby-vitkov“ |
+| Lissa (Leśnice) | DGS 8019018 | oddavky 1750–1766 | zamčeno | – | 983, „stinava-vitkov“ |
+| Köben, Guhrau (2 filmy), Guhren, Steinau | DGS 8099898, 8244717, 8244797, 8086252, 8240995, 8241028 | sňatky 1743–1748 | S (obě strany) | Bez Gillera. Nečitelné Köben 1746 č. 16–19 a Guhren č. 6. | 643 |
+| Herrnstadt | D 391, DGS 7993881 | křty 1737–1750 | S | Bez Josefa. Zjištěn lesní personál: Leinert, Habony, Strauß, Frentzel, fořt ve Woydnigu. Sňatky a pohřby se na filmu najít nepodařilo. | 822, 830, 831; 823, 826 (inventáře) |
+| Leubus, Raudten, Stroppen, Auras | – | – | K / nečteno | Leubus nemá na FS pro tato léta sňatky. Ostatní nečteny (revize 7, 4.1). | 638, revize 7 |
+| **Velký Hlohov** – kolegiáta (Dóm) | D 218, DGS 7993885 | **oddavky 1736 – I/1750** | S | Bez Gillera i Nerlicha | 650, 983, 27-11 hlohov-kuncice, 27-11 navazani |
+| Hlohov – kolegiáta, křty | D 213, D 214 | 13. 6. 1737–12. 6. 1738; 3. 2. 1746–2. 2. 1747 (včetně nemanželských dětí) | S | bez Josefa | 27-11 doklady, navazani |
+| Hlohov – sv. Mikuláš, křty | index DGS 7993891 (1736–1757), D 227, D 228 | obě okna | R + V | Bez Josefa. **D 227 (1737–38) nedočten souvisle. D 228: pět vložek u pravé s. 8 nezobrazeno.** | 27-11 nove-prameny, dopisy-a-matriky, doklady |
+| Hlohov – sv. Mikuláš, oddavky | katalog 8753, 653686 | 1736–1757 | K | **Na žádném filmu nejsou.** DGS 8021201 (do 1743?) je zamčený. | 983 (= 2026-11-29-johanna-hlohov-stinava) |
+| Hlohov – evangelická farnost a pruská posádka | – | – | nečteno | – | 983 |
+| Hlohov – farní účet 1737, soupis mužů 1740, fundační spisy Racheových | AP Zielona Góra 89/92/0/3.3/404, 89/1289/0/8.1/408, 89/92/0/1.3/121 | 1737–1778 | S (účet sn. 2–31) | Bez Maximiliána. **Účet sn. 32–36 nečten.** Soupis 1740: jen nařízení, samotný seznam nenalezen. | 28-11 navazani, matriky-a-rychta, stinava-vitkov |
+| Trachenberg | DGS 8245736 | sňatky 1737–1750, křty 1737–1749, pohřby 1743–1761 | S | Sňatek Carla Ludwiga 1743. Po roce 1743 o páru nic. Tmavé strany pohřbů nečitelné. 2. filmování DGS 8019624 zamčené. | 650, 663, 672 |
+| Prausnitz | DGS 8245413 | sňatky 1743 (vybledlé), 1743–1746 (zběžně) | V | **1746–1749 nečteno** | 650, 672 |
+| Militsch | DGS 8245094 | sňatky 1743–1749 | S | – | 672 |
+| Preichau | DGS 8218293, 8258892 | křty 1696–1750; sňatky do 1725 a 1731–1749; pohřby 1741–1760 | S | Bez Maximiliána. Sňatky 1726–1730 nečteny. | 599, 631, 672 |
+| Trebnitz | DGS 8019377, 8021514 | – | zamčeno, bez rejstříku | – | 650, 698 |
+| Hochkirch / Rettkau | D 1420 (DGS 8246290/91), D 1422 | křty 1737–1747 (s. 118–364), oddavky 1732–3/1750 | S | Bez Maximiliána. Strana 267 zakrytá, strany 341, 349, 357, 359, 364 místy špatně čitelné. | 745–748, 804–807, 814–816 |
+| Gramschütz / Priedemost | katolická D289 (DGS 102649639), evangelická D 299a | obě okna (katolicky); mladší okno (evangelicky), sondy 1741–45 | S | bez Josefa | 741, 801 |
+| Groß Schmograu | DGS 7994093 | křty 1736–1741 a 1744–1748 (po stránkách), oddavky 1736–1752 | V/S s mezerami | Bez Josefa. Listy přeházené, „úplnost oken otevřená“. | 786–788, 793, 849 |
+| Schabenau | D 1042, DGS 8245689 | křty 1737/38, 1744–1747 | S | – | 821, 897 |
+| Schlichtingsheim (evangelíci) | AP Zielona Góra 89/132/0/-/2 | 1697–1774 | K, snímky se neotevřely | **nečteno** | 898, 921 |
+| Beschine (evangelíci) | – | od 1734 | K: dnes „nezvěstné“ | – | 850 |
+| Piskorsine (evangelíci) | – | od 1746 | **nečteno** | – | 3. kolo, „Pořadí“ |
+| Lehnice | katolíci: FS do 1718; evangelíci: zamčeno | – | K | – | 650, 698 |
+| Lehnice – rytířská akademie (Wendt) | – | 1727–1766 | T | Maximilián není | 644, 802 |
+| **Nisa** – sv. Jakub | DGS 8245324–26 (sňatky), 8245301/02 (křty) | sňatky 1738–1750; křty 1746–10/1748 (levé), 1746–3/1747 (pravé) | S | Bez výsledku. Nejistá místa: 8245326 sn. 30–36, 168, 173, 179, 187; 8245324 sn. 385, 402–404, 411. **Křty 1744–1745, pravé 4/1747–1749 a levé 11/1748–1749 nečteny** (ukončeno po revizi). | 636 |
+| Otmuchov | koha 14936, DGS 8245369 | index sňatků 1736–1766; křty (pravé strany) 1739–1750 | R + S | – | 636, 713 |
+| Ratnowice (+ Mösen), Groß Karlowitz (+ Reisewitz) | DGS 8245421, 7994075, 8246266/67 | křty a sňatky 1736–1750 | S | Bez Gillera i Nerlicha. Levé strany Ratnowic 1741–1747 zčásti nečitelné. **Sňatky Groß Karlowitz (DGS 8021430) zamčené.** | 713 |
+| Köppernig | DGS 7994114 | 1741 | S (1 zápis) | „Joann Joseph Güllerin“ je cizí nemanželské dítě | 698, 700 |
+| Głuchołazy | – | – | K: křty zamčené, sňatky od 1786 | – | 636 |
+| **Vratislav** | St. Mauritius DGS 8245037, St. Michael 8245872, Corpus Christi + St. Nikolaus 7994112 | sňatky 1742–1750; Corpus Christi oddavky 12/1745–9/1752, křty v obou oknech | S | Bez výsledku. Nečitelné: Michael sn. 49, 63, 189 (+ vybledlé), Mauritius 319–345 (vybrané), CC 115. **Dóm 1738–1752 ztracen** (soupis 1902), **St. Vinzenz 1745–1766 ztracen**, **Sand a Adalbert zamčené**, **St. Matthias (1719–1765) a St. Dorothea na FS pro 40. léta nejsou** (originály v AAWr). | 669, 670, 674, 881, 882 |
+| FS – jmenný rejstřík celé sbírky Slezsko 4110912 | | 1700–1813 | R (s předložkou) | Žádný ženich Maximilian/Joseph × Johanna 1736–1752, žádný křest Josefa s otcem Maximiliánem. Žádný z deseti zamčených filmů nemá rejstřík. | 637, 643, 653, 698, 978 |
+| Geneteka; BaSIA; szukajwarchiwach; katalog AAWr | | 1680–1780 | R | Gillern 0. Dolní Slezsko pro 18. století téměř neindexováno. Hlohov „v plánu“. AAWr: jen katalog. | 567, 594, 654, 667, 674 |
+
+### B2. Rakouské Slezsko, Morava, Vídeň, Uhry
+
+| Místo | Kniha / portál | Roky | Metoda | Výsledek | č. |
+|---|---|---|---|---|---|
+| Bílá Voda | FS vol. 3344, 3348 | 1741–1769 | S | Franz Giller × Eleonora = šenkýř, nesouvisí | 657 |
+| Opava, Jeseník, Šternberk (O 1743–1749), Skorošice, Supíkovice | ZA Opava + FS | 1730–1770 | R / S | – | 657 |
+| Javorník, Vidnava, Zlaté Hory | ZA Opava | 1725–1760 | R | Neprohledáno: Javorník Z 1757–60, Vidnava Z, Jeseník N/O/Z (rejstříky nepročteny), Zlaté Hory N a Z, Supíkovice, Žulová. | 621 |
+| Opava a Krnov – rejstříky N | | 1705–1735 | R | – | 578 |
+| **Krnov – rejstřík oddaných 1740–1749** | – | – | **nečteno** (revize 6, cesta 6) | – | – |
+| Dvorce | Dv I 1 a další | křty 1688–1730 | R / S | Maximilián tu není | 553, 566 |
+| Koryčany | MZA 7823, 7824, 7835, 7845 | N/O/Z 1742–1750 (S), 1751–1785 (S), Z 1786–1800 | S | Bez Maximiliána a Josefa. **Druhé čtení křtů 1742–1750 nedokončeno (sn. asi 44–72 kromě 70 a 72).** | 578, 617, 712 |
+| Lanškroun (lichtenštejnské panství) | ARON sign. 1130 | 1735–1758 | R | – | 647 |
+| Valtice, Lednice, Moravská Třebová (Lichtenštejnové) | Acta Publica | – | **neprovedeno** (blokace 22.–24. 11.; později v Janově Chromu fungovalo, č. 712) | – | 647, 708 |
+| GenTeam (Morava, Dolní Rakousy, Vídeň – oddavky, křty, úmrtí) | | 1730–1800 | R | – | 647 |
+| Vídeň | Matricula: St. Stephan rejstříky křtů G/K 1735–1750, oddavky G St. Stephan 02-040–043, Schotten 02-22–28, St. Michael, Hofburg, St. Ulrich 02-11–21, Lichtental 02-01 | 1714–1776 | R / V | Bez Maximiliána a Josefa. **Bez rejstříku nečteno: St. Ulrich 02-15, Lichtental 02-02, St. Leopold, Bürgerspital, Deutscher Orden, předměstí.** | 600, 608, 616 |
+| Holíč (císařské panství) | FS DGS 4528865, inv. 883 | obě okna (křty) | S | – | 794 |
+| Šaštín | – | – | K: nejstarší svazek začíná 11/1783 | Starší knihy existovaly (schematismus 1874), uložení neznámé | 798 |
+| Trnava, Uhry (index) | FS | – | R | Gertraud Gillerin = poštmistrová | 637, 722 |
+
+### B3. Čechy
+
+| Místo / farnost | Kniha (eBadatelna / ARON) | Roky | Metoda | Výsledek, mezery | č. |
+|---|---|---|---|---|---|
+| **Nymburk** – venkovské křty (Bor, Bobnice, Chleby) | Nymburk 07 (10406) sn. 6–72 | 1/1741–8/1753 a 2/1753–12/1756 | S | Bez Josefa. Bor 1744–1749: myslivec nedoložen (jen nejisté „Georgius …eggar“ 1745); Havransko 1741 a 1743 fořt Leopold Fink. | 538, 651, 772, 784, 792 |
+| Nymburk – městské křty | Nymburk 03, 04 | obě okna; 3. 2. 1747–23. 1. 1750 (186 položek) | S | 18. 3. 1738 František Josef, syn Roziny, otec N. N. (viz E) | 27-11 vecer, pozdeji |
+| Nymburk – oddavky (město i vesnice) | Nymburk 03, 04, 07 | 1743–15. 9. 1752 | S | Sn. 261 roku 1743 je zakrytý tabulkou | 538, 876, 27-11 plan/nymburk.md |
+| Nymburk – růžová kniha a Liber testamentorum | | – | R | – | 27-11 pozdeji |
+| Nymburk 1719–1727 | Johanny z rodin kmotrů | – | V | – | 651 |
+| **Činěves** (Netřebice – Antoš) | rejstřík O 15 (G/H/K 1736–1752); originály O 1743–1752 (148 + 81 zápisů); křty v obou oknech včetně nemanželských; rejstřík N G/H/K 1737, 1738, 1746, 1747 | 1736–1752 | S + R | – | 967 (27-11 online), 28-11 primarni-prameny, 27-11 vecer |
+| **Poděbrady** | 05 (11835) a 07 (11837) N 1730–1754; O 1730–2/1756; 11 (11841); 13 (11843); 15; 18; 27; 30; 33; 36; 37 | 1730–1810 | S | Bez Maximiliánova sňatku i Josefova křtu. **Vybledlé: 11835 N sn. 257–263, 271–273, O sn. 461–464.** Mezery v 11837 (O sn. 258–259, 266, 268, 290) doplněny 28. 11. | 506, 508, 512, 527, 544, 576, 584, 629; podebrady-audit; 28-11 svatba-stare-mesto |
+| Poděbrady – soupis poddaných 1745 (Bobnice, Kluk) | VS Poděbrady inv. 544 | 1745 | S | V Bobnicích žádný Giller ani myslivna | 754, 774 |
+| Sadská | 04, 05 | N, O, Z 1735–1750 (415 snímků); N 1753–1756; Z 1752–1757 | S | Bez Maximiliána a Josefa; dcera 1754 | 543, 651 |
+| Křinec | 01 (N 1735–1746 S); 04 (O 1749–1/1750) | – | S | **O 1747–1748 nečteny** | 537, 28-11 kolin-branna |
+| Chleby, Kněžice/Městec, Libice, Žehuň, Lysá, Přerov n. L. | různé | 1735–1810 | R / V (ChatGPT) | Městec Z 1784–1792 se nedochoval | 535, 537 |
+| Kolín | rejstřík 56 (G celé, H a K 1736–1752); Kolín 30 O 17. 1. 1747–12. 9. 1752 | – | R + S | Kolín 30 je přečten jen od roku 1747 | 28-11 svatba-stare-mesto, kolin-branna |
+| Chotusice | 13 (O 1745–1749), 14 (O 2/1750–9/1752); křty – mladší okno | – | S | – | 28-11 navazani, primarni-prameny, svatba |
+| Všejany 04 včetně Loučeně | O 1747–23. 1. 1750 | – | S | Sn. 83 slabší | 28-11 puvod-johanny |
+| **Brandýs n. L.** | 02 (4172), 03 (4173), 14 (4163); rejstříky 33, 34 | N 1737–38, 1746–1753; O 1744–1749 (S); rejstřík O 1736–9/1752 (G, H, K); Z 1748–1753 zběžně | S + R | Bez Gillera. **Nečteno: křty 1739–1745, 1754–55; pohřby 1737–1747; rejstřík 33 pod J.** | 980 (ostrov-brandys), 27-11 pokracovani 952–953 |
+| Stará Boleslav | N 12376 | 1736–1749 | S/V (ChatGPT) | Maximilian **Grill** von Altorf = jiný muž | 584 |
+| Kostelec n. L. | rejstřík N, sondy; O 1778–82 | – | V | – | 584 |
+| Kostelec n. Černými lesy (Lichtenštejnové) | 06, 07 | N/O 1736–1749 (S), Z zběžně | S | – | 649 |
+| Kladruby n. L. | sign. 1776 (založena po požáru 10. 7. 1757) | N 1754–9/1763; O 1750–1761; křty 1737–1741 nesouvisle; řídké oddavky před 1750 | S / V | Kniha před rokem 1757 není souvislá | 655, 707, 870, 894, 913 |
+| Pardubické komorní panství | Přelouč 1802 (N 1744–49, O 1743–49), Sezemice 1548/1554, Rohovládova Bělá 1375 (N 1744–9/1747), Pardubice město 1517/1534/1535/1538, Dašice, Holice | 1735–1810 | S / R | **Nedokončeno: Rohovládova Bělá O 1743–45, Lázně Bohdaneč N+O 1747–49 (index 1376 jen 84 dvojic ze tří ročníků), Přelouč – starší hlavní křty 1737/38 a oddavky 1736–1742 (fol. 222–232, 425–426), Týnec n. L. 02/03 (Selmice).** | 535, 659, 661, 871, 899, 917 |
+| Zbirožské panství | Drahoňův Újezd, Mýto, Cerhovice, Žebrák (jen rejstřík N), Beroun (rejstříky) | 1743–1749 | S / R | **Žebrák O 1743–49 nečteno** | 659, 661 |
+| Chlumec n. Cidlinou (Kinský) | ARON | – | K: matriky až od 1775 | – | 661 |
+| Praha | AHMP: rejstříky O a N G/K 9+ farností; O listováno PMŘ 1746–49, sv. Duch, sv. Kříž, sv. Valentin 1743–3/1745 | 1737–1761 | R + S | **Neprohledáno: sv. Havel, sv. Jakub, P. Marie na Louži, sv. Martin, sv. Štěpán, sv. Jindřich (O), sv. Haštal (O), zbytek sv. Valentina, Vyšehrad, předměstí, sv. Jiří** | 668 |
+| Rychnov n. K. (Gönttner) | 142-7, 142-30 | obě okna; oddavky 1737–1749 (rejstřík G/K), zvláštní oddíl 1734–1746 | S + R | – | 929–943 |
+| Zdechovice / Trnávka | 1899, 1900 | obě okna, zkoušky snoubenců 1747–1749 | S | – | 871, 883 |
+| Opočno | 120-1 | 1747 (Clanner), 1780 | V | – | 763, 869 |
+| PMGenealogie (souhrnný index) | | 1736–1752 | R | – | 28-11 svatba-stare-mesto |
+
+### B4. Vojsko, dvůr, úřady
+
+| Pramen | Rozsah | Metoda | Výsledek | č. |
+|---|---|---|---|---|
+| IR 15 – kmenové listy (DGS 7607065, 7606413–7606421) | 1/1745 všech 14 setnin a štáb (důstojníci a poddůstojníci, setnina Keller celá); 1753 a 1756 Prima Plany (setnina Gillern 1756 celá); 1762–1767 setnina Gillern celá; 1770, 1775, 1781, 1784, 1785; **celá přehlídka XI–XII/1778** | S / V | Bez Maximiliána a Josefa. **Přehlídky 1746–1752 a 1754–1755 se nedochovaly. Mužstvo 13 setnin v 1/1745 nečteno. Mužstvo 11/1753 je „Faded Copy“. Přehlídka 1780 chybí.** | 631, 637, 648, 710 |
+| IR 15 – matriky pluku | 1768–1792 (rejstřík křtů G čten 1767–1792) | R | **Matriky 1773–1786 (DGS 7613039, položka 4) nečteny** | 703, 708, 710 |
+| IR 43 (Geyer/Platz) | Prima Plany všech setnin 1740–1750; celé mužstvo vybraných setnin | S | Bez Maximiliána, Josefa i našeho Friedricha | 631, 637, 714 |
+| Lucembursko | index 1735–1760 a snímky | R + V | Bez Maximiliána | 631, 637 |
+| FS index (Belgie, Lucembursko, Lotrinsko, Rakousko, Holíč, Šaštín) | sňatky 1738–1750, křty 1736–1753 | R | – | 637 |
+| Hofkriegsrat, protokoly (Hungaricana) | jen 1644–1647, 4–5/1750, 7/1751, 6–7/1752 (pro jiné osoby) | V | **Pro Maximiliána v letech 1740–1749 nečteno** | 724, 728, 729, 734, 891 |
+| Hoffinanz (Hungaricana) | 1746 indexy G/Gy (kn. 1208, 1210); 1747 Registratur 1213 fol. 304v–312r, indexy 1212/1214 vybraná hesla; 1747 Expedit 1211 sn. 272–278, 538; 1748 Cl/Kl a jeden zásah G; 1749 indexy Expedit 1220 a Registratur 1222 (G, české rubriky) | R / V | Bez Maximiliána. **1740–1745 nečteno; 1747–1748 pod G jen dílčí čtení.** | 767, 842, 879, 961, SOL-04 (722) |
+| HHStA – soukromé výplatní seznamy 1747/1749 (kart. 31, fol. 787–928) | – | K | nečteno, není online | 797 |
+| Khevenhüller – lovecká cesta 1748 | – | T | doprovod beze jmen | 791 |
+| Staats- und Stands-Calender / Hof-Schematismus | lovecké oddíly 1740, 1741, 1748, 1750; česká komora 1760 | T (obrazy) | Bez Maximiliána. **1742–1747 a 1749 neprohledány.** | 625 |
+| Schönfeldovy šematismy Čech | 1789, 1790, 1797, 1798; Schematismus 1808 | T | Maximilián v Brandýse 1789 | 511, 759, 765, 796 |
+| GStA PK (Rep. 46 B č. 2809/2810, č. 94/96; jmenovací spisy 1748; Vasallentabellen Rep. 96) | | K | Seznamy vazalů a poddaných v rakouské službě 1744–1745 existují, jmenný obsah není online | 840, 841, 859, 623 |
+| Lenní tabulka 1752 (edice Konopnické) | | T | Rubrika Hammer nebyla vydána | 766 |
+| NA ČDKM V kart. 19–21, ČK 1611/08, ČG Camerale 231/00, VHS NAD 638 (kart. 37) | | K | Lovecká kauza v Boru 1741 (repertář), osobní přehledy 40. let – bez obrazů. Dotaz na kart. 20 odeslán 24. 11. | 697, 755, 780, 790, 836, 847, 873 |
+| VS Poděbrady NAD 189, pomůcka 257; VS Kolín NAD 298; AM Poděbrady inv. 598 (soupis 1748–1802); zádušní počty inv. 3867 | | K | bez obrazů | podebrady-audit, 834, 839, 846 |
+
+### B5. Tisk, literatura, souhrnné indexy
+
+| Pramen | Rozsah | Výsledek | č. |
+|---|---|---|---|
+| ANNO – Wienerisches Diarium / Wiener Zeitung | fulltext 1691–1753 (zásahy 1703–1730 čteny), 1735–1800 (22 zásahů ověřeno na obraze), 1755–1790 fulltext | Maximilián v tisku není. OCR švabachu je špatné, nula tedy není důkaz. | 559, 600, 611, 686, 703 |
+| ČDK / NDK (Kramerius, DNNT s Janovým přihlášením) | fulltext Giller*, Gillern, Maximilian + lesnické termíny | Maximilián do roku 1830 nikde. Tisk 18. století ČDK skoro nemá. | 554, 565, 569, 598, 634 |
+| Kopecký 1924, Hellich (Háj 1909; Nezávislost 1910), Vavák, Prášek (Brandejs II), Paroubek ČČM 1906, Hanuš 1998, Gauhe 1747 | | Viz A1. Paroubkův separát (s. 21) **není digitalizován**. Clannerovský archiv v Hostačově je jen offline. | 498, 619, 635, 640, 896 |
+| Sinapius, Gotha 1884/1886–1920, Kneschke, Ledebur, Blažek, Siebmacher, Zedlitz, Doerr, Acta Borussica, Zimmermann, Schlesische Instantien-Notiz 1747–1790, Provinzialblätter 1785–1830 | | Rodové a úřední souvislosti. Maximilián nikde. | 510, 571, 591–593, 597, 602–605, 614, 620, 623, 900 |
+| Vratislavské noviny 1745 (10 čísel), 1752–1756 | | Nedostupné nebo bez výsledku | 660, 812 |
+| Vlastenské noviny 1799 (8 čísel) | | Josef se nezmiňuje | 27-11 vecer |
+| FamilySearch – historické záznamy (Gillern, Giller, Güllern, Maximilian, Ignaz) | 1690–1815 | Jen pruští evangelíci a jiní Gillerové | 579–583, 590 |
+
+---
+
+## C. Mezery: co je online (nebo by mohlo být) a nebylo prověřeno, a jak jsou ověřena tvrzení „není online“
+
+### C1. Online dostupné, ale nečtené nebo jen částečně čtené (podle nadějnosti) [moje řazení]
+
+1. **Stínava, pohřby s. 134–156 (1728–1744).** Kniha D1492 je online. Mohl by tu být pohřeb Johanny pokřtěné 5. 1. 1724 (dcera radního Johanna Georga), která se k věku Anny Johanny (* 1722/23) hodí. Výslovně zbývá podle „2026-11-28-pohreby-vitkov“. Druhá stínavská Johanna (J. Bernhard) se zatím sledovala víc.
+2. **Krehlau, film 1935.** Vybledlé strany se na tomto filmu číst nedají (č. 645, 667). Jediná čitelnější kopie je 2. filmování 1990 (DGS 8018561 / 7769311). Je digitalizované, ale přístupné jen ve středisku FamilySearch nebo přidružené knihovně. Nejde o objednávku. Zda to Jan dovolí, je otázka pravidla „jen online“.
+3. **Hofkriegsrat (Hungaricana) 1740–1749.** Roční jmenné rejstříky Expedit a Registratur pod G/Gi/Gy jsou volně online a pro Maximiliána se nečetly. Čtení 1750–1752 ukazuje, že tyto knihy rodinu zachycují (pozůstalost FW II., dovolená Friedricha). Podle revize 6 a č. 704 je armáda 1740–1748 jedním z vážných scénářů (6 %, podle č. 704 až 35 %).
+4. **Hoffinanz (Hungaricana) 1740–1745** – rejstříky pod G a v rubrikách českých komorních panství. Z let 1747–1748 jsou pod G přečtena jen dílčí hesla.
+5. **Staats- und Stands-Calender 1742–1747 a 1749**, lovecké oddíly (č. 625: „mezery“). Šance je malá, oddíly uvádějí jen vyšší úředníky.
+6. **Nisa, sv. Jakub, křty:** 1744–1745, pravé strany 4/1747–1749 a levé 11/1748–1749 (č. 636, ukončeno po revizi). V Nise žil roku 1777 bratr Ignác.
+7. **Hlohov, sv. Mikuláš, křty:** D 227 (1737–38) dočíst souvisle, D 228 – pět vložek u s. 8. Hlohovská evangelická farnost a pruská posádka (od 1741) nebyly otevřeny. Účet z roku 1737 sn. 32–36.
+8. **Prausnitz, sňatky 1746–1749** (č. 672). **Preichau, sňatky 1726–1730.**
+9. **Evangelické knihy:** Schlichtingsheim (AP Zielona Góra, katalog zjištěn, snímky se neotevřely), Piskorsine od 1746 (nezjištěno). Revize 5 upozorňuje, že luterské matriky okolní šlechty se neuvažovaly (bratr Ernst Heinrich se ženil evangelicky).
+10. **Leubus, Raudten, Stroppen, Auras** – v revizi 7 jmenovány jako nečtené (Leubus nemá na FamilySearch sňatky ze 40. let).
+11. **Krnov – rejstřík oddaných 1740–1749** (revize 6, cesta 6; neproveden).
+12. **Lichtenštejnská panství Valtice, Lednice a Moravská Třebová** (Acta Publica). V Janově Chromu později fungovalo (č. 712).
+13. **Koryčany – druhé čtení křtů 1742–1750** (sn. asi 44–72) nedokončeno (č. 712).
+14. **Vídeň** – St. Ulrich 02-15, Lichtental 02-02, St. Leopold, Bürgerspital, Deutscher Orden, předměstí (č. 616).
+15. **Praha** – farnosti vyjmenované v B3 (č. 668). Fable dává Praze 3–4 %.
+16. **České zbytky komorních panství:** Lázně Bohdaneč 1747–1749, Rohovládova Bělá O, Žebrák O, Týnec n. L. (Selmice), Přelouč (starší hlavní křty a oddavky 1736–1742), pražské obory. Zadání `zadani_lokalni_komorni_panstvi_kolo2.md` je připraveno, nespuštěno.
+17. **Křinec 04 – oddavky 1747–1748.**
+18. **Brandýs – křty 1739–1745**, pohřby 1737–1747 a rejstřík narozených pod J (č. 980).
+19. **Ostrov (1752).** Benátecké panství (Čilec, Zdonín, Dvory) – inventáře a matriky Benátek n. J. nečteny (č. 792, 800). Ostrov u Úmyslovic / rybník Blato na poděbradském panství: matriky nečteny (č. 799).
+20. **IR 15 – mužstvo všech setnin 29. 1. 1745** (revize 6, cesta 7) a matriky pluku 1773–1786 (DGS 7613039).
+21. **Matriky z let po 1750, kde by mohla být Johannina matka jako „socrus“ či tchyně** (Nymburk 1750–1756, Sadská, Kladruby, Čelákovice, Poděbrady 1766–1782). Revize 5, 5.3. V repozitáři o tom není žádný doklad hledání.
+22. **Kateřina Baštecká × Matěj Nedoma (Bobnice 1752)** – její první křest jako matky a svědci (2026-11-26-sedme-kolo, bod 2; nečteno).
+23. **Genealogischer Archivarius 1744, rejstřík „Gillern, Obr. Lieut.“ s. 243 a 538** (č. 559, 686; nečteno, nejspíš FW II.).
+24. **Vratislav – pohřeb sestry Filipíny (1778–1783) v katolických farnostech.** Evangelická sv. Alžběta byla čtena (č. 964).
+
+### C2. Tvrzení „není online / nedochovalo se“: jak dobře je které ověřeno
+
+| Tvrzení | Ověření | Hodnocení |
+|---|---|---|
+| Winzig – katolické knihy 1713–1765 se nedochovaly | Katalog FS (od 1766), katalog AAWr (od 1879), soupis 1902 knihy uvádí (č. 650, 674) | **Částečně.** „Zřejmě ztraceny“ je dedukce. Nebylo ověřeno, zda nejsou v AP Wrocław, v jiném fondu nebo jako duplikát. Evangelické knihy Winzigu (kam patřili i evangelíci z Hammeru, č. 795) nejsou jasně vyřešeny. |
+| Wohlau – sňatky po 1722 nejsou | FS + AAWr MB.336 | Dobře ověřeno (dva nezávislé katalogy) |
+| Hlohov, sv. Mikuláš – oddavky 1736–1757 nejsou | dva katalogy FS; DGS 8021201 zamčený | **Částečně.** Pro FamilySearch ano, existence originálu (AAWr, AP Zielona Góra) ověřena nebyla. |
+| Krehlau – pohřby a 2. filmování jen ve středisku | přímý pokus po přihlášení (č. 645, 808) | Dobře ověřeno. Nejde o „neexistenci“, jen o omezený přístup. |
+| Vratislav – Dóm 1738–1752 a St. Vinzenz 1745–1766 ztraceny | soupis 1902 + katalog AAWr (č. 670, 674) | Dobře ověřeno |
+| Vratislav – Sand, Adalbert, Matthias, Dorothea | zamčené, nebo nejsou na FS; originály v AAWr | Dobře ověřeno |
+| IR 15 – přehlídky 1746–1752 a 1754–1755 se nedochovaly | podle obsahu filmu FS (č. 648) | **Částečně.** Platí pro FamilySearch. Zda nejsou ve Kriegsarchivu jinde, neověřeno. |
+| Lodi 18. stol. – matriky nejsou | katalog FS (č. 717) | ověřeno pro FS (týká se jen vedlejší větve) |
+| Chlumec n. C. – matriky až od 1775 | ARON (č. 661) | Ověřeno. Kde jsou starší knihy, nezjištěno. |
+| Kladruby – kniha před 1757 shořela | Hrubého svědectví v knize (č. 894) | Dobře ověřeno (přímý doklad) |
+| Šaštín – katolické knihy až od 1783 | titulní list; schematismus 1874 uvádí starší (č. 798) | **Neuzavřeno.** Starší knihy mohou existovat. |
+| Herrnstadt – sňatky a pohřby 1738–1750 „obrazy se nepodařilo najít“ | č. 830 | Nedoloženo jako neexistující, spíš nenalezeno |
+| Schlichtingsheim (evangelíci) | katalog zjištěn, obrazy se neotevřely (č. 898) | Neověřeno |
+| Volov – městské katolické křty 1722–1755 chybí | historický soupis (č. 769) | Z jediného zdroje |
+| Josefova přihláška (VHS kart. 37) není online | dva katalogy NA (č. 958) | Dobře ověřeno |
+| Brandýs – gruntovní a sirotčí knihy 1780–1800 nejsou online | eBadatelna (č. 664) | Ověřeno |
+| Poděbrady – ohlášky až od 1844; vikariát a konzistoř pro 1786 | ARON (podebrady-audit) | Částečně. Katalog konzistoře pro 1786 bez rozpisu (č. 862). |
+| Paroubkův separát 1906 není digitalizován | NDK, MZK (č. 640) | Ověřeno pro dvě knihovny |
+| „Osobní spisy 1747–1750 nejsou online“ (Hoffinanz, ČDKM, HHStA) | katalogy | **Pro HKR a Hoffinanz 1740–1745 neplatí** – rejstříky jsou online a nečetly se (C1, body 3 a 4) |
+
+Pro kontext: plán z 29. 11. (`2026-11-29-plan-celkovy`) a revize 8 (oddíl 4.1) říkají, že „polovina váhy leží v nedochovaných knihách (Winzig, Wohlau 18 %) nebo v neznámých místech (32 %)“. Podle bodu C2 je ale „nedochování“ Winzigu doloženo jen nepřímo.
+
+---
+
+## D. Hypotézy a dříve uvedené odhady
+
+### D1. Kde se Maximilián oženil (a kde žil asi 1745–1748)
+
+| Scénář | Revize 4 (č. 635) | Revize 5 (č. 644) | Revize 6 (č. 665) | Revize 7 (č. 689) | Revize 8 (č. 1021) | Pro / proti (podle revizí) |
+|---|---|---|---|---|---|---|
+| Doma ve Slezsku / Volovsko (Krehlau, Winzig, Wohlau, Steinau, Trachenberg …) | A 35 % | A 30 % | **A 42 %** | 46 % (z toho Krehlau 18 %, Winzig a Wohlau 20 %, jiné fary 8 %) | Krehlau **6 %**, Winzig a Wohlau **18 %**, jiné fary **6 %** | **Pro:** sňatkový okruh rodiny (Klinge 1714, Ebert 1743, Noha 1747), odchod dvou bratrů v roce 1749, vybledlé strany Krehlau 1743–1745. **Proti:** čitelné strany a rejstříky negativní; myslivci na Hammeru byli jiní (Bäuer 1736/39, Geÿger 1746, Weiß 1750) a Maximilián tam není ani kmotrem (č. 672, 673, revize 7 S15). |
+| Jinde v pruském Slezsku (Vratislav, Hlohov, biskupské statky) | – | – | 13 % | 12 % | 12 % | Hlohov, Nisa a Vratislav (dostupné) negativní |
+| Rakouské Slezsko a Opava | E 7 % (Nisa a biskupské) | A2 10 % | 4 % | 3 % | 3 % | Bílá Voda (šenkýř), Otmuchov negativní |
+| Vojsko | **B 25 %** (s bratrem u IR 15) | 8 % | 5 % | 5 % | 6 % | Proti: IR 15 byl 1744–1756 v Itálii (č. 706); IR 15 (1745) a IR 43 negativní. Podle č. 704 (vlastní rozbor 24. 11.) by armáda 1740–1748 a propuštění 1748/49 měly asi 35 %. |
+| Čechy před 1749 | C 15 % | 15 % | 9 % | 6 % | 9 % | Polabí, Brandýs, Kostelec, Kolín, Chotusice, Zbiroh, Pardubice negativní. Podle revize 5 (3.2) přímluva přes Vídeň nevyžaduje předchozí pobyt v Čechách. |
+| Vídeň, Morava, Lichtenštejnové (okruh Karla Josefa) | D 10 % | 8 % | 5 % | 4 % | 5 % | Koryčany, Vídeň a GenTeam negativní; Valtice a Lednice nečteny |
+| Polabí, místní nevěsta | – | E 6 % | 3 % | 3 % | 3 % | Kmotři jsou sousedé; rozestupy křtů ukazují sňatek kolem 1745 |
+| Cizina a neznámé (Polsko, Sasko, Uhry, Nizozemí) | F 8 % | **23 %** | 19 % | 21 % | **32 %** | „Co ubylo jinde, přibylo sem“ (revize 8) |
+
+Další rozbory:
+- Č. 704 (24. 11.): armáda 1740–1748 a místo přes Karla Josefa asi 35 %; biskupské Nisko a Otmuchovsko asi 25 %; dvorská nebo lichtenštejnská lovecká služba asi 15 %; pruská služba a odchod asi 15 %; jinde asi 10 %.
+- Revize 6 (1.5): všechny online cesty dohromady mají na nalezení sňatku šanci asi 12–15 % a na Josefův křest asi 10 %.
+- Hypotéza přímluvy (revize 5, 3.2; revize 6, oddíl 7): Karel Josef (bankovní deputace 1746–1760) přes Leopolda Kinského. Filip Kinský odpadá, od 1747 byl mimo úřady (revize 6 N6).
+- Hypotéza „rozpad domácnosti 1749“ (revize 6, 4.2): Ernst Heinrich vstoupil do pruské armády 1749 a Ertel drží Krehlau 12/1749. Revize 7 (S14) ji hodnotí jako slabý argument.
+- Hypotéza Holíč: kandidát na lesmistra z roku 1756 nebyl Maximilián (revize 4, F; č. 733).
+
+### D2. Kdo byla Johanna
+
+| Možnost | Revize 6 | Revize 7 | Revize 8 | Argumenty |
+|---|---|---|---|---|
+| Neurozená dcera katolického měšťana či úředníka z Volovska (Winzig, Wohlau, Steinau, Trachenberg) / „neurozená svobodná žena ze Slezska“ | 38 % (+ jiná Slezanka 20 %) | 30 % (+ 17 %) | **48 %** (Volovsko i jiné Slezsko) | Nikdy „nata“; „Liberi“; sňatky rodiny do radních rodin Winzigu a Wohlau. Proti: žádný jmenný doklad. |
+| Johanna Leonora (Ebert?), vdova po Carlu Ludwigovi (H10) | 8 % | 6 % | 3 % | **Pro:** jméno, věk (Jungfer 1743), dcera radního, syn Ludovicus 1753. **Proti:** Carl Ludwig by musel brzy zemřít; potřebná dispens pro švagrovství; po roce 1743 o páru nic (č. 663, 669). |
+| Johanna Susanna Nerlichová ze Stínavy (dcera radního Johanna Bernharda; 3/1744 svobodná) | – | – | **4 %** (S9) | **Pro:** jméno, Stínava a Nerlichové (rod matky). **Proti:** jen shoda jména; otec není doložen jako příbuzný Johanna Adama; po roce 1750 ve Stínavě není (č. 983); stínavské sňatky mají mezeru 1749. |
+| Johanna Nerlichová * 5. 1. 1724 Stínava (dcera radního Johanna Georga) | – | – | bez odhadu | Věk sedí přibližně (asi o rok mladší než podle věku 59). Pohřby 1724–4/1728 a 1744–1758 bez ní, **1728–1744 nečteny**. |
+| „Joanna von Lepin“ (Krehlau 1743) | – | **12 %**; „Maximiliánovo dítě 25 %“ | 0 % | Vyřešeno v č. 699: cizí žena, prostí kmotři |
+| Dcera šafáře Ignatia Antonia Gillera | – | 3 % | 0 % | Ignác je bratr (závěť 1777) |
+| „Pominecz/Pominetz“ jako rodné příjmení | (revize 6: na 15 % je to vůbec příjmení) | – | – | Vyvráceno: „homines Liberi“ (č. 665, 666) |
+| Z Čech, Moravy nebo Rakous | 14 % | 10 % | 16 % | Kmotři v Polabí nejsou příbuzní (to je ale kruhový argument, revize 5, 5.2) |
+| Lotrinsko či západ (vojenský scénář; Sigisbert Güller † 1775 jako možný její příbuzný) | – | – | – | revize rod3, 4.5: asi 10 % [H] |
+| Jinak / nevíme | 20 % | 22 % | 29 % | – |
+
+Vyloučené kandidátky:
+- Johanna Kalivodová (Brandýs; × Scotti 1752, č. 980),
+- „Joann Joseph Güllerin“ z Köppernig 1741 (č. 700),
+- Johanna Charlotta St…ngerin roz. von Gyller (pohřbena 1747 v Trachenbergu – jde o rozenou Gillerovou, ne o Johannu).
+
+### D3. Kdy a kde se narodil Josef
+
+| Možnost | Revize 5 | Revize 6 | Revize 7 | Revize 8 |
+|---|---|---|---|---|
+| * asi 1744–1749, manželský syn Johanny, tam, kde rodiče žili (mimo Polabí, nejspíš ne v Krehlau) | 60 % | 70 % | 78 % | **76 %** |
+| zapsán jinak (před sňatkem, pod jménem matky, zkomoleně) | – | 8 % | 9 % | 9 % |
+| * 1737–1742, jiná matka | 10 % | 4 % | 3 % | 3 % |
+| * 1753–1755 (mezera) | 20 % | – (vyloučeno č. 651) | – | – |
+| * 1762–1765 Čelákovice | – | 8 % | vyloučeno (č. 666) | – |
+| jinak | 10 % | 10 % | 10 % | 12 % |
+
+Další odhady:
+- Č. 704: Josef do roku 1784 byl vojákem asi 40 %, žil u slezských příbuzných asi 25 %, byl mysliveckým pomocníkem jinde asi 25 %.
+- Č. 704 navrhuje i společné vysvětlení: první synové (Josef, snad i Ignác – dnes víme, že Ignác je bratr) se narodili před rokem 1749 mimo Čechy a zůstali u příbuzných ve Slezsku.
+- Č. 701 shrnuje indicie:
+  - v Poděbradech 1766–1784 není, zatímco sestry tam kmotří;
+  - poprvé se objevuje až po matčině smrti;
+  - začínal pozdě jako prostý „venator“.
+- Revize 6, 6.4: Josef jako syn Carla Ludwiga 1–2 % (proti tomu zápis 1786 „filius Maximiliani“ a jméno Emanuel).
+- Johanna jako Josefova matka asi 80 % (rod3, 2.4).
+
+---
+
+## E. Nevyužité nebo nedotažené stopy
+
+Údaje jsou v souborech zapsané, ale chybí na ně navazující hledání.
+
+| Stopa | Kde je zapsaná | Proč je zajímavá / co se nestalo |
+|---|---|---|
+| **„P. Jozef Giller Forzst z Wostrowa“ 16. 7. 1752** a druhý ostrovský fořt Jan Wulman/Walman (22. 2. 1750, 3/1752; benátecký okruh Čilec, Zdonín, vrchní myslivec Václav Blažek) | č. 784, 789, 792, 799, 800, 980 | Ostrov u Záp je negativní. Zbývá benátecké panství (inventáře: „Kde hledat inventáře Benátek“, `cilec/desky.md`), matrika Benátek n. J., Ostrov a Blato na poděbradském panství. V Brandýse se Wulman nenašel. Jediný místní údaj o službě mimo Bor. |
+| Jméno **„Ferdinandus Maximilianus de Gilern“** (Stará Boleslav 4.–5. 10. 1784) | č. 639, 877 | Nikde se nerozebírá. Křestní jméno Ferdinand se u Maximiliána jinde nevyskytuje. Je to omyl písaře, nebo jiné jméno ze křtu či biřmování? Jistě to nevíme. |
+| **Lovecká kauza v Boru 1741** (repertář poděbradského oddílu ČK 1611/08) | č. 780 | Jen katalog. Mohla by se týkat předchůdce v Boru. Ve spojení s „Georgius …eggar“ (1745) a s penzí polního myslivce Stumpfa (27. 5. 1747, jeho nástupce neznámý, č. 762, 767, 842) dává jména pro účty. |
+| Fořt Leopold Fink a Monika, Havransko (bažantnice) 1741 a 1743; hejtman Opelt 1743 | č. 772 | Předchůdci v okolí Boru, jejich osud se nesledoval |
+| **Baltazar Clanner** – jeho dráha je paralelní (1747 lesník Poděbrad a Kolína; DZV 482 C 5 z 18. 11. 1746; Arch. gub. P 72) | č. 761, 762, 869, 884, 918 | Dědický list 1746 může ukázat jeho bydliště. Společný přesun s Maximiliánem je jen možnost a nečetl se. |
+| **Alžběta Hoffmannová** (dcera poděbradského lesmistra Jana Hoffmanna ze Sokolče) jako kmotra dvou dcer (1754, 1756) | č. 651, 773, 843 | Vykládá se jako vztah k nadřízenému. [Moje úvaha:] Opakované kmotrovství by mohlo znamenat i příbuzenství s Johannou. V souborech to nikdo nezkoumal, ani křty Hoffmannových dětí kolem roku 1720 (Hoffmann sloužil asi od 1729). |
+| Kmotři **Terezie Knoblochová** (Nymburk 1753) a kaplan **P. František Knobloch** (1784, 1789) | revize 5, 5.2 | Shoda příjmení se nesledovala |
+| **Kateřina Baštecká** (kmotra 1751) × Matěj Nedoma 1752; Holanovi | č. 872, 876, 878, 886 | Její další křty a svědci nečteni |
+| **Anna, svědkyně sňatku v Kladrubech 17. 5. 1759** | č. 707, 722, 782 | Možná starší dcera z doby před 1750 (= sourozenec Josefa). Další doklad nehledán. |
+| Jména dětí bez vysvětlení: **Constantia** (1751), **Ludovicus** (1753), **Genoveva** (1759), **Juliana** (1754) | revize 4 5.3, 5.5; revize 6 5.3 | Constantia: Joann Joseph **Constantin** giller/gillers „arcis Fü…ghner (?)“, kmotr v Trachenbergu 13. 10. 1737 (č. 663, 672 – celý zápis se nečetl); opat Constantin Beyer z Leubusu. Jako znak se mají použít při testu každé kandidátky. |
+| **Eleonora von Giller roz. von Rache** (fundace v Hlohově 20. 7. 1778) | 28-11 primarni-prameny; 28-11 navazani | Další gillerovská domácnost v Hlohově, manžel neznámý. [Moje úvaha:] Mohl by to být některý z bratrů s neznámým osudem (Carl Wilhelm Vitus, Alexander). Oddací zápis by ukázal okruh rodiny 1740–1770. |
+| Krehlau 3. 10. 1723: kmotra Maria Elisabeth (Rache) „aus Großglogau“ (sn. 451) | 28-11 primarni-prameny | Vazba na Hlohov je doložena, snímek 451 se znovu neotevřel |
+| Svědek na svatbě rodičů 1710: „H. von Rahe (?) ein Advocat zu großglogau“ | č. 963 (27-11 online) | Hlohov je kvůli tomu jen „odložen“ |
+| **Ignác v Nise (1777)**; kmotr v zastoupení 1784 („in Silesia Incola M…“) | závěť; č. 576, 593, 597 | Ignácova domácnost v Nise (pohřby, sňatek) se po závěti nehledala (zadání Otmuchov hledalo Ignáce jako syna). [Moje úvaha:] Mohl by vědět o Josefově narození, pokud Josef vyrůstal u slezských příbuzných (č. 704). |
+| **Friedrich** – pluk 1741/43–1751 neznámý (v IR 43 není); dovolená do Vratislavi 7/1751; úmrtí po 1777 (Velký Varadín; Oradea 1771–1790 není na FS) | č. 711, 714, 728 | Kdyby byl Maximilián u vojska s bratrem, rozhodl by to pluk. Zadání `zadani_lokalni_pardubice_vdova_anna.md` (vdova Anna) je připraveno, ale nespuštěno. |
+| **Franz Anton Giller z Hammeru**, 19 let (IR 15, praporčík 21. 3. 1744 „vom Civile“, 1746 rezignace) | č. 648, 684, 685 | Rodiče neznámí. Jako dítě Franze Josepha z 10/1725 vyloučen (dcera Maria Hedwig). Spojení s Maximiliánovým okruhem nedořešeno. |
+| **Sigisbert Güller**, vysloužilý kapitán, † 1775 Poděbrady (53 let, pluk „De Caroli“) | č. 506, 576; rod3 4.5 | Byl odložen jako nepříbuzný (chybí „de“). Rod3 navrhuje příbuzného z Johanniny strany. Snímek 11867/49 se v plném rozlišení nerozebíral (revize 1, návrh 1). |
+| **Nymburk 18. 3. 1738 – František Josef, syn Roziny, otec N. N.** | 27-11 vecer; 28-11 plan B3 | Vědomě „zatím nic nedělat“ (jen kdyby přibyla Rozina) |
+| Johannin pohřeb „in Suburbio Eccles.“ a zádušní počty 1770–1803 (inv. 3867) | č. 834, 839, 888 | Offline |
+| **Soupis mužů 1770/71** (AM Poděbrady inv. 598) – mohl by zachytit Josefa u otce i s rodištěm | č. 834, 838, 846 | Bez obrazů. Krajské opisy se nedohledaly. |
+| Hlávkova sbírka (ANM), kart. 5 – pět autografů „Giller“ 1737–1741 | č. 852 | Jen katalogová karta. Mohl by mezi nimi být dopis Maximiliána nebo Karla Josefa. |
+| GStA PK Rep. 46 B Nr. 2809 – seznamy slezských vazalů a poddaných v rakouské a uherské službě 1744–1745 | č. 841, 858 (pruský mandát k návratu z 15. 10. 1744) | Nejpřímější dobový pramen k otázce, kde byl Maximilián 1744–1745. Jen offline (Berlín). |
+| Heinrich Honorius Bartsch von Sternegg, lesmistr v Herrnstadtu (asi 19 km od Hammeru), kmotr spolu s Catharinou Nerlichovou 1718 | č. 819, 826, 831 | Herrnstadt prošel jen v křtech. Účty úřadu jsou neidentifikované. Je to jediná doložená vazba rodiny na lesnický úřad v kraji. |
+| Myslivci na Hammeru: Gottfried Bäuer (Leibjäger 1736/1739), Martin Geÿger (Nachtjäger 1746), Johann Christoph Weiß (1750) | č. 672, 673, 827–829 | Bäuer mohl být Maximiliánův učitel (revize 7 N7, H). Dál se nesledovali. |
+| Johanna Charlotta St…ngerin roz. von Gyller († 15. 5. 1747 Trachenberg) – manžel neznámý | č. 663; revize 6 5.4 | Navrhovaná kontrola manžela (lesní či lovecký úředník?) se neprovedla |
+| Joseph Anton baron (Stínava 1751) a poručnictví Unruhových dětí (1753, „Josef baron von Gillern“) | č. 817, 983 | Vedlejší větev, k tématu jen nepřímo |
+| Jméno **Alexander** (1753) po bratrovi Alexandrovi (1727) | č. 685; revize 7 4.2 | Sám Alexander není dohledán (křest, osud) |
+| Maria Maximiliana Bukovská – v Přelouči 1747/1749 kmotra „urozená paní Maximiliana“, manželka kladrubského (?) štolmistra | č. 659, 661, 916 | Revize 10. kola chce nové čtení přeloučského originálu, neprovedeno. Kontakt rodiny s Kladruby před 1757? |
+| Formule u kladrubských svědků (Lambottová, Pailloux – Lotrinčané z hřebčína) | revize 6 oddíl 10 | Nepovažuje se za stopu původu. Jen „vysvětluje rychlý postup“. |
+
+---
+
+## Shrnutí auditu [moje úvaha]
+
+1. **Polabí a Volovsko** jsou prošlé velmi důkladně, mnohdy dvakrát. Další plošné čtení tam málo přinese, jak tvrdí i revize 8.
+2. **Ve Slezsku zůstávají přesně vymezené díry:**
+   - Krehlau – sňatky 1742–1745 (sn. 188, 381, 382, 384) a křty 1745/46 (sn. 39–41) jsou nečitelné na filmu 1935; čitelnější kopie je 2. filmování, přístupné jen ve středisku FamilySearch;
+   - Krehlau – levé strany křtů 5/1741–1742 na filmu chybějí;
+   - Stínava – mezera v oddavkách 10/1748–1/1750; pohřby 1728–1744 nečteny;
+   - Lissa 1750 zamčená;
+   - Hlohov, sv. Mikuláš – oddavky 1736–1757 nejsou na filmu;
+   - Winzig a Wohlau – knihy nejsou.
+3. **Nejlevnější nevyzkoušené online cesty mimo matriky:**
+   - roční rejstříky Hofkriegsrat a Hoffinanz 1740–1745 na Hungaricaně,
+   - Staats-Calender 1742–1747,
+   - benátecké panství kvůli „fořtovi z Ostrova“ 1752,
+   - Stínava, pohřby s. 134–156,
+   - Nisa – zbylé křty 1744–1749.
+4. **Tvrzení „nedohledatelné online“** pro sňatek a Josefův křest zatím pravidlo Jana z 29. 11. 2026 nesplňuje. Viz C1 a C2: Winzig je „ztracen“ jen podle nepřímého závěru a několik online řad nebylo přečteno.

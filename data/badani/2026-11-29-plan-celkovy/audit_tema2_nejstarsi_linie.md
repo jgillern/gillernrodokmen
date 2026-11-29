@@ -1,0 +1,371 @@
+# Audit tématu 2 – nejstarší mužská linie Gillernů (rychtář Christoph Giller a generace nad ním)
+
+Stav k 29. 11. 2026, audit jen z repozitáře (bez sítě). Čísla „č.“ = řádky deníku `data/research_log.md`. Kde číslo deníku chybí (kola ChatGPT 25.–28. 11.), cituji složku `data/badani/…`. **[úsudek]** = můj vlastní závěr, v podkladech výslovně není.
+
+Jistota: **D** = doloženo, **P** = pravděpodobně, **H** = domněnka, **L** = jen literatura/rodopis.
+
+---
+
+## A) Co je o Christophu Gillerovi zjištěno
+
+### A1. Základní údaje
+
+| Údaj | Jistota | Doklad (zápis / č.) |
+|---|---|---|
+| Dědičný rychtář v Hořejších Kunčicích (Kuntzendorf), šternberské panství, karlovecký (dvorecký) díl | D | koupě 1646, urbář 1664, vizitace 1678, matriky 1681–1704 (č. 967, 981, 989, 1004) |
+| Rychtářem od **16. 3. 1646** do **11. 1. 1701** (pak výměnkář) | D | `j_1646_kuncice_koupe_rychty`, `j_1701_kuncice_prodej_rychty_zeti` (č. 989, 1004) |
+| † a pohřeb **17. 4. 1704** Kunčice, „gewesener Erbrichter“, zapsáno 98 let a 7 (dřívější čtení 4) týdnů | D | `z_1704_kuncice_christof_killer` (č. 967, 981) |
+| Narozen **1606–1618** (věk 98 nadsazený: otec dětí 1684–1687, synové studovali 1656/57) | P (rozpětí) | revize Fable 8, S1 (č. 1021); nepsat „asi 1606“ |
+| Před 1646 určen jen jako „deß Richters Eÿdam von Heidenpiltsch“ (zeť bílčického rychtáře) | D | č. 989 |
+| Kde žil před 1646 | otevřené | viz D) |
+| Rodiče | neznámí | žádný pramen |
+
+### A2. Všechny datované události 1646–1704
+
+| Datum | Událost | Pramen / č. | Jistota |
+|---|---|---|---|
+| 30. 6. 1640 | (předchůdci) Jacob Mi…/Mück(?), rychtář, prodává rychtu zeti Hansi L/Eusortovi(?) z Herzogwaldu za 1600 tl | Beroun kniha smluv DGS 7253594, fol. 573 (č. 1004) | D (jména nejistá) |
+| 16. 3. 1646 | Na hradě Šternberk prodána rychta po † Hansi Eusertovi (s mlýnem o 2 složeních na Moravici, svobodnou kovárnou) „dem Christoff Giller, deß Richters Eÿdam von Heidenpiltsch“ za 1100 slezských tl „nach … der ausgestandenen … bösen Kriegs Zeiten“; závdavek 200 tl (100 hned, 50 o Michalu, 50 o Jiří 1647); ručitelé **Lorentz Bartsch, rychtář v Bílčicích**, a **Michel Hampel, krčmář „an der Mohraw“**; přítomen Paul Mayer ze Dvorců (dědic Jacoba Mücka) | Kunčice sirotčí DGS 7253613, sn. 106–108, f. 108r–109v (č. 989) | D |
+| 9. 3. 1649 | splátka za termín Michal 1647 | f. 116r (č. 989) | D |
+| 30. 1. 1651 | „Christoff Giller ErbRichter“ vykoupil dědický nárok Paula Mayera ze Dvorců za 40 tl | f. 116r (č. 989) | D |
+| 1651, 1654, 1656, 1658, 1659 | splátky Heroltovým; 1660 Jahrgeld Andreasi Kuhnertovi(?), dědici „vom Heidenpiltsch“ | sn. 111 (č. 989) | D |
+| 12. 7. 1659 | dekret vévody Silvia (Nimroda) Württembersko-Olešnického: 2 zahradníci k vlastní práci, osvobozeni od dělání sáhového dříví | urbář 1664 f. 489r–v; Novotný inv. 501 s. 61 (č. 989; 27-vecer/preichau/kuncice) | D (připsání rychtáři podle polohy pod jeho jménem) |
+| 1661 | koupil pole medlického dvora „zwischen zweyen Häusern gelegen, über seiner Mühlen“ (Novotného „samt 2 Häusern“ = chybné čtení); vykoupil mlynáře Bartla Herolta za 28 tl | urbář f. 491v, opis f. 142v; sirotčí sn. 111 (č. 989) | D |
+| 6. 10. 1664 | urbář šternberského panství: „Christoph G(?)üllar, Erbrichter … hat ein frey Erbgericht“; povinnosti (sirotci, dávky, roboty, za války vypravit ozbrojeného jezdce) | ZA Opava VS Šternberk inv. 49 f. 489r (č. 989) | D |
+| 20. 2. 1665 | vyrovnání s Hansem Raabem (Medlice): Lorentz Bartsch, „alter Richter zum Heidenpiltsch“, postupuje dluh 20 tl „H. Christoph Gillern seinem Eÿdam“ | sirotčí sn. 113, f. 115r (č. 989) | D |
+| 6. 3. 1675 | při sirotčích počtech doložil platbu 5 tl Raabovým dědicům | f. 115r (č. 989) | D |
+| 18. 6. 1678 | lánová vizitace: „Christoff [G?]iller, Erbrichter, hat ein mühl mit 2 gang“, 130 měřic | MZA D 1 sign. 96 f. 140r (`j_1678_kuncice_christoff_giller_rychtar`, č. 967); potvrzuje fase 1749 „Christoph giller“ (27-pozdeji/kuncice/fase) | D (G proti B rozhodla fase 1749) |
+| 15. 2. 1672 / 1. 1. 1680 / 18. 1. 1682 | jeho manželka „Fr. Richterin zu Kundtzend.“ / „seiner Schwester Susanna, Richterin zu Kuntzendorf“ dostává od bratra Christopha Bartsche podíl ze splátek za otcovu rychtu (za 1670, 1675, 1680; za 1681 zadrženo) | Bílčice gruntovní DGS 7254148 fol. 11r–12r (č. 994) | D |
+| 2. 7. 1681 | „Susanna Gillerin“ kmotrou | Dv IV 1 N sn. 1 (č. 981) | D |
+| 28. 10. 1681 | „Christoff Giller von Kuntzendorf“ svědkem (sňatek Klement × Magdalena, vdova po Joannu Raabovi, rychtáři v Medlicích) | Dv IV 1 O sn. 1 (č. 981) | D |
+| 2. 4. 1681 nebo 1682 | pohřeb „H. Christoph Gillers Haußwirtin Susanna“, 63 let (* asi 1618/19); rok nerozhodnut | Dv IV 1 Z sn. 2 (`z_1681_kuncice_susanna_giller`, č. 981) | D |
+| 10/1681–9/1684 | jeho 2. sňatek s Mariannou v kunčických oddavkách **není** → sňatek jinde (nehledán) | 28-kolin-branna; č. 981 | D (negativní) |
+| 7. 1. 1683 | kmotr „H. Christoph Giller Erbrichter in Kuntzendorff“ | č. 981 | D |
+| 19. 9. 1684 | syn Franciscus Antonius (matka Marianna), † 21. 9. 1684; kmotr Simon Jos. Langenfeld(?), hejtman panství Velké Heraltice | č. 981; 27-hlohov-kuncice | D |
+| 12. 12. 1685 | dcera Anna Justina (otec „H. Christoph Gi[ller] Er[b]r[ichter]“, roh utržen); kmotři Leonhard Winter(?), správce v Opavě, a Anna Schlangenfeld(in), vdova po hejtmanovi ve Velkých Heralticích | č. 981; 28-kolin-branna | D (jméno otce částečně) |
+| 27. 7. 1687 | syn Johann Christophorus („Christoph Gäÿler(?)“), † 6. 12. 1691 („Hanß Christoph“, syn rychtáře „Killera“, 4 roky) | č. 981; 28-kolin-branna | D |
+| 23. 2. a 28. 5. 1688 | „H. Ambtman Friedrich Wylh: Giller von Carllßbergk, im nahmen seines Vatters Christoph Gillers“ doplácí rychtu | sirotčí f. 115r, 116r (`j_1688_kuncice_fw_giller_jmenem_otce`, č. 989) | D – 1. jmenovitý doklad otcovství |
+| 3. 11. 1688, 1689 | kmotr „Christoph Giller Richter“, svědek na svatbě | č. 981 | D |
+| 1690–1698 | Marianna (Teresia) „Erbrichterin“; 1691 krčma; 28. 7. 1697 „Anna Justina geborne Gillerin, des H. Richters Christoph Gillers Tochter“; 24. 7. 1698 „H. Christoph Gillers Fleischer Hauß auff der Mora“ | č. 981 | D |
+| 9. 9. 1694 | opis urbáře: „Christoph Giller“ | VS Šternberk inv. 50 f. 140r (č. 989) | D |
+| 17. 7. 1700 | po bílčickém rychtáři Christophu Bartschovi dědí „H. Friedrich Wilhelm Gillern, statt seiner Seel. Mutter“ 35 tl; za dědice podepisuje Georg A. B. v. Sterneck | Bílčice sirotčí W144 f. 154r (`j_1700_bilcice_fw_giller_za_matku`, č. 989, 992) | D |
+| 11. 1. 1701 | „pro vysoké stáří a nemohoucnost“ prodal rychtu (s krčmou, mlýnem, kovárnou, masným krámem) za 3600 zeti Johannu Georgu Heinrichovi, „der seine Letztere Tochter Anna Justina geheürathet“; výměnek pro sebe a „Fr. Verkäufferin“; pečetí „Frantz Leopold [Gill…?]“; ratifikace 24. 7. 1701 (Martin Max. Westr…) | Kunčice gruntovní DGS 7253013 fol. 8r–9v (č. 1004) | D |
+| 17. 1. 1701 | sňatek Anna Justina × J. G. Heinrich (syn Fridricha Heinricha, rychtáře u Lobensteinu/Úvalna) | `o_1701_kuncice_anna_justina_giller` (č. 981; 27-hlohov-kuncice) | D |
+| 17. 4. 1704 | pohřeb (viz A1) | č. 981 | D |
+| po 1704 | jeho pozůstalost v sirotčím registru není (rychta předána 1701) | č. 989 | D (negativní) |
+| ~1708 | Marianna mrtvá, zanechala závěť (přeškrtnutý zápis „ungültig zufolge Theillung“) | fol. 10r (č. 1004) | D |
+
+### A3. Manželky
+
+| Manželka | Co je doloženo | Jistota |
+|---|---|---|
+| **Susanna Bartschová** (* asi 1618/19, † 2. 4. 1681/82) | dcera Lorentze Bartsche, bílčického rychtáře (1651 „seinem Sohne“ Christoph; 1680 „seiner Schwester Susanna, Richterin zu Kuntzendorf“, č. 994); manželka rychtáře (1646, 1665 „Eÿdam“); matka FW I. (1700) | D jako dcera a manželka; jako matka Christopha Heinricha **P ~85 %** (Fable 8 S3; zbytek: neznámá první žena ~12 %) |
+| **Marianna (Teresia)** | 2. manželka, doložena 1684–1698; † asi do 1708 se závětí; rodné jméno a místo sňatku neznámé | D |
+| Sňatek se Susannou | nepřímo před 16. 3. 1646; podle věku a narození Christopha Heinricha asi 1636–1639 (č. 1005; Fable S1) | H (datace) |
+
+### A4. Děti a pořadí narození
+
+Pořadí podle splátek dědických dílů 1706–1714 (opakováno 1715–1724 a 1725–1736); Fable 8 N3: **pořadí plateb = pořadí narození** (první výslovně „Eltern Sohn“, poslední „Letztere Tochter“) [O/H]. č. 1004, 1021.
+
+| # | Dítě | Doklad | Odhad narození | Poznámka |
+|---|---|---|---|---|
+| 1 | **Christoph (Heinrich)** – „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern **in Schlesien**“ (1706); 1715 „zu Handen des H: Postmeister von Hoff“; 1734 „in S[chlesien], so nach Ihme die Freundschafft …“ (už mrtev) | `j_1706_kuncice_dedici_rychtare_giller` (č. 1004, oprava čtení č. 1021) | asi 1640 (1638–1642) | ztotožnění s Christophem Heinrichem **98 %** (Fable 8); dvojjméno v knize není; „von“ jen u něj a FW |
+| 2 | Marianna – „der Marianna ihren Kindern zu Kreitzberg“; 1716 přes Carla Ochs…, rychtáře v Creutzbergu; 1725 „gewesten Erb Richterin zu Creutz…“ | č. 1004 | asi 1641–1643 [úsudek] | |
+| 3 | **Christian** „auff Hoff“ (Dvorce); 1717 „Christian Güllerischen Erben“, 1727 vdova | č. 1004; † 7. 7. 1711 Dvorce, 68 let (č. 630) | asi 1643 | 1676 mladý radní, 1708 věřitel (č. 689) |
+| 4 | **Friedrich Wilhelm I.** von Güller | č. 1004; syn doložen už 1688 a 1700 (č. 989) | asi 1645–1648 (ne 1651) | Fable N3 |
+| 5 | Elisabeth – „dem Richter Georg Hampel in Raudenberg wegen der Elisabeth“; 1719 „Hampelin Richterin zu Raudenberg“; 1728 Michl Hampel auf Raudenberg | č. 1004 | – | |
+| 6 | Susanna – 1710 „Richterin(?)“, 1720 „Susanna Hauschiltin(?) Erben“ | č. 1004 | – | |
+| 7 | Barbara – „Erb Richterin zu Petersdorff“ | č. 1004 | – | |
+| 8 | Magdalena – manželka Lorentze Schl…/Schneidera z Lautsch | č. 1004 | – | |
+| 9 | **Franz Leopold** – 1713 „H: Frantz Leopold Güller“; 1724 už mrtev; 1735 „Gewesten Postmeistern in Hoff“ | č. 1004 | asi 1655–1660 (Fable N3) | 1683 „gelehrter“, od 1686 Hofmeister, 1693–1720 purkmistr, poštmistr (č. 689, 981, 1022); otec Karla Josefa doložen 1724 (č. 1022) |
+| 10 | **Anna Justina** (* 12. 12. 1685, z 2. manželství) | č. 981, 1004 | 1685 | „Letztere Tochter“ |
+| – | Franciscus Antonius (19.–21. 9. 1684), Johann Christophorus (27. 7. 1687 – 6. 12. 1691) | č. 981 | – | 2. manželství, zemřeli malí |
+| ? | **Joannes** (Olomouc 1656–1659, „Moravus, Kuntzendorffensis“) | č. 978; ve stromu jako „Joannes (?)“ (č. 1007) | asi 1637–1640 | **mezi 10 dědici není** (Fable N4) → zemřel před 1701 nebo duchovní [H]; další osud nezjištěn (č. 1000, 1028) |
+
+[úsudek] Christoph Heinrich, Marianna a Christian (a možná Joannes) se narodili **před koupí rychty 1646** – tedy tam, kde rodina žila předtím; to je klíč k tématu 2. Pro Dvorce/Bílčice matriky před 1688 neexistují.
+
+### A5. Prameny, které rychtáře jmenují – přesné tvary jména
+
+| Tvar | Pramen, rok |
+|---|---|
+| „Christoff Giller, deß Richters Eÿdam von Heidenpiltsch“ | Kunčice sirotčí 1646 |
+| „Christoph Giller“, „Christoff Giller Richter“, „Christoff Giller ErbRichter zu Kuntzendorff“ | sirotčí 1649–1661 |
+| „H. Christoph Giller ErbRichter zu Kuntzendorff … H. Christoph Gillern seinem Eÿdam“ | sirotčí 1665 |
+| „Christoph G(?)üllar, Erbrichter“ (G/Z nejisté) | urbář 1664 |
+| „Christof Giller, Erbrichter jako r. 1648“ | Novotného výpis (MZA inv. 501, s. 61) |
+| „Christoph Giller“ (G/K nejisté) | opis urbáře 1694 |
+| „Christoff [G?]iller, Erbrichter“ | lánová vizitace 1678 |
+| „Christoph giller“ (malé g) | fase Kunčice 9. 8. 1749 (předchozí vizitace) |
+| „Christoff Giller von Kuntzendorf“, „H. Christoph Giller Erbrichter“, „Christoph Gäÿler(?)“ (1687), „Christoph Killer“ (1684 křest podle čtení ChatGPT, 1691, 1704) | matriky Dv IV 1 |
+| „Christoph Giller, Erb-Richter in Kuntzendorff“, „H: Christoph [Giller], Richter“ | gruntovní kniha 1701 |
+| „Christoph Güllern“ (zůstavitel) | gruntovní kniha 1706, 1734 |
+| „Christoph Gillern“ (po Eusertovi) | rejstřík gruntovní knihy fol. 1 |
+
+Žádný pramen nepoužívá „Johann“, hodnost ani přídomek „von Lilienfeld“.
+
+### A6. Generace nad rychtářem
+**Dobovým pramenem není doloženo nic.** Jediná dobová zmínka, která se může týkat rychtáře nebo jeho otce, je intimace 1726 (A7). Vše ostatní je rodopis 1884 (A8).
+
+### A7. Listy 1700, 1721, 1724, 1726 (1732) – co je známo o obsahu
+
+| Akt | Kde | Co víme o obsahu | Online? |
+|---|---|---|---|
+| **20. 8. 1700** šlechtický stav „für Christof Heinrich und Friedrich Wilhelm Giller, Brüder“ | český Saalbuch CV (105), s./fol. 333(v) (Doerr 1900 s. 181; Král 1904); NA ČDK NAD 174 inv. 752 IV D 1 kart. 433 „Giller 1700“; opis „Neustadt 20.08.1700“ v ÖStA RAA 143.33 | jen regest: příjemci, datum; místo Wien (Doerr, Gotha) × Neustadt (ÖStA); „Gilloi“ = zkomolenina (č. 694); jde o **nový** stav, ne potvrzení (č. 632) | text ne: NA 0 příloh, ÖStA „Reproduktion nicht vorhanden“ (č. 682, 992) |
+| 25. 6. 1721 Johann Karl Joseph Giller – Adelsbestätigung „von“, Wappenbesserung | ÖStA RAA 143.33, fol. 1–15, erb f. 11 | opírá se o opis listu 1700 → Karel Josef se dovolával listu strýců (č. 689, 1012); Fable N5: syn FW I. by potvrzení nepotřeboval | jen náhled erbu |
+| 4. 4. 1724 Ritterstand „Edler Herr von Gillern“ | ÖStA HAA AR 287.48 | katalog | ne |
+| 5. 3. 1726 (Vídeň) rytířský stav; intimace 17. 3. 1726; Vratislav 1. 10. 1732 | Saalbuch 154 fol. 221v; ÖStA HAA AR 287.49, **RAA 143.35** (45 listů, opisy „Nobilitation und Titelverleihungen 1707, 1721, 1722, 1724“; **digitální kopie pořízena, online ne**) | **Modelhart 1917 s. 89: „Sein Großvater diente im schwedischen Krieg und in bayrischen Kriegen. Er selbst war ein kluger, gebildeter Mann.“** Schimon 1859 s. 45: zásluhy „von seinen Voreltern in den schwedischen Kriegszeiten und ungarischen Unruhen“ (č. 500; 26-desate-kolo/rodina1726, predci/intimace) | ne |
+| 4. 6. 1732 baronát Karel Josef + Johann Christoph (Praha) | Saalbuch 163 fol. 26r | „mit seinen Vettern“ (Zedlitz) | ne |
+
+**Výklad intimace:** Karel Josef je doloženě syn Franze Leopolda (1724, č. 1022) → jeho děd po meči je **rychtář Christoph Giller**. Děd po přeslici = otec Susanny, manželky Franze Leopolda (* asi 1664), neznámý. Modelhart je výtah, ne znění listu (10. kolo). [úsudek] Pokud je míněn rychtář, služba spadá do let před 1646 („švédská válka“ = 1630–1648; „bavorské války“ mohou znamenat tažení 1630.–40. let v Bavorsku), což ladí s koupí rychty hned po „bösen Kriegs Zeiten“. Fable 8 S6: muž, který koupil rychtu na splátky s tchánem jako ručitelem, **rytmistrem sotva byl**; služba jako prostý voják / poddůstojník možná (v kunčickém urbáři 1664 má rychta za války vypravit jezdce; v Karlovci 1646 je zmíněn syn „vor 12 Jahren zum Kriegswesen gezwungen“ – nucený odvod 1634, č. 1015 / rychtar-pred-1646 oddíl 2b).
+
+Akt „1707“: samostatný nenalezen; Fable 8 N7: nejspíš chyba za 1700 (~70 %) (č. 1017, 1021). Nevyřešeno.
+Objednávka: e-mail NA 24. 11. (č. 697) žádal kopie Sal CV s. 333, Sal CLXIII s. 26 a kart. 433 – dle CLAUDE.md jen nezávazný cenový dotaz, dál nejednat.
+
+### A8. Tvrzení literatury – co platí a co padlo
+
+| Tvrzení | Zdroj | Stav |
+|---|---|---|
+| Otec bratří = **„Johann Christof, k. Rittmeister im Regiment ‚Gallas‘“** | Gotha 1884 s. 276 (č. 567; 26-osme-kolo/linie) | **Padlo co do jména a stavu**: otec je rychtář Christoph Giller (D, 1688, 1706); „Johann“ ani hodnost žádný pramen nezná. [úsudek] Jméno „Johann Christoph“ nesli rychtářův syn z 2. manželství (1687) a syn Christopha Heinricha (1683) – možná záměna v rodové paměti. |
+| Matka „Susanne Bartsch von Sternegg“ | Gotha 1884 | **Jádro potvrzeno** (Susanna Bartschová z Bílčic); přídomek je anachronismus (Sterneck až 1695 pro Georga/Johanna Antona Bartsche, syna nebo zetě Susannina bratra) (č. 662, 690, 1003, 1011) |
+| Děd **„Heinrich Christof, k. Obristleutnant (pluk Wrbna), im Dorfe Deschna“, 1. žena von Tschammer** | Gotha 1884 | **Nedoloženo nikde.** Deštné u Jakartovic: Giller ani jako držitel, ani v matrice 1683–1700, ani v lánských rejstřících 1657/1676 (č. 693, 696); Deštná u Letovic a Dešná u Jemnice negativní (č. 624; 26-osme-kolo/predci/desna-krest); pluk Wrbna existoval 1645–1647 (Wrede, č. 683; SOL-06), Giller v něm nedoložen; Tschammer = Čamr z Lambinova (Oldřišov, závěť vdovy Zuzany 1635) – bez vazby (č. 656, 662; 26-osme/devate-kolo). Fable 8: rodopis se o generaci níž mýlí → „mizivá“ šance. |
+| Christoph Heinrich „Obersteuereinnehmer in Breslau“ | Gotha 1884 | neověřeno (doložen jako hejtman Preichau, 1706 zemský starší Stínavska) |
+| Bratři 1646–1717 a 1651–1728 | de.wikipedia (ne Gotha) | **opraveno** na asi 1640 a asi 1645–1648 (č. 1021) |
+| FW I. „vormals kaiserl. Hauptmann, dann Amtmann in Karlsburg“ | Gotha | Amtmann 1687–1693 a „Hauptman alda“ 1694–1696 D (č. 662, 702) |
+| Dvě linie od dvou bratří; FW I. „annoch im Leben“ 1723; 2. linie „N. von Giller“ | Sinapius 1728 s. 641 (č. 602) | sedí; jméno otce 2. linie Sinapius neznal; „Giller von Lilienfeld im Troppauischen gedenckt Henel“ jen zmínka |
+| Rod „Giller → von Gillern 1568–1766“, Matouš 1568 jako předek | Vyšín 1978 dle Franka (č. 152) | tradice; nedoloženo, nepravděpodobné (A9) |
+| Říšský šlechtický stav 1654 | de.wikipedia podle GHdA Adelslexikon IV (1978) s. 118 (č. 689) | v Doerrovi ani ÖStA nic (č. 683); GHdA nečteno |
+| Původ z Laufenburgu/Waldshutu | de.wikipedia bez pramene | bez opory (č. 690) |
+| „eines Stammes mit der Familie v. Gillern“ (Kneschke 1861), Siebmacher Ö.-Schl. 1885 s. 21, Ledebur 1855 (stejný erb), Zukal „potomci získali baronát“ | č. 605, 656, 689, 1017 | Pilnáček: **omyl** (č. 632, 634); erb 1568 jiný (č. 1001, 1028) |
+
+### A9. Vztah k opavským Gillerům z Lilienfeldu (erb 1568)
+- Doloženo o Lilienfeldech: Matouš 1568 (Saalbuch 287 fol. 324), Beneš/Benedikt (Wittenberg 1556, č. 1000), Ezechiel, Gothard, Lukáš (Basilej 1604; žil 1625 v Řezně, č. 726), Dr. Matyáš (lékař 1623, knížecí rychtář 1629, 1633 Olomouc, od 1642 Krnov, † 1655/56; synové Benedikt (lékárník Krnov, † 13. 1. 1671), Ignác (* 12. 6. 1636 Opava, × XI/1662 Krnov), podle Pilnáčka syn Jan), Gabriel 1581 (č. 671, 677, 691, 1017).
+- Proti vazbě (Fable 8, 5.2; č. 1021): rychtář byl „rychtářův zeť“, kupoval na splátky; 1700 **nový** stav a erb; erb vychází z Bartschů; Opava 1627–1653 a Krnov 1640–1685 bez Christopha a bez kmotrovství mezi rodinami; rychtářova rodina přídomek nikdy neužila, Lilienfeldi v Krnově ano.
+- Pro: jen pozdní „v. Lilienfeld“ u Ignáce Leopolda ze Dvorců (spis 1822–1826, č. 634); lilie v erbu 1568 i 1700 (jinak uspořádané, č. 1028).
+- Odhad: 60 % (Fable 7, č. 689) → 4 % (Fable 8) → ~5 % (po štítu, č. 1028). Nevyvráceno, nedoloženo.
+
+---
+
+## B) Inventář toho, co už bylo pro původ před 1646 a rodiče prohledáno online
+
+Metoda: **R** = jen rejstřík/index, **S** = souvislé čtení, **V** = výběr/sonda, **K** = jen katalog/evidence.
+
+### B1. Matriky
+
+| Pramen (film/DGS, portál) | Roky | Metoda | Výsledek | č. |
+|---|---|---|---|---|
+| Hořejší Kunčice Dv IV 1 (inv. 6190), FS DGS 005387532/-33/-34 | 1681–1704 (N, O, Z) | S | rodina rychtáře 1681–1704; Christoph Heinrich ani jiný Giller kromě Friedricha (1687) a Franze Leopolda (kmotr) není; sňatek s Mariannou 10/1681–9/1684 není | 981; 27-hlohov-kuncice; 28-kolin-branna |
+| Kunčice – starší kniha | před 1681 | K | neexistuje (místopisný rejstřík ZA „M: 1681“) | 992; 28-pohreby-vitkov |
+| Vítkov Bu XVI 1 (inv. 2558), DGS 005393638 (katalog uvádí i Hořejší Kunčice 1635–1671, bez pohřbů) | N 1/1643–12/1661; O 1642–2/1653; Z 1640–7/1646, 3/1649–1652 | S | žádný Giller, nadpis „Kunzendorff“ ani Deštné rozpoznán nebyl; 1649 pohřeb synka nejmenovaného rytmistra; 1651 „Jacob gilgen“, voják; 1652/53 rytmistr Schmaltz | 693; 28-matriky-a-rychta, 28-stinava-vitkov, 28-pohreby-vitkov |
+| Deštné J I 6 (inv. 703), DGS 5398470 | N 4/1683–2/1700, O 1689–1700, Z 1683–3/1701 | S | negativní (Susanna Güttlerin 1692 ≠ Giller) | 693 |
+| Dvorce Dv I 1 O 2 (opis N/O) | 1688–1705 | S (sn. 1–167) | FW I., Christian, Franz Leopold; nic o otci | 553, 572, 702 |
+| Dvorce Dv I 1 | Z 1706–4/1734, O 1/1706–8/1715, N vzorky | S/V | FL v Dvorcích nepohřben; Christian st. bez povolání a původu | 630, 702, 1022 |
+| Dvorce, Bílčice, Karlovec, Medlice, Moravice před 1681/1688 | 1635–1680 | K | knihy neexistují (Bílčice vlastní až 1785, Karlovec Dv V 1 až 1727) | 992 |
+| Moravice J III 1 (inv. 721), DGS 005398489 | 1681–1682, 1702 (O) | V | „Andreß Gellerle“ zahradník 1681; Hans 1702; Thomas | 981; 28-puvod-johanny |
+| Moravský Beroun Dv VIII 1 | 1651–1680 | K | **nečteno** (obvod bez Kunčic/Bílčic/Dvorců) | 992 |
+| Opava P. Marie Op I 1 (FS 5393163) křty | IX/1627–XII/1643, 1644–1653 | S | Lilienfeldové (Ignác 1636); Christoph/Johann/Heinrich Christoph ani Christian ne; „Urban …iler“ 1646/1650 | 624, 630, 671, 691 |
+| Opava Op I 11 (rejstřík O), Op I 8 (O) | 1627–1670 (G); D, H, L, S, Sch, T, Z 1627–1650; O 1641–1642 + výběr | R/V | sňatek Gillera s Bartschovou není; 1647 Hanns Bartsch (kožešník) | 624, 630, 671, 702 |
+| Opava pohřby | 1640–1664 | K | na FS nejsou (Op I 12 od 1665 jen katalog) | 671, 630 |
+| Krnov vol. 807 (FS 5398576) křty | 1640–1674 souvisle | S | Lilienfeldové (Benedikt × Susanna, děti 1646–1666; Ignác × Mariana, děti 1663–66); Laurentius ?iller soukeník (D), Christian V/1643 (D); rytmistr, Bartsch, Tschammer ne | 671, 677, 691, 702 |
+| Krnov vol. 808 O a Z; Kr I 2 Z | O X/1658–X/1685; Z IX/1669–XII/1700; Z 1699–1711 (¼ rozl.) | S (1711 nízké rozlišení) | Benedikt † 1671; nic k rychtáři; pohřby 1659–8/1669 na FS nejsou | 691, 702, 1011 |
+| Hlubčice kat. 1648–1679 (DGS 7996901, 8201914, 8022196) | 1648–1679 | R (index) | snímky jen ve střediscích FS; v indexu ani Giller, ani sňatek Giller × Bartsch | 682, 1011 |
+| Hlubčice POL VI 1 | 1689–XI/1700 | S | Georg Anton Bartsch, 31. 1. 1700 křest syna FW I. | 1011 |
+| Letovice 466 (Deštná u Letovic) | křty 1646–1660 | S | negativní | 624 |
+| Dešná u Jemnice (SOA Třeboň Dešná 1, FS 4398293) | 1629 → 1651 (mezera), 1651–1655 | S | negativní | 26-osme-kolo/predci/desna-krest |
+| Preichau D 969a, D 969, D 970, D 971A, D 972 | křty 1647–1696, Z 1670–1740, O 1679–1749 | S (místy nečitelné) | Christoph Heinrich od 1678; 1654 sedlák „Christophorus Gilg…“ (jiné jméno?) | 631, 981, 988 |
+| Úvalno, Milotice (Kr XV 1, Kr XVI 16) | výběr 1668–1707 | V | jen rodina zetě Heinricha | 28-matriky-a-rychta, 28-navazani |
+| Šternberk – matriky | – | K | **na FS nejsou, jen ZA Opava; nečteny** | 1030 |
+| Olomouc – univerzitní matrika (edice 2023, Spáčilová) + rejstříky | 1590–1729 | R+text | Joannes (č. 637, 9420, 18176) a Christophorus (č. 850, 9561) „Moravus, Kuntzendorffensis“; „Kunčice, místo nejisté“; Joannes Carolus Giller Altstadiensis 1652 (č. 102), Ignatius Giller 1678, Hoffensis 1697–1707, Karlsbergensis 1712, Preichensis 1698 | 978, 1015, 1028; 27-vecer |
+
+### B2. Pozemkové, sirotčí a městské knihy
+
+| Pramen | Roky | Metoda | Výsledek | č. |
+|---|---|---|---|---|
+| Kunčice sirotčí (VS Karlovec inv. 25), DGS 7253613 | 1587–1809 | rejstřík sn. 3–6; sn. 4–99 všechny (něm. přípisy po 1646 v plném rozlišení); sn. 106–114 celé; 120–143; 144–278 jen rejstřík a sondy | koupě 1646, 1665, 1688; Giller před 1646 ne; 1629 Michel Bartsch (½ lánu, Kunčice), Simon Bartsch; 1592 fojt Šimek Tomeček | 989 |
+| Kunčice gruntovní „Anno 1664“, DGS 7253013 | 1664 (kat. 1637)–1808 | sn. 3–15 celé, 16–18, 20 část.; **19, 21–356 nečteno** | 1701–1736; opisy převodů 1637–1664 podle rejstříku v knize nejsou | 989, 1004 |
+| Beroun – kniha smluv kupních panství dvoreckého a berounského (inv. 19, sign. 6093), DGS 7253594 | 1594–1658 | hlavní rejstřík sn. 3; Kunčice rejstřík sn. 407–410 + fol. 573 (1640); Bílčice rejstřík sn. 178–180 + zápisy 1594–1651 **celé** (sn. 181–222); rejstříky Herzogwald, Raudenberg, Christdorf, Stará Libavá, Mejwald, Křišťanovice, Rejchartice, Medlice, Gerhartice; Karlsberg sn. 495–497; Beroun město sn. 4–8 (nadpisy); **Ondrášov sn. 9–31 celé**; oddíl Dvorce prázdný | Giller ani tvary jména nikde; Borž/Bartsch v Bílčicích; Bartschové fojty v Ondrášově 1617–1645 | 1004, 1015, 1026, 1030 |
+| Bílčice sirotčí (inv. 20), DGS 7253597 | 1588–1808 | W4–W149 nadpisy; **W11–W48 celé, W55–W92 celé**; W93–W99 přehled; W142–W146 celé; W150–W207 přehled; W208–W293 namátkou | Lorentz Bartsch rychtářem 1628, 1629, 1634, 1635; výbava/sňatek Susanny ne; Giller před 1646 ne; pozůstalost Lorentze v knize není | 989, 992, 994, 1003, 1015, 1026 |
+| Bílčice gruntovní (inv. 32), DGS 7254148 | 1651–1805 | sn. 2–15 souvisle, 16–21 přehled, 19 obě strany | prodej 1651 Lorentz → syn Christoph; splátky Susanně 1672–1682; 6 dědiců 1700 | 994, 1003 |
+| Medlice gruntovní (inv. 39), DGS 7253014 | ~1651–1805 | rejstřík sn. 3–10, fol. 1; **tělo 11–237 nečteno** | Giller ne | 1004 |
+| Medlice sirotčí, DGS 7254241 | 1588–1804 | sn. 3–5, 40–92 nadpisy, fol. 68, 71, 95–96; **93–153 nečteno** | Giller ne; Lorentz Bartsch žije 7. 1. 1665 | 1004 |
+| Dvorce kupní 1597–1625, DGS 5119864 | 1597–1640 | sn. 1–522 celé (1–312 č. 1026, 313–522 č. 1030) | Giller ne; „Michel Bilg“ = B (sám ověřeno); Michel Bartsch „vom Heidenpiltsch“ a bratr Simon 1612–1616 | 1026, 1030 |
+| Dvorce kupní 1625–1636, DGS 5119865 | 1625–1636 | sn. 1–188 celé | Giller ne; Christoff Keller koupil dům 26. 4. 1634 | 1015 |
+| Dvorce kupní 1636–1665, DGS 5119866 | 1636–1648 | sn. 2–94 celé, sondy 96, 98, 100, 140; **sn. 95–366 (1648–1665) nečteno** | Giller ne; Keller prodal dům 28. 5. 1636, 11. 5. 1638 se vzdal nároku | 1015, 1022 |
+| Dvorce kupní 1697–1721 (DGS 5119867), 1721–1743 (DGS 5118137) | 1697–1743 | záhlaví / sn. 1–10, 60–186, rejstřík | prodej poštovního domu 15. 2. 1724 (Karel Josef syn FL) | 27-doklady/kuncice; 1022 |
+| Herčivald (Lesy) sirotčí, DGS 7253605 | 1602–1658 | sn. 42–115 celé, 116–140 namátkou | Giller ne; Luserti 1634 | 1026, 1030 |
+| Roudno (Raudenberg) sirotčí, DGS 7253618 | 1618–1662 | rejstřík sn. 4–6, sn. 131–190, 200, 228, 237; **sn. 7–130 nečteno** | Giller ne; Hampelové (Bartel † před 1643, Andreas krčmář, Mates rychtář 1660–62) | 1030 |
+| Herčivald gruntovní (DGS 7253626), Roudno gruntovní (DGS 7253636) | 1635/1630– | K (jen karta) | nečteno | 1026 |
+| Šternberk purkrechtní DGS 5082793 (1556–1678), 5082795 (1588–1670) | – | R (podle křestních jmen: K, H, G, C/Ch …) | Giller ani Keller ne | 1026 |
+| Šternberk gruntovní DGS 5082800 (1629–1701) | – | R + fol. 10, 499–500, 546 (sn. 62, 966–968) | kolář Christoph Gillger/Gilly 28. 12. 1650 × vdova Anna Schulzová, pole 1652; Andreas Gillgen 1664; nic před 1646 | 1026, 1030 |
+| Deštné pozemková (FS 5562120, 5562121) | 1579–1665, 1695–1746 | S (sn. 7–425; 1–320) | Giller ne; Georg Geller 1603–1614 | 693, 696 |
+| Bruntál městské knihy 1555–1665 | – | K | nečteno (Fable: nespouštět) | 1015 |
+| Karlovecké sirotčí registry Rejchartice, Čabová, **Kerhartice**, Stará Libavá, Křišťanovice, Májůvka, Nová Véska | 1586/1588– | K | nečteno | 1015 |
+
+### B3. Urbáře, soupisy, katastry
+
+| Pramen | Metoda | Výsledek | č. |
+|---|---|---|---|
+| Urbář Šternberk 1664 (ZA Opava VS Šternberk inv. 49) sn. 2–3, 486–489, 494–497, 518–550; opis 1694 (inv. 50) sn. 2, 95–142 | S (kunčický list) | rychtář jménem, bez rodiny | 989 |
+| Novotný (MZA) inv. 499 (urbář ~1652), 500 (soupis 1656, 23 položek), 501 (1664, s. 61) | V | 1652 a 1656 rychtář jen funkcí, Giller v 1656 mezi držiteli ne; 1664 „Christof Giller … jako r. 1648“ | 27-vecer/preichau; 28-stinava-vitkov; 989 |
+| Urbář 1648 (Novotného srovnávací předloha) | – | **nenalezen, neviděn** | 28-stinava-vitkov; 989 |
+| Lánová vizitace MZA D 1 sign. 96 (1678) | V | f. 140r rychtář | 27-vecer |
+| Rektifikační akta D 2 sign. 172 (1749, 1755), Tereziánský katastr D 4 kn. 12 | V | „Christoph giller“ jako dřívější držitel | 27-pozdeji/kuncice |
+| Lánské rejstříky moravských enkláv 1657/1676 (Radimský, Slezský sborník 1945) | S (Deštné, Jaktař) | Deštné bez Gillera; Jeremiáš Giller a Jiří Gela = **Jaktař** | 694, 696 |
+| Brannské urbáře 1620, 1653 (Kunčice u Starého Města – jiná obec) | S | bez Gillera | 28-kolin-branna |
+| Urbář Vikštejna 1640 (Nirtl, SFF III) | S | bez Gillera | 28-stinava-vitkov |
+| Urbáře Opavského knížectví 1631–1740 (edice, Regensburg) | fulltext | bez Gillera | 1021 (N10) |
+| Kostelní urbář Opavy 1652 (Tesař) | V | „Matthias Gieller von Lilienfeldt“ | 624 |
+| Liechtenstein Hausarchiv H 787 (1694), H 754 (1695) – soupisy domácností | K | kunčický oddíl neotevřen | 28-svatba-stare-mesto |
+| Soupis daně z hlavy 1691 (Háza; MZA A 8 kart. 585) | K | nečteno | 27-pozdeji/kuncice |
+| Konzistoř Olomouc kn. 147 (soupis příjmů far 1658) | K | online nenalezena | 28-stinava-vitkov |
+
+### B4. Vojenské prameny
+
+| Pramen | Roky | Metoda | Výsledek | č. |
+|---|---|---|---|---|
+| ÖStA KA Hofkriegsrat (Hungaricana) sv. 292, 293 (rejstříky), 296 Expedit, 297 Registratur | 1645–1647 | R + vybraná folia | 8. 5. 1647 „Giller“ mezi adresáty výzvy k věrnosti (vestfálské posádky), bez jména/hodnosti/pluku; Wrbnův a Gallasovy pluky doloženy; „Guiller“ v Hradci Králové = Zeillner | 724, 734; SOL-06; 25-kolo2/vojsko1647 |
+| Meiningen, Staatsarchiv, GHA II 4-10-1020, sign. 166 f. 22–23 – Sparrův seznam Gallasových důstojníků 1645 | 1645 | K | bez snímků; nečteno | 26-devate/desate-kolo |
+| DBBTI I, III–VII; Jelínek 1916; Wrede I a III/2; Theatrum Europaeum | 1615–1700 | fulltext/V | Giller ne; pluk Wrbna 1645–1647 | 662, 682, 683 |
+| archive.org, ČDK, NDK fulltext (Rittmeister/Oberstleutnant Giller, Wrbna, Gallas, Tschammer, Deschna) | – | fulltext | negativní | 656, 658, 662, 683, 694 |
+| Gallas: SOkA Děčín Clam-Gallas (katalog korespondentů), Acta Pacis Westphalicae, deník Christiana II. Anhaltského, Schweinfurtská kronika | 1627–1648 | K / R | bez Gillera; APW nepřístupné | 26-devate-kolo/gallas |
+| Kmenové listy IR 15, IR 43 (FS) | 1741–1764 | S | jen 18. stol. | 631, 648 |
+
+### B5. Šlechtické archivy a katalogy
+
+| Pramen | Metoda | Výsledek | č. |
+|---|---|---|---|
+| ÖStA AIS (Giller, Gillern, Güller, Gieller, Gieler, Giler, Gyller, Lilienfeld, Sternegg, Bartsch) | K (fulltext, detaily) | RAA 143.32–36, HAA AR 287.47–54, 288.1–2; žádný spis ze 17. stol. (kromě 1568); 1700 jen jako opis v 143.33 | 501, 567, 682, 683, 992, 1012, 1017 |
+| NA VadeMeCum | K | ČDK inv. 752 IV D 1 kart. 433 „Giller 1700, Gillern 1726, 1732“ (0 příloh); Bartsch kart. 412; Salbuchy NAD 21 bez online inventáře | 682, 992, 1011 |
+| Doerr 1900, Král 1904, Schimon 1859, Modelhart 1917 (+1918), Ledebur 1854/55, Zedlitz 1836, Kneschke 1861, Hellbach, Sinapius 1720/1728, Henel 1704, Gotha 1872/1884, Siebmacher Ö.-Schl. 1885 / Mähren 1899, Blažek | text/obraz | regesty viz A7–A8; 1654 ani Tschammer nikde | 500, 510, 567, 602, 605, 606, 632, 656, 683, 694, 1017, 1028 |
+| GStA PK (Rep. 46 B, 96, 97 A Abt. VIIa Nr. 23 (1748 spor vévody olešnického s dědici von Giller), Rep. 176 Nr. 2707) | K | obsah nečten | 623, 740; 26-osme-kolo/vedeni/listiny |
+| Hungaricana Libri regii, MNL | K | 17. stol. nic | 686 |
+
+### B6. Tištěná literatura a fulltext (regionální)
+Zukal (Troppauer Ärztewesen 1910/11, Inquisition 1912, Slezské konfiskace 1916), Biermann 1874, Pilnáček (Rody starého Slezska I, II, IV; Staromoravští rodové), Ens IV, Schwoy III, Dudík 1870, Berger (Gesch. der Stadt Bärn 1901; dějiny Dvorců ZVGMS 1907–1908 – fojt Gira Matauschen 1561, konfirmační kniha 1577), Wolny (Kirchl. Topographie, všechny díly BSB), Hosák, Loesche, Weltzel, Acta publica, Brandl CDM VII, Radimský 1945, ZVGMS 1908/1914, Hrady a zámky 1987 (č. 626–634, 662, 683, 694, 1017, 1028; 26-osme/devate/desate-kolo; 27-doklady/kuncice). **Nic nespojuje Lilienfeldy ani jiné Gillery s Kunčicemi, Deštným či rychtářem** (č. 1017).
+
+### B7. Univerzity
+Olomouc viz B1. Vídeň IV–VI, Graz, Vratislav, Krakov 1607–1700, Praha: tištěné edice online nejsou; Vídeň originální kodexy 1633–1716 jsou v Phaidře jako obrazy, **nelistováno**; Wittenberg: Benedictus Giller Oppaviensis 1556 (č. 1000). Wolny: Joannes ne; Matthäus Giller, farář v Lösch kolem 1660 (č. 1028).
+
+---
+
+## C) Mezery
+
+### C1. Online prameny nečtené nebo čtené jen zčásti (seřazeno podle vztahu k otázce „kde žil před 1646“)
+
+| # | Pramen | Co chybí | Proč by mohl pomoci |
+|---|---|---|---|
+| 1 | **Berounská kniha smluv DGS 7253594 – těla kunčických zápisů fol. 541–587 (sn. ~409–452)**, a těla oddílů Herzogwald, Raudenberg, Medlice aj. | čten jen rejstřík a fol. 573 | Giller jako rychtář/svědek 1646–1658 nebo ručitel před 1646; rejstříky ručitele a svědky nezachytí (Fable 8, 5.1) |
+| 2 | **Vítkov Bu XVI 1**: křty 1635–1642, oddavky 1635–1641 a 1653–1671, křty 1662–1671; vyjasnit, zda kniha vůbec obsahuje kunčické zápisy (katalog × místopisný rejstřík) | | sňatek ~1637–1639; ale [úsudek] v čtených křtech 1646–1661 nejsou ani rychtářovy mladší děti (FW I., Franz Leopold aj.), takže Kunčice tam asi zapisovány nebyly (fara měla vlastní správu – Wolny: minorita Schiffer 1658) |
+| 3 | **Dvorce kupní 1636–1665, DGS 5119866 sn. 95–366** (1648–1665) | nečteno | Giller nebo synové ve Dvorcích; zda Christoph Keller žije po 1646 |
+| 4 | **Roudno sirotčí sn. 7–130**; gruntovní knihy Roudna (7253636) a Herčivaldu (7253626); Herčivald sirotčí 116–140 (jen namátkou) | | Hampelové (ručitel 1646, zeť Georg Hampel), Luserti/Eusert (předchůdce) |
+| 5 | **Kerhartice (Gersdorf) sirotčí DGS 7253610** (ves v kunčické farnosti) a další karlovecké sirotčí registry (Rejchartice 7254147, Čabová 7253602, Stará Libavá 7253621, Křišťanovice 7253008, Májůvka 7254245, Nová Véska 7254250 / 7236486) | jen katalog | v berounské knize jsou jen kupní smlouvy; sirotčí registry zaznamenávají poručníky, svědky a příjemce dílů |
+| 6 | Medlice sirotčí sn. 93–153, Medlice gruntovní tělo sn. 11–237; Bílčice sirotčí W150–W293 (jen přehled) | | pozůstalost Lorentze Bartsche (1665–1669) dosud nenalezena |
+| 7 | **Šternberk – matriky (ZA Opava)**: sňatek koláře Christopha Gillgera 12/1650, křty 1650–1664, a Gillerové před 1646, pokud kniha sahá tak daleko; počáteční rok knihy v repozitáři zjištěn není | nečteno (ZA Opava jen jeden pomocník) | jediný jiný doklad podobného jména na panství |
+| 8 | Šternberské purkrechtní knihy 5082793/5082795 – těla zápisů | jen rejstříky podle křestních jmen | Fable: nízká priorita |
+| 9 | Moravský Beroun Dv VIII 1 (1651–1680) | jen katalog | síť Bartschů (Ondrášov), mladší sourozenci |
+| 10 | Opava: Op I 8 oddavky 1643–1653 souvisle (rejstřík Op I 11 čten jen pod G, D, H, L, S, Sch, T, Z); pohřby Op I 12 od 1665; trhová registra 1640–1647 (regestář Heinrich–Korbelářová 2013, PDF na is.slu.cz po přihlášení) | | neurození opavští Gillerové („Giellerové a Gilnerové“ podle Pilnáčka) |
+| 11 | Konfirmační kniha panství Šternberk (od 1577, Berger: obnovy rychetních výsad, Kerhartice 1663); urbář 1648; urbář 1600 (VS Šternberk inv. 46, kn. 5); urbář ~1652 (Novotný inv. 499 – jen část stran) | nedohledáno / nečteno | výsada 1659 a držitel rychty 1648 jménem |
+| 12 | Lánová vizitace 1. kola (1656–1658) pro Šternberk v MZA D 1 | neověřeno, zda existuje a zda je v sign. 96 | rychtář jménem kolem 1657 |
+| 13 | Soupis daně z hlavy 1691 (Háza, SPFFBU C45 – online PDF); H 787/H 754 (1694/95) | nečteno / neotevřeno | věky členů domácnosti (lepší rok narození než „98“) |
+| 14 | **Hofkriegsrat protokoly 1630–1644** (Hungaricana) – rejstříky pod Gi/Gü/Ki | prošlo jen 1645–1647 | „služba ve švédské válce“ (intimace 1726) |
+| 15 | Vojenské soupisy 30leté války mimo Vídeň: švédské (Riksarkivet, rullor), bavorské (BayHStA) – [úsudek, v repozitáři nikde nezmíněno] | nic | „švédská a bavorské války“ |
+| 16 | Panství Šternberk pod Württembersko-Olešnickými (od 1647): olešnický knížecí archiv (AP Wrocław), HStA Stuttgart; GStA Rep. 97 A Abt. VIIa Schlesien Nr. 23 (1748) | jen katalog (č. 740) | služební kariéra synů (FW I. Karlovec, Christoph Heinrich ve Slezsku) i rychtáře |
+| 17 | Lenní dvůr Kroměříž NAD 1416, svazek 10 – lenní statek Deštné 1588–1871 (inventář Kohout 2010) | nečteno | „Deschna“ (nízká priorita, rodopis nespolehlivý) |
+| 18 | Arcibiskupská konzistoř Olomouc kn. 147 (1658) a „Bautsch. Dekan. Matrik. 1672 u. 1690“ (Wolny) | online nenalezeno | jména plátců desátků v Kunčicích 1658 |
+| 19 | Joannes Giller: Vídeň IV (rejstřík) a Phaidra kodex 1633–1659 (`o:1030613`), katalogy kléru olomoucké a vratislavské diecéze, ZVGMS 32 (1930) příl. s. 23 „137 Johann Giller“ (NDK po přihlášení), Gessner 1963 s. 184 | nečteno | bratr Christopha Heinricha; kněz by mohl mít v kněžských soupisech rodiště |
+| 20 | GHdA Adelslexikon IV (1978) s. 118 – údaj 1654 | nečteno | ověřit nebo vyřadit „1654“ |
+| 21 | Gotha: redakční korespondence Perthes sign. 1602 (1870–1884), ÖStA HAA AR 288.1 (Alois v. Gillern 1883), GStA Rep. 176 Nr. 2707 | jen katalog | odkud Gotha vzala Heinricha Christofa a „Deschnu“ |
+| 22 | Saalbuch CV (105) – zda jsou české Salbuchy NA digitalizovány (Porta fontium ukazuje ukázku ze Sal 154) | ověřeno jen částečně | **text listu 1700 by rozhodl původ a zásluhy otce** |
+
+### C2. Výroky „online není“ – jak dobře jsou ověřené
+
+| Výrok | Ověření |
+|---|---|
+| Matriky 1635–1680 pro Kunčice, Bílčice, Dvorce, Karlovec, Medlice, Moravici neexistují | **dobře** (katalog ZA Opava a místopisný rejstřík, č. 992); jediný otevřený bod je rozpor u Vítkova (Bu XVI 1 uvádí Kunčice 1635–1671) |
+| Text listu 1700 online není | **dobře pro NA kart. 433 a ÖStA RAA 143.33** (0 příloh / „nicht vorhanden“); **neověřeno pro Saalbuch CV** (NA Salbuchy, případná digitalizace) |
+| RAA 143.35 (1726) | digitální kopie **existuje**, online ne (č. 716) – nejde o „neexistuje“, jen o nezveřejnění |
+| Hlubčice 1648–1679 | **dobře** (FS „Image Restricted“, č. 682, 1011) |
+| Univerzitní matriky Vídeň IV–VI, Graz, Vratislav, Krakov | tištěné edice online nejsou – dobře; **ale originální vídeňské kodexy jsou online jako obrazy (Phaidra), jen bez rejstříku** – výrok „není online“ je tu nepřesný |
+| Šternberské matriky „nejsou online“ | nepřesné: nejsou na FS (dobře ověřeno, č. 1030), na ZA Opava pravděpodobně jsou – neověřeno |
+| Meiningen 1645 – jen katalog | dobře (žádná digitální příloha, 9.–10. kolo) |
+| Fond Zukal (inv. 198, 211), opavské kupní knihy 1640–1647, Doerrovy výpisky (inv. 238) | **předpoklad** – ZA Opava blokovala ověření (Radware), digitalizace nezjištěna |
+| H 787/H 754, konzistoř kn. 147, lenní spisy Kroměříž | **předpoklad** (hledání nenašlo, nebylo ověřeno v katalogu archivu) |
+| „Christoph Keller po 1646 není → stopa uzavřena“ (č. 1022, dvorce-rodiny) | **logicky slabé** [úsudek]: Fable 8 (5.3) navrhla test „objeví-li se Keller po 1646, je to jiný muž“. Nenalezení Kellera po 1646 test nesplňuje opačným směrem – stopu neuzavírá (spíš ji nepatrně podporuje) a kniha 5119866 je pro 1648–1665 nepřečtená. Podle pravidla Jana (č. 1029) je navíc „uzavření“ bez jeho pokynu nepřípustné. |
+
+### C3. Drobné nesrovnalosti v datech (k opravě)
+- `data/STAV.md` ř. 11: „rychtář … 1678–1701“ a „Kunčice u Deštného (‚Deschna‘)“ – zastaralé (rychtářem od 1646; Deschna nedoložena).
+- č. 1026 končí větou „Podle plánu téma 2 … odloženo“ – v rozporu s pravidlem z č. 1029 (opraveno jen v plánu a STAV, ne v tomto řádku deníku).
+- Olomoucké číslo Joanna: edice 637 (27-vecer, č. 1028) × „č. 638“ v úryvku Google Books (univerzity README) – ověřit.
+- Věk při pohřbu: „98 let 7 týdnů“ (č. 981) × „4 týdny“ (27-hlohov-kuncice) – obě čtení v datech.
+- osoby.py 1024 „dvakrát ženatý“ (matriky Preichau) × možné tři manželky (Anna Regina 1678 – pravděpodobně, Catharina Juliana, Anna Victoria).
+
+---
+
+## D) Hypotézy o původu rychtáře a dřívější odhady
+
+| Hypotéza | Pro | Proti | Odhad (zdroj) |
+|---|---|---|---|
+| **H1 Žil v Bílčicích u tchána Lorentze Bartsche** (bez vlastního majetku) | 1646 určen jen jako „Eÿdam von Heidenpiltsch“ (kupce odjinud písař určuje místem); bílčická rychta měla mlýn a kovárnu, 1629 rychtář přikoupil pustý grunt – práce pro zetě; tchán ručí | v bílčických knihách 1594–1651 není ani jako svědek či dlužník (č. 1015, 1026) | **60 %**, z toho s vojenskou službou ~25 % (Fable 8, 5.1, č. 1021) |
+| H2 Dvorce nebo jiné místo v okolí, bez domu | synové později ve Dvorcích; Keller 1634–38 | dvorecké kupní knihy 1597–1648 bez Gillera | **15 %** (Fable 8) |
+| H3 Jinde | – | – | **25 %** (Fable 8) |
+| Původ rodu (širší): místní rod ze šternberského panství nebo okolí | jméno bez přídomku, sňatek do rychtářské rodiny | v knihách panství 1594–1646 žádný Giller | **45 % z „odjinud“** (Fable 8, tab. 4, č. 1021) |
+| neurození Gillerové z Opavska a Krnovska (Opava Urban …iler 1646/50, Johannes 1707, Jaktař Jeremiáš 1657/76, Pilnáček „Giellerové a Gilnerové“) | jméno v regionu | žádné spojení | **20 %** (Fable 8) |
+| voják zdaleka (30letá válka) | intimace 1726; koupě „nach … bösen Kriegs Zeiten“; nucené odvody na panství 1634 | ručitel tchán, malý kapitál | **15 %** (Fable 8); nevíme 16 % |
+| **Opavští Gillerové z Lilienfeldu** | Siebmacher, Kneschke, Zukal, Vyšín; lilie v obou erbech; „v. Lilienfeld“ u Ignáce Leopolda 1822 | viz A9 | 60 % (Fable 7, č. 689) → **4 %** (Fable 8) → **~5 %** (č. 1028) |
+| – podhypotéza H-L: rytmistr = starší syn Dr. Matyáše (Pilnáček: zanechal syna Jana) | jména Johann Christoph u Lilienfeldů 1652, 1663 | otec je Christoph, ne Johann; Fable 8: Matyáš je stejně starý nebo starší než rychtář, nanejvýš bratr/bratranec | padlo (č. 691, 1021) [úsudek: syna narozeného 1612–1618 Fable vylučuje příliš rázně – Matyáš * 1591 je jen údaj Wikipedie; nedoloženo ani vyloučeno přímým dokladem] |
+| – H-C: Christian ze Dvorců = syn krnovského soukeníka Laurentia (* V/1643) | věk 68 † 1711 | Christian je doloženě rychtářův syn (1706) | **padlo** (č. 1004, 1021) |
+| **Gotha: syn podplukovníka Heinricha Christofa z „Deschny“ a von Tschammer** | Deštné sousedí s Kunčicemi; pluk Wrbna existoval 1645–47 | rodopis se mýlí o generaci níž; Deštné bez Gillera; Tschammer bez vazby | „mizivá“ (Fable 8, S6); „slabě“ (Fable rod3); Deschna = Deštné u Jakartovic „dobrá domněnka, ne doklad“ (Fable 7 S17) |
+| **Christoff Keller (Dvorce 1634–1638) = Christoph Giller** | jméno, doba, Dvorce; rychtář 1704 jednou psán „Killer“; na Kellerově domě vázl dluh kunčickému rychtáři Jacobu Mi… / kunčickému kostelu | K jisté, Andreas Keller ve Dvorcích – vlastní rodina; Keller byl Münlerův dědic | **~5 %** (Fable 8, 5.3); „uzavřeno“ č. 1022 (viz C2 – logicky slabé) |
+| Šternberský kolář Christoph Gillger/Gilly (1650–1652) | podobné jméno na témže panství | rychtář tehdy už v Kunčicích | jiný muž (č. 1026); [úsudek] možný příbuzný, netestováno |
+| HKR 8. 5. 1647 „Giller“ | doba | rychtář už splácel Kunčice; kontext vestfálských posádek | „nejspíš jiný muž“ (Fable 8 [O]) |
+| Moravičtí Gellerle/Göllert (Andreas 1681, Hans 1702, Thomas) | sousední ves, jednou psán „Giller“ (1702) | jiný tvar, chalupníci | Fable 8 S13: nestavět; plán: „přestat“ jen jako doporučení |
+| Původ z Laufenburgu/Waldshutu; říšský stav 1654 | Wikipedie/GHdA | bez pramene | neověřeno (č. 689, 690) |
+
+Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Christopha Heinricha 85 %; Lorentz Bartsch = Lorenc Borž, fojt 1615 ~90 % a syn Balcara 70 % (Fable 8) → později „jen domněnka“ (č. 1026); Christophorus 1657 = Christoph Heinrich – pravděpodobně (č. 968, 978, 1005).
+
+---
+
+## E) Nevyužité stopy (zmíněné, ale nesledované)
+
+| Stopa | Kde zmíněna | Proč může pomoci / stav |
+|---|---|---|
+| **Michel Hampel, krčmář „an der Mohraw“, ručitel 1646** | č. 989 | ručitelé bývali příbuzní; Hampelové jsou propojení s Gillery (Elisabeth × rychtář Georg Hampel, Roudno) i Bartschi (Georg Hampel za Magdalenu Bartschovou 1700); bílčický oddíl „Michael Hampels Waisen auf der Wasser Mohrau“ 1624–1660 (W62–W70) přečten, ale nerozebrán vzhledem ke Gillerovi; Thomas Hampel „als Soldat geblieben 1628“ |
+| Paul Mayer ze Dvorců (dědic Jacoba Mücka); Jacob Mi(ck), rychtář Kunčic 1634–1640, věřitel na Kellerově domě | č. 989, 1015 | spojuje kunčickou rychtu, Dvorce a Kellera ještě před 1646 |
+| Hans Eusert/Losort/Lusert z Herzogwaldu a Luserti (Lorentz Lusert 1634, purkmistr Georg Lusert 1636) | č. 1004, 1015, 1026 | od jejich sirotků Giller rychtu koupil |
+| **Kmotři dětí z 2. manželství:** Simon Jos. Langenfeld(?), hejtman panství Velké Heraltice; Leonhard Winter(?), správce v Opavě; Anna Christina Senfft(in), „Ziegel…frau bey Troppau“ | č. 981 | vazby na Opavsko; místo 2. sňatku (1682–1684) nehledáno |
+| HKR 8. 5. 1647 „Giller“ | č. 724, 734 | identita nezjištěna; nejbližší paralela Sparr/Blumenthal |
+| 1649 Vítkov: pohřeb synka nejmenovaného rytmistra v kostele; 1652/53 rytmistr Schmaltz | č. 693; 28-matriky-a-rychta | rytmistr v sousedství Kunčic kolem 1649 – ke Gothinu „rytmistrovi“ nikdo nepřihlédl |
+| Karlovec 27. 4. 1646: syn Martin „vor 12 Jahren zum Kriegswesen gezwungen“ | rychtar-pred-1646, oddíl 2b | nucené odvody 1634 na panství → kontext k intimaci 1726 |
+| **Gabriel Giller (z Lilienfeldu) 1581** – spor s Petrem Lárišem ze Lhoty, soudci rozhodli, že rytířského stavu není (Prasek, Top. 420; Slezský sborník 113, 2015, s. 13, pozn. 39) | 25/vychozi_revize; č. 1017 (Pilnáček) | Gillerové, kteří se psali „z G.“, ale nebyli uznáni – nesledováno |
+| **Matthäus Giller, farář v Lösch (Líšeň?) kolem 1660**, mešní nadace 360 zl (Wolny, Brünner Diöcese 2,1 s. 401) | č. 1028 | označen „jiný muž“ bez prověření; současník Joanna |
+| Joannes Carolus Giller, Altstadiensis, Moravus (Olomouc 1652, č. 102) | č. 978, 1015 | matrika nehledána, protože edice „místo nejisté“ |
+| Ignatius Giller (Olomouc 1678) | č. 978 | nezařazen (Lilienfeld Ignác * 1636 by byl příliš starý) |
+| Joannes Giller × Susanna Tegel, oba z Großolbersdorf (Bílovecko), datum neznámé (Gessner 1963 s. 184) | č. 1000 | nesledováno |
+| ZVGMS 32 (1930) příl. s. 23 „137 Johann Giller“ | č. 1000 | zamčeno v NDK |
+| **Andreas Gillgen** (Šternberk 6. 11. 1664); kolář **Christoph Gillger/Gilly** (1650–1652); Johann Gambino a Georg Clerici 1651 | č. 1026, 1030 | sňatek 1650 a matriky Šternberka nečteny |
+| „Jacob gilgen“, voják (Vítkov 1651); „Christophorus Gilg…“, sedlák (Preichau 1654) | č. 693, 988 | tvar Gilg/Gilgen se opakuje – [úsudek] možná samostatné jméno (Gilg = Ägidius), netestováno |
+| Opava: „Urban …iler“ kmotr 1646, 1650; Johannes Giller, vdovec, × 16. 5. 1707 Sophia Grinßa(?); „Giller Mathes ∞ Konczner Catharina“ 1749; Johann Baptist Gilner „von Troppau“ (Vídeň 1719); Barbara, vdova po Jacobu Gillenovi(?), 1638 | č. 578, 616, 624, 657, 702 | opavští neurození Gillerové (Fable: 20 % z „odjinud“) – soustavně nesledováni |
+| Jeremiáš Giller (Jaktař, lánský rejstřík 1657/1676); Georg Geller (Deštné 1603–1614) | č. 694, 696 | „nízká priorita“, nesledováno |
+| Jan Arnošt Giller, purkrabí biskupa Karla z Lichtenštejna v Kroměříži (28. 6. 1688) | č. 662 | biskupská služba – Christoph Heinrich byl 1678 biskupským úředníkem; nesledováno |
+| Bernhard Giller (Trevír, 1909/10) – předky doložené do 1666, „Stammland wohl Oest.-Schlesien, Troppau“ | č. 658 | nesledováno |
+| Johann Giller „von Breysdorff(?)“ × Maria Elisabeth Möller(?) 1715 Karlovec; Joan Franciscus Giller 1706 Raudnitz (Kr. Frankenstein) | č. 1022, 698 | nezařazení Gillerové 18. stol. |
+| **Pošta Deštné/Dvorce** (Deštné mělo poštovní stanici; Franz Leopold císařským poštmistrem 1705/1713) | Fable 7, krok 11 (č. 689) | nikdy neprovedeno |
+| **Württemberg-Oels**: vévoda Silvius Nimrod (dekret 1659), FW I. správcem Karlovce pod vévodou Silviem Friedrichem do 1693; spor vévody olešnického s dědici von Giller 1748 (GStA) | č. 662, 740, 968 | společná nit moravských a slezských Gillerů (č. 968) – archivy olešnické vrchnosti nehledány |
+| Konfirmační kniha panství Šternberk (1577…), urbář 1648, urbář 1600 | 27-doklady/kuncice; 28-stinava-vitkov | viz C1 #11 |
+| „Merttan(?) Bartel von Heiden Piltsch“ v kunčickém oddílu Berouna fol. 566; Michel Bartsch († 1629, Kunčice, ½ lánu), Simon Bartsch; Michel Bartsch „vom Heidenpiltsch“ a bratr Simon (Dvorce 1612–1616); Bartschové v Ondrášově | č. 989, 1004, 1030 | síť Bartschů v Kunčicích už 1629 – rodina manželky mohla rychtáře do Kunčic přivést; zápisy nečteny |
+| Andreas Kuhnert(?), dědic „vom Heidenpiltsch“ (Jahrgeld 1660) | č. 989 | nesledováno |
+| Zeťové rychtáře (Carl Ochs… Creutzberg, Georg Hampel Roudno, Lorentz Schneider Lautsch, rychtář v Petersdorfu, „Hauschilt“) | č. 1004 | rodinná síť, nízká priorita |
+| Akt „1707“ v RAA 143.35 | č. 1012, 1017 | nevyřešeno (Fable: asi chyba za 1700) |
+| „1654 Reichsadel“ (GHdA IV s. 118) | č. 557, 689 | předloha nečtena |
+
+---
+
+## Nejslibnější další online kroky pro téma 2 (shrnutí k plánu)
+1. Berounská kniha smluv DGS 7253594 – přečíst **těla** kunčických zápisů fol. 541–587 a oddílů Herzogwald a Raudenberg (rychtář jako svědek či ručitel; případné „von N.“). Pomůže zjistit, odkud rychtář přišel. FamilySearch, levné.
+2. Dvorce kupní 1636–1665 DGS 5119866, sn. 95–366: Keller po roce 1646, Giller a jeho synové ve Dvorcích. Tím se dá Kellerova stopa skutečně rozhodnout.
+3. Sirotčí registry Kerhartic (7253610), Roudna sn. 7–130 a Herčivaldu 116–140, Medlic 93–153 a Bílčic W150–W293. Mohou ukázat poručníky a dědice, pozůstalost Lorentze Bartsche a Hampely.
+4. Vítkov Bu XVI 1: křty 1635–1642 a oddavky 1635–1641. Nejdřív ale ověřit, zda tam vůbec jsou kunčické zápisy. Šlo by o sňatek kolem 1637–1639.
+5. Hofkriegsrat 1630–1644 na Hungaricaně (rejstříky Gi/Gü/Ki): ověří „službu ve švédské válce“.
+6. Šternberské matriky (ZA Opava, jen jeden pomocník najednou): kolář Gillger 1650, případně zápisy před 1646.
+7. Ověřit, zda je Saalbuch CV (105) digitalizován v NA nebo na Porta fontium. Text listu z roku 1700 je jediný pramen, který může přímo jmenovat původ otce a jeho zásluhy. Jde jen o ověření dostupnosti, nic se neobjednává.
+
+Úplné podklady: `/home/user/gillernrodokmen/data/research_log.md`, `/home/user/gillernrodokmen/data/STAV.md`, `/home/user/gillernrodokmen/data/osoby.py` (osoby 1024, 2048, 2049, 4096–4098, SIDE), `/home/user/gillernrodokmen/data/rod_gillernu.json` (profily `christoph_kuncice`, `rodopis`, `matous`), `/home/user/gillernrodokmen/revize_plan2_fable.md`, `/home/user/gillernrodokmen/data/badani/2026-11-29-plan-celkovy/README.md` a složky `data/badani/2026-11-29-{kuncice-1701,kuncice-preichau,urbar-kuncice,christoph-heinrich-puvod,bilcice-*,rychtar-*,univerzity,lilienfeld-*}`, `2026-11-26-{osme,devate,desate}-kolo`, `2026-11-27-*`, `2026-11-28-*`.

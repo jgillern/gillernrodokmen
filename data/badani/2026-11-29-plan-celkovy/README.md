@@ -120,7 +120,7 @@ Pravidlo: **na ZA Opava jen jeden pomocník najednou**. **P** = šance online, *
 | 7 | Johanna – oddavky dcer a zápisy s Johannou (`zadani_lokalni_johanna_puvod.md`, opraveno) | 1 | nízká–střední | velký | eBadatelna, ARON | Opus | připraveno |
 | 11 | Revize plánu Fable (`zadani_fable_plan2_revize.md`) | vše | – | velký | repozitář | Fable | připraveno |
 | 10 | Karel Josef v lichtenštejnských pramenech (e-archiv.li, Tschugmell 1947) | 5 | nízká–střední | střední | e-archiv.li, eliechtensteinensia.li | Sonnet | může hned |
-| 6 | **Hertzel – Vratislav 1684–1688** (křest Carla Heinricha, sňatek 10/1684, rodina Marca Augustina Hertzela) | 4c | nízká–střední | střední | FamilySearch | Opus | **může hned** (Hlohov hotov) |
+| 6 | **Hertzel – Vratislav** (`zadani_lokalni_hertzel_vratislav.md`: čtení příjmení, křest Carla Heinricha 1685–1688, rodina Hertzelů, tisk) | 4c | nízká–střední | střední | FamilySearch, tisk | Opus | **připraveno** |
 | 12 | **Nové: Nerlich o generaci výš** – rodiče Johanna Adama (radní Adam Nerlich † 1667?), jeho sňatek 1669 s Marií Eleonorou Heysiger (?) a čtení příjmení; Heisig/Heysiger v Břehu | 4a, 4b | nízká–střední | střední | FamilySearch | Opus | po Hertzelovi |
 | 9 | Bartsch/Borž před 1609 (Bílčice W11–W45, Beroun fol. 356–366) | 4d | střední | střední | FamilySearch | Opus | souběžně |
 | 5 | Lilienfeld – rukopisy (fond Zukal, trhové knihy Opavy 1640–1647 v ZA Opava, pokud digitalizováno) + pohřeb Georga Antona v Krnově | 3b, 4d | nízká | velký / malý | ZA Opava | Opus | po Dvorcích |

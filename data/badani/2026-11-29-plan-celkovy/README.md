@@ -108,6 +108,18 @@ Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako 
 | 8 | 1 | Johanna – „Pominetz“ | nízká | velký | malý krok |
 | 9 | 4 (Heysiger), 2 | Heisig v Břehu, Tschammer, Gallas | nízká | střední | později |
 
+## Návrh dalších kroků (29. 11. 2026, po výstupech Bartsch a Katalogy)
+
+| Vlna | Zadání | Téma | Model | Proč teď | Pozor |
+| --- | --- | --- | --- | --- | --- |
+| 1 – hned | **Rychtář před 1646** (připraveno) | 2, 3b, 4 | Opus | největší význam, jediné prodloužení přímé linie | v ZA Opava jen úkol 3 (Altstadt) – podle postupu proti blokaci |
+| 1 – hned | **Lilienfeld + Zukal + akt 1707** (připravit) | 3b, 4d, 5 | Opus (Zukal, kupní kniha) + tisková část | Zukal je pramen Pilnáčka pro Lilienfeldy i Bartsche; akt 1707 může rozhodnout otce Karla Josefa | ZA Opava neběžet souběžně s jiným zadáním |
+| 1 – hned | Hlohov – Catharina (běží) | 4a | Opus | – | – |
+| 2 – po vlně 1 | **Dvorce** (Dv I 1 1706–1755, městská kniha FamilySearch, pohřby 1771) | 3a, 5 | Opus | Franciscus Leopold, pohřeb Franze Leopolda, Karel Josef jako kmotr | ZA Opava – až doběhne vlna 1, s postupem proti blokaci |
+| 2 – po Hlohově | **Hertzel – Vratislav 1684–1688** | 4c | Opus | křest Carla Heinricha, sňatek 10/1684 | podle výsledku Hlohova |
+| 3 – malé kroky | Johanna – „Pominetz“; pohřeb Georga Antona v Krnově v plném rozlišení | 1, 4d | Opus | levné, ale malá šance | – |
+| 4 – odloženo | Heisig v Břehu, Tschammerové, Gallas, nezařazení (Franz Niklas, Moritz Eduard Alexander) | 4b, 2, 6 | – | online slepé uličky nebo nízká šance | vrátit se při novém vodítku |
+
 ---
 
 # Historie dřívějších verzí plánu (29. 11. 2026)

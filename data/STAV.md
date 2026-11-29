@@ -16,6 +16,11 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 
 ## ▶ Platný plán: [data/badani/2026-11-28-plan/README.md](badani/2026-11-28-plan/README.md) – A. Kaplovi (ověřit a zapsat 8 osob z podkladů ChatGPT, pak Nedražice, Popovice, Labouň), B. Ostrov u Záp / Johanna / Josef, C. Kunčice
 
+## ★ 29. 11. 2026 – průlom u nejstarší linie
+- **Christoph Heinrich je doloženě synem kunčického rychtáře Christopha Gillera:** kunčická gruntovní kniha 1706 „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern“ (`j_1706_kuncice_dedici_rychtare_giller`, deník č. 1004). Mezi deseti dědici také Friedrich Wilhelm I., **Christian „auff Hoff“** a **poštmistr Franz Leopold** ze Dvorců → dvorecká větev a Karel Josef (Koryčany) jsou rychtářovi potomci.
+- **Bartschové von Sternegg:** Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Susannina bratra Christopha Bartsche (vedle jeho dcery Magdaleny) → nejspíš Susannin synovec; vysvětluje shodu erbů (deník č. 1001, 1003).
+- Otevřené: původ rychtáře před 1646; Catharina Nerlichová (Hlohov, zadání běží); Bartsch von Sternegg (zadání); Josef a Johanna.
+
 ## ▶ CELKOVÝ PLÁN GILLERNŮ (29. 11. 2026, platí přednostně): [pět témat a pořadí podle pravděpodobnosti × významu](badani/2026-11-29-plan-celkovy/README.md) – začít Kunčice 1701 (předání rychty), Catharina v Hlohově (kmotrovství 1697–1710, dóm), olomoucká matrika všech tvarů jména
 
 ## ▶ Plán ženských linií u Gillernů (29. 11. 2026): [Nerlichová, Kochová, Solnařová](badani/2026-11-29-plan-zenske-linie/README.md)

@@ -192,3 +192,26 @@ Některé kroky plánu už byly dříve hotové:
 | 4 | **Bílčice W55–W73 (a W11–W45): převod rychty 1619–1628, Lorenz Borž × Lorentz Bartsch** | střední | střední | prodloužení ženské linie do 1580; malé, levné zadání |
 | 5 | Dvorce Dv I 1 – Franz Leopold, Augustin (zopakovat, až archiv pustí) | střední | střední | nepřečteno kvůli blokaci |
 | 6 | Univerzity | nízká | střední | online končí |
+
+---
+
+## Přehodnocení po 3. výstupu (Kunčice 1701) – 29. 11. 2026
+
+**Průlom:** roku 1706 vyplácí kunčická gruntovní kniha dědický díl „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern“. **Christoph Heinrich je synem kunčického rychtáře, a to doloženě.** Mezi deseti dědici jsou také Christian „auff Hoff“ a poštmistr Franz Leopold.
+
+**Co to znamená pro témata:**
+- **Téma 2 (nejstarší linie):** potvrzení je hotové. Zbývá prodloužení před rok 1646, tedy odkud rychtář přišel (Kunčice, Medlice ani berounská kniha smluv ho před 1646 nemají).
+- **Téma 3 (Dvorce):** vyřešeno. Dvorečtí Gillerové (Christian st., Franz Leopold) jsou rychtářovi synové. Zbývá jen Lilienfeld, tedy jestli se Augustin a Ignác Leopold hlásili k Lilienfeldům právem. To má malý význam.
+- **Téma 5 (Karel Josef):** jako syn Franze Leopolda je rychtářův vnuk a bratranec Carla Heinricha. Intimace z roku 1726 o dědovi ve švédské válce tím sedí na rychtáře. Zbývá jen pojistit, že Hans Carl z roku 1690 je opravdu Karel Josef. Tomu už svědčí čtyři údaje.
+- **Téma 4 (ženské linie):** Susanna Bartschová je matkou Christopha Heinricha velmi pravděpodobně (narodil se jako starší syn kolem 1640–1643, za jejího manželství).
+
+**Nové pořadí:**
+
+| Pořadí | Krok | P | V | Poznámka |
+| --- | --- | --- | --- | --- |
+| 1 | Catharina v Hlohově (běží) | střední | velký | největší otevřená otázka přímé linie v 17. století |
+| 2 | Bartschové von Sternegg (zadání) | vysoká | střední | výslovné potvrzení bratrance |
+| 3 | **Původ rychtáře před 1646** – kde žil Christoph Giller (* asi 1606) do roku 1646: vojenská služba (Gallas, švédská válka – intimace 1726), Opava a Krnov 1627–1646, okolní panství (Fryberk/Karlovec, Bruntál), „Deschna“ | nízká | velký | jediné prodloužení přímé linie Gillerů dál do minulosti |
+| 4 | Bílčice W55–W73: Lorenz Borž × Lorentz Bartsch (1619–1628) | střední | střední | prodloužení Susanniny linie do 1580 |
+| 5 | Dvorce: pohřeb Franze Leopolda, Augustin (až archiv pustí) | střední | malý | téma 3 vyřešeno, zbývají detaily |
+| 6 | Josef a Johanna | nízká | velký | bez nového vodítka |

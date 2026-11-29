@@ -2,6 +2,22 @@
 
 > Archiv dřívějších verzí celkového plánu. **Neplatí** – obsahuje přežité údaje (např. „Pominetz“, rychtář „asi 1606“, „Karel Josef vyřešen“, Dvorečtí „bez vazby“). Platí jen [README.md](README.md).
 
+
+## Hotové kroky celkového plánu (stav 29. 11. 2026)
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Úklid plánu a dat podle revize (čtení „in Schlesien“, roky narození, stupně jistoty, historie plánu zvlášť) | vše | vysoká | střední | – | cloud | **hotovo** (č. 1021) |
+| 2 | Rychtář před 1646 – 2. kolo (Bílčice, Beroun, Šternberk, Dvorce 1597–1622) | 4d, 2, 3b | – | – | FamilySearch | Opus | **hotovo, negativní** (č. 1026): Giller před 1646 nikde; Balcar → Lorentz výslovně nedoloženo → Balcar a Manda jen domněnka; téma 2 zůstává otevřené – další online cesty viz 2b |
+| 2b | Zbytky k rychtáři: Ondrášov, Herčivald, Roudno, Dvorce 1622–1640, šternberský Gillger | 2 | – | – | FamilySearch | Opus | **hotovo, v prošlých knihách negativní** (č. 1030); „Michel Bilg“ ověřen jako B; nová síť Bartschů (Ondrášov, Dvorce) |
+| 3 | Nerlichové o generaci výš | 4a | – | – | FamilySearch | Opus | **hotovo** (č. 1031): pravděpodobní rodiče Johanna Adama = radní a dvorní soudce **Adam Nerlich († 1667) × Hedwig († 1670)**; výslovné „syn“ chybí |
+| 4 | Dvorce (`zadani_lokalni_dvorce_rodiny.md`) | 3a, 5, 2 | – | – | ZA Opava, FamilySearch | Opus | **hotovo** (č. 1022): **Karel Josef doložen jako syn Franze Leopolda** (1724) – otázka tématu 5 zodpovězena dokladem; Franciscus mezi dědici poštmistra není, 1727 „der Jüngere“; Christoff Keller po 1646 nenalezen; ZA Opava zablokoval na sn. 858 |
+| 6 | Hertzel → **Hentschel** – Vratislav | 4c | – | – | FamilySearch | Opus | **hotovo ★** (č. 1025): křest Carla Heinricha 24. 1. 1687 a Anny Victorie 26. 12. 1662 (Vratislav, sv. Matěj); nová generace Marcus Augustinus Hentschel × Anna Regina |
+| 7 | Johanna – oddavky dětí (`zadani_lokalni_johanna_puvod.md`) | 1 | – | – | eBadatelna, ARON | Opus | **hotovo, negativní** (č. 1023): rodné jméno v 14 zápisech není; oddavky Eleonory ani synů v Poděbradech, Nymburce, Kladrubech, Brandýse, St. Boleslavi nejsou |
+| 10 | ~~Karel Josef – Tschugmell 1947~~ | 5 | – | – | – | – | **zbytečné** – otec doložen 1724 |
+| 11 | Joannes Giller, magistr 1659 – kněz? | 2 | – | – | NDK, BSB | Sonnet | **hotovo, negativní** (č. 1028): další osud neznámý; nově jen Matthäus Giller, farář kolem 1660 (jiný muž) |
+| 12 | Štít Lilienfeldů 1568 | 3b | – | – | NDK | Sonnet | **hotovo** (č. 1028): **lilie ano** (2 lilie nahoře, lví hlava dole) – jiné uspořádání než Gillernové; Lilienfeld ~5 % |
+
 ## Verze 29. 11. 2026 večer (před revizí Fable)
 
 Tato verze nahrazuje všechna dřívější přehodnocení. Ta jsou níže jako historie. Platí pravidla z `CLAUDE.md`: jen online prameny, nic neobjednávat, nikoho nekontaktovat.

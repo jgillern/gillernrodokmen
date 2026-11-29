@@ -28,7 +28,7 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 - **ZA Opava 29. 11. znovu zablokoval** (časté obnovování karty) – příště pauza 20–30 s mezi snímky, žádné opakované obnovování.
 
 - **Pravidlo (Jan 29. 11. 2026, důrazně): nic neuzavírat ani neodkládat bez Janova výslovného pokynu.** „Nedohledatelné online“ smí zaznít jen tehdy, když je opravdu důkladně ověřeno, že online nic není; jinak psát „v dosud prošlých pramenech není“ a navrhnout další online cesty.
-- **Plán dalších kroků (Jan 29. 11. 2026):** po každém výstupu pomocníka aktualizovat tabulku „Návrh dalších kroků“ v `data/badani/2026-11-29-plan-celkovy/README.md` **vždy ve stejné podobě** – sloupce #, Zadání, Téma, **P (šance)**, **V (význam)**, Archiv, Model, Stav – a celou ji dát Janovi do chatu – **po každém výstupu, bez výjimky** (Jan 29. 11. připomněl).
+- **Plán dalších kroků (Jan 29. 11. 2026):** po každém výstupu pomocníka aktualizovat tabulku „Návrh dalších kroků“ v `data/badani/2026-11-29-plan-celkovy/README.md` **vždy ve stejné podobě** – sloupce #, Zadání, Téma, **P (šance)**, **V (význam)**, Archiv, Model, Stav – a celou ji dát Janovi do chatu – **po každém výstupu, bez výjimky** (Jan 29. 11. připomněl). **Do tabulky patří jen otevřené kroky; hotové přesunout do `historie.md` (Jan 29. 11.).**
 
 ## ▶ JEDINÝ PLATNÝ PLÁN GILLERNŮ (29. 11. 2026, po revizi Fable 8. kolo): [kostra, odhady, tabulka dalších kroků](badani/2026-11-29-plan-celkovy/README.md) – stav jednotlivých zadání je jen v tabulce plánu; [historie plánu](badani/2026-11-29-plan-celkovy/historie.md) neplatí
 

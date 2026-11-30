@@ -572,3 +572,12 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Knoblochovi:** Terezie * 14. 2. 1732 (dcera Antonína a Zuzany); Johanna se jako Knoblochová v Nymburce 1711–1727 nenarodila. Stopa silně slábne.
 - **Clanner:** 1. manželka Marie Anna † 3. 11. 1776; sňatek s Eleonorou v Poděbradech 1780 není.
 - [Úsudek] Rodiče přišli do Polabí bez příbuzných; Johannin původ je mimo Čechy.
+
+### Doplněk 30. 11. 2026 (č. 1098) – Josef u vojska (T1-4)
+
+- Odvodní okresy od 1771 (Wrede I, 1898): Bydžovsko IR 21, Kouřimsko IR 11, Čáslavsko IR 28, Boleslavsko IR 18.
+- Myslivecký sbor 1778/79 (všech 328 mužů) bez Josefa.
+- Odchody bez Josefa: IR 21 VIII/1783–IX/1785, IR 11 VIII/1782–VIII/1784, IR 18 VIII/1783–IX/1785, IR 28 VIII/1783–VIII/1784.
+- Kmenové listy IR 21 z let 1769–1783 na FamilySearch nejsou.
+- „Joseph Geller“ (IR 21, * asi 1754 Franky) je jiný muž.
+- Domněnka o vojenské službě v prošlých listech oporu nemá, vyvrácená není. Zbytky jsou v kroku T1-24 (volitelné).

@@ -52,7 +52,7 @@ Tabulka se po každém výstupu aktualizuje v této podobě. Obsahuje jen otevř
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1-3b | Drobné zbytky ke kmotrům: dvě Johanny z vesnic nymburské farnosti (rejstřík knihy D: „Hlaw…čková“ 1721, „Hlawsová“ 1722); lékárnice Barbora Englová (Nymburk, 1795); oddavky Poděbrady 1756–1770 bez rejstříku (Alžběta Hoffmannová) | 1 | velmi nízká | střední | eBadatelna | Opus | volitelné |
-| T1-4 | **Josef u vojska?** Nejdřív levně: který pluk bral rekruty z Poděbradska a Kolínska 1771–1784, myslivecký sbor 1778–1779; pak kmenové listy (uvádějí rodiště) | 1 | nízká | velmi velký | literatura, FamilySearch | Opus | **připraveno** (`zadani_lokalni_josef_vojsko.md`) |
+| T1-24 | **Josef u vojska – zbytky:** celé přehlídky asi 1781 (řádky s rodištěm) IR 11, 18, 28; měsíční tabulky IR 21 1782–1783; IR 21 1785 poslední setnina (DGS 7608148); pluk poručíka Antonína Gillera (Poděbrady 1788–1796) | 1 | velmi nízká | velký | FamilySearch | Opus | volitelné |
 | T1-6 | Stínava – pohřby 1728–1744 (kandidátka Johanna Nerlichová * 1724) | 1 | nízká | střední | FamilySearch | Opus | nové |
 | T1-7 | Zbylé slezské mezery: Nisa křty 1744–1749 (zbytek), Hlohov sv. Mikuláš D 227/D 228 (vložky), Prausnitz O 1746–1749, Krnov rejstřík O 1740–1749, Thiergarten D359 a Heinzendorf D360 1755–1761 pod Giller (DGS 7993698 sn. 588–671) | 1 | nízká | velký | FamilySearch, ZA Opava | Opus | nové |
 | T1-9 | Oddavky Eleonory × Clanner podle Clannerova působiště před 10/1781 | 1 | nízká | střední | eBadatelna, tisk | Sonnet | volitelné |

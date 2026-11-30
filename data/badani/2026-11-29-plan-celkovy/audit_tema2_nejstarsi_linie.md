@@ -370,3 +370,9 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 7. Ověřit, zda je Saalbuch CV (105) digitalizován v NA nebo na Porta fontium. Text listu z roku 1700 je jediný pramen, který může přímo jmenovat původ otce a jeho zásluhy. Jde jen o ověření dostupnosti, nic se neobjednává.
 
 Úplné podklady: `/home/user/gillernrodokmen/data/research_log.md`, `/home/user/gillernrodokmen/data/STAV.md`, `/home/user/gillernrodokmen/data/osoby.py` (osoby 1024, 2048, 2049, 4096–4098, SIDE), `/home/user/gillernrodokmen/data/rod_gillernu.json` (profily `christoph_kuncice`, `rodopis`, `matous`), `/home/user/gillernrodokmen/revize_plan2_fable.md`, `/home/user/gillernrodokmen/data/badani/2026-11-29-plan-celkovy/README.md` a složky `data/badani/2026-11-29-{kuncice-1701,kuncice-preichau,urbar-kuncice,christoph-heinrich-puvod,bilcice-*,rychtar-*,univerzity,lilienfeld-*}`, `2026-11-26-{osme,devate,desate}-kolo`, `2026-11-27-*`, `2026-11-28-*`.
+
+
+### Doplněk 30. 11. 2026 (č. 1068, 1072)
+- Marianna Theresia, 2. manželka rychtáře: pohřbena 7. 2. 1708 Kunčice, 59 let 2 měsíce (* asi XII/1648); 2. sňatek (asi 1682/83) v Opavě (rejstřík 1671–1729) ani ve Velkých Heralticích (1680–1684) není.
+- Selský rod Gillerů v Bílovecku (Radotín, Velké Albrechtice) 1653–1690 sestaven z matriky; Christoph tam není. Starší prameny (kniha I 1629–1653, svatební smlouvy, gruntovní knihy) → T2-14.
+- Hořejší Kunčice a Deštné („Deschna“) jsou 3 km od sebe – gothajská „Deschna“ má jako doklad původu malou váhu [úsudek].

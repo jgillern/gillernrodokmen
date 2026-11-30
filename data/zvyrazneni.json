@@ -5458,5 +5458,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1700_moravska_trebova_guller_lilienfeldt": {
+  "boxes": [
+   [
+    0.03,
+    0.47,
+    0.99,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1784_brandys_kr1_joanna_gillin": {
+  "boxes": [
+   [
+    0.04,
+    0.77,
+    0.94,
+    0.855
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

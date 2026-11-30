@@ -4,6 +4,20 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 30. 11. 2026 (večer) – Pardubice, Moravská Třebová, východní Čechy a 2. karabiníři (č. 1102–1105)
+Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-11-30-pardubice-vychodni-cechy-althann/README.md) a v deníku č. 1102–1105.
+
+**Téma 1 – Maximilián, Johanna, Josef a příbuzní:**
+- **SOkA Pardubice (katalog ARON, bez skenů):** inv. č. 1600 (9. 12. 1774, dlužní úpis Jana a Barbory Štorchových pro *Annu Marii z Gilleru* na 110 zl.) a inv. č. 1605 (1. 3. 1777, kvitance *Anny Marie Gillerové* na tutéž půjčku) – shoda dvojice jmen s manželkou Jana Bedřicha (*Anna Maria nata de Neffka*, 1767 Vídeň IR 15), doloženo že žila v Pardubicích ještě 1. 3. 1777. Pardubické pohřby V/1776–1836 (`1525` sn. 228–248, `1526` sn. 3–22, index `1536` B/F/G/M/N, `1528` sn. 9 a 63) bez Gillera (`Nefka Anna` † 1814 = jiná osoba).
+- **2. karabinírský pluk (KR 1, Brandýs n. L., FamilySearch – ChatGPT + ověření skenu):** **8. 7. 1784** kmotra **`Joanna Gillin`** (`DGS 007613182` f. 15r sn. 649, zapsáno `n_1784_brandys_kr1_joanna_gillin`) – pravděpodobně Maximiliánova dcera Marie Johanna (* 1751), ztotožnění zůstává otevřené. V dosud prošlé části kmenového listu 1784 (`007611358` sn. 5–66) a Abgangu VII/1785 (`007611362` sn. 580–585) Josef není.
+- **Dragouni Althann & remontní správa (FamilySearch – ChatGPT):** sňatky `007613229` (sn. 923–926, 957–959) bez *Maxela*; v přehlídce III/1768 nadpor. **`Joann v. Maximillian`** (31 let, z Vídeňského Nového Města, ženatý, manželka nejmenována – kandidát pro švagra *von Maxel(?)*, nedoloženo). Česká remontní správa začíná na FS až od 1790/1802.
+- **Východní Čechy (ARON SOA Zámrsk, indexy pod G – negativní pro Téma 1):** Moravská Třebová (1735–1755), Hradec Králové vč. lesa Býšť (`51-26`), Opočno (`120-14`, `120-15`), Chrudim (`978`, `984`), Jaroměř (`66-34`, `66-7537`), Svojšice/Choltice (`1874`).
+- **Nové otevřené kroky:** `T1-25` (dočíst KR 1 `007611358` od sn. 67, Abgangy 1782–1786 `007611362`, stopa *Joanna v. Maximilliana* po 1768), `T1-26` (MZA Acta Publica v prohlížeči: Valtice id `3396`/`3397`, Lednice id `2840`).
+
+**Téma 2 – nejstarší linie a větev *von Lilienfeldt*:**
+- **Moravská Třebová (ARON SOA Zámrsk, `M-11 1674` sn. 71 – zapsáno `o_1700_moravska_trebova_guller_lilienfeldt`):** **2. 8. 1700** sňatek *„Johan Christoph Güller von Lilienfeldt, mit bürger undt Barbierer alhier“* × panna Anna, dc. † Bartla Haschkeho (18 dní před nobilitací kunčických bratrů 20. 8. 1700). V indexech N/Z `M-11 1690` a `M-11 1701` rodina doložena 1680–1715 (včetně úmrtí 30. 7.–3. 8. 1715). Přidán profil `johann_christoph_lilienfeldt_mt` a krok `T2-22` (dočíst originály N/Z 1680–1715).
+
+
 ## ★ 30. 11. 2026 – stav po dni s pomocníky (č. 1074–1100)
 Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán je v [celkovém plánu](badani/2026-11-29-plan-celkovy/README.md), doplňky jsou v obou soupisech (audit_tema1, audit_tema2).
 

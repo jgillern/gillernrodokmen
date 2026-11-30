@@ -462,3 +462,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **Urbář 1606** (výtah, inv. 5) je bez jmen hospodářů.
 - **VA III** (inv. 1032) založena 4. 5. 1729, rejstřík A–B bez Gillera. **Dolejší Kunčice** bez rejstříku.
 - Radotínská linie je online vyčerpaná. Zbytky jsou v kroku T2-21 (volitelné).
+
+### Doplněk 30. 11. 2026 (č. 1103) – Moravská Třebová: větev „Güller von Lilienfeldt“ (1680–1715)
+
+- Na lichtenštejnském panství **Moravská Třebová** (ARON SOA Zámrsk) byl v matrice oddaných `sign. M-11 1674` (str. 136, sn. 71) nalezen dosud neznámý přímý doklad pokračování větve **von Lilienfeldt** ještě roku **1700**:
+  - **2. 8. 1700:** *„den Kunstreichen Herrn **Johan Christoph Güller von Lilienfeldt**, mit bürger undt Barbierer alhier“* × panna **Anna**, dcera po † Bartlovi Haschkem (`o_1700_moravska_trebova_guller_lilienfeldt`).
+- Navazující rejstříkové záznamy v Moravské Třebové (`M-11 1690` Index N 1676–1709 sn. 15–18; `M-11 1701` Index Z 1695–1784 sn. 30–31; těla zápisů zatím nečtena): 13. 6. 1680 *Maria Elisabeth Giller* (N); 25. 4. 1700 *Anna Rosina Giller* (Z, pravděpodobně 1. manželka); 19. 6. 1701 *Franz Güller* (N + Z); 7. 12. 1705 *Hans Karl Giller* (N); 30. 7. 1715 *Hans Christ. Gieller* (Z), 1. 8. 1715 *Güller Mdch. – d. Anna* (Z) a 3. 8. 1715 *Güller Kn. – d. Anna* (Z).
+- [Úsudek] Zdravotnická profese (*Barbierer* = ranhojič) i přesný přídomek *von Lilienfeldt* řadí tuto rodinu k opavsko-olomoucko-krnovské větvi lékařů a lékárníků (Lukáš, Matyáš, Benedikt Josef), která dosud mizela z pramenů kolem 1655/1671. Fakt, že v srpnu 1700 – 18 dní před šlechtickým diplomem bratří z Kunčic (20. 8. 1700) – tato moravská větev přídomek stále užívala, zatímco kunčičtí Gillerové nikoli, zapadá do obrazu dvou oddělených linií (případné ověření originálů 1680–1715 je krok T2-22).
+

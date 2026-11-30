@@ -436,3 +436,9 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - DGS 4788374 je městská kniha Bílovce. Městská kniha 4802922 (rejstřík A–C, G, H, J, M, S, W) je bez Gillera.
 - **Radotín 1691–1735:** Gillerové tu nejsou; Adam Bruder 1692 prodal grunt č. 42 zeti Pfaltzerovi.
 - **Christoph v Bílovecku nikde.** Zbývá DGS 5449815 (krok T2-18).
+
+### Doplněk 30. 11. 2026 (č. 1093) – kniha privilegií „Albrechtice“
+
+- DGS 5449815 patří **Městu Albrechtice** (hranice s Opavicí, Burkvízem a Hynčicemi; Valdštejnové a jezuité), ne Velkým Albrechticím. Rejstříky 9 obcí pod C a G jsou bez Gillera.
+- Katalog FamilySearch „Velké Albrechtice, land records“ (59 knih) je z fondu NAD 169 Velkostatek Albrechtice, nejspíš tedy z Města Albrechtice (neověřeno).
+- Pro Velké Albrechtice před 1689 zůstává online jen DGS 4816261. Dál jen katalog ZA Opava (krok T2-19).

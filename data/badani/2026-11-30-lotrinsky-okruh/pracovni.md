@@ -234,3 +234,157 @@ Matriky jsou digitalizace ze ZA Opava (sbírka „Czech Republic, Church Books 1
 - Holíč.
 
 FamilySearch se během práce opakovaně zasekával (zamrzlé záložky). Blokace za rychlé listování nebyla, mezi snímky jsem dodržoval pauzy 5–6 s.
+
+---
+
+# Doplněk 30. 11. 2026 (druhé kolo)
+
+Upřesnění od Jana: zápis 1. 10. 1787 „D: Josephus Güller venator“ × D. Anna je náš Josef (syn Maximiliána, × Anna Kochová). Se Sigisbertem nesouvisí. Invalidu Josefa × Ludmila dál nesleduji.
+
+## A. Sigisbert Güller – kdo to byl
+
+### A1. Kartotéka důstojníků (koha:106245) – další tvary jména [katalog/karty]
+- **DGS 7683698, img 129–136** (oblast „Gi…“): Gilberth, Gilbert (3×), Gilchonski, Gild, Gilleis, Gileis, Gillek. Karta **Giler** ani **Sigisbert/Sigismund** tu není.
+- **DGS 7683698, img 2472–2489 a 2507–2512** (oblast „Gu…/Gü…“): Guiot, Guippani, Guipson, Guisani, Guissani, Guissany, Guisti, Giustiniani, Guitti (2×), Guittner (2×), Guizzardi, Guckler, Güllakowski, Gulatsy, Güllich (2×), Gülik, Gülke, Gültersmann, Güllingen. Spolu s img 2490–2505 z prvního kola: **žádný Guller, Gühler, Gyller ani Sigisbert/Sigismund**.
+- **Kü/Ku**: kartotéka má film „Kiehl–Krull“ = DGS 7683659 a „Krull–…“ = **DGS 7683660**. V 7683660 jsou karty Ku… kolem img 590–625. Prošel jsem **img 592–624**: Kulczicky/Kulczitzky (3×), Külley Josef (1829), Kulhanek (4×), Küllisch, Kullisz, Kuliczka, Kulizka, Küllmann, Kullmann, Kulmer/Küllmer (asi 15×). **Karty Kuller/Küller/Kyller ani Sigisbert nejsou.** Kyller by bylo až za Ky… (neprošel jsem).
+- **Závěr:** Sigisbert pod žádným z tvarů Güller, Guller, Gühler, Giler, Kuller, Küller kartu nemá. Kartotéka ale nepokrývá všechny důstojníky (hlavně „emeritní“ a invalidní, kteří v kmenových listech už nebyli).
+
+### A2. Hungaricana – Dvorská válečná rada (HKR) [rejstřík → zápis]
+- **Rejstříky 1773–1776 na Hungaricaně nejsou.** Sbírka „Indizes und Protokollbücher des Wiener Hofkriegsrates“ končí rokem **1768** (Hoffinanz rokem 1762). Proto jsem prošel nejbližší dostupné roky po sedmileté válce, kdy se důstojníci propouštěli: **1763** a **1768**.
+- **HKR kniha 951, Index in Publicis 1763, pg 237 (oddíl Gi, osoby):**
+  - „**Güller Haubtmann · 841 · 933 · 962 · 965 · 984 · 1034 · 1036 · 1047 · 1093 · 1314 · 566**“ (výřez `28_…`).
+  - „Gillern Obristleutn. 1276“ a „Gillern Haubtmann vide superius Gillner“ (výřez `29_…`). „Gillner Leutn./Haubtmann“ má řadu folií (794 … 2015 …).
+- **[zápis] HKR kniha 953 (Protokoll IV–VI 1763), f. 841 = pg 360, 25. května 1763, č. 793** (výřezy `30_…`, `31_…`):
+  - Začátek zápisu (levá strana): „…bewilligte absentirungs Erlaubnus [?] … für die zu Cremona …“ – je to souhrnné povolení dovolené (Absentierungserlaubnis) pro řadu důstojníků různých pluků (Serbelloni, Pálffy, Kollowrath, Mercy, Wied, Kinsky, Baden-Baden, Hinzmann, Desöffy, Eichholz, Angern, d'Alton, Harsch…).
+  - Pravá strana: „… **Baaden Baadischen Haubtmann Güller**, Desöffyschen Rittmeister Gerhard, Angernschen Haubtmann Salazar, Harschischen Unterleutnant Lichtenberg betr.“ Na okraji seznam jmen včetně „**Güller**“.
+  - Překlad: (povolení dovolené) … hejtmanovi Güllerovi od pluku Baden-Baden …
+  - **Pozor:** Baden-Baden = pěší pluk č. 23 (Markgraf von Baden-Baden), ne č. 3 Karla Lotrinského. Křestní jméno zápis neuvádí, takže nevím jistě, že jde o Sigisberta.
+- **HKR kniha 953, f. 566 = pg 48 (8. dubna 1763)**: na stránce je seznam jmen „Damblet, Wimer, **Gillern**, Hulder…“ – patrně k Gillernovi, ne Güllerovi. Podrobně jsem nečetl.
+- **[zápis] HKR kniha 954, f. 1314 = pg 271 (16. srpna 1763, č. 473)** (výřez `32_…`): „O'Kelly General gibt die durch Austrettung des Haubtmanns **Gillern** vacant gewordene Compagnie dem Haubtmann Bourgsdorff conferirt und anstatt selben in der Reduction gestandenen Capitain Leut. Mühls …“ – týká se hejtmana **Gillerna** (pluk O'Kelly), ne Güllera. (Index ho zřejmě řadí pod oba tvary.)
+- Folia 933, 962, 965, 984, 1034, 1036, 1047 a 1093 jsem neotevřel (933–965 jsou v knize 953 na pg 454–487, 984–1093 v knize 954).
+- **HKR kniha 992, Index in Publicis 1768, pg 275 (oddíl Gi)**: žádný Güller ani Giller/Gillern (jen „Gilly Ignatius“, „Gillig Fähnrich“).
+
+**Shrnutí A:** Jediná nová stopa je **„Baaden Baadischer Haubtmann Güller“ v květnu 1763** (pěší pluk č. 23). Pro Sigisberta (kapitán, emeritus, † 1775) by to časově sedělo. Zápis 1775 ale uvádí pluk „de Caroli“. Buď přešel k jinému pluku, nebo jde o jiného Güllera. Ověřit by šlo v kmenových listech IR 23 (1762–1775) na FamilySearch – to jsem nedělal.
+
+## B. Pluk č. 3 – důstojníci 1745–1750 [zápis]
+**Struktura filmu DGS 7684347** (podle titulních listů): Fasz. 164 = přehlídky **1740, 1742, 1745** (img 3–506); Fasz. 165 = **1746, 1749** (img 508–1070). **Roky 1744 a 1748 ve filmu nejsou.**
+Přehledové tabulky (Muster-Tabella) se jmény všech hejtmanů, poručíků a praporčíků:
+- **img 302 – 17. října 1745**, „im Feldlager bei Hochstetten am Rhein“ (výřez `33_…`). Štáb: Inhaber Herzog Carl v. Lothringen, Oberst Ludwig Graf v. Grünne, Oberstlt. Carl Bar. de Dombasle, Oberstwachtm. Ludwig Graf v. Perroni, Regimentsquartiermeister Hauptmann Leopold Grad. Hejtmani rot: Rousel, Scholheim, Floen, Ferney, Grevenitz, Tornery, Brandt, St. Laurent, Mansfeld, Rosa, Heimhoff, Frauendienst, Benaglia… Poručíci a praporčíci: Caspar Schuster, Franz de Barandt, Spada, Hornmann, Conrad de Floen, Georg de Horwath, Leop. Schweigel, Leop. de Hennezel, Leop. de Fermont, Nicol. Bourguignon, Joseph de Mengeot, Steph. Kokoschar, Wilhelm Bar. de Hausen, Nicol. de Coustine, Adam Bar. de Coenens, Joseph de Camerlander, Badrious(?) Omulrian, Peter St. Verge, Nicolaus de Vauquez, Nicol. de Hucher, Rochus de Montauti, Joh. Bapt. de Verlange, Michael Gertner, Carl Fagan, Andr. Aschenbach, Lazarus de Molino, Johan de Idea(?), Heinrich Graf v. Huyn, Carl Knöpfler, Ernst v. Kessel, Franz v. Fleischmann, Joh. Bapt. de Thiery, Wenzel Huffnagel. **Žádný Güller/Giller.**
+- **img 509 – 1746** (výřez `34_…`), „Feldlager bei Maastricht“(?): stejní důstojníci (+ Johann O'Dea, Joh. Jos. Dorff, Johann Graf de Metternich, Carl de Knöpfler, Carl Jos. de Vautier, Jean Bapt. de Dombasle). **Žádný Güller.**
+- **img 669 – 17. března 1749 (?)** a **img 868 – 16. dubna 1749**, posádka Brusel (výřez `35_…`): stejní důstojníci; nově Jean Franç. de Barent, Cajetan v. Kornmann, Joseph Franz v. Camerlander, Carl Emanuel Exner, Carl de St. Maussant. **Žádný Güller.**
+- **DGS 7684348, img 5 – 28. března 1750**, posádka Brusel (výřez `36_…`), včetně praporčíků (Fähnriche: Franciscus de Berthelemy(?), Barthol. Blonquert, Joseph Schneidauer, Franz Bachner, Victor v. Regenthal, Ludwig de Brechenville, Leopold v. Grevenitz, Mathias Hauer) a nově povýšených (Hyacinthus Br. de Lederkerken, Carl de Sercour, Carl Gr. de Lesbeque, Georg Friedrich …, Carl de Vagant, Jean Gr. de Legaspy, Elias Mart. Niedermiller(?), Joh. Wilhelm Lederer, Ludw. Andr. Gr. Logier, Carl Max Br. de Korlemer(?), Johann Schmid). **Žádný Güller ani Giller.**
+- Dříve: tabulka 1739(?) (img 5), 1756 (7607620 img 4), 1762 (7606957 img 5–6), záhlaví rot 1772/73. **Sigisbert v pluku č. 3 v žádné z nich není.**
+- Kadety a „Supernumerarii“ tabulky uvádějí jen počty, ne jména. Jmenovitě by byli v Prima Plana jednotlivých rot (stovky snímků) – nečetl jsem.
+- Tabulku 1762–1767 (DGS 7606958) a 1774–76 jsem po těchto výsledcích neotevíral.
+
+**Shrnutí B:** V pěším pluku č. 3 Karla Lotrinského není v letech 1739–1773 mezi důstojníky žádný Güller ani Giller. Pluk byl 1745–1756 převážně v Nizozemí (Brusel, Maastricht, Roermond). Sigisbert byl spíš u jiného pluku – např. **IR 23 Baden-Baden** (viz A2).
+
+## C. Holíč – oddavky 1743–1749 [zápis]
+- Katalog: **koha:1436095** „Cirkevná matrika 1678–1922“ (Rímskokat. farský úrad Holíč). Oddavky: **inv. č. 883 (Manželstvá 1728–1747)** a **inv. č. 884 (Manželstvá 1747–1762)**, oboje na **DGS 4528864** (film 1782979, item 1–2; 783 sn.).
+- **Souvisle prošlé:**
+  - img 46–63 = oddavky I/1742 – IV/1747 (p. 350–380);
+  - img 359–364 = oddavky IV/1747 – I/1750 (p. 354–364 druhého svazku).
+- **Maximilián × Johanna ani Giller tam nejsou.** Ženiši jsou místní (Holíč, Kopčany, Kátov, Mokrý Háj, Popudiny…), Moravané, Rakušané a Češi.
+- Zajímavosti (lotrinský okruh na císařském panství):
+  - 16. 10. 1747: „**Bernardus François(?) Lotharingus** cum H. V. Anna … filia Lotharingi“, svědci Carol. Teller et Ludovico … (img 361; výřez `38_…`);
+  - 16. 9. 1749: „**Ludovicus Léditz(?) Lotharingus** cum H. V. Anna Maria Celler(?) Holic. copulatus in Capella(?) …“, svědci Josepho Schmidt … et D. Ignatio Mar… (img 364; výřez `39_…`);
+  - 12. 1. 1749: Jacobus Pecka(?) ex Bohemia × Elisabetha Tekely(?), „**Testes Maximilianus**“ – druhé jméno svědka chybí, zápis je nedopsaný (img 363; výřez `37_…`). Bez příjmení nelze říct, o koho jde.
+
+## D. Těšínsko – zbytek
+### D1. Těšín (Cieszyn, sv. Maří Magdaleny) – kde jsou matriky 1743–1749 [katalog]
+- **FamilySearch:** nejsou (viz první kolo).
+- **Geneteka (śląskie):** farnost „Cieszyn św. Marii Magdaleny“ je indexovaná jen **U 1836–1871, M 1813–1848**. Roky 1743–1749 nejsou. (Ostatní těšínské farnosti v Geneteka: Skoczów U od 1796, M od 1838; Strumień od 1784/85; Ustroń sv. Klemensa U/M od 1785; Goleszów M od 1785; Jaworze M od 1785.)
+- **metryki.genealodzy.pl:** pro okres Cieszyn jen Goleszów (řk. 1785–1909, ev. 1890–1914). Těšín není.
+- **szukajwarchiwach.gov.pl:** vyhledávání vrátilo „Portlety jest tymczasowo niedostępny“ (nefunkční) – neověřeno.
+- **Závěr:** Těšínské matriky z let 1743–1749 jsem online nenašel. Pravděpodobně jsou ve farním nebo diecézním archivu (Bielsko-Żywiec) – to je domněnka, neověřeno.
+
+### D2. Jablunkov – křty 1744 (DGS 5390178) [zápis]
+- **Souvisle prošlé img 85–95** (1. 1. – asi 13. 12. 1744; rok 1744 začíná na img 85).
+- Josefové 1744: Zabeg(?), Paulus(?), Hanak, Kosiarek(?), Wiltschek(?), Sikora, Laub/Dub(?), Herrman. **Žádný s otcem Maximiliánem, žádný Giller.**
+- Jablunkov je tedy prošlý celý: křty 1744–1749, oddavky 1743–1749.
+
+### D3. Vendryně a Horní Lomná [katalog + zápis]
+- **Horní Lomná (olib:2424275):** na FamilySearch je jen svazek **pohřbů 1704–1925 (vol. 10151, DGS 5385335)**. Křty ani oddavky 1743–1749 tam nejsou.
+- **Vendryně (olib:2424320):** křty 1707–1745 (vol. 2957, DGS 5390230) a **1745–1785 (vol. 2958, DGS 5390231)**; druhá řada křtů 1694–1745 (vol. 2965, DGS 5390238) a 1745–1800 (vol. 2966, DGS 5390239); **oddavky až od 1748 (vol. 2970, DGS 5390243)**.
+  - **Oddavky DGS 5390243, img 3–7 = X/1748 – XII/1749 – souvisle prošlé.** Ženiši: místní katolíci a luteráni z Vendryně, Bystřice, Karpentné, Nýdku… **Žádný Giller ani Maximilián.** Oddavky 1743–IX/1748 na FS nejsou.
+  - **Křty DGS 5390231, img 3–22 = X/1745 – XII/1749 – souvisle prošlé.** **Žádný Josef s otcem Maximiliánem, žádný Giller.**
+  - Neprošlé: křty I/1744 – IX/1745 (vol. 2957, DGS 5390230) a druhá řada (vol. 2965/2966, DGS 5390238/5390239).
+
+## Shrnutí druhého kola
+- **Sigisbert Güller:** karta v kartotéce důstojníků pod žádným zkoušeným tvarem není. V pluku č. 3 nikdy nebyl mezi důstojníky (tabulky 1739–1773). **V protokolu HKR z 25. 5. 1763 je „Baaden Baadischer Haubtmann Güller“** (pěší pluk č. 23). Je to nejlepší dosavadní kandidát, ale bez křestního jména. Ověřit lze v kmenových listech IR 23 (FamilySearch, Musterlisten IR 23, ~1762–1775).
+- **Pluk č. 3 1745–1750:** žádný Giller/Güller mezi důstojníky. Roky 1744 a 1748 ve filmu chybějí. Kadety a mužstvo jsem nečetl.
+- **Holíč 1743–1749:** sňatek Maximiliána a Johanny ani Giller tam není. Lotrinčané v Holíči jsou doloženi (1747, 1749). 1749 je jeden nedopsaný svědek „Maximilianus“ bez příjmení.
+- **Těšínsko:** Jablunkov (1743–1749 celý) a Vendryně (oddavky 1748–49, křty 1745–49) jsou prošlé – nic. Těšín 1743–1749 online není.
+
+**Prošlé v tomto kole:**
+- FS 7683698 img 129–136, 2472–2489, 2507–2512;
+- FS 7683660 img 592–624;
+- FS 7684347 img 3, 169, 302–304, 508–510, 668–670, 864, 868;
+- FS 7684348 img 5;
+- FS 4528864 img 15, 25, 35, 45–64, 359–364;
+- FS 5390178 img 85–95;
+- FS 5390243 img 3–7;
+- FS 5390231 img 3–22;
+- Hungaricana HKR 951 pg 226–237, 953 pg 48 a 360, 954 pg 270–271, 992 pg 273–276.
+
+**Nečteno:**
+- kartotéka Ky…;
+- HKR 1763 folia 933–1093;
+- IR 23 Baden-Baden;
+- IR 3 Prima Plana rot (kadeti);
+- Vendryně křty 1744 – IX/1745 a druhá řada;
+- Frýdek.
+
+---
+
+# Doplněk 30. 11. 2026 (třetí kolo) – pluk č. 23 Baden-Baden a kartotéka Ky…
+
+## E. Kmenové listy pěšího pluku č. 23 [katalog]
+- Starý pluk č. 23 (Baden-Baden, zrušen 1809) je na FamilySearch pod autorem „Österreich. Armee. Infanterie Regiment 23 Würzburg (Bayern)“: **Musterlisten und Standestabellen 1740–1811, koha:425899**.
+  - Muster-Listen: Fasz. 4411 1740–1747 = **DGS 7613472**; 4411–4412 1740–1756 = **7613473**; 4412–4413 1750–1761 = **7613474**; Fasz. 4414 1761–1763 = **7613475**; 4415–4416 1770–1777 = 7613476; 4416–4417 1775–1781 = 7613477; …
+  - Standestabellen: 4431–4432 1757–1773 = 7613487; 4432–4433 1770–1776 = 7613488; …
+- (Pod „Infanterie Regiment 023“ je jen nový pluk 1814–1820, koha:84346.)
+
+## F. Kdo byl „Baaden Baadischer Haubtmann Güller“ [zápis]
+**DGS 7613475** = Fasz. 4414 (titul img 74: „23. Inf. Reg. – 1809 aufgelöst – Muster-Listen 1762–1763“). Obsah: přehlídka **12. listopadu 1761 v Pavii** (img 75–~340), **květen 1762** (~350–410), **20.–28. ledna 1763 v Landecku** (img 413–~640). Seznamy důstojníků mají u každého rodiště, věk, náboženství, stav a délku služby.
+
+- **img 79 – „Muster Lista über … Baaden Baadischen Infanterie Regiments Aggregirte oder Supernumerary Stand … unterm 12. 9bris 761 durch Feld Kriegs Commissarium von Gottschlig zu Pavia …“** (výřez `40_…`):
+  > „**Haubtmann Anton v. Gillner**, aus Regenburg(?) in Niederbaiern(?) gebürtig, 40½ Jahr alt, Kath. Religion, lediges Standes, dienet 26½ Jahr, hat vor dem Feind gedienet.“ Na okraji vlevo: „Comd.(?) in Pizzighettone“.
+  - Překlad: hejtman Anton v. Gillner, rodem z Regensburgu(?) v Dolním Bavorsku(?), 40½ roku, katolík, svobodný, slouží 26½ roku, bojoval před nepřítelem.
+  - Je tedy narozen asi 1721 a slouží od asi 1735.
+- **Hejtmani a velitelé rot v listopadu 1761** (img 81–336, záhlaví rot): Franz Joseph Bar. v. Rottenberg, Octavius Marquis Visconti d'Arragona, Adam de Jägel(?), Peter Paul Bar. v. Taxis(?), Jacob v. Hersfelder(?), Wilhelm Baron v. Brandenstein(?), Paul Simon v. Peck (z Lotrinska), Charles Chevalier du Gheus, Maximilian Penick(?) v. Sendsenberg, Louis de Renier, Caspar Rudolph Bar. v. Schönberg, Johann v. Nopper, Leopold Bar. v. Rottkirch, Johann Gabriel de Conrad(?), Michael Bar. v. Colli, Anton v. Bucherz(?), Leonhard Gottfried v. Schultz, Franz Anton v. Pöck, Just Helwig v. Büchler… **Žádný Güller.**
+- **Leden 1763** (img 413–638): záhlaví rot (Ghers, Rottkirch, Rottenberg, Schönberg, Hennier(?), Schöller, Amady, Strasser, Harrach, Markgraf, Auersperg, Nopper…) – **žádný Güller**. **Seznam aggregovaných, img 618 a 634** (výřez `44_…`): Oberstlt. Franciscus de Linnique, Oberstwachtm. Carl Gotzke, Fähnriche Hermann Giuliani, Joseph Müller, Joseph v. Rottenberg, Wilhelm …ova(?) – **Gillner už v seznamu není.**
+- Prošel jsem jen záhlaví rot a seznamy aggregovaných, ne celé seznamy mužstva.
+
+**Závěr F:** Pod „Baaden Baadischer Haubtmann Güller“ v zápisu z 25. 5. 1763 je téměř jistě **hejtman Anton v. Gillner** (supernumerář pluku Baden-Baden 1761, v lednu 1763 už v pluku není). Písař HKR jméno zkomolil. **Není to Sigisbert**: jiné křestní jméno, rodem z Bavorska(?), svobodný, narozen asi 1721. Přímý důkaz ztotožnění (zápis s křestním jménem) ale nemám.
+→ Úkoly 2 a 3 (zpětně do 1744–50 a dopředu k penzi) jsem proto u pluku č. 23 nedělal.
+
+## G. Dvorská válečná rada 25. 5. 1763 – celý zápis [zápis]
+**HKR kniha 953 (Protokoll IV–VI 1763), f. 840v–841, 25. května 1763, č. 793** (výřezy `41_…`, `42_…`, dříve `30_…`, `31_…`). Na levém okraji seznam adresátů (Serbelloni Graf, Palffy Leopold, Kollowrath Cajetan, Mercy Graf, Wied Graf, Kinsky(?) Obrister von Baaden Baaden, Hinzmann Obrister von Desöffy, Eichholz Obrister von Angern, d'Alton Obrister von Harsch; „Exp.“ a jména Rumpff, Reischach, Sulkovsky, Öttl, Wirich, Gotschalkovsky, Stockmann, Grasl, Vigneul, Hufnagl).
+Text (doslovně, nejistá místa (?)):
+> „Bewilligten absentirungs Erlaubnus und derley Licenz Extensionen(?) für den zu Cremona adjungirten Platz Major … v: Rumpf, und die Ihnen Generalen Serbelloni, Leopold Palffy, Kollowrath, und Mercy, zugleich anempfehlende belehrung(?) über die künftig ertheilende derley Licenzen, dann für den Prinz(?) Leopold(?) … schen Obristen Reischach und Obristwachtmeister Sulkovsky; dem Modenaischen Rittmeister Öttl, und Oberleutnant Wirich und Gotschalkovsky; Stampaischen Oberleutnant Stokmann, Forgacsischen Unterleutnant Grasl, Neippergischen Haubtmann Vigneul, und Oberleutnant Hufnagel; Leopold Palffyschen Haubtmann Ungar, Unterleutnant Vitztum, Capitainleutnant Szirmiensis(?), Fähnrich Peterso(?), Ballaschy und Schneider, Sclavonisch Gradiscaner Fähnrich Christ, …schen Haubtmann Seckendorf, Würtenbergischen Oberleutnant Wenkheim, und Habermann, Prinz Albertischen Unterleutnant Negri, Graf Major Ujhazy, …schen Haubtmann Mergazy, Oberleutnant Kiteles, Fähnrich Rausch, Oberleutnant Marensi, Fähnrich Martignoni, Serbellonischen Major Arco, **Baaden Baadischen Haubtmann Güller**, Desöffyschen Rittmeister Gerhard, Angernschen Haubtmann Salazar, Harschischen Unterleutnant Lichtenberg betr.“
+- Překlad: Rada oznamuje generálům (Serbelloni, L. Pálffy, Kolowrat, Mercy) povolené dovolené a prodloužení dovolených pro řadu důstojníků v Itálii (Cremona) a upozorňuje je na pravidla pro další dovolené. Mezi nimi je „hejtman Güller od pluku Baden-Baden“.
+- Jde jen o **povolení dovolené (Absentierung)**, ne o penzi ani úmrtí.
+
+**Další hesla „Güller Haubtmann“ z rejstříku 1763:**
+- **f. 962 (15. 6. 1763, č. 492)** (výřez `43_…`): „Die dem Haubtmann **Giller** allergnädigst bewilligte Quittirung seiner Charge mit Verleihung des Obristleutnant Characters gegen gewöhnlichen Revers betr.“ Na okraji: „**Giller Christian Haubtmann von O'Kelly**; Frankendorff Obrister von O'Kelly; Obristleutn. Character“.
+  - = **Christian v. Gillern** (pluk O'Kelly, dříve Alt-Königsegg/Sincère, IR 54 – viz dřívější nález „aus Siebenbürgen von Fogarasch“). V červnu 1763 odchází ze služby s titulem podplukovníka.
+- f. 933 (9. 6. 1763): na stránce jsem Güllera nenašel (pravá strana: Jules(?), Rossi, Müllner, Wolkenstein…; levou jsem nečetl podrobně).
+- **Závěr G:** Rejstřík HKR 1763 dává pod „Güller Haubtmann“ dohromady nejméně dva různé muže: Christiana v. Gillern (O'Kelly) a hejtmana pluku Baden-Baden (= nejspíš Anton v. Gillner). **Sigisbert Güller se v HKR 1763 neprokázal.**
+
+## H. Kartotéka důstojníků – Kü/Ku/Ky [karty]
+- **Ky…** = DGS 7683660, **img 1134–1141**: Kyau Josef Leopold (1741, IR 14), Kyovany Johann (1796), Kyrin Mato (1809), Kyrmann Martinus v. (1759, IR 11), Kyrovits Demeter (1811), Kyss Peter (1798, 2. IR), Kysell Anton, Kysser Josef (1811). **Kyller není.** (Před tím img 1130–1133: Kwietowski/Kvietovsky, Kwisz.)
+- **Kü/Ku…**: img 592–624 už prošlé (Külley, Küllisch, Küllmann, Kullmer…). **Küller/Kuller není.**
+- **Shrnutí:** Karta pod Güller, Guller, Gühler, Gyller, Giler, Küller, Kuller ani Kyller s křestním jménem Sigisbert/Sigismund v kartotéce není.
+
+## Shrnutí třetího kola
+- Stopa „Baaden Baadischer Haubtmann Güller“ (1763) vede nejspíš k **hejtmanovi Antonu v. Gillnerovi** (* asi 1721, z Regensburgu(?)/Dolního Bavorska(?), svobodný). K Sigisbertovi ani k Maximiliánovi nevede.
+- Sigisberta Güllera se přes kmenové listy, kartotéku ani HKR nepodařilo zachytit. Jediný pevný údaj zůstává pohřební zápis 1775 („emeritus Capitaneus … Regimine de Caroli“, 53 let).
+- Možné další kroky:
+  - kmenové listy jiných pluků „Carl“ z let 1765–1775 (např. Karl Colloredo IR 40, Karl Pálffy IR 39, arcivévoda Karel/Ferdinand);
+  - invalidní a pensijní záznamy (Invalidenamt) 1770–1775 – na Hungaricaně nejsou.
+- **Prošlé:**
+  - FS 7613475 img 74–81, 93, 105, 116, 128, 140, 152, 164, 176, 188, 200, 212, 224, 236, 248, 298, 300, 311, 324, 336, 350, 365, 379, 394, 404–410, 413, 429, 442, 457, 472, 487, 533, 548, 565, 581, 596, 607, 618, 623, 629, 634, 638;
+  - FS 7683660 img 970–1180 (výběr), 1130–1144;
+  - HKR 953 pg 360, 454, 484.
+- **Neprošlé:** Frýdek.

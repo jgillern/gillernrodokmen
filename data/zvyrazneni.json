@@ -5422,5 +5422,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1763_hkr_giller_christian_quittierung": {
+  "boxes": [
+   [
+    0.03,
+    0.06,
+    0.98,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1650_sternberk_christoph_gilgs_kolar": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1708_kuncice_marianna_theresia_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

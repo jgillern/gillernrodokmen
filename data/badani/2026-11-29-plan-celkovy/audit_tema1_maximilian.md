@@ -541,3 +541,14 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Vratislav 1743–1749** (T1-19): Dóm (rejstřík křtů G 1737–1756), sv. Vincenc (N 1743–1748, O 1743–1744), Corpus Christi (O 11/1742–1/1750 obě řady stran) – Giller není. Nedostupné z domova: Na Písku, sv. Vojtěch, sv. Doroteá, rejstřík sňatků Dómu, evangelické knihy včetně posádky. Kandidátka: Johanna Eleonora Rath/Rache (?) × myslivec Frantz Sümmer, 9. 1. 1746 (slabá domněnka, krok T1-22).
 - **Lotrinská stopa** (T1-20, průběžně): Sigisbertův pohřeb nemá rodiště; Jablunkov O 1743–1749 a N 1745–1749 negativní; Těšín-město na FamilySearch není; HKR 25. 5. 1763 „Baaden Baadischer Haubtmann Güller“ (IR 23) – ověřuje se.
 - **Kmotři v Boru 1750–1753** jsou zmapovaní úplně (č. 1083). Nevysledovaná zůstává shoda příjmení Knobloch (doplněk T1-21).
+
+### Doplněk 30. 11. 2026 (č. 1086–1087) – lotrinská stopa uzavřena jen jako krok, ne jako téma
+
+- **Sigisbert Güller:**
+  - kartotéka důstojníků bez karty (Güller, Guller, Gühler, Gyller, Giler, Küller, Kuller, Kyller);
+  - IR 3 – důstojníci 1739, 1745, 1746, 1749, 1750, 1756, 1762, 1772/73 bez Güllera;
+  - HKR 1763 „Baaden Baadischer Haubtmann Güller“ = Anton v. Gillner (IR 23, * asi 1721, Regensburg ?).
+- **Holíč** O I/1742–I/1750; **Jablunkov** O 1743–1749 a N 1744–1749; **Vendryně** O X/1748–1749 a N X/1745–1749 – vše negativní.
+- **Těšín-město 1743–1749** není na FamilySearch, v Geneteka ani na metryki; szukajwarchiwach neověřeno (nefungovalo).
+- **Vedlejší:** Kristián 15. 6. 1763 vystoupil z pluku O'Kelly s titulem podplukovníka.
+- Zbytky jsou krok T1-23 (volitelné).

@@ -376,3 +376,15 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - Marianna Theresia, 2. manželka rychtáře: pohřbena 7. 2. 1708 Kunčice, 59 let 2 měsíce (* asi XII/1648); 2. sňatek (asi 1682/83) v Opavě (rejstřík 1671–1729) ani ve Velkých Heralticích (1680–1684) není.
 - Selský rod Gillerů v Bílovecku (Radotín, Velké Albrechtice) 1653–1690 sestaven z matriky; Christoph tam není. Starší prameny (kniha I 1629–1653, svatební smlouvy, gruntovní knihy) → T2-14.
 - Hořejší Kunčice a Deštné („Deschna“) jsou 3 km od sebe – gothajská „Deschna“ má jako doklad původu malou váhu [úsudek].
+
+### Doplněk 30. 11. 2026 (č. 1076) – šternberské matriky
+
+- Št I 1 (ZA Opava): sňatky 4/1633–1670 čteny celé, křty 1/1636–3/1646 celé, křty 1646–1670 a pohřby 1657–4/1666 na Gillery.
+- **Rychtář Christoph v letech 1636–1646 ve farnosti není.** Chybí jeho sňatek, křty dětí i kmotrovství. Mezera v knize: 11/1641–11/1642. Šternberk jako místo, kde před rokem 1646 žil, tím odpadá (C1, bod 7, je hotový).
+- Kolář: sňatek 2. 9. 1650, „Christoph … weylandt Hans Gilgs (?) von Bähren (?) ehelicher Sohn“ × Anna, vdova po Heinrichu Schultzovi (?). Čtu „Bähren“ = Moravský Beroun (?).
+- **Nová stopa:** ve farnosti žila v letech 1641–1651 rodina Gily/Giller:
+  - Uršula, žena Hanse Gillera (?), kmotra 9. 3. 1641;
+  - Matthias Gily z Lipiny, dvojčata 3. 7. 1641;
+  - Andreas Gily, kmotr 1641 a 1651;
+  - Hans (?) a Georg (?) Gily, 1651.
+- [Úsudek] Je to kandidátní příbuzenstvo rychtáře na témže panství. Tvar Gily/Gilgs může být ale jiné jméno. Další krok je T2-15.

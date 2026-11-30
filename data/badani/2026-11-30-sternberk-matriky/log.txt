@@ -1,0 +1,174 @@
+Pracovní log – Št I 1 (inv. 7538), entity be93e27c-f13c-102f-8255-0050568c0263, 385 snímků
+Katalog: N 1633/1636–1696 str. 1–445; O 1633–1696 str. 447–618; Z (Ú) 1657–1696 str. 637–769. Jazyk němčina.
+Obce: Šternberk, Stádlo, Hlásnice, Lipina, Dlouhá Ulice, Lužice, Babice, Chabičov, Lhota u Š., Stachov, Těšíkov, Štarnov, Jestřabí, Krakořice (sporadicky), Domašov u Š., Žerotín.
+Št I 2 inv. 7539 = N Z O 1697–1738. Št I 3 inv. 7540 = 1731–1784.
+Prohlížení 29.11.2026, Chrome, ručně, bez skriptů.
+
+img 1 = titulní list (Catalogus Baptizatorum, Copulatorum et mortuorum apud Ecclesiam Romanam Sternberg..., kanonie augustiniánů).
+img 2 = N leden–únor 1636 (pravá str.). Tabulka: Tag | Vatterland | Vatter | Mutter | Kindt | Gevatter | Gevatterin. Bez Gillera.
+img 3 = N březen–srpen 1636. Bez Gillera (pozn. pravá str. "Hanß Partisch(?)" otec, červen 1636 – nejisté).
+img 4 = N srpen–prosinec 1636 + nadpis 1637 (přelepený). Bez Gillera.
+img 5 = N leden–červenec 1637. KANDIDÁT: červenec 1637 (den uříznut), 2. zápis: otec "…Metaun(?)" (křestní nečitelné), matka Magdalena, dítě Jakob, kmotr "Christoph Wanderer(?)", kmotra "Margetha ?yllerin" (B/G? – počáteční písmeno nejisté). Výřez: tool-results blob-1795990897020-3rpk6j.png
+   Ostatní červenec: otec Christoph Schüßler(?) × Eva, d. Anna, km. Gregor Kunst(?) / Martha Schüßlerin(?); otec Matthes Wolf(?) × Agnes, d. Jakob, km. Martin Schar(?) / Susanna Wanderin(?).
+img 6 = N červenec–prosinec 1637. Bez Gillera.
+img 7 = N leden–prosinec 1638 (celý rok na jedné dvoustraně, málo zápisů; skvrny). Otec "Michael Schiller(?)" (červen? 1638, × Catharina, d. Magdalena, km. Matthes Schor(?) / Juliana Lambertin(?)) – počáteční Sch, ne G. Jinak bez Gillera.
+img 8 = N konec 1638 + leden–říjen 1639. Červenec 1639: "Michel Schiller(?)" (Vatterland Sternberg) × Catharina, d. Jacob, km. Matthias Eder(?) / Anna Schubert(?). Tatáž rodina jako 1638; Sch, ne G. Výřez blob-1795991052791-r8sm72.png. Jinak bez Gillera.
+img 9 = N říjen–prosinec 1639, leden–květen 1640 (nová ruka, latinsko-něm. jména). Bez Gillera, žádný Christoph Heinrich.
+img 10 = N červen–listopad 1640. 14. 9. 1640 "v. Babitz": otec "Paul ?yly" × Anna, d. Catharina, km. "Laurentz(?) Schwarz(?)" / "Maria(?) Zahra(?) Jokloska(?)". Počáteční písmeno = stejný tvar jako B v "barbara" (5. a 30. 8. na téže str.), G v "Gorg Kiebler" (5. 8.) vypadá jinak → čtu spíš "Paul Byly/Bily" (Bílý?), ne Gilly. Výřez blob-1795991147957-nfffat.png; srovnání B blob-1795991156283-edfa6g.png, G blob-1795991156283-3xcyof.png. Jinak bez Gillera.
+img 11 = N 24.11.1640–prosinec 1640 (levá str. nadepsána "Anno 1641"), leden–březen 1641 (pravá str. 19). NÁLEZY (kmotři), výřezy blob-1795991265981-l8mpco.png (6.–25.2.) a blob-1795991265981-v0hb4t.png (7.–17.3.):
+  - 6.2.1641 "V: Stadl" (Stádlo): otec Jan Wotschnik(?) × Magdalena, d. Matthias; km. "Paulz(?) Fritz(?)" / "Catharina galyn(?)" (a/i nejisté – g?lyn).
+  - 21.2.1641 "V: Starnau" (Štarnov): otec Georg Olbrich(?) × Juliana, d. Matthias; km. "Gilly Hofman" (Gilly = křestní jméno Gilg/Egid?) / "Agnes Kubstowa(?)".
+  - 25.2.1641 "V: Stachendor[f]" (Stachov): otec "Jacob Schulmeister" × Marina, d. Matthias; km. "Andreas gily" / "Anna Andreas Wagnerin(?)".
+  - 9.3.1641 "V: Bobitschan(?)": otec "Thomas Feix(?)" × Ursula, d. Eva; km. "Thomas Schimel(?)" / "Vrsula Hanß gillery(?)" [= Uršula, žena Hanse Gillera; koncovka -y/-in nejistá].
+img 11 jinak bez dalších Gillerů.
+img 12 = N březen–srpen 1641 (str. 20–21). NÁLEZY:
+  - 3.7.1641 "Vo[n] Lippain" (Lipina): otec "Matthias gily" × "Marina", děti "Jacob" a "Lorentz", pod tím "Fratres una nati" (dvojčata); km. "Nikl Schmidt" / "Dora(?) Lorentz Langer(?)" a "Hanß Hanß(?)" / "Anna Michel Bartz(?)". Výřez blob-1795991351892-log8sx.png
+  - 14.6.1641 "V: Sternberg": otec "Paulz(?) Nikl" × Barba[ra], d. Joann[es]; km. "Simon g?lger(?)" (gilger/gülger?) / "Sybilla Höniger(?)". Výřez blob-1795991351892-tuysni.png
+  Jinak bez Gillerů.
+img 13 = N srpen–říjen 1641 (str. 22), pak POZNÁMKA: "Hic à primo Novembris Ao 1641 usq[ue] ad 12 Novembris Anni 1642 scribenda erant, in tumultu Suecorum omissa sunt." (MEZERA 1.11.1641–12.11.1642, švédský vpád). Jediný zápis 23.11.(1642) Sternberg Hanß Schüßler(?) × Ursula. Pravá str.: N listopad–prosinec 1642, leden–únor 1643. 20.2.1643 Sternberg "Michel Schiller" × Catharina, d. Mathias (Sch, ne G). Jinak bez Gillerů.
+img 14 = N březen–květen 1643 (str. 24), červen–prosinec 1643 + leden 1644 (str. 25). Poznámka u 26.6.1643: "Hic quae desunt Praedicationi(?) in albo quaerenda sunt" (chybějící zápisy hledat v jiné knize/seznamu?). Leden 1644 "Matz Filz(?)" × Marina, dvojčata Fabian a Sebastian. Bez Gillerů.
+img 15 = N leden–červenec 1644 (str. 26–27). Bez Gillerů.
+img 16 = N srpen–listopad 1644 (str. 28), listopad–prosinec 1644, leden–únor 1645 (str. 29). 17.10.1644 "von Lippein": otec Valentin Bast(?) × Catharina, d. Dorothea; km. Hans Drober(?) / "Anna Michel ?ilger" (počáteční spíš B jako v "Barbara" – Bilger?). Výřez blob-1795991546921-fwl087.png. 30.10.1644 "von Starnow": "Laurentz Miller" × Marina, dvojčata Martinus a Andreas (M jasné). Jinak bez Gillerů.
+img 17 = str. 30: okraj "Rursus Praedicantis adesse(?) Sic credunt(?)" (?), "Martius postpositus Majo, errore facto"; N březen–říjen 1645; str. 31: N říjen–prosinec 1645, leden–březen 1646 (do 24.3.1646). Bez Gillerů. → KONEC čtení všech zápisů do 1646 (souvislé img 2–17).
+=== SŇATKY (30.11.2026, nová karta) ===
+img 228 = str. 446 prázdná, str. 447 "Verzeichnuß der Eheleuth, welche alhier zue Sternberg, in der Katholischen Pfarrkirchen … copuliret worden" 1633 (11.4.–22.11.1633) a 1634 (16.1.–2.2.). Narativní zápisy, drobné písmo. Bez Gillera/Bartsche.
+img 229 = str. 448 (13.2.–15.9.1634), str. 449 (26.9.1634–13.3.1635). Bez Gillera/Bartsche (mezi svědky "Georg Unger" opakovaně).
+img 230 = str. 450 (8.7.?–25.9.1635; 1636 bez dat), str. 451 (1636 pokr., 1637 začátek; na okraji svislá poznámka). Bez Gillera/Bartsche. 1637: "Christoph Mayerer(?) … Jungfrau Marina … Bürgers alhier, 6. Januarii" – ne Giller.
+img 231 = str. 452 (zbytek 1637, 1638, začátek 1639), str. 453 (1639, 1640 do 5.2.). Bez Gillera. BARTSCH: str. 453, 1639 (asi listopad, mezi 6.11. a 13.6.? – datum u zápisu chybí): "Martin Bartsch(?) Valtz Bartsch Sohn, Catherina Daniel Schwartz(?) tochter alle v. ?(nečitelné místo, 'Schösserdorf'?)" – Martin, syn Valentina Bartsche × Kateřina, dcera Daniela Schwartze(?). Výřez blob-1795993781370-vkagi4.png. Obec nejistá, Heidenpiltsch to NENÍ (krátké slovo začínající Sch/Sk?).
+img 232 = str. 454 (únor 1640, 1641 leden–únor; Czech entry "Waczlaw Drassossela… Magdalena… Hladikova"), str. 455 (únor–28.10.1641). Bez Gillera/Bartsche. 5.2.1640 svědek "Michel Bartsch(?)" (str. 454 nahoře: "Testes Georg Schöffmerl(?), Michel Bartsch(?) 5. Febr.") – jen svědek, obec nejistá. 9.6.1641 "Joannes Kaiser(?) v. der Gal(?), Dorothea Caspar Pilz(?) v. Lippein ehel. Tochter" – P/B, ne G.
+img 233 = str. 456 (17.11.1641?, 18.11.1641, 1642 leden–říjen), str. 457 (1643 leden–květen). NÁLEZ (nejistý): 17.11.(1641) "Georg Weber ein Tuchmachergesell von Olmütz, mit Elisabeth des Hans ?eillers, mit Wassers(?) alhier sein Ehelich tochter. testes Hans Time(?) vnd Daniel Lißorsky(?) beyde v. Sternberg." Počáteční písmeno Z/G nejisté (spíš "Zeillers"); G v "Georg" na téže řádce má jiný tvar. Výřez blob-1795993972516-wb4gut.png. Bez Bartsche.
+img 234 = str. 458 (květen 1643–květen 1644), str. 459 (květen 1644–leden 1645, "Suma 27" za 1644). Bez Gillera. Pozn.: 24.1.1644 "Hans des Hebl(?) Bilks Sohn von Wachtersdorf … mit Elisabeth der Nikl Paspir(?)"; 20.11.1644 "Martin des Adam Mauers v. Lippein … nimbt Annam der Wenzel Bilge verlassene Witib v. Lippein" → příjmení BILGE/BILK existuje v Hlásnici a Lipině (oslabuje čtení "Gilge" u 1653 a "Bilger" 1644). 24.4.1644 svědek "Michel Bartsch" (Wachtersdorf?) – jen svědek.
+img 235 = str. 460 (únor 1645–červenec 1646, "Suma 18" za 1645), str. 461 (srpen–listopad 1646, "Suma 28"; 1647 leden–červenec). Bez Gillera/Bartsche (velmi drobné, místy bledé písmo; přehledově po řádcích).
+img 236 = str. 462 (červenec–listopad 1647, "Summa 39"; 1648 leden–únor; nová ruka od 1648), str. 463 (únor–srpen 1648). Bez Gillera. 28.1.1648 svědci "Hans Wagner(?) undt Bartsel(?) Bilgel(?)" – nečitelné, neověřeno jako Bartsch.
+img 237 = str. 464 (září–říjen 1648, 1649 leden–červen), str. 465 (červenec–říjen 1649, "Summa 20"; 1650 leden–září). NÁLEZ HLAVNÍ:
+  str. 465, "Den 2. Septemb:" [1650]: "Christoph ein Wagnergesell(?) weylandt Hans Gilgs(?) von Bä?ern(?) ehelicher Sohn, mit Anna Heinrich Schultzes(?) Burgers vnd Wagners alhier verlassenen Wittib. test: Georg Nössel(?), Balthasar Mitschke(?)".
+  = kolář Christoph, syn zemřelého Hanse Gilga/Gilgse z "Bä?ern" (Bärn = Moravský Beroun?), × Anna, vdova po Heinrichu Schultzovi(?), měšťanu a koláři ve Šternberku. Výřez blob-1795994222364-28sl7r.png (+ detail 65vk52, offszs, k2wy3k).
+  Jinak bez Gillera/Bartsche.
+img 238 = str. 466 (září–listopad 1650; 1651 leden–únor), str. 467 (1651 únor–říjen). Žádný sňatek 28.12.1650 – poslední zápis 1650 je listopad. Bez Gillera/Bartsche.
+img 239 = str. 468 (listopad 1651–leden 1652), str. 469 (leden–únor 1652). Bez Gillera/Bartsche.
+img 240 = str. 470 (únor–září 1652), str. 471 (říjen–prosinec 1652). Bez Gillera/Bartsche.
+img 241 = str. 472 (1653 leden–únor), str. 473 (únor–květen 1653). Bez Gillera/Bartsche. 15.2.1653 "Lorenz … weyl. Andreß Bilgk(?) v. der Dahl(?) ehel. Sohn" – B (Bilg).
+img 242 = str. 474 (květen–říjen 1653), str. 475 (listopad 1653–8.2.1654). Bez Gillera/Bartsche.
+img 243 = str. 476 (únor–září 1654), str. 477 (září 1654–leden 1655). Bez Gillera/Bartsche.
+img 244 = str. 478 (leden–duben 1655), str. 479 (květen–červenec 1655). Bez Gillera/Bartsche.
+img 245 = str. 480 (červenec–září 1655), str. 481 (říjen 1655–leden 1656). Bez Gillera/Bartsche.
+img 246 = str. 482 (leden–únor 1656), str. 483 (únor–červen 1656; nalepený lístek). Bez Gillera/Bartsche.
+img 247 = tatáž str. 482–483 s odklopeným lístkem (str. 483 pod lístkem: 28.5., 19.6., 25.6.1656). Bez Gillera.
+img 248 = str. 484 (červenec–září 1656), str. 485 (září–listopad 1656). Bez Gillera/Bartsche.
+img 249 = str. 486 (prosinec 1656, 1657 leden), str. 487 (leden–únor 1657). Bez Gillera/Bartsche.
+img 250 = str. 488 (duben–září 1657), str. 489 (září–říjen 1657). Bez Gillera/Bartsche.
+img 251 = str. 490 (listopad 1657–leden 1658), str. 491 (leden–únor 1658). Bez Gillera/Bartsche (velmi drobná kurzíva, přehledově).
+img 252 = str. 492 (únor–říjen 1658), str. 493 (říjen–listopad 1658, "Summa in diesem Jahr 45 Paar"). Bez Gillera/Bartsche (velmi drobná kurzíva).
+img 253 = str. 494 (leden–únor 1659), str. 495 (únor–červen 1659). Bez Gillera/Bartsche (drobná kurzíva).
+img 254 = str. 496 (červen–říjen 1659), str. 497 (říjen–listopad 1659, "Summa Copulatorum 37 paria"; 1660 leden). Bez Gillera/Bartsche.
+img 255 = str. 498 (leden–únor 1660), str. 499 (únor–listopad 1660, "Summa … 24 paria"). Bez Gillera/Bartsche.
+img 256 = str. 500 (leden–únor 1661), str. 501 (únor–květen 1661). Bez Gillera/Bartsche.
+img 257 = str. 502 (červenec–listopad 1661, "Summa 40 paar"), str. 503 (1662 leden–srpen). Bez Gillera. Svědek "Paul Bartsch(?)" 12.2.1662 (Wachtersdorf/Stachendorf?) – jen svědek, nejisté.
+img 258 = str. 504 (srpen–listopad 1662, "Summa 21"; 1663 leden–únor), str. 505 (červen–listopad 1663, "Summa 23 Paar"). Bez Gillera/Bartsche.
+img 259 = str. 506 (leden–únor 1664), str. 507 (únor–listopad 1664, "Summa 35 Paar"). KANDIDÁT: str. 506, [27. ledna 1664]: "Andres ?ielz(?) ein Wittiber von hier, mit Cristina weyl. Adam Schmids gewesenen … verlassenen Wittib. T[estes]: Tobias Kreyß, Hans Schindler. 27 Jan." Počáteční písmeno B/G nejisté (Bielz/Gilg?). Výřez blob-1795995051370-citgpi.png. Srovnání: B v "Balthasar"/"Bahnel" (str. 507) má podobnou smyčku → spíš B, ale nerozhodnuto. Pokud Gilg → Andreas Gillgen (grunt. kniha 6.11.1664), vdovec, × vdova Kristina Schmidová.
+img 260 = str. 508 (leden–únor 1665), str. 509 (listopad 1665, "Summa 29 Paar"; 1666 leden). Bez Gillera/Bartsche.
+img 261 = str. 510 (leden–únor 1666), str. 511 (únor–listopad 1666, "Summa 37 Paar"). Bez Gillera/Bartsche (22.6.1666 "Andreas Böttiger(?)" – B).
+img 262 = str. 512 (leden–červenec 1667), str. 513 (červenec–listopad 1667, "Suma 29 Paar"; 1668 leden). Bez Gillera/Bartsche.
+img 263 = str. 514 (únor–listopad 1668), str. 515 ("Summa 19 Paar"; 1669 leden–květen). Bez Gillera/Bartsche.
+img 264 = str. 516 (červen–září 1669), str. 517 (říjen–listopad 1669 "32 Paar"; 1670 leden). Bez Gillera. BARTSCH: ultima Junii 1669: "Merten Paschke(?) von Hohendorf(?) mit Jungfrau Barbara weyl. Valentini Partsch(?) auch von dar[t] hinterlassene Tochter. Test.: Michel Neidl(?), Lorentz Linert(?)" – Barbara, dcera zemř. Valentina Partsche z Hohendorfu(?) (obec nejistá, NE Heidenpiltsch).
+img 265 = str. 518 (únor–srpen 1670), str. 519 (září–listopad 1670, "Summa copul. 22 paar"; 1671 leden). Bez Gillera/Bartsche. → SŇATKY 1633–1670 HOTOVO (img 228–265).
+=== POHŘBY ===
+img 320 = str. 636 (prázdná, vložený lístek), str. 637 "Verzeichnus der Verstorbenen, undt alhier bey dem Closter begrabenen Leuthe Anno 1657", tabulka Tag | Verstorbener | Vatter oder Mann | Woher. Leden–duben 1657. Bez Gillera/Bartsche.
+img 321 = str. 638 (květen–prosinec 1657; 1658 leden–únor), str. 639 (únor–prosinec 1658). Bez Gillera/Bartsche.
+img 322 = str. 640 (leden–srpen 1659), str. 641 (říjen–prosinec 1659 "Summa 30"; 1660 leden). Bez Gillera/Bartsche.
+img 323 = str. 642–643 (únor–říjen 1660). Bez Gillera/Bartsche.
+img 324 = str. 644 (listopad–prosinec 1660 "Summa 62"; 1661 leden–květen), str. 645 (srpen–prosinec 1661 "Summa 31"; 1662 leden). Bez Gillera/Bartsche. (5.1.1662 "Barbara ein Wittib, weyl. Andreas Badlschke(?) von Wachendorf" – ne Bartsch).
+img 325 = str. 646 (leden–prosinec 1662 "Summa 27"), str. 647 (leden–červen 1663; vybledlé). Bez Gillera/Bartsche.
+img 326 = str. 648 (červenec–srpen 1663; pozn. "NB. Anno 1663 den 4. September ist der unglückselige Einfall der Tartarn, welche viel Schaden hierum gethan(?), viel Menschen gefangen(?), auch die Festung Neuhäusel erobert …, dahero dieses Kirchenbuch in Unordnung(?), und sindt also … nit verzeichnet" = tatarský vpád 4.9.1663, zápisy nevedeny; 1664 leden–květen), str. 649 (1665 leden–prosinec, vložený lístek). Bez Gillera/Bartsche. (6.3.1664 "Barbara ein Tochter, Georg Bilze, von Lippein" – B.)
+img 327 = str. 648 s odklopeným lístkem (lístek = str. 648a, 1665 červen–prosinec, viz img 326) + str. 649 (1665 leden–červen). Bez Gillera.
+img 328 = str. 650 (červenec–prosinec 1665, "Summa 29 katholisch", 23 nekatolíků), str. 651 (1666 leden–duben; zbytek prázdný). Bez Gillera/Bartsche.
+img 329 = str. 652 PRÁZDNÁ (prosvítá rub), str. 653 začíná "A° 1673 September". → MEZERA V POHŘBECH květen 1666 – srpen 1673. Pohřby 1657–4/1666 prošlé (img 320–328), bez Gillera/Bartsche.
+--- KŘTY pokr. (30.11.) ---
+img 35 = str. 64 (říjen–prosinec 1654), str. 65 (leden–březen 1655). Nic.
+img 36 = str. 66 (březen–červen 1655), str. 67 (červen–srpen 1655). Nic.
+img 37 = str. 68–69 (září–prosinec 1655, leden 1656). Nic.
+img 38 = str. 70–71 (leden–červen 1656). Nic.
+img 39 = str. 72–73 (červen–říjen 1656). Nic.
+img 40 = str. 74–75 (listopad 1656–únor 1657). Nic.
+img 41 = str. 76–77 (únor–srpen 1657). Nic.
+img 42 = str. 78–79 (srpen–prosinec 1657). Nic.
+img 43 = str. 80–81 (leden–únor 1658; od 1658 kmotři s místem). Nic.
+img 44 = str. 82–83 (únor–duben 1658). NEJISTÉ: 21.3.1658 "Langegasse", otec "Andreas Walter" × Catharina, d. "Wenzel"; kmotr "Georg ?ilg v. Domaschow" (H/G – spíš Hilg). Výřez blob-1795996057285-95evuf.png.
+img 45 = str. 84–85 (květen–červenec 1658). Nic.
+img 46 = str. 86–87 (červenec–září 1658). Nic.
+img 47 = str. 88–89 (září–listopad 1658). Nic.
+img 48 = str. 90–91 (listopad–prosinec 1658, "Summa 183"). Nic.
+img 49 = str. 92–93 (leden–únor 1659). Nic.
+img 50 = str. 94–95 (únor–duben 1659). Kmotři 1.4.1659 "Christoph Bilz" / "Anna Christoph Bilzin" a 7.3.1659 otec "Georg Bilz" (Lipina) – B, rodina Bilz/Bilge z Lipiny (ne Giller). Výřez blob-1795996302915-3kbj8s.png. To podporuje čtení "Christoff Bilge" 1653 (img 30) jako Bilz, ne Gilg.
+(30.11. večer, po přerušení: snímek 51 se načetl bez ověření)
+img 51 = str. 96–97 (duben–květen 1659). Nic.
+img 52 = str. 98–99 (červen–červenec 1659). Nic.
+img 53 = str. 100–101 (srpen–říjen 1659). Nic.
+img 54 = str. 102–103 (listopad–prosinec 1659, "Suma 167"). Kmotr "Christoph Bilge" (B) 22.11.1659. Nic.
+img 55 = str. 104–105 (leden–únor 1660). Nic (kmotr "Christoph Bilge" opět).
+img 56 = str. 106–107 (březen–červen 1660). Nic.
+img 57 = str. 108–109 (červen–září 1660). Nic (kmotra "Anna Christoph Bilze").
+img 58 = str. 110–111 (září–prosinec 1660). Nic.
+img 59 = str. 112–113 (prosinec 1660 "Suma 117"; leden–únor 1661). Nic.
+img 60 = str. 114–115 (únor–květen 1661). Nic (Bilz/Bilge opakovaně jako kmotři; "Justina Clerici" – rodina Clerici, viz grunt. kniha).
+img 61 = str. 116–117 (květen–srpen 1661). Nic.
+img 62 = str. 118–119 (srpen–říjen 1661). Nic.
+img 63 = str. 120–121 (listopad–prosinec 1661, "Summa 146"). Nic.
+img 64 = str. 122–123 (leden–březen 1662). Nic (kmotra "Anna Andreas Bilges", Bilz).
+img 65 = str. 124–125 (březen–červenec 1662). Nic.
+img 66 = str. 126–127 (červenec–září 1662). Nic (kmotr "Georg Bilz", "Christoph Bilz").
+img 67 = str. 128–129 (říjen–listopad 1662). Nic.
+img 68 = str. 130–131 (prosinec 1662 "Suma 111"; leden–únor 1663). Nic.
+img 69 = str. 132–133 (březen–červenec 1663). Nic.
+img 70 = str. 134–135 (srpen–říjen 1663). Nic.
+img 71 = str. 136–137 (listopad–prosinec 1663 "Summa 103"; leden 1664). Nic.
+img 72 = str. 138–139 (leden–červen 1664). Nic.
+img 73 = str. 140–141 (červen–říjen 1664; skvrny). Nic.
+img 74 = str. 142–143 (říjen–prosinec 1664 "Suma 127"; leden 1665). Nic.
+img 75 = str. 144–145 (leden–duben 1665). Nic.
+img 76 = str. 146–147 (květen–září 1665). Nic.
+img 77 = str. 148–149 (říjen–prosinec 1665 "Summa 112"). Nic. (22.10.1665 Lužice otec "Adam Bartsch(?)" – Bartsch z Lužic, ne Bílčice.)
+img 78 = str. 150–151 (leden–únor 1666). Nic.
+img 79 = str. 152–153 (březen–květen 1666). Nic.
+img 80 = str. 154–155 (červen–říjen 1666). Nic.
+img 81 = str. 156–157 (říjen–prosinec 1666 "Summa 142"). Nic.
+img 82 = str. 158–159 (leden–březen 1667). Nic.
+img 83 = str. 160–161 (duben–červenec 1667). Nic.
+img 84 = str. 162–163 (srpen–říjen 1667). Nic.
+img 85 = str. 164–165 (říjen–prosinec 1667 "Summa 156"; leden 1668). Nic.
+img 86 = str. 166–167 (leden–duben 1668). Nic.
+img 87 = str. 168–169 (duben–září 1668). Nic.
+img 88 = str. 170–171 (září–prosinec 1668 "Summa 102"). Nic.
+img 89 = str. 172–173 (leden–březen 1669). Nic.
+img 90 = str. 174–175 (březen–květen 1669). Nic.
+img 91 = str. 176–177 (květen–září 1669). Nic.
+img 92 = str. 178–179 (září–listopad 1669). Nic.
+img 93 = str. 180–181 (listopad–prosinec 1669 "Summa 139"; leden–duben 1670). Nic.
+img 94 = str. 182–183 (březen–červen 1670). Nic.
+img 95 = str. 184–185 (červenec–září 1670). Nic.
+img 96 = str. 186–187 (září–listopad 1670). Nic.
+img 97 = str. 188–189 (listopad–31.12.1670). Nic. → KŘTY DO 1670 HOTOVO (img 2–97).
+--- 1646–1670 jen na Gillery ---
+img 18 = N březen 1646–srpen 1647 (str. 32–33). Nic.
+img 19 = N září 1647–červen 1648 (str. 34–35). Nic.
+img 20 = N červenec–listopad 1648 (str. 36–37). Nic.
+img 21 = N prosinec 1648–červenec 1649 (str. 38–39). Nic.
+img 22 a 23 = stejná dvoustrana 40–41 (dvojí sken): N srpen–prosinec 1649, leden–červen 1650. Nic.
+img 24 = N červenec–říjen 1650 (str. 42), říjen–prosinec 1650 + leden 1651 (str. 43; letopočet záhlaví nejasný 1650/51). Nic.
+img 25 = N leden–březen 1651 (str. 44), březen–květen 1651 (str. 45). Nic.
+img 26 = N květen–červenec 1651 (str. 46), srpen–září 1651 (str. 47). NÁLEZY:
+  - 3.6.1651 "V. Sternberg": otec "Paul Hein…(?)" (přeškrtnuto/opraveno), matka "Dorothea" (pod tím přeškrtnuté), děti "Joannes" a "Christina"; km. "Christian(?) Krug(?)" / "Andreas Gily" (jasně G jako v "Georg" na str.) / kmotra "Barbara Georg …(?)" a "Anna Andreas Gily(?)" (druhý řádek kmoter nejistý). Výřez blob-1795992012425-28kte1.png
+  - 8.(?)7.1651 "Wachtersdorf" (Hlásnice): otec "Hanß Gily(?)" (G/W nejisté) × "Elisabeth", d. "Anna"; km. "Matthias Tsch…(?)" / "Ursula(?) …". Výřez blob-1795992012425-7oeba4.png
+img 27 = N září–prosinec 1651 (str. 48), listopad 1651–leden 1652 (str. 49; záhlaví 1652). NÁLEZY:
+  - 21.9.1651 "v. Sternberg": otec "Georg Lamp(?)" × "Catharina", d. "Andreas"; km. "Christoph Gilly" / "Catharina Georg …(?)". Výřez blob-1795992106586-ot6gr3.png
+  - listopad(?) 1651 (pravá str., den nečitelný) "v. Lippein": otec "Georg Gill…(?)" (konec slova rozmazaný) × "Dorothea", d. "Andreas"; km. "Urban Kocznisky(?)" / "Barbara Lorentz Lehm(?)". Výřez blob-1795992106586-vcwpu5.png
+  - Pod str. 48 přeškrtnutý podpis/poznámka "Hanß …(?) Sternberg".
+img 28 = N leden–březen 1652 (str. 50), leden(?)–duben 1652 (str. 51). Velmi neúhledná ruka, vybledlé. Jistý Giller NEnalezen. Nejisté: 28.2.1652 "Ex Babitz" otec "Barth Fibiger(?)", kmotr "Hanß Zoly/Joly(?)"; 3.3.1652 kmotra "Gally(?) Gilmia(?)" – nečitelné; 19.(?)3. pravá str. otec "Jacob Filip(?)". Výřezy blob-1795992190784-h61luo.png. Čtení této dvoustrany NEÚPLNÉ (část textu nečitelná).
+img 29 = N duben–červenec 1652 (str. 52), srpen–listopad(?) 1652 (str. 53; velká skvrna/kaňka dole). Jistý Giller nenalezen; srpen 1652 Wachtersdorf(?) otec "Marten Eliz(?)/Gilz(?)" × Elisabeth – počáteční písmeno nejisté (spíš E). Ruka špatná, část nečitelná.
+img 30 = N listopad–prosinec 1652 (str. 54, "Ende deß 1652 Jahrs"), leden 1653 (str. 55). NÁLEZY (nejisté):
+  - 6.1.1653 "v. Sternberg": otec "Michel Dagner(?)" × "Anna", d. "Caspar"; km. "Christoff ?ilge" (Bilge/Gilge – počáteční písmeno má smyčku jako B v "Barbara" o 2 řádky níže; G v "Georg" (6./7.1.) nečitelně srovnatelné) / "Dorothea Weizin(?)". Výřez blob-1795992343532-lg6brz.png. Vzhledem ke koláři Christophu Gillgerovi ve Šternberku 1650–52 možný kandidát, ale NEJISTÉ.
+  - 20.1.1653 "v. Wachterßdorf": otec "Christoff Biller(?)" (B?) × "Dorothea", d. "Paul"; km. "Michel Schöffhaus(?)" / "Marina Jörlin(?)". Výřez blob-1795992343532-v862n2.png.
+img 31 = N leden–březen 1653 (str. 56, velká kaňka přes horní část), březen–květen 1653 (str. 57). Nic (drobné písmo, přehledové čtení).
+img 32 = N červen–srpen 1653 (str. 58), září–listopad 1653 (str. 59). Nic.
+img 33 = N listopad–prosinec 1653, leden–únor 1654 (str. 60; pozn. "desunt hic 7 baptizm[ati]" = chybí zde 7 křtů), únor–duben 1654 (str. 61). 7.1.1654 Lipina otec "Georg Pilz/Filz" (ne G). Nic.
+Od img 5 používám samostatné okno (showZoomifySeparate), max. zoom stejný.

@@ -428,3 +428,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - [Úsudek] Pět nejmenovaných dětí Jacoba (narozených před 1616) – rychtář Christoph (* asi 1606) by mezi ně věkem zapadal. Kandidátská rodina, bez dokladu.
 - **Radotín:** Matthes (dcery Marina × Adam Bruder 1667 a Christina, zeť Merten Richter, vdova Margaretha 1677), Jacob žije 1665.
 - **Nečteno:** jmenné výplaty dědicům Jacoba z Wächterova gruntu (sn. 236–237 celé), DGS 4788374, Radotín sn. 216–236, rejstřík 4802922 G/H/S/W, svatební smlouva fol. 162 („Victoria geb. Proschitz (?) × sel. Johann G(i)ller (?)“).
+
+### Doplněk 30. 11. 2026 (č. 1091) – Bílovecko, 3. kolo
+
+- Jména pěti dědiců Jacoba Gillera v knize 4816261 nejsou (prodej Wächterovi 1625 i vyúčtování 1637 přečteny celé). Vdova se jmenovala **Justina** („Fr: Justina Gillerin“ 1637).
+- **Opravy:** „Simon Giller“ 1639 = Simon Feillner. Svatební smlouva fol. 162 (DGS 4814592) = Johann Hallisch (?), 18. století.
+- DGS 4788374 je městská kniha Bílovce. Městská kniha 4802922 (rejstřík A–C, G, H, J, M, S, W) je bez Gillera.
+- **Radotín 1691–1735:** Gillerové tu nejsou; Adam Bruder 1692 prodal grunt č. 42 zeti Pfaltzerovi.
+- **Christoph v Bílovecku nikde.** Zbývá DGS 5449815 (krok T2-18).

@@ -454,3 +454,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - Urbář 1696: ve Velkých Albrechticích Bartel (2×), Hanß, Matses Giller (?) a George Güller; v Radotíně nikdo.
 - FS katalog „Velké Albrechtice, land records“ = Město Albrechtice (NAD 169).
 - Další krok je T2-20.
+
+### Doplněk 30. 11. 2026 (č. 1099) – ZA Opava, panství Bílovec
+
+- **GK Radotín 1599–1736 (inv. 1025):** souběžná vrchnostenská kniha. Rejstřík podle křestních jmen: Wentzel, Jacob, Mathes Giller, Adam Bruder; pod C prázdno. Děti Wentzla jsou i tady nejmenované.
+- **Oprava:** Justina Englerová je nejspíš dcera Kašpara Kyße/Kirße (dědicové 1620: Mathes Kyß, Adam Engler, Andreas Kyß), ne Wentzlova.
+- **Urbář 1606** (výtah, inv. 5) je bez jmen hospodářů.
+- **VA III** (inv. 1032) založena 4. 5. 1729, rejstřík A–B bez Gillera. **Dolejší Kunčice** bez rejstříku.
+- Radotínská linie je online vyčerpaná. Zbytky jsou v kroku T2-21 (volitelné).

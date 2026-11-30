@@ -552,3 +552,10 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Těšín-město 1743–1749** není na FamilySearch, v Geneteka ani na metryki; szukajwarchiwach neověřeno (nefungovalo).
 - **Vedlejší:** Kristián 15. 6. 1763 vystoupil z pluku O'Kelly s titulem podplukovníka.
 - Zbytky jsou krok T1-23 (volitelné).
+
+### Doplněk 30. 11. 2026 (č. 1089) – Johanna Eleonora Sümmerová
+
+- Corpus Christi, Vratislav:
+  - pohřby 10/1745–1/1753, křty 12/1745–1/1753 a oddavky 4/1750–1/1753 (vše obě řady stran): Sümmer nezemřel, vdova se neprovdala, další dítě nemají; Giller ani Josef nejsou;
+  - 11. 1. 1746 křest syna Christiana Friedricha, „Lutherischer Religion“.
+- Domněnka „Johanna = vdova Sümmerová“ silně slábne (luteráni, živý syn), vyvrácená není. Luterské knihy Vratislavi z domova přístupné nejsou.

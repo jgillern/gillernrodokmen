@@ -416,3 +416,15 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **Urbář 1615, Bílčice:** rychtář Lorenz (Borž).
 - **Urbáře 1615, 1652, 1664 a gruntovní kniha Lipiny:** rodina „Gilge“ – podle mého čtení počátečního písmene a podle šternberské matriky spíš **Bilge/Bilz**. Georg a Mattes byli bratři (1665), Caspar je pravděpodobně otec (1652). [Úsudek] Rodina s Gillery nesouvisí.
 - **Moravský Beroun:** Georg Gilgen (domek 1640–1641, splátky 1652). Hans Gilgs nenalezen, knihy přečteny jen zčásti. Pokračování je krok T2-17.
+
+### Doplněk 30. 11. 2026 (č. 1088) – Velké Albrechtice 1601–1664
+
+- DGS 4816261 (Erbgelder 1601–1664) je kniha **Velkých Albrechtic**, ne Radotína; je přečtená celá.
+- **Gillerové od roku 1601:**
+  - Jacob (Jockel): 1603 otcovský díl, 1613 konšel, † před 1616; 1617 „die Erbnemmen derer 5“ a macecha; vdova 1625 prodala Hansi Wächterovi;
+  - Georg: konšel 1620, † před 27. 10. 1637, rodina vymřela;
+  - Simon: 1639 prodal dědický díl;
+  - Hans: purkmistr 1639–1651, konšel 1659–1664, a Hans ml.
+- [Úsudek] Pět nejmenovaných dětí Jacoba (narozených před 1616) – rychtář Christoph (* asi 1606) by mezi ně věkem zapadal. Kandidátská rodina, bez dokladu.
+- **Radotín:** Matthes (dcery Marina × Adam Bruder 1667 a Christina, zeť Merten Richter, vdova Margaretha 1677), Jacob žije 1665.
+- **Nečteno:** jmenné výplaty dědicům Jacoba z Wächterova gruntu (sn. 236–237 celé), DGS 4788374, Radotín sn. 216–236, rejstřík 4802922 G/H/S/W, svatební smlouva fol. 162 („Victoria geb. Proschitz (?) × sel. Johann G(i)ller (?)“).

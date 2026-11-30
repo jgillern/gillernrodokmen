@@ -388,3 +388,24 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
   - Andreas Gily, kmotr 1641 a 1651;
   - Hans (?) a Georg (?) Gily, 1651.
 - [Úsudek] Je to kandidátní příbuzenstvo rychtáře na témže panství. Tvar Gily/Gilgs může být ale jiné jméno. Další krok je T2-15.
+
+### Doplněk 30. 11. 2026 (č. 1078) – Bílovecko před 1653
+
+- Radotínská gruntovní kniha 1604–1735 (FS DGS 4814575) – přečteny rejstřík a všechny zápisy Gillerů (sn. 6, 32–38, 121–123):
+  - **Wentzel Giller** koupil 1602 grunt od tchána Kašpara Ku…/Kirß (?) a zemřel před 7. 11. 1637;
+  - synové **Matthes a Jacob** („seinem Brüder“, 1637);
+  - Adam Engler, „Schwager“ Matthese, s manželkou Justinou;
+  - roku 1637 nejmenované „Kinder nach dem Ver. Wentzel Giller“.
+- Christoph, Kunčice ani Bílčice v zápisech nejsou.
+- Kniha I (Bílovec 1629–1653) není online (FS ani ZA Opava; nejstarší je Bi I 1 od 1653).
+- Nečteno:
+  - rejstřík dědických splátek 1601–1664 (DGS 4816261);
+  - kupní rejstřík 1625–1689 (DGS 4788374);
+  - gruntovní 1608–1664 (DGS 4802922);
+  - radotínská kniha po roce 1642 (sn. 124–236);
+  - svatební smlouvy, rejstřík N–Z;
+  - gruntovní knihy Velkých Albrechtic.
+
+  Pokračování je krok T2-16.
+- „Velké Albrechtice“ DGS 5449815 jsou nejspíš Město Albrechtice (Olbersdorf u Krnova).
+- [Úsudek] Rychtář (* asi 1606) mohl být jedním z nejmenovaných dětí Wentzla (sňatek s Kašparovou dcerou asi 1602). Jde jen o otevřenou možnost, ne o doklad.

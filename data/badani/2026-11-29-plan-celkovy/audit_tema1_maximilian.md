@@ -509,3 +509,29 @@ Další odhady:
    - Stínava, pohřby s. 134–156,
    - Nisa – zbylé křty 1744–1749.
 4. **Tvrzení „nedohledatelné online“** pro sňatek a Josefův křest zatím pravidlo Jana z 29. 11. 2026 nesplňuje. Viz C1 a C2: Winzig je „ztracen“ jen podle nepřímého závěru a několik online řad nebylo přečteno.
+
+---
+
+## F. Širší kontext – co jsme mohli přehlédnout (doplněno 30. 11. 2026) [moje úvaha]
+
+Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani jako kmotři nebo svědci. Nejspíš tedy nežili v okolí, kde jsme hledali.
+
+1. **Co z toho plyne:**
+   - V letech 1750–1766 jsou kmotry jen sousedé a nadřízení, žádný příbuzný. Oba tedy do Polabí přišli jako cizinci.
+   - Sňatek bývá ve farnosti nevěsty. Dosud jsme hledali jen ve světě Maximiliána (rodné Volovsko, slezští příbuzní, pozdější pracoviště). Johannin svět neznáme.
+   - Prostředí, které v běžných farních knihách stopy nezanechá:
+     - vojsko (vlastní polní matriky);
+     - dvůr či velký panský dvůr (dvorní a zámecké kaple);
+     - cizina.
+2. **Podceněné stopy, které ukazují stejným směrem – k lotrinskému okruhu (František Štěpán, princ Karel Lotrinský):**
+   - **Sigisbert Güller**, vysloužilý kapitán od pluku „De Caroli“ (asi pěší pluk č. 3 prince Karla Lotrinského), † 5. 2. 1775 Poděbrady, 53 let. Narodil se tedy asi 1722, stejně jako Johanna. Sigisbert je lotrinské jméno. Zápis (11867/49) nikdo celý nečetl.
+   - Kladruby 1757–1761: císařské tituly (Officialis Caesareus, Venator Aulicus) a lotrinští svědci (Lambotte, Pailloux).
+   - Neobvyklá jména dětí: Ludovicus, Genoveva, Constantia.
+   - Rychlý postup v 50. letech bez místních kořenů ukazuje spíš na přímluvu u dvora než na místní kariéru.
+3. **Prostředí, kde jsme vůbec nehledali:**
+   - **Těšínsko** – knížectví lotrinského rodu do 1765/66. Sousedí s pruským Slezskem, mělo velké knížecí lesy a bylo katolické. Matriky nikdy nečteny.
+   - **Pěší pluk č. 3** – kmenové listy a případně matriky pluku.
+   - **Vojsko pod důstojnickou hodností** – kadeti, poddůstojníci a pluk. myslivci jsou jen v kmenových listech, ne v kartotéce důstojníků.
+   - **Pruská služba** – jízdní polní myslivci (Feldjägerkorps, založen 1740 ze synů myslivců a lesníků, za službu dostávali lesní místa). Odchod katolíka do Rakous 1748/49 by vysvětlil mezeru. Online jen tištěné dějiny sboru (ověřit, zda mají jmenné seznamy z let 1740–1750).
+   - **Holíč** – oddavky (prošlé jsou jen křty).
+4. **Důsledek pro plán:** Nový krok T1-20 (lotrinská stopa) má podle mého odhadu větší šanci než T1-19 (Vratislav). Vratislav patří ke „známému okolí“ rodiny, kde podle Janova postřehu spíš nebyli. T1-19 zůstává připravený. O pořadí rozhodne Jan.

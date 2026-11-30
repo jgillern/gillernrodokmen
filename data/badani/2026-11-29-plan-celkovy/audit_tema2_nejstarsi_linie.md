@@ -409,3 +409,10 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
   Pokračování je krok T2-16.
 - „Velké Albrechtice“ DGS 5449815 jsou nejspíš Město Albrechtice (Olbersdorf u Krnova).
 - [Úsudek] Rychtář (* asi 1606) mohl být jedním z nejmenovaných dětí Wentzla (sňatek s Kašparovou dcerou asi 1602). Jde jen o otevřenou možnost, ne o doklad.
+
+### Doplněk 30. 11. 2026 (č. 1086) – urbáře šternberského panství, Lipina, Beroun
+
+- **Urbář 1615 (ZA Opava, inv. 47), Kunčice** (sn. 179–183): Giller/Gilg není ani v textu, ani v přípiscích (asi 1620–1640). Rychtu s mlýnem drží Moric Rab; Michel Borž (Bartsch) má ½ lánu.
+- **Urbář 1615, Bílčice:** rychtář Lorenz (Borž).
+- **Urbáře 1615, 1652, 1664 a gruntovní kniha Lipiny:** rodina „Gilge“ – podle mého čtení počátečního písmene a podle šternberské matriky spíš **Bilge/Bilz**. Georg a Mattes byli bratři (1665), Caspar je pravděpodobně otec (1652). [Úsudek] Rodina s Gillery nesouvisí.
+- **Moravský Beroun:** Georg Gilgen (domek 1640–1641, splátky 1652). Hans Gilgs nenalezen, knihy přečteny jen zčásti. Pokračování je krok T2-17.

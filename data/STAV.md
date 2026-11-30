@@ -13,8 +13,8 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - **žádný Johannin příbuzný**;
   - Maximilián ani Johanna nebyli kmotry nikdy (dřívější „Johanna kmotra 1772–1779“ = dcera);
   - písaři Maximiliána komolí („Franciscus“ 1772, „Josephus Güller Supremus Venator“ 1777–1778).
-- **Bor 1750–1753** je zmapovaný úplně. [Úsudek] Rodiče přišli do Polabí bez příbuzných, Johannin původ je nejspíš mimo Čechy.
-- **Negativní a silně slábnoucí stopy:**
+- **Bor 1750–1753** je zmapovaný úplně.
+- **Prověřeno s negativním výsledkem:**
   - kapitán Sigisbert Güller († 1775) – bez rodiny a bez vazby; „Baaden Baadischer Haubtmann Güller“ 1763 = Anton v. Gillner;
   - lotrinský okruh – Holíč, Jablunkov, Vendryně, pluk č. 3;
   - Knoblochovi – Terezie * 1732, Johanna se jako Knoblochová v Nymburce nenarodila;
@@ -26,10 +26,10 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - Krehlau 2. filmování (vybledlé strany 1742–1746);
   - Vratislav Na Písku, sv. Vojtěch, sv. Doroteá, rejstřík sňatků Dómu;
   - evangelické a posádkové knihy Vratislavi.
-- **Zbývá online** (vše s nízkou šancí):
+- **Otevřené kroky (online):**
   - T1-16 (matrika pluku Daun 1741–1750, „Friedrich v. Giller“ 1745 – možná Maximiliánův bratr);
   - T1-6 a T1-7 (Stínava, Nisa, Prausnitz, Krnov);
-  - volitelné T1-23, T1-24, T1-3b, T1-9, T1-10.
+  - T1-23, T1-24, T1-3b, T1-9, T1-10.
 
 **Téma 2 – rychtář Christoph (* asi 1606, Kunčice od 1646):**
 - **Hořejší Kunčice 1615 (urbář):** Giller tam není. Rychtář přišel odjinud.
@@ -38,11 +38,9 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - Radotín – Wentzel Giller (1602, † před 1637), synové Matthes a Jacob, další děti nejmenované; Justina Englerová je dcera Kašpara Kyße, ne Wentzla;
   - Velké Albrechtice – Jacob Giller († před 1616, 5 nejmenovaných dětí z 1. manželství), Georg († před 1637), Hans (purkmistr 1639–1664); urbář 1696: Bartel, Hanß, Matses, George Gillerové.
   - [Úsudek] Christoph by věkem mohl být nejmenovaným dítětem Wentzla nebo Jacoba – **doklad v dosud prošlých pramenech není**.
-- **Online je Bílovecko vyčerpané:** obě radotínské knihy, dědické splátky Velkých Albrechtic, urbáře, městské knihy. Opravy čtení: „Simon Giller“ = Feillner, smlouva fol. 162 = Hallisch. FamilySearch „Velké Albrechtice, land records“ = Město Albrechtice.
+- **Bílovecko – prošlé knihy:** obě radotínské knihy, dědické splátky Velkých Albrechtic, urbáře 1606 a 1696, městské knihy (rejstříky). Opravy čtení: „Simon Giller“ = Feillner, smlouva fol. 162 = Hallisch. FamilySearch „Velké Albrechtice, land records“ = Město Albrechtice.
 - **Šlechtický list 1700** (Saalbuch CV s. 333) a spisy 1726/1732 nejsou online (č. 1035). Neprověřeno: Manuscriptorium, eBadatelna NA, katalog ZA Opava.
-- **Zbývá online** (nízká šance): T2-17 (Moravský Beroun, Hans Gilgs), T2-4 (sirotčí knihy kolem Bílčic), T2-5 (Dvorce 1648–1665), T2-3, volitelné T2-21. T2-11 (Brno) čeká na přístup (Acta Publica blokuje).
-
-**Poctivé hodnocení (Jan, 30. 11.):** online už u obou otázek nemáme krok se solidní šancí. Nic se neuzavírá, další kroky jsou malé a s nízkou pravděpodobností. Jan rozhodne, zda pokračovat T1-16 nebo sepsat shrnutí.
+- **Otevřené kroky (online):** T2-17 (Moravský Beroun, Hans Gilgs), T2-4 (sirotčí knihy kolem Bílčic), T2-5 (Dvorce 1648–1665), T2-3, T2-21, T2-1b (Manuscriptorium, eBadatelna NA, katalog ZA Opava k listu 1700 a intimaci 1732). T2-11 (Brno) čeká na přístup (Acta Publica blokuje).
 
 **Pro ChatGPT a jiné pomocníky:** zápis do repozitáře se řídí souborem `pokyny_zapis_zjisteni.md` (odkaz i v `AGENTS.md`).
 

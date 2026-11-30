@@ -535,3 +535,9 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
    - **Pruská služba** – jízdní polní myslivci (Feldjägerkorps, založen 1740 ze synů myslivců a lesníků, za službu dostávali lesní místa). Odchod katolíka do Rakous 1748/49 by vysvětlil mezeru. Online jen tištěné dějiny sboru (ověřit, zda mají jmenné seznamy z let 1740–1750).
    - **Holíč** – oddavky (prošlé jsou jen křty).
 4. **Důsledek pro plán:** Nový krok T1-20 (lotrinská stopa) má podle mého odhadu větší šanci než T1-19 (Vratislav). Vratislav patří ke „známému okolí“ rodiny, kde podle Janova postřehu spíš nebyli. T1-19 zůstává připravený. O pořadí rozhodne Jan.
+
+### Doplněk 30. 11. 2026 (č. 1080–1084)
+
+- **Vratislav 1743–1749** (T1-19): Dóm (rejstřík křtů G 1737–1756), sv. Vincenc (N 1743–1748, O 1743–1744), Corpus Christi (O 11/1742–1/1750 obě řady stran) – Giller není. Nedostupné z domova: Na Písku, sv. Vojtěch, sv. Doroteá, rejstřík sňatků Dómu, evangelické knihy včetně posádky. Kandidátka: Johanna Eleonora Rath/Rache (?) × myslivec Frantz Sümmer, 9. 1. 1746 (slabá domněnka, krok T1-22).
+- **Lotrinská stopa** (T1-20, průběžně): Sigisbertův pohřeb nemá rodiště; Jablunkov O 1743–1749 a N 1745–1749 negativní; Těšín-město na FamilySearch není; HKR 25. 5. 1763 „Baaden Baadischer Haubtmann Güller“ (IR 23) – ověřuje se.
+- **Kmotři v Boru 1750–1753** jsou zmapovaní úplně (č. 1083). Nevysledovaná zůstává shoda příjmení Knobloch (doplněk T1-21).

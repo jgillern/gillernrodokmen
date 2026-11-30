@@ -4,6 +4,48 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 30. 11. 2026 – stav po dni s pomocníky (č. 1074–1100)
+Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán je v [celkovém plánu](badani/2026-11-29-plan-celkovy/README.md), doplňky jsou v obou soupisech (audit_tema1, audit_tema2).
+
+**Téma 1 – Maximilián, Johanna, Josef (sňatek asi 1745, Josef * 1744–1749):**
+- **Úplně přečteny Poděbrady 1765–1795** (křty, oddavky, pohřby):
+  - kmotři kolem rodiny jsou jen místní měšťané a úředníci;
+  - **žádný Johannin příbuzný**;
+  - Maximilián ani Johanna nebyli kmotry nikdy (dřívější „Johanna kmotra 1772–1779“ = dcera);
+  - písaři Maximiliána komolí („Franciscus“ 1772, „Josephus Güller Supremus Venator“ 1777–1778).
+- **Bor 1750–1753** je zmapovaný úplně. [Úsudek] Rodiče přišli do Polabí bez příbuzných, Johannin původ je nejspíš mimo Čechy.
+- **Negativní a silně slábnoucí stopy:**
+  - kapitán Sigisbert Güller († 1775) – bez rodiny a bez vazby; „Baaden Baadischer Haubtmann Güller“ 1763 = Anton v. Gillner;
+  - lotrinský okruh – Holíč, Jablunkov, Vendryně, pluk č. 3;
+  - Knoblochovi – Terezie * 1732, Johanna se jako Knoblochová v Nymburce nenarodila;
+  - Vratislav 1743–1749 (dostupné katolické knihy);
+  - Johanna Eleonora Sümmerová (Vratislav 1746, luteráni);
+  - Josef u vojska – myslivecký sbor 1778/79 a odchody pluků 21, 11, 18, 28 v letech 1782–1785.
+- **Vedlejší:** Kristián 15. 6. 1763 vystoupil ze služby s titulem podplukovníka (zapsáno).
+- **Z domova nepřístupné** (jen ve středisku FamilySearch – **Jan nechce, platí jen online**):
+  - Krehlau 2. filmování (vybledlé strany 1742–1746);
+  - Vratislav Na Písku, sv. Vojtěch, sv. Doroteá, rejstřík sňatků Dómu;
+  - evangelické a posádkové knihy Vratislavi.
+- **Zbývá online** (vše s nízkou šancí):
+  - T1-16 (matrika pluku Daun 1741–1750, „Friedrich v. Giller“ 1745 – možná Maximiliánův bratr);
+  - T1-6 a T1-7 (Stínava, Nisa, Prausnitz, Krnov);
+  - volitelné T1-23, T1-24, T1-3b, T1-9, T1-10.
+
+**Téma 2 – rychtář Christoph (* asi 1606, Kunčice od 1646):**
+- **Hořejší Kunčice 1615 (urbář):** Giller tam není. Rychtář přišel odjinud.
+- **Šternberská matrika 1633–1670:** rychtář tam není. Kolář Christoph, syn † Hanse Gilgse „von Bähren (?)“ (1650), je jiný muž. Rodina „Gilge“ v Lipině je nejspíš **Bilge/Bilz**.
+- **Bílovecko:**
+  - Radotín – Wentzel Giller (1602, † před 1637), synové Matthes a Jacob, další děti nejmenované; Justina Englerová je dcera Kašpara Kyße, ne Wentzla;
+  - Velké Albrechtice – Jacob Giller († před 1616, 5 nejmenovaných dětí z 1. manželství), Georg († před 1637), Hans (purkmistr 1639–1664); urbář 1696: Bartel, Hanß, Matses, George Gillerové.
+  - [Úsudek] Christoph by věkem mohl být nejmenovaným dítětem Wentzla nebo Jacoba – **doklad v dosud prošlých pramenech není**.
+- **Online je Bílovecko vyčerpané:** obě radotínské knihy, dědické splátky Velkých Albrechtic, urbáře, městské knihy. Opravy čtení: „Simon Giller“ = Feillner, smlouva fol. 162 = Hallisch. FamilySearch „Velké Albrechtice, land records“ = Město Albrechtice.
+- **Šlechtický list 1700** (Saalbuch CV s. 333) a spisy 1726/1732 nejsou online (č. 1035). Neprověřeno: Manuscriptorium, eBadatelna NA, katalog ZA Opava.
+- **Zbývá online** (nízká šance): T2-17 (Moravský Beroun, Hans Gilgs), T2-4 (sirotčí knihy kolem Bílčic), T2-5 (Dvorce 1648–1665), T2-3, volitelné T2-21. T2-11 (Brno) čeká na přístup (Acta Publica blokuje).
+
+**Poctivé hodnocení (Jan, 30. 11.):** online už u obou otázek nemáme krok se solidní šancí. Nic se neuzavírá, další kroky jsou malé a s nízkou pravděpodobností. Jan rozhodne, zda pokračovat T1-16 nebo sepsat shrnutí.
+
+**Pro ChatGPT a jiné pomocníky:** zápis do repozitáře se řídí souborem `pokyny_zapis_zjisteni.md` (odkaz i v `AGENTS.md`).
+
 ## ★ Stav k 28. 11. 2026 (po kontrole práce z 25.–28. 11.)
 Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a výřezy jsou v `data/badani/<datum-kolo>/README.md` (rozcestník v deníku pod č. 791, souhrn č. 967–968). Hlavní výsledky:
 - **Beranovi – linie rozluštěna:** Josef Beran st. * 24. 3. 1883 Levín čp. 6, × 8. 10. 1907 Emilie Kozáková, † 26. 10. 1950 Buková; jeho rodiče František Beran × Anna Hasmanová (Točník 1880), prarodiče Matěj Beran × Anna Tumpachová (Točník, cihláři), praprarodiče Jakub Beran × Kateřina Holubová (Osek u Rokycan); ženská linie Hasman / Pondělíček / Froněk / Braumský (Osek, Tlustice). Vše v `osoby.py` (osoby 28–463, 912–922) a v záznamech.

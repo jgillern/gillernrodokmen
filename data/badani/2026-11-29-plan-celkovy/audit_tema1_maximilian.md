@@ -559,3 +559,16 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
   - pohřby 10/1745–1/1753, křty 12/1745–1/1753 a oddavky 4/1750–1/1753 (vše obě řady stran): Sümmer nezemřel, vdova se neprovdala, další dítě nemají; Giller ani Josef nejsou;
   - 11. 1. 1746 křest syna Christiana Friedricha, „Lutherischer Religion“.
 - Domněnka „Johanna = vdova Sümmerová“ silně slábne (luteráni, živý syn), vyvrácená není. Luterské knihy Vratislavi z domova přístupné nejsou.
+
+### Doplněk 30. 11. 2026 (č. 1097) – úplný soupis výskytů 1765–1795 (T1-21)
+
+- **Poděbrady** – křty 1765–5/1784, oddavky 1756–2/1784 a pohřby 1775–1795 jsou přečtené úplně:
+  - kmotry a svědky byly dcery Johanna (19×), Eleonora (asi 36×) a Filipína (4×), syn Josef (2×, 1771–1772) a František Ludvík (2×);
+  - **Maximilián ani jeho žena Johanna nebyli kmotry ani jednou**;
+  - kolem rodiny jsou jen místní měšťané a úředníci; nikdo není označen jako Johannin příbuzný.
+- **Oprava A2:** „Johanna – kmotrovství 1772–1779 (5×)“ = dcera Johanna, ne matka.
+- **Komolení jména:** „D. Josephus Güller Supremus Venator“ (1777–1778) a „Franciscus de Hiller“ (1772) jsou písařské omyly pro Maximiliána. Podpírá to ztotožnění „fořta Josefa z Ostrova“ (1752).
+- **Sigisbert Güller:** bez rodiny v Poděbradech 1756–1795.
+- **Knoblochovi:** Terezie * 14. 2. 1732 (dcera Antonína a Zuzany); Johanna se jako Knoblochová v Nymburce 1711–1727 nenarodila. Stopa silně slábne.
+- **Clanner:** 1. manželka Marie Anna † 3. 11. 1776; sňatek s Eleonorou v Poděbradech 1780 není.
+- [Úsudek] Rodiče přišli do Polabí bez příbuzných; Johannin původ je mimo Čechy.

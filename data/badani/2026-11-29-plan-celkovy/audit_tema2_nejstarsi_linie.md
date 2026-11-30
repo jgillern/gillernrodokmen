@@ -442,3 +442,15 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - DGS 5449815 patří **Městu Albrechtice** (hranice s Opavicí, Burkvízem a Hynčicemi; Valdštejnové a jezuité), ne Velkým Albrechticím. Rejstříky 9 obcí pod C a G jsou bez Gillera.
 - Katalog FamilySearch „Velké Albrechtice, land records“ (59 knih) je z fondu NAD 169 Velkostatek Albrechtice, nejspíš tedy z Města Albrechtice (neověřeno).
 - Pro Velké Albrechtice před 1689 zůstává online jen DGS 4816261. Dál jen katalog ZA Opava (krok T2-19).
+
+### Doplněk 30. 11. 2026 (č. 1095) – katalog ZA Opava, panství Bílovec
+
+- Velké Albrechtice patřily k panství Bílovec (NAD 170). Online gruntovní knihy VA jsou až od 1680 (inv. 1030–1032).
+- Sirotčí a svatební knihy 1600–1690 v katalogu nenalezeny.
+- Nově online (ZA Opava):
+  - GK Radotín 1599–1736 (inv. 1025, originál?);
+  - GK Dolejší Kunčice 1604–1703 (inv. 1015 – Nieder-Kunzendorf u Bílovce, ne rychtářovy Hořejší Kunčice);
+  - kniha opisů s urbářem 1606 a 1637 (inv. 5).
+- Urbář 1696: ve Velkých Albrechticích Bartel (2×), Hanß, Matses Giller (?) a George Güller; v Radotíně nikdo.
+- FS katalog „Velké Albrechtice, land records“ = Město Albrechtice (NAD 169).
+- Další krok je T2-20.

@@ -1873,5 +1873,12 @@
     "svazek": "Hoffinanz Expedit 1635, protokol kniha 753 (rejstřík kniha 754)",
     "popis": "Expediční protokol dvorské komory 1635; fol. 82v–83r = sn. 86 (pg=85), fol. 86r = sn. 89 (pg=88), fol. 182v = sn. 187, fol. 390r = sn. 391.",
     "url": "https://library.hungaricana.hu/en/view/FHKA_HF_753_1635E_prot/"
+  },
+  "hf_1201_1744r": {
+    "archiv": "Österreichisches Staatsarchiv, Finanz- und Hofkammerarchiv – Hoffinanz, Bücher",
+    "portal": "Hungaricana",
+    "svazek": "Hoffinanz Registratur 1744, protokol kniha 1201 (rejstřík kniha 1202)",
+    "popis": "Protokol dvorské komory 1744, řada Registratur; fol. 34r = sn. 34 (pg=33).",
+    "url": "https://library.hungaricana.hu/en/view/FHKA_HF_1201_1744R_prot/"
   }
 }

@@ -622,3 +622,16 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Úplný průchod HKR 1740–1749 (`1740E–1749E` `Gi`/`Gu`, `1744R–1749R` `Gi`, č. 1119):** pouze F. W. II. (IR 43 Platz) a praporčík Gillern 1745 (Alt-Königsegg) — žádný Maximilián ani Josef → výrazně oslabuje vojenskou hypotézu pro Maximiliána.
 - **Dočteny zbylé otevřené mezery českých komorních panství (č. 1120, vše negativní):** **Lázně Bohdaneč** `1376` N 1747–1749 (`sn. 4–30`), **Žebrák 03** index O 1729–1760 (`sn. 646–648`), **Křinec 04** O 1747–1748 (`sn. 6–13`), **Brandýs n. L. 33** index N (`G` 1658–1769, `J` 1732–1765, `K` 1740–1743) a **Týnec n. L.** `03` index N 1739–1761 + `02` O 1744–1749.
 
+
+### Doplněk 1. 12. 2026 (2. kolo, č. 1122–1123) – Poreformní Poděbrady/Stará Boleslav, převod 29. 1. 1744, Hodkov, Kácov O a Smrkovice O
+
+- **Poreformní matriky Poděbrady 18/33 a Stará Boleslav 13 (eBadatelna SOA Praha, č. 1122):**
+  - `Poděbrady 33` (`d/11863`, index `C`/`G`/`K`): nalezeny 2 nové ověřené rodinné sňatky – **`o_1810_podebrady_gillern_rozalie` (6. 2. 1810, fol. 107, sn. 115)** (*Rozálie*, 22 let, *dcera po + Jozefowy z Gillernů forsta kolinskeho Panstwy, Matky Anny* × *František Oppelt*, 24 let; svědek *Franz Blahna, Podiebrader Waldbereiter* → **definitivně dokládá**, že *Anna Rozálie* \* 1. 10. 1787 byla dcerou našeho Josefa) a **`o_1808_podebrady_clanner_marie` (březen 1808, fol. 100, sn. 74)** (*Marie Clannerová*, 21 let, dcera † Jana Clannera a Eleonory × *František Blahna*, 29 let). Rodné příjmení babičky Johanny ani jeden zápis neuvádí.
+  - `Poděbrady 18` (`d/11848`, index `C`/`G`/`K` sn. 344, 348–349, 352–354): žádné další děti Clannerů; ostatní *Güllar* patří místní české rodině.
+  - `Stará Boleslav 13` (`d/12366`, index O 1784–1817 `A–L` sn. 69–72): žádný ženich *Giller/Gillern* → Maximiliánův 2. sňatek s Terezií tam v letech 1784–1787 nebyl.
+- **Převod všech českých komorních panství na Františka Štěpána Lotrinského (`j_1744_hf_prevod_komornich_panstvi_lotrinsky`, č. 1123):** originál `ÖStA FHKA Hoffinanz 1201` (1744R Prot.), fol. 34r z **29. 1. 1744** – zpětně od 1. 1. 1744; bezprostřední pokračování komise Karla Josefa (19. 11. 1743).
+- **Nově uzavřené komorní/toskánské matriky (č. 1123, vše negativní):**
+  - **Hodkov (`Zbraslavice 02`, `d/8877`):** index N 1741–1791 (`G`/`H`/`K` sn. 176–180) i každý zápis O 1743–1750 (sn. 94–100, vč. *Subditi ad Hotkou*).
+  - **Kácov (`Kácov 06`, `d/6215`):** každý zápis O 1743–1749 (sn. 226–237).
+  - **Smrkovice – král. hřebčín a obora (`Chomutice sign. 57-8323`, ARON Zámrsk):** každý zápis O 1738–1750 (sn. 48–52; potvrzuje přímou vazbu *z Obory Cz. Kr. do Kladrub*, ale bez Maximiliána). Zbývají N 1744–1749, Staré Smrkovice, Přelouč 1802, Kácov N a Buštěhrad/Tachlovice (`T1-29`).
+- **Příprava `T1-28` (Matricula-online):** katalogově určeny přesné knihy a strany rejstříků pro **Hofburgpfarre** (`A-01`/`B-01`), **Purkersdorf** (`02-04`/`01-04`), **Laxenburg** (`01,2,3-01`), **Kaiserebersdorf** (`01,2,3-01`) a **Hütteldorf/Mariabrunn** (`01,2,3-02`); obrázky `img.data.matricula-online.eu` vrací mimo prohlížeč 403 a SOA Litoměřice je za ověřením přístupu.

@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 1. 12. 2026 (2. kolo) – Revize scénářů, moravská lánová vizitace 1656–1678, Poděbrady 1808/1810, Hodkov/Kácov/Smrkovice a Lilienfeldové (č. 1122–1124)
+Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-revize-scenaru-podebrady-hodkov-lanova-vizitace/README.md) a v deníku č. 1122–1124 (3 nové ověřené primární záznamy zapsány do `zaznamy.json`).
+
+- **★ Téma 2 – moravská lánová vizitace 1656–1678 (`Generální rejstřík` 2015, s. 385, SVKOL Kramerius, č. 1124):** kompletní výpis všech držitelů `Giller` na celé Moravě prokazuje, že na celé severní a střední Moravě byli osedlí **pouze dva** – náš rychtář *Christof Giller* (`96/140r`, Hořejší Kunčice) a jeho syn *Christian* (`96/110r`, `96/112v`, Dvorce), zatímco šternberští *Gilg/Gilk/Gilgen* (Dalov, Lipina, Rybníček, Chabičov) tvoří samostatná příjmení → zužuje původ Christopha na místní pravopisnou variantu (`Christoff Keller` ve Dvorcích 1636–1638, `T2-5`), Slezsko mimo moravský katastr (`T2-3`, `T2-21`) nebo příchod za třicetileté války (`T2-23`, `T2-11`).
+- **Téma 3 – opavští *Gillerové z Lilienfeldu* (moderní literatura + Hoffinanz 1627–1629/1652–1654, č. 1124):** *Slezský sborník* 113 (2015, s. 13–14) dokládá spor z r. **1581**, kdy opavský zemský soud odmítl žalobu na Gabriela Gillera z Lilienfeldu s tím, že **„stavu rytířského nepožívá“** (potvrzuje pouhé erbovní měšťanství listu z r. 1568); doplněna univerzitní dráha dr. Lukase Gillera (*Basel* 2025, s. 359); Hoffinanz 1627–1629 a 1652–1654 pod `Gi` bez Gillera.
+- **Téma 1 – dva nové poděbradské sňatky v rodině (`Poděbrady 33`, č. 1122):** **`o_1810_podebrady_gillern_rozalie` (6. 2. 1810, fol. 107, sn. 115)** definitivně dokládá, že *Anna Rozálie* (* 1. 10. 1787) byla dcerou našeho Josefa (*„dcera po + Jozefowy z Gillernů forsta kolinskeho Panstwy, Matky Anny“*, svědek *Franz Blahna, Podiebrader Waldbereiter*); **`o_1808_podebrady_clanner_marie` (březen 1808, sn. 74)** dokládá sňatek Maximiliánovy vnučky Marie Clannerové s Františkem Blahnou. Rodné příjmení Johanny však ani jeden zápis neuvádí; `Stará Boleslav 13` (O 1784–1817) pod `G` negativní.
+- **Téma 1 – převod 29. 1. 1744 a negativní eliminace dalších komorních/toskánských far (č. 1123):** ověřen originál **`j_1744_hf_prevod_komornich_panstvi_lotrinsky`** (`FHKA HF 1201` fol. 34r, převod všech českých komorních panství Františku Štěpánovi Lotrinskému od 1. 1. 1744); negativně dočteny **Hodkov (`Zbraslavice 02` N/O 1743–1750)**, **Kácov 06 (O 1743–1749)** a **Smrkovice/Chomutice `57-8323` (O 1738–1750)**. Pro `T1-28` zmapovány přesné rejstříky Wienerwaldu a Hofburgpfarre na Matricula-online.
+
+
 ## ★ 1. 12. 2026 (pozdě večer) – Vídeňské protokoly Hoffinanz & HKR (1630–1646, 1740–1749), komorní panství a Sękowski (č. 1118–1121)
 Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-hungaricana-hkr-hoffinanz-komorni/README.md) a v deníku č. 1118–1121 (6 nových ověřených primárních záznamů zapsáno do `zaznamy.json`).
 

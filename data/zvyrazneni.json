@@ -5608,5 +5608,41 @@
     ],
     "status": "ok",
     "note": ""
+  },
+  "o_1810_podebrady_gillern_rozalie": {
+    "boxes": [
+      [
+        0.03,
+        0.39,
+        0.96,
+        0.94
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "o_1808_podebrady_clanner_marie": {
+    "boxes": [
+      [
+        0.03,
+        0.61,
+        0.96,
+        0.99
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "j_1744_hf_prevod_komornich_panstvi_lotrinsky": {
+    "boxes": [
+      [
+        0.02,
+        0.08,
+        0.98,
+        0.89
+      ]
+    ],
+    "status": "ok",
+    "note": ""
   }
 }

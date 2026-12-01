@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 1. 12. 2026 (noc) – Přísečnice/Herrnstadt (č. 1116) a Dvorce *Christoff Keller* ↔ *Jacob Mück* / Kroměříž / Líšeň (č. 1117)
+Podrobnosti a výřezy jsou ve [zprávě kola](badani/2026-12-01-prisecnice-herrnstadt-dvorce-kuncice/README.md) a v deníku č. 1116–1117.
+
+- **Téma 2 – silná nová stopa ve Dvorcích (`DGS 5119866` sn. 2–4, `T2-5`):** **28. 5. 1636** prodal **`Christoff Keller`** svůj dům na náměstí ve Dvorcích (600 tal.) a **11. 5. 1638** vypořádal poslední pohledávku 10 tal. za 5 tal. V účtu pod toutéž smlouvou (sn. 3) figuruje vedle *Andresse* a *Christoffa Kellera* přímo **`Jacob Migk [Mück], Richtern zur Kunzendorff`** (61 tal.) — přesný předchůdce Christopha Gillera na kunčické rychtě (1635–1640, č. 1040)! V přečtených sn. 108–130 se *Christoff Keller* po 1646 neobjevuje; zbývají sn. 131–365 a vlastní ověření originálních skenů sn. 2–4 (commit `68e22db` byl prázdný).
+- **Téma 2 – Kroměříž, Líšeň, Brno (`T2-11`):** v Kroměříži (`7943`) 4× doložen kmotr **`D. Joannes Giller`** (1686–1688), **2. 3. 1688** výslovně **`Suae Altitudinis Burgrabius`** (biskupský purkrabí); Líšeň 1660 (`17601` sn. 67) = premonstrát *Matouš Sebast* (bez vazby na *Matthäuse Gillera*); Brno sv. Jakub index `16926` `G`/`K` začíná až v 80. letech 17. stol.
+- **Téma 1 – Přísečnice, Kovářská, Vejprty, Herrnstadt (`T1-27`, vlastní ověření skenů):** Přísečnice O 1743, N 1744–VIII/1747 a rejstřík N 1744–1749 (`G`/`K`), Kovářská O 1743–1749 a Vejprty rejstřík N 1744–1749 negativní (vlastní oprava sn. 124: *Kellig?* → **`Hellig Miles`**); oddavky Přísečnice 1744–1751 chybí (`L125/4` od 1752). V Herrnstadtu (Wąsosz) na FS O/Z 1738–1750 nejsou, ale **křty 1707–1791 (`DGS 007993881`) jsou otevřené** (`T1-7`).
+
+
 ## ★ 1. 12. 2026 (večer) – NA Praha VadeMeCum (č. 1113) a FamilySearch IR 59 / KR 1 / Althann / Stínava (č. 1114)
 Podrobnosti a výřezy jsou ve zprávách [NA Praha](badani/2026-12-01-na-vademecum-komorni-panstvi/README.md) a [FamilySearch T1-16/T1-25/T1-6](badani/2026-12-01-fs-ir59-kr1-althann-stinava/README.md) a v deníku č. 1113–1114.
 

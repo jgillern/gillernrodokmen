@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 1. 12. 2026 (večer) – NA Praha VadeMeCum: Bobnický ostrov, Přísečnice a komorní správa 1744–1755 (č. 1113)
+Podrobnosti a výřezy jsou v [zprávě kola](badani/2026-12-01-na-vademecum-komorni-panstvi/README.md) a v deníku č. 1113.
+
+- **Vyřešena záhada „fořt z Ostrova“ (16. 7. 1752, `T1-10`):** v inventáři České komory (Culková `001611/08`, s. 1466 č. `12 582`, 1738) doložena královská bažantnice na **Bobnickém ostrově** přímo u Boru Bobnického – nejde o cizí panství (Benátky/Čilec/Úmyslovice).
+- **Nová neprověřená stopa – Přísečnice (Preßnitz, `T1-27`):** Culková (`12 626` r. 1736, s. 1559 r. 1733) dokládá přímé přeložení královských myslivců mezi **Přísečnicí** a Poděbrady/Prahou. Přísečnice je jediné z 5 českých komorních panství Františka Štěpána Lotrinského (1744–1765), jehož matriky dosud nebyly prověřeny (SOA Litoměřice).
+- **Mezera 1744–1749 a přesné offline signatury NA Praha:** lesnická jmenování v České komoře končí XI/1743 (`12 637`), 1744 přešla správa pod velkovévodu toskánského / radu *Toussainta* (`12 545–12 548`, `13 394`). V digitalizovaných pomůckách `NAD 184 IV/2` a rejstříku `ČG-Cam` (`G`) *Giller* není; přesné nedigitalizované signatury jsou **`NAD 184 odd. V`** (80 fasc., 1744–1765) a **`ČG-Cam` 1748–1755 `H 1`–`H 6`** (kart. 25–26, zejm. `H 4` Poděbrady a `H 6` Záležitosti myslivosti).
+
+
 ## ★ 1. 12. 2026 (odpoledne) – Bílčice/Beroun, Brno/HKR, Valtice/Lednice, Hoffinanz a Bělá/Bohdaneč O (č. 1109–1112)
 Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-12-01-bilcice-brno-valtice-bohdanece/README.md) a v deníku č. 1109–1112.
 

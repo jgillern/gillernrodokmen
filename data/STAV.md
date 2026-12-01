@@ -15,6 +15,10 @@ Podrobnosti a výřezy jsou ve zprávách [NA Praha](badani/2026-12-01-na-vademe
   - **KR 1 Brandýs:** celá přehlídka 1784 (`sn. 5–236`) i 34 měsíců *Abgangů* I/1784–X/1786 bez Josefa Gillera/Gillerna (*Joseph Gallina* = jiný muž z Kadaně).
   - **IR 59 Daun:** 1. matrika `B` 1743–1749 bez Maximiliána/Johanny/Josefa; přehlídky 1745–1749 na FS chybí (jen 1741, 1744, 1750, 1753).
   - **Stínava (`T1-6`):** pohřby 1728–1744 (`008018352`) jsou zamčené jen pro střediska FS.
+- **MZA Brno ARON, ARON Zámrsk a farnosti Kinských (vlastní rešerše, [zpráva](badani/2026-12-01-mza-aron-zamrsk-kinsky/README.md), č. 1115):**
+  - **MZA Brno ARON – nově objevené digitalizované online prameny (`T2-23`):** rukopis **J. P. Cerroniho (`G 10, Cerr I, č. 39`), Svazek II. C–H – heslo `v. Giller Freyherrn`** (`e17e5163`, 337 skenů) a **`Fundace Karla Josefa z Gillernu`** (`198e5bec`, 2 skeny) – obrázky na `mza.cz` jsou za ALTCHA. V katalogu MZA nově zachyceni i **P. Václav Giller** (1690), povýšení Kristiána 1764–1767, nadace F. L. Gillera ve Dvorcích (1771–1775) a vdovy roz. z Mooru v Krnově.
+  - **ARON Zámrsk:** v rodinném archivu *Harbuval-Chamaré* (Potštejn, 1730–1750, nedigitalizováno) nově zachycen vídeňský dvorní agent ***Jan Baptista Giller*** (1750) společně s *Janem Kryštofem Gillerem* u vratislavských půjček.
+  - **Farnosti Kinských (pod `G`, negativní):** `Zlonice 21` (N 1654–1749, O 1654–1784), `Lužec nad Cidlinou / Lovčice 95-14` (N/O 1721–1780+), `Nový Bydžov 115-33` (N/O/Z 1728–1751) a `Předhradí/Rychmburk 264` (O 1738–1762).
 
 
 ## ★ 1. 12. 2026 (odpoledne) – Bílčice/Beroun, Brno/HKR, Valtice/Lednice, Hoffinanz a Bělá/Bohdaneč O (č. 1109–1112)

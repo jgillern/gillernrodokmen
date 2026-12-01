@@ -5640,26 +5640,34 @@
     },
     "johann_christoph_lilienfeldt_mt": {
       "jmeno": "Jan Kryštof (Johann Christoph) Güller z Lilienfeldu",
-      "roky": "doložen 1680 (?) – † 30. 7. 1715 Moravská Třebová",
+      "roky": "rodák z Krnova (doložen 1679) – † 30. 7. 1715 Moravská Třebová",
       "stav": "doc",
-      "vazba": "člen starší moravsko-slezské větve „von Lilienfeld“ v Moravské Třebové; vztah k opavským lékařům Lukášovi a Matyášovi a k přímé linii z Kunčic zatím neznámý",
+      "vazba": "člen opavsko-krnovské lékařské větve „von Lilienfeld“ usazený v Moravské Třebové; s přímou kunčickou linií rychtáře Christopha souvislost nedoložena",
       "fakta": [
-        "Dne 2. 8. 1700 se v Moravské Třebové (lichtenštejnské panství) oženil „den Kunstreichen Herrn Johan Christoph Güller von Lilienfeldt, mit bürger undt Barbierer alhier“ (měšťan a ranhojič/lazebník) s pannou Annou, pozůstalou dcerou po † Bartlovi Haschkem.",
-        "V rejstřících moravskotřebovských matrik je doložena celá rodina z let 1680–1715: 13. 6. 1680 křest Maria Elisabeth Giller; † 25. 4. 1700 Anna Rosina Giller (pravděpodobně 1. manželka); * a † 19. 6. 1701 syn Franz Güller („d. Joh. Christ.“); * 7. 12. 1705 syn Hans Karl Giller; a v létě 1715 úmrtí † 30. 7. 1715 Hans Christ. Gieller, † 1. 8. 1715 dcera („Güller Mdch. – d. Anna“) a † 3. 8. 1715 syn („Güller Kn. – d. Anna“).",
-        "Zápis z 2. 8. 1700 dokládá, že větev Gillerů s přídomkem „von Lilienfeldt“ a ve zdravotnické profesi (podobně jako lékaři Lukáš a Matyáš a krnovský lékárník Benedikt Josef) žila na Moravě ještě roku 1700 – osmnáct dní před udělením nového českého šlechtického stavu bratřím Christophu Heinrichovi a Friedrichu Wilhelmovi z kunčické linie (20. 8. 1700)."
+        "Dne 16. 1. 1679 se v Moravské Třebové (lichtenštejnské panství) oženil jako mládenec „Johanß Christopff Güller von Lilliumfeldt(?), gebürtig von Jägendörff auß ober Schlesien, Seiner Kunst Nach Ein balbierer“ (rodák z Krnova v Horním Slezsku, ranhojič/lazebník) s pannou Annou Rosinou, dcerou radního měšťana a mydláře Jana Wälsche.",
+        "Po úmrtí první manželky Anny Rosiny (25. 4. 1700) se 2. 8. 1700 v Moravské Třebové podruhé oženil jako „den Kunstreichen Herrn Johan Christoph Güller von Lilienfeldt, mit bürger undt Barbierer alhier“ s pannou Annou, pozůstalou dcerou po † Bartlovi Haschkem.",
+        "Z druhého manželství jsou v moravskotřebovských matrikách doloženy děti: novorozený syn Franz (* a † 19. 6. 1701, „Sechswochen Söhnlein“) a syn Hanß Carl (* 7. 11. / 7. 12. 1705), u něhož je otec už zapsán jako „Feldtscherer alhier“ (felčar / vojenský ranhojič).",
+        "Dne 30. 7. 1715 zemřel jako „Hanß Christoph Gieller, geweßener FeldtScherer alhier“ (věk v matrice nevyplněn) a v letní epidemii ho během čtyř dnů následovaly dvě děti vdovy Anny („Anna Güllerin, Feldtschererin“): 1. 8. 1715 tříletá dcera a 3. 8. 1715 dvanáctiletý syn.",
+        "Jeho doložený původ z Krnova spojuje moravskotřebovskou větev přímo s opavsko-krnovskými lékaři a lékárníky Gillerovými z Lilienfeldu (dr. Mathias přesídlil po roce 1642 z Opavy do Krnova; lékárník Benedikt Josef působil v Krnově). Tato větev užívala přídomek „von Lilienfeldt“ souvisle ještě roku 1679 i 2. 8. 1700 – osmnáct dní před udělením nového českého šlechtického stavu bratřím Christophu Heinrichovi a Friedrichu Wilhelmovi z kunčické linie (20. 8. 1700)."
       ],
       "zdroje": [
+        {
+          "nazev": "SOA Zámrsk (ARON), Moravská Třebová sign. M-11 1673 (O 1640–1688), fol. 139v, sn. 144",
+          "odkaz": "https://aron.vychodoceskearchivy.cz/apu/289b5e28-8194-49d3-843c-f712b24ed6c7/dao/289b5e28-8194-49d3-843c-f712b24ed6c7/file/d14ce424-5c94-4c03-8d60-bc7d76c26150"
+        },
         {
           "nazev": "SOA Zámrsk (ARON), Moravská Třebová sign. M-11 1674 (O 1688–1745), s. 136, sn. 71",
           "odkaz": "https://aron.vychodoceskearchivy.cz/apu/efbc9197-53fa-414c-855e-c40af9a2fb1f/dao/efbc9197-53fa-414c-855e-c40af9a2fb1f/file/3a02a8fe-5c70-4458-b52d-111e4506f8c2"
         },
         {
-          "nazev": "SOA Zámrsk (ARON), Moravská Třebová sign. M-11 1690 (Index N 1676–1709) a M-11 1701 (Index Z 1695–1784)",
-          "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f52edd5e-9c71-47b4-8e13-ed067480aa58"
+          "nazev": "SOA Zámrsk (ARON), Moravská Třebová sign. M-11 1664 (N 1676–1709, sn. 306) a M-11 1681 (Z 1695–1784, sn. 35, 42, 125, 126)",
+          "odkaz": "https://aron.vychodoceskearchivy.cz/apu/3e9540bc-ccd6-404a-ae4b-f1c1dd6a6616/dao/3e9540bc-ccd6-404a-ae4b-f1c1dd6a6616/file/26a10d9a-2478-48d7-99f2-0f90088096bf"
         }
       ],
       "zaznamy": [
-        "o_1700_moravska_trebova_guller_lilienfeldt"
+        "o_1679_moravska_trebova_guller_lilienfeldt",
+        "o_1700_moravska_trebova_guller_lilienfeldt",
+        "z_1715_moravska_trebova_gieller_feldtscherer"
       ]
     }
   },

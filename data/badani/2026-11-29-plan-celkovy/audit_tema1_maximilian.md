@@ -593,3 +593,9 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
   - Dragouni **Althann** (rozpuštěni 1768): oddavky DGS `007613229` sn. 923–926, 957–959 bez Charlotte × Maxel (1769–1777 nepokryto). V přehlídce **3/1768** (sn. 153, 166) nadporučík **Joann v. Maximillian** (Wiener Neustadt, 31 let, ženatý, 2 děti, bez jména manželky – kandidát na švagra *von Maxela*, nedoloženo).
   - **Česká remontní správa:** řady začínají až 1790/1802 (DGS `007612674`), období 1770–1786 nepokrývají.
 
+### Doplněk 1. 12. 2026 (č. 1107) – dokončení Pardubic Z 1770–1776 a Vápno O 1742–1750
+
+- **Pardubice `sign. 1525` Z 11/1770–4/1776** (`sn. 172–227`, každý zápis čten očima): v celém rozsahu žádný Giller, Gillern, Anna Maria z Gilleru ani baronka (doloženi jen dlužníci Jan a Barbora Štorchovi 1772 na sn. 195). Spolu s č. 1102 jsou pardubické matriky zemřelých **11/1770–1836 prověřeny bez mezery**.
+- **Vápno `sign. 1892` O 1/1742–2/1750** (`sn. 25–43`, každý zápis čten očima): bez Maximiliána a bez Gillera (ačkoli se zde oddávali obyvatelé sousední *Kladrubské obory* – 1743 sn. 30, 1748 sn. 38).
+
+

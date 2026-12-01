@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 1. 12. 2026 – Moravská Třebová (původ z Krnova), Pardubice Z 1770–1776, Vápno O 1742–1750 (č. 1106–1108)
+Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-12-01-moravska-trebova-pardubice-vapno/README.md) a v deníku č. 1106–1108.
+
+- **Téma 2 / větev *von Lilienfeldt* (`T2-22`, ARON SOA Zámrsk):** v matrice oddaných Moravské Třebové `M-11 1673` (fol. 139v, sn. 144) nalezen 1. sňatek **16. 1. 1679**: *„Johanß Christopff Güller von Lilliumfeldt(?), **gebürtig von Jägendörff auß ober Schlesien**, Seiner Kunst Nach Ein balbierer“* × *Anna Rosina*, dc. radního *Johanße Wälsche* (`o_1679_moravska_trebova_guller_lilienfeldt`). Doložený původ z **Krnova** spojuje moravskotřebovskou větev přímo s krnovsko-opavskými lékaři/lékárníky z Lilienfeldu. Přečteny i další originály: † 25. 4. 1700 *Anna Rosina*, † 19. 6. 1701 novorozenec, * 7. 11./12. 1705 *Hanß Carl* (otec „Feldtscherer alhier“), **† 30. 7. 1715 *Hanß Christoph Gieller, geweßener FeldtScherer alhier*** (`z_1715_moravska_trebova_gieller_feldtscherer`, věk nevyplněn) a úmrtí 2 dětí 1. 8. (3 r.) a 3. 8. 1715 (12 r.). Položka z 13. 6. 1680 opravena na *Hanß Schiller(?)*.
+- **Téma 1 (ARON SOA Zámrsk):** dočteny **Pardubice `sign. 1525`** Z 11/1770–4/1776 (sn. 172–227, každý zápis – negativní; celé pardubické pohřby 11/1770–1836 jsou prověřeny bez mezery) a **Vápno `sign. 1892`** O 1/1742–2/1750 (sn. 25–43, každý zápis vč. sňatků z *Kladrubské obory* – negativní).
+- **Téma 2 (`T2-1b` – otevřené katalogy):** Porta Fontium (`cbguide/na/21`), Monasterium.net a veřejný index Manuscriptorium bez shod pro `Giller`/`Gillern` (z `T2-1b` zbývá katalog ZA Opava pro *Faszikel I–XIII*).
+
+
 ## ★ 30. 11. 2026 (večer) – Pardubice, Moravská Třebová, východní Čechy a 2. karabiníři (č. 1102–1105)
 Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-11-30-pardubice-vychodni-cechy-althann/README.md) a v deníku č. 1102–1105.
 

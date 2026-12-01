@@ -4,6 +4,19 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 1. 12. 2026 (pozdě večer) – Vídeňské protokoly Hoffinanz & HKR (1630–1646, 1740–1749), komorní panství a Sękowski (č. 1118–1121)
+Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-hungaricana-hkr-hoffinanz-komorni/README.md) a v deníku č. 1118–1121 (6 nových ověřených primárních záznamů zapsáno do `zaznamy.json`).
+
+- **★ Téma 1 – Karel Josef v čele reorganizace české královské myslivosti (`19. 11. 1743`, `FHKA HF 1196` fol. 631r, `j_1743_hf_karel_josef_komise_ceska_myslivost`):** Maximiliánův bratranec **Karel Josef svob. pán z Gillernů** (*Königl. Hof-Cammer- und Banclts-Rath*, nově doložen už **15. 9. 1741** v `1188` fol. 521r — o 5 let dříve než dosud!) byl jedním ze **4 vídeňských komisařů** pověřených přezkoumáním 7 zpráv o vizitaci českých komorních panství **a o zařízení královské myslivosti v Čechách** (*„wie auch über die Einrichtung der Königl. Jägerey“*). Přímo předchází rezignace poděbradského nadlesního (`5. 11. 1743`, fol. 615r) a následují dekrety z **25. 12. 1743** (fol. 712v–713v) pro Zbiroh, Brandýs, Poděbrady, Pardubice, **dosud nesledovaný komorní statek Hodkov** (`Caal Guth Hodkow`, fara Zbraslavice → krok `T1-29`) a novou organizaci královské myslivosti, a následně k **1. 1. 1744** (`1202` str. 44) převod českých komorních panství pod Františka Štěpána Lotrinského a honitby pod hr. Kinského (1745R–1749R v Hoffinanz bez nových českých jmenování).
+- **Téma 1 – úplný průchod HKR 1740–1749 (`1740E–1749E` `Gi`/`Gu`, `1744R–1749R` `Gi`, č. 1119):** pouze *F. W. II.* (IR 43 Platz) a praporčík *Gillern* 1745 (IR Alt-Königsegg) — žádný Maximilián ani Josef → oslabuje vojenskou hypotézu pro Maximiliána a posiluje komorní cestu přes Karla Josefa.
+- **Téma 1 – uzavřeno všech 5 zbývajících otevřených mezer českých komorních panství (SOA Praha, ARON Zámrsk, č. 1120):** negativně dočteny **Lázně Bohdaneč** `1376` N 1747–1749 (`sn. 4–30`), **Žebrák 03** index O 1729–1760 (`sn. 646–648`), **Křinec 04** O 1747–1748 (`sn. 6–13`), **Brandýs n. L. 33** index N (`G`, `J`, `K` 1739–1749) a **Týnec n. L. 02/03** (index N 1739–1761, O 1744–1749).
+- **Vyřešen krok `T6-1` (Severin von Gillern a Anna Gertraud Gillerin, 1740–1749):** ověřeny originály `1184` fol. 278r (**2. 5. 1740**, poštmistr *Severin v. Gillern* v *Grammetschen(?)*) a `1205` fol. 419r (**19. 8. 1745**, *Severin Giller, Postmeister zu Tyrnau*, náhrada 232 zl. 27 kr. za rok 1742) + 1748–1749 dědičné ponechání trnavské pošty vdově *Anně Gertraud Gillerin*.
+- **★ Téma 2 & 3 – dva nové vídeňské primární prameny z r. 1635 (`FHKA HF 753`, č. 1121):**
+  - **22. 3., 24. 4. a 7. 8. 1635** (`fol. 82v–83r, 182v, 390r`, `j_1635_hf_matthias_gieller_lilienfeld_opava`): **`Herr Mathias Gieller vonn Lillienfeldt`**, výslovně **`M[edicinae] Doctor zu Troppau`**, žádá o prominutí pokuty **300 zl.** z opavské exekuční komise r. **1630** (nejstarší úřední doklad přídomku i doktorátu o 17 let před opavským urbářem 1652).
+  - **24. 3. 1635** (`fol. 86r`, `j_1635_hf_veit_giller_ceska_komora`): dosud neznámý **`Veit Giller`** (přímluva dvorské komory u České komory za vrácení zabaveného sudu vína; nový profil `veit_giller_1635`).
+  - Ostatní ročníky Hoffinanz 1630–1646 (`Gi`), HKR 1635–1640 (`G`, `S`, `B` – uzavírá HKR část `T2-11`) a Sękowski *Herbarz szlachty śląskiej* t. II (s. 359–361) bez nových stop ke Christophovi Gillerovi.
+
+
 ## ★ 1. 12. 2026 (noc) – Přísečnice/Herrnstadt (č. 1116) a Dvorce *Christoff Keller* ↔ *Jacob Mück* / Kroměříž / Líšeň (č. 1117)
 Podrobnosti a výřezy jsou ve [zprávě kola](badani/2026-12-01-prisecnice-herrnstadt-dvorce-kuncice/README.md) a v deníku č. 1116–1117.
 

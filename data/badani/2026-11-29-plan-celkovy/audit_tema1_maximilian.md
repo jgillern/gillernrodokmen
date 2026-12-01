@@ -611,3 +611,14 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Pardubické komorní panství – vlastní čtení na ARONu (č. 1112):**
   - **Rohovládova Bělá `sign. 1375` O I/1743–VI/1745** (`sn. 197–201`, každý zápis + kontrola konce svazku `sn. 266–274` bez dochovaného pokračování sňatků): **negativní**.
   - **Lázně Bohdaneč `sign. 1376` O I/1747–II/1750** (`sn. 259–269`, každý zápis): **negativní**.
+
+### Doplněk 1. 12. 2026 (č. 1118–1120) – Vídeňské protokoly Hoffinanz & HKR 1740–1749 a dočtení otevřených mezer komorních panství
+
+- **★ Karel Josef u české královské myslivosti (Hoffinanz, Hungaricana, č. 1118):**
+  - **19. 11. 1743 (`1196` fol. 631r, `j_1743_hf_karel_josef_komise_ceska_myslivost`):** Maximiliánův bratranec **Karel Josef svob. pán z Gillernů** (*B. v. Giller*, nově doložen jako rada dvorské komory a bankality už **15. 9. 1741** v `1188` fol. 521r, `j_1741_hf_karel_josef_hofkammerrat`) byl jedním ze 4 vídeňských komisařů pověřených přezkoumáním 7 zpráv o vizitaci českých komorních panství a **o zařízení královské myslivosti v Čechách** (*„wie auch über die Einrichtung der Königl. Jägerey“*).
+  - **5. 11. a 25. 12. 1743 (`1196` fol. 615r, 712v–713v):** rezignace poděbradského nadlesního (5. 11.) a vánoční dekrety (25. 12.) o novém personálním statutu panství **Zbiroh, Brandýs, Poděbrady, Pardubice** a dosud neprověřeného **komorního statku Hodkov (`Caal Guth Hodkow`, fara Zbraslavice → krok `T1-29`)**, o nové organizaci královské myslivosti a o hřebčíně **Smrkovice**.
+  - **1. 1. 1744–1749 (`1202` str. 44 aj.):** odevzdání českých komorních panství Františku Štěpánovi Lotrinskému a honitby místolovčímu hr. Kinskému; v letech 1745R–1749R už Hoffinanz pod českou komorní rubrikou nevyřizuje nová jmenování (archivně vysvětluje mezeru 1744–1749 ve Vídni).
+  - **30. 8. 1745 (`1205` fol. 414r):** plný originál potvrzuje oba praporčíky *Christiana a Friedricha v. Giller* od IR 59 Daun; **2. 5. 1740** (`1184` fol. 278r) a **19. 8. 1745** (`1205` fol. 419r) dokládají trnavského poštmistra *Severina v. Gillern* (`T6-1`).
+- **Úplný průchod HKR 1740–1749 (`1740E–1749E` `Gi`/`Gu`, `1744R–1749R` `Gi`, č. 1119):** pouze F. W. II. (IR 43 Platz) a praporčík Gillern 1745 (Alt-Königsegg) — žádný Maximilián ani Josef → výrazně oslabuje vojenskou hypotézu pro Maximiliána.
+- **Dočteny zbylé otevřené mezery českých komorních panství (č. 1120, vše negativní):** **Lázně Bohdaneč** `1376` N 1747–1749 (`sn. 4–30`), **Žebrák 03** index O 1729–1760 (`sn. 646–648`), **Křinec 04** O 1747–1748 (`sn. 6–13`), **Brandýs n. L. 33** index N (`G` 1658–1769, `J` 1732–1765, `K` 1740–1743) a **Týnec n. L.** `03` index N 1739–1761 + `02` O 1744–1749.
+

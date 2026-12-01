@@ -599,3 +599,15 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Vápno `sign. 1892` O 1/1742–2/1750** (`sn. 25–43`, každý zápis čten očima): bez Maximiliána a bez Gillera (ačkoli se zde oddávali obyvatelé sousední *Kladrubské obory* – 1743 sn. 30, 1748 sn. 38).
 
 
+
+### Doplněk 1. 12. 2026 (č. 1111–1112) – Valtice, Lednice O, Hoffinanz 1747–1748, HKR Daun a komorní panství Pardubice (Bělá O, Bohdaneč O)
+
+- **Valtice a Lednice (`T1-26`, ChatGPT, MZA Acta Publica, č. 1111):**
+  - Valtice index N `sign. 3482` (`sn. 199–204`, G/H/K 1744–1749) a index O `sign. 3483` (`sn. 166, 169, 171–172, 174–177`, cílová léta 1738–1749): bez Maximiliána × Johanny a bez Josefa.
+  - Lednice `sign. 2885` O 1738–1749 (`sn. 291–310`, souvisle): bez Gillera (10. 1. 1747 svědek *Thomas Gitter*, ne Giller). Křestní oddíl Lednice (`sn. 2–269`) zbývá.
+- **Hoffinanz 1747–1748 a HKR `Daun` / `Ki` (č. 1111):**
+  - Hoffinanz 1747–1748 indexy pod G bez Maximiliána; z originálního skenu `1215` fol. 315v (`sn. 258`) zapsána a opravena **12. 6. 1748 `Anna Gertraud Gillerin`, `verwittibte Postmeisterin zu Tyrnau`** (`j_1748_hf_anna_gertraud_gillerin_trnava`, profil `anna_gertraud_gillerin_trnava` – navazuje na poštmistra *Severina von Gillern* v T6-1). Věcné rubriky *Brandeis/Kladrub/Zbirow/Jägerei* 1740–1748 zůstávají otevřené.
+  - HKR `Daun` 1745–1749 (`E` D_2–D_4): dislokace IR 59 (1746 Brno/Olomouc, 1747 pochod z Itálie do Mohuče, 1749 Olomouc), bez zmínky o Maximiliánovi; zbytek `Daun` a `Ki` otevřen.
+- **Pardubické komorní panství – vlastní čtení na ARONu (č. 1112):**
+  - **Rohovládova Bělá `sign. 1375` O I/1743–VI/1745** (`sn. 197–201`, každý zápis + kontrola konce svazku `sn. 266–274` bez dochovaného pokračování sňatků): **negativní**.
+  - **Lázně Bohdaneč `sign. 1376` O I/1747–II/1750** (`sn. 259–269`, každý zápis): **negativní**.

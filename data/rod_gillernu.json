@@ -5669,6 +5669,44 @@
         "o_1700_moravska_trebova_guller_lilienfeldt",
         "z_1715_moravska_trebova_gieller_feldtscherer"
       ]
+    },
+    "jacob_ursula_giller_brno_1657": {
+      "jmeno": "Ursula Giller (dc. † Jacoba Gillera)",
+      "roky": "17. století (sňatek 1657)",
+      "stav": "doc",
+      "vazba": "nezařazeno – selská rodina Gillerů (Brno – sv. Jakub 1657)",
+      "fakta": [
+        "13. 10. 1657 se u sv. Jakuba v Brně vdala za čeledína Mathiase Griblinga jako „Jungfrau Ursula deß Jacob Giller geweßten Pauer zu Waitzholtzheim(?) hinder Laßene tochter“",
+        "otec Jacob Giller byl tedy sedlák (Pauer), nikoli důstojník brněnské posádky ze Špilberku"
+      ],
+      "zdroje": [
+        {
+          "nazev": "MZA Brno (Acta Publica), Brno – sv. Jakub, sign. 16886 (O 1651–1670), s. 182, sn. 93",
+          "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7819?image=216000010-000253-003381-000000-016886-000000-00-B02323-00930.jp2"
+        }
+      ],
+      "zaznamy": [
+        "o_1657_brno_sv_jakub_giller_ursula"
+      ]
+    },
+    "anna_gertraud_gillerin_trnava": {
+      "jmeno": "Anna Gertraud Gillerin (poštmistrová v Trnavě)",
+      "roky": "18. století (1748)",
+      "stav": "doc",
+      "vazba": "nezařazeno – poštmistrovská rodina v Trnavě (pravděpodobně vdova po Severinovi von Gillern, T6-1)",
+      "fakta": [
+        "12. 6. 1748 podala přes c. k. poštovní ředitelství žádost k dvorské komoře (Hoffinanz) jako „verwittibte Postmeisterin zu Tyrnau“ (ovdovělá poštmistrová v Trnavě), aby jí a jejím potomkům zůstala tamní poštovní stanice",
+        "časově i místně navazuje na poštmistra Severina von Gillern (doložen 1740–1745/46, Trnava?; krok T6-1); vazba na přímou linii zatím nezjištěna"
+      ],
+      "zdroje": [
+        {
+          "nazev": "ÖStA (FHKA), Hoffinanz Expedit 1748, kniha 1215, fol. 315v, sn. 258 (Hungaricana)",
+          "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1215_1748E_prot/?pg=257&layout=s"
+        }
+      ],
+      "zaznamy": [
+        "j_1748_hf_anna_gertraud_gillerin_trnava"
+      ]
     }
   },
   "rodokmen": {

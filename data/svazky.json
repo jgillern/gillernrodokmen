@@ -1831,5 +1831,19 @@
   "svazek": "Moravská Třebová M-11 1681: Z 1695–1784",
   "popis": "Římskokatolická matrika zemřelých pro farnost Moravská Třebová. Str. 63 (25. 4. 1700) = sn. 35; str. 76 (19. 6. 1701) = sn. 42; str. 243 (30. 7. 1715) = sn. 125; str. 244 (1. 8. a 3. 8. 1715) = sn. 126. Rejstřík Z: sign. M-11 1701 (1695–1784).",
   "url": "https://aron.vychodoceskearchivy.cz/apu/3e9540bc-ccd6-404a-ae4b-f1c1dd6a6616"
+ },
+ "mza_brno_jakub_16886": {
+  "archiv": "MZA Brno – Sbírka matrik, farnost Brno – sv. Jakub, sign. 16886",
+  "portal": "Acta Publica",
+  "svazek": "Brno – sv. Jakub, O 1651–1670 (sign. 16886, ID 7819)",
+  "popis": "Oddací matrika fary u sv. Jakuba v Brně, německy; rejstřík v sign. 16928 (ID 7856).",
+  "url": "https://www.mza.cz/actapublica/matrika/detail/7819"
+ },
+ "hf_1215_1748e": {
+  "archiv": "Österreichisches Staatsarchiv (FHKA), Hoffinanz Expedit 1748, kniha 1215",
+  "portal": "Hungaricana",
+  "svazek": "Hoffinanz Expedit 1748, protokol kniha 1215 (rejstřík kniha 1216)",
+  "popis": "Expediční protokol dvorské komory (Hoffinanz) za rok 1748.",
+  "url": "https://library.hungaricana.hu/en/view/FHKA_HF_1215_1748E_prot/"
  }
 }

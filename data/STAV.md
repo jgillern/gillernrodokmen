@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 1. 12. 2026 (odpoledne) – Bílčice/Beroun, Brno/HKR, Valtice/Lednice, Hoffinanz a Bělá/Bohdaneč O (č. 1109–1112)
+Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-12-01-bilcice-brno-valtice-bohdanece/README.md) a v deníku č. 1109–1112.
+
+- **Téma 2 – Bílčice, Moravský Beroun, Dvorce (ChatGPT FS + vlastní ověření skenů, č. 1109):** ověřeny originální výřezy z Bílčic (`DGS 7254148` sn. 11–14) s opravou data prodeje rychty (**20. 8. 1651**, úřad ve Šternberku) a výplaty sestře *Susanně, Richterin zu Kuntzendorff* (**1. 3. 1680**). V Moravském Berouně (`5121122` sn. 394, 2. 1. 1640) vyloučen kandidát „Georg Gilgen“ – originál čte **`Georg Zilgen / Zielge`**. Dlouhé rozsahy `T2-4`, `T2-5` (sn. 108–365) a `T2-17` zbývají.
+- **Téma 2 – Brno a HKR 1635–1640 (`T2-11`, ChatGPT MZA/Hungaricana + vlastní ověření, č. 1110):** Brno sv. Petr a Pavel (*Ex Arce Spilberg*) a sv. Jakub rejstřík O 1634–1646 bez Christopha Gillera × Susanny; HKR 1635/1639/1640 `Gi`/`Ki` bez jednoznačného Gillera. U sv. Jakuba 13. 10. 1657 (`o_1657_brno_sv_jakub_giller_ursula`) nalezena *Ursula, dc. † Jacoba Gillera, sedláka z Waitzholtzheimu(?)* (vlastní oprava *Hanß* → *Jacob* a povolání *Pauer*). Z `T2-11` zbývají křty sv. Jakuba (`16856`–`16858`).
+- **Téma 1 – Valtice, Lednice O, Hoffinanz 1747–1748, HKR Daun (`T1-26`, č. 1111):** Valtice indexy N 1744–1749 a O 1738–1749 i Lednice O 1738–1749 souvisle negativní (zbývá Lednice N). V Hoffinanz 1748 z originálu zapsána a opravena **12. 6. 1748 `Anna Gertraud Gillerin`, ovdovělá poštmistrová v Trnavě** (*Postmeisterin zu Tyrnau*, `j_1748_hf_anna_gertraud_gillerin_trnava` – pravděpodobně vdova po *Severinovi von Gillern*, `T6-1`).
+- **Téma 1 – komorní panství Pardubice (vlastní čtení na ARONu, č. 1112):** souvisle dočteny a negativní jsou oddavky **Rohovládova Bělá `sign. 1375` O I/1743–VI/1745** (vč. ověření konce knihy bez pokračování sňatků) a **Lázně Bohdaneč `sign. 1376` O I/1747–II/1750**.
+
+
 ## ★ 1. 12. 2026 – Moravská Třebová (původ z Krnova), Pardubice Z 1770–1776, Vápno O 1742–1750 (č. 1106–1108)
 Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-12-01-moravska-trebova-pardubice-vapno/README.md) a v deníku č. 1106–1108.
 

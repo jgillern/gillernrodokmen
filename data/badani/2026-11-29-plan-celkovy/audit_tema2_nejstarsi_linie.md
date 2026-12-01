@@ -478,3 +478,13 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **Otevřené katalogy k `T2-1b` (č. 1108):** Porta Fontium (`cbguide/na/21` – jen bavorské výtahy Salbuchů), Monasterium.net i veřejný webový index Manuscriptorium = 0 shod pro `Giller`/`Gillern`. K ověření zůstává ručně katalog ZA Opava (*Faszikel I–XIII*).
 
 
+
+### Doplněk 1. 12. 2026 (č. 1109–1110) – Bílčice/Beroun/Dvorce (FS) a Brno/HKR 1635–1640 (MZA + Hungaricana)
+
+- **Bílčice `DGS 7254148` sn. 11–14 (ChatGPT + vlastní ověření skenů, č. 1109):** potvrzeny již zapsané zápisy o prodeji rychty Lorentzem Bartschem a splátkách sestře *Susanně, Richterin zu Kuntzendorff* (1672, 1680, 1682) a upřesněna data: prodej rychty proběhl **20. 8. 1651** (úřad ve Šternberku, ne 30. 8. / Karlovec) a výplata Susanně **1. 3. 1680** (*„1 Februarij + Sol sein Martij“*, ne 1. 1. 1680).
+- **Moravský Beroun `DGS 5121122` sn. 394 (2. 1. 1640, vlastní ověření skenu, č. 1109):** kandidát *„Georg Gilgen 1640“* bezpečně vyloučen – originál čte **`Georg Zilgen / Zielge`** (`Z` zřetelně odlišné od `G` v *Georg*). Dvorce `5119866` sn. 95–107 bez Kellera (*Hanß Kolb* 1655). Zbytky `T2-4`, `T2-5` (sn. 108–365) a `T2-17` zůstávají otevřené.
+- **Brno a HKR 1635–1640 (`T2-11`, ChatGPT + vlastní ověření skenů, č. 1110):**
+  - Brno sv. Petr a Pavel `sign. 16940` (`sn. 2–16` vč. *Ex Arce Spilberg baptizati* `sn. 3–4`): bez Gillera.
+  - Brno sv. Jakub rejstřík O `sign. 16928` (`1634–1646`, G `sn. 33–34`, K `sn. 53–55`): bez Christopha Gillera × Susanny (`1653` = *Göller Georg*).
+  - **Brno sv. Jakub O `sign. 16886` s. 182 sn. 93 (13. 10. 1657, `o_1657_brno_sv_jakub_giller_ursula`):** *Mathias Gribling* × *Ursula, dc. † **Jacob** Gillera, bývalého sedláka („geweßten Pauer“) z Waitzholtzheimu(?)* – vlastní čtení výřezu opravuje *Hanß* → **Jacob** a ukazuje, že jde o selskou rodinu, nikoli vojáka ze Špilberku.
+  - HKR `1635 E`, `1639 R`, `1640 E/R` (listy `Gi`, `Ki`): bez jednoznačného Gillera (*Gil de Haes* 1639 = známý generál). Z `T2-11` zbývají křty sv. Jakuba (`16856`–`16858`, rejstřík `16926`), HKR `Si`/`Bi` a Strážnice.

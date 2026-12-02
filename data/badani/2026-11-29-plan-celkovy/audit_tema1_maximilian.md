@@ -92,7 +92,7 @@ Závěry o Johanně:
 | 1771 a 9. 8. 1772 | Kandidáti na Josefa: „Perillustris D. Josephus de Giller“ (1771) je spíš otec (č. 620). „Perillustris D. Josephus Hiller“ (1772) je buď otec, nebo syn. | č. 620, 707 | H |
 | asi 9/1784 | početí Františka (výpočet, ne zápis) | – | – |
 | 5. 6. 1785 | Poděbrady č. 56: křest Františka Josefa, matka Anna Kochová. Dodatkem zapsán otec „de Güller Joseph venator“, dítě legitimováno sňatkem. | `n_1785_giller_frantisek`; č. 503 | D |
-| **12. 6. 1786** | Poděbrady 33, fol. 4: „D. Josephus de Giller **filius D. Maximiliani de Giller supremi Venatoris**“, svobodný, **48 let**, × Anna Kochová. Matka ani rodiště nejsou uvedeny. Na téže straně je 31. 8. 1786 i invalida Josef Killar, rovněž „48 let“. | `o_1786_giller_kochova`; č. 503, 584, 665, 860, 959 | D (otec); věk není nezávislý údaj |
+| **12. 6. 1786** | Poděbrady 33, fol. 4: „D. Josephus de Giller **filius D. Maximiliani de Giller supremi Venatoris**“, svobodný, **48 let**, × Anna Kochová. Matka ani rodiště nejsou uvedeny. Na téže straně je 31. 8. 1786 i invalida Josef Killar, rovněž „48 let“. | `o_1786_giller_kochova`; č. 503, 584, 665, 860, 959 | D (otec i zapsaný věk); původ věkového údaje neznáme |
 | 1. 10. 1787 | křest Anny Rozálie, otec „Josephus Giller venator“ | č. 502 | D |
 | 21. 3. 1788 | Býchory: kmotra „Anna Güllerowa, Mysliwcowa“ | č. 720, 948 | P |
 | 17. 10. 1789 → 18. 8. 1798 | Fořt v Býchorech č. 11 (komorní panství Kolín, fara Ovčáry). 7. 11. 1789 kmotrem jako „Jozef Emanuel de Gillern, forst“. Děti 1789–1797; syn Josef Emanuel † 9. 5. 1790. | č. 530, 720, 721 | D |
@@ -101,11 +101,11 @@ Závěry o Johanně:
 
 Věkové údaje a rozpory:
 - Věk 52 při úmrtí dává narození 3. 2. 1746 – 2. 2. 1747.
-- Věk 48 při sňatku dává 13. 6. 1737 – 12. 6. 1738. Tento údaj ale není nezávislý: Killar má na téže straně stejný věk (č. 665, revize 6 6.1, revize 8 S10).
+- Věk 48 při sňatku dává 13. 6. 1737 – 12. 6. 1738. Killar má na téže straně stejný věk. Shoda sama nedokládá opis ani původ údaje (č. 1170).
 - Bratr Franz zemřel 1817 v 70 letech, což dává také 1746/47. Aspoň jeden z obou věků je tedy o rok až dva vedle.
-- Platí okno **1744–1749** (plán 29. 11.).
+- Pro cílené hledání lze dát přednost širšímu oknu **1744–1749**. Starší možnost zůstává otevřená, zejména bez doložené matky (č. 1170).
 - Otci kněz při úmrtí přičetl 8 let. Věky v těchto knihách jsou proto nespolehlivé (č. 642).
-- Při starším okně by Johanně bylo 14–16 let (2026-11-26-desate-kolo). Mladší okno sedí na její věk.
+- Při starším okně by Johanně bylo asi 14–16 let, pokud byla Josefovou matkou. Uvedený věk pochází z jejího pohřbu.
 - Rozestupy křtů 1750–1761 (15–24 měsíců) dávají před lednem 1750 místo pro dvě děti, asi v polovině 1748 a na přelomu 1746/47. Sňatek by z toho vycházel asi na rok 1745 (revize 6, 6.2) [úvaha revize].
 - Čelákovická díra 1761–1766 byla ověřena a dítě v ní není (č. 666). Josef se tedy nenarodil 1753–1756 (č. 651) ani 1761–1767 (č. 666).
 
@@ -211,7 +211,7 @@ Zkratky metod:
 | **Wohlau/Volov** | katolické sňatky; pohřby D 1320-2, DGS 8241013 | sňatky jen 1685–1722; pohřby 1/1745–3/1756 | K / S (pohřby) | Sňatky ze 40. let nejsou. V pohřbech jen rodina Nohů a Rüfferová. Městské křty mají mezeru 1722–1755 (podle soupisu). Evangelická kniha jen do 1734. | 638, 650, 674, 749, 769, 771, 775, 776 |
 | **Steinau/Stínava** – křty | D1492, DGS 8241028 | 1721–1725 (s průsvitem), 1736–1756 | S | Bez dítěte Maximiliána. Johanna (dcera J. Georga) pokřtěna 5. 1. 1724. Johanna Susanna (dcera J. Bernharda) je kmotrou 1737 a 1738 a svobodná 3/1744. 1750–1756 kmotrou jen sestra Theresia. | 863, 864, 983, „puvod-johanny/stinava“, „stinava-vitkov“ |
 | Stínava – sňatky | D1492 s. 206–221; DGS 8241028 sn. 108–111, 253–255 | 1736–1742, 1743–1748, 1750–1760 | S | **Skok z 29. 10. 1748 rovnou na 25. 1. 1750** (mezera v knize). Povolení k sňatku Karoliny Nerlichové v Lisse 27. 1. 1750. | 643, 865, „stinava-vitkov“ |
-| Stínava – pohřby | D1492 s. 129–133, 157–167 | 1/1724–4/1728; 2/1744–12/1758 | S | Bez obou Johann. **Strany 134–156 (1728–1744) nečteny. Strany 146–147 (pohřeb J. Bernharda 1741) nečitelné.** | 867, „pohreby-vitkov“ |
+| Stínava – pohřby | D1492 s. 129–167, DGS 008241028 | 1724–1758 ve spojených průchodech | S | Bez bezpečné shody s oběma Johannami. S. 146–147 patří 1736–1737. Pohřeb Johanna Bernharda je na s. 153, 5. 2. 1741, 59 let. | 867, „pohreby-vitkov“, č. 1167 |
 | Lissa (Leśnice) | DGS 8019018 | oddavky 1750–1766 | zamčeno | – | 983, „stinava-vitkov“ |
 | Köben, Guhrau (2 filmy), Guhren, Steinau | DGS 8099898, 8244717, 8244797, 8086252, 8240995, 8241028 | sňatky 1743–1748 | S (obě strany) | Bez Gillera. Nečitelné Köben 1746 č. 16–19 a Guhren č. 6. | 643 |
 | **Heinzendorf, Thiergarten (kat.)** | DGS 7993698 | sňatky 1738 – 1747/48 (H) a 4/1749 (T); křty 1738–1743; pohřby 1738–1750 | S | Bez Gillera (č. 1047). Křty končí 1743. | 1047 |
@@ -220,7 +220,7 @@ Zkratky metod:
 | Leubus, Raudten, Stroppen, Auras | – | – | K / nečteno | Leubus nemá na FS pro tato léta sňatky. Ostatní nečteny (revize 7, 4.1). | 638, revize 7 |
 | **Velký Hlohov** – kolegiáta (Dóm) | D 218, DGS 7993885 | **oddavky 1736 – I/1750** | S | Bez Gillera i Nerlicha | 650, 983, 27-11 hlohov-kuncice, 27-11 navazani |
 | Hlohov – kolegiáta, křty | D 213, D 214 | 13. 6. 1737–12. 6. 1738; 3. 2. 1746–2. 2. 1747 (včetně nemanželských dětí) | S | bez Josefa | 27-11 doklady, navazani |
-| Hlohov – sv. Mikuláš, křty | index DGS 7993891 (1736–1757), D 227, D 228 | obě okna | R + V | Bez Josefa. **D 227 (1737–38) nedočten souvisle. D 228: pět vložek u pravé s. 8 nezobrazeno.** | 27-11 nove-prameny, dopisy-a-matriky, doklady |
+| Hlohov – sv. Mikuláš, křty | DGS 007993891, D 227, D 228 | přesná věková okna 1737/38 a 1746/47 | R + S | Bez bezpečné shody. Souvislé čtení D 227 včetně obou stran a D 228 sn. 517–521 doloženo protokolem z 28. 11. | [Rozsah a přepisy](../2026-11-28-primarni-prameny/hlohov/cteni-2026-11-28.md), č. 1166 |
 | Hlohov – sv. Mikuláš, oddavky | katalog 8753, 653686 | 1736–1757 | K | **Na žádném filmu nejsou.** DGS 8021201 (do 1743?) je zamčený. | 983 (= 2026-11-29-johanna-hlohov-stinava) |
 | Hlohov – evangelická farnost a pruská posádka | – | – | nečteno | – | 983 |
 | Hlohov – farní účet 1737, soupis mužů 1740, fundační spisy Racheových | AP Zielona Góra 89/92/0/3.3/404, 89/1289/0/8.1/408, 89/92/0/1.3/121 | 1737–1778 | S (účet sn. 2–31) | Bez Maximiliána. **Účet sn. 32–36 nečten.** Soupis 1740: jen nařízení, samotný seznam nenalezen. | 28-11 navazani, matriky-a-rychta, stinava-vitkov |
@@ -336,13 +336,13 @@ Zkratky metod:
 
 ### C1. Online dostupné, ale nečtené nebo jen částečně čtené (podle nadějnosti) [moje řazení]
 
-1. **Stínava, pohřby s. 134–156 (1728–1744).** Kniha D1492 je online. Mohl by tu být pohřeb Johanny pokřtěné 5. 1. 1724 (dcera radního Johanna Georga), která se k věku Anny Johanny (* 1722/23) hodí. Výslovně zbývá podle „2026-11-28-pohreby-vitkov“. Druhá stínavská Johanna (J. Bernhard) se zatím sledovala víc.
+1. **Stínava, pohřby s. 134–156.** Nová četba ve filmu DGS 008241028 doplnila dřívější sondy (č. 1167). Pokračování vychází z pohřbu radního 5. 2. 1741 a rodného příjmení jeho ženy v křtu 1728 (č. 1168).
 2. **Krehlau, film 1935.** Vybledlé strany se na tomto filmu číst nedají (č. 645, 667). Jediná čitelnější kopie je 2. filmování 1990 (DGS 8018561 / 7769311). Je digitalizované, ale přístupné jen ve středisku FamilySearch nebo přidružené knihovně. Nejde o objednávku. Zda to Jan dovolí, je otázka pravidla „jen online“.
 3. **Hofkriegsrat (Hungaricana) 1740–1749.** Roční jmenné rejstříky Expedit a Registratur pod G/Gi/Gy jsou volně online a pro Maximiliána se nečetly. Čtení 1750–1752 ukazuje, že tyto knihy rodinu zachycují (pozůstalost FW II., dovolená Friedricha). Podle revize 6 a č. 704 je armáda 1740–1748 jedním z vážných scénářů (6 %, podle č. 704 až 35 %).
 4. **Hoffinanz (Hungaricana) 1740–1745** – rejstříky pod G a v rubrikách českých komorních panství. Z let 1747–1748 jsou pod G přečtena jen dílčí hesla.
 5. **Staats- und Stands-Calender 1742–1747 a 1749**, lovecké oddíly (č. 625: „mezery“). Šance je malá, oddíly uvádějí jen vyšší úředníky.
 6. **Nisa, sv. Jakub, křty:** 1744–1745, pravé strany 4/1747–1749 a levé 11/1748–1749 (č. 636, ukončeno po revizi). V Nise žil roku 1777 bratr Ignác.
-7. **Hlohov, sv. Mikuláš, křty:** D 227 (1737–38) dočíst souvisle, D 228 – pět vložek u s. 8. Hlohovská evangelická farnost a pruská posádka (od 1741) nebyly otevřeny. Účet z roku 1737 sn. 32–36.
+7. **Hlohov, sv. Mikuláš.** Obě křestní řady a vložky v přesných oknech jsou prohlédnuté (č. 1166). Starší plán uvádí jako další prameny evangelickou farnost, pruskou posádku a účet z roku 1737 sn. 32–36. Před případným čtením ověřit ve zprávách a deníku jejich skutečné pokrytí.
 8. **Prausnitz, sňatky 1746–1749** (č. 672). **Preichau, sňatky 1726–1730.**
 9. **Evangelické knihy:** Schlichtingsheim (AP Zielona Góra, katalog zjištěn, snímky se neotevřely), Piskorsine od 1746 (nezjištěno). Revize 5 upozorňuje, že luterské matriky okolní šlechty se neuvažovaly (bratr Ernst Heinrich se ženil evangelicky).
 10. **Leubus, Raudten, Stroppen, Auras** – v revizi 7 jmenovány jako nečtené (Leubus nemá na FamilySearch sňatky ze 40. let).
@@ -668,3 +668,11 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Maximilián a Johanna.** Hledání konkrétních zveřejněných protějšků pro ČG-Cam H 4/H 6, pozůstalost V 157 i nezávislou reprodukci krehlavských oddavek bez nového osobního dokladu. Srovnána dosavadní evidence signatur a obrazů. Další cílená práce má sledovat příjemce dochované písemnosti nebo samostatnou přílohu, která může uvést osobní údaj.
 
 [Zpráva s výsledkem a dalším krokem](../2026-12-02-lesy-ucty-a-krajska-evidence/README.md#krajské-a-služební-prameny).
+
+### Doplněk 2. 12. 2026 (č. 1166–1170)
+
+- Hlohov D 227, starší okno a D 228, vložky už doložené 28. 11. Opakování v tomto kole z původně chybného údaje v C1.
+- Stínava D 1492, původní film 008241028. Doplněny čtené s. 134–143, 146–147 a 150–156. Radní Johann Bernhard byl pohřben 5. 2. 1741, 59 let. Jeho dcera Josefa Rozálie pokřtěna 15. 8. a pohřbena 18. 8. 1728. Křest dává částečně čitelné rodné příjmení matky Johanny Susanny. Totožnost Maximiliánovy ženy nepotvrzena.
+- Sonda Hoffinanz 1189 (Registratur 1741), N_6–N_15 na zobrazených částech bez shody. Shodný věk nejméně dvou ženichů na straně neodůvodňuje vyřazení Josefova věku při oddavkách.
+
+[Zpráva, přesné snímky a přepisy](../2026-12-02-stinava-razova-deti/README.md).

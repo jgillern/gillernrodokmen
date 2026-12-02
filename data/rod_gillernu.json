@@ -4206,6 +4206,33 @@
         }
       ]
     },
+    "johann_bernhard_nerlich_stinava": {
+      "jmeno": "Johann Bernhard Nerlich ze Stínavy",
+      "roky": "† pohřben 5. 2. 1741 ve věku 59 let",
+      "stav": "doc",
+      "vazba": "Otec Johanny Susanny Nerlichové ze Stínavy. Její totožnost s Maximiliánovou manželkou je otevřená.",
+      "fakta": [
+        "Při křtu dcery Charloty Juliany 17. 9. 1722 je uváděn jako radní a císařský výběrčí cla. Manželka je zapsána jako Johanna Susanna.",
+        "Dne 15. 8. 1728 byla pokřtěna jeho dcera Josefa Rozálie. U matky Johanny Susanny je uvedeno rodné příjmení Schl[…]schin (?), jeho úplné čtení potřebuje další doklad.",
+        "Josefa Rozálie byla pohřbena 18. 8. 1728 ve věku čtyř dnů. Otec byl pohřben ve Stínavě 5. 2. 1741 ve věku 59 let.",
+        "Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Otcem Johanny Nerlichové pokřtěné 5. 1. 1724 byl radní Johann Georg."
+      ],
+      "zaznamy": [
+        "z_1741_stinava_nerlich_johann_bernhard",
+        "n_1728_stinava_nerlich_josepha_rosalia",
+        "z_1728_stinava_nerlich_josepha_rosalia"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Stínava D 1492, s. 239, 18. 3. 1744 – Johanna, pozůstalá dcera radního",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZN-J"
+        },
+        {
+          "nazev": "Stínava D 1492, s. 32, 5. 1. 1724 – Johanna, dcera Johanna Georga Nerlicha",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38N-D?lang=en&i=162"
+        }
+      ]
+    },
     "christian_st_1643": {
       "jmeno": "Christian Giller starší",
       "roky": "* asi 1643 – † 7. 7. 1711 Dvorce (68 let)",
@@ -4219,12 +4246,12 @@
         "7. 9. 1705 byl ve Dvorcích svědkem na svatbě Marie Elisabeth, dcery poštmistra Franze Leopolda Gillera, s Martinem Maxmiliánem Sefftigem (?), hejtmanem šternberského panství.",
         "Jeho manželkou byla snad Anna Maria Gillerová, měšťanka, která zemřela ve Dvorcích roku 1741 ve věku 96 let.",
         "Městská kniha Dvorců 1697–1721: měl dva měšťanské domy a dva pivovary. 1699 prodal Seidlerovský dům ve městě (500 tolarů), 1700 koupil dům u Dolní brány (400 tolarů); 26. 2. 1708 ho prodal synovi Christianu mladšímu a 10. 7. 1710 přenechal hlavní dům ve městě s pivovary, koňmi a dobytkem synovi Franzi Ignatzovi za 1400 tolarů, s doživotním výměnkem pro sebe a manželku. Dědici jeho pohledávek byli synové Andreas, Christian, Franz Ignatz a Carl, dcery provdané Meerboth, Nebusch a další; vdova („die alte Christian Gillerin“) přijímala splátky ještě 1736. Franz Leopold Giller mezi jeho dědici není – jako purkmistr převody jen podepisoval.",
-        "Narozením (asi 1643) patří do generace synů kunčického rychtáře Christopha Gillera (Friedrich Wilhelm I., Christoph Heinrich); zda byl jedním z nich, zápisy neuvádějí.",
         "Zemřel ve Dvorcích 7. 7. 1711 ve věku 68 let.",
         "Kunčická gruntovní kniha: 1708 dostal dědický díl po otci, kunčickém rychtáři („dem Christian Güller auff Hoff“), 1717 už „Herrn Christian Güllerischen Erben“ a 1727 „der Fr: Christian Gillerin zu Hoff“ (vdova) – shodně s jeho úmrtím roku 1711 a s vdovou žijící ještě po roce 1730."
       ],
       "zaznamy": [
-        "o_1705_sefftig_gillerova"
+        "o_1705_sefftig_gillerova",
+        "j_1706_kuncice_dedici_rychtare_giller"
       ],
       "vztahy": [
         {

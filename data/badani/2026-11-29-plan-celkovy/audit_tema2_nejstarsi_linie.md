@@ -82,7 +82,7 @@ Pořadí podle splátek dědických dílů 1706–1714 (opakováno 1715–1724 a
 | – | Franciscus Antonius (19.–21. 9. 1684), Johann Christophorus (27. 7. 1687 – 6. 12. 1691) | č. 981 | – | 2. manželství, zemřeli malí |
 | ? | **Joannes** (Olomouc 1656–1659, „Moravus, Kuntzendorffensis“) | č. 978; ve stromu jako „Joannes (?)“ (č. 1007) | asi 1637–1640 | **mezi 10 dědici není** (Fable N4) → zemřel před 1701 nebo duchovní [H]; další osud nezjištěn (č. 1000, 1028) |
 
-[úsudek] Christoph Heinrich, Marianna a Christian (a možná Joannes) se narodili **před koupí rychty 1646** – tedy tam, kde rodina žila předtím; to je klíč k tématu 2. Pro Dvorce/Bílčice matriky před 1688 neexistují.
+[úsudek] Christoph Heinrich, Marianna a Christian (a možná Joannes) se pravděpodobně narodili **před koupí rychty 1646**. Jejich křest by mohl ukázat tehdejší bydliště rodiny. Datum koupě samo nerozhoduje o dřívějším bydlišti v Kunčicích. Pro Dvorce a Bílčice nejsou v těchto letech k dispozici křestní knihy.
 
 ### A5. Prameny, které rychtáře jmenují – přesné tvary jména
 
@@ -554,3 +554,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **MZA, D 1, sign. 96.** Katalog uvádí Lesy v seznamu míst k panstvím Šternberk a Karlovec. Otevření závěrečných listů podle foliace bylo jen přehledové. Jmenný oddíl Lesů nezjištěn, dočtený sn. 146 je závěrečný sumář.
 
 [Zpráva a výřezy](../2026-12-02-lesy-ucty-a-krajska-evidence/README.md).
+
+### Doplněk 2. 12. 2026 (č. 1171)
+
+- Razová Br IX 1, AS 2151, DGS 008018586, s. 191–202, sn. 97, 386, 98, 387, 99, 388, 100, 389, 101, 390, 102, 391. Nově 92 číslovaných křestních položek od 9. 6. 1641 do konce ročníku 1643. Pevná shoda na Christiana ani další dítě Christopha v přečteném rozsahu není. Kniha nemá zapsaný červenec 1642 mezi č. 26 a 27 na s. 197. Inkoust se místy překrývá.
+- Anna (6. 10. 1641) a Fridrich (5. 3. 1643) doplňují už doloženou Rosianu (1640), děti rychtáře Michaela Heroldta a Susanny. Karlovecký správce a jeho žena navazují na dřívější okruh svědků; vazba na Christophovu rodinu tím není doložena.
+- V profilu dvoreckého Christiana byl odstraněn rozpor mezi starší poznámkou o nejasném zařazení a doloženou dědickou splátkou z roku 1708. Stupeň jistoty profilu zůstává pravděpodobný.
+
+[Zpráva, snímky a přepisy](../2026-12-02-stinava-razova-deti/README.md).

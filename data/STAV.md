@@ -4,6 +4,12 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 2. 12. 2026 – Stínavští Nerlichové a Christianovo věkové okno (č. 1166–1171)
+
+- Ve Stínavě D 1492, s. 153, je pohřeb radního Johanna Bernharda Nerlicha 5. 2. 1741, 59 let. V křtu dcery Josefy Rozálie 15. 8. 1728 je zčásti čitelné rodné příjmení matky Johanny Susanny. Dcera pohřbena 18. 8. 1728. Totožnost kandidátky Johanny Susanny s Maximiliánovou ženou zůstává otevřená.
+- Opraveno pokrytí Hlohova. Kniha D 227 a všech pět vložek D 228 už byly čtené 28. 11. Stejná čísla věku dvou ženichů nedokládají opis. Josef má nadále dva neslučitelné zapsané věky.
+- Razová Br IX 1 s. 191–202, 92 jednotlivých křtů v části 1641 a v letech 1642–1643. Bez bezpečné shody na Christianův křest, červenec 1642 bez položky. Dva nové křty dětí rychtáře Heroldta. [Přepisy, snímky a další postup](badani/2026-12-02-stinava-razova-deti/README.md)
+
 ## ★ 2. 12. 2026 – Razová, Vítkov, Clannerovi a myslivny (č. 1144–1155)
 
 - **Christoph.** V nově otevřeném razovském filmu AS 2151 byly přečteny oddavky 1635–16. 3. 1646, celkem 93. Hledaný sňatek zatím nepotvrzen. Pohřby a křty ukazují dva různé rychtáře jménem Michael Heroldt, jeden † 28. 8. 1635, druhý doložen 20. 6. 1640. Ve Vítkově mají dva křty 1640 a 1641 výslovně Kuntzendorff.

@@ -1933,7 +1933,7 @@
     "druh": "O",
     "datum": "12. 6. 1786",
     "nazev": "Sňatek Josefa de Giller a Anny Kochové, Poděbrady",
-    "shrnuti": "12. 6. 1786, Poděbrady č. 2: pan Josef de Giller, syn pana Maximiliána de Giller, nejvyššího myslivce (nadlesního), katolík, 48 let (věk není samostatný údaj – na téže straně má 48 let i jiný ženich; podle úmrtí * asi 1746/47), svobodný – a Anna, dcera † Jakuba Kocha, katolička, 26 let (?) (* asi 1760), svobodná. Svědci Josef … Petzina (?) a … Dvorský (?). Oddal kaplan Josef Mathias (?). Tímto sňatkem byl legitimován syn František Josef (* 1785).",
+    "shrnuti": "12. 6. 1786, Poděbrady č. 2: pan Josef de Giller, syn pana Maximiliána de Giller, nejvyššího myslivce (nadlesního), katolík, zapsán věk 48 let, svobodný. V úmrtním zápisu z roku 1799 je věk 52 let. Anna, dcera † Jakuba Kocha, katolička, 26 let (?) (* asi 1760), svobodná. Svědci Josef … Petzina (?) a … Dvorský (?). Oddal kaplan Josef Mathias (?). Tímto sňatkem byl legitimován syn František Josef (* 1785).",
     "strana": "fol. 4, 3. zápis",
     "odkaz": "https://ebadatelna.soapraha.cz/d/11863/7"
   },
@@ -5454,5 +5454,59 @@
     "strana": "AS 2151, s. 184, sn. 382, zápis č. 6",
     "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXD-KSSW-V?view=explore",
     "pozn": "Druhé čtení potvrdilo Michaela Heroldta jako mlynáře a kmotra. Pracovně čtena příjmení rodičů a dalšího kmotra."
-  }
+  },
+ {
+  "klic": "z_1741_stinava_nerlich_johann_bernhard",
+  "druh": "Z",
+  "datum": "5. 2. 1741",
+  "nazev": "Pohřeb stínavského radního Johanna Bernharda Nerlicha",
+  "shrnuti": "Dne 5. února 1741 byl ve Stínavě pohřben Johann Bernhard Nerlich, zdejší radní, ve věku 59 let. Byl otcem Johanny Susanny Nerlichové, jedné z dosud neztotožněných kandidátek na manželku Maximiliána Gillera.",
+  "svazek": "steinau_d1492_8241028",
+  "strana": "D 1492, s. 153 vpravo, sn. 79, první položka roku 1741",
+  "pozn": "Věk 59 potvrzen srovnáním tvaru 9 ve vyšším zápisu s 8 ve věku 58 na s. 155. Datum je dnem pohřbu.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZY-3?lang=en&i=78"
+ },
+ {
+  "klic": "n_1728_stinava_nerlich_josepha_rosalia",
+  "druh": "N",
+  "datum": "15. 8. 1728",
+  "nazev": "Křest Josefy Rozálie Nerlichové ve Stínavě",
+  "shrnuti": "Josefa Rozálie byla dcera Johanna Bernharda Nerlicha, radního, a jeho manželky Johanny Susanny, rozené Schl[…]schin (?). Přečeteno je křestní datum. U příjmení matky zbývá ověřit prostřední část.",
+  "svazek": "steinau_d1492_8241028",
+  "strana": "D 1492, s. 56 vlevo, sn. 175, první zápis",
+  "pozn": "V zápisu je forma „Schl[…]schin“, pracovní čtení Schlimschin (?). Odlišná osoba od Johanny Nerlichové pokřtěné 5. 1. 1724, dcery Johanna Georga.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H388-D?lang=en&i=174"
+ },
+ {
+  "klic": "z_1728_stinava_nerlich_josepha_rosalia",
+  "druh": "Z",
+  "datum": "18. 8. 1728",
+  "nazev": "Pohřeb čtyřdenní Josefy Rozálie Nerlichové ve Stínavě",
+  "shrnuti": "Dne 18. srpna 1728 byla pohřbena Josefa Rozálie, čtyřdenní dcera zdejšího radního Johanna Bernharda Nerlicha. Shodné jméno i otec propojují zápis s jejím křtem 15. srpna.",
+  "svazek": "steinau_d1492_8241028",
+  "strana": "D 1492, s. 134 vlevo, sn. 214, čtvrtý zápis",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H382-F?lang=en&i=213"
+ },
+ {
+  "klic": "n_1641_razova_heroldt_anna",
+  "druh": "N",
+  "datum": "6. 10. 1641",
+  "nazev": "Křest Anny, dcery Michaela Heroldta a Susanny, v Razové",
+  "shrnuti": "Pokřtěna Anna, dcera razovského dědičného rychtáře Michaela Heroldta a Susanny. Mezi kmotry je Anna, manželka Johanna Hüttela (?), správce v Karlovci. Doklad upřesňuje okruh rychtářské rodiny spojené s Karlovcem.",
+  "svazek": "razova_br_ix_1",
+  "strana": "AS 2151, s. 191, sn. 97, zápis č. 26",
+  "pozn": "Úplný výčet kmotrů zůstává kvůli nejasnostem v jejich příjmeních pracovním podkladem. Uvádí se čitelná část záznamu.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXD-KS9M-T?view=explore&lang=en&groupId=TH-909-66979-54050-57"
+ },
+ {
+  "klic": "n_1643_razova_heroldt_fridrich",
+  "druh": "N",
+  "datum": "5. 3. 1643",
+  "nazev": "Křest Fridricha, syna Michaela Heroldta a Susanny, v Razové",
+  "shrnuti": "Pokřtěn Fridrich, syn dědičného rychtáře Michaela Heroldta a Susanny. Mezi kmotry je pravděpodobně Johann Hüttel, správce v Karlovci. Stejný pár je doložen roku 1640 u Rosiany a roku 1641 u Anny.",
+  "svazek": "razova_br_ix_1",
+  "strana": "AS 2151, s. 200, sn. 390, zápis č. 4",
+  "pozn": "Prosvítání inkoustu z protější strany zhoršuje čtení kmotrů. Uvádí se čitelná část záznamu.",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXD-KSS7-L?view=explore&lang=en&groupId=TH-909-66979-54050-57"
+ }
 ]

@@ -1174,7 +1174,9 @@
         "Vídeňský protokol o ohledání mrtvých (11. 8. 1762) potvrzuje úmrtí „Carl Joseph Freyherr“, dvorního rady ministeriální banko-deputace, v lichtenštejnském domě na Starém selském trhu ve věku 70 let; rodiště ani rodiče neuvádí.",
         "Katalog rakouského státního archivu: spis o potvrzení šlechtictví 25. 6. 1721 (RAA 143.33) obsahuje opis šlechtického listu z 20. 8. 1700 (pro bratry Christopha Heinricha a Friedricha Wilhelma I.) – otce nejmenuje; spis o rytířském stavu 17. 3. 1726 (RAA 143.35) obsahuje „ověřený opis nobilitace a udělení titulů 1707, 1721, 1722 a 1724“. Co je akt z roku 1707, zatím nevíme – mohl by se týkat jeho otce. Obsah spisů online není, jen náhledy erbů.",
         "19. 11. 1743 dostal jako dvorní komorní rada („B. v. Giller“) s Maxem Emanuelem v. Brandau, J. A. v. Füchslerem (?) a p. v. Sumerau komisní dekret projít 7 relací dvorské komise o vizitaci českých komorních panství a o „Einrichtung der Königl. Jägerey“ – zřízení královské myslivosti (Hoffinanz, Registratur 1743, kniha 1196, fol. 631r). 25. 12. 1743 pak vyšel nový stav úředníků a nová organizace myslivosti pro komorní panství Zbiroh, Brandýs, Poděbrady a Pardubice. Na těchto panstvích se roku 1750 objevuje jako myslivec Maximilián – vztah obou mužů z pramenů neplyne.",
-        "Na činnost jeho listopadové komise (19. 11. 1743) a prosincových dekretů bezprostředně navázal královský rozkaz z 29. 1. 1744 (ÖStA FHKA, Hoffinanz Registratur kniha 1201, fol. 34r), kterým Marie Terezie předala veškerá česká komorní panství a statky doživotně svému choti Františku Štěpánu Lotrinskému, velkovévodovi toskánskému, zpětně od 1. 1. 1744."
+        "Na činnost jeho listopadové komise (19. 11. 1743) a prosincových dekretů bezprostředně navázal královský rozkaz z 29. 1. 1744 (ÖStA FHKA, Hoffinanz Registratur kniha 1201, fol. 34r), kterým Marie Terezie předala veškerá česká komorní panství a statky doživotně svému choti Františku Štěpánu Lotrinskému, velkovévodovi toskánskému, zpětně od 1. 1. 1744.",
+        "Dne 30. 7. 1730 zřídil originální pergamenovou listinou (MZA Brno, E 5 Augustiniáni Šternberk, sign. E5-673-O2-162) věčnou nadaci 300 zlatých u šternberské kanonie na každoroční slavnou zádušní mši 22. dubna za své již zesnulé rodiče („Genitoribus meis“), již zesnulého bratra („Fratre meo charissimo“ – patrně Frantz Philipp, * 1709) a do budoucna i za sebe a své tehdy žijící sestry („Sororibus meis“). Listinu vlastnoručně podepsal a přivěsil k ní svou červenou voskovou pečeť — už k 30. 7. 1730 se v ní uvádí jako svobodný pán („liber Baro de Gillern“), císařský dvorní komorní rada („Cameræ Aulicæ Consiliarius“ – o 6 let dříve, než dokládaly vídeňské státní kalendáře od r. 1736!) a dvorní rada, ředitel kanceláře a pokladny knížete Josefa Jana Adama z Lichtenštejna.",
+        "Rukopis J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182r–182v, s ručně kresleným erbem) uvádí přesnou řadu jeho povýšení spolu s bratrancem Johannem Christophem (kterého Cerroni omylem nazývá bratrem): 4. 4. 1724 rakouský rytíř, 5. 5. 1725 český rytíř, 17. 3. 1727 (?) starý říšský rytíř Edler v. Giller, 21. 4. 1727 panský stav dědičných zemí, 4. 7. 1732 (Praha) český svobodný pán a 14. 1. 1733 zemská přísaha na Moravě; dále potvrzuje titul rady české kanceláře (1724), říšské kanceláře (1725), jmenování dvorním komorním radou na panské lavici roku 1729 (v přesném souladu s jeho šternberskou fundací z 30. 7. 1730!) a koupi Koryčan roku 1732."
       ],
       "vztahy": [
         {
@@ -1262,6 +1264,14 @@
         {
           "nazev": "Wiener Stadt- und Landesarchiv, Totenbeschauprotokoll 1762, 11. 8. (FamilySearch DGS 8463515, sn. 143)",
           "odkaz": "https://www.familysearch.org/search/catalog/22998"
+        },
+        {
+          "nazev": "MZA Brno, fond E 5 Augustiniáni Šternberk, sign. E5-673-O2-162 – nadační listina Karla Josefa z Gillernů 30. 7. 1730",
+          "odkaz": "https://www.mza.cz/aron/apu/198e5bec-b4fb-4a6d-8112-f2f0fae1c736"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "zaznamy": [
@@ -1273,7 +1283,13 @@
         "j_1725_hal_gillern_podpis",
         "j_1741_hf_karel_josef_hofkammerrat",
         "j_1743_hf_karel_josef_komise_ceska_myslivost",
-        "j_1744_hf_prevod_komornich_panstvi_lotrinsky"
+        "j_1744_hf_prevod_komornich_panstvi_lotrinsky",
+        "j_1730_sternberk_fundace_karel_josef",
+        "j_1730_sternberk_fundace_karel_josef_text",
+        "j_1730_sternberk_fundace_karel_josef_rub",
+        "j_1800_cerroni_giller_fol182r_a",
+        "j_1800_cerroni_giller_fol182r_b",
+        "j_1800_cerroni_giller_fol182v"
       ]
     },
     "kristian": {
@@ -1297,7 +1313,8 @@
         "Zemřel 25. 7. 1793 v Koryčanech (zámek č. 65) na mrtvici, ve věku 70 let, pohřben v rodinné kryptě.",
         "Manželka Karolina svobodná paní z Locella (z rodiny sestry vdovy po Karlu Josefovi) zemřela 31. 1. 1805 v Koryčanech ve věku 73 let; dcera Marie Josefa, pokřtěná 9. 7. 1767 u sv. Štěpána ve Vídni (Hyrtl uvádí chybně 1768), zdědila Koryčany.",
         "U Torgavy (1760) bojoval na rakouské straně proti rotě svého pruského bratrance Ernsta Heinricha – Maximiliánova bratra.",
-        "Gotha (1884) ho uvádí jako pradědečka Oswalda svobodného pána z Gillernů (* 1828 Goldberg). Propojení je nejisté. Jediný známý Kristiánův syn zemřel jako dítě a Koryčany zdědila dcera Marie Josefa."
+        "Gotha (1884) ho uvádí jako pradědečka Oswalda svobodného pána z Gillernů (* 1828 Goldberg). Propojení je nejisté. Jediný známý Kristiánův syn zemřel jako dítě a Koryčany zdědila dcera Marie Josefa.",
+        "Výpis z jeho moravského diplomu z 27. 3. 1764 v rukopisu J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182v, „Zweyte Branche“) uvádí 23 let vojenské služby od r. 1741, těžké zranění v bitvě u Torgavy (1760), odchod ze služby a udělení říšského a dědičného rytířství i moravského inkolátu 27. 3. 1764; správně vede jeho rodovou řadu od Christopha Gillera → Friedricha (1700) → podplukovníka Friedricha Wilhelma II. Na konci fol. 182r–182v jej Cerroni zároveň omylem zdvojil jako „syna“ Karla Josefa („Christian Fridrich † 1793“ × baronka v. Lovella, jediná dcera Maria Josepha provdaná za Constantina svob. pána Münch v. Bellinghausen)."
       ],
       "vztahy": [
         {
@@ -1348,6 +1365,10 @@
         {
           "nazev": "Kmenové listy pluku Alt-Königsegg (č. 54), 1750, FamilySearch DGS 7609292, sn. 265",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99VW-6GQ7"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "zaznamy": [
@@ -1360,7 +1381,8 @@
         "z_1771_korycany_gillern_antonia",
         "n_1773_gillern_carolus",
         "z_1783_gillern_karl_josef",
-        "j_1763_hkr_giller_christian_quittierung"
+        "j_1763_hkr_giller_christian_quittierung",
+        "j_1800_cerroni_giller_fol182v"
       ]
     },
     "matous": {
@@ -1551,7 +1573,8 @@
         "Ve Dvorcích u Bruntálu žili rychtářovi synové Christian st. († 1711) a poštmistr a purkmistr Franz Leopold – bratři Friedricha Wilhelma I. a Christopha Heinricha – se svými rodinami; jak s nimi souvisejí další dvorečtí Gillerové let 1688–1787 (krejčí, tkalci, farář Jan Karel), zatím nevíme.",
         "Erb Gillernů, jak ho ukazuje náhled z roku 1721 (potvrzení šlechtictví a polepšení erbu Karla Josefa, opírající se o list bratří z roku 1700), je téměř shodný s erbem Bartschů von Sternegg (šlechtictví 1695 pro Jiřího Antonína Bartsche): v obou je čtvrcený štít, v 1. a 4. modrém poli zlatá hvězda, ve 2. a 3. stříbrném poli červené šikmé břevno se třemi figurami – u Bartschů růže, u Gillerů lilie; shodná jsou i modro-zlatá a červeno-stříbrná přikryvadla a klenot s křídlem s hvězdou. Pokud podobu převzal už list z roku 1700, vycházel erb bratří z erbu matčina rodu – to by nepřímo podporovalo, že Christoph Heinrich byl stejně jako Friedrich Wilhelm I. synem Susanny Bartschové. Heinrich Honorius Bartsch von Sternegg byl roku 1718 kmotrem dcery Carla Heinricha, spolu s Friedrichem Wilhelmem I. Lilie mohou odkazovat ke jménu Lilienfeld.",
         "Bílčická gruntovní kniha jmenuje šest dědiců rychtáře Christopha Bartsche (Susannina bratra): vedle jeho dcer (výslovně „Magdalena, dcera zesnulého Christopha Bartsche“) je mezi nimi i „Herr von Sterneck“ – Georg Anton Bartsch (Pilnáček: 15 let v hlubčické městské radě; Modelhart ho jmenuje „Johann Anton“), roku 1695 povýšený „von Sternegg“. Byl tedy Christophovým synem, nebo zetěm (dědil snad za manželku Christinu; Pilnáček ho uvádí jako rodáka z Hlubčic) – v obou případech blízkým příbuzným Friedricha Wilhelma I. Gillera; ten byl roku 1700 rovněž v Hlubčicích (křest syna Johanna Petera 31. 1. 1700). Shodný erb obou rodů i kmotrovství jeho syna Heinricha Honoria u vnučky Christopha Heinricha (1718) tak mají přirozené vysvětlení: Gillernové a Bartschové von Sternegg byli blízcí příbuzní po Susanně.",
-        "Roku 1706 vyplácí kunčická gruntovní kniha dědický díl po rychtáři „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern in Schlesien“ – tím je doloženo, že Christoph Heinrich byl synem kunčického rychtáře. Mezi dalšími dědici jsou Friedrich Wilhelm von Güller, Christian ve Dvorcích a poštmistr Franz Leopold."
+        "Roku 1706 vyplácí kunčická gruntovní kniha dědický díl po rychtáři „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern in Schlesien“ – tím je doloženo, že Christoph Heinrich byl synem kunčického rychtáře. Mezi dalšími dědici jsou Friedrich Wilhelm von Güller, Christian ve Dvorcích a poštmistr Franz Leopold.",
+        "Zásadní pramen z doby kolem r. 1800 – rukopis J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182r–182v, s ručně kresleným erbem) – odhaluje původ pověstí pozdějšího rodopisu z r. 1884 (podplukovník pluku Wrbna u Bruntálu 1620/21, rytmistr pod plukem Gallas) přímo v diplomech Karla Josefa z let 1724–1732, zatímco oddíl „Zweyte Branche“ z diplomu 27. 3. 1764 zachycuje skutečnou generační řadu od Christopha Gillera → synů Friedricha a Christopha Heinricha (1700). O opavských Gillerech z Lilienfeldu (1568) se nezmiňuje žádný z diplomů."
       ],
       "vztahy": [
         {
@@ -1659,6 +1682,10 @@
         },
         {
           "nazev": "J. Siebmacher, Der Adel von Oesterreichisch-Schlesien (1885), s. 21 (Giller), s. 115 (Bartsch von Sternegg)"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "prima": true,
@@ -1666,7 +1693,10 @@
         "n_1705_preichau_giller_kmotr",
         "n_1719_giller_maximilian",
         "n_1724_giller_johann_friedrich",
-        "j_1777_hlohov_zavet_rache"
+        "j_1777_hlohov_zavet_rache",
+        "j_1800_cerroni_giller_fol182r_a",
+        "j_1800_cerroni_giller_fol182r_b",
+        "j_1800_cerroni_giller_fol182v"
       ]
     },
     "bedrich": {
@@ -1734,7 +1764,8 @@
         "Roku 1719 byl v Krehlau kmotrem našeho Maximiliána, syna svého synovce Carla Heinricha.",
         "Rok úmrtí 1728 se uvádí bez dobového dokladu. Sinapiova zpráva se vztahuje k roku 1723. Při sňatku syna 5. 2. 1743 je Friedrich Wilhelm I. výslovně zesnulý.",
         "Jeho syn Johann Carl Ludwig se 5. 2. 1743 oženil v Trachenbergu (Żmigród) s Johannou Leonorou, dcerou zesnulého radního města Winzig Johanna Carla Eberta (?); otec je v zápisu „weyland“ (zesnulý) rytíř Friedrich Wilhelm von Giller, bývalý císařsko-královský účetní a rada.",
-        "21. 1. 1687 se v Hořejších Kunčicích (farnost, k níž patřily i vsi karlovského panství) vdávala „Jungfrau Mariana deß Edell Vesten Herrn Fridrich Gillers wohl verordneten Herrn Ambtmanns bey Carlsberg Eheleibliche Tochter“ za Michaela Roßmanka (?), vdovce a svobodného dvořáka z Razové (?). Místo správcovy služby čte projekt jako Carlsberg (Karlovec; v kmenových listech jeho syna Friedricha Wilhelma II. „Carlsburg in Mähren“). Pokud jde o dceru Friedricha Wilhelma I., narodil se on nejspíš už kolem roku 1640–1645, ne 1651 (Hořejší Kunčice, Dv IV 1, oddaní, sn. 5)."
+        "21. 1. 1687 se v Hořejších Kunčicích (farnost, k níž patřily i vsi karlovského panství) vdávala „Jungfrau Mariana deß Edell Vesten Herrn Fridrich Gillers wohl verordneten Herrn Ambtmanns bey Carlsberg Eheleibliche Tochter“ za Michaela Roßmanka (?), vdovce a svobodného dvořáka z Razové (?). Místo správcovy služby čte projekt jako Carlsberg (Karlovec; v kmenových listech jeho syna Friedricha Wilhelma II. „Carlsburg in Mähren“). Pokud jde o dceru Friedricha Wilhelma I., narodil se on nejspíš už kolem roku 1640–1645, ne 1651 (Hořejší Kunčice, Dv IV 1, oddaní, sn. 5).",
+        "Rukopis J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182r–182v) jej zachycuje jak na okraji fol. 182r („Friedrich Wilhelm advocatus“ povýšený s bratrem Christophem Heinrichem roku 1700 do českého šlechtického stavu), tak v oddílu „Zweyte Branche“ z diplomu 27. 3. 1764 (syn Christopha Gillera, otec podplukovníka Friedricha Wilhelma II.)."
       ],
       "vztahy": [
         {
@@ -1780,6 +1811,10 @@
         },
         {
           "nazev": "Křty Preichau 1696–1750 (katolická matrika, FamilySearch, film 8218293)"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "zaznamy": [
@@ -1791,7 +1826,9 @@
         "o_1723_giller_mohr",
         "o_1743_trachenberg_giller_ebert",
         "z_1747_trachenberg_gyllar_johanna_charlotta",
-        "o_1687_kuncice_mariana_giller"
+        "o_1687_kuncice_mariana_giller",
+        "j_1800_cerroni_giller_fol182r_b",
+        "j_1800_cerroni_giller_fol182v"
       ]
     },
     "fw2": {
@@ -1808,7 +1845,8 @@
         "Zemřel 6. 4. 1750 – podle kartotéky důstojníků vídeňského Kriegsarchivu (karta „Giller Friedrich Wilhelm, von“, 43. pěší pluk, major a podplukovník 1741–1750: „gestorben 6.4.1750“, odkaz na kmenový list 1750 II z Itálie). Shoduje se s tím, že od 7. 4. 1750 místo zastával jiný podplukovník a 5. 5. 1750 řešila Dvorská válečná rada ochranu vdovy a dětí. Gothajský kalendář (1884, s. 276) uvádí rok 1751 a Lucemburk.",
         "V červnu 1752 požádal o vyřízení otcovy pozůstalosti Friedrich, bývalý nadporučík Platzova pluku. Dne 18. 7. 1752 žádal o tutéž pozůstalost nadporučík Christian Giller od pluku Sincère. Protokol z 28. 8. 1752 jmenuje podplukovníka Friedricha Wilhelma von Giller. Friedrich byl velmi pravděpodobně starší syn a dědic.",
         "Gothajský kalendář uvádí manželku Annu Marii a syna Kristiána Matyáše Antonína narozeného roku 1723 v Lodi. Kmenové listy z let 1742–1749 podplukovníka označují jako svobodného. Zápis jeho stavu z března 1750 je opravený a čte se nejistě. V květnu 1750 se v pozůstalostním jednání mluví o vdově.",
-        "V únoru 1750 v Lucemburku kmotroval synovi mladšího Friedricha (Wilhelma) von Giller, bývalého důstojníka Platzova pluku, a Heleny Delomme. Tento důstojník je velmi pravděpodobně Friedrich, který roku 1752 jednal o otcově pozůstalosti."
+        "V únoru 1750 v Lucemburku kmotroval synovi mladšího Friedricha (Wilhelma) von Giller, bývalého důstojníka Platzova pluku, a Heleny Delomme. Tento důstojník je velmi pravděpodobně Friedrich, který roku 1752 jednal o otcově pozůstalosti.",
+        "Podle výpisu z moravského diplomu syna Kristiána Matyáše z 27. 3. 1764 u J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182v, „Zweyte Branche“) byl Friedrich Wilhelm (syn Friedricha) v roce 1715 hejtmanem, od r. 1719 majorem a od r. 1721 až do smrti podplukovníkem."
       ],
       "vztahy": [
         {
@@ -1874,12 +1912,17 @@
         {
           "nazev": "Kartei für Musterlisten und Standestabellen 1740–1820, karta Giller Friedrich Wilhelm von (FamilySearch DGS 7683698, sn. 139)",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T5-B361"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "zaznamy": [
         "n_1688_giller_friedrich_wilhelm",
         "j_1750_ir43_giller_fw",
-        "n_1750_lux_giller_fw"
+        "n_1750_lux_giller_fw",
+        "j_1800_cerroni_giller_fol182v"
       ]
     },
     "johann_christoph": {
@@ -1898,7 +1941,8 @@
         "4. 6. 1732 získal spolu s bratrancem Karlem Josefem český stav svobodných pánů.",
         "Rettkau zůstalo „rodovým sídlem“ – ještě roku 1792 se jeho vnučka, kanovnice Maria Josepha svobodná paní von Giller, psala „z dědova rodového sídla Rettkau“.",
         "Z jeho linie pocházejí svobodní páni z Gillernů na Polnisch-Gandau u Vratislavi.",
-        "Nejspíš on je „Perill. Joannes de Giller eques, Silesius, Preichensis“, zapsaný na olomoucké univerzitě 17.–18. 12. 1698 (Matrika olomoucké univerzity, edice 2023)."
+        "Nejspíš on je „Perill. Joannes de Giller eques, Silesius, Preichensis“, zapsaný na olomoucké univerzitě 17.–18. 12. 1698 (Matrika olomoucké univerzity, edice 2023).",
+        "Podle J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182r) sloužil jako kornet u falckraběcích kyrysníků (Pfalzgraf Curassier), poté 10 let jako poručík a rytmistr v taženích v Uhrách a v Říši, odešel ze služby a stal se slezským deputátem hlohovského knížectví; roku 1724 držel rod v Hlohovsku královská léna Ratkau, podíl Heydmost (Priedemost?) a les Petersheyden. Povýšen společně s bratrancem Karlem Josefem (4. 4. 1724 – 4. 7. 1732 český svobodný pán; Cerroni je omylem řadí jako bratry)."
       ],
       "vztahy": [
         {
@@ -1953,6 +1997,10 @@
         {
           "nazev": "Matrika olomoucké univerzity, edice s. 256, č. 7680",
           "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf#page=256"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "zaznamy": [
@@ -1963,7 +2011,9 @@
         "o_1742_rettkau_friderica_giller_unruh",
         "n_1718_preichau_maria_anna_friderica",
         "n_1721_preichau_maria_barbara_francisca",
-        "n_1744_schabenau_unruh_johann_anton"
+        "n_1744_schabenau_unruh_johann_anton",
+        "j_1800_cerroni_giller_fol182r_a",
+        "j_1800_cerroni_giller_fol182r_b"
       ]
     },
     "joseph_anton": {
@@ -2268,7 +2318,9 @@
         "Ve stejné době žil Franz Leopold von Giller, zemský písař minstrberského knížectví a frankensteinského obvodu. Sinapius ho uvádí jako syna Friedricha Wilhelma I. Souběh úřadů a odlišná jména manželek ukazují spíše na dva muže.",
         "Ve Dvorcích mu 9. 7. 1706 zemřela dcerka Maria Johanna, krátce po křtu (Dv I 1, str. 5).",
         "Věkově se neslučuje s měšťanem z domu č. 31 pohřbeným roku 1771. Případný pozdější sňatek s Elisabeth zůstává otevřený, protože se u jejího manžela roku 1716 také dokládá jméno Leopold.",
-        "Kunčická gruntovní kniha: 11. 1. 1701 pečetil smlouvu o prodeji rychty na straně prodávajícího otce jako „Frantz Leopold“; 1713 dostal dědický díl po otci („dem H: Frantz Leopold Güller“), 1715 přes něj („zu Handen des H: Postmeister von Hoff“) bratr Christoph. Roku 1724 už nežil – nový rychtář dlužil propadlý díl „Herrn Postmeistern … dessen hinterbliebenen Erben“; 1735 „Herrn Leopold Güllern, gewesten Postmeistern in Hoff“."
+        "Kunčická gruntovní kniha: 11. 1. 1701 pečetil smlouvu o prodeji rychty na straně prodávajícího otce jako „Frantz Leopold“; 1713 dostal dědický díl po otci („dem H: Frantz Leopold Güller“), 1715 přes něj („zu Handen des H: Postmeister von Hoff“) bratr Christoph. Roku 1724 už nežil – nový rychtář dlužil propadlý díl „Herrn Postmeistern … dessen hinterbliebenen Erben“; 1735 „Herrn Leopold Güllern, gewesten Postmeistern in Hoff“.",
+        "Dne 30. 7. 1730 zřídil jeho syn Karel Josef svob. pán z Gillernů pergamenovou listinou (MZA Brno, E 5 Augustiniáni Šternberk, sign. E5-673-O2-162) věčnou nadaci 300 zlatých na výroční zádušní mši každoročně 22. dubna za své již zesnulé rodiče („Genitoribus meis“), již zesnulého bratra („Fratre meo charissimo“ – Frantze Philippa, † 1724–1730) a za sebe i sestry. Datum 22. dubna nápadně odpovídá 3 dnům před pohřbem vdovy Susanny ve Dvorcích (25. 4. 1724) [úsudek].",
+        "Podle diplomového podání zachyceného J. P. Cerronim (MZA Brno, G 10, Cerr I, č. 39, fol. 182r) byl Franz Leopold za uherského povstání tehdejším moravským zemským hejtmanem hrabětem z Oppersdorfu opakovaně vysílán k císařské generalitě v Uhrách."
       ],
       "vztahy": [
         {
@@ -2296,6 +2348,14 @@
         {
           "nazev": "Zeitschrift des Vereines für die Geschichte Mährens und Schlesiens 12 (1908), dějiny Dvorců podle obecních účtů, s. 33, 41, 42, 46 (Česká digitální knihovna)",
           "odkaz": "https://sbc.org.pl/Content/923172/PDF/B%C5%9A-III4206-1908-01_04.pdf#page=49"
+        },
+        {
+          "nazev": "MZA Brno, fond E 5 Augustiniáni Šternberk, sign. E5-673-O2-162 – nadační listina Karla Josefa z Gillernů 30. 7. 1730",
+          "odkaz": "https://www.mza.cz/aron/apu/198e5bec-b4fb-4a6d-8112-f2f0fae1c736"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
       ],
       "zaznamy": [
@@ -2305,7 +2365,10 @@
         "n_1709_giller_frantz_philipp",
         "o_1712_knapp_gillerova",
         "n_1706_dvorce_giller_maria_johanna",
-        "j_1724_dvorce_prodej_posty_karel_josef"
+        "j_1724_dvorce_prodej_posty_karel_josef",
+        "j_1730_sternberk_fundace_karel_josef",
+        "j_1730_sternberk_fundace_karel_josef_text",
+        "j_1800_cerroni_giller_fol182r_b"
       ]
     },
     "magdalena_1692": {
@@ -2806,15 +2869,18 @@
     },
     "frantz_philipp_1709": {
       "jmeno": "Frantz Philipp Giller",
-      "roky": "křest 2. 5. 1709 Dvorce",
+      "roky": "křest 2. 5. 1709 Dvorce – † mezi 15. 2. 1724 a 30. 7. 1730",
       "stav": "doc",
       "vazba": "Syn Franze Leopolda Gillera, měšťana, poštmistra a purkmistra ve Dvorcích u Bruntálu, a Susanny; Franz Leopold byl syn kunčického rychtáře, bratr Friedricha Wilhelma I. a Christopha Heinricha – prastrýc Carla Heinricha, otce našeho předka Maximiliána.",
       "fakta": [
         "Pokřtěn 2. 5. 1709 ve Dvorcích u Bruntálu jako syn pana Frantze Leopolda Gillera, poštmistra, a Susanny. Kmotry byli Matthäus Zimer a Rosina, manželka Heinricha Mayera.",
-        "Je nejmladším známým dítětem Franze Leopolda; jeho další osud neznáme."
+        "V kupní smlouvě z 15. 2. 1724 (prodej otcovského poštovního domu ve Dvorcích) je ještě živ — dům byl původně určen jemu a zvažoval se pro něj i duchovní stav.",
+        "V nadační listině staršího bratra Karla Josefa svob. pána z Gillernů ze 30. 7. 1730 pro šternberské augustiniány (MZA Brno, E5-673-O2-162) je bratr („Fratre meo charissimo“, jednotné číslo) zapsán již jako zesnulý vedle obou rodičů. Zemřel tedy mladý mezi 15. 2. 1724 a 30. 7. 1730 (ve věku 14–21 let)."
       ],
       "zaznamy": [
-        "n_1709_giller_frantz_philipp"
+        "n_1709_giller_frantz_philipp",
+        "j_1724_dvorce_prodej_posty_karel_josef",
+        "j_1730_sternberk_fundace_karel_josef"
       ],
       "vztahy": [
         {
@@ -2826,6 +2892,10 @@
         {
           "nazev": "Matrika fary Dvorce Dv I 1 (ZA Opava), křty 1709, s. 37, snímek 39",
           "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=39&myEntityUuid=be96a71e-f13c-102f-8255-0050568c0263&myImageUuid=07bc7cd7a6764bd8b9bc7d38c2f6d5e3"
+        },
+        {
+          "nazev": "MZA Brno, fond E 5 Augustiniáni Šternberk, sign. E5-673-O2-162 – nadační listina Karla Josefa z Gillernů 30. 7. 1730",
+          "odkaz": "https://www.mza.cz/aron/apu/198e5bec-b4fb-4a6d-8112-f2f0fae1c736"
         }
       ]
     },
@@ -5294,7 +5364,8 @@
         "Eleonora nebyla připuštěna k dědictví po otci; roku 1728 žila se sestrou Franziskou „v hluboké chudobě“ ve Frankfurtu (Ompteda).",
         "Německá Wikipedie k němu uvádí další údaje – narození 1673, účast v bitvách u Zenty a u Ambergu (1703), uherský stav svobodných pánů a magnátů 1707, sňatek 1704, statky v Taunusu od 1715 a úmrtí 1727 – a jako zdroj cituje Gensickeho; ten ale tyto údaje neobsahuje. Jsou proto nejisté.",
         "Jeho děti neznáme; podle rodokmenu J. Ksíra měl dceru Marii Karolínu provdanou za Ferdinanda Augustina von Langenthal (nedoloženo).",
-        "Dřívější domněnka, že byl otcem našeho Maximiliána, padla: Maximilián byl synem Carla Heinricha von Giller (křest 1719 v Krehlau)."
+        "Dřívější domněnka, že byl otcem našeho Maximiliána, padla: Maximilián byl synem Carla Heinricha von Giller (křest 1719 v Krehlau).",
+        "Rukopis J. P. Cerroniho (MZA Brno, G 10, Cerr I, č. 39, fol. 182v) jej výslovně řadí k tomuto rodu jako majora „Niclas v. Giller“, kterého císař Josef I. (1705–1711) povýšil do uherského stavu svobodných pánů („Hungarischer Freyherrnstand“)."
       ],
       "vztahy": [
         {
@@ -5322,7 +5393,14 @@
         },
         {
           "nazev": "SOA Plzeň (Porta fontium), Cheb – sv. Mikuláš 005, 006, 056; Vřeskovice 02, 03"
+        },
+        {
+          "nazev": "MZA Brno, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
         }
+      ],
+      "zaznamy": [
+        "j_1800_cerroni_giller_fol182v"
       ]
     },
     "moritz_eduard": {

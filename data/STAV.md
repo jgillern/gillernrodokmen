@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 2. 12. 2026 – MZA Brno `T2-23` splněno: Fundace Karla Josefa (30. 7. 1730) a J. P. Cerroni „v. Giller Freyherrn“ (fol. 182r–182v, č. 1125–1126)
+Podrobnosti, doslovné přepisy, překlady a celkové snímky jsou ve zprávách [Fundace 1730](badani/2026-12-02-mza-fundace-karel-josef-1730/README.md) a [Cerroni](badani/2026-12-02-mza-cerroni-giller-freyherrn/README.md) a v deníku č. 1125–1126. Všech 6 celkových obrázků je nahráno k přímým předkům i profilům.
+
+- **★ Cíl 3 (*von Lilienfeld*) fakticky rozhodnut proti přímé vazbě (`<5 %` `[úsudek]`):** v celém hesle J. P. Cerroniho (`G 10, Cerr I, č. 39`, fol. 182r–182v), které shrnuje rodové diplomy z let **1700, 1724–1732 i 1764** a obsahuje ručně kreslený čtvrcený erb `giller`, **nepadá jediné slovo o Opavě, Matouši Gillerovi, *von Lilienfeld* ani r. 1568**.
+- **★ Cíl 2 – odhalen 18. stol. původ pověstí z rodopisu 1884:** diplomy Karla Josefa z let 1724–1732 (fol. 182r) už obsahují motiv podplukovníka *Christopha Heinricha* v pluku *Wrbna* u **Bruntálu (*Freudenthal*) 1620/21** a syna *Johanna Christopha* (10 let pod *Gallasem*), zatímco oddíl **`Zweyte Branche`** z diplomu Kristiána Matyáše **27. 3. 1764** (fol. 182v) uchovává skutečný generační sled přímo od **`Christopha Gillera`** (*Ferdinand III.*) → synů **`Fridricha` a `Christopha Heinricha` (1700)** → **`Fridricha Wilhelma II.`** (1715/1719/1721) → **`Christiana Mathea`** (23 let voják, raněn u Torgavy, 27. 3. 1764).
+- **Pergamenová fundace Karla Josefa ze 30. 7. 1730 (`E5-673-O2-162`, Šternberk):** celá listina se všemi 3 přivěšenými pečetěmi, detail textu s vlastnoručním podpisem i rub nahrány k osobám (`karel_josef`, `franz_leopold`, `frantz_philipp_1709`); Karel Josef už k 30. 7. 1730 císařským dvorním komorním radou (Cerroni fol. 182r to nezávisle potvrzuje rokem **1729**!), bratr **Frantz Philipp** (* 1709) prokazatelně zemřel mezi 15. 2. 1724 a 30. 7. 1730, výroční mše 22. dubna odpovídá 3 dnům před pohřbem matky Susanny 25. 4. 1724 `[úsudek]`.
+- **Další ověřené detaily u Cerroniho:** přesná data povýšení Karla Josefa a Johanna Christopha (4. 4. 1724 – 4. 7. 1732 – 14. 1. 1733), koupě Koryčan 1732, hlohovská léna 1724 (*Ratkau, Heydmost, Petersheyden*), *Franz Leopold* vysílán hr. Oppersdorfem do Uher, a major **`Niclas v. Giller`** (uherský baron od Josefa I., 1705–1711). Krok **`T2-23`** přesunut do `historie.md`.
+
+
 ## ★ 1. 12. 2026 (2. kolo) – Revize scénářů, moravská lánová vizitace 1656–1678, Poděbrady 1808/1810, Hodkov/Kácov/Smrkovice a Lilienfeldové (č. 1122–1124)
 Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-revize-scenaru-podebrady-hodkov-lanova-vizitace/README.md) a v deníku č. 1122–1124 (3 nové ověřené primární záznamy zapsány do `zaznamy.json`).
 

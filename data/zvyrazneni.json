@@ -5644,5 +5644,77 @@
     ],
     "status": "ok",
     "note": ""
+  },
+  "j_1730_sternberk_fundace_karel_josef": {
+    "boxes": [
+      [
+        0.01,
+        0.02,
+        0.99,
+        0.98
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "j_1730_sternberk_fundace_karel_josef_text": {
+    "boxes": [
+      [
+        0.01,
+        0.02,
+        0.99,
+        0.98
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "j_1730_sternberk_fundace_karel_josef_rub": {
+    "boxes": [
+      [
+        0.01,
+        0.02,
+        0.99,
+        0.98
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "j_1800_cerroni_giller_fol182r_a": {
+    "boxes": [
+      [
+        0.01,
+        0.02,
+        0.99,
+        0.98
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "j_1800_cerroni_giller_fol182r_b": {
+    "boxes": [
+      [
+        0.01,
+        0.02,
+        0.99,
+        0.98
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "j_1800_cerroni_giller_fol182v": {
+    "boxes": [
+      [
+        0.01,
+        0.02,
+        0.99,
+        0.98
+      ]
+    ],
+    "status": "ok",
+    "note": ""
   }
 }

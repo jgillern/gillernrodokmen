@@ -1880,5 +1880,19 @@
     "svazek": "Hoffinanz Registratur 1744, protokol kniha 1201 (rejstřík kniha 1202)",
     "popis": "Protokol dvorské komory 1744, řada Registratur; fol. 34r = sn. 34 (pg=33).",
     "url": "https://library.hungaricana.hu/en/view/FHKA_HF_1201_1744R_prot/"
+  },
+  "mza_e5_673_fundace_1730": {
+    "archiv": "Moravský zemský archiv v Brně, fond E 5 – Augustiniáni Šternberk, sign. E5-673-O2-162",
+    "portal": "MZA Brno ARON",
+    "svazek": "Pergamenová nadační listina Karla Josefa svob. pána z Gillernů pro šternberskou kanonii, 30. 7. 1730",
+    "popis": "2 skeny (líc se 3 přivěšenými voskovými pečetěmi v dřevěných pouzdrech a rub se signaturou E5-673-O2-162 a rokem 1730); latinsky, s vlastnoručními podpisy šternberské kapituly a Karla Josefa z Gillernů.",
+    "url": "https://www.mza.cz/aron/apu/198e5bec-b4fb-4a6d-8112-f2f0fae1c736"
+  },
+  "mza_g10_cerr1_39": {
+    "archiv": "Moravský zemský archiv v Brně, fond G 10 – Sbírka rukopisů (J. P. Cerroni), Cerr I, č. 39",
+    "portal": "MZA Brno ARON",
+    "svazek": "J. P. Cerroni: Svazek II. C–H (moravská šlechta, kolem 1800), heslo „v. Giller Freyherrn“ fol. 182r–182v",
+    "popis": "337 skenů; fol. 180 je nepříbuzný rod Gilleis Freyherrn; heslo „v. Giller Freyherrn“ (s ručně kresleným erbem) zabírá fol. 182r–182v a shrnuje diplomy z let 1700, 1724–1732 a 1764.",
+    "url": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
   }
 }

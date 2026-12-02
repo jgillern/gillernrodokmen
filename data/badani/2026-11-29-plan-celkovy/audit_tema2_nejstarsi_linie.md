@@ -183,7 +183,7 @@ Metoda: **R** = jen rejstřík/index, **S** = souvislé čtení, **V** = výběr
 | Kunčice sirotčí (VS Karlovec inv. 25), DGS 7253613 | 1587–1809 | rejstřík sn. 3–6; sn. 4–99 všechny (něm. přípisy po 1646 v plném rozlišení); sn. 106–114 celé; 120–143; 144–278 jen rejstřík a sondy | koupě 1646, 1665, 1688; Giller před 1646 ne; 1629 Michel Bartsch (½ lánu, Kunčice), Simon Bartsch; 1592 fojt Šimek Tomeček | 989 |
 | Kunčice gruntovní „Anno 1664“, DGS 7253013 | 1664 (kat. 1637)–1808 | sn. 3–15 celé, 16–18, 20 část.; **19, 21–356 nečteno** | 1701–1736; opisy převodů 1637–1664 podle rejstříku v knize nejsou | 989, 1004 |
 | Beroun – kniha smluv kupních panství dvoreckého a berounského (inv. 19, sign. 6093), DGS 7253594 | 1594–1658 | hlavní rejstřík sn. 3; Kunčice rejstřík sn. 407–410 + fol. 573 (1640); Bílčice rejstřík sn. 178–180 + zápisy 1594–1651 **celé** (sn. 181–222); rejstříky Herzogwald, Raudenberg, Christdorf, Stará Libavá, Mejwald, Křišťanovice, Rejchartice, Medlice, Gerhartice; Karlsberg sn. 495–497; Beroun město sn. 4–8 (nadpisy); **Ondrášov sn. 9–31 celé**; oddíl Dvorce prázdný | Giller ani tvary jména nikde; Borž/Bartsch v Bílčicích; Bartschové fojty v Ondrášově 1617–1645 | 1004, 1015, 1026, 1030 |
-| Bílčice sirotčí (inv. 20), DGS 7253597 | 1588–1808 | W4–W149 nadpisy; **W11–W48 celé, W55–W92 celé**; W93–W99 přehled; W142–W146 celé; W150–W207 přehled; W208–W293 namátkou | Lorentz Bartsch rychtářem 1628, 1629, 1634, 1635; výbava/sňatek Susanny ne; Giller před 1646 ne; pozůstalost Lorentze v knize není | 989, 992, 994, 1003, 1015, 1026 |
+| Bílčice sirotčí (inv. 20), DGS 7253597 | 1588–1808 | W4–W149 nadpisy; **W4–W49, W51–W92 čtené** (W4–W10 a W46–W49, W51–W54 v č. 1003); W50 přípravné rubriky; W93–W99 přehled; W142–W146 celé; W150–W207 přehled; W208–W293 namátkou | Lorentz Bartsch rychtářem 1628, 1629, 1634, 1635; výbava/sňatek Susanny nenalezeny; Giller před 1646 nenalezen; pozůstalost Lorentze v knize není | 989, 992, 994, 1003, 1015, 1026, 1156 |
 | Bílčice gruntovní (inv. 32), DGS 7254148 | 1651–1805 | sn. 2–15 souvisle, 16–21 přehled, 19 obě strany | prodej 1651 Lorentz → syn Christoph; splátky Susanně 1672–1682; 6 dědiců 1700 | 994, 1003 |
 | Medlice gruntovní (inv. 39), DGS 7253014 | ~1651–1805 | rejstřík sn. 3–10, fol. 1; **tělo 11–237 nečteno** | Giller ne | 1004 |
 | Medlice sirotčí, DGS 7254241 | 1588–1804 | sn. 3–5, 40–92 nadpisy, fol. 68, 71, 95–96; **93–153 nečteno** | Giller ne; Lorentz Bartsch žije 7. 1. 1665 | 1004 |
@@ -538,3 +538,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **Držitelé razovské rychty.** Berger 1906, s. 267–270, ve skutečně čteném původním tisku uvádí posloupnost Keller → Scholz → Martin Herold (1596) a titul komorní vsi roku 1607. Určen fond Vs Krnov, NAD 189, původní gruntovní kniha a Kellerův cíl zůstávají otevřené.
 
 [Zpráva, přepisy a výřezy](../2026-12-02-razova-klanner-bychory/README.md).
+
+### Doplněk 2. 12. 2026 (č. 1156–1158)
+
+- **Bílčice DGS 7253597.** W49 a W51–W54 již čtené v č. 1003, dříve vynechané v tabulce B2. W50 při nové kontrole obsahoval přípravné rubriky. W93–W99 byly dosud prohlédnuty přehledově a zachycují léta po koupi kunčické rychty, zhruba 1664–1680. Rozlišení dvou Lorentzů v roce 1619 je starší zjištění.
+- **Lesy, DGS 7253594.** Rejstřík sn. 232–233 již čtený v č. 1015. Nově sn. 257 vlevo, fol. 417v, prodej Lusertova gruntu 5. 10. 1640 s výslovným odkazem na nový gruntovní svazek a se jménem kupujícího. Sn. 243 vpravo a 249 vlevo, fol. 404r–v, prodej Michelu Hampelovi 10. 8. 1630 a jeho bratr Simon. Sondy sn. 238, 248, 250, 258 a 263. Nový doklad o Christophovi ani ztotožnění jmenovců se nezískaly.
+- **Lesy, DGS 7253626.** Vedle dříve otevřené karty je online dostupný obraz svazku. Nově sn. 4–6, zápisy 1700–1711. Hledaný převod z roku 1640 se zatím v tomto svazku nepodařilo lokalizovat.
+
+[Zpráva, přepisy a výřezy](../2026-12-02-cilene-prameny/README.md).

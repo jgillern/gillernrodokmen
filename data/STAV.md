@@ -4,6 +4,14 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 2. 12. 2026 – Horní Krehlau, Josef dvorník a Razová před koupí kunčické rychty (č. 1130–1143)
+
+- **Horní Krehlau.** Dobový tisk jmenuje držitele Wostrowského a jeho bratra, řeholníka v Leubusu. Pruský inventář č. 1303 potvrzuje, že Wostrowsky žádal o prodej právě leubušskému klášteru. Vratislavský soupis klášterních listin `82/167/0/1/89` má 323 skenů. Smlouva, výsledek žádosti a případná jména Gillerových dědiců ještě chybějí.
+- **Johanna.** Ženich Caroliny Nerlichové z povolení do Lissy u Vratislavi (27. 1. 1750) byl zemský stavitel Georg Ludwig Schirmeister, doložený roku 1748 jako předsedající purkmistr Stínavy. Pracoval pro vévodu, který se roku 1748 soudil s dědici von Giller. Vztah k Johanně Gillerové zůstává hypotézou.
+- **Josef.** Druhý úmrtní zápis, Ovčáry 01, sn. 268 (únor 1799), uvádí „myslivec a dvorník býchorský“, č. 11, 52 let. Při další rešerši sledovat hospodářský dvůr na panství Kolín. Souběžné zápisy patří k témuž úmrtí.
+- **Christoph.** V bílčické smlouvě 1624 vedle sebe figurují razovský a roudenský rychtář. Razová se vrací u dědice kunčické rychty 1640 a v okruhu rodiny ručitele Hampela. Existují tu oddavky od 1571 a souvislé křty od 1593. Cílové roky v obrazech nepročtené. V kronice se objevují také Mathias Keller (1580) a Andreas Keller (1593), jejich vazba na Dvorce není doložena.
+- **Oprava dvorecké stopy.** 61 tolarů rychtáře Mücka patří roku 1636 mezi dluhy Hanse Mümlera. Dvorecký Christof Keller a kunčický Christoph Giller zůstávají neztotožněni. [Zpráva, přepisy a snímky](badani/2026-12-02-razova-krehlau-ovcary/README.md)
+
 ## ★ 2. 12. 2026 (odpoledne) – Balíčky 2 a 3: Vídeň/Wienerwald (`T1-28`), Herrnstadt N (`T1-7`) a Dvorce `005119866` (`T2-5`, č. 1127–1129)
 Podrobnosti a přepisy jsou ve [zprávě kola](badani/2026-12-02-balicky-matricula-dvorce-herrnstadt/README.md) a v deníku č. 1127–1129 (nahráné `.md` protokoly z kořene repozitáře uklizeny).
 

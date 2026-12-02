@@ -5716,5 +5716,89 @@
     ],
     "status": "ok",
     "note": ""
-  }
+  },
+ "z_1799_bychory_gillern_josef_farni": {
+  "boxes": [
+   [
+    0.006,
+    0.42,
+    0.993,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1750_stinava_nerlich_carolina_oddavkovy_listek": {
+  "boxes": [
+   [
+    0.02,
+    0.045,
+    0.985,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1748_stinava_schirrmeister_george_magistrat": {
+  "boxes": [
+   [
+    0.009,
+    0.15,
+    0.984,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1749_oberkrehlau_wostrowsky_nicol_zedler": {
+  "boxes": [
+   [
+    0.035,
+    0.073,
+    0.98,
+    0.929
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1624_bilcice_hampel_herolt_svedci": {
+  "boxes": [
+   [
+    0.18,
+    0.51,
+    0.83,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1636_dvorce_muemler_dluh_kuncice": {
+  "boxes": [
+   [
+    0.09,
+    0.47,
+    0.945,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1638_dvorce_keller_christof_vyrovnani": {
+  "boxes": [
+   [
+    0.07,
+    0.047,
+    0.98,
+    0.749
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ }
 }

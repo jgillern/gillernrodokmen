@@ -2132,7 +2132,8 @@
         "Roku 1710 byl kmotrem v Preichau.",
         "Po roce 1725 se mu v Krehlau další děti nekřtily a v letech 1738–1757 se tam žádná z dcer nevdávala. Horní Krehlau statek pustil: roku 1745 tam sídlila rodina von Mostroschin a nejpozději v prosinci 1749 Johann Wenzel von Ertel. Sám Franz Joseph ale v Krehlau zůstal nebo se tam vracel – 16. 9. 1747 tam byl kmotrem jako „der Wohlgebohrne Herr Franz Joseph v. Giller, gewesener Erbherr auf Ober Krehlau“ (bývalý dědičný pán Horního Krehlau).",
         "Ze známých dětí přežily dětství nejspíš dcery Maria Anna Johanna Victoria (1717; roku 1723 kmotrou) a Maria Barbara Susanna (1722), syn Friedrich Joseph Wilhelm (1724) a Maria Hedwig (1725). Friedrich Joseph Wilhelm byl jediným synem, který mohl rod této větve dál nést.",
-        "Dne 22. 5. 1742 byl při sňatku dcery Johanna Christopha z Rettkau svědkem Franz Joseph von Giller s označením pán na Krohlau. Shoda jména a sídla s držitelem Horního Krehlau je velmi silná. V roce 1747 už byl v křtu výslovně bývalým držitelem."
+        "Dne 22. 5. 1742 byl při sňatku dcery Johanna Christopha z Rettkau svědkem Franz Joseph von Giller s označením pán na Krohlau. Shoda jména a sídla s držitelem Horního Krehlau je velmi silná. V roce 1747 už byl v křtu výslovně bývalým držitelem.",
+        "K dějinám jeho statku je doložen další držitel. Roku 1749 uvádí Zedler na Horním Krehlau Nicola Gottlieba Josepha von Wostrowsky. Berlínský inventář eviduje jeho žádost o prodej klášteru v Leubusu, kde byl podle téhož dobového tisku řeholníkem jeho bratr Ferdinand Anton. Datum ani smluvní strany převodu od Franze Josepha zatím nejsou známy."
       ],
       "vztahy": [
         {
@@ -2166,12 +2167,17 @@
         },
         {
           "nazev": "Jmenný rejstřík FamilySearch k matrice Krehlau 1736–1780 (film 7769311): pohřeb 16. 5. 1755"
+        },
+        {
+          "nazev": "GStA PK, I. HA GR, Rep. 46 B, č. 1303. Katalogový popis žádosti Wostrowského, dalšího držitele Horního Krehlau",
+          "odkaz": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_gr_rep_46_b/xml/inhalt/GStA_i_ha_gr_rep_46_b_24_15.htm#GStA_i_ha_gr_rep_46_b_I_HA_GR_Rep_46_B_Nr_1303"
         }
       ],
       "zaznamy": [
         "o_1714_giller_klinge",
         "o_1742_rettkau_friderica_giller_unruh",
-        "n_1747_krehlau_franz_joseph_kmotr"
+        "n_1747_krehlau_franz_joseph_kmotr",
+        "j_1749_oberkrehlau_wostrowsky_nicol_zedler"
       ]
     },
     "ernst_heinrich": {
@@ -3061,6 +3067,10 @@
         {
           "nazev": "Pohřeb šestiletého Caspara, syna volovského radního Augusta von Schwarzenfeld, 15. 9. 1751. Volov D 1320-2, sn. 255 vlevo, za 11. zářím, Doppelseite 00254.",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-49BL-S"
+        },
+        {
+          "nazev": "K ověření totožnosti. Josepha von Schwarzenfeld, tchyně rytmistra von Damitz, v berlínském inventáři 1795–1796. Katalog neuvádí její rodné příjmení. Gotha 1908, s. 161, píše u manželky možného rytmistra Ewalda Christiana odlišné příjmení von Schwarzenberg",
+          "odkaz": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/i_ha_gr_rep_46_b/xml/inhalt/GStA_i_ha_gr_rep_46_b_24_15.htm#GStA_i_ha_gr_rep_46_b_I_HA_GR_Rep_46_B_Nr_1203"
         }
       ]
     },
@@ -5703,7 +5713,8 @@
         "Na olomoucké univerzitě studovali Joannes Giller (logika 1656, magistr 1659) a Christophorus Giller (logika 1657, promoce 1659), oba „Moravus Kuntzendorffensis“. Christoph Heinrich, předek naší linie, byl roku 1678 „úředníkem vratislavského biskupského úřadu“, tedy vzdělaným úředníkem – studentem z roku 1657 mohl být, pokud se narodil kolem 1640 (rodopisný rok 1646 by byl příliš pozdní).",
         "Na téže olomoucké univerzitě studovali i Gillerové z Dvorců („Hoffensis“, 1697–1707), z Karlovce („Karlsbergensis“, 1712) a z Preichau („Preichensis“, 1698) – syn Christopha Heinricha. Edice ale u „Kuntzendorffensis“ uvádí jen „Kunčice, místo nejisté“.",
         "Roku 1701 rychtu „pro vysoké stáří a nemohoucnost“ prodal zeti Johannu Georgu Heinrichovi, „který si vzal jeho nejmladší dceru Annu Justinu“. Z kupní ceny se v letech 1706–1736 vyplácely dědické díly jeho deseti dětem, každý rok jednomu: „staršímu synovi pana Christopha von Güllern“ (= Christoph Heinrich; přídomek „von“ nesli jen bratři povýšení roku 1700), dětem Marianny v Kreuzbergu, Christianu Gillerovi „auff Hoff“ (ve Dvorcích), panu Friedrichu Wilhelmovi von Güller, Elisabeth (manželce rychtáře Georga Hampela v Raudenbergu), Susanně, Barbaře (rychtářce v Petersdorfu), Magdaleně (manželce Lorentze Schl… z Lautsch), panu Franzi Leopoldovi Gillerovi (1735 „bývalý poštmistr ve Dvorcích“) a Anně Justině. Druhá manželka Marianna zemřela asi do roku 1708 a zanechala závěť.",
-        "Předchůdce: rychtu prodal 30. 6. 1640 rychtář Jacob Mi… (?) svému zeti Hansi Eusertovi (?) z Hertzogwaldu; po jeho smrti ji 1646 koupil Christoph Giller. Odkud Christoph Giller přišel, zatím nevíme – v kunčickém oddílu berounské knihy smluv (asi 1590–1660) ani v medlických knihách není. Zápis o koupi ho neurčuje místem, jen jako zetě bílčického rychtáře – nejspíš tedy žil v Bílčicích u tchána."
+        "Předchůdce: rychtu prodal 30. 6. 1640 rychtář Jacob Mi… (?) svému zeti Hansi Eusertovi (?) z Hertzogwaldu; po jeho smrti ji 1646 koupil Christoph Giller. Odkud Christoph Giller přišel, zatím nevíme – v kunčickém oddílu berounské knihy smluv (asi 1590–1660) ani v medlických knihách není. Zápis o koupi ho neurčuje místem, jen jako zetě bílčického rychtáře – nejspíš tedy žil v Bílčicích u tchána.",
+        "Při převodu majetku Hampelových v roce 1624 svědčili rychtáři z Razové a z Roudna. Roku 1640 byl Hans Herolt z Razové mezi dědici kunčické rychty. Tyto zápisy zachycují okruh svědků a věřitelů. Christophovy rodiče nejmenují. Částka 61 tolarů v dvoreckém zápise z roku 1636 je mezi dluhy Hanse Mümlera. Totožnost s Christofem Kellerem zůstává pouze domněnkou."
       ],
       "zaznamy": [
         "j_1646_kuncice_koupe_rychty",
@@ -5718,7 +5729,10 @@
         "j_1664_kuncice_gruntbuch_rychta",
         "o_1701_kuncice_anna_justina_giller",
         "n_1696_medlice_franz_leopold_giller_kmotr",
-        "z_1704_kuncice_christof_killer"
+        "z_1704_kuncice_christof_killer",
+        "j_1624_bilcice_hampel_herolt_svedci",
+        "j_1636_dvorce_muemler_dluh_kuncice",
+        "j_1638_dvorce_keller_christof_vyrovnani"
       ],
       "vztahy": [
         {

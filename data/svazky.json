@@ -1894,5 +1894,40 @@
     "svazek": "J. P. Cerroni: Svazek II. C–H (moravská šlechta, kolem 1800), heslo „v. Giller Freyherrn“ fol. 182r–182v",
     "popis": "337 skenů; fol. 180 je nepříbuzný rod Gilleis Freyherrn; heslo „v. Giller Freyherrn“ (s ručně kresleným erbem) zabírá fol. 182r–182v a shrnuje diplomy z let 1700, 1724–1732 a 1764.",
     "url": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
-  }
+  },
+ "ovcary_01": {
+  "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Ovčáry 01, smíšená farní matrika, 1761–1800",
+  "popis": "Zemřelí jsou vedeni i pro jednotlivé obce farnosti. V únoru 1799 zachycuje souběžný zápis pro Býchory také matriční kniha Ovčáry 14.",
+  "url": "https://ebadatelna.soapraha.cz/d/10788/2"
+ },
+ "steinau_d1492_8241028": {
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu, katolická farnost Steinau an der Oder (Ścinawa), D 1492",
+  "portal": "FamilySearch",
+  "svazek": "Stínava nad Odrou, kniha D 1492, DGS 008241028",
+  "popis": "Citovaná místa leží v různých oddílech a pořadí snímků se liší od původní paginace. S. 216 obsahuje povolení k oddavkám mimo farnost.",
+  "url": "https://www.familysearch.org/search/film/008241028"
+ },
+ "instantien_notitz_1748": {
+  "archiv": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+  "portal": "SLUB Dresden",
+  "svazek": "Schlesische Instantien-Notiz, ročník 1748",
+  "popis": "Tištěný úřední adresář. Stínavský městský magistrát je v oddílu Fürstenthum Wohlau, s. 277.",
+  "url": "https://digital.slub-dresden.de/id400019159-17480000"
+ },
+ "zedler_59_1749": {
+  "archiv": "Bayerische Staatsbibliothek, MDZ, bsb10326107",
+  "portal": "Digitale Sammlungen / IIIF",
+  "svazek": "J. H. Zedler, Grosses vollständiges Universal-Lexicon, sv. 59, Halle a Lipsko 1749",
+  "popis": "Heslo Wostrowsky, Wostrofsky, sloupce 557–558 na společné stránce. Digitální snímek 291.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10326107"
+ },
+ "dvorce_kupni_5119866": {
+  "archiv": "Zemský archiv v Opavě, městské knihy Dvorce",
+  "portal": "FamilySearch",
+  "svazek": "Dvorce, kupní kniha 1636–1665, DGS 005119866",
+  "popis": "První snímky obsahují smlouvu o domě na rynku a rozpis starších pohledávek.",
+  "url": "https://www.familysearch.org/search/film/005119866"
+ }
 }

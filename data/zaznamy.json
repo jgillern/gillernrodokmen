@@ -2227,7 +2227,7 @@
     "druh": "Z",
     "datum": "2. 2. 1799",
     "nazev": "Úmrtí pana Josefa z Gillernů, myslivce, Býchory č. 11",
-    "shrnuti": "2. 2. 1799 zemřel v Býchorech č. 11 (fara Ovčáry) pan Josef z Gillernů, katolík, ve věku 52 let. U povolání stojí „Mysliwec a dwornik“ (druhé slovo pravděpodobné). Přečtení podporují stejné skupiny písmen a spojení dvou povolání v okolních zápisech. Příčinou byly pravděpodobně souchotiny. Zaopatřil a pohřbil jej P. Rosacin.",
+    "shrnuti": "2. 2. 1799 zemřel v Býchorech č. 11 (fara Ovčáry) pan Josef z Gillernů, katolík, ve věku 52 let. U povolání stojí „Mysliwec a dwornik“ (druhé slovo pravděpodobné). Přečtení podporují stejné skupiny písmen a spojení dvou povolání v okolních zápisech. Příčinou byly pravděpodobně souchotiny. Zaopatřil a pohřbil jej P. Rosacin. Souběžná farní matrika Ovčáry 01, s. 206, doplňuje místní určení funkce „dwornik Begchorsky“.",
     "strana": "fol. 10, 11. zápis (snímek 8)",
     "odkaz": "https://ebadatelna.soapraha.cz/d/10801/8"
   },
@@ -4693,7 +4693,7 @@
     "druh": "J",
     "datum": "30. 6. 1640",
     "nazev": "Kunčice: rychtář Jacob Mi… (?) prodává rychtu zeti Hansi Eusertovi (?) z Hertzogwaldu",
-    "shrnuti": "30. června 1640 na hradě Šternberku prodal kunčický rychtář Jacob Mi… (?) rychtu s mlýnem a kovárnou na Moravici, 3 koni, vozem, 4 kusy dobytka, 72 ovcemi atd. „dem Hanß Losorten (?) / Eusorten (?) seinem Eÿdem von Hertzogwaldt“ za 1600 tolarů (závdavek 400). Po jeho smrti koupil rychtu 16. 3. 1646 Christoph Giller.",
+    "shrnuti": "30. června 1640 na hradě Šternberku prodal kunčický rychtář Jacob Mi… (?) rychtu s mlýnem a kovárnou na Moravici, 3 koni, vozem, 4 kusy dobytka, 72 ovcemi atd. „dem Hanß Losorten (?) / Eusorten (?) seinem Eÿdem von Hertzogwaldt“ za 1600 tolarů (závdavek 400). Po jeho smrti koupil rychtu 16. 3. 1646 Christoph Giller. Mezi starými dědici je na sn. 437 zapsán „Hanß Herolden zur Rase“, s částkou 410. Rase byla Razová. Jméno Michaela Herolta z Razové a odlišného rychtáře v Roudně vedle sebe zachovává bílčická svědecká doložka z roku 1624.",
     "strana": "fol. 573 (snímek 437), kunčický rejstřík sn. 407–410",
     "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-F835",
     "pozn": "V kunčickém oddílu knihy (asi 1590–1660) Giller není – odkud Christoph Giller přišel, zůstává otevřené. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-kuncice-1701, výřezy B…)."
@@ -5256,5 +5256,82 @@
     "svazek": "mza_g10_cerr1_39",
     "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825",
     "pozn": "Výstřižek z MZA Brno ARON dodán Janem (2. 12. 2026)."
-  }
+  },
+ {
+  "klic": "z_1799_bychory_gillern_josef_farni",
+  "druh": "Z",
+  "datum": "2. 2. 1799",
+  "nazev": "Josef z Gillernů, myslivec a dvorník býchorský, v druhé úmrtní knize",
+  "shrnuti": "Společná farní kniha uvádí u Josefa v Býchorech č. 11 obě povolání, věk 52 let, souchotiny a podpis pátera Rosacina. Tentýž pohřeb má místní kniha Ovčáry 14, sn. 8. Údaje z obou knih vycházejí ze stejné farní evidence.",
+  "strana": "s. 206 vpravo, čtvrtá položka odspodu, sn. 268",
+  "svazek": "ovcary_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/10788/268",
+  "pozn": "V této knize je den v inkoustové skvrně. Datum 2. 2. se čte v Ovčáry 14. Křížky v číselných sloupcích zde přepsány číslicí 1 podle podoby značky."
+ },
+ {
+  "klic": "j_1750_stinava_nerlich_carolina_oddavkovy_listek",
+  "druh": "J",
+  "datum": "27. 1. 1750",
+  "nazev": "Carolina Nerlichová dostala ve Stínavě povolení ke svatbě v Lisse u Vratislavi",
+  "shrnuti": "Ženich Georg Ludwig Schirmeister je označen jako zemský stavitel a inženýr a pravděpodobně jako bývalý stínavský purkmistr. Sňatkový lístek dokládá zamýšlené místo sňatku. Stínavská rodina je zkoumána v souvislosti s kandidátkou Johannou Susannou Nerlichovou. Zápis nejmenuje Johannu Gillerovou.",
+  "strana": "D 1492, s. 216, sn. 111 (i=110)",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZJ-G?lang=en&i=110",
+  "pozn": "Část textu na pravém okraji je zastíněná a první řádek částečně zakrytý. Vlastní zápis vykonaných oddavek nebyl přečten."
+ },
+ {
+  "klic": "j_1748_stinava_schirrmeister_george_magistrat",
+  "druh": "J",
+  "datum": "1748",
+  "nazev": "George Ludwig Schirrmeister ve vedení stínavského magistrátu",
+  "shrnuti": "Úřední adresář jmenuje v čele stínavského magistrátu stejného muže, kterého sňatkový lístek Caroliny Nerlichové roku 1750 označuje jako stavitele a inženýra. Zápis identifikuje ženicha a jeho úřad.",
+  "strana": "tištěná s. 277, obraz 297, oddíl Fürstenthum Wohlau",
+  "svazek": "instantien_notitz_1748",
+  "odkaz": "https://digital.slub-dresden.de/id400019159-17480000/297",
+  "pozn": "Výřez se zachoval u dřívějšího výzkumu radního Samuela Klennera. Nově využit první řádek magistrátu."
+ },
+ {
+  "klic": "j_1749_oberkrehlau_wostrowsky_nicol_zedler",
+  "druh": "J",
+  "datum": "1749",
+  "nazev": "Nicol Gottlieb Joseph von Wostrowsky na Horním Krehlau a jeho bratr v Leubusu",
+  "shrnuti": "Zedlerův lexikon spojuje Wostrowského s Horním Krehlau a výslovně říká, že ještě roku 1747 žil. Jeho bratr Ferdinand Anton, řeholním jménem Nicolai, byl cisterciákem leubušského kláštera a roku 1747 třebnickým proboštem. Právě do rukou leubušského kláštera žádal Nicol o povolení prodat svůj statek (GStA I. HA GR Rep. 46 B, č. 1303). Před ním je ve spojení se stejným statkem doložen Maximiliánův strýc Franz Joseph.",
+  "strana": "sv. 59, sl. 558, heslo Wostrowsky, Wostrofsky, sn. 291",
+  "svazek": "zedler_59_1749",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10326107?page=291",
+  "pozn": "Dobový tištěný životopis. Rok 1747 u Nicola datuje zmínku o životě, datum jeho nabytí ani souslednost majitelů neurčuje. Vybrané pasáže z článku."
+ },
+ {
+  "klic": "j_1624_bilcice_hampel_herolt_svedci",
+  "druh": "J",
+  "datum": "6. 5. 1624",
+  "nazev": "Při převodu statku Hampelových svědčí zvlášť rychtář razovský a roudenský",
+  "shrnuti": "Vdova Margareta po Michaelu Hampelovi předala hospodářství na Moravici synu Michaelovi. Mezi svědky byl Michael Herolt, dědičný rychtář v Razové, a Bartel Schober, dědičný rychtář v Roudně. Při koupi kunčické rychty Christophem Gillerem 1646 ručí krčmář Michael Hampel na Moravici. Spojení mladšího kupce a pozdějšího ručitele je pravděpodobné.",
+  "strana": "fol. 65–67, sn. 62–63, jména svědků vpravo na sn. 63",
+  "svazek": "bilcice_sirotci_7253597",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-FQPM",
+  "pozn": "Dvě osoby a dvě místa jsou zřetelně oddělené v jediném seznamu. Za Georgem Hampelem a jeho mlýnem následuje určení příslušnosti k Razové. Výčet pokračuje razovským ševcem. Příbuznost Hanse Herolta z kunčických splátek s Michaelem Heroltem není doložena."
+ },
+ {
+  "klic": "j_1636_dvorce_muemler_dluh_kuncice",
+  "druh": "J",
+  "datum": "28. 5. 1636",
+  "nazev": "Dvorce, účet domu Hanse Mümlera a pohledávka kunčického rychtáře",
+  "shrnuti": "Ve vyúčtování smlouvy mezi Christofem Kellerem a Georgem Lusertem je 61 tolarů pro Jacoba Mücka, rychtáře v Kunčicích, zařazeno mezi dluhy předchozího vlastníka domu Hanse Mümlera. Christof Keller má samostatnou položku. Titul pohledávky neprokazuje, že by Keller byl příbuzným rychtáře nebo osobní stranou jeho dluhu.",
+  "strana": "DGS 005119866, sn. 2–3, levá strana sn. 3",
+  "svazek": "dvorce_kupni_5119866",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YCK-CKM",
+  "pozn": "Srovnávací zápis ke kandidátovi na totožnost Christopha Gillera. Výběr ze seznamu věřitelů. Samostatná položka Christofa níže na sn. 3 je mimo webový výřez."
+ },
+ {
+  "klic": "j_1638_dvorce_keller_christof_vyrovnani",
+  "druh": "J",
+  "datum": "11. 5. 1638",
+  "nazev": "Dvorce, samostatná pohledávka Christofa Kellera při vyrovnání s Georgem Lusertem",
+  "shrnuti": "Po vyplacení dědiců Hanse Mümlera měl Keller dostat ze splátek domu 10 tolarů. Toto právo prodal Georgu Lusertovi za 5 tolarů. Věta přisuzuje dědický podíl Mümlerovým dědicům. Kellerova totožnost s kunčickým Christophem Gillerem zůstává otevřená.",
+  "strana": "DGS 005119866, sn. 4 vlevo",
+  "svazek": "dvorce_kupni_5119866",
+  "odkaz": "https://www.familysearch.org/search/film/005119866?i=3",
+  "pozn": "Přepsána část vyrovnání týkající se dědického podílu a postoupení nároku."
+ }
 ]

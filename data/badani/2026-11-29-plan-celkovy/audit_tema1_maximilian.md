@@ -635,3 +635,12 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
   - **Kácov (`Kácov 06`, `d/6215`):** každý zápis O 1743–1749 (sn. 226–237).
   - **Smrkovice – král. hřebčín a obora (`Chomutice sign. 57-8323`, ARON Zámrsk):** každý zápis O 1738–1750 (sn. 48–52; potvrzuje přímou vazbu *z Obory Cz. Kr. do Kladrub*, ale bez Maximiliána). Zbývají N 1744–1749, Staré Smrkovice, Přelouč 1802, Kácov N a Buštěhrad/Tachlovice (`T1-29`).
 - **Příprava `T1-28` (Matricula-online):** katalogově určeny přesné knihy a strany rejstříků pro **Hofburgpfarre** (`A-01`/`B-01`), **Purkersdorf** (`02-04`/`01-04`), **Laxenburg** (`01,2,3-01`), **Kaiserebersdorf** (`01,2,3-01`) a **Hütteldorf/Mariabrunn** (`01,2,3-02`); obrázky `img.data.matricula-online.eu` vrací mimo prohlížeč 403 a SOA Litoměřice je za ověřením přístupu.
+
+### Doplněk 2. 12. 2026 (č. 1127–1128) – Vídeň Hofburgpfarre + císařský Wienerwald (`T1-28`) a Herrnstadt N 1744–1749 (`T1-7`)
+
+- **Matricula Online – 5 císařských farností Vídně a Wienerwaldu (`T1-28`, č. 1127, vše NEGATIVNÍ pod `G`):**
+  - **Vídeň – Hofburgpfarre:** `A-01` Index N (`sn. 15–17`) a `B-01` Index O (`sn. 24–28`) bez Gillera.
+  - **Purkersdorf** (*Waldamt Wienerwald*): `02-04` Index O (`sn. 438–439`, 1738–1749) a `01-04` Index N (`sn. 498–502`, 1747–1749) bez Gillera.
+  - **Laxenburg** (`01,2,3-01` Index O `sn. 254`), **Kaiserebersdorf** (`01,2,3-01` Index N `sn. 249–254`, `sn. 251` hůře čitelný) a **Hütteldorf / Mariabrunn / Auhof** (`01,2,3-02` Index N `sn. 226–227` + prvopis fol. 31 `sn. 79` = *Joseph Höller(?), Schuhmacher × Sophia* 1735; Index O `sn. 330`) bez Gillera.
+  - **SOA Litoměřice** (`Teplice 162/2`, `Dubí 128/2 + 128/B`, `Kostomlaty 75/A + 75/1`, `Česká Kamenice L17/8`): výpadek serveru (`Server Exception`), permalinky zjištěny, čtení zbývá.
+- **Herrnstadt / Wąsosz kat. křty 1744–1749 (`T1-7`, `DGS 007993881`, č. 1128):** kompletně přečteno všech **20 snímků (`sn. 75–84`, `235–244`, hranice `234` a `85`)** – **100 % NEGATIVNÍ** (9. 5. 1744 sn. 75 = *Franciscus Josephus Miller × Johanna roz. Lehmannin(?)*, jiné příjmení i křestní jméno otce).

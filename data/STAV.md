@@ -4,6 +4,13 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 2. 12. 2026 (odpoledne) – Balíčky 2 a 3: Vídeň/Wienerwald (`T1-28`), Herrnstadt N (`T1-7`) a Dvorce `005119866` (`T2-5`, č. 1127–1129)
+Podrobnosti a přepisy jsou ve [zprávě kola](badani/2026-12-02-balicky-matricula-dvorce-herrnstadt/README.md) a v deníku č. 1127–1129 (nahráné `.md` protokoly z kořene repozitáře uklizeny).
+
+- **Téma 1 – Matricula Online (`T1-28`, č. 1127) i Herrnstadt N 1744–1749 (`T1-7`, č. 1128) NEGATIVNÍ:** uzavřeno všech **5 císařských farností Vídně a Wienerwaldu** (Hofburgpfarre `A-01`/`B-01`, Purkersdorf `02-04`/`01-04`, Laxenburg, Kaiserebersdorf, Hütteldorf/Mariabrunn – rejstříky `G` bez Gillera) i všech **20 snímků křtů 1744–1749 v Herrnstadtu** (`DGS 007993881`, `sn. 75–84` a `235–244`). Na **SOA Litoměřice** nastala chyba serveru (`Server Exception`) — přesné permalinky (`Teplice 162/2`, `Dubí 128/2 + 128/B`, `Kostomlaty 75/A + 75/1`, `Česká Kamenice L17/8`) zbývají k dočtení.
+- **Téma 2 – Dvorce `DGS 005119866` (`T2-5`, č. 1129):** doslovné ověření `sn. 2–4` (1636–1638) opravuje kupujícího domu *Christofa Kellera* na purkmistra **`Georga Luserta`** (přímé propojení s rodinou *Lusert* / kunčického rychtáře *Jacoba Mücka*, od jehož zetě *Hanse Luserta* koupil 1646 rychtu *Christoph Giller*); příjmení je důsledně *Keller*. Snímky **`131–161` a `361–365`** negativní; zbývá **199 snímků (`162–360`)**.
+
+
 ## ★ 2. 12. 2026 – MZA Brno `T2-23` splněno: Fundace Karla Josefa (30. 7. 1730) a J. P. Cerroni „v. Giller Freyherrn“ (fol. 182r–182v, č. 1125–1126)
 Podrobnosti, doslovné přepisy, překlady a celkové snímky jsou ve zprávách [Fundace 1730](badani/2026-12-02-mza-fundace-karel-josef-1730/README.md) a [Cerroni](badani/2026-12-02-mza-cerroni-giller-freyherrn/README.md) a v deníku č. 1125–1126. Všech 6 celkových obrázků je nahráno k přímým předkům i profilům.
 

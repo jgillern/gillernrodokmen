@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 2. 12. 2026 – Roudenská rychta, Horní Krehlau a pluk Daun (č. 1172–1178)
+
+- **Christoph.** V nově otevřené gruntovní knize Roudna, Vs Karlovec inv. 45 sign. 6086, DGS 007253636 sn. 4–12, se 10. 12. 1677 při převodu svobodné rychty z Matěje Hampela na syna Michala potkávají Christoph Giller, kunčický rychtář, a Friedrich Giller, svobodný držitel ze vsi Hüt(?) pod Karlovcem. Roku 1692 se účtuje Christophovi 36 tolarů za koupenou pohledávku. Účet 1709 dokládá Michalova bratra Jörga, pravděpodobně Georga z kunčických splátek za Elisabeth. Starší odkaz na převod rychty 1656 a místní rejstřík karlovecké knihy smluv dávají dvě cesty k předchozí generaci. Christophův původ zůstává otevřený.
+- **Maximilián, Johanna a Josef.** V klášterním inventáři Leubus, sn. 241–254, chybí cílový převod. Při opravě čtení sn. 248 krehlavských křtů je Ertel v listopadu 1749 výslovně pánem na Horním i Dolním Krehlau. ÖStA 219.20 dává stopu k jihlavskému radnímu stejného jména. Druhá kniha pluku Daun je zpětný evidenční výkaz, na s. 1–9 bez hledané rodiny. Pro sňatek jsou prioritou oddavky a samostatné předoddavkové akty. Pro Josefovo rodiště jmenný výkaz hospodářských úředníků nebo předání správy Býchor.
+
+[Zpráva, přepisy, výřezy a další postup](badani/2026-12-02-roudno-krehlau/README.md).
 
 ## ★ 2. 12. 2026 – Stínavští Nerlichové a Christianovo věkové okno (č. 1166–1171)
 

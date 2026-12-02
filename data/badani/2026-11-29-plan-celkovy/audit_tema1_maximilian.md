@@ -676,3 +676,12 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - Sonda Hoffinanz 1189 (Registratur 1741), N_6–N_15 na zobrazených částech bez shody. Shodný věk nejméně dvou ženichů na straně neodůvodňuje vyřazení Josefova věku při oddavkách.
 
 [Zpráva, přesné snímky a přepisy](../2026-12-02-stinava-razova-deti/README.md).
+
+## Doplnění 2. 12. 2026 – Leubus, Ertel, Daun (č. 1175–1178)
+
+- Leubus, AP Wrocław `82/167/0/1/89`, sn. 241–254, četba stran, míst, agendy a dat od jednotlivé položky z října 1740 do června 1752. Bez cílového převodu; průchod pokrývá chronologické oddíly i viditelné vložky v uvedeném rozsahu.
+- Oprava k č. 646. Krehlau `D 527 A`, sn. 248 dole je listopad 1749, den 26(?) a „Ober und Nieder Krehlau“. ÖStA `AVA Adel HAA AR 219.20` uvádí Jana Václava z Ertelu jako prvního radního v Jihlavě. Ztotožnění přes rodinu, stejně jako vazba k případu vystěhování GStA PK č. 960, zůstávají k ověření.
+- Daun, `007613175`, položka 2, sn. 3–8 a sondy 12, 16, 20, 24. Křty jsou zpětně evidované, některá narození mimo chronologii a mimo pluk. Začátek knihy bez hledané rodiny. Oddavky této položky začínají roku 1764.
+- Nymburk 04 O sn. 204–212 a Chomutice 57-8323 křty od 1744 do ledna 1750 včetně vedlejších řad a dodatku už doloženy č. 538 a 1153.
+
+[Zpráva, rozsah četby a další postup](../2026-12-02-roudno-krehlau/README.md).

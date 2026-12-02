@@ -562,3 +562,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - V profilu dvoreckého Christiana byl odstraněn rozpor mezi starší poznámkou o nejasném zařazení a doloženou dědickou splátkou z roku 1708. Stupeň jistoty profilu zůstává pravděpodobný.
 
 [Zpráva, snímky a přepisy](../2026-12-02-stinava-razova-deti/README.md).
+
+## Doplnění 2. 12. 2026 – Roudenská rychta a karlovecké svobodné držby (č. 1172–1174)
+
+- `007253636`, NAD 1543 inv. 45 sign. 6086, nově čteny převody a výplaty sn. 4–12. Mezi přítomnými při převodu 1677 jsou kunčického rychtáře Christopha a Friedricha Gillera, svobodného držitele z Hüt(?) pod Karlovcem. Roku 1692 je doložen Christophův koupený nárok, v roce 1709 Michalův bratr Jörg Hampel. Starší předchozí převod 1656 odkazuje na sirotčí fol. 300 a Grundbuch II fol. 200.
+- `007253618`, sn. 50–53, 229–231, 307–312. Na sn. 53 účet Töllerových. Skutečné fol. 300 (sn. 309) je převod 1762. Původní odkaz je třeba umístit do správného svazku nebo staré foliace.
+- `007253010`, inv. 35, sn. 3–9. Úvodní karlovecká rychta a paralelní zápis Hampelova/Kuntzova ručení, 19. 1. 1712. Friedrichova svobodná usedlost dosud nebyla umístěna. Pozemková a účetní vazba jmenovaných Gillerů zahrnuje Roudno, Kunčice i Karlovec.
+
+[Zpráva, přepisy a přesné snímky](../2026-12-02-roudno-krehlau/README.md).

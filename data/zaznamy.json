@@ -5508,5 +5508,49 @@
   "strana": "AS 2151, s. 200, sn. 390, zápis č. 4",
   "pozn": "Prosvítání inkoustu z protější strany zhoršuje čtení kmotrů. Uvádí se čitelná část záznamu.",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSXD-KSS7-L?view=explore&lang=en&groupId=TH-909-66979-54050-57"
+ },
+ {
+  "klic": "j_1677_roudno_hampel_prevody",
+  "druh": "J",
+  "datum": "10. 12. 1677",
+  "nazev": "Roudno – Christoph a Friedrich Gillerovi při převodu Hampelovy rychty",
+  "shrnuti": "Matěj Hampel převádí svobodnou dědičnou rychtu na syna Michala. Při koupi jsou Christoph Giller, dědičný rychtář v Kunčicích, a Friedrich Giller, svobodný držitel ze vsi Hüt(?) pod Karlovcem.",
+  "strana": "inv. 45, sign. 6086, sn. 4 vpravo (začátek), sn. 5 (cena), sn. 6 vlevo (přítomní)",
+  "svazek": "roudno_6086_7253636",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FWMQ?i=5&groupId=1918632&lang=en",
+  "pozn": "Výřez ukazuje výčet přítomných. Vztah k Friedrichu Wilhelmovi (1688) je pravděpodobný. Hüt(?) zatím není přesně lokalizována."
+ },
+ {
+  "klic": "j_1692_roudno_giller_splatka",
+  "druh": "J",
+  "datum": "5. 2. 1692",
+  "nazev": "Roudno – kunčický rychtář Christoph Giller přijímá 36 tolarů",
+  "shrnuti": "V přehledu výplat z roudenské rychty do roku 1691 se uvádí úhrada 36 tolarů Christophu Gillerovi, kunčickému rychtáři. Odkoupil od Rosiny zbytek jejího nároku.",
+  "strana": "inv. 45, sign. 6086, sn. 6 vpravo",
+  "svazek": "roudno_6086_7253636",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FWMQ?i=5&groupId=1918632&lang=en",
+  "pozn": "Přehled je datován 5. 2. 1692. Jméno na předchozím řádku je opravováno na Dorothea a Rosinina přesná totožnost zůstává otevřená."
+ },
+ {
+  "klic": "j_1709_roudno_hampel_bratr",
+  "druh": "J",
+  "datum": "13. 4. 1709",
+  "nazev": "Roudno – platby Michala Hampela bratrům Friedrichovi a Jörgovi",
+  "shrnuti": "Držitel rychty Michal Hampel vyplácí bratry Friedricha a Jörga. Jörg může být týž jako Georg Hampel, roudenský rychtář, uvedený roku 1709 v kunčických dědických splátkách za Elisabeth, dceru Christopha Gillera.",
+  "strana": "inv. 45, sign. 6086, sn. 9 vpravo, dole",
+  "svazek": "roudno_6086_7253636",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-F7FW?i=8&groupId=1918632&lang=en",
+  "pozn": "Účet ukazuje bratrský vztah. Ztotožnění Jörga s Georgem z kunčického dokladu je pravděpodobné a tento zápis neuvádí jeho ženu."
+ },
+ {
+  "klic": "n_1749_krehlau_ertel_johann",
+  "druh": "N",
+  "datum": "26. 11. 1749 (?)",
+  "nazev": "Krehlau – křest syna Ertela, držitele Horního a Dolního Krehlau",
+  "shrnuti": "Křest Jana Michaela Jindřicha Leopolda, syna Jana Václava z Ertelu a Marie Magdalény. Otec je výslovně označen za pána na Horním a Dolním Krehlau, což pomáhá určit majetkový převod po Gillerech. Přesný den a rodné příjmení matky jsou čteny nejistě.",
+  "strana": "D 527 A, DGS 008244729, sn. 248, dole",
+  "svazek": "krehlau_8244729",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-B9H7-L?i=247&lang=en",
+  "pozn": "Oprava čtení č. 646. Měsíc listopad a znění „Ober und Nieder“ potvrzeny na originálu. Přepis výběru."
  }
 ]

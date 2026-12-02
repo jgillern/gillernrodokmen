@@ -1763,6 +1763,7 @@
         "Roku 1700 dostal spolu s bratrem Christophem Heinrichem český šlechtický stav.",
         "Byl správcem (Amtmann) a od roku 1694 hejtmanem na Karlovci (Carlsberg) u Dvorců u Bruntálu. Karlovec byl tehdy samostatným dílem šternberského panství: do 13. 5. 1693 patřil Silviu Friedrichovi, vévodovi Württembersko-Olešnickému, pak hraběti Strattmannovi a od roku 1699 Lichtenštejnům. Rodopis ho uvádí i jako bývalého císařského hejtmana.",
         "V letech 1687–1691 ho jako „Amtmann in Karlsberg“ zmiňuje kniha hornického bratrstva: prohlížel doly a vykupoval pro vrchnost železnou rudu (K. Berger, Geschichte der Stadt Bärn, 1901, s. 172–173).",
+        "Při prodeji roudenské rychty 10. 12. 1677 byl spolu s kunčickým rychtářem Christophem přítomen Friedrich Giller, „Freÿsaß auß dem dorff Hüt(?) unter Carlsberg“. Nejspíše jde o téhož Friedricha Wilhelma, jehož roku 1688 jmenuje kunčický zápis jako správce na Karlovci a syna Christopha. Jméno vsi i totožnost držitele jsou k ověření.",
         "Manželka Anna Marie. Ve Dvorcích jim v letech 1688–1699 pokřtili nejméně osm dětí: Friedricha Wilhelma (1688), Johannu (1689), Marii Apollonii (1691), Marii Josephu (1694), Marii Theresii (1695), Carla Josepha (1696), Marii Elisabeth (1698) a Hanse Petera (1699). Dcera Magdalena se roku 1692 vdala na Karlovci.",
         "Později žil v Dolním Slezsku: jako rada císaře a komorní účetní knížectví Lehnického, Břežského a Volovského byl roku 1718 a 1721 kmotrem dětí synovce Johanna Christopha v Preichau.",
         "Roku 1723 (podle Sinapia, 1728) byl ještě naživu a měl pět synů: Franze Leopolda, zemského písaře knížectví Minstrberského a Frankenštejnska; Friedricha Wilhelma, hejtmana pluku barona Geyera v Sedmihradsku; Johanna Petera, praporčíka téhož pluku; Carla Ludwiga, dobrovolníka v armádě; a Carla Josepha, sekretáře knížete z Lichtenštejna v Opavě a Krnově (ten se roku 1723 oženil ve Vídni s Joannou Magdalenou von Mohr; pánem Koryčan byl jeho starší bratranec Karel Josef).",
@@ -1825,6 +1826,7 @@
       "zaznamy": [
         "j_1700_bilcice_fw_giller_za_matku",
         "j_1688_kuncice_fw_giller_jmenem_otce",
+        "j_1677_roudno_hampel_prevody",
         "n_1688_giller_friedrich_wilhelm",
         "n_1696_giller_carl_joseph",
         "n_1719_giller_maximilian",
@@ -2138,7 +2140,8 @@
         "Po roce 1725 se mu v Krehlau další děti nekřtily a v letech 1738–1757 se tam žádná z dcer nevdávala. Horní Krehlau statek pustil: roku 1745 tam sídlila rodina von Mostroschin a nejpozději v prosinci 1749 Johann Wenzel von Ertel. Sám Franz Joseph ale v Krehlau zůstal nebo se tam vracel – 16. 9. 1747 tam byl kmotrem jako „der Wohlgebohrne Herr Franz Joseph v. Giller, gewesener Erbherr auf Ober Krehlau“ (bývalý dědičný pán Horního Krehlau).",
         "Ze známých dětí přežily dětství nejspíš dcery Maria Anna Johanna Victoria (1717; roku 1723 kmotrou) a Maria Barbara Susanna (1722), syn Friedrich Joseph Wilhelm (1724) a Maria Hedwig (1725). Friedrich Joseph Wilhelm byl jediným synem, který mohl rod této větve dál nést.",
         "Dne 22. 5. 1742 byl při sňatku dcery Johanna Christopha z Rettkau svědkem Franz Joseph von Giller s označením pán na Krohlau. Shoda jména a sídla s držitelem Horního Krehlau je velmi silná. V roce 1747 už byl v křtu výslovně bývalým držitelem.",
-        "K dějinám jeho statku je doložen další držitel. Roku 1749 uvádí Zedler na Horním Krehlau Nicola Gottlieba Josepha von Wostrowsky. Berlínský inventář eviduje jeho žádost o prodej klášteru v Leubusu, kde byl podle téhož dobového tisku řeholníkem jeho bratr Ferdinand Anton. Datum ani smluvní strany převodu od Franze Josepha zatím nejsou známy."
+        "K dějinám jeho statku je doložen další držitel. Roku 1749 uvádí Zedler na Horním Krehlau Nicola Gottlieba Josepha von Wostrowsky. Berlínský inventář eviduje jeho žádost o prodej klášteru v Leubusu, kde byl podle téhož dobového tisku řeholníkem jeho bratr Ferdinand Anton. Datum ani smluvní strany převodu od Franze Josepha zatím nejsou známy.",
+        "Krehlavský křest v listopadu 1749 jmenuje Franze Johanna Wentzela von Ertl pánem na Horním i Dolním Krehlau. Je to další výchozí bod k určení převodu Horního Krehlau po Franzi Josephovi. Posloupnost obou dalších držitelů vyžaduje kupní či vkladovou listinu."
       ],
       "vztahy": [
         {
@@ -2182,7 +2185,8 @@
         "o_1714_giller_klinge",
         "o_1742_rettkau_friderica_giller_unruh",
         "n_1747_krehlau_franz_joseph_kmotr",
-        "j_1749_oberkrehlau_wostrowsky_nicol_zedler"
+        "j_1749_oberkrehlau_wostrowsky_nicol_zedler",
+        "n_1749_krehlau_ertel_johann"
       ]
     },
     "ernst_heinrich": {
@@ -5746,7 +5750,9 @@
         "Na téže olomoucké univerzitě studovali i Gillerové z Dvorců („Hoffensis“, 1697–1707), z Karlovce („Karlsbergensis“, 1712) a z Preichau („Preichensis“, 1698) – syn Christopha Heinricha. Edice ale u „Kuntzendorffensis“ uvádí jen „Kunčice, místo nejisté“.",
         "Roku 1701 rychtu „pro vysoké stáří a nemohoucnost“ prodal zeti Johannu Georgu Heinrichovi, „který si vzal jeho nejmladší dceru Annu Justinu“. Z kupní ceny se v letech 1706–1736 vyplácely dědické díly jeho deseti dětem, každý rok jednomu: „staršímu synovi pana Christopha von Güllern“ (= Christoph Heinrich; přídomek „von“ nesli jen bratři povýšení roku 1700), dětem Marianny v Kreuzbergu, Christianu Gillerovi „auff Hoff“ (ve Dvorcích), panu Friedrichu Wilhelmovi von Güller, Elisabeth (manželce rychtáře Georga Hampela v Raudenbergu), Susanně, Barbaře (rychtářce v Petersdorfu), Magdaleně (manželce Lorentze Schl… z Lautsch), panu Franzi Leopoldovi Gillerovi (1735 „bývalý poštmistr ve Dvorcích“) a Anně Justině. Druhá manželka Marianna zemřela asi do roku 1708 a zanechala závěť.",
         "Předchůdce: rychtu prodal 30. 6. 1640 rychtář Jacob Mi… (?) svému zeti Hansi Eusertovi (?) z Hertzogwaldu; po jeho smrti ji 1646 koupil Christoph Giller. Odkud Christoph Giller přišel, zatím nevíme – v kunčickém oddílu berounské knihy smluv (asi 1590–1660) ani v medlických knihách není. Zápis o koupi ho neurčuje místem, jen jako zetě bílčického rychtáře – nejspíš tedy žil v Bílčicích u tchána.",
-        "Při převodu majetku Hampelových v roce 1624 svědčili rychtáři z Razové a z Roudna. Roku 1640 byl Hans Herolt z Razové mezi dědici kunčické rychty. Tyto zápisy zachycují okruh svědků a věřitelů. Christophovy rodiče nejmenují. Částka 61 tolarů v dvoreckém zápise z roku 1636 je mezi dluhy Hanse Mümlera. Totožnost s Christofem Kellerem zůstává pouze domněnkou."
+        "Při převodu majetku Hampelových v roce 1624 svědčili rychtáři z Razové a z Roudna. Roku 1640 byl Hans Herolt z Razové mezi dědici kunčické rychty. Tyto zápisy zachycují okruh svědků a věřitelů. Christophovy rodiče nejmenují. Částka 61 tolarů v dvoreckém zápise z roku 1636 je mezi dluhy Hanse Mümlera. Totožnost s Christofem Kellerem zůstává pouze domněnkou.",
+        "10. 12. 1677 byl jako kunčický dědičný rychtář spolu s Friedrichem Gillerem ze vsi Hüt(?) pod Karlovcem přítomen převodu roudenské rychty z Matěje Hampela na jeho syna Michala. Ve vyúčtování z 5. 2. 1692 je doložena výplata 36 tolarů Christophovi za pohledávku, kterou odkoupil od Rosiny.",
+        "Roudenský účet z roku 1709 dokládá Michalova bratra Jörga Hampela. Jméno, místo i rok odpovídají roudenskému rychtáři Georgovi Hampelovi, který v kunčických splátkách téhož roku přebíral podíl za Elisabeth Gillerovou. Ztotožnění je pravděpodobné."
       ],
       "zaznamy": [
         "j_1646_kuncice_koupe_rychty",
@@ -5764,7 +5770,10 @@
         "z_1704_kuncice_christof_killer",
         "j_1624_bilcice_hampel_herolt_svedci",
         "j_1636_dvorce_muemler_dluh_kuncice",
-        "j_1638_dvorce_keller_christof_vyrovnani"
+        "j_1638_dvorce_keller_christof_vyrovnani",
+        "j_1677_roudno_hampel_prevody",
+        "j_1692_roudno_giller_splatka",
+        "j_1709_roudno_hampel_bratr"
       ],
       "vztahy": [
         {

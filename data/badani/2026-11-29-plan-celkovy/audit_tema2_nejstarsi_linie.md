@@ -546,3 +546,11 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **Lesy, DGS 7253626.** Vedle dříve otevřené karty je online dostupný obraz svazku. Nově sn. 4–6, zápisy 1700–1711. Hledaný převod z roku 1640 se zatím v tomto svazku nepodařilo lokalizovat.
 
 [Zpráva, přepisy a výřezy](../2026-12-02-cilene-prameny/README.md).
+
+### Doplněk 2. 12. 2026 (č. 1160–1163)
+
+- **Herčivald, inv. 34, sign. 5978, DGS 7253626.** Karta sn. 2 ověřena, datace `(1635)1659–1807`, bez rejstříku. Nově sn. 7–18, podle začátků převodů a hledaných jmen, a sonda sn. 415. Na sn. 14, f. 30r, přečten přenesený převod Hansu Haabovi z 21. 4. 1651 se splátkami a zmínkou o prvním nákupu 1642. Skupina sirotčí knihy DGS 7253605 v pokračování sn. 116, 119, 123, 128, 134 kontrolována sondami.
+- **Beroun, inv. 19, sign. 6093, DGS 7253594.** Nově sn. 245, 246, 255, 256 a 264. Na sn. 256, f. 417r, Valentin Hausotter prodává 5. 10. 1640 svůj dosavadní grunt Georgu Richterovi ml. za 220 tl. Téhož dne kupuje za 450 tl. Lusertův grunt na f. 417v, č. 1157. Podoba jména `Hauß Otter` opravuje pracovní `Haußolter`. Fol. 425r, sn. 264 vpravo, výslovně odkazuje na nový gruntovní svazek u smlouvy Haabových, kterou lze identifikovat v inv. 34. Splátky za Lusertův grunt zatím nedohledány. Řádek dluhů z roku 1651 v sondě sn. 263 sám nedokládá, že Hans Lusert ještě žil. Christoph před 1646 zůstává bez nového osobního dokladu.
+- **MZA, D 1, sign. 96.** Katalog uvádí Lesy v seznamu míst k panstvím Šternberk a Karlovec. Otevření závěrečných listů podle foliace bylo jen přehledové. Jmenný oddíl Lesů nezjištěn, dočtený sn. 146 je závěrečný sumář.
+
+[Zpráva a výřezy](../2026-12-02-lesy-ucty-a-krajska-evidence/README.md).

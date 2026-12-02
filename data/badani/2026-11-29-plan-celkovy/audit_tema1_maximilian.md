@@ -661,3 +661,10 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Josef.** Nová přesná signatura josefského operátu Býchory pod Němčicemi, NAD 55 inv. 2256 kart. 991. Přečtena s. 185, sn. 182, z vlastního operátu 0 stran. ČDKM VI NAD 184 pomůcka 29/00, sn. 2–5, správní kart. 11–13 a platový kart. 18. Sommer XII 1844, s. 227–232, jedna vrchnostenská myslivna a býchorský revír. Ztotožnění s č. 11 se z tisku nedá určit.
 
 [Zpráva, rozsahy a výřezy](../2026-12-02-razova-klanner-bychory/README.md).
+
+### Doplněk 2. 12. 2026 (č. 1164–1165)
+
+- **Josef.** Ve veřejném ARON SOA Praha ověřen fond KÚ Kouřim NAD 2, pomůcka I 31, č. 33 a propojené archiválie. Kartony na fondové kartě 1771–1850, dochovaná řada podacích protokolů 1803–1848. Na kartě pomůcky chybějí jednotlivé položky a obrazy. Dříve byly potvrzeny prázdné přílohy bydžovských knih z let 1788–1789. Alternativní vydání předpisu 1787 v Kulturpoolu neposkytlo nový obraz a původní vzor už projekt ověřil při starším průchodu.
+- **Maximilián a Johanna.** Hledání konkrétních zveřejněných protějšků pro ČG-Cam H 4/H 6, pozůstalost V 157 i nezávislou reprodukci krehlavských oddavek bez nového osobního dokladu. Srovnána dosavadní evidence signatur a obrazů. Další cílená práce má sledovat příjemce dochované písemnosti nebo samostatnou přílohu, která může uvést osobní údaj.
+
+[Zpráva s výsledkem a dalším krokem](../2026-12-02-lesy-ucty-a-krajska-evidence/README.md#krajské-a-služební-prameny).

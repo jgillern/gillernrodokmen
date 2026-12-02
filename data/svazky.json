@@ -1929,5 +1929,33 @@
   "svazek": "Dvorce, kupní kniha 1636–1665, DGS 005119866",
   "popis": "První snímky obsahují smlouvu o domě na rynku a rozpis starších pohledávek.",
   "url": "https://www.familysearch.org/search/film/005119866"
- }
+ },
+  "razova_br_ix_10": {
+    "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje",
+    "portal": "FamilySearch, mikrofilm Lipsko AS 2151",
+    "svazek": "Razová, Br IX 10, inv. č. 581, oddaní a zemřelí 1571–1669",
+    "popis": "Mikrofilm 1196219, digitální skupina 008018586. Liché a sudé stránky byly nasnímány zvlášť. Oddavky 1635–březen 1646 s. 378–389, pohřby 1635–1638 s. 476–479.",
+    "url": "https://www.familysearch.org/en/search/catalog/film?dgs=008018586&cat=koha:281403&i=0"
+  },
+  "razova_br_ix_1": {
+    "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje",
+    "portal": "FamilySearch, mikrofilm Lipsko AS 2151",
+    "svazek": "Razová, Br IX 1, inv. č. 572, narození 1593–1669",
+    "popis": "Mikrofilm 1196219, digitální skupina 008018586. Křty roku 1640 na s. 184–188 a křty od ledna do začátku června 1641 na s. 189–190.",
+    "url": "https://www.familysearch.org/en/search/catalog/film?dgs=008018586&cat=koha:281403&i=0"
+  },
+  "horice_47_2": {
+    "archiv": "Státní oblastní archiv v Hradci Králové, Sbírka matrik Východočeského kraje",
+    "portal": "ARON",
+    "svazek": "Hořice, katolická matrika, sign. 47-2, poř. č. 3314",
+    "popis": "Křty v říjnu 1720 a lednu a červnu 1721 na sn. 191, 193 a 195, s. 373, 376 a 381.",
+    "url": "https://aron.vychodoceskearchivy.cz/apu/5854b841-eaef-4a8a-bb51-4cc8c98bb6f3"
+  },
+  "cesky_brod_15_4803": {
+    "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+    "portal": "Digitální badatelna SOA Praha",
+    "svazek": "Český Brod 15, zemřelí, eBadatelna ID 4803",
+    "popis": "V úvodu jsou zemřelí z roku 1780. Březnové záznamy jsou na s. 1 vlevo, sn. 3.",
+    "url": "https://ebadatelna.soapraha.cz/d/4803"
+  }
 }

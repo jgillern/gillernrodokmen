@@ -529,3 +529,12 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - **Vojenská rodová tradice a regionální soupisy.** Soudobý tisk 1620, ediční výpisy 1620–1622 a 1645 umožňují rozlišit Jana z Vrbna, Jana Jiřího Krnovského a Jiřího Štěpána z Vrbna. V přečtených úryvcích se Gillera nepodařilo identifikovat. Simon a Michael Bartsch jsou v pozdějším opisu urbáře Rejchartic 1664; originální oddíl začíná na fol. 452. Příbuznost se staršími bílčickými Bartschi zatím otevřená.
 
 [zpráva kola](../2026-12-02-razova-krehlau-ovcary/README.md).
+
+### Doplněk 2. 12. 2026 (č. 1144–1148) – Razová a skutečné kunčické křty ve Vítkově
+
+- **Razová AS 2151, FamilySearch film 1196219 = DGS 008018586.** Br IX 10 oddavky 1635–16. 3. 1646, 93 očíslovaných položek, s. 378–389, sn. 195–200 a 478–483. Každá položka prohlédnuta, místy špatně čitelné. Sňatek Christopha a Susanny bezpečně nenalezen. Br IX 10 pohřby 1635–1638 s. 476–479, sn. 524, 245, 525, 246, nově úmrtí Michaela Heroldta, dědičného rychtáře, 28. 8. 1635, věk nejistý. Dvě dcery Heroldta a dvě dcery mlynáře Georga Hampela v oddavkách. Ženich Michael 1644 patří k Heinzelům, pracovní čtení Hampel opraveno.
+- **Razová Br IX 1.** Nově celý rok 1640 a první část roku 1641 do 2. 6., s. 184–190, sn. 382, 94, 383, 95, 384, 96, 385. Bez bezpečné shody Giller × Bartsch. Další rychtář Michael Heroldt doložen 20. 6. 1640 v křtu dcery Rosiany, později doložený jmenovec rychtáře zemřelého 1635. Zbývají N 1637–1639, po 2. 6. 1641 do 1646 a okna kolem 1606/1618.
+- **Vítkov Bu XVI 1 DGS 005393638.** Nově O 1635–1641 sn. 183 vpravo–192 vpravo a N 1635–1642 sn. 4 vpravo–46 vlevo. Dřívější pokrytí začínalo O 1642 a N 1643. Výslovné místo Kuntzendorff na sn. 34 a 37, křty 1640 a 1641, podle územní evidence Hořejší Kunčice. Katalogové uvedení vsi se tak potvrdilo původními zápisy. Část raných záznamů silně poškozena. Bartsch a Gilge zachyceni v jiných domácnostech, bez prokázaného příbuzenství.
+- **Držitelé razovské rychty.** Berger 1906, s. 267–270, ve skutečně čteném původním tisku uvádí posloupnost Keller → Scholz → Martin Herold (1596) a titul komorní vsi roku 1607. Určen fond Vs Krnov, NAD 189, původní gruntovní kniha a Kellerův cíl zůstávají otevřené.
+
+[Zpráva, přepisy a výřezy](../2026-12-02-razova-klanner-bychory/README.md).

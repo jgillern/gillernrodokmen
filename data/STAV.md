@@ -4,6 +4,15 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 
+## ★ 2. 12. 2026 – Razová, Vítkov, Clannerovi a myslivny (č. 1144–1155)
+
+- **Christoph.** V nově otevřeném razovském filmu AS 2151 byly přečteny oddavky 1635–16. 3. 1646, celkem 93. Hledaný sňatek zatím nepotvrzen. Pohřby a křty ukazují dva různé rychtáře jménem Michael Heroldt, jeden † 28. 8. 1635, druhý doložen 20. 6. 1640. Ve Vítkově mají dva křty 1640 a 1641 výslovně Kuntzendorff.
+- **Johanna.** Původ zůstává otevřený. Pár Eleonora × Jan chybí v 25 nově čtených oddavkách nymburských vesnic a Českého Brodu. Originál hořického křtu 11. 1. 1721 vedle opočenského křtu 1730 dokládá společné rodiče bratří Baltazara a Jana Clannera. Baltazarův pohřební doklad v Českém Brodě je pod jménem Kleiner.
+- **Maximilián.** V dosud nečtených křtech Chomutic, Obory Smrkovské a Starých Smrkovic 1744–leden 1750 se nevyskytuje. Obora má doložené rozlišení funkce oborného a fořta. Nejstarší český doklad dál 23. 1. 1750.
+- **Josef.** Josefský katastr Býchory pod Němčicemi, inv. 2256 kart. 991. ČDKM VI, kart. 11–13 správa 1787–1790 a kart. 18 platová agenda. Přečteny pomůcky. Sommerův tisk 1844 dosvědčuje býchorskou vrchnostenskou myslivnu bez čísla domu.
+
+[Zpráva, přepisy a výřezy](badani/2026-12-02-razova-klanner-bychory/README.md).
+
 ## ★ 2. 12. 2026 – Horní Krehlau, Josef dvorník a Razová před koupí kunčické rychty (č. 1130–1143)
 
 - **Horní Krehlau.** Dobový tisk jmenuje držitele Wostrowského a jeho bratra, řeholníka v Leubusu. Pruský inventář č. 1303 potvrzuje, že Wostrowsky žádal o prodej právě leubušskému klášteru. Vratislavský soupis klášterních listin `82/167/0/1/89` má 323 skenů. Smlouva, výsledek žádosti a případná jména Gillerových dědiců ještě chybějí.

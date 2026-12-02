@@ -2014,5 +2014,49 @@
  "j_1638_dvorce_keller_christof_vyrovnani": {
   "orig": "Anno 1638 den 11. Maÿ […] Christof Keller […] maßen er auf diesem grunde der Jargülden nach, wen[n] die Hanß Müm=lerischen erben ihren erblichen antheil(?) empfangen werden, 10. tal mit recht zu fordern hette, welche er H. Georg Lusert verkauffet, vnndt er ihme darvor gegeben 5. tal […]",
   "cs": "Dne 11. května 1638 Christof Keller prohlásil, že po vyplacení dědického podílu dědiců Hanse Mümlera má ze splátek domu právo požadovat 10 tolarů. Tuto pohledávku prodal Georgu Lusertovi, který mu za ni zaplatil 5 tolarů."
- }
+ },
+  "o_1635_razova_heroldt_barbara": {
+    "orig": "den 12 Februarij Andreaß Lorentz Hennigschmieds(?) ErbRichters zu Hermsdorff ehleiblicher Sohn, mit Jungfrau Barbara Michael Heroldts ErbRichters alhier ehleiblichen Tochter.",
+    "cs": "Dne 12. února si Andreas, vlastní manželský syn Lorenze Hennigschmieda(?), dědičného rychtáře v Hermsdorffu, vzal pannu Barbaru, vlastní manželskou dceru zdejšího dědičného rychtáře Michaela Heroldta."
+  },
+  "z_1635_razova_heroldt_michael_rychtar": {
+    "orig": "den 28 Augustij † Michael Heroldt ErbRichter alhier biß in best[e]n(?) Jahr / seines alters an [5/3]1 Jahr.",
+    "cs": "Dne 28. srpna zemřel Michael Heroldt, zdejší dědičný rychtář. Zapsaný věk je 51 nebo 31 let, první číslice i předcházející slovní obrat jsou nejasné."
+  },
+  "o_1636_razova_hampel_sibilla": {
+    "orig": "den 29 Septembris Georgy, Jacob Küßners(?) hinderlasener Sohn mit Jungfrau Sibilla Georgy Hampelt Müllers alhier ehlichen Tochter.",
+    "cs": "Dne 29. září se Georg, pozůstalý syn Jacoba Küßnera(?), oženil s pannou Sibillou, manželskou dcerou zdejšího mlynáře Georga Hampela."
+  },
+  "o_1638_razova_heroldt_dorothea": {
+    "orig": "den 19 Octobris Caspar H. Georgy E[n]glisch(?) zur Wiese Erbrichters ehleiblicher Sohn mit Jungfrau Dorothea H. Michael Heroldt gewesenen Erbrichters alhier hinderlasenen Tochter.",
+    "cs": "Dne 19. října si Caspar, vlastní manželský syn pana Georga Englische(?), dědičného rychtáře v místě Wiese, vzal pannu Dorotheu, pozůstalou dceru pana Michaela Heroldta, dřívějšího zdejšího dědičného rychtáře."
+  },
+  "n_1640_razova_heroldt_rosiana": {
+    "orig": "den 20 Junÿ dem H. Michael Susanna Heroldt ErbRichter eine Tochter Rosiana. ihre Pathen H. Johan. Jüttel(?) Ambtman von Carlßberg, Georg Roßmanit[s] […]",
+    "cs": "Dne 20. června byla pokřtěna Rosiana, dcera pana Michaela Heroldta, dědičného rychtáře, a Susanny. Mezi kmotry byli pan Johann Jüttel(?), správce z Carlßbergu, a Georg Roßmanith."
+  },
+  "o_1640_razova_hampel_dorothea": {
+    "orig": "den 28 Novembris Michael Georgy Roßmanites hinderlasener Sohn mit Jungfrau Dorothea Georgy Hampels Müllers alhier ehleibliche Tochter.",
+    "cs": "Dne 28. listopadu si Michael, pozůstalý syn Georga Roßmanitha, vzal pannu Dorotheu, vlastní manželskou dceru zdejšího mlynáře Georga Hampela."
+  },
+  "n_1720_horice_clanner_sydonie_kmotra": {
+    "orig": "Dne 19. dito […] Panna Sydonya Urozeneho Pana Carla Clanera Heytmana [Hoři:] […]",
+    "cs": "Dne 19. října. […] Panna Sydonie u urozeného pana Karla Clannera, hořického hejtmana. […]"
+  },
+  "n_1721_horice_clanner_baltazar": {
+    "orig": "Dne 11. dito pokržtěn gest Baltazar, Urozeneho a Statecznýho Wladyky Pana Carla Maximiliana Clanera z Engelczhofen, ten Cžas Panstwj Horžiczskýho dobře meritirowaneho Heytmana, a Urozene Pani Manželky geho Lydmilly. Levans […]",
+    "cs": "Dne 11. ledna byl pokřtěn Baltazar, syn urozeného a statečného vladyky Karla Maximiliána Clannera z Engelshofenu, tehdy zasloužilého hejtmana hořického panství, a jeho urozené manželky Ludmily. Kmotrovské pokračování je částečně nečitelné."
+  },
+  "n_1721_horice_clanner_sydonie_dcera": {
+    "orig": "Dne 8. dito […] Panna Sydonya, Cžera Uroz: Pana Carla Maxim: Clanera Heytmana Horžiczskýho […]",
+    "cs": "Dne 8. června. […] Panna Sydonie, dcera urozeného pana Karla Maximiliána Clannera, hořického hejtmana. […]"
+  },
+  "z_1780_cesky_brod_clanner_baltazar": {
+    "orig": "In Mense Martio. Dies Obitus 4. Dies Sepulturae 7. PraeNobilis dominus Balthasarus Kleiner emeritus Regius Posta[e?] Praefectus Bohemo: Brode. […] ad Ecclesiam S. Mariae Magdalenae, in suburbio Pragensi, 10, 58.",
+    "cs": "V měsíci březnu. Zemřel 4., pohřben 7. Urozený pan Baltazar Kleiner, vysloužilý královský poštmistr v Českém Brodě. Pohřben u kostela sv. Marie Magdaleny, zemřel na pražském předměstí v domě č. 10, ve věku 58 let."
+  },
+  "n_1640_razova_heroldt_michael_kmotr": {
+    "orig": "den 5 Februarij dem Hans Barbara Pohl(?) eine Tochter Dorothea, ihre Pathen Martin Rottel(?) schulmeister, Michael Heroldt Müller […]",
+    "cs": "Dne 5. února pokřtěna Dorothea, dcera Hanse a Barbary Pohlových(?). Mezi kmotry učitel Martin Rottel(?) a mlynář Michael Heroldt."
+  }
 }

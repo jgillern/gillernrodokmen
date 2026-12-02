@@ -5800,5 +5800,137 @@
   ],
   "status": "ok",
   "note": ""
- }
+ },
+  "o_1635_razova_heroldt_barbara": {
+    "boxes": [
+      [
+        0.015,
+        0.13,
+        0.96,
+        0.93
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "z_1635_razova_heroldt_michael_rychtar": {
+    "boxes": [
+      [
+        0.04,
+        0.04,
+        0.96,
+        0.92
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "o_1636_razova_hampel_sibilla": {
+    "boxes": [
+      [
+        0.01,
+        0.17,
+        0.965,
+        0.88
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "o_1638_razova_heroldt_dorothea": {
+    "boxes": [
+      [
+        0.02,
+        0.1,
+        0.96,
+        0.92
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "n_1640_razova_heroldt_rosiana": {
+    "boxes": [
+      [
+        0.04,
+        0.15,
+        0.95,
+        0.86
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "o_1640_razova_hampel_dorothea": {
+    "boxes": [
+      [
+        0.02,
+        0.15,
+        0.95,
+        0.88
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "n_1720_horice_clanner_sydonie_kmotra": {
+    "boxes": [
+      [
+        0.03,
+        0.15,
+        0.98,
+        0.93
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "n_1721_horice_clanner_baltazar": {
+    "boxes": [
+      [
+        0.02,
+        0.04,
+        0.98,
+        0.96
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "n_1721_horice_clanner_sydonie_dcera": {
+    "boxes": [
+      [
+        0.02,
+        0.04,
+        0.98,
+        0.96
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "z_1780_cesky_brod_clanner_baltazar": {
+    "boxes": [
+      [
+        0.025,
+        0.81,
+        0.97,
+        0.97
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  },
+  "n_1640_razova_heroldt_michael_kmotr": {
+    "boxes": [
+      [
+        0.013,
+        0.08,
+        0.975,
+        0.91
+      ]
+    ],
+    "status": "ok",
+    "note": ""
+  }
 }

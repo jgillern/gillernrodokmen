@@ -653,3 +653,11 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - **Lesní správa.** Katalogy ve Vídni, Šaštíně a Florencii a odborná práce o Toussaintově holíčské instrukci. Ověřen formulářový požadavek rodiště a předchozí služby u učňů na Holíči a dvě vzájemně blízké zprávy o správě českých statků z roku 1767. Česká působnost instrukce a jméno Maximiliána v těchto jednotkách zůstávají otevřené (č. 1141–1142).
 
 [zpráva kola](../2026-12-02-razova-krehlau-ovcary/README.md).
+
+### Doplněk 2. 12. 2026 (č. 1149–1155) – sňatek Eleonory, Smrkovice a Josefův nástup
+
+- **Eleonora a Jan Clanner.** Nově všechny cílové oddavky Nymburk 08, sn. 184–186, a Český Brod 12, sn. 3–5, celkem 25 dvojic mezi 16. 2. a 21. 12. 1780. V Nymburce se dříve četl vesnický rejstřík C/G/K. Oddavky hledaného páru nenalezeny. Český Brod 15, sn. 3, dokládá bratra Baltazara jako poštmistra Kleinera, † 4. 3. 1780, pohřben 7. 3. Hořice 47-2, sn. 193, křest 11. 1. 1721, rodiče stejní jako u Jana v Opočně. NA NAD 110 inv. 154 A 12/13 je přesný kopiář odchozí korespondence pro II. pololetí 1780, obrazy nepřečtené.
+- **Maximilián.** Chomutice 57-8323, N sn. 16 vpravo–25 vpravo, Staré Smrkovice N sn. 249 vpravo–259 vlevo, dodatek N sn. 335–337. Obrazové čtení 1744–1749 a v místní řadě do 19. 1. 1750 bez Gillera/Stumpfa. Smrkovice měly doloženého fořta Chudobu a souběžně oborného Rohaulta. Nejstarší český doklad Maximiliána je stále 23. 1. 1750.
+- **Josef.** Nová přesná signatura josefského operátu Býchory pod Němčicemi, NAD 55 inv. 2256 kart. 991. Přečtena s. 185, sn. 182, z vlastního operátu 0 stran. ČDKM VI NAD 184 pomůcka 29/00, sn. 2–5, správní kart. 11–13 a platový kart. 18. Sommer XII 1844, s. 227–232, jedna vrchnostenská myslivna a býchorský revír. Ztotožnění s č. 11 se z tisku nedá určit.
+
+[Zpráva, rozsahy a výřezy](../2026-12-02-razova-klanner-bychory/README.md).

@@ -137,41 +137,33 @@ const HVEZDA = (cx, cy, r) => {
   {vyvojErbu && (
     <section id="erb">
       <h2>Erb rodu</h2>
-      <p class="rg-erb-text">{vyvojErbu.uvod}</p>
-      <div class="rg-erb-podoby">
-        {vyvojErbu.podoby.map((p) => (
-          <article class="card">
-            <h3>{p.nadpis}</h3>
-            <figure class="rg-erb-doklad">
-              <a href={p.obrazek_velky ?? p.obrazek} aria-label={`Zvětšit vyobrazení: ${p.nadpis}`}>
-                <img src={p.obrazek} alt={p.alt} loading="lazy" decoding="async" />
-              </a>
-              <figcaption class="small muted">{p.popisek}</figcaption>
-            </figure>
-            <p>{p.popis}</p>
-            <p class="small"><a href={p.zdroj.odkaz}>{p.zdroj.nazev}</a></p>
+      <div class="rg-erb-prehled">
+        {vyvojErbu.casti.map((cast) => (
+          <article class="rg-erb-cast">
+            <h3>{cast.nadpis}</h3>
+            <div class="rg-erb-obrazky">
+              {cast.obrazky.map((obrazek) => (
+                <figure class="rg-erb-doklad">
+                  <a class="rg-erb-obrazek" href={obrazek.velky ?? obrazek.src} aria-label={`Zvětšit vyobrazení – ${obrazek.popisek}`}>
+                    <img src={obrazek.src} alt={obrazek.alt} loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption class="small">
+                    <strong>{obrazek.popisek}</strong>
+                    <a href={obrazek.zdroj.odkaz}>{obrazek.zdroj.nazev}</a>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+            <div class="rg-erb-popis">
+              {cast.odstavce.map((odstavec) => <p>{odstavec}</p>)}
+              <ul class="rg-erb-prameny small">
+                {cast.zdroje.map((zdroj) => <li><a href={zdroj.odkaz}>{zdroj.nazev}</a></li>)}
+              </ul>
+            </div>
           </article>
         ))}
       </div>
-      {vyvojErbu.kapitoly.map((k) => (
-        <div class:list={['rg-erb-kapitola', k.obrazek && 'rg-erb-kapitola-s-obrazkem']}>
-          <div class="rg-erb-text">
-            <h3>{k.nadpis}</h3>
-            {k.odstavce.map((odstavec) => <p>{odstavec}</p>)}
-            <ul class="rg-erb-prameny small">
-              {k.zdroje.map((zdroj) => <li><a href={zdroj.odkaz}>{zdroj.nazev}</a></li>)}
-            </ul>
-          </div>
-          {k.obrazek && (
-            <figure class="rg-erb-doklad">
-              <a href={k.obrazek.src} aria-label={`Zvětšit vyobrazení: ${k.nadpis}`}>
-                <img src={k.obrazek.src} alt={k.obrazek.alt} loading="lazy" decoding="async" />
-              </a>
-              <figcaption class="small muted">{k.obrazek.popisek}</figcaption>
-            </figure>
-          )}
-        </div>
-      ))}
+      <p class="small"><a href={vyvojErbu.podrobnosti.odkaz}>{vyvojErbu.podrobnosti.nazev}</a></p>
     </section>
   )}
 
@@ -500,17 +492,30 @@ const HVEZDA = (cx, cy, r) => {
   .rg-erb-img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; background: #fff; border-radius: 10px; }
   .rg-erb figcaption { text-align: left; margin-top: 0.4rem; }
   .rg-zdroj { font-style: italic; }
-  #erb { scroll-margin-top: 5rem; }
-  .rg-erb-text { max-width: 76ch; }
-  .rg-erb-podoby { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+  #erb { max-width: 68rem; margin-inline: auto; scroll-margin-top: 7rem; }
+  .rg-erb-prehled { display: grid; gap: 1rem; }
+  .rg-erb-cast {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-areas: "obrazy nadpis" "obrazy popis";
+    grid-template-rows: auto 1fr;
+    gap: 0.65rem clamp(1rem, 3vw, 2.2rem);
+    align-items: start;
+    padding: clamp(0.9rem, 2vw, 1.4rem);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .rg-erb-cast h3 { grid-area: nadpis; margin: 0; font-size: 1.35rem; }
+  .rg-erb-obrazky { grid-area: obrazy; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
   .rg-erb-doklad { margin: 0; }
-  .rg-erb-doklad a { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-  .rg-erb-doklad img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
-  .rg-erb-doklad figcaption { margin-top: 0.4rem; }
-  .rg-erb-kapitola { margin-top: 1.5rem; }
-  .rg-erb-kapitola-s-obrazkem { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
-  .rg-erb-kapitola h3 { margin-top: 0; }
-  .rg-erb-prameny { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; list-style: none; padding: 0; }
+  .rg-erb-obrazek { display: block; height: 12.5rem; padding: 0.4rem; border: 1px solid var(--line); border-radius: 8px; background: #faf8f3; }
+  .rg-erb-obrazek:hover { border-color: var(--accent); }
+  .rg-erb-obrazek img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .rg-erb-doklad figcaption { display: grid; gap: 0.1rem; margin-top: 0.45rem; line-height: 1.4; }
+  .rg-erb-popis { grid-area: popis; }
+  .rg-erb-popis p { margin: 0 0 0.7rem; }
+  .rg-erb-prameny { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; list-style: none; padding: 0; margin: 0.85rem 0 0; }
   .rg-toc { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); margin: 1rem 0; }
   .st-lit { background: #f5ece0; color: #7a4f24; }
   .rg-chip-svedek { background: #e6eef6; color: #3e6488; }
@@ -553,8 +558,14 @@ const HVEZDA = (cx, cy, r) => {
   .rt-volne { align-self: flex-start; }
   .rg-vetev { border-left: 5px solid var(--c); }
   .rg-vazba { background: var(--accent-soft); padding: 0.4rem 0.6rem; border-radius: 6px; }
+  @media (min-width: 761px) and (max-width: 900px) {
+    #erb { scroll-margin-top: 11rem; }
+  }
   @media (max-width: 720px) {
-    .rg-hero-s-erbem, .rg-erb-kapitola-s-obrazkem { grid-template-columns: 1fr; }
+    .rg-hero-s-erbem { grid-template-columns: 1fr; }
+    #erb { scroll-margin-top: 4.5rem; }
+    .rg-erb-cast { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; grid-template-areas: "nadpis" "obrazy" "popis"; row-gap: 0.9rem; }
+    .rg-erb-obrazek { height: 10rem; }
     .rg-erb { max-width: 260px; }
     .rg-swipe { display: block; }
     .rg-osa li { grid-template-columns: 1fr; gap: 0; }

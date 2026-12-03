@@ -9,193 +9,157 @@
   ],
   "erb": {
     "vyvoj": {
-      "uvod": "Hvězdy a lilie provázejí rod z Gillernů nejpozději od roku 1721. Na vyobrazeních z 18. století zůstává čtvrcený štít dobře rozpoznatelný, i když se mění ozdoby nad přilbami a ve středu štítu přibývá hlava v turbanu.",
-      "podoby": [
+      "casti": [
         {
-          "nadpis": "1721 · Erb s jednou přilbou",
-          "obrazek": "/erb/gillern-1721.webp",
-          "alt": "Erb Karla Josefa z roku 1721 se dvěma hvězdami, liliemi v šikmých břevnech a jednou přilbou s křídly",
-          "popisek": "Barevné vyobrazení ve spise Karla Josefa, fol. 11.",
-          "popis": "Dne 25. 6. 1721 dostal lichtenštejnský sekretář a rada Karel Josef Giller potvrzení šlechtictví a polepšení erbu. V 1. a 4. modrém poli štítu je zlatá šesticípá hvězda. Ve 2. a 3. stříbrném poli je červený šikmý pruh (břevno) se třemi liliemi. Nad jedinou přilbou se rozevírají modré křídlo s hvězdou a červené s lilií.",
-          "zdroj": {
-            "nazev": "Rakouský státní archiv · RAA 143.33",
-            "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
-          }
-        },
-        {
-          "nadpis": "1726 · Erb se dvěma přilbami",
-          "obrazek": "/erb/gillern-1726.webp",
-          "alt": "Erb Karla Josefa z rytířského spisu se dvěma přilbami a čtvrceným štítem bez středního štítku",
-          "popisek": "Barevné vyobrazení ve spisu o rytířském stavu.",
-          "popis": "Karel Josef roku 1726 získal rytířský stav s přídomkem „Edler Herr von Gillern“. Na barevné malbě ve vídeňském spise přibývá druhá korunovaná přilba. Klenot první tvoří dvě modrá křídla s hvězdami, druhou zdobí červený a stříbrný roh se zlatou lilií mezi nimi. Čtvrcený štít je ještě bez malého štítku uprostřed.",
-          "zdroj": {
-            "nazev": "Rakouský státní archiv · RAA 143.35",
-            "odkaz": "https://www.archivinformationssystem.at/detail.aspx?ID=2263872"
-          }
-        },
-        {
-          "nadpis": "1766 · Baronský erb",
-          "obrazek": "/erb/gillern-600.webp",
-          "obrazek_velky": "/erb/gillern.webp",
-          "alt": "Baronský erb se dvěma přilbami a hlavou v turbanu na zlatém srdečním štítku",
-          "popisek": "Pozdější kresba baronského erbu z rodinných podkladů.",
-          "popis": "Kristián Matyáš Antonín z koryčanské větve dostal roku 1764 rytířský stav. Jeho tehdejší znak měl hvězdy a lilie bez srdečního štítku. Při povýšení na svobodného pána 21. 6. 1766 už je u něj doložen malý zlatý štítek s hlavou v turbanu. Dvojice klenotů odpovídá barevné podobě Karla Josefa z roku 1726.",
-          "zdroj": {
-            "nazev": "Rakouský státní archiv · RAA 143.33–143.36",
-            "odkaz": "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=4871819"
-          }
-        }
-      ],
-      "kapitoly": [
-        {
-          "nadpis": "Odkud erb známe",
+          "nadpis": "Erb s jednou přilbou",
+          "obrazky": [
+            {
+              "src": "/erb/gillern-1721.webp",
+              "alt": "Čtvrcený štít s hvězdami a liliemi a jedna přilba s modrým a červeným křídlem",
+              "popisek": "Karel Josef, 1721",
+              "zdroj": {
+                "nazev": "ÖStA · RAA 143.33, fol. 11",
+                "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
+              }
+            },
+            {
+              "src": "/erb/gillern-wikipedia.webp",
+              "alt": "Šlechtický erb s jednou přilbou a vodorovnými stříbrnými břevny se zlatými liliemi",
+              "popisek": "Novodobá kresba z Wikipedie",
+              "zdroj": {
+                "nazev": "LeoDavid · Wikimedia Commons (CC0)",
+                "odkaz": "https://commons.wikimedia.org/wiki/File:Gillern-Wappen.png"
+              }
+            }
+          ],
           "odstavce": [
-            "Příběh doložených povýšení začíná 20. 8. 1700. Synové kunčického rychtáře Christopha, Christoph Heinrich a Friedrich Wilhelm Gillerové, tehdy získali český šlechtický stav s přídomkem „von Gillern“. Dobový vratislavský soupis výslovně zmiňuje jejich původ. Jejich synovec Karel Josef použil opis listiny při potvrzení šlechtictví a polepšení erbu roku 1721. Jak přesně vypadal znak bratří v roce 1700, zatím nevíme.",
-            "Cerroni kolem roku 1800 zachytil dvě rodová podání o ještě starším povýšení. Jedno je spojuje s vojenskou službou za Ferdinanda II., druhé je připisuje Ferdinandovi III. Uváděný letopočet 1654 zatím nemáme doložený původní listinou. V opisu kunčické smlouvy z roku 1701 je mezi pečetícími nejspíš Franz Leopold Giller, otec Karla Josefa. Knižní zápis nám podobu jeho pečeti neukazuje."
+            "Karel Josef roku 1721 doložil šlechtictví opisem listiny vydané jeho strýcům roku 1700 a získal polepšení erbu. Vídeňská malba ukazuje jednu přilbu s modrým křídlem s hvězdou a červeným křídlem s lilií. Přesná podoba erbu z listiny z roku 1700 zůstává otevřená.",
+            "Na vídeňské malbě jsou břevna červená a šikmá na stříbrných polích. Na kresbě z Wikipedie jsou stříbrná a vodorovná na červených polích. Obě podoby mají hvězdy v modrých polích a trojice lilií na břevnech."
           ],
           "zdroje": [
             {
-              "nazev": "Vratislavský soupis · povýšení bratří roku 1700",
+              "nazev": "Povýšení bratří roku 1700",
               "odkaz": "/zdroj/j_1700_vratislav_giller_slechtictvi_repertar/"
-            },
-            {
-              "nazev": "Cerroni · fol. 182r–182v",
-              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-12-03-cerroni-bilcice-bor/README.md"
-            },
-            {
-              "nazev": "Kunčice · prodej rychty roku 1701",
-              "odkaz": "/zdroj/j_1701_kuncice_prodej_rychty_zeti/"
-            },
-            {
-              "nazev": "Pátrání po listu z roku 1700",
-              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-11-29-list-1700-online/README.md"
             }
           ]
         },
         {
-          "nadpis": "Kdy se objevila hlava v turbanu",
+          "nadpis": "Rytířský erb Karla Josefa",
+          "obrazky": [
+            {
+              "src": "/erb/gillern-1726.webp",
+              "alt": "Dvoupřilbový erb s hvězdami na modrých křídlech a lilií mezi dvěma rohy",
+              "popisek": "Karel Josef, 1726",
+              "zdroj": {
+                "nazev": "ÖStA · RAA 143.35",
+                "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263872"
+              }
+            },
+            {
+              "src": "/erb/gillern-1726-nacrt.webp",
+              "alt": "Náčrt čtvrceného štítu s hlavami v turbanech, liliemi a orlem ve středním štítku",
+              "popisek": "Náčrt ze stejného spisu",
+              "zdroj": {
+                "nazev": "ÖStA · RAA 143.35",
+                "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263872"
+              }
+            }
+          ],
           "odstavce": [
-            "Spis z roku 1726 vedle barevné malby obsahuje i náčrt se dvěma hlavami v turbanech ve čtvrceném štítu a orlem v jeho středu. Z dostupného obrázku zatím neznáme přesné datum ani účel náčrtu.",
-            "Karel Josef získal rakouský baronát 21. 4. 1727. Už roku 1730 se ve šternberské nadační listině podepsal jako svobodný pán z Gillernů. Na dochovaném snímku je pod jeho podpisem pečeť, její znak však nelze spolehlivě přečíst. Dne 4. 6. 1732 následoval český baronát pro Karla Josefa i jeho bratrance Jana Kryštofa, strýce našeho Maximiliána.",
-            "Ledebur v 19. století spojuje srdeční štítek s hlavou s baronáty z let 1732 i 1766. Hlavu kreslí také Cerroni. Rok prvního udělení štítku zůstává otevřený. Rok 1766 jej bezpečně dokládá u Kristiána. Známý výklad spojuje hlavu s válkami proti Osmanům. K jaké události či osobě měla odkazovat, zatím nevíme."
+            "V rytířském spise Karla Josefa z roku 1726 má barevný znak dvě přilby. Nad první jsou dvě modrá křídla s hvězdami. Druhou zdobí červený a stříbrný roh se zlatou lilií mezi nimi.",
+            "V témže spise je i náčrt s hlavami v turbanech ve štítových polích a orlem uprostřed. Datum a účel náčrtu zůstávají otevřené."
           ],
           "zdroje": [
             {
-              "nazev": "Náčrt ze spisu RAA 143.35",
-              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-11-29-katalogy-nezarazeni/snimky/16_OeStA_RAA_143.35_nacrt_Wappenbesserung.jpg"
+              "nazev": "Zápis o rytířském povýšení",
+              "odkaz": "/zdroj/j_1726_vratislav_gillern_karel_josef_rytir_repertar/"
+            }
+          ]
+        },
+        {
+          "nadpis": "Baronský erb se štítkem uprostřed",
+          "obrazky": [
+            {
+              "src": "/erb/gillern-600.webp",
+              "alt": "Baronský erb se dvěma přilbami a hlavou v turbanu ve zlatém srdečním štítku",
+              "popisek": "Novodobá kresba z Wikipedie",
+              "zdroj": {
+                "nazev": "LeoDavid · Wikimedia Commons (CC0)",
+                "odkaz": "https://commons.wikimedia.org/wiki/File:Gillern-Frhr-Wappen.png"
+              },
+              "velky": "/erb/gillern.webp"
             },
             {
-              "nazev": "Šternberská fundace z roku 1730",
-              "odkaz": "/zdroj/j_1730_sternberk_fundace_karel_josef/"
-            },
+              "src": "/erb/gillern-cerroni.webp",
+              "alt": "Cerroniho kresba štítu s hvězdami, liliemi a malým středním štítkem s hlavou",
+              "popisek": "Cerroniho kresba, kolem roku 1800",
+              "zdroj": {
+                "nazev": "MZA · Cerr I č. 39, fol. 182r",
+                "odkaz": "/zdroj/j_1800_cerroni_giller_fol182r_a/"
+              }
+            }
+          ],
+          "odstavce": [
+            "Zlatý srdeční štítek s hlavou v turbanu je doložen u Kristiána Matyáše z koryčanské větve při jeho povýšení roku 1766. Ozdoby nad oběma přilbami odpovídají barevnému znaku Karla Josefa z roku 1726.",
+            "Ledebur spojuje štítek už s českým baronátem Karla Josefa a jeho bratrance Jana Kryštofa z roku 1732. Datum prvního užití této podoby i přesný erb našeho Maximiliána zůstávají otevřené."
+          ],
+          "zdroje": [
             {
-              "nazev": "Baronát Karla Josefa · HAA AR 288.1",
-              "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=4474538"
-            },
-            {
-              "nazev": "Vratislavský soupis · český baronát roku 1732",
+              "nazev": "Český baronát roku 1732",
               "odkaz": "/zdroj/j_1732_vratislav_gillern_baroni_repertar/"
             },
             {
-              "nazev": "Cerroni · kresba na fol. 182r",
-              "odkaz": "/zdroj/j_1800_cerroni_giller_fol182r_a/"
-            },
-            {
-              "nazev": "Ledebur · Adelslexicon, s. 259–260",
-              "odkaz": "https://archive.org/details/10428286bsb"
-            },
-            {
-              "nazev": "Přehled českých povýšení · Ostravská univerzita",
+              "nazev": "Kristiánovo povýšení roku 1766",
               "odkaz": "https://katedry.osu.cz/khi/nhm/publikace/prehled-tabulka.pdf#page=11"
             }
           ]
         },
         {
-          "nadpis": "Růže Bartschů ze Sterneggu",
-          "odstavce": [
-            "U erbu, který dostal hlubčický radní Jiří Antonín Bartsch roku 1695, vidíme hvězdy v protilehlých modrých polích, šikmá břevna se třemi růžemi a křídla nad přilbou. U Gillernů najdeme na místě růží lilie. Když Bartschův syn Jindřich Honorius získal roku 1720 rytířský stav, dostal dvě přilby a ve třetím poli štítu se místo druhého pruhu s růžemi objevilo křídlo.",
-            "Podle dosavadní rekonstrukce byla Susanna Bartschová z Bílčic první manželkou našeho předka Christopha Gillera, dědičného rychtáře v Hořejších Kunčicích. Roku 1665 jej bílčický rychtář Lorentz Bartsch označil za svého zetě. Lorentzův syn Christoph pak roku 1680 jmenuje svou sestru Susannu jako kunčickou rychtářku. Sňatek tak spojuje Gillery přímo s bílčickými Bartschi.",
-            "Susanna byla matkou Friedricha Wilhelma I. a pravděpodobně i našeho Christopha Heinricha. Friedrich Wilhelm roku 1700 dostal za zesnulou matku díl z pozůstalosti jejího bratra. Jménem dědiců tehdy jednal Jiří Antonín Bartsch ze Sterneggu. Jeho syn Jindřich Honorius stál roku 1718 spolu s Friedrichem Wilhelmem u křtu vnučky Christopha Heinricha v Preichau. Znak Bartschů ze Sterneggu tak mohl být Gillernům předlohou. Přesný vztah Jiřího Antonína k bílčickým Bartschům i převzetí erbu zůstávají otevřené."
-          ],
-          "obrazek": {
-            "src": "/erb/bartsch-sternegg.webp",
-            "alt": "Vlevo Bartschův erb z roku 1695 s růžemi a jednou přilbou, vpravo rytířská podoba z roku 1720 s křídlem ve třetím poli a dvěma přilbami",
-            "popisek": "Vlevo Jiří Antonín (1695), vpravo Jindřich Honorius (1720). Herbarz szlachty śląskiej I, s. 122."
-          },
-          "zdroje": [
+          "nadpis": "Hvězdy, růže a lilie u Bartschů a Gillernů",
+          "obrazky": [
             {
-              "nazev": "Herbarz szlachty śląskiej I · s. 122",
-              "odkaz": "https://obc.opole.pl/Content/15871/PDF/16776sI.pdf#page=126"
+              "src": "/erb/bartsch-1695.webp",
+              "alt": "Erb Bartschů ze Sterneggu s hvězdami a šikmými břevny se třemi růžemi",
+              "popisek": "Bartschové ze Sterneggu, 1695",
+              "zdroj": {
+                "nazev": "Herbarz szlachty śląskiej I, s. 122",
+                "odkaz": "https://obc.opole.pl/Content/15871/PDF/16776sI.pdf#page=126"
+              }
             },
             {
-              "nazev": "Šternberk 1665 · Christoph jako Bartschův zeť",
+              "src": "/erb/gillern-1721.webp",
+              "alt": "Čtvrcený štít s hvězdami a liliemi a jedna přilba s modrým a červeným křídlem",
+              "popisek": "Karel Josef, 1721",
+              "zdroj": {
+                "nazev": "ÖStA · RAA 143.33, fol. 11",
+                "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
+              }
+            }
+          ],
+          "odstavce": [
+            "Znak Jiřího Antonína Bartsche ze Sterneggu má podobný rozvrh hvězd a šikmých břeven jako znak Gillernů. Na břevnech mají Bartschové růže a Gillernové lilie. Bartschův znak mohl být předlohou.",
+            "Podle dosavadní rekonstrukce byla Susanna Bartschová první ženou kunčického rychtáře Christopha Gillera. Roku 1665 jej Lorentz Bartsch označil za zetě. Jiří Antonín ze Sterneggu roku 1700 jednal za dědice Susannina bratra a podíl za ni převzal její syn Friedrich Wilhelm. Přesné spojení mezi oběma větvemi Bartschů zůstává otevřené."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Christoph jako Bartschův zeť",
               "odkaz": "/zdroj/j_1665_kuncice_giller_zet_bartsch/"
             },
             {
-              "nazev": "Bílčice 1680 · Susanna, sestra rychtáře",
-              "odkaz": "/zdroj/j_1680_bilcice_susanna_sestra_bartsch/"
-            },
-            {
-              "nazev": "Kunčice · pohřeb Christophovy ženy Susanny",
-              "odkaz": "/zdroj/z_1681_kuncice_susanna_giller/"
-            },
-            {
-              "nazev": "Bílčice · dědicové Christopha Bartsche",
+              "nazev": "Susanna v bílčické pozůstalosti",
               "odkaz": "/zdroj/j_1700_bilcice_fw_giller_za_matku/"
             },
             {
-              "nazev": "Preichau · křest Marie Anny Frideriky",
-              "odkaz": "/zdroj/n_1718_preichau_maria_anna_friderica/"
-            }
-          ]
-        },
-        {
-          "nadpis": "Gillerové z Lilienfeldu a jejich erb z roku 1568",
-          "odstavce": [
-            "Opavský měšťan Matouš Giller dostal 10. 4. 1568 erbovní list a přídomek „z Lilienfeldu“. V kresbě Josefa Pilnáčka má štít nahoře dvě lilie a dole lví hlavu. Nad přilbou je pták, který krmí mláďata vlastní krví, známý v heraldice jako pelikán. S pozdějším znakem Gillernů tento erb sdílí motiv lilie.",
-            "Ledebur a Siebmacherova řada připsali Lilienfeldům podobu blízkou Gillernům. Mülverstedt roku 1906 z této podobnosti usuzoval na společný původ. Rodové napojení opavských Gillerů na kunčického rychtáře zůstává otevřené. I společné lilie lze vysvětlit více způsoby."
-          ],
-          "zdroje": [
-            {
-              "nazev": "Pilnáček · Rody starého Slezska, díl 2, s. 610",
-              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-11-29-lilienfeld-stit-joannes/README.md"
-            },
-            {
-              "nazev": "Korbelářová a Žáček · Opavští erbovní měšťané",
-              "odkaz": "https://www.szm.cz/media/docs/slsb-113-2015-c-1-5ee7234c25c12.pdf#page=14"
-            },
-            {
-              "nazev": "Mülverstedt · Preußischer Adel, s. 82",
-              "odkaz": "https://gdz.sub.uni-goettingen.de/de/id/PPN825826365?tify=%7B%22pages%22%3A%5B86%5D%2C%22view%22%3A%22info%22%7D"
-            }
-          ]
-        },
-        {
-          "nadpis": "Slezská větev a naše přímá linie",
-          "odstavce": [
-            "K našemu Maximiliánovi vede větev Christopha Heinricha, který dostal šlechtický list roku 1700. Jan Kryštof, jeden z českých baronů z roku 1732, byl Maximiliánovým strýcem. Maximilián se v českých pramenech objevuje s baronským titulem. Jeho vlastní pečeť nebo jiné vyobrazení erbu zatím nemáme, takže přesnou podobu, kterou užíval on nebo jeho syn Josef, neumíme přiřadit.",
-            "Pozdější popisy zachycují i jiné barvy. Pruský lexikon Ledebura uvádí stříbrnou hvězdu v modrém poli. Některé novodobé popisy zase dávají stříbrné břevno na červené pole. Přiřadit tyto odchylky ke konkrétním nositelům bude možné až podle dalších dobových vyobrazení. Otevřený zůstává také erb Františka Mikuláše Gillera, který získal rytířství roku 1703 a podle Cerroniho za Josefa I. i uherský baronát."
-          ],
-          "zdroje": [
-            {
-              "nazev": "Maximilián · křest v Krehlau",
-              "odkaz": "/zdroj/n_1719_giller_maximilian/"
-            },
-            {
-              "nazev": "Maximiliánův titul v poděbradské matrice",
-              "odkaz": "/zdroj/n_1781_klanner_marie_anna/"
-            },
-            {
-              "nazev": "Ledebur · Adelslexicon, s. 259–260",
-              "odkaz": "https://archive.org/details/10428286bsb"
-            },
-            {
-              "nazev": "Cerroni · fol. 182v",
-              "odkaz": "/zdroj/j_1800_cerroni_giller_fol182v/"
+              "nazev": "Bartschovy erby z let 1695 a 1720",
+              "odkaz": "/erb/bartsch-sternegg.webp"
             }
           ]
         }
-      ]
+      ],
+      "podrobnosti": {
+        "nazev": "Podrobné prameny a výzkum erbu",
+        "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-12-03-erb-gillernu/README.md"
+      }
     }
   },
   "osa": [

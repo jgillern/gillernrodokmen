@@ -3,15 +3,200 @@
   "menu": "Rod z Gillernů",
   "lead": "Všechno, co víme o celém rodu z Gillernů – nejen o naší přímé linii, kterou dnes umíme sledovat až do Slezska 17. století. Šlechtický rod, jeho dvě slezské větve, Koryčany na Moravě, pruští baroni, Vídeň a lesníci kolem Poděbrad a Orlíka. Stránka roste s každým nálezem.",
   "uvod": [
-    "Rod Gillernů vyšel z moravsko-slezského pomezí: jeho nejstarší doložený předek Christoph Giller koupil roku 1646 dědičnou rychtu v Hořejších Kunčicích u Dvorců (Opavsko) a do Slezska rod přišel až s jeho synem Christophem Heinrichem kolem roku 1678. Rodová tradice (dopis badatele Karla Vyšína z roku 1978) ho odvozuje od Matouše Gillera, který roku 1568 dostal český erbovní list s přídomkem „von Lilienfeld“ – tato souvislost doložena není a je nepravděpodobná (rychtářova rodina přídomek nikdy neužívala a roku 1700 dostala nový šlechtický stav s novým erbem). Jistá jsou povýšení od roku 1700: bratři Christoph Heinrich a Friedrich Wilhelm Gillerové dostali český šlechtický stav, jejich potomci se psali „von Gillern“, stali se rytíři a od roku 1732 svobodnými pány (barony). Rod se rozvětvil do Slezska a Pruska, na Moravu (panství Koryčany), do Čech a do Vídně.",
+    "Rod Gillernů vyšel z moravsko-slezského pomezí: jeho nejstarší doložený předek Christoph Giller koupil roku 1646 dědičnou rychtu v Hořejších Kunčicích u Dvorců (Opavsko) a jeho syn Christoph Heinrich odešel kolem roku 1678 do Dolního Slezska. Rodová tradice ho spojuje s Matoušem Gillerem, který roku 1568 dostal český erbovní list s přídomkem „von Lilienfeld“. Příbuzenství je zatím nedoložené. Roku 1700 dostali bratři Christoph Heinrich a Friedrich Wilhelm Gillerové český šlechtický stav. Členové jejich rodiny se později psali „von Gillern“ a získali rytířské i baronské tituly. Rod se rozvětvil do Slezska a Pruska, na Moravu (panství Koryčany), do Čech a do Vídně.",
     "Naše přímá linie je doložená matrikami a listinami od dnešních Gillernů přes lesníky na Orlíku, revírníka Františka (1785–1840) a myslivce Josefa († 1799 Býchory) až k Maximiliánovi z Gillernů (1719–1789), nadlesnímu komorních panství Poděbrady a Brandýs. Maximilián byl pokřtěn 4. 3. (?) 1719 v Krehlau u Volova ve Slezsku jako syn Carla Heinricha von Giller, pána na Hammeru, a Cathariny Barbary Eleonory roz. Nerlichové. Že český nadlesní je týž muž, potvrzuje i závěť jeho příbuzného Karla z Rache z Hlohova (1777): jmenuje ho mezi Catharininými dětmi spolu se sourozenci – pruským generálem Ernstem Heinrichem, c. k. majorem Friedrichem (kmotrem Maximiliánových dětí), Ignácem v Nise a sestrami Josephou, Charlottou a Filipínou. Maximiliánův děd Christoph Heinrich byl roku 1683 hejtmanem biskupského panství Preichau – nejstarší předek naší linie doložený matrikami. Jeho otcem byl Christoph Giller, od roku 1646 dědičný rychtář v Hořejších Kunčicích na Opavsku (roku 1706 dědický díl „staršímu synovi“). V Čechách se rod psal „Giller (Edler) von Gillern“; tak je zapsán i Františkův vnuk Čeněk (1854).",
     "Otevřené zůstávají hlavně dvě otázky: kde Maximilián žil v letech 1736–1749 a kde se oženil s Johannou a kde se narodil jeho syn Josef. Původ Christopha Heinricha je už doložen: kunčická gruntovní kniha roku 1706 vyplácí dědický díl po rychtáři Christophu Gillerovi „staršímu synovi, panu Christophu von Güllern“. Mezi rychtářovými dětmi jsou i Friedrich Wilhelm I. a dvorečtí Gillerové Christian a poštmistr Franz Leopold, otec Karla Josefa z Koryčan – slezští, moravští i čeští Gillernové tak mají jednoho společného praotce (viz profil rychtáře)."
   ],
   "erb": {
-    "obrazek": "/erb/gillern-600.webp",
-    "obrazek_velky": "/erb/gillern.webp",
-    "popis": "Erb svobodných pánů z Gillernů. Štít čtvrcený: v 1. a 4. modrém poli zlatá šesticípá hvězda, ve 2. a 3. stříbrném poli červené šikmé břevno se zlatými liliemi; uprostřed zlatý štítek s useknutou hlavou Turka – na památku účasti v tureckých válkách. Nad štítem dvě korunované přilby: na jedné modrá křídla se zlatými hvězdami, na druhé červený a stříbrný roh se zlatou lilií mezi nimi; přikryvadla modro-zlatá a červeno-stříbrná. Starší erb, doložený náhledy z let 1721 a 1764 (navazoval na šlechtický list bratří Christopha Heinricha a Friedricha Wilhelma I. z roku 1700), měl týž štít bez štítku s hlavou Turka a jedinou přilbu s otevřenými křídly – modrým se zlatou hvězdou a červeným se zlatou lilií. Štítek s hlavou Turka přibyl až roku 1766 při povýšení Kristiána Matyáše z moravské větve; naše přímá linie užívala starší podobu.",
-    "zdroj": "obrázek poslal Jan Gillern; popis podle Siebmacherova erbovníku (de.wikipedia.org – Gillern); Siebmacher, Der Adel von Oesterreichisch-Schlesien (1885), s. 21; náhledy erbů 1721, 1764 a 1766 (Rakouský státní archiv)"
+    "vyvoj": {
+      "uvod": "Hvězdy a lilie provázejí rod z Gillernů nejpozději od roku 1721. Na vyobrazeních z 18. století zůstává čtvrcený štít dobře rozpoznatelný, i když se mění ozdoby nad přilbami a ve středu štítu přibývá hlava v turbanu.",
+      "podoby": [
+        {
+          "nadpis": "1721 · Erb s jednou přilbou",
+          "obrazek": "/erb/gillern-1721.webp",
+          "alt": "Erb Karla Josefa z roku 1721 se dvěma hvězdami, liliemi v šikmých břevnech a jednou přilbou s křídly",
+          "popisek": "Barevné vyobrazení ve spise Karla Josefa, fol. 11.",
+          "popis": "Dne 25. 6. 1721 dostal lichtenštejnský sekretář a rada Karel Josef Giller potvrzení šlechtictví a polepšení erbu. V 1. a 4. modrém poli štítu je zlatá šesticípá hvězda. Ve 2. a 3. stříbrném poli je červený šikmý pruh (břevno) se třemi liliemi. Nad jedinou přilbou se rozevírají modré křídlo s hvězdou a červené s lilií.",
+          "zdroj": {
+            "nazev": "Rakouský státní archiv · RAA 143.33",
+            "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
+          }
+        },
+        {
+          "nadpis": "1726 · Erb se dvěma přilbami",
+          "obrazek": "/erb/gillern-1726.webp",
+          "alt": "Erb Karla Josefa z rytířského spisu se dvěma přilbami a čtvrceným štítem bez středního štítku",
+          "popisek": "Barevné vyobrazení ve spisu o rytířském stavu.",
+          "popis": "Karel Josef roku 1726 získal rytířský stav s přídomkem „Edler Herr von Gillern“. Na barevné malbě ve vídeňském spise přibývá druhá korunovaná přilba. Klenot první tvoří dvě modrá křídla s hvězdami, druhou zdobí červený a stříbrný roh se zlatou lilií mezi nimi. Čtvrcený štít je ještě bez malého štítku uprostřed.",
+          "zdroj": {
+            "nazev": "Rakouský státní archiv · RAA 143.35",
+            "odkaz": "https://www.archivinformationssystem.at/detail.aspx?ID=2263872"
+          }
+        },
+        {
+          "nadpis": "1766 · Baronský erb",
+          "obrazek": "/erb/gillern-600.webp",
+          "obrazek_velky": "/erb/gillern.webp",
+          "alt": "Baronský erb se dvěma přilbami a hlavou v turbanu na zlatém srdečním štítku",
+          "popisek": "Pozdější kresba baronského erbu z rodinných podkladů.",
+          "popis": "Kristián Matyáš Antonín z koryčanské větve dostal roku 1764 rytířský stav. Jeho tehdejší znak měl hvězdy a lilie bez srdečního štítku. Při povýšení na svobodného pána 21. 6. 1766 už je u něj doložen malý zlatý štítek s hlavou v turbanu. Dvojice klenotů odpovídá barevné podobě Karla Josefa z roku 1726.",
+          "zdroj": {
+            "nazev": "Rakouský státní archiv · RAA 143.33–143.36",
+            "odkaz": "https://www.archivinformationssystem.at/archivplansuche.aspx?ID=4871819"
+          }
+        }
+      ],
+      "kapitoly": [
+        {
+          "nadpis": "Odkud erb známe",
+          "odstavce": [
+            "Příběh doložených povýšení začíná 20. 8. 1700. Synové kunčického rychtáře Christopha, Christoph Heinrich a Friedrich Wilhelm Gillerové, tehdy získali český šlechtický stav s přídomkem „von Gillern“. Dobový vratislavský soupis výslovně zmiňuje jejich původ. Jejich synovec Karel Josef použil opis listiny při potvrzení šlechtictví a polepšení erbu roku 1721. Jak přesně vypadal znak bratří v roce 1700, zatím nevíme.",
+            "Cerroni kolem roku 1800 zachytil dvě rodová podání o ještě starším povýšení. Jedno je spojuje s vojenskou službou za Ferdinanda II., druhé je připisuje Ferdinandovi III. Uváděný letopočet 1654 zatím nemáme doložený původní listinou. V opisu kunčické smlouvy z roku 1701 je mezi pečetícími nejspíš Franz Leopold Giller, otec Karla Josefa. Knižní zápis nám podobu jeho pečeti neukazuje."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Vratislavský soupis · povýšení bratří roku 1700",
+              "odkaz": "/zdroj/j_1700_vratislav_giller_slechtictvi_repertar/"
+            },
+            {
+              "nazev": "Cerroni · fol. 182r–182v",
+              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-12-03-cerroni-bilcice-bor/README.md"
+            },
+            {
+              "nazev": "Kunčice · prodej rychty roku 1701",
+              "odkaz": "/zdroj/j_1701_kuncice_prodej_rychty_zeti/"
+            },
+            {
+              "nazev": "Pátrání po listu z roku 1700",
+              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-11-29-list-1700-online/README.md"
+            }
+          ]
+        },
+        {
+          "nadpis": "Kdy se objevila hlava v turbanu",
+          "odstavce": [
+            "Spis z roku 1726 vedle barevné malby obsahuje i náčrt se dvěma hlavami v turbanech ve čtvrceném štítu a orlem v jeho středu. Z dostupného obrázku zatím neznáme přesné datum ani účel náčrtu.",
+            "Karel Josef získal rakouský baronát 21. 4. 1727. Už roku 1730 se ve šternberské nadační listině podepsal jako svobodný pán z Gillernů. Na dochovaném snímku je pod jeho podpisem pečeť, její znak však nelze spolehlivě přečíst. Dne 4. 6. 1732 následoval český baronát pro Karla Josefa i jeho bratrance Jana Kryštofa, strýce našeho Maximiliána.",
+            "Ledebur v 19. století spojuje srdeční štítek s hlavou s baronáty z let 1732 i 1766. Hlavu kreslí také Cerroni. Rok prvního udělení štítku zůstává otevřený. Rok 1766 jej bezpečně dokládá u Kristiána. Známý výklad spojuje hlavu s válkami proti Osmanům. K jaké události či osobě měla odkazovat, zatím nevíme."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Náčrt ze spisu RAA 143.35",
+              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-11-29-katalogy-nezarazeni/snimky/16_OeStA_RAA_143.35_nacrt_Wappenbesserung.jpg"
+            },
+            {
+              "nazev": "Šternberská fundace z roku 1730",
+              "odkaz": "/zdroj/j_1730_sternberk_fundace_karel_josef/"
+            },
+            {
+              "nazev": "Baronát Karla Josefa · HAA AR 288.1",
+              "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=4474538"
+            },
+            {
+              "nazev": "Vratislavský soupis · český baronát roku 1732",
+              "odkaz": "/zdroj/j_1732_vratislav_gillern_baroni_repertar/"
+            },
+            {
+              "nazev": "Cerroni · kresba na fol. 182r",
+              "odkaz": "/zdroj/j_1800_cerroni_giller_fol182r_a/"
+            },
+            {
+              "nazev": "Ledebur · Adelslexicon, s. 259–260",
+              "odkaz": "https://archive.org/details/10428286bsb"
+            },
+            {
+              "nazev": "Přehled českých povýšení · Ostravská univerzita",
+              "odkaz": "https://katedry.osu.cz/khi/nhm/publikace/prehled-tabulka.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "nadpis": "Růže Bartschů ze Sterneggu",
+          "odstavce": [
+            "U erbu, který dostal hlubčický radní Jiří Antonín Bartsch roku 1695, vidíme hvězdy v protilehlých modrých polích, šikmá břevna se třemi růžemi a křídla nad přilbou. U Gillernů najdeme na místě růží lilie. Když Bartschův syn Jindřich Honorius získal roku 1720 rytířský stav, dostal dvě přilby a ve třetím poli štítu se místo druhého pruhu s růžemi objevilo křídlo.",
+            "Podle dosavadní rekonstrukce byla Susanna Bartschová z Bílčic první manželkou našeho předka Christopha Gillera, dědičného rychtáře v Hořejších Kunčicích. Roku 1665 jej bílčický rychtář Lorentz Bartsch označil za svého zetě. Lorentzův syn Christoph pak roku 1680 jmenuje svou sestru Susannu jako kunčickou rychtářku. Sňatek tak spojuje Gillery přímo s bílčickými Bartschi.",
+            "Susanna byla matkou Friedricha Wilhelma I. a pravděpodobně i našeho Christopha Heinricha. Friedrich Wilhelm roku 1700 dostal za zesnulou matku díl z pozůstalosti jejího bratra. Jménem dědiců tehdy jednal Jiří Antonín Bartsch ze Sterneggu. Jeho syn Jindřich Honorius stál roku 1718 spolu s Friedrichem Wilhelmem u křtu vnučky Christopha Heinricha v Preichau. Znak Bartschů ze Sterneggu tak mohl být Gillernům předlohou. Přesný vztah Jiřího Antonína k bílčickým Bartschům i převzetí erbu zůstávají otevřené."
+          ],
+          "obrazek": {
+            "src": "/erb/bartsch-sternegg.webp",
+            "alt": "Vlevo Bartschův erb z roku 1695 s růžemi a jednou přilbou, vpravo rytířská podoba z roku 1720 s křídlem ve třetím poli a dvěma přilbami",
+            "popisek": "Vlevo Jiří Antonín (1695), vpravo Jindřich Honorius (1720). Herbarz szlachty śląskiej I, s. 122."
+          },
+          "zdroje": [
+            {
+              "nazev": "Herbarz szlachty śląskiej I · s. 122",
+              "odkaz": "https://obc.opole.pl/Content/15871/PDF/16776sI.pdf#page=126"
+            },
+            {
+              "nazev": "Šternberk 1665 · Christoph jako Bartschův zeť",
+              "odkaz": "/zdroj/j_1665_kuncice_giller_zet_bartsch/"
+            },
+            {
+              "nazev": "Bílčice 1680 · Susanna, sestra rychtáře",
+              "odkaz": "/zdroj/j_1680_bilcice_susanna_sestra_bartsch/"
+            },
+            {
+              "nazev": "Kunčice · pohřeb Christophovy ženy Susanny",
+              "odkaz": "/zdroj/z_1681_kuncice_susanna_giller/"
+            },
+            {
+              "nazev": "Bílčice · dědicové Christopha Bartsche",
+              "odkaz": "/zdroj/j_1700_bilcice_fw_giller_za_matku/"
+            },
+            {
+              "nazev": "Preichau · křest Marie Anny Frideriky",
+              "odkaz": "/zdroj/n_1718_preichau_maria_anna_friderica/"
+            }
+          ]
+        },
+        {
+          "nadpis": "Gillerové z Lilienfeldu a jejich erb z roku 1568",
+          "odstavce": [
+            "Opavský měšťan Matouš Giller dostal 10. 4. 1568 erbovní list a přídomek „z Lilienfeldu“. V kresbě Josefa Pilnáčka má štít nahoře dvě lilie a dole lví hlavu. Nad přilbou je pták, který krmí mláďata vlastní krví, známý v heraldice jako pelikán. S pozdějším znakem Gillernů tento erb sdílí motiv lilie.",
+            "Ledebur a Siebmacherova řada připsali Lilienfeldům podobu blízkou Gillernům. Mülverstedt roku 1906 z této podobnosti usuzoval na společný původ. Rodové napojení opavských Gillerů na kunčického rychtáře zůstává otevřené. I společné lilie lze vysvětlit více způsoby."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Pilnáček · Rody starého Slezska, díl 2, s. 610",
+              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-11-29-lilienfeld-stit-joannes/README.md"
+            },
+            {
+              "nazev": "Korbelářová a Žáček · Opavští erbovní měšťané",
+              "odkaz": "https://www.szm.cz/media/docs/slsb-113-2015-c-1-5ee7234c25c12.pdf#page=14"
+            },
+            {
+              "nazev": "Mülverstedt · Preußischer Adel, s. 82",
+              "odkaz": "https://gdz.sub.uni-goettingen.de/de/id/PPN825826365?tify=%7B%22pages%22%3A%5B86%5D%2C%22view%22%3A%22info%22%7D"
+            }
+          ]
+        },
+        {
+          "nadpis": "Slezská větev a naše přímá linie",
+          "odstavce": [
+            "K našemu Maximiliánovi vede větev Christopha Heinricha, který dostal šlechtický list roku 1700. Jan Kryštof, jeden z českých baronů z roku 1732, byl Maximiliánovým strýcem. Maximilián se v českých pramenech objevuje s baronským titulem. Jeho vlastní pečeť nebo jiné vyobrazení erbu zatím nemáme, takže přesnou podobu, kterou užíval on nebo jeho syn Josef, neumíme přiřadit.",
+            "Pozdější popisy zachycují i jiné barvy. Pruský lexikon Ledebura uvádí stříbrnou hvězdu v modrém poli. Některé novodobé popisy zase dávají stříbrné břevno na červené pole. Přiřadit tyto odchylky ke konkrétním nositelům bude možné až podle dalších dobových vyobrazení. Otevřený zůstává také erb Františka Mikuláše Gillera, který získal rytířství roku 1703 a podle Cerroniho za Josefa I. i uherský baronát."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Maximilián · křest v Krehlau",
+              "odkaz": "/zdroj/n_1719_giller_maximilian/"
+            },
+            {
+              "nazev": "Maximiliánův titul v poděbradské matrice",
+              "odkaz": "/zdroj/n_1781_klanner_marie_anna/"
+            },
+            {
+              "nazev": "Ledebur · Adelslexicon, s. 259–260",
+              "odkaz": "https://archive.org/details/10428286bsb"
+            },
+            {
+              "nazev": "Cerroni · fol. 182v",
+              "odkaz": "/zdroj/j_1800_cerroni_giller_fol182v/"
+            }
+          ]
+        }
+      ]
+    }
   },
   "osa": [
     {
@@ -1405,7 +1590,7 @@
         "Podle Zeitschrift des Vereines für die Geschichte Mährens und Schlesiens (1914) se Lukas Giller z Lilienfeldu, doktor filozofie a medicíny a spolužák Stephana Henela ve Vratislavi, narodil roku 1578 v Opavě a podle pozdějšího přípisu v památníku Matthäuse Schmolla zemřel roku 1632 v Řezně. Matyáš Giller z Lilienfeldu byl v 1. polovině 17. století městským lékařem v Olomouci; Žerotínské rukopisy uvádějí jeho spis o chování za moru a zprávu o čarodějnických procesech.",
         "Matyáš Giller z Lilienfeldu se roku 1642 přestěhoval do Krnova, kde po tchyni zdědil svobodný dům s dvorem; otcovský dům v Opavě prodal 1644. Zemřel 1655/1656. Měl dvě manželky jménem Zuzana (jedna byla podle Zukala dcerou Hanse von Götz a Zuzany Dreßler von Scharfenstein) a syny Benedikta Josefa, krnovského lékárníka, a Ignáce.",
         "Erb z roku 1568 vypadal podle Pilnáčka (Rody starého Slezska, podle Salbuchu 287, fol. 324) jinak než erb pozdějších Gillernů: klenotem byl pelikán (Pilnáček píše „labuť“), z jehož rozdrásané hrudi teče krev, kterou hltají mláďata, přikryvadla modro-bílá a modro-žlutá. Kresba v novějším vydání (Pilnáček 1994, díl 2, s. 610, heslo 880) ukazuje štít dělený obloukovým klínem: nahoře dvě modrá pole (vodorovné šrafování), v každém jedna zlatá (?) lilie, dole stříbrné pole s čelně viděnou lví hlavou. Lilie tedy měl i erb z roku 1568, ale jinak uspořádané než Gillernové (čtvrcený štít, hvězdy a břevno se třemi liliemi podle vzoru erbu Bartschů, kde jsou růže) – podobnost může být nanejvýš narážkou na jméno, doklad příbuzenství to není. Siebmacher (1885) a Ledebur (1855) připsali opavským Gillerům z Lilienfeldu erb Gillernů (hvězdy a šikmé břevno s liliemi) – Pilnáček to označuje za omyl. Roku 1721 dostal Karel Josef „potvrzení šlechtictví“; ve spisu je opis českého šlechtického listu z 20. 8. 1700 pro bratry Christopha Heinricha a Friedricha Wilhelma – potvrzení se tedy opíralo o list z roku 1700, ne o starší šlechtictví.",
-        "Zda slezští Gillernové z opavských Gillerů pocházejí, je nejisté: dobový doklad chybí a erby se liší. Erb Gillernů (náhled 1721) je naopak téměř shodný s erbem Bartschů von Sternegg, rodu matky Friedricha Wilhelma I.",
+        "Příbuzenství opavských Gillerů z Lilienfeldu s kunčickými Gillerny zůstává nedoložené. Erb Karla Josefa z roku 1721 má podobnou skladbu jako znak Bartschů ze Sterneggu z roku 1695. Rodinnou vazbu na bílčické Bartsche dokládá pozůstalost, v níž Friedrich Wilhelm I. dědil za matku.",
         "Podle rodového podání (německá Wikipedie, bez uvedeného pramene) pochází rod od měšťanů Gillerů z Laufenburgu a Waldshutu v jihozápadním Německu (14.–16. století).",
         "Ve 2. polovině 16. století měli opavští Gillerové svobodný dvůr zvaný „Gillerovský“ (1588) a Olšanský dvůr; „Gillerův dvůr“ před Hradeckou branou koupil roku 1619 dr. Jeremias Kuntschik (Pilnáček, Zukal).",
         "Moderní výzkum (I. Korbelářová – R. Žáček, Slezský sborník 113, 2015, č. 1, s. 13–14, 17–19, podle NA Salbuchy inv. č. 287 fol. 324 a ZA Opava Zukal inv. č. 198) upřesňuje, že Matyáš Giller byl v Opavě r. 1557 členem městské rady, r. 1565 fojtem a nejpozději r. 1572 vlastnil svobodný dvůr; jeho příbuzný (snad bratr) Benedikt studoval r. 1556 ve Wittenberku. Zásadní právní vymezení jejich postavení přináší spor z roku 1581: když Gabriel Giller z Lilienfeldu urazil Petra Laryše ze Lhoty, opavský zemský soud odmítl případ projednat s odůvodněním, že Gabriel Giller „stavu rytířského nepožívá“ – šlo tedy o erbovní měšťany (Wappenbürger), nikoli o starou rytířskou šlechtu."
@@ -1614,8 +1799,8 @@
         "Na přelomu 18. a 19. století žili ve Slezsku další svobodní páni z Gillernů této katolické větve – Johann Christoph na Kulmikau u Stínavy († 1804 v Lehnici), Joseph na Nieder-Kunzendorfu u Minstrberka, kanovnice Maria Josepha „z dědova rodového sídla Rettkau“; z rodu pocházejí i pozdější pruští baroni.",
         "Statky rodu ve Slezsku: Hammer, Ober- a Nieder-Krehlau, Preichau, Schwebedowa, Priedemost, Rettkau (1723), Sibischau (1781), Peiskern (1788), Polnisch-Gandau (1790), Schützendorf (1793), Kulmikau (1804).",
         "Ve Dvorcích u Bruntálu žili rychtářovi synové Christian st. († 1711) a poštmistr a purkmistr Franz Leopold – bratři Friedricha Wilhelma I. a Christopha Heinricha – se svými rodinami; jak s nimi souvisejí další dvorečtí Gillerové let 1688–1787 (krejčí, tkalci, farář Jan Karel), zatím nevíme.",
-        "Erb Gillernů, jak ho ukazuje náhled z roku 1721 (potvrzení šlechtictví a polepšení erbu Karla Josefa, opírající se o list bratří z roku 1700), je téměř shodný s erbem Bartschů von Sternegg (šlechtictví 1695 pro Jiřího Antonína Bartsche): v obou je čtvrcený štít, v 1. a 4. modrém poli zlatá hvězda, ve 2. a 3. stříbrném poli červené šikmé břevno se třemi figurami – u Bartschů růže, u Gillerů lilie; shodná jsou i modro-zlatá a červeno-stříbrná přikryvadla a klenot s křídlem s hvězdou. Pokud podobu převzal už list z roku 1700, vycházel erb bratří z erbu matčina rodu – to by nepřímo podporovalo, že Christoph Heinrich byl stejně jako Friedrich Wilhelm I. synem Susanny Bartschové. Heinrich Honorius Bartsch von Sternegg byl roku 1718 kmotrem dcery Carla Heinricha, spolu s Friedrichem Wilhelmem I. Lilie mohou odkazovat ke jménu Lilienfeld.",
-        "Bílčická gruntovní kniha jmenuje šest dědiců rychtáře Christopha Bartsche (Susannina bratra): vedle jeho dcer (výslovně „Magdalena, dcera zesnulého Christopha Bartsche“) je mezi nimi i „Herr von Sterneck“ – Georg Anton Bartsch (Pilnáček: 15 let v hlubčické městské radě; Modelhart ho jmenuje „Johann Anton“), roku 1695 povýšený „von Sternegg“. Byl tedy Christophovým synem, nebo zetěm (dědil snad za manželku Christinu; Pilnáček ho uvádí jako rodáka z Hlubčic) – v obou případech blízkým příbuzným Friedricha Wilhelma I. Gillera; ten byl roku 1700 rovněž v Hlubčicích (křest syna Johanna Petera 31. 1. 1700). Shodný erb obou rodů i kmotrovství jeho syna Heinricha Honoria u vnučky Christopha Heinricha (1718) tak mají přirozené vysvětlení: Gillernové a Bartschové von Sternegg byli blízcí příbuzní po Susanně.",
+        "Erb Karla Josefa z roku 1721 má podobnou skladbu jako znak Jiřího Antonína Bartsche ze Sterneggu z roku 1695 (Herbarz szlachty śląskiej I, s. 122). V obou jsou hvězdy, šikmá břevna s trojicí figur a křídla v klenotu. Bartschové mají na břevnech růže, Gillerové lilie. Třetí pole v rytířské podobě Jindřicha Honoria z roku 1720 vyplňuje křídlo. Bartschovský vliv na vývoj našeho erbu je možný [úsudek]. Podobu znaku v listu z roku 1700 dosud neznáme.",
+        "V bílčické gruntovní knize je mezi šesti dědici rychtáře Christopha Bartsche (Susannina bratra) uveden „Herr von Sterneck“, v navazujícím záznamu jmenovaný jako Georg Anton Bartsch von Sterneck. Za dědice jednal a Friedrich Wilhelm I. Giller dostal podíl za zesnulou matku. Přesná příbuzenská vazba Jiřího Antonína k bílčickým Bartschům je otevřená. Jeho syn Jindřich Honorius byl roku 1718 v Preichau spolu s Friedrichem Wilhelmem I. a Catharinou Barbarou Nerlichovou kmotrem Marie Anny Frideriky, dcery Johanna Christopha a vnučky Christopha Heinricha.",
         "Roku 1706 vyplácí kunčická gruntovní kniha dědický díl po rychtáři „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern in Schlesien“ – tím je doloženo, že Christoph Heinrich byl synem kunčického rychtáře. Mezi dalšími dědici jsou Friedrich Wilhelm von Güller, Christian ve Dvorcích a poštmistr Franz Leopold.",
         "Rukopis J. P. Cerroniho (MZA Brno, G 12, Cerr I, č. 39, fol. 182r–182v, datace 1813 a dříve) zachycuje zprávy o sloužení u pluků Wrbna a Gallas už před rodopisem 1884. Přesná předloha těchto tvrzení v hesle chybí. Oddíl „Zweyte Branche“ jmenuje Christopha Gillera jako otce Friedricha a Christopha Heinricha povýšených roku 1700. Rukopis neuvádí opavský přídomek von Lilienfeld."
       ],

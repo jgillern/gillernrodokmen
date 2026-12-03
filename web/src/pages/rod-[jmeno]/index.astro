@@ -10,6 +10,8 @@ export function getStaticPaths() {
 }
 const { slug } = Astro.props;
 const d = stranky[slug];
+const vyvojErbu = d.erb?.vyvoj;
+const erbVZahlavi = d.erb && !vyvojErbu;
 const osobaHref = (s) => (s && people[s] ? `/osoba/${s}/` : null);
 const profilHref = (id) => (id && d.profily?.[id] ? `/${slug}/${id}/` : null);
 
@@ -76,13 +78,13 @@ const HVEZDA = (cx, cy, r) => {
 };
 ---
 <Base title={d.titul} wide>
-  <div class="rg-hero">
+  <div class={erbVZahlavi ? 'rg-hero-s-erbem' : undefined}>
     <div>
       <h1>{d.titul}</h1>
       <p class="lead">{d.lead}</p>
       {(d.uvod ?? []).map((t) => <p class="rg-uvod">{t}</p>)}
     </div>
-    {d.erb && (
+    {erbVZahlavi && (
       <figure class="rg-erb">
         {d.erb.obrazek ? (
           <a href={d.erb.obrazek_velky ?? d.erb.obrazek} target="_blank" rel="noopener"><img class="rg-erb-img" src={d.erb.obrazek} alt="Erb svobodných pánů z Gillernů" width="600" height="802" /></a>
@@ -122,6 +124,7 @@ const HVEZDA = (cx, cy, r) => {
   </div>
 
   <nav class="rg-toc small" aria-label="Obsah stránky">
+    {vyvojErbu && <a href="#erb">Erb rodu</a>}
     {g && <a href="#napojeni">Jak jsme napojeni</a>}
     {d.rodokmen && <a href="#rodokmen">Rodokmen rodu</a>}
     {d.osa?.length > 0 && <a href="#osa">Časová osa rodu</a>}
@@ -130,6 +133,47 @@ const HVEZDA = (cx, cy, r) => {
     {d.otazky?.length > 0 && <a href="#otazky">Co ještě hledáme</a>}
     {d.zdroje?.length > 0 && <a href="#zdroje">Zdroje</a>}
   </nav>
+
+  {vyvojErbu && (
+    <section id="erb">
+      <h2>Erb rodu</h2>
+      <p class="rg-erb-text">{vyvojErbu.uvod}</p>
+      <div class="rg-erb-podoby">
+        {vyvojErbu.podoby.map((p) => (
+          <article class="card">
+            <h3>{p.nadpis}</h3>
+            <figure class="rg-erb-doklad">
+              <a href={p.obrazek_velky ?? p.obrazek} aria-label={`Zvětšit vyobrazení: ${p.nadpis}`}>
+                <img src={p.obrazek} alt={p.alt} loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="small muted">{p.popisek}</figcaption>
+            </figure>
+            <p>{p.popis}</p>
+            <p class="small"><a href={p.zdroj.odkaz}>{p.zdroj.nazev}</a></p>
+          </article>
+        ))}
+      </div>
+      {vyvojErbu.kapitoly.map((k) => (
+        <div class:list={['rg-erb-kapitola', k.obrazek && 'rg-erb-kapitola-s-obrazkem']}>
+          <div class="rg-erb-text">
+            <h3>{k.nadpis}</h3>
+            {k.odstavce.map((odstavec) => <p>{odstavec}</p>)}
+            <ul class="rg-erb-prameny small">
+              {k.zdroje.map((zdroj) => <li><a href={zdroj.odkaz}>{zdroj.nazev}</a></li>)}
+            </ul>
+          </div>
+          {k.obrazek && (
+            <figure class="rg-erb-doklad">
+              <a href={k.obrazek.src} aria-label={`Zvětšit vyobrazení: ${k.nadpis}`}>
+                <img src={k.obrazek.src} alt={k.obrazek.alt} loading="lazy" decoding="async" />
+              </a>
+              <figcaption class="small muted">{k.obrazek.popisek}</figcaption>
+            </figure>
+          )}
+        </div>
+      ))}
+    </section>
+  )}
 
   {g && (
     <section id="napojeni">
@@ -449,13 +493,24 @@ const HVEZDA = (cx, cy, r) => {
 </Base>
 
 <style>
-  .rg-hero { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 1.5rem; align-items: start; }
+  .rg-hero-s-erbem { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 1.5rem; align-items: start; }
   .rg-uvod { max-width: 46rem; }
   .rg-erb { margin: 0.6rem 0 0; text-align: center; }
   .rg-erb svg { width: 100%; max-width: 200px; height: auto; filter: drop-shadow(0 4px 10px rgba(59, 46, 34, 0.18)); }
   .rg-erb-img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; background: #fff; border-radius: 10px; }
   .rg-erb figcaption { text-align: left; margin-top: 0.4rem; }
   .rg-zdroj { font-style: italic; }
+  #erb { scroll-margin-top: 5rem; }
+  .rg-erb-text { max-width: 76ch; }
+  .rg-erb-podoby { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+  .rg-erb-doklad { margin: 0; }
+  .rg-erb-doklad a { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .rg-erb-doklad img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+  .rg-erb-doklad figcaption { margin-top: 0.4rem; }
+  .rg-erb-kapitola { margin-top: 1.5rem; }
+  .rg-erb-kapitola-s-obrazkem { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+  .rg-erb-kapitola h3 { margin-top: 0; }
+  .rg-erb-prameny { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; list-style: none; padding: 0; }
   .rg-toc { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); margin: 1rem 0; }
   .st-lit { background: #f5ece0; color: #7a4f24; }
   .rg-chip-svedek { background: #e6eef6; color: #3e6488; }
@@ -499,7 +554,7 @@ const HVEZDA = (cx, cy, r) => {
   .rg-vetev { border-left: 5px solid var(--c); }
   .rg-vazba { background: var(--accent-soft); padding: 0.4rem 0.6rem; border-radius: 6px; }
   @media (max-width: 720px) {
-    .rg-hero { grid-template-columns: 1fr; }
+    .rg-hero-s-erbem, .rg-erb-kapitola-s-obrazkem { grid-template-columns: 1fr; }
     .rg-erb { max-width: 260px; }
     .rg-swipe { display: block; }
     .rg-osa li { grid-template-columns: 1fr; gap: 0; }

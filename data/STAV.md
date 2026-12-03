@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Erb z Gillernů (č. 1273–1276)
+
+- **Vyobrazení.** Karel Josef má v barevném náhledu 1721 jednu přilbu a roku 1726 dva klenoty známé i z baronské podoby. Čtvrcený štít z roku 1726 ještě nemá srdeční štítek. V témže spise je i náčrt s hlavami v polích a orlem uprostřed.
+- **Baronská podoba.** U Kristiána Matyáše je roku 1766 doložen zlatý štítek s hlavou v turbanu. Ledebur jej spojuje již s českým baronátem 1732. Dobový soupis z Vratislavi uvádí povýšení bez popisu znaku. Pečeť Karla Josefa na snímku fundace z roku 1730 je pro určení znaku příliš drobná.
+- **Bartschové.** Kunčického Christopha označuje Lorentz Bartsch roku 1665 za zetě. Jeho pravděpodobná první žena Susanna je doložena jako sestra bílčického rychtáře a kunčická rychtářka. Starší znak Bartschů ze Sterneggu z roku 1695 ukazuje podobný rozvrh s růžemi. Převzetí motivů je hypotéza.
+
+[Porovnání vyobrazení a prameny](badani/2026-12-03-erb-gillernu/README.md)
+
 ## ★ 3. 12. 2026 – Dvorecký dům č. 117 a Oswaldovi Gillernové (č. 1260–1272)
 
 - **Dvorce.** Anna Rosa přebírá 1. 2. 1776 domek č. 117 po Kašparu Gillerovi. Fol. 391 uvádí manželskou smlouvu z roku 1757 a dědice zesnulého Franze Leopolda Gillera. Roku 1777 za ně přijal splátku Augustin Giller. Jde o první konkrétní majetkovou vazbu mezi těmito dvěma kandidátními rodinami. Jejich přesný příbuzenský vztah zůstává otevřený.

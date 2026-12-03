@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Revize pobytu před Borem a původu před Kunčicemi (č. 1372–1375)
+
+- **Maximilián.** Průprava na rodinném Hammeru a odchod za službou po slezských válkách má největší oporu. Individuální přesun před koncem války je otevřený. Rok 1748 je bez dokladu o jeho osobním pobytu v Hlohově. Rozkaz z 8. 2. 1744 jmenuje předávacího komisaře Netolického a sestavení inventářů. V městském lesním spisu z Hlohova se v čtených pasážích Maximilián neobjevil.
+- **Josef.** Narození 1746–1747 má mírnou pracovní přednost před 1737–1738. Pro samostatný doklad rodiště doplněna krajská účetní cesta podle patentu, přímo jmenovitá fáze zatím chybí. Hlavsovi zůstávají ověřením jediného konkrétního křtu.
+- **Christoph.** Výchozí vazba k Bílčicím je sňatek do domácnosti Lorentze Bartsche. V nově čtených částech sirotčího registru věno ani nové příbuzenství nedoloženo. Dochovaná sňatková smlouva jiného páru ukazuje příslušný druh zápisu.
+
+[Scénáře, prameny a rozsah čtení](badani/2026-12-03-revize-scenaru-gillern/README.md)
+
 ## ★ 3. 12. 2026 – Josef jako syn ovčáka, Heroltova pohledávka a Powidzko (č. 1363–1371)
 
 - V září 1778 je Kateřina uvedena jako manželka Josefa Hlavsy, syna ovčáka. Kovanický ovčák Pavel Hlavsa je doložen roku 1765. Otce Josefa matrika jmenovitě neuvádí. Oddavky roku 1770 uvádějí dvě generace Jana Francžika. Křest 1744 velmi pravděpodobně patří tesaři z roku 1778, svědek z roku 1746 byl nejspíš jeho otec.

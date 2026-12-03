@@ -1,5 +1,9 @@
 # Audit tématu 2 – nejstarší mužská linie Gillernů (rychtář Christoph Giller a generace nad ním)
 
+## Doplnění 3. 12. 2026
+
+V sign. 5933, DGS 007253597, cíleně čtené jmenné pasáže W93–99 a vybrané části W127–141 bez věna Susanny nebo vypořádání po Lorentzovi 1665–1669. W136r obsahuje skutečnou sňatkovou dohodu jiného páru z roku 1680. Přednost má starší věno či rodinný účet Bartschových, který přímo jmenuje manžela a starší působiště, a úplné znění diplomu synů 1700. Výplata ze starých rychtovních pohledávek řeší financování koupě, pro původ ani rodiče tu nemáme přímou vazbu. [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md).
+
 Stav k 29. 11. 2026, audit jen z repozitáře (bez sítě). Čísla „č.“ = řádky deníku `data/research_log.md`. Kde číslo deníku chybí (kola ChatGPT 25.–28. 11.), cituji složku `data/badani/…`. **[úsudek]** = můj vlastní závěr, v podkladech výslovně není.
 
 Jistota: **D** = doloženo, **P** = pravděpodobně, **H** = domněnka, **L** = jen literatura/rodopis.

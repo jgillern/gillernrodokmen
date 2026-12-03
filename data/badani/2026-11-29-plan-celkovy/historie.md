@@ -486,3 +486,7 @@ Některé kroky plánu už byly dříve hotové:
 | d | **„Franciscus Giller, Moravus, Hoffensis“** (Olomouc 1697–1705) – bratr Karla Josefa? Kmotrovství nebo zápis ve Dvorcích | Dv I 1, edice | nízká | malý |
 
 **Doporučení:** spojit krok a s Dvorci (Augustin, pohřby Gillerů) do jednoho zadání, až archiv ZA Opava zase pustí. Kroky b a c jsou krátké, zvládne je Sonnet.
+
+## Revize dvou témat 3. 12. 2026
+
+[Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md). V předávací agendě ověřen protokol 8. 2. 1744. K Josefovi dohledána cesta přes krajskou pokladnu v § 6 a NAD 1048. Přečteny cílené části městského lesního spisu 89/1289/0/4.6/312 a bílčických majetkových zápisů DGS 007253597. Nový doklad o rodišti či rodičích se v těchto částech neobjevil.

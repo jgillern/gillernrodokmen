@@ -52,12 +52,12 @@
           ]
         },
         {
-          "nadpis": "Erb s jednou přilbou",
+          "nadpis": "Dvě varianty erbu s jednou přilbou",
           "obrazky": [
             {
               "src": "/erb/gillern-1721.webp",
-              "alt": "Čtvrcený štít s hvězdami a liliemi a jedna přilba s modrým a červeným křídlem",
-              "popisek": "Karel Josef, 1721",
+              "alt": "Erb Karla Josefa z roku 1721 se šikmými červenými břevny ve stříbrných polích",
+              "popisek": "Šikmá červená břevna · 1721",
               "zdroj": {
                 "nazev": "ÖStA · RAA 143.33, fol. 11",
                 "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
@@ -65,22 +65,26 @@
             },
             {
               "src": "/erb/gillern-wikipedia.webp",
-              "alt": "Šlechtický erb s jednou přilbou a vodorovnými stříbrnými břevny se zlatými liliemi",
-              "popisek": "Novodobá kresba z Wikipedie",
+              "alt": "Erb s vodorovnými stříbrnými břevny v červených polích",
+              "popisek": "Vodorovná stříbrná břevna",
               "zdroj": {
-                "nazev": "LeoDavid · Wikimedia Commons (CC0)",
+                "nazev": "LeoDavid · Wikimedia Commons, 2014 (CC0)",
                 "odkaz": "https://commons.wikimedia.org/wiki/File:Gillern-Wappen.png"
               }
             }
           ],
           "odstavce": [
-            "Karel Josef roku 1721 doložil šlechtictví opisem listiny vydané jeho strýcům roku 1700 a získal polepšení erbu. Vídeňská malba ukazuje jednu přilbu s modrým křídlem s hvězdou a červeným křídlem s lilií. Přesná podoba erbu z listiny z roku 1700 zůstává otevřená.",
-            "Na vídeňské malbě jsou břevna červená a šikmá na stříbrných polích. Na kresbě z Wikipedie jsou stříbrná a vodorovná na červených polích. Obě podoby mají hvězdy v modrých polích a trojice lilií na břevnech."
+            "Vídeňská malba z roku 1721 zachycuje polepšený erb Karla Josefa se šikmými červenými břevny ve stříbrných polích. Karel Josef tehdy doložil šlechtictví opisem listiny svých strýců z roku 1700. Jejich tehdejší znak zatím přesně neznáme.",
+            "Vodorovná varianta má stříbrná břevna v červených polích. S erbem z roku 1721 sdílí zlaté hvězdy v modrých polích, trojice zlatých lilií a klenot se dvěma křídly. LeoDavid kresbu zveřejnil roku 2014. Historickou předlohu, dobu užívání ani konkrétního nositele této varianty zatím neznáme."
           ],
           "zdroje": [
             {
               "nazev": "Povýšení bratří roku 1700",
               "odkaz": "/zdroj/j_1700_vratislav_giller_slechtictvi_repertar/"
+            },
+            {
+              "nazev": "Šikmá břevna v erbovníku z roku 1857",
+              "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10362302?page=631"
             }
           ]
         },

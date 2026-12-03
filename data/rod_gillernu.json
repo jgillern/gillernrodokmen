@@ -5569,7 +5569,7 @@
         "Podle Josefa Zukala působil v letech 1629–1630 jako knížecí sudí v Opavě. Roku 1632 u něj na Horním náměstí bydlel kníže Karel Eusebius z Lichtenštejna. Podle Gottlieba Biermanna byl Matyáš členem komise pro navrácení majetku krnovským minoritům.",
         "Roku 1652 sestavil „Matthias Gieller von Lilienfeldt“ kostelní urbář města Opavy.",
         "Dne 7. 4. 1628 doporučil Jiří z Oppersdorfu purkmistrovi Velkého Hlohova lékaře Gullera z Opavy. Mohlo jít o Matyáše nebo Lukáše. Totožnost lékaře i jeho případný nástup zůstávají nejisté.",
-        "Roku 1642 se přestěhoval do Krnova, kde po tchyni zdědil svobodný dům s dvorem. Podle Zukala prodal 31. 5. 1644 opavský dům U Zlatého prstenu s pivovarem svému příbuznému Johannu Schmiedovi z Eisenwertu za 3 500 tolarů. Zukal uvádí zápis v trhových registrech dne 1. 12. 1656. Stupeň příbuzenství zůstává otevřený. Matyáš zemřel 1655/1656.",
+        "Roku 1642 se přestěhoval do Krnova, kde po tchyni zdědil svobodný dům s dvorem. Podle Zukala prodal 31. 5. 1644 opavský dům U Zlatého prstenu s pivovarem svému příbuznému Johannu Schmiedovi z Eisenwertu za 3 500 tolarů. Zukal uvádí zápis v trhových registrech dne 1. 12. 1656. Regestář této řady označuje knihu jako Opavská trhová registra č. 19. Stupeň příbuzenství zůstává otevřený. Matyáš zemřel 1655/1656.",
         "Zukal uvádí manželku Zuzanu z Götzu, dceru Hanse z Götzu a Zuzany rozené Dresslerové. Tesař uvádí Zuzanu z Görtzu a Zuzanu Dresslerovou jako dvě Matyášovy manželky. Mezi syny patřili krnovský lékárník Benedikt Josef a Ignác. Pilnáček zmiňuje také Jana.",
         "V opavské křestní matrice je 12. 6. 1636 zapsán křest Ignáce, syna „D. Matthias …ieller“ a Zuzany (kmotři Daniel Meltzer a Alžběta Anna Kohlisová (?)); první písmeno příjmení má tvar G téhož písaře, jisté to ale není, a „D.“ může znamenat pána (Dominus) i doktora. Roku 1638 je v Opavě dvakrát kmotrem „Matthias G(?)ieller“, jednou spolu s kmotrou z hraběcího rodu Oppersdorffů.",
         "Při sňatku syna Ignáce v Krnově dne 26. 11. 1662 je Matyáš uveden jako zesnulý „H. Matthias giller von Lilienfelt“.",
@@ -5658,6 +5658,10 @@
         {
           "nazev": "J. Zukal, Slezské konfiskace 1620–1630 (Praha 1916), s. 90, 103",
           "odkaz": "https://ndk.cz/view/uuid:8aed69b0-b222-11dd-a65e-0013d398622b"
+        },
+        {
+          "nazev": "M. Heinrich a I. Korbelářová, Trhová registra města Opavy (1654–1658), obsah, oddíl o knize č. 19, s. 13",
+          "odkaz": "https://katalog.recek.nkp.cz/titles/f959e0c4-e713-4ddf-83b4-1f9d8b1ff5b3"
         }
       ],
       "zaznamy": [
@@ -6502,7 +6506,8 @@
         "V opavských zemských deskách je roku 1588 označen jako Ezechiel Gieler z Lilienfeldu. Při převodu dědictví vystoupil také za mladší sourozence Gottharda, Elžbětu a Marynu. Otce Beneše označil za zesnulého.",
         "Pohřební kázání na Johanna Kunsche z roku 1681 dokládá jeho dceru Barboru Kunschovou a další dceru provdanou za Andrease Langia z Langenau.",
         "Josef Zukal jej označil za otce lékaře Matyáše. Dobový doklad této vazby zůstává otevřený.",
-        "Manžel Barbořiny sestry Andreas Lange byl 23. 12. 1657 pohřben u knížecího zámeckého kostela v Břehu. Dohledáno je také jeho pohřební kázání v katalogu Harvardovy knihovny, sign. Ger 1920.117*."
+        "Manžel Barbořiny sestry Andreas Lange byl 23. 12. 1657 pohřben u knížecího zámeckého kostela v Břehu. Dohledáno je také jeho pohřební kázání v katalogu Harvardovy knihovny, sign. Ger 1920.117*.",
+        "Podle účetní zprávy z roku 1692, kterou cituje Josef Zukal, držel Ezechiel od února 1607 měšťanský dvůr u pozdější komendy německých rytířů. Roku 1619 dvůr držel lékař Jeremiáš Kunsch, manžel jeho dcery Barbory. Způsob, jakým dvůr přešel na Kunsche, zatím neznáme."
       ],
       "vztahy": [
         {
@@ -6530,12 +6535,17 @@
         {
           "nazev": "J. Zukal, Beiträge zur Häuser- und Bürgerchronik des Oberringes von Troppau (1898), s. 9, pozn. 3",
           "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52?page=uuid:80cdd444-64c8-479a-98bb-e9cfb6815117"
+        },
+        {
+          "nazev": "J. Zukal, Das Stadtgebiet von Troppau am Ende des 17. Jahrhunderts (1905), s. 65, pozn. 4",
+          "odkaz": "https://sbc.org.pl/Content/678159/PDF/iii219926-1905-02-0001.pdf#page=17"
         }
       ],
       "zaznamy": [
         "j_1588_opava_giller_ezechiel_dedici",
         "j_1681_schmettau_kunsch_giller",
-        "j_1898_opava_giller_matyas_zukal"
+        "j_1898_opava_giller_matyas_zukal",
+        "j_1619_opava_kunsch_jeremias_gillerovsky_dvur"
       ]
     },
     "gotthard_lilienfeld": {

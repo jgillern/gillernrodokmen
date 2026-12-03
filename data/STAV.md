@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Ezechielův dvůr u jeho zetě Jeremiáše Kunsche (č. 1350–1353)
+
+- Podle Zukalova výtahu ze zprávy městské účtárny z roku 1692 byl Ezechiel držitelem dvora od února 1607, jeho zeť Jeremiáš Kunsch roku 1619 a Jiří Petrasch od roku 1622.
+- Petraschův dvůr byl roku 1635 připojen k řádové komendě. Písemnosti ke sporům o komendu dokládá Tesař v Archivu města Opava, inv. č. 750, kart. 46, a ve Vídni v DOZA, Meistertum 146. Způsob, jakým dvůr přišel Kunschovi, zatím neznáme.
+- Vklad Matyášova domu z 1. 12. 1656 patří do okna trhových register č. 19. Podle obsahu edice začíná jmenný rejstřík na s. 70. [Výřez Zukala a další prameny](badani/2026-12-03-ezechiel-kunsch-opavsky-dvur/README.md).
+
 ## ★ 3. 12. 2026 – Dva Josefové a dva urbářové doklady krčmáře Hampela (č. 1343–1349)
 
 - V Kovanicích č. 1 měli roku 1778 ovčácký pacholek Josef Hlavsa a manželka Kateřina syna Josefa. Josef z Gillernů je roku 1786 v poděbradských oddavkách označen ve sloupci svobodných. Další osud Josefa z nemanželského křtu 1746 zůstává otevřený.

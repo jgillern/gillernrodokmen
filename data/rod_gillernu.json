@@ -148,8 +148,8 @@
     },
     {
       "rok": "1727–1732",
-      "text": "Karel Josef a jeho bratranec Jan Kryštof (Johann Christoph) z Gillernů – český stav svobodných pánů (podle Der Adel von Böhmen 4. 6. 1732).",
-      "zdroj": "Der Adel von Böhmen 1859, s. 45; Vyšín 1978"
+      "text": "Karel Josef a jeho bratranec Jan Kryštof (Johann Christoph) z Gillernů – český stav svobodných pánů, v dobovém úředním repertáři doložený k 4. 6. 1732.",
+      "zdroj": "AP Wrocław, 82/28/0/1/177, s. 91, sn. 50; Doerr 1900, s. 210"
     },
     {
       "rok": "1736",
@@ -1169,7 +1169,7 @@
         "Později lichtenštejnský a císařský dvorní rada, nakonec dvorní rada bankovní deputace ve Vídni.",
         "Vídeňské státní kalendáře ho uvádějí jako „Carl Joseph Freyherr von Gillern“: 1736–1746 rada dvorské komory, 1738–1741 rada univerzální bankality, 1746–1760 dvorský rada ministeriální bankovní deputace, od 1756 „skutečný dvorský rada“. Celou dobu bydlel v lichtenštejnském domě na Starém selském trhu (Bauernmarkt). Jiný Giller v těchto úřadech nebyl.",
         "Rakouský mírový vyjednavač za první slezské války: na podzim 1741 ho Marie Terezie jako „dvorského komorního a bankovního radu barona z Gillernů“ poslala do Opavy dojednat s Pruskem mír. Vybrala ho proto, že k němu prý pruský král dříve choval přízeň a že mohl kvůli „vrchnímu dohledu nad všemi lichtenštejnskými panstvími“ do Opavy odjet nenápadně. Jednal přes britského vyslance lorda Hyndforda; když Prusové vtáhli na Moravu, uchýlil se přes Melč do Olomouce a 29. 12. 1741 se vrátil do Vídně. Podílel se i na tereziánských reformách v Čechách.",
-        "K jeho rytířskému stavu vede vídeňský archiv několik aktů z let 1724 a 1726. Schimon píše u 5. 3. 1726 o službách předků ve švédských válkách a při uherských nepokojích. Modelhart (1917, s. 89) podle intimace vratislavského vrchního úřadu opavskému zemskému hejtmanství (Vídeň 5. 3. 1726, Vratislav 1. 10. 1732) píše: „Sein Großvater diente im schwedischen Krieg und in bayrischen Kriegen. Er selbst war ein kluger, gebildeter Mann.“ Dědem po otci byl kunčický rychtář Christoph Giller; jméno děda ani strana rodiny ve výtahu nejsou. Dne 4. 6. 1732 následoval samostatný český stav svobodných pánů s Johannem Christophem podle Doerra (Ledebur uvádí 24. 9.).",
+        "K jeho rytířskému stavu vede vídeňský archiv několik aktů z let 1724 a 1726. Akt z roku 1726 dokládá také dobový vratislavský repertář, v němž lze spolehlivě přečíst den a rok. Schimon píše u 5. 3. 1726 o službách předků ve švédských válkách a při uherských nepokojích. Modelhart (1917, s. 89) podle intimace vratislavského vrchního úřadu opavskému zemskému hejtmanství (Vídeň 5. 3. 1726, Vratislav 1. 10. 1732) píše: „Sein Großvater diente im schwedischen Krieg und in bayrischen Kriegen. Er selbst war ein kluger, gebildeter Mann.“ Dědem po otci byl kunčický rychtář Christoph Giller; jméno děda ani strana rodiny ve výtahu nejsou. K 4. 6. 1732 je společný český stav svobodných pánů s Johannem Christophem nově doložen vratislavským úředním repertářem. Datum odpovídá Doerrově citaci pražského salbuchu (Ledebur uvádí 24. 9.).",
         "29. 12. 1742 koupil panství Koryčany na Moravě od Antona Emericha Horeckého z Horky za 164 000 zlatých. (zemské desky, d'Elvert 1874; podle knihy Hrad Cimburk 1940 17. 12. 1742)",
         "V Koryčanech v letech 1747–1750 kmotroval poddaným i úředníkům panství, roku 1750 spolu s manželkou Josefou; jeho sekretářem tam byl Adam Effenberger.",
         "Manželka Maria Josepha roz. von Fellner. Jediný syn jim zemřel mladý, a tak roku 1759 odkázal Koryčany manželce a jako dalšího dědice určil příbuzného („Vetter“) Kristiána Matyáše; závěť je z 9. 2. 1759, vyhlášena 22. 11. 1762; vdova ve své závěti (1765) jmenuje už jen své sourozence.",
@@ -1280,6 +1280,8 @@
         }
       ],
       "zaznamy": [
+        "j_1726_vratislav_gillern_karel_josef_rytir_repertar",
+        "j_1732_vratislav_gillern_baroni_repertar",
         "j_1724_dvorce_prodej_posty_karel_josef",
         "n_1690_giller_hans_carl",
         "o_1723_giller_mohr",
@@ -1760,7 +1762,7 @@
       "fakta": [
         "Syn Christopha Gillera, od 1646 dědičného rychtáře v Hořejších Kunčicích, a jeho první ženy Susanny roz. Bartschové z Bílčic: 28. 5. 1688 splácel kunčickou rychtu „im nahmen seines Vatters Christoph Gillers“ a 17. 7. 1700 dostal podíl z dědictví po bílčickém rychtáři Christophu Bartschovi „statt seiner Seel. Mutter“ – za svou zesnulou matku.",
         "Rodopis 1884 jmenuje jeho rodiče jako „Johanna Christofa Gillera, císařského rytmistra, a Susanne roz. Bartsch von Sternegg“ a rok narození 1651. Podle pořadí dědických výplat 1706–1714 (od staršího syna po nejmladší dceru) se narodil po bratru Christianovi (* asi 1643) a před sestrami, tedy asi 1645–1648.",
-        "Roku 1700 dostal spolu s bratrem Christophem Heinrichem český šlechtický stav.",
+        "Dne 20. 8. 1700 získal s bratrem Christophem Heinrichem český šlechtický stav s přídomkem von Gillern. Vratislavský úřední repertář uvádí povýšení s ohledem na jejich původ, jména předků však v zápisu chybějí.",
         "Byl správcem (Amtmann) a od roku 1694 hejtmanem na Karlovci (Carlsberg) u Dvorců u Bruntálu. Karlovec byl tehdy samostatným dílem šternberského panství: do 13. 5. 1693 patřil Silviu Friedrichovi, vévodovi Württembersko-Olešnickému, pak hraběti Strattmannovi a od roku 1699 Lichtenštejnům. Rodopis ho uvádí i jako bývalého císařského hejtmana.",
         "V letech 1687–1691 ho jako „Amtmann in Karlsberg“ zmiňuje kniha hornického bratrstva: prohlížel doly a vykupoval pro vrchnost železnou rudu (K. Berger, Geschichte der Stadt Bärn, 1901, s. 172–173).",
         "Při prodeji roudenské rychty 10. 12. 1677 byl spolu s kunčickým rychtářem Christophem přítomen Friedrich Giller, „Freÿsaß auß dem dorff Hüt(?) unter Carlsberg“. Nejspíše jde o téhož Friedricha Wilhelma, jehož roku 1688 jmenuje kunčický zápis jako správce na Karlovci a syna Christopha. Jméno vsi i totožnost držitele jsou k ověření.",
@@ -1824,6 +1826,7 @@
         }
       ],
       "zaznamy": [
+        "j_1700_vratislav_giller_slechtictvi_repertar",
         "j_1700_bilcice_fw_giller_za_matku",
         "j_1688_kuncice_fw_giller_jmenem_otce",
         "j_1677_roudno_hampel_prevody",
@@ -1945,7 +1948,7 @@
         "Manželka Maria Martha. Děti pokřtěné v Preichau: Joseph Anton Leopold (6. 9. 1710), Maria Anna Friederica (narozena 12., pokřtěna 13. 4. 1718) a Maria Barbara Francisca (křest pravděpodobně 8. 9. 1721); dalšími dcerami byly Maria Carolina a Maria Ludovica, které v letech 1722–1725 v Preichau kmotrovaly.",
         "Dne 22. 5. 1742 je při sňatku své dcery Marie Anny Fridericy s Johannem Carlem von Unruh uveden jako dědičný pán na Rettkau. Dne 7. 5. 1744 je jako první kmotr stejně označen při křtu jejich syna ve farní knize Schabenau.",
         "Roku 1714 byl v Krehlau kmotrem synovce Carla Wilhelma Vita.",
-        "4. 6. 1732 získal spolu s bratrancem Karlem Josefem český stav svobodných pánů.",
+        "4. 6. 1732 získal spolu s bratrancem Karlem Josefem český stav svobodných pánů. Obě jména a datum uvádí dobový repertář císařských písemností vratislavského vrchního úřadu.",
         "Rettkau zůstalo „rodovým sídlem“ – ještě roku 1792 se jeho vnučka, kanovnice Maria Josepha svobodná paní von Giller, psala „z dědova rodového sídla Rettkau“.",
         "Z jeho linie pocházejí svobodní páni z Gillernů na Polnisch-Gandau u Vratislavi.",
         "Nejspíš on je „Perill. Joannes de Giller eques, Silesius, Preichensis“, zapsaný na olomoucké univerzitě 17.–18. 12. 1698 (Matrika olomoucké univerzity, edice 2023).",
@@ -2011,6 +2014,7 @@
         }
       ],
       "zaznamy": [
+        "j_1732_vratislav_gillern_baroni_repertar",
         "n_1705_preichau_giller_kmotr",
         "n_1683_giller_johann_christoph",
         "o_1714_giller_klinge",

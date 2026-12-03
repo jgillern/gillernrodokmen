@@ -3,6 +3,16 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dobové potvrzení povýšení, hynčická rychta a dominikál Poděbrad (č. 1239–1252)
+
+- **Christoph.** Dobový patent 23. 4. 1637 jmenuje moravského velitele Julia ze Salmu, písemnost spolupodepsal Jindřich Šlik. K hejtmanovi Gillerovi ze 7. 5. nově určené Asservate HKR 277 z roku 1637 a opisy ve fondu Šliků. Totožnost hejtmana zatím neznámá.
+- **Povýšení.** Vratislavský repertář 82/28/0/1/177 jmenuje syny rychtáře při povýšení 20. 8. 1700 a výslovně odkazuje na jejich původ. Na dalších listech potvrzuje Karlovo rytířství roku 1726 a baronát Karla Josefa s Janem Kryštofem 4. 6. 1732. Říjnové oznámení s údajem o dědovi je samostatná písemnost. Opavský historický oddíl III F/G má 72 písemností.
+- **Fundace.** U Karlovy donace jsou tři cílové termíny v jediné Glätzlově knize II, MZA E 5 inv. 11 kart. 19. Obsah listů zůstává otevřený.
+- **Bílčice.** V Hynčicích u Vražného držel rychtu 1650 Andreas Kuntschik a 1688 Andreas Franz. Roku 1694 ji Franz předal synovi. Známý odkaz první gruntovní knihy má čísla 30, 32, 33. Čí domácnost měla roku 1672 Marinu, ještě chybí.
+- **Maximilián a Josef.** Pro panský protějšek k bobnickému soupisu z roku 1748 lokalizován dominikál panství Poděbrady, NAD 30 inv. 229 kart. 24 a exekvační výtah 1755/56 inv. 1411 kart. 133. Pro Býchory určené vídeňské protokoly a rezoluce 1787–1789. Prusické oddavky roku 1749 nalezeny v levé řadě 1936, mladší reprodukce DGS 008021854 má omezený přístup.
+
+[Zpráva, přesné rozsahy a výřezy](badani/2026-12-03-hejtman-hyncice-podebrady/README.md).
+
 ## ★ 3. 12. 2026 – Jan Kryštof z Lilienfeldu, Krnov a Moravská Třebová (č. 1233–1238)
 
 - **Pravděpodobná totožnost.** Ranhojič z Krnova oddaný v Třebové 16. 1. 1679 nejlépe odpovídá synovi Benedikta a Zuzany, pokřtěnému v Krnově 18. 4. 1652 (26 let při sňatku). Synu Ignáce a Mariany z 12. 9. 1663 by bylo 15 let. Oba křty a pohřeb Benedikta s přídomkem ověřeny na snímcích FamilySearch.

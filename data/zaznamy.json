@@ -5761,5 +5761,38 @@
   "svazek": "kr_i_2_808",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KK-S",
   "pozn": "ZA Opava, snímek FamilySearch. Nejistá čtení jsou označena v přepisu."
+ },
+ {
+  "klic": "j_1732_vratislav_gillern_baroni_repertar",
+  "druh": "J",
+  "datum": "4. 6. 1732",
+  "nazev": "Praha: povýšení Karla Josefa a Jana Kryštofa z Gillernů ve vratislavském repertáři",
+  "shrnuti": "Vratislavský soupis císařských písemností zaznamenává k Praze 4. 6. 1732 společně Karla Josefa a Jana Kryštofa z Gillernů a zkráceně stav svobodných pánů. Datum odpovídá Doerrovu odkazu na pražský salbuch. Repertář je nezávislý na pozdějším Cerroniho vyprávění.",
+  "strana": "S. 91, pravý sloupec, sn. 50/54",
+  "svazek": "ap_wroclaw_82_28_0_1_177",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/175055989100298918580c61be36a3a59689b7d3c40363d5d7d2a121184263cc",
+  "pozn": "Dobový úřední repertář, nikoli celý text diplomu. Podstatné části lehce zkráceného zápisu jsou v přepisu, zkratka predikátu zůstává nejistá. Písemnost z 1. 10. 1732 s vojenskou zásluhou děda je jiný pramen."
+ },
+ {
+  "klic": "j_1700_vratislav_giller_slechtictvi_repertar",
+  "druh": "J",
+  "datum": "20. 8. 1700",
+  "nazev": "Vídeň: šlechtický stav Christopha Heinricha a Friedricha Wilhelma Gillera ve vratislavském repertáři",
+  "shrnuti": "Vratislavský úřední repertář zaznamenává k 20. 8. 1700 oba bratry a jejich povýšení s přídomkem von Gillern. Zmiňuje ohled na jejich původ („in Ansehung ihres Herkommens“), ale nedoplňuje jména předků, místo původu ani vojenskou zásluhu. Záznam je nadepsán Wien.",
+  "strana": "S. 55, levá strana, sn. 32/54",
+  "svazek": "ap_wroclaw_82_28_0_1_177",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/c7b17f5b12f4e5527eca8965fddec1e50f6b51c41ae645ce09c2162a02876ac4",
+  "pozn": "Dobový úřední repertář císařských písemností adresovaných vratislavskému vrchnímu úřadu. Není to úplný diplom. Přepis vypouští nejednoznačné zkratky a doplňuje rozvinutí v hranatých závorkách."
+ },
+ {
+  "klic": "j_1726_vratislav_gillern_karel_josef_rytir_repertar",
+  "druh": "J",
+  "datum": "1726",
+  "nazev": "Vídeň: rytířský stav Karla Josefa z Gillernů ve vratislavském repertáři",
+  "shrnuti": "Vratislavský úřední repertář jmenuje Karla Josefa z Gillernů a rytířský stav. Záhlaví je Vídeň, den 5, rok 1726. Měsíc se nepodařilo bezpečně rozlišit, proto z tohoto zápisu neodvozujeme přesný den udělení rytířského stavu.",
+  "strana": "S. 85, levý sloupec, sn. 47/54, poslední položka před rokem 1727",
+  "svazek": "ap_wroclaw_82_28_0_1_177",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/6b5c3643b91f09ee806acf17919ff5dcf8bfb1bcfe13e6e7e2a9808682baff72",
+  "pozn": "Nejistý měsíc březen nebo květen. Povýšení z 5. 3. 1726 je už doloženo jinými prameny. Zde se jméno děda a jeho zásluhy neuvádějí."
  }
 ]

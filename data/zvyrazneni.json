@@ -6268,5 +6268,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1732_vratislav_gillern_baroni_repertar": {
+  "boxes": [
+   [
+    0.055,
+    0.68,
+    0.985,
+    0.744
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1700_vratislav_giller_slechtictvi_repertar": {
+  "boxes": [
+   [
+    0.064,
+    0.665,
+    0.986,
+    0.725
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1726_vratislav_gillern_karel_josef_rytir_repertar": {
+  "boxes": [
+   [
+    0.012,
+    0.795,
+    0.985,
+    0.846
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -703,3 +703,10 @@ Přednost má Maximiliánova služba a domácnost před Borem. Nově doložen ad
 
 - NA NAD 54 pom. 152, inv. a kniha 16, sn. 3, 35–36, rustikální Bobnice 1748. Oddíl přečten celý. Bez Gillera, Stumpfa a samostatného Boru. Poděbradské spisy č. 719 a fasse č. 788 jsou ze starší citace, obrazy nečteny. Dál dominikální a služební doklad k Boru.
 - NA NAD 214 pom. 680/00, rejstřík sn. 382 a 387, všechny odkazy sn. 210, 266, 288, 290 a 296 obrazově čteny. Poděbrady inv. 2161 kart. 443 začínají 1795. Pro nástup a Josefovu fasi se vrátit k účtům velkostatku Kolín, jejich typ je doložen Volfem s. 130. [Zpráva](../2026-12-03-vojenska-stopa-bobnice/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1248–1250 a 1252)
+
+- Dominikální panská část Poděbrad je podle obrazu NA NAD 30, pom. 229, s. 6 sn. 15, inv. 229 kart. 24, Bydžovský kraj. S. 38 (sn. 47) přidává výtah 1755/56 inv. 1411 kart. 133. Obrazy vlastních kartonů k Boru nečteny.
+- Prusice, kat. O, koha:14984 = DGS 008245413, sn. 170 a 173 velmi vybledlé, sn. 375 1737 a sn. 425 1749 v čitelnější levé řadě. Ve druhém filmování koha:440069, 1618440 = DGS 008021854, omezený přístup na centrum a přidružené knihovny.
+- Pro Josefovu službu nově vídeňské podací a rezoluční knihy NHK Dom 52–53 a 57 z let 1787–1789 v katalogu. [Rozsahy a odkazy](../2026-12-03-hejtman-hyncice-podebrady/README.md)
+- NA NAD 12 Robotní abolice, inventář s. 10 sn. 12 dává tabelu úředníků a dalších svobodných osob z roku 1781, inv. 14 kart. 1. Místní rejstřík s. 30–31 nepřinesl položku Býchory, dvě kolínské položky nezachycují nástup. [Zpráva](../2026-12-03-hejtman-hyncice-podebrady/README.md)

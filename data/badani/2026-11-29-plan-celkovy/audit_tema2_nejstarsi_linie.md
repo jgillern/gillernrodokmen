@@ -599,3 +599,10 @@ Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílč
 - [úsudek] Třebovskému ženichovi z 16. 1. 1679 odpovídá věkem a povoláním lépe Benediktův syn. Větev z Třebové tak má pravděpodobné umístění uvnitř Lilienfeldů. Vazba ke Kunčicím zůstává otevřená.
 - Vs Krnov NAD 189 inv. 76, DGS 005330786, sn. 4–5, 8, 18, 20, 26 a 236. V hledaném výběru jmenného indexu pod B, H, I/J a M bez shody. Je to kniha nemovitostí pod krnovským zámkem. K městským převodům jsou v literatuře identifikována trhová registra inv. 45, A-15-8 a Spatzier inv. 6.
 - [Výsledek](../2026-12-03-lilienfeld-krnov-trebova/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1239–1247 a 1251)
+
+- Moravské velení od 23. 4. 1637 je jmenovitě Salm, edice patentu Notizen-Blatt s. 40. Líva V s. 128–131 bez hejtmanovy výplaty, s. 193 a 198 dokládají možný další služební stav reformovaných. Asservate HKR 277 pro 1637 jen katalog.
+- Intimát má historický oddíl III F/G v Kürschnerově zprávě. Repertář císařských písemností pro vratislavský vrchní úřad 82/28/0/1/177, sn. 32, 47 a 50 obrazově potvrzuje povýšení 1700 s formulí o původu, rytířství 1726 a baronát 1732. Děda nezmiňuje.
+- Hynčice u Vražného v Rollederově s. 96 a 278–279 obrazově. Andreas Franz rychtář 1688, předání 1694, původní odkaz Grdb. I, 30, 32, 33. Pro albrechtické Hynčice upřesněna skutečná mezera Z IV 14. Sonda inv. 803 DGS 005414645 listy 30r a 33r původní svazek nepotvrzuje.
+- Fundace, aktuální MZA E 5 inv. 11 kart. 19 pokrývá všechny tři hledané dny. Inv. 9 kart. 18, účetní část před fol. 80. Wolnyho výběr nadací přečten bez Gillera, zbylé prameny jen katalog. [Rozsahy a odkazy](../2026-12-03-hejtman-hyncice-podebrady/README.md)

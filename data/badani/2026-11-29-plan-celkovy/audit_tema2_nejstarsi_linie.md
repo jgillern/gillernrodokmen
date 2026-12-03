@@ -606,3 +606,9 @@ Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílč
 - Intimát má historický oddíl III F/G v Kürschnerově zprávě. Repertář císařských písemností pro vratislavský vrchní úřad 82/28/0/1/177, sn. 32, 47 a 50 obrazově potvrzuje povýšení 1700 s formulí o původu, rytířství 1726 a baronát 1732. Děda nezmiňuje.
 - Hynčice u Vražného v Rollederově s. 96 a 278–279 obrazově. Andreas Franz rychtář 1688, předání 1694, původní odkaz Grdb. I, 30, 32, 33. Pro albrechtické Hynčice upřesněna skutečná mezera Z IV 14. Sonda inv. 803 DGS 005414645 listy 30r a 33r původní svazek nepotvrzuje.
 - Fundace, aktuální MZA E 5 inv. 11 kart. 19 pokrývá všechny tři hledané dny. Inv. 9 kart. 18, účetní část před fol. 80. Wolnyho výběr nadací přečten bez Gillera, zbylé prameny jen katalog. [Rozsahy a odkazy](../2026-12-03-hejtman-hyncice-podebrady/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1253–1257)
+
+- Moravská Třebová, M-11 1700, celý oddíl G na sn. 16–20. V M-11 1680 ověřeny cílené sn. 4, 14, 27, 31 a 147. Domnělí starší Gillerové jsou Jan Galla z Udánek a Jiří Grella, syn Řehoře. Na sn. 147 doložena dcera Jana Kryštofa Gillera, který byl označen za felčara už v červenci 1680.
+- Krnov, Kr I 2, sn. 77, 312 a 327. Potvrzen pohřeb lékárníka Eberhardta 9. 12. 1678, sňatek Benediktovy dcery Anny Zuzany s kloboučníkem z Hlubčic 14. 4. 1682 a pohřeb pravděpodobné Benediktovy vdovy 1. 4. 1692. Přímý doklad totožnosti ranhojiče s Benediktovým synem zatím chybí.
+- Hlubčice. Známy veřejné opisy od roku 1689, které se dříve četly kvůli rodině Bartschů (č. 1011). Pro Adama Brethela (?) a Annu Zuzanu dosud chybí cílená kontrola. [Výsledek](../2026-12-03-trebova-dcera-krnov-pozustalost/README.md)

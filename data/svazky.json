@@ -2008,11 +2008,11 @@
   "url": "https://www.familysearch.org/en/search/catalog/film?dgs=005398576&cat=olib:2171619&i=0"
  },
  "kr_i_2_808": {
-  "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, sign. Kr I 2, inv. č. 808",
-  "portal": "FamilySearch",
-  "svazek": "Krnov, oddaní 1658–1737 a zemřelí 1669–1737, vol. 808, DGS 005398577",
-  "popis": "383 snímků. V prohlížeči kolekce je oddací část označena jako „Baptisms“. Sn. 12 a 37 jsou oddavky a sn. 303 patří do části zemřelých.",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KL-R"
+   "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, sign. Kr I 2, inv. č. 808",
+   "portal": "FamilySearch",
+   "svazek": "Krnov, oddaní 1658–1737 a zemřelí 1669–1737, vol. 808, DGS 005398577",
+   "popis": "383 snímků. V prohlížeči kolekce je oddací část označena jako „Baptisms“. Sn. 12 a 37 jsou oddavky a sn. 303 patří do části zemřelých. Oddavka roku 1682 je na sn. 77. Pohřby z let 1678 a 1692 jsou na sn. 312 a 327.",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KL-R"
  },
  "ap_wroclaw_82_28_0_1_177": {
   "archiv": "Archiwum Państwowe we Wrocławiu, Wyższy Urząd we Wrocławiu, 82/28/0/1/177, stará sign. A 46, 2",
@@ -2020,5 +2020,12 @@
   "svazek": "Repertorium Rescriptorum Caesarorum, 1643–1738",
   "popis": "Chronologický soupis císařských písemností adresovaných vratislavskému vrchnímu úřadu. Karta uvádí 97 stran a 54 skenů. S. 55 na sn. 32, s. 84 na sn. 46, s. 85 na sn. 47 a s. 91 na sn. 50.",
   "url": "https://www.szukajwarchiwach.gov.pl/en/web/guest/jednostka/-/jednostka/11045126?refererPlid=20136"
+ },
+ "moravska_trebova_m11_1680": {
+  "archiv": "Státní oblastní archiv v Hradci Králové, Sbírka matrik Východočeského kraje, ŘK fara Moravská Třebová, sign. M-11 1680 (poř. č. 7405)",
+  "portal": "ARchiv ONline",
+  "svazek": "Moravská Třebová, zemřelí 1640–1694",
+  "popis": "242 snímků. Čísla stran podle rejstříku M-11 1700. S. 48 na sn. 27 vlevo, s. 57 na sn. 31 vpravo a s. 289 na sn. 147 vpravo.",
+  "url": "https://aron.vychodoceskearchivy.cz/apu/2845e2db-c592-4e6c-9521-75eb2f7bb57d"
  }
 }

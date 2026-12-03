@@ -5391,7 +5391,8 @@
         "V křtu Gottfrieda Benedikta 26. 3. 1648 jsou rodiče „Benedictus Giller“ a Zuzana. U křtu Jana Kryštofa 18. 4. 1652 je stejný pár a otec je „Benedict Diller ein Apotecker“. V obou zápisech je kmotrem Georg Küntze (?).",
         "Děti pokřtěné v Krnově: Anna Zuzana (asi 7. 1. 1646), Gotfried Benedikt (26. 3. 1648), Anna Rosina (4. 8. 1650), Jan Kryštof (18. 4. 1652) a druhá Anna Rosina (listopad 1666).",
         "Jeho krnovský pohřeb 13. 1. 1671 uvádí „H. Benedict Diller von Lillienfeldt“ a účast celé školy. Oddavka později téhož roku potvrzuje, že jeho vdova Zuzana byla manželkou lékárníka Benedikta Dillera.",
-        "Vdova Zuzana se 24. 11. 1671 v Krnově znovu provdala za lékárníka Jakuba Eberhardta, syna měšťana z Württemberska; ten byl pohřben 9. 12. 1678. Dcera Anna Zuzana, „pozůstalá dcera pana Benedikta …illera, bývalého měšťana a lékárníka“, se v dubnu 1682 v Krnově vdala za Adama Brechtela (?), měšťana a kloboučníka v Hlubčicích (?).",
+        "Vdova Zuzana se 24. 11. 1671 v Krnově provdala za lékárníka Jakuba Eberhardta, syna měšťana z Württemberska. Pohřební zápis z 9. 12. 1678 ho stále uvádí jako lékárníka. Při pohřbu 1. 4. 1692 se v Krnově uvádí paní Zuzana Eberhartin, pravděpodobně táž vdova [úsudek].",
+        "Dne 14. 4. 1682 se v Krnově provdala jeho pozůstalá dcera Anna Zuzana za Adama Brethela (?), měšťana a kloboučníka v Hlubčicích. Zápis říká, že Benedikt byl měšťan a lékárník.",
         "Pilnáček uvádí jako syna Matouše Gillera (erb 1568) Beneše (Benedikta) a mezi Matoušovými vnuky lékárníka Gotharda; jak se tyto údaje kryjí s krnovským lékárníkem Benediktem a jeho synem Gotfriedem (* 1648), není jasné.",
         "[úsudek] Syn Jan Kryštof z roku 1652 je nejlepším kandidátem na stejnojmenného ranhojiče z Krnova, který se roku 1679 oženil v Moravské Třebové. Při sňatku by mu bylo 26 let."
       ],
@@ -5407,6 +5408,10 @@
         {
           "vztah": "pravděpodobně syn ztotožněný s třebovským ranhojičem",
           "profil": "johann_christoph_lilienfeldt_mt"
+        },
+        {
+          "vztah": "dcera (sňatek 1682)",
+          "profil": "anna_zuzana_lilienfeld_1682"
         }
       ],
       "zdroje": [
@@ -5423,7 +5428,7 @@
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KK-S"
         },
         {
-          "nazev": "tamtéž, snímek 77 – sňatek dcery Anny Zuzany 4/1682",
+          "nazev": "ZA Opava, Krnov, Kr I 2, DGS 005398577, sn. 77 vlevo, protější s. 79",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MH-Y9KR-4"
         },
         {
@@ -5440,13 +5445,24 @@
         {
           "nazev": "P. Tesař (ed.), Kostelní urbář města Opavy z roku 1652, s. 18 a pozn. 48",
           "odkaz": "https://www.academia.edu/79419579/Kosteln%C3%AD_urb%C3%A1%C5%99_m%C4%9Bsta_Opavy_z_roku_1652_Church_urbarium_of_town_of_Opava_from_1652"
+        },
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 2, DGS 005398577, s. 315, sn. 312 vpravo",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9K2-X"
+        },
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 2, DGS 005398577, s. 330, sn. 327 vpravo",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MH-Y926-C"
         }
       ],
       "zaznamy": [
         "n_1648_krnov_giller_gottfried_benedikt",
         "n_1652_krnov_giller_jan_krystof_benedikt",
         "z_1671_krnov_giller_benedikt_lilienfeld",
-        "o_1671_krnov_eberhardt_giller_zuzana"
+        "o_1671_krnov_eberhardt_giller_zuzana",
+        "z_1678_krnov_eberhardt_jakub",
+        "z_1692_krnov_eberhardt_zuzana",
+        "o_1682_krnov_diller_anna_zuzana"
       ]
     },
     "ignac_lilienfeld": {
@@ -5942,11 +5958,13 @@
       "vazba": "Ranhojič z Krnova, usazený v Moravské Třebové. Pravděpodobně syn krnovského lékárníka Benedikta a Zuzany [úsudek].",
       "fakta": [
         "Dne 16. 1. 1679 se v Moravské Třebové (lichtenštejnské panství) oženil jako mládenec „Johanß Christopff Güller von Lilliumfeldt(?), gebürtig von Jägendörff auß ober Schlesien, Seiner Kunst Nach Ein balbierer“ (rodák z Krnova v Horním Slezsku, ranhojič/lazebník) s pannou Annou Rosinou, dcerou radního měšťana a mydláře Jana Wälsche.",
+        "Dne 12. 7. 1680 zemřela v Moravské Třebové jeho nejmenovaná dcera. Pohřeb se konal 13. 7. u Svatého Kříže. Zápis už označuje otce „Johanß Christopff Giller“ za felčara.",
         "Po úmrtí první manželky Anny Rosiny (25. 4. 1700) se 2. 8. 1700 v Moravské Třebové podruhé oženil jako „den Kunstreichen Herrn Johan Christoph Güller von Lilienfeldt, mit bürger undt Barbierer alhier“ s pannou Annou, pozůstalou dcerou po † Bartlovi Haschkem.",
         "Při úmrtí 19. 6. 1701 je zapsán jeho šestitýdenní syn, v rejstříku Franz. Roku 1705 byl pokřtěn Hanß Carl, syn Jana Kryštofa a jeho manželky Anny. V zápisu je otec „Feldtscherer alhier“. Rejstřík uvádí 7. 12., ve výřezu je den 7 bez záhlaví měsíce.",
         "Dne 30. 7. 1715 zemřel jako „Hanß Christoph Gieller, geweßener FeldtScherer alhier“ bez uvedeného věku. V následných zápisech vdovy Anny zemřela 1. 8. její tříletá dcera a 3. 8. její dvanáctiletý syn. Hanß Carl by měl podle křtu roku 1705 v létě 1715 necelých deset let.",
         "[úsudek] Při prvním sňatku by Janu Kryštofovi, synovi Benedikta a Zuzany pokřtěnému v Krnově 18. 4. 1652, bylo 26 let. Jeho jméno, rodiště a rodinný přídomek odpovídají. Stejnojmennému synovi Ignáce a Mariany, pokřtěnému 12. 9. 1663, by bylo 15 let. Třebovské oddavky ženichova otce nejmenují.",
-        "Přídomek „von Lilienfeldt“ je doložen i ve sňatku z 2. 8. 1700. Příbuzenský vztah k rychtáři Christophovi v Hořejších Kunčicích zůstává otevřený."
+        "Přídomek „von Lilienfeldt“ je doložen i ve sňatku z 2. 8. 1700. Příbuzenský vztah k rychtáři Christophovi v Hořejších Kunčicích zůstává otevřený.",
+        "[úsudek] Když byl v červenci 1680 uveden jako felčar a otec, Benediktovu synovi bylo 28 let a Ignácovu 16 let a deset měsíců. Nový doklad o povolání podporuje ztotožnění se starším jmenovcem."
       ],
       "zdroje": [
         {
@@ -5968,10 +5986,15 @@
         {
           "nazev": "ZA Opava, Krnov, Kr I 1, s. 412, sn. 249 vpravo nahoře, měsíc a rok na s. 411",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KD-X"
+        },
+        {
+          "nazev": "SOA Hradec Králové, Moravská Třebová, M-11 1680, s. 289, sn. 147 vpravo dole",
+          "odkaz": "https://aron.vychodoceskearchivy.cz/apu/2845e2db-c592-4e6c-9521-75eb2f7bb57d/dao/2845e2db-c592-4e6c-9521-75eb2f7bb57d/file/1ff186ab-f057-4c1e-9b1f-f8319d687413"
         }
       ],
       "zaznamy": [
         "o_1679_moravska_trebova_guller_lilienfeldt",
+        "z_1680_moravska_trebova_giller_dcera_jana_krystofa",
         "o_1700_moravska_trebova_guller_lilienfeldt",
         "z_1715_moravska_trebova_gieller_feldtscherer",
         "n_1652_krnov_giller_jan_krystof_benedikt"
@@ -5980,7 +6003,62 @@
         {
           "vztah": "pravděpodobný otec",
           "profil": "benedikt_lilienfeld"
+        },
+        {
+          "vztah": "dcera (zemřela 1680)",
+          "profil": "giller_dcera_trebova_1680"
         }
+      ]
+    },
+    "giller_dcera_trebova_1680": {
+      "jmeno": "Nejmenovaná dcera Jana Kryštofa Gillera",
+      "roky": "† 12. 7. 1680 Moravská Třebová",
+      "stav": "doc",
+      "vazba": "Doložená dcera třebovského felčara Jana Kryštofa Gillera z Lilienfeldu.",
+      "fakta": [
+        "Zemřela 12. 7. 1680 a byla pohřbena následujícího dne u Svatého Kříže v Moravské Třebové. Otec je v zápisu jmenován „Johanß Christopff Giller, feltscherer“.",
+        "[úsudek] Matkou byla pravděpodobně Anna Rosina Wälschová, provdaná za Jana Kryštofa v lednu 1679. Úmrtní zápis matku ani jméno a věk dcery neuvádí."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "johann_christoph_lilienfeldt_mt"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "SOA Hradec Králové, Moravská Třebová, M-11 1680, s. 289, sn. 147 vpravo dole",
+          "odkaz": "https://aron.vychodoceskearchivy.cz/apu/2845e2db-c592-4e6c-9521-75eb2f7bb57d/dao/2845e2db-c592-4e6c-9521-75eb2f7bb57d/file/1ff186ab-f057-4c1e-9b1f-f8319d687413"
+        }
+      ],
+      "zaznamy": [
+        "z_1680_moravska_trebova_giller_dcera_jana_krystofa"
+      ]
+    },
+    "anna_zuzana_lilienfeld_1682": {
+      "jmeno": "Anna Zuzana Gillerová z Lilienfeldu",
+      "roky": "sňatek 14. 4. 1682 v Krnově",
+      "stav": "doc",
+      "vazba": "Doložená dcera krnovského lékárníka Benedikta Gillera.",
+      "fakta": [
+        "V krnovské oddavce je uvedena jako Anna Susanna, pozůstalá manželská dcera měšťana a lékárníka Benedikta Dillera.",
+        "Jejím manželem se stal Adam Brethel (?), měšťan a kloboučník v Hlubčicích. Jeho zesnulý otec Jiří býval jezdcem v bavorské rotě rytmistra Strausse.",
+        "[úsudek] S nevěstou může být totožná stejnojmenná dcera Benedikta a Zuzany ze zápisu krnovských křtů kolem ledna 1646."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "benedikt_lilienfeld"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 2, DGS 005398577, sn. 77 vlevo, protější s. 79",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MH-Y9KR-4"
+        }
+      ],
+      "zaznamy": [
+        "o_1682_krnov_diller_anna_zuzana"
       ]
     },
     "jacob_ursula_giller_brno_1657": {
@@ -7330,6 +7408,14 @@
                     "manzel": "× Zuzana",
                     "deti": [
                       {
+                        "jmeno": "Anna Zuzana Gillerová z Lilienfeldu",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "sňatek 14. 4. 1682 Krnov",
+                        "manzel": "× Adam Brethel (?), měšťan a kloboučník v Hlubčicích",
+                        "profil": "anna_zuzana_lilienfeld_1682"
+                      },
+                      {
                         "jmeno": "Jan Kryštof Güller z Lilienfeldu",
                         "stav": "doc",
                         "vazba": "prob",
@@ -7339,6 +7425,14 @@
                         "manzel": "× 1679 Anna Rosina Wälschová · × 1700 Anna Haschková",
                         "profil": "johann_christoph_lilienfeldt_mt",
                         "deti": [
+                          {
+                            "jmeno": "Nejmenovaná dcera",
+                            "stav": "doc",
+                            "vazba": "doc",
+                            "roky": "† 12. 7. 1680 Moravská Třebová",
+                            "pozn": "Pohřbena 13. 7. u Svatého Kříže.",
+                            "profil": "giller_dcera_trebova_1680"
+                          },
                           {
                             "jmeno": "Syn (Franz podle rejstříku)",
                             "stav": "doc",

@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dcera třebovského felčara a Benediktova rodina (č. 1253–1257)
+
+- **Moravská Třebová.** Dne 12. 7. 1680 zemřela nejmenovaná dcera Jana Kryštofa Gillera, pohřbena 13. 7. u Svatého Kříže. M-11 1680, s. 289, sn. 147. Otec je výslovně felčar. Dítě je v rodokmenu pod otcem.
+- **Starší stopy.** Jan z Udánek roku 1651 má v originálu příjmení Galla. Jiří z roku 1653 má příjmení Grella a byl synem soukeníka Řehoře. Kontrolou celého oddílu G v indexu M-11 1700 a cílených originálů nepřibyl žádný další nezařazený Giller.
+- **Krnov.** Lékárník Jakub Eberhardt byl pohřben 9. 12. 1678, 38 dní před první třebovskou oddavkou Jana Kryštofa. Zuzana Eberhartin pohřbená v Krnově 1. 4. 1692 je pravděpodobně Benediktova vdova. Totožnost ranhojiče s Benediktovým synem zůstává pravděpodobná.
+- **Hlubčice.** Benediktova dcera Anna Zuzana se 14. 4. 1682 v Krnově provdala za Adama Brethela (?), měšťana a kloboučníka v Hlubčicích. Jejich děti a kmotři v hlubčických matrikách tvoří další cestu k ověření vztahu k Janu Kryštofovi.
+- [Přímé prameny, přepisy a přesný rozsah](badani/2026-12-03-trebova-dcera-krnov-pozustalost/README.md)
+
 ## ★ 3. 12. 2026 – Dobové potvrzení povýšení, hynčická rychta a dominikál Poděbrad (č. 1239–1252)
 
 - **Christoph.** Dobový patent 23. 4. 1637 jmenuje moravského velitele Julia ze Salmu, písemnost spolupodepsal Jindřich Šlik. K hejtmanovi Gillerovi ze 7. 5. nově určené Asservate HKR 277 z roku 1637 a opisy ve fondu Šliků. Totožnost hejtmana zatím neznámá.

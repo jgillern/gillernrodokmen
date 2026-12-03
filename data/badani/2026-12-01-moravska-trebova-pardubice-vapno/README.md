@@ -38,7 +38,7 @@ Souhrn ověřených výsledků z 1. 12. 2026 (vše čteno ze skenů ARON SOA Zá
 - **Starší rejstříky Moravské Třebové:**
   - `M-11 1696` (Index O 1640–1688, sn. 9–11, celé G): jediný Giller/Güller je sňatek Jana Kryštofa 16. 1. 1679.
   - `M-11 1689` (Index N 1636–1675, sn. 14 = G 1641–1654): bez Gillera.
-  - `M-11 1700` (Index Z 1640–1694, sn. 17 a 19): zachycena jiná místní rodina (*Giller Hans* † 22. 2. 1651 z Udánek, *Giller Jörg, d. Georgen S.* † 21. 10. 1653); roky 1680–1694 bez Gillera.
+  - `M-11 1700` (index Z 1640–1694, sn. 17 a 19): dvě podobná příjmení. **Revize 3. 12. 2026.** V originálu je † 22. 2. 1651 Jan Galla z Udánek a † 21. 10. 1653 Jiří Grella, syn soukeníka Řehoře. Na sn. 18 je navíc dcera felčara Jana Kryštofa Gillera, † 12. 7. 1680. [Revize s originály](../2026-12-03-trebova-dcera-krnov-pozustalost/README.md).
 
 **[úsudek] Význam pro Téma 2:** Původ *Johanna Christopha Güllera von Lilienfeldt* z **Krnova (Jägerndorf)** přímo spojuje moravskotřebovskou větev s opavsko-krnovskou lékařskou/lékárnickou linií *von Lilienfeld* (dr. Mathias přesídlil po 1642 z Opavy do Krnova, lékárník Benedikt Josef působil v Krnově). Tato větev užívala přídomek *von Lilienfeldt* souvisle ještě v letech 1679 i 1700 (na rozdíl od kunčického rychtáře Christopha a jeho synů, kteří ho nikdy neužívali a 20. 8. 1700 získali nový český šlechtický stav).
 

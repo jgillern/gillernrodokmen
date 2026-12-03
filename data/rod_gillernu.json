@@ -1357,6 +1357,7 @@
       "stav": "doc",
       "vazba": "pán Koryčan; vnuk kunčického rychtáře Christopha Gillera a syn poštmistra Franze Leopolda Gillera ze Dvorců (doloženo kupní smlouvou 1724) – tedy bratranec Carla Heinricha, otce našeho Maximiliána",
       "fakta": [
+        "Mezi kmotry při křtu v Rettkau roku 1752 jsou Carl Joseph von Giller a Josepha von Giller, jejíž rodné jméno čteme pravděpodobně Fellner. Dvojice odpovídá Karlu Josefovi z Koryčan a jeho manželce Marii Josefě, která se takto rodem jmenovala. Čtení příjmení je třeba potvrdit.",
         "Syn poštmistra a purkmistra Franze Leopolda Gillera ze Dvorců u Bruntálu a jeho manželky Susanny – doloženo: 15. 2. 1724 prodal „Reichs Ritter Herr Carl Joseph von Giller, der Röm. Kays. Mayt. Rath“, dvorní rada a ředitel pokladny vévody opavského a krnovského (knížete z Lichtenštejna), jako zplnomocněnec matky a dvou sester poštovní a měšťanský dům ve Dvorcích, který zůstal po „dero in Gott seelig ruhenden Herrn Vattern Leopold von Giller“ a byl určen „jüngsten … Bruder Herrn Philipp von Gillern“; smlouvu podepsali „Susanna Verwittibte Gillerin“ a „Carl Jos. v. Gillern“ (městská kniha Dvorců 1721–1743, fol. 17). Nejspíš je tedy totožný s Hansem Carlem, pokřtěným 6. 2. 1690 ve Dvorcích; plným jménem se psal Johann Karl Joseph a při úmrtí roku 1762 mu bylo 70 let. Sinapius (1728) ho zaměnil s jmenovcem Josephem Carlem, synem Friedricha Wilhelma I. (* 1696), který byl roku 1723 lichtenštejnským sekretářem.",
         "V dubnu 1722 se ve Vídni u sv. Štěpána oženil s Marií Josefou von Fellner, dcerou Jiřího von Fellner (Kadich a Blažek ji uvádějí jako „geb. von Tallern“ – rozpor zatím nevyřešen); ohlášky ho uvádějí jako knížecího dvorního radu (?) „narozeného v Hofu na Moravě“, tedy ve Dvorcích u Bruntálu – to podporuje jeho totožnost s Hansem Carlem z roku 1690.",
         "Roku 1721 dostal jako „Johann Karl Joseph Giller, sekretář a rada knížete z Lichtenštejna“ potvrzení šlechtictví a polepšení erbu. V dubnu 1723 byl už jako císařský rada a lichtenštejnský dvorní rada svědkem ve Vídni na svatbě svého mladšího příbuzného Josepha Carla von Giller, sekretáře téhož knížete – to byl Carl Joseph, syn Friedricha Wilhelma I. (pokřtěný 1696). Oba muže dřívější badatelé i Sinapius (1728) snadno zaměňovali.",
@@ -1493,7 +1494,8 @@
         "j_1730_sternberk_fundace_karel_josef_rub",
         "j_1800_cerroni_giller_fol182r_a",
         "j_1800_cerroni_giller_fol182r_b",
-        "j_1800_cerroni_giller_fol182v"
+        "j_1800_cerroni_giller_fol182v",
+        "n_1752_rettkau_giller_johann_christoph"
       ]
     },
     "kristian": {
@@ -2272,6 +2274,8 @@
       "stav": "prob",
       "vazba": "syn Johanna Christopha z Preichau – bratranec našeho Maximiliána",
       "fakta": [
+        "Školní matrika v Lehnici uvádí Josepha Antona von Giller, katolíka ročníku 1710, studenta 1728–1729, s nejistě čteným sídlem „Rätcke [?]“. Rok se shoduje s křtem v Preichau, sídlo může být Rettkau. Rozpor s ročníkem 1720 v lenní tabulce zůstává.",
+        "Křest v Rettkau roku 1752 jmenuje otce Josephem, jeho ženu Franciscou rozenou von Ostischau. Křty z let 1750 a 1751 ve stejné domácnosti zapisují Franz Joseph. Vztah těchto údajů k Josephu Antonovi z Rettkau je nejistý.",
         "Pokřtěn 6. 9. 1710 v Preichau jako Josephus Antonius Leopoldus, syn Johanna Christopha von Giller, správce panství Preichau, a Marie Marthy.",
         "Slezská lenní tabulka z roku 1752 uvádí na statcích Rettkau a Priedemost Josepha Antona von Giller, narozeného podle této tabulky roku 1720, s dvouletým synem Carlem. Místní přehled držby Priedemostu jmenuje Josepha Antona také roku 1757. Jeho ztotožnění s dítětem narozeným roku 1710 zůstává otevřené.",
         "15. 4. 1751 byl ve Stínavě kmotrem jako „Joseph Anton Freyherr von Giller Erbherr auf Rettkau und antheil Priedemost“ – svobodný pán, dědičný pán na Rettkau a podílu Priedemostu, tedy týž muž jako v lenní tabulce 1752.",
@@ -2316,7 +2320,9 @@
         }
       ],
       "zaznamy": [
-        "n_1751_stinava_joseph_anton_giller_kmotr"
+        "n_1751_stinava_joseph_anton_giller_kmotr",
+        "j_1728_liegnitz_giller_joseph_anton_akademie",
+        "n_1752_rettkau_giller_johann_christoph"
       ]
     },
     "carl_joseph": {
@@ -2325,6 +2331,7 @@
       "stav": "doc",
       "vazba": "manžel Antonie von Nerlich. Rejstřík jejich sňatku jmenuje otce ženicha Josepha Antona z Gillernů.",
       "fakta": [
+        "Roku 1770 studoval v Lehnici devatenáctiletý Carl Joseph von Giller z Rettkau. Údaje velmi silně ukazují na syna Franze Josepha a Franzisky z Rettkau pokřtěného roku 1751. Ztotožnění s pozdějším manželem Antonie von Nerlich zůstává otevřené.",
         "Rejstřík sňatku z roku 1785 jmenuje jako otce ženicha Josepha Antona a ženichovi připisuje 40 let, tedy narození kolem roku 1745. Věk 73 let uváděný při úmrtí ukazuje na narození kolem roku 1751.",
         "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Úloha místa na těchto stranách není označena. Oba letopočty odpovídají věkům snoubenců ve sňatkovém indexu a mohly z nich být vypočteny.",
         "26. 4. 1785 se v Groß Karlowitz u Nisy oženil s Antonií von Nerlich († 1830, v dosavadním profilu nar. 1759, podle věku u sňatku asi 1761), dcerou Franze Christopha von Nerlich, biskupského vládního rady a pána na Reisewitz u Otmuchova. Z rodu Nerlichů pocházela i Maximiliánova matka.",
@@ -2365,6 +2372,9 @@
           "nazev": "Pro porovnání věku a rodičů. Křest jmenovce v Rettkau, 21. 3. 1751",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-G32X-G?view=explore&groupId=TH-909-75352-98992-36&lang=en"
         }
+      ],
+      "zaznamy": [
+        "j_1770_liegnitz_giller_carl_joseph_akademie"
       ]
     },
     "franz_joseph": {
@@ -2439,6 +2449,7 @@
       "stav": "doc",
       "vazba": "mladší bratr našeho Maximiliána",
       "fakta": [
+        "Zářijová válečná zpráva roku 1778 jmenuje granátnický prapor von Gillern mezi Reinerz a Lewinem v Kladsku.",
         "Pokřtěn 22. 1. 1730 v Krehlau jako Ernestus Henricus Sebastianus, syn Carla Heinricha von Giller, pána na Hammeru, a Cathariny Barbary Eleonory roz. Nerlichové.",
         "Od roku 1748 sloužil v pruské armádě (podle životopisů z let 1780 a 1789 vstoupil roku 1749 k pěšímu pluku Tauentzien, praporčíkem byl od září 1752). V bitvě u Torgavy (1760) stál proti rotě svého bratrance z druhého kolena Kristiána, který bojoval na rakouské straně.",
         "1773–1787 velel posádkovému granátnickému praporu č. 6 v Nise, 1787 se stal šéfem fyzilírského praporu č. 9 a 1789 šéfem pěšího pluku č. 16 v Královci a generálmajorem; rytíř řádu Pour le Mérite.",
@@ -2486,7 +2497,8 @@
         }
       ],
       "zaznamy": [
-        "j_1777_hlohov_zavet_rache"
+        "j_1777_hlohov_zavet_rache",
+        "j_1778_kladskych_gillern_granatnicky_prapor"
       ]
     },
     "jan_bedrich": {
@@ -5995,16 +6007,55 @@
         "j_1800_cerroni_giller_fol182v"
       ]
     },
+    "carl_lehnice_1715": {
+      "jmeno": "Carl von Giller z Lehnicka",
+      "roky": "asi 1697/1698, doložen 1715–1717",
+      "stav": "doc",
+      "vazba": "Zatím nezařazený student lehnické rytířské akademie.",
+      "fakta": [
+        "Vstoupil na akademii ve věku 17 let. Edice uvádí jen Lehnické knížectví. Možná shoda s Josephem Carlem narozeným roku 1696 potřebuje další doklad."
+      ],
+      "zaznamy": [
+        "j_1715_liegnitz_giller_carl_akademie"
+      ]
+    },
+    "leopold_rettkau_1775": {
+      "jmeno": "Leopold svobodný pán von Giller z Rettkau",
+      "roky": "asi 1753/1754, doložen 1775–1778",
+      "stav": "doc",
+      "vazba": "Zatím nezařazený student z Rettkau. Rodiče nejsou uvedeni.",
+      "fakta": [
+        "V roce 1775 měl 21 let. Jeho věk ho odlišuje od poručíka Leopolda z Kulmikau, předčasně zplnoletněného roku 1809."
+      ],
+      "zaznamy": [
+        "j_1775_liegnitz_giller_leopold_akademie"
+      ]
+    },
+    "johanne_augustine_kulmikau": {
+      "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
+      "roky": "asi červen 1790 – † 3. 11. 1793",
+      "stav": "doc",
+      "vazba": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804.",
+      "fakta": [
+        "Dobový tisk uvádí čtyři křestní jména a věk 3 roky a 5 měsíců. Jméno matky a místo narození v oznámení chybějí."
+      ],
+      "zaznamy": [
+        "z_1793_kulmikau_gillern_johanne_augustine"
+      ]
+    },
     "johann_christoph_kulmikau": {
       "jmeno": "Johann Christoph svobodný pán von Giller",
       "krest": "Johann Christoph",
-      "roky": "asi 1752 – † 26. 6. 1804 Lehnice",
+      "roky": "křest pravděpodobně 5. 6. 1752 Hochkirch – † 26. 6. 1804 Lehnice",
       "stav": "doc",
-      "vazba": "Držitel Kulmikau u Stínavy. Pravděpodobný otec Leopolda a jeho sestry von Hahn. Napojení na hlavní strom zůstává otevřené.",
+      "vazba": "Držitel Kulmikau, velmi pravděpodobně z rettkauské rodiny Josepha a Franciscy von Osteschau. Příbuznost s hlavním kmenem zůstává otevřená.",
       "fakta": [
+        "V Rettkau byl 5. 6. 1752 pokřtěn Johann Christoph Joseph Maria Ernestus Nepomucenus Nicolaus Bonifacius Antonius, syn barona Josepha von Giller a Franciscy rozené von Ostischau. Jméno, datum a rodové sídlo dobře odpovídají žákovi v Lehnici a věku držitele Kulmikau při úmrtí roku 1804. Ztotožnění je velmi pravděpodobné.",
+        "Lehnická rytířská akademie eviduje v letech 1766–1769 čtrnáctiletého katolíka „Joh. Frh. v. Giller“ z „Gretgau“ v Hlohovském knížectví. Uvádí Kleistův husarský pluk č. 1. Pravděpodobně jde o Rettkau a křtěnce z roku 1752.",
+        "V listopadu 1793 zemřela nejmladší dcera barona von Gillern z Kulmikau, Johanne Augustine Barbara Caroline. Otcova křestní jména chybějí. Je možné, že byla dcerou Johanna Christopha.",
         "V roce 1785 získal Kulmikau od zemského rady von Unruha svobodný pán von Gillern. Zimmermann neuvádí křestní jméno kupce.",
         "Johann Christoph byl v červnu 1804 podle dobového oznámení dědičným pánem na Kulmikau a zemřel v Lehnici ve věku 52 let a jednoho měsíce.",
-        "Roku 1809 výslovně vystupují Leopold a jeho sestra, paní von Hahn v Lehnici, jako pozůstalí po baronovi na témže statku. Jejich rodiče vyžadují přímý doklad.",
+        "Roku 1809 výslovně vystupují Leopold a jeho sestra, paní von Hayn v Lehnici, jako pozůstalí po baronovi na témže statku. Jejich rodiče vyžadují přímý doklad.",
         "Rejstřík v hrabství Kladsko uvádí roku 1778 stejnojmenného barona s Johannou Wihanin. Křest jejich dítěte je konkrétní stopa k možnému dřívějšímu působišti."
       ],
       "zdroje": [
@@ -6020,7 +6071,10 @@
       "zaznamy": [
         "z_1804_liegnitz_giller_johann_christoph",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
-        "n_1778_glatz_giller_johannes_carolus_petrus"
+        "n_1778_glatz_giller_johannes_carolus_petrus",
+        "n_1752_rettkau_giller_johann_christoph",
+        "j_1766_liegnitz_giller_johann_akademie",
+        "z_1793_kulmikau_gillern_johanne_augustine"
       ]
     },
     "giller_wihan_kladskych_1778": {
@@ -6028,10 +6082,11 @@
       "krest": "Johann Christoph",
       "roky": "doloženi v indexu 1778",
       "stav": "prob",
-      "vazba": "Možná totožnost s držitelem Kulmikau z roku 1804. Křestní předloha může uvést bydliště, hodnost či kmotry.",
+      "vazba": "Možná totožnost s držitelem Kulmikau. Křestní předloha může uvést bydliště, hodnost či kmotry.",
       "fakta": [
-        "Dne 13. 8. 1778 se podle rejstříku narodil Johannes Carolus Petrus Giller. Křest následoval 15. 8. Původní místní údaj v indexu uvádí hrabství Kladsko.",
-        "Rejstřík jmenuje barona Johanna Christopha Gillera a Johannu Wihanin. Rejstříkový údaj o místě má přesnost pouze na úrovni hrabství."
+        "Dne 13. 8. 1778 se podle rejstříku narodil Johannes Carolus Petrus Giller. Křest byl 15. 8. Film 007998280 patří katolické farnosti města Kladska.",
+        "Otcem byl baron Johann Christoph Giller, matkou Johanna Wihanin.",
+        "Křest v Rettkau roku 1752 a akademie v Lehnici dávají možného kandidáta na otce. Kladský záznam zatím nelze přímo propojit s tímto vojákem ani s baronem z Kulmikau."
       ],
       "zaznamy": [
         "n_1778_glatz_giller_johannes_carolus_petrus"
@@ -6042,8 +6097,9 @@
       "krest": "Leopold",
       "roky": "doložen 1809",
       "stav": "doc",
-      "vazba": "Bratr paní von Hahn v Lehnici, pravděpodobný syn Johanna Christopha z Kulmikau.",
+      "vazba": "Bratr paní von Hayn v Lehnici, pravděpodobný syn Johanna Christopha z Kulmikau.",
       "fakta": [
+        "Oznamuje se předčasné zplnoletnění Leopolda roku 1809. Starší Leopold z lehnické akademie měl 21 let už roku 1775 a představuje samostatnou osobu.",
         "V prosinci 1809 uveden jako poručík 1. braniborského kyrysnického pluku a jako pozůstalý po baronovi z Kulmikau.",
         "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Pro totožnost s Franze Leopoldem z Peiswitz i s lehnickým kmotrem z roku 1828 jsou potřeba křestní jména nebo další služební doklady."
       ],
@@ -6061,10 +6117,11 @@
       "jmeno": "Paní Haynová, rozená von Gillern",
       "roky": "doložena 7. 11. 1805 v Lehnici",
       "stav": "doc",
-      "vazba": "Pravděpodobně paní von Hahn z oznámení v roce 1809, sestra Leopolda.",
+      "vazba": "Pravděpodobně paní von Hayn z oznámení v roce 1809, sestra Leopolda.",
       "fakta": [
-        "Žena lékaře Hayna, rozená von Gillern, měla v Lehnici 7. 11. 1805 dceru Constancii Emmu Cajareu Augustu.",
-        "Roku 1809 byla v Lehnici paní von Hahn označena za Leopoldovu sestru a pozůstalou po baronovi z Kulmikau.",
+        "Obrazová kontrola tisku z roku 1809 potvrzuje příjmení „Frau v. Hayn“, stejně jako v roce 1805. Spolu s Lehnicí a rodem Gillern to silně podporuje ztotožnění. Jméno a rodiče ženy ještě vyžadují oddavky.",
+        "Žena lékaře Hayna, rozená von Gillern, měla v Lehnici 7. 11. 1805 dceru Constantii Emmu Cäsareu Augustu.",
+        "Roku 1809 byla v Lehnici paní von Hayn označena za Leopoldovu sestru a pozůstalou po baronovi z Kulmikau.",
         "V prosinci 1823 zemřel v Lehnici lékař Hayn, 48 let. Podle města, příjmení a povolání může jít o otce dítěte z roku 1805. Konkrétní sňatek ani jméno jeho ženy zatím neznáme."
       ],
       "zaznamy": [
@@ -6080,13 +6137,15 @@
       "stav": "prob",
       "vazba": "Lehnická domácnost s Annou Marianou. Carl Friedrich Wilhelm z Oswaldova křtu je kandidát na stejnojmenného syna.",
       "fakta": [
+        "Školní matrika uvádí katolíka Carla svobodného pána von Giller, ročník 1793, rodové sídlo Hlohov, v Lehnici 1809–1812. Údaje odpovídají starší stopě k Carlu Friedrichu Wilhelmovi. Školní zápis neuvádí rodiče.",
         "Evangelický rejstřík 43. pěšího pluku Lehnice uvádí křest Sophie Ernestine Friederike dne 7. 3. 1797 a rodiče Friedricha Wilhelma a „Ama. Marianu“ Gillernovy.",
         "Starší rešerše uvádí rok 1793 a Hlohov u Carla Friedricha Wilhelma. Místa událostí z let 1796 a 1798 vyžadují ověření proti konkrétním knihám.",
         "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad."
       ],
       "zaznamy": [
         "n_1797_liegnitz_gillern_sophie_ernestine_friederike",
-        "n_1828_goldberg_giller_oswald"
+        "n_1828_goldberg_giller_oswald",
+        "j_1809_liegnitz_giller_carl_akademie"
       ]
     },
     "moritz_eduard": {
@@ -6095,6 +6154,7 @@
       "stav": "doc",
       "vazba": "otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg)",
       "fakta": [
+        "Pravděpodobná totožnost Oswaldova lehnického kmotra Carla Friedricha Wilhelma s Carlem z Hlohova narozeným roku 1793 získala nezávislou oporu v lehnické školní matrice. Jejich rodiče a stupeň příbuznosti zápis neřeší.",
         "14. 11. 1827 se v Goldbergu ve Slezsku (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henriettou Dorotheou Wilhelminou Hinke.",
         "Katolický křest z 9. 10. 1828 jmenuje Moritze Eduarda Alexandra von Giller jako Oswaldova otce a Henriettu Dorotheu rozenou Hincke jako matku. Mezi kmotry jsou uvedeni dva Gillernové z Lehnice, pruský poručík Carl Friedrich Wilhelm a major ve výslužbě bez křestního jména.",
         "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Křest dává přímou vazbu na osoby z lehnického okruhu, mezi nimiž je poručík shodného jména s Carlem Friedrichem Wilhelmem narozeným roku 1793 Friedrichu Wilhelmovi von Gillern a Marianě von Rochow. Rodiče Moritze Eduarda Alexandra dosud neznáme."
@@ -6103,7 +6163,8 @@
         "o_1827_gillern_hinke",
         "n_1828_gillern_oswald",
         "n_1828_goldberg_giller_oswald",
-        "j_1884_gotha_gillern_oswald_olga"
+        "j_1884_gotha_gillern_oswald_olga",
+        "j_1809_liegnitz_giller_carl_akademie"
       ],
       "vztahy": [
         {
@@ -8390,10 +8451,31 @@
             "profil": "prusove"
           },
           {
+           "jmeno": "Carl von Giller z Lehnicka",
+           "roky": "asi 1697/1698, doložen 1715–1717",
+           "stav": "doc",
+           "profil": "carl_lehnice_1715",
+           "pozn": "Zatím nezařazený student lehnické rytířské akademie."
+          },
+          {
+           "jmeno": "Leopold svobodný pán von Giller z Rettkau",
+           "roky": "asi 1753/1754, doložen 1775–1778",
+           "stav": "doc",
+           "profil": "leopold_rettkau_1775",
+           "pozn": "Zatím nezařazený student z Rettkau. Rodiče nejsou uvedeni."
+          },
+          {
+           "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
+           "roky": "asi červen 1790 – † 3. 11. 1793",
+           "stav": "doc",
+           "profil": "johanne_augustine_kulmikau",
+           "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804."
+          },
+          {
             "jmeno": "Johann Christoph svobodný pán von Giller (Kulmikau)",
             "stav": "doc",
-            "roky": "asi 1752 – † 26. 6. 1804 Lehnice",
-            "pozn": "Dědičný pán na Kulmikau u Stínavy. Leopold a jeho sestra jsou doloženi mezi pozůstalými po baronovi z téhož statku. Rodičovství zůstává pravděpodobné.",
+            "roky": "křest pravděpodobně 5. 6. 1752 Hochkirch – † 26. 6. 1804 Lehnice",
+            "pozn": "Velmi pravděpodobně pocházel z Rettkau, syn Josepha von Giller a Franciscy von Osteschau. Sňatek nebo pozůstalost mají potvrdit totožnost i vztah k Leopoldovi a paní Haynové.",
             "profil": "johann_christoph_kulmikau",
             "deti": [
               {
@@ -8409,11 +8491,11 @@
                 "vazba": "prob",
                 "roky": "doložena 1805 v Lehnici",
                 "profil": "giller_hayn_lehnice",
-                "pozn": "Pravděpodobně Leopoldova sestra uvedená roku 1809 jako paní von Hahn v Lehnici.",
+                "pozn": "Pravděpodobně Leopoldova sestra uvedená roku 1809 jako paní von Hayn v Lehnici.",
                 "manzel": "× lékař Hayn",
                 "deti": [
                   {
-                    "jmeno": "Constancie Emma Cajarea Augusta Haynová",
+                    "jmeno": "Constantie Emma Cäsarea Augusta Haynová",
                     "stav": "doc",
                     "vazba": "doc",
                     "roky": "* 7. 11. 1805 Lehnice",
@@ -8428,7 +8510,7 @@
             "stav": "prob",
             "roky": "doložen v rejstříku 1778",
             "manzel": "Johanna Wihanin",
-            "pozn": "Stejné jméno a titul jako u barona z Kulmikau. Přesné místo a totožnost čekají na originál křtu.",
+            "pozn": "Stejné jméno a titul jako u barona z Kulmikau. Film patří katolické farnosti města Kladska. Totožnost čeká na originál křtu.",
             "profil": "giller_wihan_kladskych_1778",
             "deti": [
               {

@@ -6688,5 +6688,47 @@
   ],
   "status": "ok",
   "note": "Zápis z 10. 1. 1661 mezi odkazy na výplaty z jiných let."
+ },
+ "j_1772_dvorce_giller_augustin_fundace": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1794_dvorce_giller_augustin_josef_dum15": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.37,
+    0.97
+   ],
+   [
+    0.39,
+    0.02,
+    0.98,
+    0.54
+   ]
+  ],
+  "status": "ok",
+  "note": "Záhlaví, jména dědiců a podpisy."
+ },
+ "j_1794_dvorce_giller_augustin_kvitance": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

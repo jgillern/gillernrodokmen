@@ -2028,12 +2028,26 @@
   "popis": "242 snímků. Čísla stran podle rejstříku M-11 1700. S. 48 na sn. 27 vlevo, s. 57 na sn. 31 vpravo a s. 289 na sn. 147 vpravo.",
   "url": "https://aron.vychodoceskearchivy.cz/apu/2845e2db-c592-4e6c-9521-75eb2f7bb57d"
  },
+ "dvorce_dluzni_1761_inv34": {
+  "archiv": "Zemský archiv v Opavě, Archiv města Dvorce, NAD 90, inv. 34, 227201010-0090-00034",
+  "portal": "FamilySearch",
+  "svazek": "Dvorce (Hof), kniha dlužních listin 1761–1784",
+  "popis": "144 snímků, pozdější kvitance. Záhlaví na sn. 1, s. 69 na sn. 37 vpravo, s. 235 na sn. 136 vpravo, jmenný rejstřík G na sn. 139 vpravo.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYCX-GFM"
+ },
  "dvorce_kupni_1743_5121115": {
   "archiv": "Zemský archiv v Opavě, Archiv města Dvorce, NAD 90, inv. 25",
   "portal": "FamilySearch",
   "svazek": "Dvorce (Hof), kniha kupních smluv 1743–1776, DGS 005121115",
   "popis": "1121 snímků. Pozdější přípisy zasahují do konce 18. století. Písmeno G na sn. 1100, fol. 117 na sn. 234, fol. 168 na sn. 374 a fol. 391 na sn. 1079.",
   "url": "https://www.familysearch.org/search/film/005121115"
+ },
+ "dvorce_kupni_1777_inv26": {
+  "archiv": "Zemský archiv v Opavě, Archiv města Dvorce, NAD 90, inv. 26, 227201010-0090-00026",
+  "portal": "FamilySearch",
+  "svazek": "Dvorce (Hof), kniha kupních smluv 1777–1796",
+  "popis": "859 snímků, smlouva domu č. 15 na s. 1206–1211 (sn. 753–755), jmenný rejstřík G sn. 843 vpravo.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYZS-922C"
  },
  "schlesische_zeitung_1854_577": {
   "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Zeitung, č. 577, 9. 12. 1854",
@@ -2132,5 +2146,12 @@
   "svazek": "Lánový rejstřík. Panství Šternberk, Karlovec, 1656–1678",
   "popis": "Místní oddíly Dvorce na fol. 110r, Lesy na fol. 120r–123r, Medlice na fol. 130r, Bílčice od fol. 132r. Závěrečný dovětek datuje uzavření ve Dvorcích 18. 6. 1678.",
   "url": "https://www.mza.cz/aron/apu/e45f4460-c7b3-4e1f-b8fd-db3196873b44"
+ },
+ "goldberg_katolicke_krty_1822_1833": {
+  "archiv": "Státní archiv ve Vratislavi, pobočka Lehnice, Zbiór ksiąg metrykalnych powiatu złotoryjskiego, sign. 85/25/0/8/77",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Goldberg, římskokatolická farnost, Taufregister 1822–1833",
+  "popis": "86 snímků. Oswaldův křest je na snímku 51, položka 27.",
+  "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10990640"
  }
 }

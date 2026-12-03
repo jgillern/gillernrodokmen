@@ -2750,18 +2750,29 @@
     "strana": "s. 507, rubrika sňatků",
     "odkaz": "https://sbc.org.pl/Content/737684/PDF/i4002-1827-11-0001.pdf#page=93",
     "pozn": "Schlesische Provinzialblätter 1827, listopad.",
-    "shrnuti": "14. 11. 1827 se v Goldbergu (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henr. Doroth. Wilh. Hinke – nejspíš rodiče Oswalda svobodného pána z Gillernů (* 17. 9. 1828 Goldberg)."
+    "shrnuti": "14. 11. 1827 se v Goldbergu (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henr. Doroth. Wilh. Hinke – rodiče Oswalda svobodného pána z Gillernů podle křtu v Goldbergu 9. 10. 1828."
   },
   {
     "klic": "n_1828_gillern_oswald",
     "druh": "N",
     "datum": "17. 9. 1828",
-    "nazev": "Narození syna baronky von Gillern roz. Hinke, Goldberg – nejspíš Oswald (zpráva v tisku)",
+    "nazev": "Narození syna baronky von Gillern roz. Hinke, Goldberg – Oswald (zpráva v tisku)",
     "svazek": "tisk_provinzialblaetter_1828_09",
     "strana": "s. 321, rubrika narozených synů",
     "odkaz": "https://sbc.org.pl/Content/21906/PDF/i4002-1828-09-0001.pdf#page=85",
     "pozn": "Schlesische Provinzialblätter 1828, září; záhlaví „Im September. Söhne“ na s. 320.",
     "shrnuti": "17. 9. 1828 se v Goldbergu narodil syn baronce von Gillern roz. Hinke. Den, místo i rok odpovídají narození Oswalda svobodného pána z Gillernů (podle Gothy a úmrtního zápisu * 17. 9. 1828, Goldberg); jméno dítěte zpráva neuvádí."
+  },
+  {
+    "klic": "n_1828_goldberg_giller_oswald",
+    "druh": "N",
+    "datum": "17. 9. 1828",
+    "nazev": "Narození a křest Oswalda svobodného pána z Gillernů v Goldbergu",
+    "svazek": "goldberg_katolicke_krty_1822_1833",
+    "strana": "snímek 51, položka č. 27, třetí zápis",
+    "odkaz": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/e732a9a1cd333888868f209afb13066d19eb971b9e10f21722fa5849fe3d0030",
+    "pozn": "Katolická matrika. Oswald byl v úmrtním zápisu z roku 1897 uveden jako evangelík. Zkratka mezi oběma lehnickými jmény je nejistá. Obraz viz digitální archiv.",
+    "shrnuti": "Friedrich Benno Alexander Wilhelm Oswald se narodil v Goldbergu 17. 9. 1828 v půl jedenácté dopoledne a farář Schramm jej pokřtil 9. 10. 1828. Otec svobodný pán Moritz Eduard Alexander von Giller byl majitelem poplužního dvora. Matka je zapsána jako Henriette Dorothea rozená Hincke. U kmotrů jsou uvedeni major ve výslužbě svobodný pán von Giller a pruský poručík Carl Friedrich Wilhelm von Giller, oba z Lehnice, dále měšťan a obchodník s kůžemi Friedrich Hincke a Ernestine Ebertová."
   },
   {
     "klic": "z_1810_gillern_dominika",
@@ -5873,10 +5884,21 @@
   "druh": "J"
  },
  {
+  "klic": "j_1772_dvorce_giller_augustin_fundace",
+  "datum": "1. 9. 1772",
+  "nazev": "Augustin Giller a Heinrich Scholzer zajišťují fundaci Franze Xavera Gillera",
+  "shrnuti": "Rada Dvorců potvrdila, že Heinrich Scholzer a Augustin Giller mohou užívat 150 zlatých z věčné fundace Franze Xavera Gillera pro farní kostel. Platí roční úrok a zastavují své domy s výčepním právem. Pozdější kvitance na téže straně odkazuje na šenkovní měšťanský dům zesnulého Augustina Gillera. Kvitance a kupní kniha z prosince 1794 umožňují sledovat dům č. 15 a jeho přechod na syna Augustina Josefa.",
+  "strana": "s. 69, sn. 37 vpravo, horní položka a navazující kvitance; jmenný rejstřík sn. 139 vpravo",
+  "svazek": "dvorce_dluzni_1761_inv34",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YCX-R83",
+  "pozn": "Zápis výslovně jmenuje Franze Xavera. Jeho totožnost s Franciscem Leopoldem, Augustinovo příbuzenství k zakladateli vyžaduje další doklad. Číslo 15 vychází z návaznosti kvitance a kupní smlouvy. Číslo Scholzerova domu zůstává otevřené.",
+  "druh": "J"
+ },
+ {
   "klic": "j_1776_dvorce_giller_caspar_vdova_dum117",
   "datum": "1. 2. 1776",
   "nazev": "Anna Rosa Gillerová, dům č. 117 a dědicové Franze Leopolda Gillera",
-  "shrnuti": "Pozemková kniha při převodu domku č. 117 na Kašparovu vdovu Annu Rosu připomíná jejich manželskou smlouvu z roku 1757, jednání s příbuzenstvem zemřelého Franze Leopolda Gillera a jeho dědice jako věřitele. Roku 1777 přijal splátku na radnici Augustin Giller za Leopoldovy dědice a roku 1783 opět jednal jejich jménem.",
+  "shrnuti": "Pozemková kniha při převodu domku č. 117 na Kašparovu vdovu Annu Rosu připomíná jejich manželskou smlouvu z roku 1757, jednání s příbuzenstvem zemřelého Franze Leopolda Gillera a jeho dědice jako věřitele. Roku 1777 přijal splátku na radnici Augustin Giller za Leopoldovy dědice a roku 1783 opět jednal jejich jménem. Smlouva z roku 1757 je podkladem pro ocenění domu. Z kupní ceny 93 zl. 20 kr. mělo být 66 zl. 20 kr. složeno v hotovosti a 27 zl. splaceno Leopoldovým dědicům v letech 1777–1783.",
   "strana": "fol. 391 a pokračování, sn. 1079 vpravo a 1080 vlevo, první přípis pokračuje vpravo",
   "svazek": "dvorce_kupni_1743_5121115",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YZS-9JKL",
@@ -5892,6 +5914,28 @@
   "svazek": "dvorce_kupni_1743_5121115",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYZS-9KYX",
   "pozn": "Manželství vdovy po Altmannovi a koupě domu 16. 11. 1773 jsou na sn. 948–949. Příjmení otčíma ve smlouvě psáno Weimann. Magdalenu nelze jen podle křestního jména ztotožnit s Kašparovou nebo Augustinovou dcerou.",
+  "druh": "J"
+ },
+ {
+  "klic": "j_1794_dvorce_giller_augustin_josef_dum15",
+  "datum": "12. 12. 1794",
+  "nazev": "Augustin Josef Giller vykupuje od spoludědiců otcův dům č. 15 ve Dvorcích",
+  "shrnuti": "Po zesnulém otci Augustinovi vykoupil Augustin Josef Giller měšťanský dům č. 15 s výčepním právem. Dospělí spoludědici byli Johann Franz, Carl Joseph, Victoria a nepřítomná Magdalena. Nezletilé Ignatze a Aloise zastupoval jejich poručník Johann Franz. Ten jednal také za Magdalenu. Mezi podpisy figuruje Anna Maria Gillerová jako matka.",
+  "strana": "s. 1206–1211, sn. 753–755, rejstřík sn. 843 vpravo",
+  "svazek": "dvorce_kupni_1777_inv26",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYZS-92GC",
+  "pozn": "Smlouva 12. 12. 1794, zápis 7. 1. 1795. Pokračování https://www.familysearch.org/ark:/61903/3:1:33SQ-GYZS-92R9 a https://www.familysearch.org/ark:/61903/3:1:33SQ-GYZS-92RW. Číslo 15 spojuje zůstavitele s krejčím Augustinem pohřbeným roku 1783. Augustin z č. 83 byl pohřben roku 1791.",
+  "druh": "J"
+ },
+ {
+  "klic": "j_1794_dvorce_giller_augustin_kvitance",
+  "datum": "31. 12. 1794",
+  "nazev": "Augustin Giller jako přejímatel šenkovního domu zesnulého jmenovce",
+  "shrnuti": "Farář potvrzuje přijetí 90 rýnských zlatých od Augustina Gillera, který přebírá šenkovní měšťanský dům po zesnulém Augustinovi. Kupní smlouva z prosince 1794 doplňuje jméno kupce Augustin Josef, výslovný vztah otec a syn a dům č. 15.",
+  "strana": "s. 69, sn. 37 vpravo, kvitance za potvrzením fundace ze září 1772",
+  "svazek": "dvorce_dluzni_1761_inv34",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YCX-R83",
+  "pozn": "Na stejném listu jako účet fundace Franze Xavera Gillera. Výslovný odkaz na kupní smlouvu je doplněn srovnáním obou dokladů.",
   "druh": "J"
  },
  {

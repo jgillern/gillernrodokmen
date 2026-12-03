@@ -3,6 +3,20 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Oswaldův křest a lehnické kmotrovství (č. 1414–1416)
+
+- Katolická matrika v Goldbergu potvrzuje Oswaldovy rodiče Moritze Eduarda Alexandra a Henriettu Dorotheu rozenou Hincke a uvádí dva Gillerny z Lehnice u kmotrů. Stupeň příbuzenství zůstává otevřený.
+- Pro rozlišení majora z Lehnice od majora z Peiswitz máme závěť z roku 1835, pozemkové spisy a nepřiřazené oznámení o úmrtí majora téhož příjmení roku 1846. [Výsledek](badani/2026-12-03-goldberg-peiswitz/README.md)
+
+## ★ 3. 12. 2026 – Dvorecká fundace Franze Xavera a matriky Goldbergu (č. 1405–1413)
+
+- **Dvorce, dům č. 15.** Smlouva z 12. 12. 1794 výslovně dokládá syna Augustina Josefa a šest spoludědiců krejčího Augustina. Kupce jmenuje i kostelní kvitance. Doplněna rodina, včetně Victorie jako možné spojnice k Doloplazům.
+- **Dvorce, 1772.** Dluhová kniha s. 69 jmenuje Franze Xavera Gillera jako zakladatele kostelní fundace 150 zl. Augustin Giller a Heinrich Scholzer zastavili šenkovní domy. Návazná kvitance míří k domu č. 15. Totožnost Franze Xavera s F. L. Gillerem z nadačních listin MZA vyžaduje další doklad.
+- **Dům č. 117.** Manželská smlouva z roku 1757 je podkladem ocenění. V roce 1776 z kupní ceny zbývalo 27 zl. pro Leopoldovy dědice. Výslovný odkaz na vypořádání dává další cíl pro hledání příbuznosti s Kašparem.
+- **Goldberg.** Evangelické křty 1822–1831 DGS 008025306 pokrývají Oswaldovo datum. Katolický DGS 008022096 pokrývá obě cílová data. Oba filmy mají přístup v centru FamilySearch. Tisk identifikuje obchodníka a učitele příjmením Hinke v Goldbergu.
+
+[Zpráva, přepisy a výřezy](badani/2026-12-03-dvorce-fundace-a-goldberg/README.md).
+
 ## ★ 3. 12. 2026 – Revize pobytu před Borem a původu před Kunčicemi (č. 1372–1375)
 
 - **Maximilián.** Průprava na rodinném Hammeru a odchod za službou po slezských válkách má největší oporu. Individuální přesun před koncem války je otevřený. Rok 1748 je bez dokladu o jeho osobním pobytu v Hlohově. Rozkaz z 8. 2. 1744 jmenuje předávacího komisaře Netolického a sestavení inventářů. V městském lesním spisu z Hlohova se v čtených pasážích Maximilián neobjevil.

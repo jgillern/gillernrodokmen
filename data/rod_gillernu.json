@@ -1663,8 +1663,8 @@
       "stav": "lit",
       "vazba": "Gillernové v pruském Slezsku a Prusku. Generál Ernst Heinrich (1730–1792) byl mladší bratr našeho Maximiliána. Přesné napojení Oswaldovy větve zůstává otevřené.",
       "fakta": [
-        "Gotha 1884 označuje Kristiána Matyáše Antonína z Koryčan přímo za Oswaldova praděda. Dvě mezilehlé generace nejmenuje. Kristiánův dosud doložený syn Carl zemřel jako dítě. Evangelická rodina Friedricha Wilhelma von Gillern a Amalie Mariany von Rochow v Lehnici zůstává jinou možností [úsudek]. Pro spojení s Oswaldem chybí doklad o rodičích ženicha Mor. Eduarda Alexandra.",
-        "Oswald svobodný pán z Gillernů se narodil 17. 9. 1828 v Goldbergu ve Slezsku (Złotoryja) – v ten den se tam baronce von Gillern roz. Hinke narodil syn. Jeho rodiče byli nejspíš baron Moritz (?) Eduard Alexander von Gillern, majitel poplužního dvora v Goldbergu, a Henriette Dorothea Wilhelmine Hinke, kteří se tam vzali 14. 11. 1827. Oswald byl evangelík, žil jako penzista ve Štětíně a zemřel 7. 5. 1897 v Bydhošti; manželka Marie roz. Lutze (1829–1877).",
+        "Gotha 1884 označuje Kristiána Matyáše Antonína z Koryčan za Oswaldova praděda, dvě mezilehlé generace nejmenuje. Kristiánův dosud doložený syn Carl zemřel jako dítě. Oswaldův křest v Goldbergu uvádí dva Gillerny z Lehnice včetně poručíka Carla Friedricha Wilhelma. Rodiče Moritze Eduarda Alexandra zatím nejsou přímo doloženi.",
+        "Oswald svobodný pán z Gillernů se narodil 17. 9. 1828 v Goldbergu ve Slezsku a byl tam 9. 10. 1828 katolicky pokřtěn. Matrika jmenuje rodiče, svobodného pána Moritze Eduarda Alexandra von Giller, majitele poplužního dvora, a Henriettu Dorotheu rozenou Hincke. Oswald později žil jako penzista ve Štětíně a zemřel 7. 5. 1897 v Bydhošti, kde je uveden jako evangelík. Byl ženatý s Marií rozenou Lutze (1829–1877).",
         "V Gothě je Oswald uveden plnými jmény Friedrich Benno Alexander Wilhelm Oswald. Dobberphul v obvodu Štětína je samostatný místní údaj v závorce. Úmrtní zápis uvádí jako Oswaldovo rodiště Goldberg a jeho pozdější bydliště Štětín.",
         "Dne 9. 12. 1854 podepsal von Gillern inzerát za hospodářský úřad v Altwasseru u Hlohova. V červnu 1865 byl pro obvod zahrnující Altwasser ustanoven smírčím rozhodčím hospodářský inspektor von Gillern s bydlištěm v Groß-Gräditz. Oba záznamy jsou bez křestního jména. Shoda s Oswaldem je pravděpodobná zejména u Altwasseru, kde se narodil jeho syn Arthur [úsudek].",
         "Oswaldův syn Arthur Robert Ludwig Alexander (* 4. 4. 1855 Altwasser u Hlohova, † 4. 5. 1916 Berlín) byl pruský generálporučík. Poznaňská pobytová karta roku 1882 potvrzuje datum a místo narození Arthura a uvádí manželku Annu Strobellovou (* 15. 7. 1862 Alfeld). V Gothě je Anna uvedena plnými jmény Anna Christiane Elisabeth. Sňatek je podle druhotných zdrojů 30. 3. 1882 v Berlíně. Arthurův syn Arnulf (1884–1944) byl spolumajitelem firmy Polte v Magdeburku.",
@@ -1759,6 +1759,7 @@
         "z_1810_gillern_dominika",
         "o_1827_gillern_hinke",
         "n_1828_gillern_oswald",
+        "n_1828_goldberg_giller_oswald",
         "z_1897_gillern_oswald",
         "z_1745_wohlau_antonia_ruffer",
         "n_1718_preichau_maria_anna_friderica",
@@ -4903,6 +4904,7 @@
         "S Elisabeth měl ve Dvorcích v letech 1712–1728 osm dětí uvedených v matrice – Rosalii, Annu Marii, Johannu Theresii, Jana Karla, Magdalenu, Jana Filipa, Marii Elisabeth a Josefa. Dne 30. 7. 1732 byl pokřtěn jejich syn Augustin.",
         "Při Augustinově sňatku roku 1755 je ženich synem měšťana Francisca Gillera. Zápis uvádí úmrtí pouze u otce nevěsty.",
         "V dědickém vypořádání k domu č. 117 po Kašparu Gillerovi se roku 1776 uvádí příbuzenstvo a dědicové zesnulého Franze Leopolda Gillera. Roku 1777 přijal splátku jejich jménem Augustin Giller. Pravděpodobně jde o domácnost tohoto Francisca Leopolda a jeho syna Augustina [úsudek]. Příbuzenský stupeň vůči Kašparovi smlouva nejmenuje.",
+        "Dvorecká dluhová kniha výslovně jmenuje roku 1772 zakladatele kostelní fundace v hodnotě 150 zlatých Franze Xavera Gillera. U zástavy figuruje Augustin Giller. Totožnost Franze Xavera s Franciscem Leopoldem a vztah k listinám F. L. Gillera v MZA nejsou doložené.",
         "Pravděpodobným dokladem jeho pohřbu je zápis z 20. 5. 1771 o měšťanu Franciscovi Gillerovi v č. 31. Jeho věk 87 let, 8 měsíců a 13 dní odpovídá narození kolem září 1683. Pohřeb nejmenuje manželku ani děti.",
         "Poštmistrova manželka Susanna žila ještě v únoru 1724 jako vdova. Smlouva o prodeji poštovního domu z 15. 2. 1724 vyjmenovává vdovu, Karla Josefa, jeho dvě sestry a nejmladšího bratra Philippa. Franciscus z domácnosti s Elisabeth mezi nimi uveden není.",
         "17. 2. 1727 koupil ve Dvorcích měšťanský dům Gottfrieda Lessera „Frantz Giller der Jüngere“. Kupní zápis jmenuje kupce bez manželky, povolání a čísla domu. Připadají v úvahu Franciscus s Elisabeth a jmenovec s Marií Theresií, ženatý od roku 1725 [úsudek]. Franz Ignatz, doložený syn Christiana staršího, měl od roku 1710 zapsaný dům po otci.",
@@ -4965,6 +4967,7 @@
         }
       ],
       "zaznamy": [
+        "j_1772_dvorce_giller_augustin_fundace",
         "n_1716_dvorce_giller_johanna_theresia",
         "j_1727_dvorce_frantz_giller_mladsi_koupe",
         "z_1771_dvorce_franciscus_giller",
@@ -5161,20 +5164,44 @@
       "stav": "prob",
       "vazba": "Syn dvoreckého měšťana Františka (Franciscus) Gillera a Elisabeth, krejčí a měšťan ve Dvorcích, otec Ignáce Leopolda, správce v Doloplazích – vazba na naši linii neznámá.",
       "fakta": [
+        "Smlouva 12. 12. 1794 k domu č. 15 jmenuje zesnulého Augustina jako otce kupce Augustina Josefa a jeho spoludědice Johanna Franze, Carla Josepha, Victorii, Magdalenu, Ignatze a Aloise. Anna Maria je v podpisové části označena jako matka.",
         "Narodil se (byl pokřtěn) 30. 7. 1732 ve Dvorcích u Bruntálu jako syn měšťana Františka (Franciscus) Gillera a Elisabeth.",
         "Byl krejčím a měšťanem ve Dvorcích a bydlel v domě č. 15.",
         "Roku 1755 se oženil s Annou Marií Wunderlichovou, dcerou zemřelého chirurga. Augustin je označen jako syn měšťana Francisca. Zápis neuvádí, zda jeho otec osobně přišel. Stejné příjmení jako nevěsta měla první manželka Christiana Gillera mladšího (sňatek 1708).",
         "Dne 11. 3. 1756 koupil Augustin Giller jako spoludědic měšťanský dům po Friedrichu Leistnerovi. Ve vypořádání jsou také dva dědicové Davida Wunderlicha. Starší Augustin je vzhledem k věku pravděpodobný kupec. Kdo dědický nárok přinesl a zda šlo o pozdější dům č. 15, musí určit další zápis [úsudek].",
+        "Dvorecká dluhová kniha roku 1772 jmenuje Augustina a Heinricha Scholzera u zajištění fundace Franze Xavera Gillera. Následná kvitance a smlouva k domu č. 15 spojují závazek s touto domácností [úsudek]. Vztah k zakladateli zůstává otevřený.",
         "Augustin Giller přijal roku 1777 splátku z domu č. 117 po Kašparu Gillerovi za dědice zemřelého Franze Leopolda Gillera. Jménem Leopoldových dědiců vystoupil také v únoru 1783. Přípisy neuvádějí Augustinovo povolání ani jeho přesný vztah k Leopoldovi.",
         "Děti: Maria Theresia († 1757), Anna Rosa († 1766), Jan († 1774), Magdalena (roku 1781 se provdala za pekaře Josefa Müllera), Jan (tkadlec, roku 1783 se oženil s Magdalenou Altmanovou) a Ignác Leopold (pokřtěn 12. 7. 1771), pozdější správce statku Doloplazy u Olomouce.",
         "Zemřel 30. 7. 1783.",
         "Pohřeb 30. 7. 1783 ve Dvorcích: „Augustinus Giller Sartor ex Hoff“, 50 let, dům č. 15. Augustin Giller, tkalcovský (?) mistr, pohřbený ve Dvorcích 25. 5. 1791 ve věku 47 let (dům č. 83), je jiný, mladší muž (* asi 1744)."
       ],
       "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15",
+        "j_1772_dvorce_giller_augustin_fundace",
         "j_1756_dvorce_giller_augustin_koupe",
         "j_1776_dvorce_giller_caspar_vdova_dum117"
       ],
       "vztahy": [
+        {
+          "vztah": "dítě",
+          "profil": "augustin_josef_dvorce_1794"
+        },
+        {
+          "vztah": "dítě",
+          "profil": "johann_franz_dvorce_1794"
+        },
+        {
+          "vztah": "dítě",
+          "profil": "carl_joseph_dvorce_1794"
+        },
+        {
+          "vztah": "dítě",
+          "profil": "victoria_dvorce_1794"
+        },
+        {
+          "vztah": "dítě",
+          "profil": "alois_dvorce_1794"
+        },
         {
           "vztah": "rodič (pravděpodobně)",
           "profil": "franciscus_1683"
@@ -5284,8 +5311,12 @@
       "stav": "doc",
       "vazba": "Dcera krejčího Augustina Gillera ze Dvorců u Bruntálu (vnučka měšťana Františka Gillera) – vazba na naši linii neznámá.",
       "fakta": [
+        "Smlouva k domu č. 15 jmenuje roku 1794 nepřítomnou plnoletou Magdalenu Gillerovou. Ve smlouvě chybí její provdané jméno, proto je totožnost s Magdalenou provdanou Müllerovou zatím pravděpodobná [úsudek].",
         "Dcera krejčího Augustina Gillera a Anny Marie roz. Wunderlichové ze Dvorců u Bruntálu.",
         "Roku 1781 se provdala za Josefa Müllera, pekaře."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15"
       ],
       "vztahy": [
         {
@@ -5334,6 +5365,7 @@
       "stav": "doc",
       "vazba": "Syn krejčího Augustina Gillera ze Dvorců u Bruntálu, správce statku Doloplazy u Olomouce; s naší linií není prokazatelně spojen.",
       "fakta": [
+        "Mezi nezletilými spoludědici domu č. 15 je roku 1794 uveden Ignatz Giller s poručníkem Johannem Franzem. Totožnost s Ignácem Leopoldem, pokřtěným v č. 15 roku 1771, je velmi pravděpodobná [úsudek].",
         "Pokřtěn 12. 7. 1771 ve Dvorcích u Bruntálu, v domě č. 15, jako syn měšťana a krejčího Augustina Gillera a Anny Marie.",
         "Byl správcem (Verwalter) statku Doloplazy u Olomouce (fara Tršice): v matrikách 1803–1807, v moravských šematismech 1809, 1810, 1812, 1814 a 1815 („V. Hr. Ignaz Giller“). Statek mu nepatřil – vlastnili ho rytíři z Dietrichů (od 1796 František, od 1827 Ludwig), od roku 1835 rod Managetta. Roku 1820 už „gewesener Verwalter“; vlastnil pálenici č. 38 a ¾lán č. 42 v Doloplazích, které šly v letech 1818–1823 do dražby.",
         "8. 2. 1803 se v Tršicích oženil s Annou, dcerou sedláka Johanna Schanze ze „Dzbell“ (snad Džbel); ženichovi bylo 31 let, nevěstě 22.",
@@ -5344,6 +5376,9 @@
         "Není totožný s „Ignácem z Gillernů, obyvatelem Slezska“, který byl roku 1784 v Poděbradech kmotrem vnuka našeho předka Maximiliána – dvoreckému Ignácovi bylo tehdy teprve 13 let.",
         "Zemřel podle vyhlášky 8. 1. 1833 jako „der hiesige Amts-Substitut, Ignaz Giller“ v Doloplazích, se zanecháním poslední vůle; roku 1835 byl na jeho pozůstalost vyhlášen konkurs a prodán jeho domek č. 77. Že jde o Ignáce Leopolda, je velmi pravděpodobné (stejné místo a statek).",
         "Zemřel 8. 1. 1833 v Doloplazích č. 77 na zápal plic, pohřben 10. 1. 1833 v Tršicích: „Hr Ignatz Giller Amtssubstitut bei der Herrschaft Dölloplas“, 62 let (Tršice, kniha zemřelých 1828–1841, s. 17). Ani v matričních zápisech 1803–1833, ani v zápisech o jeho otci (1755, 1783) přídomek „von Lilienfeld“ není."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15"
       ],
       "vztahy": [
         {
@@ -5450,6 +5485,99 @@
         {
           "nazev": "Matrika fary Dvorce u Bruntálu Dv I 1 – narození, oddaní a zemřelí 1706–1755 (Zemský archiv v Opavě)",
           "odkaz": "https://digi.archives.cz/da/permalink?xid=be96a71e-f13c-102f-8255-0050568c0263"
+        }
+      ]
+    },
+    "augustin_josef_dvorce_1794": {
+      "jmeno": "Augustin Josef Giller",
+      "roky": "doložen roku 1794 ve Dvorcích",
+      "stav": "doc",
+      "vazba": "Dítě dvoreckého Augustina Gillera z domu č. 15. Vazba k hlavnímu stromu zůstává otevřená.",
+      "fakta": [
+        "12. 12. 1794 vykoupil od spoludědiců po svém otci Augustinovi šenkovní měšťanský dům ve Dvorcích č. 15. Smlouva je v pozemkové knize potvrzena 7. 1. 1795.",
+        "31. 12. 1794 je jako Augustin Giller uveden v kvitanci jako přejímatel domu po zesnulém jmenovci. Farář potvrdil přijetí 90 rýnských zlatých."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15",
+        "j_1794_dvorce_giller_augustin_kvitance"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "augustin_1733"
+        }
+      ]
+    },
+    "johann_franz_dvorce_1794": {
+      "jmeno": "Johann Franz Giller",
+      "roky": "doložen roku 1794 ve Dvorcích",
+      "stav": "doc",
+      "vazba": "Dítě dvoreckého Augustina Gillera z domu č. 15. Vazba k hlavnímu stromu zůstává otevřená.",
+      "fakta": [
+        "V prosinci 1794 jednal jako dospělý spoludědic po Augustinu Gillerovi z domu č. 15, zároveň byl poručníkem Ignatze a Aloise a opatrovníkem nepřítomné Magdaleny."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "augustin_1733"
+        }
+      ]
+    },
+    "carl_joseph_dvorce_1794": {
+      "jmeno": "Carl Joseph Giller",
+      "roky": "doložen roku 1794 ve Dvorcích",
+      "stav": "doc",
+      "vazba": "Dítě dvoreckého Augustina Gillera z domu č. 15. Vazba k hlavnímu stromu zůstává otevřená.",
+      "fakta": [
+        "Dospělý spoludědic po Augustinu Gillerovi z domu č. 15, jmenovaný 12. 12. 1794 v kupní smlouvě bratra Augustina Josefa."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "augustin_1733"
+        }
+      ]
+    },
+    "victoria_dvorce_1794": {
+      "jmeno": "Victoria Gillerová",
+      "roky": "doložena roku 1794 ve Dvorcích",
+      "stav": "doc",
+      "vazba": "Dítě dvoreckého Augustina Gillera z domu č. 15. Vazba k hlavnímu stromu zůstává otevřená.",
+      "fakta": [
+        "Dospělá spoludědička po Augustinu Gillerovi z domu č. 15, jmenovaná 12. 12. 1794 v kupní smlouvě bratra Augustina Josefa.",
+        "Je kandidátkou na Wictorii Gillerovou ze Dvorců doloženou roku 1804 v Doloplazích, kde působil Ignác Leopold. Ztotožnění s ní a s Marií Viktorií pokřtěnou roku 1766 zůstávají otevřená [úsudek]."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "augustin_1733"
+        }
+      ]
+    },
+    "alois_dvorce_1794": {
+      "jmeno": "Alois Giller",
+      "roky": "doložen roku 1794 ve Dvorcích",
+      "stav": "doc",
+      "vazba": "Dítě dvoreckého Augustina Gillera z domu č. 15. Vazba k hlavnímu stromu zůstává otevřená.",
+      "fakta": [
+        "Nezletilý spoludědic po Augustinu Gillerovi z domu č. 15. Při jeho převodu na Augustina Josefa ho v prosinci 1794 zastupoval poručník Johann Franz Giller."
+      ],
+      "zaznamy": [
+        "j_1794_dvorce_giller_augustin_josef_dum15"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "augustin_1733"
         }
       ]
     },
@@ -5868,18 +5996,19 @@
       ]
     },
     "moritz_eduard": {
-      "jmeno": "Moritz (?) Eduard Alexander svobodný pán z Gillernů",
+      "jmeno": "Moritz Eduard Alexander svobodný pán z Gillernů",
       "roky": "× 14. 11. 1827 Goldberg",
       "stav": "doc",
-      "vazba": "nejspíš otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg) – předek pruských baronů 19. století",
+      "vazba": "otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg)",
       "fakta": [
         "14. 11. 1827 se v Goldbergu ve Slezsku (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henriettou Dorotheou Wilhelminou Hinke.",
-        "17. 9. 1828 se v Goldbergu narodil „baronce von Gillern roz. Hinke“ syn – přesně v den a místě narození Oswalda svobodného pána z Gillernů. Moritz Eduard Alexander je tedy velmi pravděpodobně Oswaldův otec.",
-        "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Oswaldova otce a děda nejmenuje. Christoph Eduard Carl, pokřtěný roku 1796 v Lehnici, má se ženichem z Goldbergu společné jméno Eduard. Chybí doklad, který by ženicha spojil s lehnickými Gillerny nebo s Kristiánem."
+        "Katolický křest z 9. 10. 1828 jmenuje Moritze Eduarda Alexandra von Giller jako Oswaldova otce a Henriettu Dorotheu rozenou Hincke jako matku. Mezi kmotry jsou uvedeni dva Gillernové z Lehnice, pruský poručík Carl Friedrich Wilhelm a major ve výslužbě bez křestního jména.",
+        "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Křest dává přímou vazbu na osoby z lehnického okruhu, mezi nimiž je poručík shodného jména s Carlem Friedrichem Wilhelmem narozeným roku 1793 Friedrichu Wilhelmovi von Gillern a Marianě von Rochow. Rodiče Moritze Eduarda Alexandra dosud neznáme."
       ],
       "zaznamy": [
         "o_1827_gillern_hinke",
         "n_1828_gillern_oswald",
+        "n_1828_goldberg_giller_oswald",
         "j_1884_gotha_gillern_oswald_olga"
       ],
       "vztahy": [
@@ -5892,7 +6021,7 @@
           "text": "Henriette Dorothea Wilhelmine Hinke"
         },
         {
-          "vztah": "dítě (nejspíš)",
+          "vztah": "dítě",
           "text": "Oswald svobodný pán z Gillernů * 17. 9. 1828 Goldberg – † 7. 5. 1897 Bydhošť – viz profil pruské větve"
         }
       ],
@@ -7814,6 +7943,46 @@
                 "manzel": "× 1755 Anna Maria Wunderlich, dcera chirurga",
                 "deti": [
                   {
+                    "jmeno": "Augustin Josef Giller",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "doložen roku 1794",
+                    "pozn": "dospělý spoludědic, převzal dům č. 15",
+                    "profil": "augustin_josef_dvorce_1794"
+                  },
+                  {
+                    "jmeno": "Johann Franz Giller",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "doložen roku 1794",
+                    "pozn": "spoludědic, poručník Ignatze a Aloise",
+                    "profil": "johann_franz_dvorce_1794"
+                  },
+                  {
+                    "jmeno": "Carl Joseph Giller",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "doložen roku 1794",
+                    "pozn": "dospělý spoludědic domu č. 15",
+                    "profil": "carl_joseph_dvorce_1794"
+                  },
+                  {
+                    "jmeno": "Victoria Gillerová",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "doložena roku 1794",
+                    "pozn": "dospělá spoludědička domu č. 15",
+                    "profil": "victoria_dvorce_1794"
+                  },
+                  {
+                    "jmeno": "Alois Giller",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "doložen roku 1794",
+                    "pozn": "nezletilý spoludědic, poručník Johann Franz",
+                    "profil": "alois_dvorce_1794"
+                  },
+                  {
                     "jmeno": "Maria Theresia",
                     "stav": "doc",
                     "vazba": "doc",
@@ -8075,11 +8244,11 @@
             "pozn": "napojení na slezský rod nejisté – Gotha 1884 je odvozuje od Kristiána z Koryčan",
             "deti": [
               {
-                "jmeno": "Moritz (?) Eduard Alexander svobodný pán z Gillernů",
+                "jmeno": "Moritz Eduard Alexander svobodný pán z Gillernů",
                 "stav": "doc",
                 "vazba": "prob",
                 "roky": "× 14. 11. 1827 Goldberg",
-                "pozn": "Majitel poplužního dvora v Goldbergu (Złotoryja). Velmi pravděpodobný Oswaldův otec podle data a místa narození syna Hinkeové. Rodiče ženicha z roku 1827 zůstávají neznámí.",
+                "pozn": "Majitel poplužního dvora v Goldbergu (Złotoryja). Oswaldův otec podle katolické křestní matriky. Rodiče Moritze Eduarda Alexandra zůstávají neznámí.",
                 "manzel": "× Henriette Dorothea Wilhelmine Hinke",
                 "deti": [
                   {

@@ -737,3 +737,8 @@ Kovanice: Kateřina 1778 jmenuje Josefa Hlavsu synem ovčáka. Identifikovány d
 ### Doplněk 3. 12. 2026 (č. 1376–1382)
 
 HF 1200 a 1199, 1744, dubnová zpráva z 30. 4. a červencová přílohová agenda z 31. 7. Převzetí už bylo v dubnu ohlášeno. Vlastní jmenné přílohy nejsou v protokolech. V inventáři VHS 47/02 další konkrétní inv. 261, 265 a 266 v kart. 37. Pokladní kniha až 1795. ARON inventář 001754/00 bez obrazů. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).
+
+## Doplňky po četbě Volova a Boru
+
+- DGS 008241028 s. 211–212 sn. 252 a 109, celý zápis z 17. 11. 1739. Jméno Kornteÿer a oba svědci, srovnání s Köllnerem roku 1726 na s. 551–554. Köllnerovy s. 232–233 a úzká sonda do Schubertova tisku vymezují celní agendu; místní soudní fond bez skenů už od č. 1169.
+- Adresáře 1748 s. 273–274 a 277 a 1753 s. 305–306 obrazově; švagr ve Volově už v 1748, Kornteÿer a Nerlich v čitelných městských rubrikách bez výsledku. Nymburk 07 s. 45 a Nymburk 39 sn. 118 s Bobnicemi inv. 544 sn. 221–230 opravují čtení Krejcara, Richter datován Nymburk 07 sn. 79. Dobový tisk zužuje císařskou cestu na 7.–16. 9. 1748 pro poděbradské vyúčtování. Poděbrady 37 sn. 96 a 103 a obrazová sonda novin 1796 jsou srovnávací prameny k Josefově službě. [Rozsah, deník č. 1383–1392](../2026-12-03-volov-a-sternberske-smlouvy/README.md)

@@ -649,3 +649,8 @@ Dva právní závazky Hanse Herolta jsou odlišené. Nárok 420 zlatých z roku 
 ### Doplněk 3. 12. 2026 (č. 1376–1382)
 
 Oba exempláře převodu Lorentzovy rychty v r. 1651 podporují 30. 8. Zápisy sign. 6093 sn. 220–222 obsahují výsady doložené blíže neurčenou listinou. Medlice DGS 007254241 sn. 64–69 a AP Wrocław 82/28/0/1/130 (datovací a jmenné sondy) bez hledaného věna či údaje o původu. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).
+
+## Doplňky po četbě Dvorců a Šternberka
+
+- Brno sv. Jakub sign. 16857 sn. 116–157, 20. 11. 1639 až 4. 3. 1642, čteny křty dětí a rodiče. Jan Kryštof 31. 5. 1640 je odlišen rodiči, hledaná domácnost nenalezena. Městská agenda špilberské posádky 1639 má nové katalogové adresy, rok 1637 zůstává otevřený.
+- Bílčice 5932 sn. 14 fol. 13v, jmenovitě určen farář z Dvorců při doložení Bartschova daru. Srovnána Bergerova zpráva 1665 a Sternbergiana MZA G 12 Cerr II č. 144. Využít údaj o rodných a propouštěcích listech ve dvoreckém privilegiu 1635. Šternberk DGS 005123114 sn. 569–572 přečtena celá smlouva z 13. 6. 1708 a porovnána s dvoreckým převodem roku 1710. [Rozsah, deník č. 1393–1395](../2026-12-03-volov-a-sternberske-smlouvy/README.md)

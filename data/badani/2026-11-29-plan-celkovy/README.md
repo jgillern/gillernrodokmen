@@ -20,6 +20,14 @@ Stupně jistoty: **doloženo – pravděpodobně – domněnka** (nepsat „velm
 
 Cerroniho válečná stopa je otevřená v T2-27. Bílčice číst nejdřív v chronologicky příslušné staré vrstvě před rokem 1682. Pro Hynčice u Vražného je od roku 1650 znám rychtář Andreas Kuntschig, jehož nástupnictví lze zkontrolovat v urbáři Vs Odry inv. 9 (1683), pokud se zpřístupní. [Č. 1232](../2026-12-03-vojenska-stopa-bobnice/README.md). Karel Josef a jeho sourozenci mají samostatný klášterní směr T2-28. [Nové ověření](../2026-12-03-cerroni-bilcice-bor/README.md)
 
+## Doplnění po četbě Volova a Šternberka
+
+- **Téma 1, první práce v Čechách.** Bobnický křest z 8. 1. 1745 se po ověření v rejstříku týká Jiřího Krejcara. Rok 1750 zůstává prvním bezpečným českým bodem Maximiliána. Pro lokální účty je novým časovým cílem císařský příjezd do Poděbrad 7. 9. 1748 a pro výplatní řady zřetelně doložený Richter v Boru 19. 3. 1754.
+- **Téma 1, Johanna a Josef.** V D 1492 s. 211–212 opraveno příjmení ženicha sestry Johanny na Kornteÿer a ověřen svědek Ferdinand Ernst von Oberg, volovský zemský úředník ve stejném kolegiu s otcem Maximiliána. Prověřit volovskou domácnost sestry a fiskální agendu po Nerlichovi od února 1741. U Josefa má přednost jeho vlastní podání či personální dokument, Maternové slouží jen ke zkoušce obsahu lesních účtů.
+- **Téma 2, Christoph před 1646.** Dvorecké privilegium od 16. 6. 1635 dává konkrétní možnost nalézt rodné či propouštěcí listy. Svědectví faráře Schneidera v Bartschově majetkové věci a související Sternbergiana mají vlastní pramenné odkazy. Doplňková četba sv. Jakuba sn. 116–157 ukončena v zápisech z března 1642 bez hledané domácnosti. U smlouvy s Elisabeth Haanovou z roku 1708 sesouhlaseny splátky s převodem na Franze Ignatze z roku 1710. Údaj o ženichovi je v opisu v rozporu s převodní knihou.
+
+[Zpráva s přepisy, mezemi a dalšími zkouškami, deník č. 1383–1395](../2026-12-03-volov-a-sternberske-smlouvy/README.md)
+
 ## Kostra přímé linie a na čem stojí
 
 | Generace | Kdo | Jistota | Na čem stojí rok narození |

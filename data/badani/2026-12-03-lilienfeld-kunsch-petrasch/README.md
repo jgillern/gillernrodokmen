@@ -1,0 +1,54 @@
+# Ezechielův účet, Kunschův svatební tisk a výpověď Jiřího Petrasche
+
+3. 12. 2026 · T3-4 · [Předchozí zápis o dvoře](../2026-12-03-ezechiel-kunsch-opavsky-dvur/README.md)
+
+## Ezechiel v opavském městském účtu roku 1614
+
+SOkA Opava, Archiv města Opava, **inv. č. 229**, urbář z roku 1645, **fol. 178**. V přepisu Siegfrieda Hankeho a Rainera Vogela (2015), část II, s. 90, PDF sn. 105, je pod úroky placenými klášteru sv. Václava uvedena jistina 1 000 tolarů. Podle edice byl původní odstavec později přeškrtnut. Následuje záznam o splacení jistiny klášteru dne 24. 4. 1665 a vrácení dlužního úpisu. Zkontrolována ediční strana a textová vrstva celého svazku na Ezechiel, Giller, Gieler, Güller, Lilienfeld, Petrasch, Kunsch a varianty. [Příslušná strana edice](https://epub.uni-regensburg.de/32479/1/15-03-30%20ges%20Urbar%20Stadt%20Troppau%201645.pdf#page=105) · [Katalog archivu](https://knihovna.archives.cz/arl-zao/en/detail-zao_us_cat-b1001427527-Urbar-1645-der-gemeinen-Stadt-Troppau/)
+
+> 8.Juny Ezechiel Güller laut dessen Raittung empfangen 500 Thl:
+
+Dne 8. června [1614] přijal Ezechiel Güller podle svého účtu 500 tolarů. Na dalších 300 tolarů ze 2. 5. 1615 odkazuje městský účet na **fol. 62** a na dřívějších 200 tolarů ze 14. 2. 1615 na **žurnál 1615, fol. 37**. Tyto částky byly součástí téže městské jistiny. Jde o účetní stopu Ezechiela sedm let po převzetí dvora. Pro rodinu by měl hodnotu další doklad z jeho účtů či závazků, v němž by vystoupili jmenovití dědici. Fol. 178 žádné příbuzné neuvádí. Obraz rukopisného folia a dnešní signatury odkazovaných účetních předloh zatím nejsou určené.
+
+## Jeremiáš Kunsch a Kateřina Totschelová roku 1597
+
+Katalog Teleki–Bolyai (Târgu Mureș), *Catalogus librorum sedecimo saeculo impressorum Bibliothecae Teleki-Bolyai*, II, 2001, **s. 38, P 17, sign. B o–3501 coll. 5**, uvádí svatební tisk *Pandora consecrata*, osm nečíslovaných listů ve formátu 4°, vydaný roku 1597. Wittenberg je v katalogu označen s otazníkem. Čtena katalogová položka s výtahem názvu. Při hledání podle názvu, jmen a signatury se snímek samotného tisku neobjevil. [Katalogová strana](https://www.telekiteka.ro/files/kcfinder/files/16_vol_II.pdf#page=39)
+
+> Pandora consecrata nuptiis viri […] Ieremiae Kuntschii de Breitenwald […] et Catherinae Totscheliae […].
+
+*Pandora* věnovaná svatbě […] Jeremiáše Kunsche z Breitenwaldu […] a Kateřiny Totschelové […]. Zukal klade Jeremiášův příchod do Opavy a sňatek s nejmenovanou vdovou po radním a lékárníkovi Tomáši Sirawém přibližně do stejné doby. Ztotožnění vdovy s Kateřinou je pravděpodobné. Opavské nedoplatky po Sirawém Zukal cituje z rukopisu *Acta des Schuldenwesens*, fol. 476 a 493. Rozsudek z 8. 9. 1600 odkazuje na *Abschiedsbuch*, fol. 35. Dne 20. 9. 1607 se podle Zukala těšínský kancléř Kašpar Rudzky zastal Jeremiášova opavského domu a lékárny. Zukal u tohoto dopisu uvádí originál v tehdejším zemském archivu. Dnešní signatury těchto písemností zatím nemáme. [Zukal, *Troppauer Ärztewesen*, 1910/11, s. 106–107](https://obc.opole.pl/Content/7764/PDF/D8272-34.pdf#page=17)
+
+**Okno pro Barbořiny oddavky.** Kunschovy osobálie z roku 1681 výslovně jmenují Jeremiáše a Barboru rodiči Johanna narozeného 8. 5. 1620. Při hledání jejich sňatku má proto přednost období mezi rokem 1597 a Johannovým narozením, především opavské evangelické oddavky **Op I 97** (dochované části od roku 1601). Pro určení počátku tohoto období je potřeba dohledat poslední výskyt nebo pohřeb Kateřiny. [Přepis osobálií](../2026-11-25-kolo2/konvent/README.md#barbora-její-otec-ezechiel-a-sestra) · [Opavská matrika](https://digi.archives.cz/da/permalink?xid=29e3f91a-c933f2f4:-2641c770:149084a24a7:-7d8a)
+
+**Koupě roku 1619.** Zukal na téže straně výslovně uvádí, že Kunsch roku 1619 koupil Gillerův dvůr před Hradeckou branou. Tento údaj je i ve starší zprávě z 29. 11. Původní kup, jméno prodávajícího a případné rodinné podmínky převodu zůstávají k dohledání. [Starší přepis](../2026-11-29-lilienfeld-tisk/README.md#21-zukal-troppauer-ärztewesen-im-16-und-17-jahrhundert-zgkös-6-191011-s-102112-zde-s-107109)
+
+## V opavských výsleších Matyáš jmenuje Jiřího Petrasche
+
+Zukal, *Slezské konfiskace 1620–1630* (1916), s. 82 pozn. 1 a rejstřík s. 159, vede opavského měšťana Petráše k českému rozhovoru s Helenou z Vrbna ve výslechových protokolech. V Zukalově edici *Die Liechtensteinische Inquisition* (1912), **s. 92, Sessio IV, č. 6, Ad 4**, uvádí Petrasche celým jménem sám knížecí rychtář Matyáš Giller z Lilienfeldu. Starší projektový přepis na téže straně obsahuje jiné body výpovědi. [Zukal 1916, s. 82](https://ndk.cz/view/uuid:8aed69b0-b222-11dd-a65e-0013d398622b?page=uuid:cc31be80-b473-4bb6-b433-c13aab1aaddc) · [Rejstřík, s. 159](https://ndk.cz/view/uuid:8aed69b0-b222-11dd-a65e-0013d398622b?page=uuid:187ba4d9-a5c7-4ad5-99e5-f5aa078ac986) · [Výpověď Matyáše, s. 92](https://sbc.org.pl/Content/501661/PDF/gr5-0000-00-0001.pdf#page=98)
+
+> Vom Bürgermeister ist dem Georg Petrasch befohlen worden, die Schlüssel unter das Ratiborer Tor zu tragen und mit Schweizer zu gehen.
+
+Purkmistr nařídil Jiřímu Petraschovi odnést klíče pod Ratibořskou bránu a jít se Schweizerem. Matyáš dodal, že neví, co potom s klíči u brány udělali. Petraschova vlastní výpověď na s. 96 líčí předání klíčů podrobněji. V přílohách 19 a 20 (s. 150–151) je jeho rozhovor s Helenou z Vrbna a také údaj, že při odchodu z Opavy zanechal ve městě manželku a děti. Příloha je nejmenuje. Výpověď dokládá, že obě osoby patřily do téhož opavského prostředí. Pro určení příbuzenství by pomohla až listina, která jmenuje příbuzné nebo popisuje převod dvora. [Výpověď Petrasche, s. 96](https://sbc.org.pl/Content/501661/PDF/gr5-0000-00-0001.pdf#page=102) · [Přílohy 19–20, s. 151](https://sbc.org.pl/Content/501661/PDF/gr5-0000-00-0001.pdf#page=157)
+
+Prověřeno všech jedenáct stran, ke kterým rejstřík výslechů odkazuje u Jiřího Petrasche (s. 10, 87, 89, 91, 92, 96, 103, 106, 107, 150–151). Před domem lékárnice zapsané jako „Frau Kacze Apothekerin“ se podle přílohy 19 setkal s Helenou. Ulice a přesná totožnost lékárnice zůstávají otevřené. Záhlaví zasedání na s. 95 klade Petraschovu výpověď na 13. září, záhlaví přílohy 19 na s. 150 odkazuje na 13. srpna. Při citaci ponecháváme obě data podle edice. Jmenné hledání v textové vrstvě *Slezských konfiskací* a opavských výslechů nepřineslo samostatný konfiskační záznam Barbory Kunschové. Její zabavený majetek je dosud doložen v [Kunschových osobáliích](../2026-11-25-kolo2/konvent/README.md#barbora-její-otec-ezechiel-a-sestra).
+
+![Matyášova výpověď, bod 4, vydaná Zukalem roku 1912](snimky/01_zukal_1912_s92_matyas-petrasch.jpg)
+
+## Břeh: rejstřík pohřbů roku 1628 a dvě stopy ke jménu Lang
+
+Evangelická matrika zemřelých v Břehu 1622–1674, **AP Opole, 45/1237/0/4/31**, má ve FamilySearch mikrofilm **879610**, DGS **007998039**. Archivní portál při otevření snímků vyžádal interaktivní ověření. U téže knihy FamilySearch hlásí přístup ke snímkům v badatelském centru. Tato kontrola proto vychází z indexu. Chybně standardizované místo „Neidenburg“ u části výsledků opravuje původní označení „Kreis Brieg, Provinz Schlesien, Preußen“. Shodu knihy potvrzuje kontrolní pohřeb Andrease Langa z 23. 12. 1657, který index vede jako „Andreass Langer“. [Archivní kniha](https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/4923507) · [Katalog FamilySearch](https://www.familysearch.org/en/search/catalog/koha:300426) · [Kontrolní pohřeb 1657](https://www.familysearch.org/ark:/61903/1:1:6FY8-5G1N?lang=en) · [Dříve přečtený snímek 530](../2026-12-03-lilienfeld-lang-breh/README.md)
+
+Všech **184 výsledků** rejstříku pro rok **1628**, od 2. ledna do 30. prosince, bylo projito na Lang, Giller a Lilienfeld včetně rodinných údajů. Bez shody na manželku Andrease. Index uvádí 9. 4. 1628 Kristýnu jako manželku **Hanse** Langa. U Hanse Gällerse z 5. 5. 1628 je v indexu odhad narození 1628 bez uvedených příbuzných. [Dotaz pro rok 1628](https://www.familysearch.org/en/search/record/results?count=100&q.deathLikeDate.exact=on&q.deathLikeDate.from=1628&q.deathLikeDate.to=1628&q.filmNumber=7998039) · [Kristýna](https://www.familysearch.org/ark:/61903/1:1:6FYD-Z4X4?lang=en) · [Hans Gällers](https://www.familysearch.org/ark:/61903/1:1:6FY8-G1V2?lang=en)
+
+| Přesný cíl v matrice | Znění v indexu a důvod k ověření |
+| --- | --- |
+| 12. 8. 1629, složka 007998039_002_M9FQ-F98, sn. 99, indexovaná s. 95 | „Andereas Langis“. Index neuvádí věk ani vztah. Originál by měl ukázat, zda jde o jméno pohřbeného, nebo o jméno otce či manžela. [Položka](https://www.familysearch.org/ark:/61903/1:1:6FYD-H5HF?lang=en) |
+| 3. 4. 1633, stejná složka, sn. 128, indexovaná s. 124 | „Andereÿ Langes“. I zde zatím chybí role osoby v zápisu. [Položka](https://www.familysearch.org/ark:/61903/1:1:6FY8-B1BG?lang=en) |
+| Říjen 1660, složka 007998039_003_M9FQ-F9D, sn. 83, indexovaná s. 293 | Anna Chatarina, podle indexu manželka Andrease Langa. Datum je pozdější než Langova doložená druhá svatba roku 1640 i jeho doložený pohřeb 1657. Identita obou osob vyžaduje původní zápis. [Položka](https://www.familysearch.org/ark:/61903/1:1:6FYD-Z4B2?lang=en) |
+
+Pro 1622–1640 bylo prohlédnuto také 40 výsledků dotazu Lang*, včetně chybně časově přiřazených souvisejících osob. V indexu křtů DGS 007998048 pro Lang* v letech 1626–1635 (14 výsledků včetně rodičovských položek) nebyl Andreas uveden jako otec. K ověření zůstávají hlavně dva konkrétní pohřby a ohlášky před rokem 1628. [Dotaz v pohřbech](https://www.familysearch.org/en/search/record/results?count=100&q.deathLikeDate.from=1622&q.deathLikeDate.to=1640&q.filmNumber=7998039&q.surname=Lang%2A) · [Dotaz ve křtech](https://www.familysearch.org/en/search/record/results?count=100&q.birthLikeDate.from=1626&q.birthLikeDate.to=1635&q.filmNumber=7998048&q.surname=Lang%2A)
+
+## Rozsah a navazující prameny
+
+- **Opavský dům U Zlatého prstenu:** ověřen záznam tištěného regestáře z roku 2017 v ReČeK a katalog vydavatele. Přesná identifikace z předchozího kola zůstává **trhová registra č. 19, vklad 1. 12. 1656**. Samotný regest a rukopisný vklad se ve zpřístupněných podkladech neobjevily. [ReČeK](https://katalog.recek.nkp.cz/titles/f959e0c4-e713-4ddf-83b4-1f9d8b1ff5b3) · [Slezská univerzita](https://uhv.fpf.slu.cz/wp-content/uploads/2022/01/Katalog-neperiodickych-publikaci-UHV.pdf#page=18)
+- **Opavský městský dluh:** v Zukalově článku na s. 134–135 se stejný starý rukopis *Akten des Schuldenwesens* používá i pro Ezechiela a Wolfganga Tannigera roku 1595. Zukal jej uvádí v tehdejší muzejní knihovně. Současné uložení se nepodařilo potvrdit. Muzeum uvádí, že při požáru knihovny roku 1945 zachránilo z původního fondu pouze desítky rukopisů a vzácných tisků. [Zukal, s. 134–135](https://sbc.org.pl/Content/127996/PDF/127996.pdf#page=139) · [Dějiny muzejní knihovny](https://szm.cz/rubrika/103/ustredni-knihovna/historie.html)

@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Bílčická dohoda pod sirotky a vrchnostenský protějšek
+
+DGS 007253597, W147–W158, souvislá prohlídka jmenných formulí, přípisů, žádná známá přímá zmínka o Susanně nebo Christophu Gillerovi. Dva nové příklady, W152–153 a W158, ověřují zapsání svatebního ujednání pod sirotky po dřívějším manželovi a za účty gruntu. Stuttgart G 99 Bü 1 obsahuje přípisy k intabulaci Šternberka 1653/54. Pro srovnání po válce slouží Vs Šternberk inv. 48 a 170, obrazy cílových stran zatím nečteny. [Doklady a zkouška kopiářů](../2026-12-03-bilcice-weydinger-a-kreckov/README.md)
+
 ### Razovské křty 1644–březen 1646 a dvorecký účet
 
 Č. 1400–1401. Dočtena Razová Br IX 1 DGS 008018586 s. 203–213 bez jistého křtu dítěte Christopha. Účast kmotrů z Karlovce a Roudna dokládá místní styky. Pro Bílčice nelze ze zkoumaného typu zápisu vyvodit úplné farní pokrytí. Dvorecké účty podle Bergera evidovaly poplatky při přijetí mezi měšťany a v letech od 1636 i nejmenovaného poručíka. Ve zkoumaných katalozích není určena digitální předloha. [Obrazy, meze četby a další test](../2026-12-03-vidnava-kreckov-a-razova/README.md#christoph-giller-před-16-3-1646)

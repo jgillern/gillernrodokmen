@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Příjemce platby v Łączniku, účty odměny a domácnost Dvořákových
+
+Přípis v AM Vidnava C-27-10 fol. 98r uvádí příjemce 100 tolarů, kněze Adama Gottfrieda Weydingera z Łączniku, potvrzeného i v originále oddavek roku 1746. Oddavky Łączniku od ledna 1744 do 20. 1. 1750 zatím bez bezpečně ztotožněného páru. Křest z 23. 1. 1748 má oba Weydingery jako kmotry dcery Caroliny a správce obilí Maximiliána […tzinger] z Chrzelic. Dva zápisy potvrzují jmenovce a skutečný kontakt obou Weydingerů. Majetková návaznost na Baptistu zůstává otevřená. Nově určené vídeňské účty GDPFF ÄR 72-2, 59-6 a 59-4 mohou obsahovat odměnu poslanou po nálezu v Křečkově. V Býchorech čp. 23 se mezi dvěma křty dcer Dvořákových doložitelně změnila myslivcová mezi kmotrami z Anny Höferové na Annu Gillerovou. První okno pro test převodu služby je podzim 1787 až jaro 1788. [Prameny a jejich dopad](../2026-12-03-bilcice-weydinger-a-kreckov/README.md)
+
 ### Vidnava, Křečkov a vlastní Josefova stopa
 
 Č. 1396–1399 doplňují písemné svědectví o Křečkově z roku 1792, jehož text může datovat Maximiliánovu přítomnost jen při jmenovité zmínce, a kontrolu vidnavského pohřbu Kornteuera s rozporem Johann George a Johann Baptist. Smlouva C-27-10 z roku 1746 přímo uvádí Johann Baptistu, převod 1749 už má Weydingera. Chybí písemnost, která doloží, kdo po Baptistovi dům převzal. Vidnavské oddavky DGS 005398337 sn. 33–44 od XI/1746 do 23. 1. 1750 bez hledaných snoubenců. Nová četba městských křtů kolem otce v Brandýse a Staré Boleslavi 1784–1786 nepřidala záznam o Josefovi. Oba věkové odhady narození zůstávají otevřené. [Prameny a jejich dopad](../2026-12-03-vidnava-kreckov-a-razova/README.md)

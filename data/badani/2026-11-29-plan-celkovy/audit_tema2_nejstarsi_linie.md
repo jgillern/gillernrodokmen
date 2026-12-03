@@ -578,3 +578,9 @@ Roudno DGS 007253618 sn. 180 fol. 175r obsahuje vypořádání po Bartelu Hampel
 ### Doplněk 3. 12. 2026, další kolo
 
 Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílčického rychtáře. Pro určení jeho dřívějšího bydliště je potřeba oddací zápis, křest dítěte nebo jiný přímý doklad. Brno sv. Jakub, index 16926 sn. 37, nemá pod G souvislý záběr pro polovinu 17. století. Christianovo věkové okno pokryto v křestním prvopisu 16857, sn. 165–193, bez bezpečné shody. Rozlišení tří jmenovců a zápisu bez rodičů viz č. 1198. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).
+
+### Doplněk 3. 12. 2026 (č. 1200–1208)
+
+- Oprava G 12 NAD 604, Cerr I, č. 39, kart. 40. Fol. 182r–v = sn. 192–193. Dvě různá podání o Ferdinandovi II. a III. Válečná stopa je doložená jako starší podání, konkrétní filiace a akt povýšení otevřené. Rok 1654 bez doložené citace.
+- Fundace E 5 E5-673-O2-162 znovu přečtena, nejmenovaný zesnulý bratr je pravděpodobně Franz Philipp. Nově určitelný Glätzlův deník a Cerroniho seznam fundátorů.
+- Bílčice 5933 W208–293 sondy datované převážně do 18. století. W100–141 a W147–149 jen nadpisově, W145–146 přehled a sondy, W142–144 podrobně. Pro věno před 1646 a Lorentzovy dědice jít podle staré vrstvy. Sign. 5932 sn. 14, fol. 13v, Rosina a Georg K[o/e]lschÿ, Heinßdorf. [Rozsah, přepisy a zdroje](../2026-12-03-cerroni-bilcice-bor/README.md)

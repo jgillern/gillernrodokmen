@@ -693,3 +693,8 @@ Ročník 1747, s. 61, přímo jmenuje Wostrowského na Horním Krehlau, přesné
 ### Doplněk 3. 12. 2026, další kolo
 
 Přednost má Maximiliánova služba a domácnost před Borem. Nově doložen advokát Karel z Rache v ročníku 1747, přesně odlišeno od dříve čtené s. 42 o Maximiliánově otci. Expedit 1749 S_61–S_63 bez Stumpfa, kontrolovaný trnavský regest byl již v SOL-04. L17/8 sn. 288–294, L17/B G sn. 26–27 a L49/3 sn. 62–72 jsme skutečně otevřeli. V částech s čitelnými jmény bez hledané rodiny. Pro staroboleslavské zpovědní seznamy 1748–1783 určen inv. 437, kart. 40, zatím katalog bez obrazů. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).
+
+### Doplněk 3. 12. 2026 (č. 1209–1212)
+
+- Hoffinanz 1212 1747 *Ra*, pg 389–392 celý, 1211 pg 262 a 269–270 (fol. 275v–276r, 282v–284r) bez cíle. Přímý spis H4/H6 a kopiář 382 bez nového obrazu.
+- Účty Sušice 1787 obsahují opisy fasí podle Lhotáka, pozn. 165. Pro Josefa sledovat místní účetní či podací protějšek. GStA spor 1748 stále jen z karty, veřejné soudní pomůcky bez konkrétní paralelní jednotky. [Rozsah a odkazy](../2026-12-03-cerroni-bilcice-bor/README.md)

@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Cerroniho dvě podání, šternberská fundace a starší Bílčice
+
+- Heslo „v. Giller Freyherrn“ je **MZA G 12**, sn. 192–193 (dříve G 10 č. 48/2). Válečné podání fol. 182r není doložením otce rychtáře. Fol. 182v má správnou posloupnost rychtáře a synů, povýšení za Ferdinanda III. uvádí bez roku. Údaj 1654 zůstává bez ověřeného prvozdroje.
+- Karlův otec Franz Leopold a děd po otci, rychtář Christoph, vycházejí z originálů 1724 a 1706–1714. Výtah z intimátu mluví o vojenské službě děda, bez jména a strany rodiny.
+- Šternberská fundace dokládá Karlovy tituly k 30. 7. 1730, zemřelé rodiče a nejmenovaného bratra. Sekretář Glätzl vedl deník E 5 inv. 691–692, konkrétní nový cíl k okolnostem donace a prvnímu výročí. Druhou cestou je Cerroniho seznam fundátorů.
+- V Bílčicích jsou W208–W293 podle sond příliš pozdní. Starší gruntovnice dává ověřitelný místopisný cíl Heinßdorf, bez určení Christophova původu. Nová četba vídeňských částí z roku 1747 bez shody. Po analogii ze Sušice má smysl hledat Josefovu fasi v účetních přílohách jeho správy. [Zpráva a přesný rozsah](badani/2026-12-03-cerroni-bilcice-bor/README.md)
+
 ## ★ 3. 12. 2026 – Maximilián před Borem a Christoph před koupí rychty (č. 1187–1199)
 
 - **Maximilián.** Adresář ročníku 1747 dokládá bratrance Karla z Rache jako advokáta hlohovského vrchního úřadu s působností pro Volovsko. Akt převodu a Maximiliánův vlastní pobyt zatím chybějí. V České Kamenici a Chřibské byly otevřeny dosud nečtené konkrétní matriky, v čitelných částech bez hledaného páru či otce Josefa.

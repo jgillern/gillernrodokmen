@@ -670,3 +670,11 @@ Oba exempláře převodu Lorentzovy rychty v r. 1651 podporují 30. 8. Zápisy s
 
 - Brno sv. Jakub sign. 16857 sn. 116–157, 20. 11. 1639 až 4. 3. 1642, čteny křty dětí a rodiče. Jan Kryštof 31. 5. 1640 je odlišen rodiči, hledaná domácnost nenalezena. Městská agenda špilberské posádky 1639 má nové katalogové adresy, rok 1637 zůstává otevřený.
 - Bílčice 5932 sn. 14 fol. 13v, jmenovitě určen farář z Dvorců při doložení Bartschova daru. Srovnána Bergerova zpráva 1665 a Sternbergiana MZA G 12 Cerr II č. 144. Využít údaj o rodných a propouštěcích listech ve dvoreckém privilegiu 1635. Šternberk DGS 005123114 sn. 569–572 přečtena celá smlouva z 13. 6. 1708 a porovnána s dvoreckým převodem roku 1710. [Rozsah, deník č. 1393–1395](../2026-12-03-volov-a-sternberske-smlouvy/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1491–1494)
+
+Regest MZA E 5 kart. 15 P 11 z 9. 2. 1759 jmenuje svatební smlouvy z 16. 2. 1722 a manželova synovce Kristiána. V AP Wrocław, 82/28/0/1/155, přímo čteny březnové hlavičky reskriptů i zemských memorand a rejstříky do prosince, souběžný sv. 198 březen–červen. V tomto rozsahu nenalezen jmenný akt k 5. 3. 1726. MZA A 3 inv. 71, 72 pouze badatelské mikrofilmy, ostatní prověřené karty bez obrazů. [Výzkumná zpráva](../2026-12-03-forst-matriky-a-smlouva-1722/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1495–1506)
+
+Ve vídeňské matrice St. Stephan 02-043 s. 651 potvrzen předběžný výklad okraje „u alžbětinek“ a číslo 2. Doložen svědek Johann Jacob Königshofen ve vlastním dopise z roku 1723. Nalezena signatura závěti Marie Josefy ÖStA OMaA 639-30. Znovu ověřený výtah 1762 u dolnorakouské správy jmenuje příbuznou hraběnku Osteschau, velmi pravděpodobně z Rettkau. Ve veřejném jmenném soupisu ÖStA NÖLR Testamente 1 A–G 1–57 její karta chybí, tři kontrolní osoby z téže strany se našly. MZA C 2 G 68 potvrzuje datum koryčanského inventáře 7. 5. 1763, moravská kvitance inv. 227 má Františku pod jménem z Gillernu už 6. 2. 1748. Původ Christopha před 1646 zůstává otevřený. [Výzkumná zpráva](../2026-12-03-vorst-a-videnske-oddani/README.md)

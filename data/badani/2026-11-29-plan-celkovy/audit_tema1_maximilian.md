@@ -758,3 +758,11 @@ HF 1200 a 1199, 1744, dubnová zpráva z 30. 4. a červencová přílohová agen
 
 - DGS 008241028 s. 211–212 sn. 252 a 109, celý zápis z 17. 11. 1739. Jméno Kornteÿer a oba svědci, srovnání s Köllnerem roku 1726 na s. 551–554. Köllnerovy s. 232–233 a úzká sonda do Schubertova tisku vymezují celní agendu; místní soudní fond bez skenů už od č. 1169.
 - Adresáře 1748 s. 273–274 a 277 a 1753 s. 305–306 obrazově; švagr ve Volově už v 1748, Kornteÿer a Nerlich v čitelných městských rubrikách bez výsledku. Nymburk 07 s. 45 a Nymburk 39 sn. 118 s Bobnicemi inv. 544 sn. 221–230 opravují čtení Krejcara, Richter datován Nymburk 07 sn. 79. Dobový tisk zužuje císařskou cestu na 7.–16. 9. 1748 pro poděbradské vyúčtování. Poděbrady 37 sn. 96 a 103 a obrazová sonda novin 1796 jsou srovnávací prameny k Josefově službě. [Rozsah, deník č. 1383–1392](../2026-12-03-volov-a-sternberske-smlouvy/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1485–1490)
+
+V Krehlau D 527a sn. 238, s. 36, přečten křest Johanna Josepha Caßnera, s obyvateli Nider Vorstu i Hammeru mezi kmotry. Ve Vlčicích JV IX 2, sn. 94–97 a 121–125, čteno 13. 6. 1737 až 12. 6. 1738 a 3. 2. 1746 až 9. 1. 1747, bez syna Maximiliána. Dva místní Janové Josefové mají jiné rodiče a křest Caßnera se v červenci či srpnu 1746 ve Vlčicích neopakuje. Katastrální položka 5. Forst, upřesnění Wredeho datace pro Hammer 1752–1753. V Thenově seriálu se nenašlo vypořádání Kornteuerovy vdovy, obraz stínavských oddavek od s. 181 neotevřen. [Výzkumná zpráva](../2026-12-03-forst-matriky-a-smlouva-1722/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1495–1506)
+
+Vlčice sn. 126 dočten do 2. 2. 1747, po 30. lednu následuje 7. únor. Obě věková okna bez Josefa hledaného jako syn Maximiliána. Krehlau D 527a sn. 236–240 spojuje dva Vorsty a Hammer opakovanými křty, s. 38 odlišuje Dolní Krehlau. Wernerův rukopis sn. 305–311 obsahuje Hammer u Malého Krehlau a samostatný biskupský obvod. Ověřeny konkrétní jednotky účtů AAWr III a. 13c⁸⁰ a 13c²³⁰/², zatím katalogově. Poděbrady 09 sn. 79vpr–85vpr, oddavky pro Sokoleč 1756–1770 bez svatby Alžběty Hoffmannové. Na Stínavě znovu jen dosavadní s. 180. Priorita Josefovy vlastní ohlášky či přihláška; Johannina totožnost otevřená. [Výzkumná zpráva](../2026-12-03-vorst-a-videnske-oddani/README.md)

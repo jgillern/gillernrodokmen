@@ -5575,6 +5575,10 @@
           "profil": "matous"
         },
         {
+          "vztah": "možný otec podle Zukala",
+          "profil": "ezechiel_lilienfeld"
+        },
+        {
           "vztah": "dítě",
           "profil": "benedikt_lilienfeld"
         },
@@ -6432,6 +6436,179 @@
           "nazev": "ZA Opava, Krnov, Kr I 2, sn. 12 vlevo, pod nadpisem Novembris 1662",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KL-R"
         }
+      ]
+    },
+    "benes_lilienfeld_16": {
+      "jmeno": "Beneš Giller z Lilienfeldu",
+      "roky": "doložen 1556–1572, † před převodem roku 1588",
+      "stav": "doc",
+      "vazba": "Otec opavského měšťana Ezechiela a jeho mladších sourozenců. Podle Zukala možný děd lékaře Matyáše.",
+      "fakta": [
+        "V univerzitní matrice ve Vitemberku je 27. 8. 1556 zapsán jako Benedictus Giller Oppaniensis, tedy z Opavy.",
+        "Dne 5. 6. 1572 je v opavských zemských deskách uveden jako Beneš Giler z Lilienfeldu při vkladu svobodného domu v Zámkové ulici a Malého dvora.",
+        "Při převodu tohoto majetku roku 1588 jej Ezechiel označuje za zesnulého otce a zastupuje tři mladší sourozence."
+      ],
+      "vztahy": [
+        {
+          "vztah": "syn",
+          "profil": "ezechiel_lilienfeld"
+        },
+        {
+          "vztah": "syn",
+          "profil": "gotthard_lilienfeld"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "alzbeta_lilienfeld_1588"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maryna_lilienfeld_1588"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "K. E. Förstemann (ed.), Album Academiae Vitebergensis 1502–1560, s. 320",
+          "odkaz": "https://archive.org/details/bub_gb_DbEOAAAAQAAJ/page/n331/mode/1up?q=Giller"
+        },
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky, s. 241–243, č. 72, kniha VII, fol. 29v–30r",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:5b0b27d5-f81a-4401-9e72-11b1ec34084a"
+        },
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky, s. 354–355, č. 6b, kniha VIII, fol. 7r",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:19f31160-e999-4097-86a3-cf28093caac6"
+        }
+      ],
+      "zaznamy": [
+        "j_1556_vitemberk_giller_benes",
+        "j_1572_opava_giller_benes_maly_dvur",
+        "j_1588_opava_giller_ezechiel_dedici"
+      ]
+    },
+    "ezechiel_lilienfeld": {
+      "jmeno": "Ezechiel Giller z Lilienfeldu",
+      "roky": "doložen 1588 v Opavě",
+      "stav": "doc",
+      "vazba": "Doložený syn Beneše. Zukal jej uvádí jako otce lékaře Matyáše.",
+      "fakta": [
+        "V opavských zemských deskách je roku 1588 označen jako Ezechiel Gieler z Lilienfeldu. Při převodu dědictví vystoupil také za mladší sourozence Gottharda, Elžbětu a Marynu. Otce Beneše označil za zesnulého.",
+        "Pohřební kázání na Johanna Kunsche z roku 1681 dokládá jeho dceru Barboru Kunschovou a další dceru provdanou za Andrease Langia z Langenau.",
+        "Josef Zukal jej označil za otce lékaře Matyáše. Dobový doklad této vazby zůstává otevřený."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "benes_lilienfeld_16"
+        },
+        {
+          "vztah": "možný syn podle Zukala",
+          "profil": "matyas_lilienfeld"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky, s. 354–355, č. 6b, kniha VIII, fol. 7r",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:19f31160-e999-4097-86a3-cf28093caac6"
+        },
+        {
+          "nazev": "Schmettau, osobálie Johanna Kunsche (1681), s. 60–62",
+          "odkaz": "https://resolver.staatsbibliothek-berlin.de/SBB0000774900000061"
+        },
+        {
+          "nazev": "J. Zukal, Beiträge zur Häuser- und Bürgerchronik des Oberringes von Troppau (1898), s. 9, pozn. 3",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52?page=uuid:80cdd444-64c8-479a-98bb-e9cfb6815117"
+        }
+      ],
+      "zaznamy": [
+        "j_1588_opava_giller_ezechiel_dedici",
+        "j_1681_schmettau_kunsch_giller",
+        "j_1898_opava_giller_matyas_zukal"
+      ]
+    },
+    "gotthard_lilienfeld": {
+      "jmeno": "Gotthard Giller",
+      "roky": "doloženo 1588 v Opavě",
+      "stav": "doc",
+      "vazba": "Mladší syn Beneše Gillera z Lilienfeldu.",
+      "fakta": [
+        "Při převodu domu v Zámkové ulici a Malého dvora městu Opavě roku 1588 zastupoval mladší sourozence Ezechiel. Majetek drželi ve společném nedílu po otci Benešovi.",
+        "Ztotožnění s opavským lékárníkem Gottfriedem Gillerem zůstává otevřené."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "benes_lilienfeld_16"
+        },
+        {
+          "vztah": "starší bratr",
+          "profil": "ezechiel_lilienfeld"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky, s. 354–355, č. 6b, kniha VIII, fol. 7r",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:19f31160-e999-4097-86a3-cf28093caac6"
+        }
+      ],
+      "zaznamy": [
+        "j_1588_opava_giller_ezechiel_dedici"
+      ]
+    },
+    "alzbeta_lilienfeld_1588": {
+      "jmeno": "Elžběta Gillerová",
+      "roky": "doloženo 1588 v Opavě",
+      "stav": "doc",
+      "vazba": "Mladší dcera Beneše Gillera z Lilienfeldu.",
+      "fakta": [
+        "Při převodu domu v Zámkové ulici a Malého dvora městu Opavě roku 1588 zastupoval mladší sourozence Ezechiel. Majetek drželi ve společném nedílu po otci Benešovi."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "benes_lilienfeld_16"
+        },
+        {
+          "vztah": "starší bratr",
+          "profil": "ezechiel_lilienfeld"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky, s. 354–355, č. 6b, kniha VIII, fol. 7r",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:19f31160-e999-4097-86a3-cf28093caac6"
+        }
+      ],
+      "zaznamy": [
+        "j_1588_opava_giller_ezechiel_dedici"
+      ]
+    },
+    "maryna_lilienfeld_1588": {
+      "jmeno": "Maryna Gillerová",
+      "roky": "doloženo 1588 v Opavě",
+      "stav": "doc",
+      "vazba": "Mladší dcera Beneše Gillera z Lilienfeldu.",
+      "fakta": [
+        "Při převodu domu v Zámkové ulici a Malého dvora městu Opavě roku 1588 zastupoval mladší sourozence Ezechiel. Majetek drželi ve společném nedílu po otci Benešovi."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "benes_lilienfeld_16"
+        },
+        {
+          "vztah": "starší bratr",
+          "profil": "ezechiel_lilienfeld"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky, s. 354–355, č. 6b, kniha VIII, fol. 7r",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:19f31160-e999-4097-86a3-cf28093caac6"
+        }
+      ],
+      "zaznamy": [
+        "j_1588_opava_giller_ezechiel_dedici"
       ]
     }
   },
@@ -7656,7 +7833,7 @@
       },
       {
         "nadpis": "Gillerové z Lilienfeldu – Opava, Krnov, Olomouc",
-        "text": "Opavská erbovně měšťanská rodina s přídomkem „von Lilienfeld“ (1568). V Krnově jsou doloženi lékař Matyáš, jeho syn Ignác a lékárník Benedikt Josef, kterého Tesař také označuje za Matyášova syna. Benediktův syn pokřtěný 18. 4. 1652 je nejpravděpodobnějším kandidátem na ranhojiče Jana Kryštofa z Moravské Třebové. Sňatek z roku 1679 dokládá ženichův původ z Krnova. Přesná posloupnost k Matoušovi ze 16. století i vazba ke kunčickým Gillernům jsou otevřené. Matoušův erb z roku 1568 podle Pilnáčkovy reprodukce obsahuje dvě lilie a lví hlavu, v klenotu pelikána. Ignác Leopold ze Dvorců (* 1771) je s přídomkem uveden v inventáři soudního spisu z let 1822–1826.",
+        "text": "Opavská erbovně měšťanská rodina s přídomkem „von Lilienfeld“ (1568). Opavské zemské desky z roku 1588 dokládají čtyři děti Beneše z Lilienfeldu. Tečkovaná spojnice od Ezechiela k Matyášovi znázorňuje Zukalovu hypotézu. V Krnově jsou doloženi lékař Matyáš, jeho syn Ignác a lékárník Benedikt Josef, kterého Tesař také označuje za Matyášova syna. Benediktův syn pokřtěný 18. 4. 1652 je nejpravděpodobnějším kandidátem na ranhojiče Jana Kryštofa z Moravské Třebové. Sňatek z roku 1679 dokládá ženichův původ z Krnova. Příbuzenský vztah Beneše k Matoušovi i napojení na kunčické Gillerny zůstávají otevřené. Matoušův erb z roku 1568 podle Pilnáčkovy reprodukce obsahuje dvě lilie a lví hlavu, v klenotu pelikána. Ignác Leopold ze Dvorců (* 1771) je s přídomkem uveden v inventáři soudního spisu z let 1822–1826.",
         "uzly": [
           {
             "jmeno": "Matouš Giller",
@@ -7672,100 +7849,141 @@
                 "roky": "* kolem 1580 Opava – † patrně 1632 Řezno",
                 "pozn": "doktor filozofie a medicíny (Basilej 1604), lékař Karla st. ze Žerotína; vztah k Matoušovi neznámý",
                 "profil": "lukas_lilienfeld"
-              },
+              }
+            ]
+          },
+          {
+            "jmeno": "Beneš Giller z Lilienfeldu",
+            "stav": "doc",
+            "roky": "doložen 1556–1572, † do 1588",
+            "profil": "benes_lilienfeld_16",
+            "pozn": "Svobodný dům a Malý dvůr v Opavě doloženy s přídomkem roku 1572.",
+            "deti": [
               {
-                "jmeno": "Matyáš Giller z Lilienfeldu",
+                "jmeno": "Ezechiel Giller z Lilienfeldu",
                 "stav": "doc",
-                "vazba": "nejiste",
-                "roky": "† 1655/1656 Krnov",
-                "pozn": "lékař v Olomouci a Opavě, roku 1652 sestavil kostelní urbář Opavy; od 1642 v Krnově; manželky Zuzana a Zuzana (Götzová?); v listopadu 1662 už zesnulý; vztah k Matoušovi neznámý",
+                "vazba": "doc",
+                "roky": "doložen 1588 v Opavě",
+                "profil": "ezechiel_lilienfeld",
+                "pozn": "Při převodu dědictví vystoupil také za tři mladší sourozence.",
                 "deti": [
                   {
-                    "jmeno": "Benedikt Josef Giller z Lilienfeldu",
+                    "jmeno": "Matyáš Giller z Lilienfeldu",
                     "stav": "doc",
-                    "vazba": "lit",
-                    "pozn": "Lékárník v Krnově, pohřben 13. 1. 1671 s přídomkem z Lilienfeldu.",
-                    "profil": "benedikt_lilienfeld",
-                    "roky": "doložen 1646 – † 1671",
-                    "manzel": "× Zuzana",
+                    "vazba": "nejiste",
+                    "roky": "† 1655/1656 Krnov",
+                    "pozn": "Lékař v Olomouci, Opavě a Krnově. Roku 1611 byl zapsán v Padově jako Opavan.",
                     "deti": [
                       {
-                        "jmeno": "Anna Zuzana Gillerová z Lilienfeldu",
+                        "jmeno": "Benedikt Josef Giller z Lilienfeldu",
                         "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "sňatek 14. 4. 1682 Krnov",
-                        "manzel": "× Adam Brethel (?), měšťan a kloboučník v Hlubčicích",
-                        "profil": "anna_zuzana_lilienfeld_1682"
-                      },
-                      {
-                        "jmeno": "Jan Kryštof Güller z Lilienfeldu",
-                        "stav": "doc",
-                        "vazba": "prob",
-                        "popis": "pravděpodobný syn",
-                        "roky": "doložen v Moravské Třebové 1679–1715",
-                        "pozn": "Ranhojič. Pravděpodobně chlapec pokřtěný v Krnově 18. 4. 1652.",
-                        "manzel": "× 1679 Anna Rosina Wälschová · × 1700 Anna Haschková",
-                        "profil": "johann_christoph_lilienfeldt_mt",
+                        "vazba": "lit",
+                        "pozn": "Lékárník v Krnově, pohřben 13. 1. 1671 s přídomkem z Lilienfeldu.",
+                        "profil": "benedikt_lilienfeld",
+                        "roky": "doložen 1646 – † 1671",
+                        "manzel": "× Zuzana",
                         "deti": [
                           {
-                            "jmeno": "Nejmenovaná dcera",
+                            "jmeno": "Anna Zuzana Gillerová z Lilienfeldu",
                             "stav": "doc",
                             "vazba": "doc",
-                            "roky": "† 12. 7. 1680 Moravská Třebová",
-                            "pozn": "Pohřbena 13. 7. u Svatého Kříže.",
-                            "profil": "giller_dcera_trebova_1680"
+                            "roky": "sňatek 14. 4. 1682 Krnov",
+                            "manzel": "× Adam Brethel (?), měšťan a kloboučník v Hlubčicích",
+                            "profil": "anna_zuzana_lilienfeld_1682"
                           },
                           {
-                            "jmeno": "Syn (Franz podle rejstříku)",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "roky": "† 19. 6. 1701, šest týdnů"
-                          },
-                          {
-                            "jmeno": "Hanß Carl",
-                            "stav": "doc",
-                            "vazba": "doc",
-                            "roky": "křest 1705"
-                          },
-                          {
-                            "jmeno": "Nejmenovaná dcera",
+                            "jmeno": "Jan Kryštof Güller z Lilienfeldu",
                             "stav": "doc",
                             "vazba": "prob",
-                            "roky": "† 1. 8. 1715, tři roky",
-                            "pozn": "Zapsána jako dcera vdovy Anny."
-                          },
+                            "popis": "pravděpodobný syn",
+                            "roky": "doložen v Moravské Třebové 1679–1715",
+                            "pozn": "Ranhojič. Pravděpodobně chlapec pokřtěný v Krnově 18. 4. 1652.",
+                            "manzel": "× 1679 Anna Rosina Wälschová · × 1700 Anna Haschková",
+                            "profil": "johann_christoph_lilienfeldt_mt",
+                            "deti": [
+                              {
+                                "jmeno": "Nejmenovaná dcera",
+                                "stav": "doc",
+                                "vazba": "doc",
+                                "roky": "† 12. 7. 1680 Moravská Třebová",
+                                "pozn": "Pohřbena 13. 7. u Svatého Kříže.",
+                                "profil": "giller_dcera_trebova_1680"
+                              },
+                              {
+                                "jmeno": "Syn (Franz podle rejstříku)",
+                                "stav": "doc",
+                                "vazba": "doc",
+                                "roky": "† 19. 6. 1701, šest týdnů"
+                              },
+                              {
+                                "jmeno": "Hanß Carl",
+                                "stav": "doc",
+                                "vazba": "doc",
+                                "roky": "křest 1705"
+                              },
+                              {
+                                "jmeno": "Nejmenovaná dcera",
+                                "stav": "doc",
+                                "vazba": "prob",
+                                "roky": "† 1. 8. 1715, tři roky",
+                                "pozn": "Zapsána jako dcera vdovy Anny."
+                              },
+                              {
+                                "jmeno": "Nejmenovaný syn",
+                                "stav": "doc",
+                                "vazba": "prob",
+                                "roky": "† 3. 8. 1715, dvanáct let",
+                                "pozn": "Zapsán jako syn vdovy Anny."
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "jmeno": "Ignác Giller z Lilienfeldu",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* 1636 Opava (?) – doložen do 1674",
+                        "pozn": "Při sňatku 26. 11. 1662 výslovně syn zesnulého Matyáše z Lilienfeldu. Dcera Anna Rosina pokřtěna 1666.",
+                        "profil": "ignac_lilienfeld",
+                        "manzel": "× 1662 Marie (při křtu syna Mariana)",
+                        "deti": [
                           {
-                            "jmeno": "Nejmenovaný syn",
+                            "jmeno": "Jan Kryštof Giller",
                             "stav": "doc",
-                            "vazba": "prob",
-                            "roky": "† 3. 8. 1715, dvanáct let",
-                            "pozn": "Zapsán jako syn vdovy Anny."
+                            "vazba": "doc",
+                            "roky": "křest 12. 9. 1663",
+                            "pozn": "Mladší krnovský jmenovec třebovského ranhojiče.",
+                            "profil": "johann_christoph_lilienfeld_1663"
                           }
                         ]
                       }
-                    ]
-                  },
-                  {
-                    "jmeno": "Ignác Giller z Lilienfeldu",
-                    "stav": "doc",
-                    "vazba": "doc",
-                    "roky": "* 1636 Opava (?) – doložen do 1674",
-                    "pozn": "Při sňatku 26. 11. 1662 výslovně syn zesnulého Matyáše z Lilienfeldu. Dcera Anna Rosina pokřtěna 1666.",
-                    "profil": "ignac_lilienfeld",
-                    "manzel": "× 1662 Marie (při křtu syna Mariana)",
-                    "deti": [
-                      {
-                        "jmeno": "Jan Kryštof Giller",
-                        "stav": "doc",
-                        "vazba": "doc",
-                        "roky": "křest 12. 9. 1663",
-                        "pozn": "Mladší krnovský jmenovec třebovského ranhojiče.",
-                        "profil": "johann_christoph_lilienfeld_1663"
-                      }
-                    ]
+                    ],
+                    "profil": "matyas_lilienfeld",
+                    "popis": "možný Ezechielův syn podle Zukala"
                   }
-                ],
-                "profil": "matyas_lilienfeld"
+                ]
+              },
+              {
+                "jmeno": "Gotthard Giller",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "doloženo 1588",
+                "profil": "gotthard_lilienfeld"
+              },
+              {
+                "jmeno": "Elžběta Gillerová",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "doloženo 1588",
+                "profil": "alzbeta_lilienfeld_1588"
+              },
+              {
+                "jmeno": "Maryna Gillerová",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "doloženo 1588",
+                "profil": "maryna_lilienfeld_1588"
               }
             ]
           }

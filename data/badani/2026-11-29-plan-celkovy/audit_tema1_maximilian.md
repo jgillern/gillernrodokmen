@@ -733,3 +733,7 @@ Kovanice 01 Z dočteny sn. 121–149, vlastní zápisy do sn. 146. Kovanice 03 N
 ### Doplněk 3. 12. 2026 (č. 1363–1371)
 
 Kovanice: Kateřina 1778 jmenuje Josefa Hlavsu synem ovčáka. Identifikovány dvě generace Jana Francžika a sňatek Jana Hlavsy s Magdalenou roku 1775. Pozemkové knihy inv. 5190–5198 ve Vs Poděbrady a josefský operát inv. 1123 kart. 461 ověřeny v pomůckách. Powidzko DGS 008245428 a 008245429, jmenné pasáže 1736–leden 1750 bez hledaných oddavek. Pro přímý důkaz vedou dále nerozpoznané sňatkové přílohy a přesně určené archivní evidence. [Zpráva](../2026-12-03-herolt-a-ovcaci/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1376–1382)
+
+HF 1200 a 1199, 1744, dubnová zpráva z 30. 4. a červencová přílohová agenda z 31. 7. Převzetí už bylo v dubnu ohlášeno. Vlastní jmenné přílohy nejsou v protokolech. V inventáři VHS 47/02 další konkrétní inv. 261, 265 a 266 v kart. 37. Pokladní kniha až 1795. ARON inventář 001754/00 bez obrazů. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).

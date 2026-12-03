@@ -490,3 +490,7 @@ Některé kroky plánu už byly dříve hotové:
 ## Revize dvou témat 3. 12. 2026
 
 [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md). V předávací agendě ověřen protokol 8. 2. 1744. K Josefovi dohledána cesta přes krajskou pokladnu v § 6 a NAD 1048. Přečteny cílené části městského lesního spisu 89/1289/0/4.6/312 a bílčických majetkových zápisů DGS 007253597. Nový doklad o rodišti či rodičích se v těchto částech neobjevil.
+
+## Předávací přílohy a Bartschovy pozemkové doklady, 3. 12. 2026
+
+č. 1376–1382. Dohledáno dubnové hlášení a červencové přílohy v protokolu 1744, přesná pomůcka pokladny a alternativy v kartonu VHS 37. Bílčická smlouva potvrzena dvěma zněními k 30. 8. 1651. Určen původ Bartschova medlického nároku. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).

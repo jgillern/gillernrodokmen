@@ -645,3 +645,7 @@ V Koudelkově citaci urbáře kolem 1590 lokalizována krčma u Špachovského m
 ### Doplněk 3. 12. 2026 (č. 1369–1371)
 
 Dva právní závazky Hanse Herolta jsou odlišené. Nárok 420 zlatých z roku 1617 byl vyplácen do 1624, roku 1625 mají oba věřitelé koupenou Tomečkovu pohledávku 1880 zlatých. Z té vyšel nárok 410 tolarů z roku 1640. Po Gillerově koupi pokračovaly výplaty. Doložen Paul Schwartz z Razové jako Kuntzův zeť 1649 a samostatný razovský sňatek Georga Kuntze s Evou Schwarzovou 1647. Totožnost s Christianovým předchůdcem ve Dvorcích zůstává testem. [Zpráva](../2026-12-03-herolt-a-ovcaci/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1376–1382)
+
+Oba exempláře převodu Lorentzovy rychty v r. 1651 podporují 30. 8. Zápisy sign. 6093 sn. 220–222 obsahují výsady doložené blíže neurčenou listinou. Medlice DGS 007254241 sn. 64–69 a AP Wrocław 82/28/0/1/130 (datovací a jmenné sondy) bez hledaného věna či údaje o původu. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).

@@ -6496,5 +6496,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1611_padova_giller_matyas": {
+  "boxes": [
+   [
+    0.012,
+    0.28,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": "Nález v publikovaném přepisu Zonty."
+ },
+ "j_1556_vitemberk_giller_benes": {
+  "boxes": [
+   [
+    0.08,
+    0.6,
+    0.93,
+    0.83
+   ]
+  ],
+  "status": "ok",
+  "note": "Položka v tištěné edici, pod 27. srpnem."
+ },
+ "j_1898_opava_giller_matyas_zukal": {
+  "boxes": [
+   [
+    0.01,
+    0.035,
+    0.99,
+    0.44
+   ]
+  ],
+  "status": "ok",
+  "note": "Zukalova genealogická poznámka 3 v dolní části s. 9."
+ },
+ "j_1644_opava_giller_matyas_prodej": {
+  "boxes": [
+   [
+    0.01,
+    0.54,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": "Zukalův popis prodeje v druhé části strany 9. Poznámka 5 ve výřezu připojeném k záznamu o otci."
  }
 }

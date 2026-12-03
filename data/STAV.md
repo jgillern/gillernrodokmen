@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Matyáš Giller z Lilienfeldu, jeho původ a opavský dům
+
+- Padovský zápis č. 1286 z 2. 12. 1611 označuje Matyáše z Lilienfeldu za Opavana. Beneš Giller je jako Opavan doložen 27. 8. 1556 ve Vitemberku.
+- Zukal roku 1898 označil Matyáše za syna Ezechiela a vnuka Beneše. Tesař podle Házy a Skopalíka uvádí přímo Beneše jako otce. Rodokmenové propojení čeká na dobový doklad.
+- Zukal jmenuje u prodeje domu U Zlatého prstenu 31. 5. 1644 příbuzného Johanna Schmieda z Eisenwertu. Pro stupeň příbuzenství je třeba vyhledat zápis z 1. 12. 1656. Zukalův odkaz VIII, fol. 29 míří do opavského svazku z let 1586–1601, ZA Opava, Slezský stavovský archiv, inv. č. 855. [Určení pramenů](badani/2026-12-03-matyas-lilienfeld-schmied/README.md)
+- [Univerzitní zápisy](badani/2026-12-03-matyas-lilienfeld-puvod/README.md) · [Zukalův údaj o Ezechielovi a prodej domu](badani/2026-12-03-matyas-ezechiel-horni-namesti/README.md)
+
 ## ★ 3. 12. 2026 – Johana Hliněná v Bobnicích, Přelouč a Kunčice (č. 1288–1295)
 
 - **Johanna.** V soupisu poddaných Vs Poděbrady 1745, inv. 544, fol. 150v, je Johana Hliněná z Hořátve ve službě v Bobnicích. Nymburský křest roku 1721 jmenuje stejné rodiče. Rozdíl ve věku je v téže rodině doložen i u sourozenců. Vztah k Johanně Gillerové a případný přechod z poddanského stavu vyžadují další doklad.

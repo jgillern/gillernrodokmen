@@ -2062,5 +2062,26 @@
   "svazek": "Gothaisches genealogisches Taschenbuch der freiherrlichen Häuser, Gotha 1884",
   "popis": "Heslo Gillern na tištěných s. 275–277. Rodopisné údaje vycházejí z dobové literatury.",
   "url": "https://sbc.org.pl/Content/859298/i635235-1884-00-0001.pdf"
+ },
+ "padova_natio_germanica_artistarum": {
+  "archiv": "Archivio antico dell’Università di Padova, ms. 465. Publikovaný přepis v repozitáři Universität Stuttgart.",
+  "portal": "Universitätsbibliothek Stuttgart",
+  "svazek": "Claudia Zonta, Schlesier an italienischen Universitäten der Frühen Neuzeit 1526–1740 (Stuttgart 2000)",
+  "popis": "S. 207, č. 416 cituje zápis č. 1286 v matrice německé univerzitní obce artistů z let 1553–1649.",
+  "url": "https://elib.uni-stuttgart.de/server/api/core/bitstreams/696824bb-78e4-4377-a4ee-846a1513afd6/content"
+ },
+ "foerstemann_vitebergensis_1841": {
+  "archiv": "Universitäts- und Landesbibliothek Sachsen-Anhalt, Matricula secunda. Ověřeno v tištěné edici.",
+  "portal": "Internet Archive",
+  "svazek": "K. E. Förstemann (ed.), Album Academiae Vitebergensis 1502–1560, Lipsko 1841",
+  "popis": "Tištěná edice univerzitní matriky. Beneš Giller na s. 320, pravý sloupec, snímek n331.",
+  "url": "https://archive.org/details/bub_gb_DbEOAAAAQAAJ"
+ },
+ "zukal_oberring_troppau_1898": {
+  "archiv": "Moravská zemská knihovna, UK-0075.000, Opava",
+  "portal": "Digitální knihovna MZK",
+  "svazek": "J. Zukal, Beiträge zur Häuser- und Bürgerchronik des Oberringes von Troppau (Výroční zpráva reálky 1897–98, Opava 1898, č. 43)",
+  "popis": "S. 8–10, heslo čp. 215, Horní náměstí č. 5, U Zlatého prstenu. S. 9, hlavní text a pozn. 3 a 5.",
+  "url": "https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52"
  }
 }

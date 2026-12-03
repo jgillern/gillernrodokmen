@@ -5959,5 +5959,49 @@
   "odkaz": "https://sbc.org.pl/Content/859298/i635235-1884-00-0001.pdf#page=302",
   "pozn": "Rodopisný tisk. V závorce se uvádí Dobberphul v obvodu Štětína. V úmrtním zápisu stojí jako rodiště Goldberg. Ověření Olžina sňatku v matrice zůstává otevřené.",
   "druh": "J"
+ },
+ {
+  "klic": "j_1611_padova_giller_matyas",
+  "druh": "J",
+  "datum": "2. 12. 1611",
+  "nazev": "Padova: univerzitní zápis Matyáše Gillera z Lilienfeldu z Opavy",
+  "shrnuti": "Padovská matrika německé univerzitní obce artistů uvádí u Matyáše přídomek a opavský původ. Zonta uvádí jeho přítomnost v Padově i roku 1612.",
+  "strana": "Zonta, s. 207, heslo 416, zápis č. 1286",
+  "svazek": "padova_natio_germanica_artistarum",
+  "odkaz": "https://elib.uni-stuttgart.de/server/api/core/bitstreams/696824bb-78e4-4377-a4ee-846a1513afd6/content#page=207",
+  "pozn": "Ověřeno na obraze Zontina publikovaného přepisu, ne v rukopisu ms. 465. Zápis neuvádí rodiče ani datum promoce."
+ },
+ {
+  "klic": "j_1556_vitemberk_giller_benes",
+  "druh": "J",
+  "datum": "27. 8. 1556",
+  "nazev": "Vitemberk: univerzitní zápis Beneše Gillera z Opavy",
+  "shrnuti": "V tištěné edici matriky je Beneš (Benedictus) Giller uveden jako Opavan ve skupině z 27. srpna 1556. Za touto skupinou následují zápisy z 31. srpna.",
+  "strana": "s. 320, pravý sloupec, snímek n331",
+  "svazek": "foerstemann_vitebergensis_1841",
+  "odkaz": "https://archive.org/details/bub_gb_DbEOAAAAQAAJ/page/n331/mode/1up?q=Giller",
+  "pozn": "Ověřeno na obraze tištěné edice. Jméno otce a predikát se v řádce neuvádějí."
+ },
+ {
+  "klic": "j_1898_opava_giller_matyas_zukal",
+  "druh": "J",
+  "datum": "1898",
+  "nazev": "Opava: Josef Zukal označuje za Matyášova otce Ezechiela Gillera",
+  "shrnuti": "V domovním soupisu u domu U Zlatého prstenu Zukal označuje lékaře Matyáše za syna Ezechiela a vnuka Beneše. V poznámce odkazuje na opavské zemské desky VIII, fol. 29. Jde o výklad z roku 1898. Tesař po Házovi naopak uvádí Beneše jako Matyášova otce.",
+  "strana": "s. 9, pozn. 3",
+  "svazek": "zukal_oberring_troppau_1898",
+  "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52?page=uuid:80cdd444-64c8-479a-98bb-e9cfb6815117",
+  "pozn": "Přímé svědectví o Zukalově tvrzení. Otcovství vyžaduje ověření v dobovém prameni. Odkaz na fol. 29 následuje až po informaci o Benešovi."
+ },
+ {
+  "klic": "j_1644_opava_giller_matyas_prodej",
+  "druh": "J",
+  "datum": "31. 5. 1644",
+  "nazev": "Opava: Matyáš Giller prodal dům U Zlatého prstenu Johannu Schmiedovi",
+  "shrnuti": "Zukalův domovní soupis uvádí prodej domu s pivovarem a zahradou za 3 500 tolarů. Kupce Johanna Schmieda z Eisenwertu označuje za Matyášova příbuzného. Zápis prodeje v kupních registrech datuje 1. 12. 1656. Vázla na něm mešní fundace z roku 1637.",
+  "strana": "s. 9, hlavní text a pozn. 5",
+  "svazek": "zukal_oberring_troppau_1898",
+  "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52?page=uuid:80cdd444-64c8-479a-98bb-e9cfb6815117",
+  "pozn": "Čteno přímo v Zukalově tisku z roku 1898. Stupeň příbuzenství ani původní znění kupní smlouvy se v soupisu neuvádějí. Poznámka 5 je na připojeném výřezu k záznamu j_1898_opava_giller_matyas_zukal."
  }
 ]

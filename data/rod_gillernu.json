@@ -5509,11 +5509,13 @@
       "vazba": "Lékař v Olomouci, Opavě a Krnově. Otcovství Ignáce je doloženo jeho sňatkem z roku 1662. Benedikta Josefa mezi syny řadí Tesař.",
       "fakta": [
         "V 1. polovině 17. století byl městským lékařem v Olomouci; v Žerotínských rukopisech se uvádí jeho spis o chování za moru (1633) a zpráva o čarodějnických procesech.",
-        "Podle německé Wikipedie se narodil roku 1591, lékařský a filozofický doktorát získal v Padově a dopisoval si s Jakobem Böhmem.",
+        "V matrice německé univerzitní obce artistů v Padově byl 2. 12. 1611 zapsán jako „Matthias Giller a Lilienfeldt Oppaviensis“, tedy z Opavy. Zonta ho v Padově uvádí také roku 1612. Matrika neuvádí datum narození ani promoce. Rok 1591 a padovský lékařský a filozofický doktorát uvádí německá Wikipedie, stejně jako údaj o korespondenci s Jakobem Böhmem.",
+        "Josef Zukal (1898, s. 9, pozn. 3) označuje za Matyášova otce Ezechiela Gillera a za děda Beneše. Tesař (s. 17, pozn. 40) podle Házy a Skopalíka řadí Matyáše přímo mezi Benešovy syny. Jméno Matyášova otce zatím vychází z těchto dvou rozdílných výkladů.",
+        "Beneš Giller, možný děd či otec, se ve vitemberské univerzitní matrice 27. 8. 1556 zapsal jako Opavan. Pohřební kázání na Johanna Kunsche z roku 1681 dokládá jinou větev Ezechielovy rodiny přes jeho dceru Barboru.",
         "Podle Josefa Zukala působil v letech 1629–1630 jako knížecí sudí v Opavě. Roku 1632 u něj na Horním náměstí bydlel kníže Karel Eusebius z Lichtenštejna. Podle Gottlieba Biermanna byl Matyáš členem komise pro navrácení majetku krnovským minoritům.",
         "Roku 1652 sestavil „Matthias Gieller von Lilienfeldt“ kostelní urbář města Opavy.",
         "Dne 7. 4. 1628 doporučil Jiří z Oppersdorfu purkmistrovi Velkého Hlohova lékaře Gullera z Opavy. Mohlo jít o Matyáše nebo Lukáše. Totožnost lékaře i jeho případný nástup zůstávají nejisté.",
-        "Roku 1642 se přestěhoval do Krnova, kde po tchyni zdědil svobodný dům s dvorem; otcovský dům v Opavě prodal roku 1644. Zemřel 1655/1656.",
+        "Roku 1642 se přestěhoval do Krnova, kde po tchyni zdědil svobodný dům s dvorem. Podle Zukala prodal 31. 5. 1644 opavský dům U Zlatého prstenu s pivovarem svému příbuznému Johannu Schmiedovi z Eisenwertu za 3 500 tolarů. Zukal uvádí zápis v trhových registrech dne 1. 12. 1656. Stupeň příbuzenství zůstává otevřený. Matyáš zemřel 1655/1656.",
         "Zukal uvádí manželku Zuzanu z Götzu, dceru Hanse z Götzu a Zuzany rozené Dresslerové. Tesař uvádí Zuzanu z Görtzu a Zuzanu Dresslerovou jako dvě Matyášovy manželky. Mezi syny patřili krnovský lékárník Benedikt Josef a Ignác. Pilnáček zmiňuje také Jana.",
         "V opavské křestní matrice je 12. 6. 1636 zapsán křest Ignáce, syna „D. Matthias …ieller“ a Zuzany (kmotři Daniel Meltzer a Alžběta Anna Kohlisová (?)); první písmeno příjmení má tvar G téhož písaře, jisté to ale není, a „D.“ může znamenat pána (Dominus) i doktora. Roku 1638 je v Opavě dvakrát kmotrem „Matthias G(?)ieller“, jednou spolu s kmotrou z hraběcího rodu Oppersdorffů.",
         "Při sňatku syna Ignáce v Krnově dne 26. 11. 1662 je Matyáš uveden jako zesnulý „H. Matthias giller von Lilienfelt“.",
@@ -5535,6 +5537,18 @@
         }
       ],
       "zdroje": [
+        {
+          "nazev": "C. Zonta, Schlesier an italienischen Universitäten der Frühen Neuzeit (2000), s. 207, heslo 416, padovský zápis č. 1286",
+          "odkaz": "https://elib.uni-stuttgart.de/server/api/core/bitstreams/696824bb-78e4-4377-a4ee-846a1513afd6/content#page=207"
+        },
+        {
+          "nazev": "J. Zukal, Beiträge zur Häuser- und Bürgerchronik des Oberringes von Troppau (1898), s. 9, prodej z roku 1644 a pozn. 3 a 5",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52?page=uuid:80cdd444-64c8-479a-98bb-e9cfb6815117"
+        },
+        {
+          "nazev": "K. E. Förstemann (ed.), Album Academiae Vitebergensis 1502–1560 (1841), s. 320, Beneš Giller",
+          "odkaz": "https://archive.org/details/bub_gb_DbEOAAAAQAAJ/page/n331/mode/1up?q=Giller"
+        },
         {
           "nazev": "J. Zukal, Troppauer Ärztewesen (1910/1911), s. 109"
         },
@@ -5581,6 +5595,10 @@
         }
       ],
       "zaznamy": [
+        "j_1611_padova_giller_matyas",
+        "j_1556_vitemberk_giller_benes",
+        "j_1898_opava_giller_matyas_zukal",
+        "j_1644_opava_giller_matyas_prodej",
         "j_1681_schmettau_kunsch_giller",
         "j_1635_hf_matthias_gieller_lilienfeld_opava",
         "o_1662_krnov_giller_ignac_lilienfeld"

@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Vojenská stopa k Christophovi a účetní prameny pro Bor a Býchory (č. 1224–1232)
+
+- **Christoph.** V lednu 1620 je Jan z Vrbna, pán na Bruntále, doložen v Prešpurku jako zmocněnec Fridricha Falckého. Pokyn k žoldu v Opavě z 29. 5. 1620 jmenuje Speische Regiment. K hejtmanovi Gillerovi z 7. 5. 1637 jsme upřesnili vídeňský kart. 58 a možný účetní protějšek GB 336. Originál příkazu a křestní jméno hledáme dál. Samostatný Giller z roku 1647 se nesmí automaticky ztotožnit. Mülverstedtova s. 82 nepotvrzuje rok 1654.
+- **Bílčice.** V oderském urbáři 1650 podle Rollederova tisku je rychtářem Hynčic u Vražného Andreas Kuntschig. Je vodítkem k prověření pozdější domácnosti Mariny. Pro rok 1672 hledáme další doklad, nejbližší určený urbář je Vs Odry inv. 9 z roku 1683.
+- **Fundace.** Glätzlův seznam fundátorů je v Cerr II č. 122c na fol. 377–380. Pro Karlových 300 zlatých je nový konkrétní pramen kniha kostelních účtů MZA E 5, Knihy a rukopisy č. 9, od 27. 2. 1730. Zatím z citace a katalogu, obsahy k donaci nečteny.
+- **Maximilián a Josef.** Celá rustikální rubrika Bobnic 1748 na fol. 31–32 neuvádí Gillera, Stumpfa ani samostatně Bor. Pro služební bydliště potřebujeme panský účet nebo personální doklad. Všech pět inventárních odkazů České státní účtárny na Kolín a Poděbrady je pozdějších než Josefův nástup. Dřívější lesní a hospodářská řada se hledá v patrimoniálním archivu Kolína.
+
+[Zpráva, přesné rozsahy a další postup](badani/2026-12-03-vojenska-stopa-bobnice/README.md).
+
 ## ★ 3. 12. 2026 – Dvorečtí a zatím nezařazení Gillerové (č. 1213–1223)
 
 - **Dvorce.** Kupní kniha DGS 005119867, sn. 206–207, výslovně dokládá převod domu z Christiana staršího na jeho syna Franze Ignatze dne 10. 7. 1710. Na sn. 209 jsou roku 1718 Christian mladší a Franz Ignatz vlastní bratři. Franz Ignatz přibyl na hlavním stromě.

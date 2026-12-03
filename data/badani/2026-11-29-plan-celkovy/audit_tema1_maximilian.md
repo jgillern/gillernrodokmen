@@ -698,3 +698,8 @@ Přednost má Maximiliánova služba a domácnost před Borem. Nově doložen ad
 
 - Hoffinanz 1212 1747 *Ra*, pg 389–392 celý, 1211 pg 262 a 269–270 (fol. 275v–276r, 282v–284r) bez cíle. Přímý spis H4/H6 a kopiář 382 bez nového obrazu.
 - Účty Sušice 1787 obsahují opisy fasí podle Lhotáka, pozn. 165. Pro Josefa sledovat místní účetní či podací protějšek. GStA spor 1748 stále jen z karty, veřejné soudní pomůcky bez konkrétní paralelní jednotky. [Rozsah a odkazy](../2026-12-03-cerroni-bilcice-bor/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1230–1231)
+
+- NA NAD 54 pom. 152, inv. a kniha 16, sn. 3, 35–36, rustikální Bobnice 1748. Oddíl přečten celý. Bez Gillera, Stumpfa a samostatného Boru. Poděbradské spisy č. 719 a fasse č. 788 jsou ze starší citace, obrazy nečteny. Dál dominikální a služební doklad k Boru.
+- NA NAD 214 pom. 680/00, rejstřík sn. 382 a 387, všechny odkazy sn. 210, 266, 288, 290 a 296 obrazově čteny. Poděbrady inv. 2161 kart. 443 začínají 1795. Pro nástup a Josefovu fasi se vrátit k účtům velkostatku Kolín, jejich typ je doložen Volfem s. 130. [Zpráva](../2026-12-03-vojenska-stopa-bobnice/README.md)

@@ -584,3 +584,11 @@ Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílč
 - Oprava G 12 NAD 604, Cerr I, č. 39, kart. 40. Fol. 182r–v = sn. 192–193. Dvě různá podání o Ferdinandovi II. a III. Válečná stopa je doložená jako starší podání, konkrétní filiace a akt povýšení otevřené. Rok 1654 bez doložené citace.
 - Fundace E 5 E5-673-O2-162 znovu přečtena, nejmenovaný zesnulý bratr je pravděpodobně Franz Philipp. Nově určitelný Glätzlův deník a Cerroniho seznam fundátorů.
 - Bílčice 5933 W208–293 sondy datované převážně do 18. století. W100–141 a W147–149 jen nadpisově, W145–146 přehled a sondy, W142–144 podrobně. Pro věno před 1646 a Lorentzovy dědice jít podle staré vrstvy. Sign. 5932 sn. 14, fol. 13v, Rosina a Georg K[o/e]lschÿ, Heinßdorf. [Rozsah, přepisy a zdroje](../2026-12-03-cerroni-bilcice-bor/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1224–1229 a 1232)
+
+- Acta publica III s. 48–50, 53–54, 87–88, 91–93 a VI s. 146 a 165–166, textová vrstva. Jan z Vrbna v lednu 1620 jako vyslanec, Speische Regiment u opavského žoldu v květnu. Pro 1626 Heinrich Geißler. Bruntálského Gillera žádná z těchto částí nejmenuje.
+- Ke Gillerovi z května 1637 zpřesněny ÖStA KA HKR Hauptreihe kart. 58 a účetní GB 336. Karty bez čtených obrazů. Výskyt 1647 HKR 297 fol. 170v je samostatná jmenovka. Corrigendum ke zprávě z 29. 11., jejíž tvrzení o jediném Gillerovi v letech 1618–1647 bylo příliš široké.
+- Mülverstedt 1906 s. 82 a tab. 69 přímo čteny. Spojení rodů je odvozeno z Ledebura. Rok 1654 stojí na sousední s. 83 pod Glaubitz. Repertář AP Wrocław 82/167/0/1/8 prověřen jen katalogově.
+- Fundace, Cerr II 122c kart. 226 fol. 369–375 a 377–380 mají přímé katalogové karty. Nová stopa k účtování 300 zl. v MZA E 5, Knihy a rukopisy č. 9. Obrazy knihy a příslušných listů Glätzlova deníku nebyly v tomto kole otevřeny. [Rozsahy a odkazy](../2026-12-03-vojenska-stopa-bobnice/README.md)
+- Hynčice u Vražného v oderském urbáři 1650 podle Rolledera, s. 207–209, obrazová četba. Andreas Kuntschig rychtář, příjmení Kuntschig a Schwiertlig v soupisu. K bílčické Marině zůstává identita otevřená, další konkrétní urbář je z roku 1683 (Vs Odry inv. 9), bez čtených obrazů.

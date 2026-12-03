@@ -2771,7 +2771,7 @@
     "svazek": "goldberg_katolicke_krty_1822_1833",
     "strana": "snímek 51, položka č. 27, třetí zápis",
     "odkaz": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/e732a9a1cd333888868f209afb13066d19eb971b9e10f21722fa5849fe3d0030",
-    "pozn": "Katolická matrika. Oswald byl v úmrtním zápisu z roku 1897 uveden jako evangelík. Zkratka mezi oběma lehnickými jmény je nejistá. Obraz viz digitální archiv.",
+    "pozn": "Katolická matrika. Oswald byl v úmrtním zápisu z roku 1897 uveden jako evangelík. Zkratka mezi oběma lehnickými jmény je nejistá. K záznamu byl doplněn výřez z originálu.",
     "shrnuti": "Friedrich Benno Alexander Wilhelm Oswald se narodil v Goldbergu 17. 9. 1828 v půl jedenácté dopoledne a farář Schramm jej pokřtil 9. 10. 1828. Otec svobodný pán Moritz Eduard Alexander von Giller byl majitelem poplužního dvora. Matka je zapsána jako Henriette Dorothea rozená Hincke. U kmotrů jsou uvedeni major ve výslužbě svobodný pán von Giller a pruský poručík Carl Friedrich Wilhelm von Giller, oba z Lehnice, dále měšťan a obchodník s kůžemi Friedrich Hincke a Ernestine Ebertová."
   },
   {
@@ -6215,8 +6215,8 @@
   "klic": "n_1778_glatz_giller_johannes_carolus_petrus",
   "druh": "N",
   "datum": "15. 8. 1778",
-  "nazev": "Křest Johannese Carola Petra Gillera v hrabství Kladsko",
-  "shrnuti": "Rejstřík uvádí narození 13. 8. a křest 15. 8. 1778. Rodiče jsou zapsáni jako Baron Johann Christoph Giller a Johanna Wihanin. Původní místní údaj v rejstříku uvádí hrabství Kladsko. Přesná farnost čeká na přečtení originálu.",
+  "nazev": "Křest Johannese Carola Petra Gillera v katolické farnosti Kladsko",
+  "shrnuti": "Podle indexu narozen 13. 8. a pokřtěn 15. 8. 1778. Rodiče jsou zapsáni jako Baron Johann Christoph Giller a Johanna Wihanin. Film patří katolické farnosti města Kladska. Bydliště rodičů a případné další údaje čekají na originál.",
   "strana": "DGS 007998280, sn. 162, indexovaná položka DNPS-8DN2",
   "svazek": "fs_glatz_7998280",
   "odkaz": "https://www.familysearch.org/ark:/61903/1:1:DNPS-8DN2",
@@ -6237,44 +6237,143 @@
   "klic": "z_1804_liegnitz_giller_johann_christoph",
   "druh": "Z",
   "datum": "26. 6. 1804",
-  "nazev": "Úmrtí Johanna Christopha von Giller, dědičného pána na Kulmikau",
-  "shrnuti": "Dne 26. 6. zemřel v Lehnici Johann Christoph svobodný pán von Giller, dědičný pán na Kulmiken u Stínavy, vyčerpáním ve věku 52 let a jednoho měsíce.",
+  "nazev": "Úmrtí Johanna Christopha von Gillern, dědičného pána na Kulmikau",
+  "shrnuti": "Dne 26. června zemřel v Lehnici Johann Christoph svobodný pán von Gillern, dědičný pán na Kulmikau u Stínavy, vyčerpáním ve věku 52 let a jednoho měsíce.",
   "strana": "s. 95, Todesfälle, Im Junius, zápis k 26. červnu",
   "svazek": "tisk_provinzialblaetter_1804_07",
-  "odkaz": "https://sbc.org.pl/Content/10805/PDF/i4002-1804-07-0001.pdf",
-  "pozn": "Dobové oznámení, dříve citované v deníku č. 1417. Přepis podle digitální textové vrstvy, výřez obrazu se nepodařilo získat."
+  "odkaz": "https://sbc.org.pl/Content/10805/PDF/i4002-1804-07-0001.pdf#page=97",
+  "pozn": "Ověřeno na sn. 97. Tištěný pravopis je Gillern a Kulmikau."
  },
  {
   "klic": "n_1805_liegnitz_hayn_constancie_emma",
   "druh": "N",
   "datum": "7. 11. 1805",
-  "nazev": "Narození Constancie Emmy Cajarey Augusty Haynové v Lehnici",
-  "shrnuti": "Dne 7. 11. 1805 se v Lehnici narodila Constancie Emma Cajarea Augusta, dcera lékaře Hayna a ženy rozené von Gillern. Její křest a křestní jména rodičů zatím neznáme.",
+  "nazev": "Narození Constantie Emmy Cäsarey Augusty Haynové v Lehnici",
+  "shrnuti": "Dne 7. listopadu 1805 se v Lehnici narodila Constantie Emma Cäsarea Augusta, dcera doktorovy manželky Haynové rozené von Gillern.",
   "strana": "s. 590, Geburten, listopad, Töchter. Die Frauen",
   "svazek": "tisk_provinzialblaetter_1805_12",
   "odkaz": "https://sbc.org.pl/Content/20196/PDF/i4002-1805-12-0001.pdf#page=82",
-  "pozn": "Oznámení přečteno z digitální textové vrstvy. Přesný pravopis křestních jmen čeká na obraz. Výřez se nepodařilo získat."
+  "pozn": "Dobové oznámení narození, zkontrolován sn. 82. Křestní jména rodičů a křestní zápis zatím neznáme."
  },
  {
   "klic": "j_1809_kulmikau_gillern_leopold_von_hahn",
   "druh": "J",
   "datum": "12. 1809",
-  "nazev": "Plnoletost Leopolda von Gillern a jeho sestry von Hahn",
-  "shrnuti": "Poručík Leopold von Gillern od 1. braniborského kyrysnického pluku a jeho sestra, paní von Hahn v Lehnici, jsou pozůstalými po zesnulém baronovi von Gillern na Gulmitzau. Získali povolení k předčasné plnoletosti. Křestní jméno zesnulého v oznámení chybí.",
+  "nazev": "Plnoletost Leopolda von Gillern a jeho sestry von Hayn",
+  "shrnuti": "Pozůstalí po zesnulém baronovi von Gillern na Culmickau, poručík Leopold od 1. braniborského kyrysnického pluku a jeho sestra paní von Hayn v Lehnici, obdrželi předčasné zplnoletnění.",
   "strana": "s. 563, Gnadenbezeugung",
   "svazek": "tisk_provinzialblaetter_1809_12",
   "odkaz": "https://sbc.org.pl/Content/16557/PDF/i4002-1809-12-0001.pdf#page=75",
-  "pozn": "Vydáno v prosinci 1809, den rozhodnutí neuveden. Digitální textová vrstva, výřez obrazu se nepodařilo získat. Zpráva z roku 1804 označuje majitele Kulmikau za Johanna Christopha."
+  "pozn": "Ověřeno na sn. 75. Tisk uvádí Hayn a Culmickau. Křestní jméno zesnulého a míru příbuzenství tisk neuvádí. Oznámení vyšlo v prosinci 1809, den rozhodnutí neuveden."
  },
  {
   "klic": "z_1823_liegnitz_hayn_lekar",
   "druh": "Z",
   "datum": "4. 12. 1823",
   "nazev": "Úmrtí lékaře Hayna v Lehnici",
-  "shrnuti": "Lehnický doktor medicíny Hayn zemřel ve věku 48 let. V oznámení je uveden pod 4. prosincem. Křestní jméno ani manželku tisk nejmenuje.",
+  "shrnuti": "V Lehnici zemřel doktor medicíny Hayn ve věku 48 let. Uveden je pod 4. prosincem. Příčina úmrtí je označena jako nervová slabost.",
   "strana": "s. 597, Todesfälle, Im December",
   "svazek": "tisk_provinzialblaetter_1823_12",
   "odkaz": "https://sbc.org.pl/Content/22449/PDF/i4002-1823-12-0001.pdf#page=87",
-  "pozn": "Digitální textová vrstva, výřez obrazu se nepodařilo získat. Totožnost s otcem z roku 1805 je pravděpodobná podle povolání a města, samostatný jmenný doklad však chybí."
+  "pozn": "Ověřeno na sn. 87. Totožnost s lékařem zmíněným roku 1805 je pravděpodobná, křestní jména chybějí."
+ },
+ {
+  "klic": "n_1752_rettkau_giller_johann_christoph",
+  "druh": "N",
+  "datum": "5. 6. 1752",
+  "nazev": "Křest Johanna Christopha von Giller z Rettkau",
+  "shrnuti": "Dne 5. června 1752 byl kolem páté hodiny odpoledne v Hochkirchu pokřtěn novorozený syn barona Josepha von Giller, dědičného pána na Rettkau, a jeho ženy Franciscy rozené von Ostischau (Osteschau). Jména dítěte jsou Joann Cristoph, Joseph, Maria, Ernestus, Nepomucenus, Nicolaus, Bonifacius a Antonius. Mezi kmotry jsou Carl Joseph von Giller, hrabě Ernestus Julius von Gellhorn a Josepha von Giller, patrně rozená von Fellner.",
+  "strana": "D 1420, DGS 008246290, sn. 319, s. 628 vpravo, poslední zápis",
+  "svazek": "hochkirch_d1420_8246290",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-G32X-B?i=318&lang=en",
+  "pozn": "Rok 1752 je v záhlaví s. 618 (sn. 314). Křestní datum je jisté, čas narození zápis výslovně neuvádí. Ve starších křtech téže domácnosti je otec výslovně Franz Joseph. Čtení u kmotry Josefy a u jména křtícího označeno (?)."
+ },
+ {
+  "klic": "j_1715_liegnitz_giller_carl_akademie",
+  "druh": "J",
+  "datum": "1715–1717",
+  "nazev": "Carl von Giller, lehnická rytířská akademie",
+  "shrnuti": "Carl von Giller z Lehnického knížectví nastoupil roku 1715 ve věku 17 let a odešel roku 1717. Bydliště rodičů a přesnou obec edice neuvádí.",
+  "strana": "s. 53, č. 97",
+  "svazek": "bsb_wendt_lehnice_1893",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11494262_00053/full/full/0/default.jpg",
+  "pozn": "Přečten obraz publikované edice. Opakovací značky ponechány v přepisu a vyloženy v českém textu."
+ },
+ {
+  "klic": "j_1728_liegnitz_giller_joseph_anton_akademie",
+  "druh": "J",
+  "datum": "1728–1729",
+  "nazev": "Joseph Anton von Giller, lehnická rytířská akademie",
+  "shrnuti": "Katolík Joseph Anton von Giller, ročník 1710, navštěvoval akademii 1728–1729. Rodové sídlo je v edici nejisté jako „Rätcke [?]“. Může jít o Rettkau.",
+  "strana": "s. 58, č. 274",
+  "svazek": "bsb_wendt_lehnice_1893",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11494262_00058/full/full/0/default.jpg",
+  "pozn": "Přečten obraz publikované edice. Opakovací značky ponechány v přepisu a vyloženy v českém textu."
+ },
+ {
+  "klic": "j_1766_liegnitz_giller_johann_akademie",
+  "druh": "J",
+  "datum": "1766–1769",
+  "nazev": "Johann svobodný pán von Giller, lehnická rytířská akademie",
+  "shrnuti": "Katolík Johann svobodný pán von Giller byl při nástupu roku 1766 čtrnáctiletý. Edice uvádí rodové sídlo „Gretgau“ v Hlohovském knížectví, odchod roku 1769 a Kleistovy husary č. 1. Křest Johanna Christopha v Rettkau v červnu 1752 odpovídá věku i kraji.",
+  "strana": "s. 68, č. 630",
+  "svazek": "bsb_wendt_lehnice_1893",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11494262_00068/full/full/0/default.jpg",
+  "pozn": "Přečten obraz publikované edice. Opakovací značky ponechány v přepisu a vyloženy v českém textu."
+ },
+ {
+  "klic": "j_1770_liegnitz_giller_carl_joseph_akademie",
+  "druh": "J",
+  "datum": "1770",
+  "nazev": "Carl Joseph von Giller z Rettkau, lehnická rytířská akademie",
+  "shrnuti": "Katolík Carl Joseph von Giller z Rettkau v Hlohovském kraji byl na akademii roku 1770 v devatenácti letech. Jméno, místo i věk souhlasí s křtem z 21. 3. 1751.",
+  "strana": "s. 69, č. 662",
+  "svazek": "bsb_wendt_lehnice_1893",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11494262_00069/full/full/0/default.jpg",
+  "pozn": "Přečten obraz publikované edice. Opakovací značky ponechány v přepisu a vyloženy v českém textu."
+ },
+ {
+  "klic": "j_1775_liegnitz_giller_leopold_akademie",
+  "druh": "J",
+  "datum": "1775–1778",
+  "nazev": "Leopold svobodný pán von Giller z Rettkau, lehnická rytířská akademie",
+  "shrnuti": "Katolík Leopold svobodný pán von Giller z Rettkau nastoupil roku 1775 ve věku 21 let a odešel roku 1778. Rok narození vychází přibližně na 1753–1754.",
+  "strana": "s. 71, č. 704",
+  "svazek": "bsb_wendt_lehnice_1893",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11494262_00071/full/full/0/default.jpg",
+  "pozn": "Přečten obraz publikované edice. Opakovací značky ponechány v přepisu a vyloženy v českém textu."
+ },
+ {
+  "klic": "j_1809_liegnitz_giller_carl_akademie",
+  "druh": "J",
+  "datum": "1809–1812",
+  "nazev": "Carl svobodný pán von Giller z Hlohova, lehnická rytířská akademie",
+  "shrnuti": "Katolík Carl svobodný pán von Giller, ročník 1793, rodové sídlo Hlohov, studoval 1809–1812. Hvězdička podle vysvětlivky potvrzuje jeho přítomnost na Velikonoce 1811.",
+  "strana": "s. 79, č. 992",
+  "svazek": "bsb_wendt_lehnice_1893",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11494262_00079/full/full/0/default.jpg",
+  "pozn": "Přečten obraz publikované edice. Opakovací značky ponechány v přepisu a vyloženy v českém textu."
+ },
+ {
+  "klic": "z_1793_kulmikau_gillern_johanne_augustine",
+  "druh": "Z",
+  "datum": "3. 11. 1793",
+  "nazev": "Úmrtí Johanny Augustiny Barbary Caroliny von Gillern z Kulmikau",
+  "shrnuti": "Dne 3. listopadu zemřela nejmladší dcera barona von Gillern z Kulmikau na Stínavsku, Johanne Augustine Barbara Caroline, ve věku 3 let a 5 měsíců. Příčina je „am Friesel“ (dobové označení horečky s vyrážkou). Přibližné datum narození je červen 1790.",
+  "strana": "s. 463, sken 91, v listopadovém oddílu",
+  "svazek": "tisk_provinzialblaetter_1793_11",
+  "odkaz": "https://www.sbc.org.pl/Content/3301/PDF/i4002-1793-11-0001.pdf?handler=pdf#page=91",
+  "pozn": "Otec je v tisku uveden bez křestních jmen. Záznam neuvádí místo narození dítěte."
+ },
+ {
+  "klic": "j_1778_kladskych_gillern_granatnicky_prapor",
+  "druh": "J",
+  "datum": "12. 9. 1778",
+  "nazev": "Granátnický prapor von Gillern v Kladsku",
+  "shrnuti": "Dobové noviny zaznamenávají granátnický prapor von Gillern v úseku mezi Reinerz (Duszniki-Zdrój) a Lewin (Lewin Kłodzki). Prapor tehdy vedl Ernst Heinrich von Gillern. Zpráva neuvádí Johanna Christopha.",
+  "strana": "č. 107, s. 1022, sn. 2",
+  "svazek": "tisk_schlesische_zeitung_1778_107",
+  "odkaz": "https://bibliotekacyfrowa.pl/Content/45747/PDF/directory.pdf#page=2",
+  "pozn": "Místo uváděné v zářijové zprávě je v kladském hrabství. Přepis výňatku."
  }
 ]

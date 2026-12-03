@@ -6730,5 +6730,172 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1752_rettkau_giller_johann_christoph": {
+  "boxes": [
+   [
+    0.015,
+    0.025,
+    0.982,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": "Poslední zápis s. 628. Začíná „Von Rettkau den 5. Junÿ“. Rodiče a kmotři v dolní polovině."
+ },
+ "j_1715_liegnitz_giller_carl_akademie": {
+  "boxes": [
+   [
+    0.015,
+    0.11,
+    0.985,
+    0.44
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek č. 97."
+ },
+ "j_1728_liegnitz_giller_joseph_anton_akademie": {
+  "boxes": [
+   [
+    0.015,
+    0.66,
+    0.985,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek č. 274."
+ },
+ "j_1766_liegnitz_giller_johann_akademie": {
+  "boxes": [
+   [
+    0.015,
+    0.23,
+    0.985,
+    0.57
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek č. 630."
+ },
+ "j_1770_liegnitz_giller_carl_joseph_akademie": {
+  "boxes": [
+   [
+    0.015,
+    0.29,
+    0.985,
+    0.58
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek č. 662."
+ },
+ "j_1775_liegnitz_giller_leopold_akademie": {
+  "boxes": [
+   [
+    0.015,
+    0.3,
+    0.985,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek č. 704."
+ },
+ "j_1809_liegnitz_giller_carl_akademie": {
+  "boxes": [
+   [
+    0.015,
+    0.33,
+    0.985,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek č. 992."
+ },
+ "z_1793_kulmikau_gillern_johanne_augustine": {
+  "boxes": [
+   [
+    0.022,
+    0.119,
+    0.982,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1804_liegnitz_giller_johann_christoph": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.996,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1805_liegnitz_hayn_constancie_emma": {
+  "boxes": [
+   [
+    0.011,
+    0.28,
+    0.97,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1809_kulmikau_gillern_leopold_von_hahn": {
+  "boxes": [
+   [
+    0.018,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1823_liegnitz_hayn_lekar": {
+  "boxes": [
+   [
+    0.01,
+    0.49,
+    0.991,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1778_kladskych_gillern_granatnicky_prapor": {
+  "boxes": [[0.008, 0.05, 0.99, 0.94]],
+  "status": "ok",
+  "note": "Spodek prvního sloupce."
+ },
+ "n_1828_goldberg_giller_oswald": {
+  "boxes": [
+   [
+    0.002,
+    0.03,
+    0.548,
+    0.995
+   ],
+   [
+    0.783,
+    0.02,
+    0.96,
+    0.37
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 27 a jeho pozdější poznámky. Kmotři jsou v dolní polovině textového sloupce."
  }
 }

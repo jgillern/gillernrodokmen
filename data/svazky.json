@@ -2155,11 +2155,11 @@
   "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10990640"
  },
  "fs_glatz_7998280": {
-  "archiv": "FamilySearch, sbírka 4110912, DGS 007998280",
+  "archiv": "FamilySearch, sbírka 4110912, FHL 1048564, DGS 007998280",
   "portal": "FamilySearch",
-  "svazek": "Hrabství Kladsko, křestní rejstřík",
+  "svazek": "Glatz (KrSt. Glatz), katolické křty 1776–1779",
   "popis": "Křest z roku 1778 indexován ke snímku 162. FamilySearch uvádí přístup ke snímku ve středisku.",
-  "url": "https://www.familysearch.org/en/search/record/results?q.filmNumber=007998280"
+  "url": "https://www.familysearch.org/en/search/catalog/koha:312902?filmNumber=007998280"
  },
  "fs_liegnitz_garnison_72112": {
   "archiv": "Evangelische Kirche, Garnisongemeinde Liegnitz a Infanterie-Regiment 43, FHL 72112, DGS 102469345",
@@ -2195,5 +2195,26 @@
   "svazek": "Schlesische Provinzialblätter, prosinec 1823",
   "popis": "Digitalizovaný dobový tisk.",
   "url": "https://sbc.org.pl/Content/22449/PDF/i4002-1823-12-0001.pdf#page=87"
+ },
+ "bsb_wendt_lehnice_1893": {
+  "archiv": "Bayerische Staatsbibliothek, Bavar. 1233 i-1, bsb11494262",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Georg Wendt, Geschichte der Königlichen Ritter-Akademie zu Liegnitz I (1893), Auszug aus der Zöglings-Matrikel 1708–1810",
+  "popis": "Vydaný výtah ze školní matriky. Hlavičky rozlišují věk a ročník narození. U některých let Wendt čerpal ze staršího opisu.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb11494262"
+ },
+ "tisk_provinzialblaetter_1793_11": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, listopad 1793",
+  "popis": "Digitální předloha dobového tisku.",
+  "url": "https://www.sbc.org.pl/Content/3301/PDF/i4002-1793-11-0001.pdf?handler=pdf#page=91"
+ },
+ "tisk_schlesische_zeitung_1778_107": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. 107, 12. 9. 1778",
+  "popis": "Dobový tisk.",
+  "url": "https://bibliotekacyfrowa.pl/Content/45747/PDF/directory.pdf#page=2"
  }
 }

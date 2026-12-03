@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Prusické oddavky a prameny k Hynčicím (č. 1277–1286)
+
+- **Maximilián a Johanna.** V obou řadách prusických oddavek 1746–1749 DGS 008245413 v čitelných zápisech bez shody. Na pravých sn. 192 a 194 jsou části jmen vybledlé. Sn. 425 ve skutečnosti patří roku 1744. Obě konfese v knize. Nový katalogový cíl je Powidzko.
+- **Josef.** Kácov 06, běžné křty 11. 1. 1746 až 2. 2. 1747 a nemanželské křty 1744–1749 bez hledané rodiny. U jiných dětí je doložen myslivec Josef Mindich z Kobláska. Bobnická kronika začíná rokem 1757, nástup před lednem 1750 nepokrývá.
+- **Hynčice a Bartschové.** Vizitace 1666 potvrzuje starší farní knihu křtů, oddavek a pohřbů v Hynčicích u Albrechtic. Dvě dříve vytipované gruntovnice patří Hynčicím nad Moravou, jak dokládají jejich titulní karty. Pro albrechtické Hynčice zpřesněny jezuitské prameny v Opavě a Opolí. Christophův otec zůstává neznámý.
+- **Povýšení.** Červnový a říjnový oddíl vratislavského sněmovního rejstříku roku 1732 neobsahují rodové povýšení ani oznámení o vojenské službě děda. Dále kancelářské a intimační písemnosti.
+
+[Zpráva, přepisy, rozsahy a výřezy](badani/2026-12-03-prusice-hyncice/README.md).
+
 ## ★ 3. 12. 2026 – Erb z Gillernů (č. 1273–1276)
 
 - **Vyobrazení.** Karel Josef má v barevném náhledu 1721 jednu přilbu a roku 1726 dva klenoty známé i z baronské podoby. Čtvrcený štít z roku 1726 ještě nemá srdeční štítek. V témže spise je i náčrt s hlavami v polích a orlem uprostřed.

@@ -6076,5 +6076,125 @@
   ],
   "status": "ok",
   "note": "Jméno Karla z Rache"
+ },
+ "j_1710_dvorce_giller_frantz_ignatz_koupe": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1718_dvorce_giller_christian_frantz_bratri": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1732_dvorce_giller_frantz_splatka": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1715_dvorce_giller_pohledavky": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1715_dvorce_theisner_christianus": {
+  "boxes": [
+   [
+    0.014,
+    0.401,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1715_karlovec_giller_moller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1716_dvorce_giller_johanna_theresia": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1731_dvorce_giller_joannes_benedict": {
+  "boxes": [
+   [
+    0.1,
+    0.432,
+    0.98,
+    0.675
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1863_wolny_dvorce_giller_johann_karl": {
+  "boxes": [
+   [
+    0.015,
+    0.203,
+    0.99,
+    0.874
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1830_poznan_gillern_maj": {
+  "boxes": [
+   [
+    0.018,
+    0.737,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

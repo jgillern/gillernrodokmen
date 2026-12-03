@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dvorečtí a zatím nezařazení Gillerové (č. 1213–1223)
+
+- **Dvorce.** Kupní kniha DGS 005119867, sn. 206–207, výslovně dokládá převod domu z Christiana staršího na jeho syna Franze Ignatze dne 10. 7. 1710. Na sn. 209 jsou roku 1718 Christian mladší a Franz Ignatz vlastní bratři. Franz Ignatz přibyl na hlavním stromě.
+- **Další kandidáti.** Carl a Andreas se vracejí v účtech Christianových nemovitostí. Karel švec je silný kandidát na ztotožnění s Carlem z účtů. Rosina je roku 1715 přímo doložena jako manželka Andrease. Pro rodinu Francisca Leopolda s Elisabeth je konkrétním cílem dohledat převod domu č. 31 a porovnat ho s domem Gottfrieda Lessera a domem Franze Ignatze.
+- **Poznaň.** Sňatek malíře Josepha Eduarda Gillerna a Anny Majové dne 23. 11. 1830 doložen z obrazu přehledu sv. Markéty, 53/3459/0/2/3, sn. 8, č. 62. Bydleli v Chwaliszewu. Rodiče vyžadují další doklad.
+- **Rettkau a Hammer.** Dominiku lze zkoušet napojit přes manžela Marie Antonie von Rüffer a přesně dokumentovanou držbu Rettkau. Franze Antona prověřovat podle dochované služby v pluku č. 15 a jeho rodiště zapsaného jako Hammer.
+
+[Přehled obou skupin, přepisy, výřezy a další postup](badani/2026-12-03-nezarazeni-gillerove/README.md).
+
 ## ★ 3. 12. 2026 – Cerroniho dvě podání, šternberská fundace a starší Bílčice
 
 - Heslo „v. Giller Freyherrn“ je **MZA G 12**, sn. 192–193 (dříve G 10 č. 48/2). Válečné podání fol. 182r není doložením otce rychtáře. Fol. 182v má správnou posloupnost rychtáře a synů, povýšení za Ferdinanda III. uvádí bez roku. Údaj 1654 zůstává bez ověřeného prvozdroje.

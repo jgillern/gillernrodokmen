@@ -2153,5 +2153,47 @@
   "svazek": "Goldberg, římskokatolická farnost, Taufregister 1822–1833",
   "popis": "86 snímků. Oswaldův křest je na snímku 51, položka 27.",
   "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10990640"
+ },
+ "fs_glatz_7998280": {
+  "archiv": "FamilySearch, sbírka 4110912, DGS 007998280",
+  "portal": "FamilySearch",
+  "svazek": "Hrabství Kladsko, křestní rejstřík",
+  "popis": "Křest z roku 1778 indexován ke snímku 162. FamilySearch uvádí přístup ke snímku ve středisku.",
+  "url": "https://www.familysearch.org/en/search/record/results?q.filmNumber=007998280"
+ },
+ "fs_liegnitz_garnison_72112": {
+  "archiv": "Evangelische Kirche, Garnisongemeinde Liegnitz a Infanterie-Regiment 43, FHL 72112, DGS 102469345",
+  "portal": "FamilySearch",
+  "svazek": "Kirchenbuch, 1745–1944. Lehnice, 43. pěší pluk.",
+  "popis": "Na filmu 72112 jsou křty 1775–1806 a oddavky 1776–1802. Jmenný rejstřík je dostupný, snímky vyžadují zvláštní přístup.",
+  "url": "https://www.familysearch.org/en/search/catalog/104240"
+ },
+ "tisk_provinzialblaetter_1804_07": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, červenec 1804",
+  "popis": "Digitalizovaný dobový tisk.",
+  "url": "https://sbc.org.pl/Content/10805/PDF/i4002-1804-07-0001.pdf"
+ },
+ "tisk_provinzialblaetter_1805_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, prosinec 1805",
+  "popis": "Digitalizovaný dobový tisk.",
+  "url": "https://sbc.org.pl/Content/20196/PDF/i4002-1805-12-0001.pdf#page=82"
+ },
+ "tisk_provinzialblaetter_1809_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, prosinec 1809",
+  "popis": "Digitalizovaný dobový tisk.",
+  "url": "https://sbc.org.pl/Content/16557/PDF/i4002-1809-12-0001.pdf#page=75"
+ },
+ "tisk_provinzialblaetter_1823_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, prosinec 1823",
+  "popis": "Digitalizovaný dobový tisk.",
+  "url": "https://sbc.org.pl/Content/22449/PDF/i4002-1823-12-0001.pdf#page=87"
  }
 }

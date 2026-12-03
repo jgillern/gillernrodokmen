@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Lehnice, Kulmikau a Kladsko (č. 1418–1422)
+
+- **Kulmikau.** Gillernové získali statek roku 1785, v červnu 1804 je držitelem Johann Christoph. Jeho pravděpodobné děti Leopold a paní von Hahn v Lehnici jsou mezi pozůstalými roku 1809. Přesná data bydliště a převodu statku čekají na další doklady.
+- **Lehnice.** V roce 1805 se lékaři Haynovi a jeho ženě rozené von Gillern narodila dcera Constancie Emma Cajarea Augusta. Matka je pravděpodobně paní von Hahn z roku 1809. Sňatek a pohřeb lékaře v prosinci 1823 jsou cílem pro její jméno a rodiče.
+- **Křestní rejstříky.** Sofiin křest roku 1797 náleží lehnickému 43. pěšímu pluku. V Kladsku je roku 1778 doložen v indexu další Johann Christoph Giller s Johannou Wihanin. Domácnosti jsou přidány do „Zatím nezařazených“. [Výsledek](badani/2026-12-03-lehnice-kulmikau/README.md)
+
 ## ★ 3. 12. 2026 – Oswaldův křest a lehnické kmotrovství (č. 1414–1416)
 
 - Katolická matrika v Goldbergu potvrzuje Oswaldovy rodiče Moritze Eduarda Alexandra a Henriettu Dorotheu rozenou Hincke a uvádí dva Gillerny z Lehnice u kmotrů. Stupeň příbuzenství zůstává otevřený.

@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Vidnava, Křečkov a vlastní Josefova stopa
+
+Č. 1396–1399 doplňují písemné svědectví o Křečkově z roku 1792, jehož text může datovat Maximiliánovu přítomnost jen při jmenovité zmínce, a kontrolu vidnavského pohřbu Kornteuera s rozporem Johann George a Johann Baptist. Smlouva C-27-10 z roku 1746 přímo uvádí Johann Baptistu, převod 1749 už má Weydingera. Chybí písemnost, která doloží, kdo po Baptistovi dům převzal. Vidnavské oddavky DGS 005398337 sn. 33–44 od XI/1746 do 23. 1. 1750 bez hledaných snoubenců. Nová četba městských křtů kolem otce v Brandýse a Staré Boleslavi 1784–1786 nepřidala záznam o Josefovi. Oba věkové odhady narození zůstávají otevřené. [Prameny a jejich dopad](../2026-12-03-vidnava-kreckov-a-razova/README.md)
+
 Bäuer je na Hammeru přímo doložen 1736 a 1739, Geÿger roku 1746. Pruská ročenka k 1748 jmenuje Maximiliánova otce a berlínský spor má dědice bez jmen. Sestřin sňatek je doklad rodiny v Krehlau, z čitelných svědků nelze rozhodnout o Maximiliánově účasti. Převzaté personální inventáře hledat i pod Netolickým, HF 1201 f. 71v. K Josefovi doplněna účetní cesta přes krajské pokladny, NAD 1048, pomůcka 1754. Kontrolní městský lesní spis AP Zielona Góra 89/1289/0/4.6/312 byl ve vybraných pasážích bez bezpečné shody. [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md).
 
 Audit jsem dělal jen čtením souborů, nic jsem neměnil. Čísla „č.“ jsou čísla řádků deníku (`data/research_log.md`). Položky 761–783 a 792–966 jsou v dílčích denících `data/badani/2026-11-2x-*/denik.md` a `README.md`. Klíče typu `n_1750_…` jsou záznamy v `zaznamy.json` a `prepisy.json`.

@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Razovské křty 1644–březen 1646 a dvorecký účet
+
+Č. 1400–1401. Dočtena Razová Br IX 1 DGS 008018586 s. 203–213 bez jistého křtu dítěte Christopha. Účast kmotrů z Karlovce a Roudna dokládá místní styky. Pro Bílčice nelze ze zkoumaného typu zápisu vyvodit úplné farní pokrytí. Dvorecké účty podle Bergera evidovaly poplatky při přijetí mezi měšťany a v letech od 1636 i nejmenovaného poručíka. Ve zkoumaných katalozích není určena digitální předloha. [Obrazy, meze četby a další test](../2026-12-03-vidnava-kreckov-a-razova/README.md#christoph-giller-před-16-3-1646)
+
 V sign. 5933, DGS 007253597, cíleně čtené jmenné pasáže W93–99 a vybrané části W127–141 bez věna Susanny nebo vypořádání po Lorentzovi 1665–1669. W136r obsahuje skutečnou sňatkovou dohodu jiného páru z roku 1680. Přednost má starší věno či rodinný účet Bartschových, který přímo jmenuje manžela a starší působiště, a úplné znění diplomu synů 1700. Výplata ze starých rychtovních pohledávek řeší financování koupě, pro původ ani rodiče tu nemáme přímou vazbu. [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md).
 
 Stav k 29. 11. 2026, audit jen z repozitáře (bez sítě). Čísla „č.“ = řádky deníku `data/research_log.md`. Kde číslo deníku chybí (kola ChatGPT 25.–28. 11.), cituji složku `data/badani/…`. **[úsudek]** = můj vlastní závěr, v podkladech výslovně není.

@@ -6544,5 +6544,17 @@
   ],
   "status": "ok",
   "note": "Zukalův popis prodeje v druhé části strany 9. Poznámka 5 ve výřezu připojeném k záznamu o otci."
+ },
+ "z_1657_breh_lange_andreas": {
+  "boxes": [
+   [
+    0.018,
+    0.82,
+    0.986,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "23. 12. 1657, Andreas Lange, zámecký kostel v Břehu."
  }
 }

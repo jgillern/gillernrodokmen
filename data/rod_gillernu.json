@@ -6498,7 +6498,8 @@
       "fakta": [
         "V opavských zemských deskách je roku 1588 označen jako Ezechiel Gieler z Lilienfeldu. Při převodu dědictví vystoupil také za mladší sourozence Gottharda, Elžbětu a Marynu. Otce Beneše označil za zesnulého.",
         "Pohřební kázání na Johanna Kunsche z roku 1681 dokládá jeho dceru Barboru Kunschovou a další dceru provdanou za Andrease Langia z Langenau.",
-        "Josef Zukal jej označil za otce lékaře Matyáše. Dobový doklad této vazby zůstává otevřený."
+        "Josef Zukal jej označil za otce lékaře Matyáše. Dobový doklad této vazby zůstává otevřený.",
+        "Manžel Barbořiny sestry Andreas Lange byl 23. 12. 1657 pohřben u knížecího zámeckého kostela v Břehu. Dohledáno je také jeho pohřební kázání v katalogu Harvardovy knihovny, sign. Ger 1920.117*."
       ],
       "vztahy": [
         {
@@ -6508,6 +6509,10 @@
         {
           "vztah": "možný syn podle Zukala",
           "profil": "matyas_lilienfeld"
+        },
+        {
+          "vztah": "manžel Barbořiny vlastní sestry",
+          "profil": "andreas_lang_langenau"
         }
       ],
       "zdroje": [
@@ -6613,6 +6618,35 @@
       ],
       "zaznamy": [
         "j_1588_opava_giller_ezechiel_dedici"
+      ]
+    },
+    "andreas_lang_langenau": {
+      "jmeno": "Andreas Lang z Langenau",
+      "roky": "† 13. 12. 1657 Břeh, pohřeb 23. 12. 1657",
+      "stav": "doc",
+      "vazba": "Brzežský knížecí rada, manžel vlastní sestry Barbory Gillerové z Lilienfeldu.",
+      "fakta": [
+        "V osobáliích Johanna Kunsche je Andreas Langius z Langenau jmenován jako brzežský kancléř, který byl ženatý s vlastní sestrou Johannovy matky Barbory Gillerové z Lilienfeldu. Johann k němu byl poslán roku 1628.",
+        "Dne 23. 12. 1657 zaznamenala evangelická kniha pohřeb knížecího rady Andrease Langeho u zámeckého kostela v Břehu. Datum úmrtí 13. 12. 1657 je uvedeno v názvu Biermannova pohřebního kázání a u Sinapia."
+      ],
+      "vztahy": [],
+      "zdroje": [
+        {
+          "nazev": "H. Schmettau, osobálie Johanna Kunsche (1681), s. 60–62",
+          "odkaz": "https://resolver.staatsbibliothek-berlin.de/SBB0000774900000061"
+        },
+        {
+          "nazev": "AP Opole, Parafia Ewangelicka w Brzegu, 45/1237/0/4/31, sn. 530",
+          "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/efaba2ccc096257607ff0e7a2d33ef753e2d8292bf42b84134a7f610ab3cda38"
+        },
+        {
+          "nazev": "J. W. Biermann, Leich-Predigt na Andrease Langia z Langenau, Harvard, Houghton Library, Ger 1920.117*, katalogový záznam",
+          "odkaz": "https://openlibrary.org/show-records/harvard_bibliographic_metadata/20220215_020.bib.mrc:179074797:1051"
+        }
+      ],
+      "zaznamy": [
+        "z_1657_breh_lange_andreas",
+        "j_1681_schmettau_kunsch_giller"
       ]
     }
   },

@@ -77,3 +77,16 @@ Příjmení ženicha a prvního svědka jsou nejistá. Starší čtení ženicho
 1. V majetkových knihách Krnova hledat především vypořádání po 9. 12. 1678. Určená městská trhová registra jsou Archiv města Krnov, inv. č. 45, sign. A-15-8, 1639–1695. Druhou cestu nabízí Spatzier, inv. č. 6. Identifikace jednotek a dřívější sondy jsou v [předchozí zprávě](../2026-12-03-lilienfeld-krnov-trebova/README.md).
 2. V dostupných hlubčických opisech POL VI 1 hledat od roku 1689 křty dětí kloboučníka Adama pod variantami Brethel a Brechtel. Rozhodující by byl zápis s Annou Zuzanou jako matkou a příbuzným Gillerem jako kmotrem, ideálně s uvedením jeho bydliště nebo povolání.
 3. V třebovských měšťanských a řemeslných dokladech upřednostnit rozmezí mezi lednem 1679 a červencem 1680. Křest dcery hledat v originálu matriční knihy N M-11 1664. Datum jejího úmrtí a oddavka Jana Kryštofa vymezují první cílené okno. Starší rejstříková záměna s červnovým křtem roku 1680 je rozebraná v č. 1106.
+
+## Městské prameny v Moravské Třebové (č. 1258–1259)
+
+V ARONu je **Archiv města Moravská Třebová**, číslo archivního souboru **34**, uložený v SOkA Svitavy se sídlem v Litomyšli. Seznam archiválií nemá strukturovaný popis a v přehledu PDF pomůcek je pouze sbírka matrik. Obrazy uvedených městských knih a jejich úplné časové pokrytí jsme v ARONu nezjistili. [Karta fondu](https://aron.vychodoceskearchivy.cz/apu/16f8077b-409c-41a1-82df-78bcc61ea911) · [Seznam archiválií](https://aron.vychodoceskearchivy.cz/apu/e19cd906-7529-4e1c-a6d5-46e879b80c7f)
+
+| Jednotky podle Hany Studeničové, pozn. 14–18 | Co v nich hledat |
+|---|---|
+| Inv. č. 236–242, městské knihy korespondence a právních jednání | Přijetí Jana Kryštofa Gillera či Güllera mezi měšťany, smlouvu týkající se výkonu jeho řemesla nebo zápisy o Janu Wälschovi. Časové pokrytí cílových let je třeba doložit. |
+| Inv. č. 356–357, svatební smlouvy | Rodiče, příbuzné a ručitele nevěsty a ženicha roku 1679, případně po druhé oddavce roku 1700. U jedné knihy archiv uvádí rozsah 1616–1677. Pro lednovou svatbu 1679 je nutný navazující svazek s ověřeným rozsahem. |
+| Inv. č. 358, soupisy pozůstalostí | Případný majetek a dědice Jana Wälsche, Anny Rosiny nebo Jana Kryštofa. Nejdřív upřesnit dataci knihy. |
+| Inv. č. 854–913, purkmistrovská registra | Výslovný zápis platby za felčarské služby. Registra se dochovala s mezerami, datum a jméno jsou při ověření podstatné. |
+
+[Studeničová, *From Moravská Třebová to Klosterneuburg*, pozn. 14–18](https://digilib.phil.muni.cz/sites/default/files/pdf/MB2023-2-07.pdf#page=9) · [Růžičková (ed.), *Archivy východních Čech* (2023), s. 89](https://soahradec.gov.cz/prezentace-archivu/publikace/publikace-soa/obsah-publikace-archivy-vychodnich-cech-historie-a-soucasnost/)

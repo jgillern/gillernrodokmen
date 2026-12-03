@@ -612,3 +612,7 @@ Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílč
 - Moravská Třebová, M-11 1700, celý oddíl G na sn. 16–20. V M-11 1680 ověřeny cílené sn. 4, 14, 27, 31 a 147. Domnělí starší Gillerové jsou Jan Galla z Udánek a Jiří Grella, syn Řehoře. Na sn. 147 doložena dcera Jana Kryštofa Gillera, který byl označen za felčara už v červenci 1680.
 - Krnov, Kr I 2, sn. 77, 312 a 327. Potvrzen pohřeb lékárníka Eberhardta 9. 12. 1678, sňatek Benediktovy dcery Anny Zuzany s kloboučníkem z Hlubčic 14. 4. 1682 a pohřeb pravděpodobné Benediktovy vdovy 1. 4. 1692. Přímý doklad totožnosti ranhojiče s Benediktovým synem zatím chybí.
 - Hlubčice. Známy veřejné opisy od roku 1689, které se dříve četly kvůli rodině Bartschů (č. 1011). Pro Adama Brethela (?) a Annu Zuzanu dosud chybí cílená kontrola. [Výsledek](../2026-12-03-trebova-dcera-krnov-pozustalost/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1258–1259)
+
+- AM Moravská Třebová, fond č. 34. Podle Studeničové přicházejí v úvahu inv. č. 236–242 (právní jednání), 356–357 (svatební smlouvy), 358 (pozůstalosti) a 854–913 (purkmistrovská registra). Jedna svatební kniha končí v roce 1677. ARON má kartu fondu, katalogové obrazy a pokrytí let 1679–1680 nebyly doloženy. [Výsledek](../2026-12-03-trebova-dcera-krnov-pozustalost/README.md)

@@ -6664,5 +6664,29 @@
   ],
   "status": "ok",
   "note": "Třetí řádek seznamu, sloupce Aecker a Metzen."
+ },
+ "j_1649_kuncice_giller_odkup_kuntz": {
+  "boxes": [
+   [
+    0.115,
+    0.22,
+    0.98,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis z 9. 3. 1649 pod záhlavím splátek."
+ },
+ "j_1661_kuncice_giller_odkup_herolt": {
+  "boxes": [
+   [
+    0.02,
+    0.205,
+    0.98,
+    0.58
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis z 10. 1. 1661 mezi odkazy na výplaty z jiných let."
  }
 }

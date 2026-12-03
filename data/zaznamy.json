@@ -4484,7 +4484,7 @@
     "druh": "J",
     "datum": "16. 3. 1646",
     "nazev": "Kunčice: rychta prodána Christophu Gillerovi, zeti rychtáře z Bílčic",
-    "shrnuti": "16. března 1646 na šternberském hradě před knížecím úřadem byla svobodná dědičná rychta v Hořejších Kunčicích po zesnulém rychtáři Hansi Eusertovi (s mlýnem o dvou složeních na Moravici, svobodnou kovárnou, poli a loukami) kvůli válečným časům prodána za 1100 slezských tolarů „dem Christoff Giller, deß Richters Eÿdam von Heidenpiltsch“ – Christophu Gillerovi, zeti rychtáře z Bílčic. Závdavek 200 tolarů, zbytek ročními splátkami; ručiteli byli Lorentz Bartsch (?), rychtář v Bílčicích, a Michel Hampel, krčmář na Moravici.",
+    "shrnuti": "16. března 1646 na šternberském hradě před knížecím úřadem byla svobodná dědičná rychta v Hořejších Kunčicích po zesnulém rychtáři Hansi Eusertovi (s mlýnem o dvou složeních na Moravici, svobodnou kovárnou, poli a loukami) kvůli válečným časům prodána za 1100 slezských tolarů „dem Christoff Giller, deß Richters Eÿdam von Heidenpiltsch“ – Christophu Gillerovi, zeti rychtáře z Bílčic. Závdavek 200 tolarů, zbytek ročními splátkami; ručiteli byli Lorentz Bartsch (?), rychtář v Bílčicích, a Michel Hampel, krčmář na Moravici. Rozpis na sn. 107 uvádí u Hanse Herolta z Razové starší nárok 390 tolarů a přiznává mu z Gillerových ročních splátek 225 tolarů.",
     "strana": "f. 108r, snímek 106 (ručitelé f. 109v, snímek 108)",
     "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-F3ZM",
     "pozn": "Gruntovní kniha 1664 (fol. 1) odkazuje právě na tento zápis: „nach dem seel. Hanß Eusert, Christoph Gillern, ist im Kuntzendorffer Weisenbuch zu finden“. Christoph Giller byl tedy rychtářem od roku 1646. Nalezl pomocník 28. 11. 2026 (data/badani/2026-11-29-urbar-kuncice), výřez ověřen v cloudu."
@@ -4693,7 +4693,7 @@
     "druh": "J",
     "datum": "30. 6. 1640",
     "nazev": "Kunčice: rychtář Jacob Mi… (?) prodává rychtu zeti Hansi Eusertovi (?) z Hertzogwaldu",
-    "shrnuti": "30. června 1640 na hradě Šternberku prodal kunčický rychtář Jacob Mi… (?) rychtu s mlýnem a kovárnou na Moravici, 3 koni, vozem, 4 kusy dobytka, 72 ovcemi atd. „dem Hanß Losorten (?) / Eusorten (?) seinem Eÿdem von Hertzogwaldt“ za 1600 tolarů (závdavek 400). Po jeho smrti koupil rychtu 16. 3. 1646 Christoph Giller. Mezi starými dědici je na sn. 437 zapsán „Hanß Herolden zur Rase“, s částkou 410. Rase byla Razová. Jméno Michaela Herolta z Razové a odlišného rychtáře v Roudně vedle sebe zachovává bílčická svědecká doložka z roku 1624.",
+    "shrnuti": "30. června 1640 na hradě Šternberku prodal kunčický rychtář Jacob Mi… (?) rychtu s mlýnem a kovárnou na Moravici, 3 koni, vozem, 4 kusy dobytka, 72 ovcemi atd. „dem Hanß Losorten (?) / Eusorten (?) seinem Eÿdem von Hertzogwaldt“ za 1600 tolarů (závdavek 400). Po jeho smrti koupil rychtu 16. 3. 1646 Christoph Giller. Mezi starými dědici je na sn. 437 zapsán „Hanß Herolden zur Rase“, s částkou 410 slezských tolarů. Jeho nárok navazuje na pohledávku, kterou s fojtem Hansem Kuntzem koupili od Blasia Tomečka před účtem z roku 1625. Rase byla Razová. Jméno Michaela Herolta z Razové a odlišného rychtáře v Roudně vedle sebe zachovává bílčická svědecká doložka z roku 1624.",
     "strana": "fol. 573 (snímek 437), kunčický rejstřík sn. 407–410",
     "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-F835",
     "pozn": "V kunčickém oddílu knihy (asi 1590–1660) Giller není – odkud Christoph Giller přišel, zůstává otevřené. Nalezl pomocník 29. 11. 2026 (data/badani/2026-11-29-kuncice-1701, výřezy B…)."
@@ -6146,5 +6146,25 @@
   "svazek": "mza_d1_lanove_rejstriky_96",
   "odkaz": "https://www.mza.cz/aron/apu/e45f4460-c7b3-4e1f-b8fd-db3196873b44/dao/e45f4460-c7b3-4e1f-b8fd-db3196873b44/file/acf16529-f58b-48a9-abf5-69b14b22b500",
   "pozn": "„Stadt Hoff / Angesessene mit grundt acker“. Ztotožnění se starším Christianem vychází z místa, časového zařazení a jeho dříve doloženého působení ve Dvorcích roku 1676. Výřez je uložen v dostupném rozlišení."
+ },
+ {
+  "klic": "j_1649_kuncice_giller_odkup_kuntz",
+  "svazek": "kuncice_sirotci_7253613",
+  "druh": "J",
+  "datum": "9. 3. 1649",
+  "nazev": "Kunčice: Christoph Giller vykupuje pohledávku Kuntzových dědiců",
+  "shrnuti": "Kunčický rychtář Christoph Giller zaplatil 50 tolarů v hotovosti za nárok 225 slezských tolarů váznoucí na rychtě po Hansu Kuntzovi, fojtovi z Domašova nad Bystřicí. Mezi manžely Kuntzových vlastních dcer je výslovně Paul Schwartz z Razové. Jeho totožnost s Paulem Schwarzem doloženým později ve Dvorcích zůstává otevřená.",
+  "strana": "Registra sirotčí, DGS 007253613, fol. 109r, sn. 112 vpravo, první zápis",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-F39D?i=111"
+ },
+ {
+  "klic": "j_1661_kuncice_giller_odkup_herolt",
+  "svazek": "kuncice_sirotci_7253613",
+  "druh": "J",
+  "datum": "10. 1. 1661",
+  "nazev": "Kunčice: Christoph Giller kupuje podíl mlynáře Barthela Herolta",
+  "shrnuti": "Christoph Giller vykoupil za 28 tolarů podíl Barthela Herolta, mlynáře z Razové, na ročních splátkách z kunčické rychty. Zápis z roku 1659 jmenuje Barthela jako syna věřitele Hanse Herolta z Razové. Doklad upřesňuje majetkový vztah k rodině Heroltových.",
+  "strana": "Registra sirotčí, DGS 007253613, fol. 108r, sn. 111 vpravo, zápisy 1659 a 1661",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-FSXQ?i=110"
  }
 ]

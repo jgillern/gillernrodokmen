@@ -637,3 +637,7 @@ Novotného opisy 1652 a 1664 v bílčické rubrice jmenují Michela Hampela krč
 ### Doplněk 3. 12. 2026 (č. 1361–1362)
 
 V Koudelkově citaci urbáře kolem 1590 lokalizována krčma u Špachovského mostu, kterou spojuje s koupí roku 1602 od Michla Pešky. Výměnek 1675 uvádí horní louku nad starou cestou. Podle originálního lánového soupisu uzavřeného 1678 je Michel Hampel krčmář a drží pozemek o 80 měřicích III. třídy. Hledat spoj s rokem 1624 a s pozemkovým údajem 1626. Pro Christophovo příbuzenstvo má přednost příčina pohledávky Hanse Herolta z Razové v převodu kunčické rychty 1640. Další konkrétní otázka je nabytí Christianova dvoreckého pozemku po Paulu Schwartzovi (?). [Zpráva](../2026-12-03-hlavsovi-spachovsky-most/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1369–1371)
+
+Dva právní závazky Hanse Herolta jsou odlišené. Nárok 420 zlatých z roku 1617 byl vyplácen do 1624, roku 1625 mají oba věřitelé koupenou Tomečkovu pohledávku 1880 zlatých. Z té vyšel nárok 410 tolarů z roku 1640. Po Gillerově koupi pokračovaly výplaty. Doložen Paul Schwartz z Razové jako Kuntzův zeť 1649 a samostatný razovský sňatek Georga Kuntze s Evou Schwarzovou 1647. Totožnost s Christianovým předchůdcem ve Dvorcích zůstává testem. [Zpráva](../2026-12-03-herolt-a-ovcaci/README.md)

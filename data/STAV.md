@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Josef jako syn ovčáka, Heroltova pohledávka a Powidzko (č. 1363–1371)
+
+- V září 1778 je Kateřina uvedena jako manželka Josefa Hlavsy, syna ovčáka. Kovanický ovčák Pavel Hlavsa je doložen roku 1765. Otce Josefa matrika jmenovitě neuvádí. Oddavky roku 1770 uvádějí dvě generace Jana Francžika. Křest 1744 velmi pravděpodobně patří tesaři z roku 1778, svědek z roku 1746 byl nejspíš jeho otec.
+- Kovanické pozemkové knihy jsou ve fondu Velkostatek Poděbrady inv. 5190–5198. Josefský katastr pro Kovanice má inv. 1123 kart. 461. Dohledány pomůcky, vlastní knihy zůstávají k přečtení.
+- Powidzko, katolické oddavky obou obrazových řad, 1736 až leden 1750, souvislá jmenná četba bez Maximiliána × Johanny. Doloženy také lesnické domácnosti z Grüneiche a vztahy k nedalekému Hammeru.
+- Heroltův a Kuntzův nárok z roku 1640 vyšel z koupené Tomečkovy pohledávky, doložené účtem roku 1625. Nárok 420 zlatých z roku 1617 byl samostatný. Při Gillerově vypořádání 1649 je mezi Kuntzovými zeti Paul Schwartz z Razové. Shodné jméno předchůdce Christiana Gillera ve Dvorcích dává další test.
+
+[Rešerše s doklady a rozsahem](badani/2026-12-03-herolt-a-ovcaci/README.md)
+
 ## ★ 3. 12. 2026 – Kovanické domy Hlavsových a Špachovský most (č. 1354–1362)
 
 - Václav z roku 1785 je manželský syn Josefa Hlavsy a Kateřiny v Kovanicích č. 17. Pravděpodobně totožný rodičovský pár s č. 1 roku 1778. Oddavky v přečtených venkovských zápisech Nymburka 1767 až květen 1778 nenalezeny.

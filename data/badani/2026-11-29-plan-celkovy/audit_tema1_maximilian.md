@@ -725,3 +725,7 @@ Kandidát z křtu 1746 zůstává otevřený. Domácnost ovčáckého pacholka J
 ### Doplněk 3. 12. 2026 (č. 1354–1362)
 
 Kovanice 01 Z dočteny sn. 121–149, vlastní zápisy do sn. 146. Kovanice 03 N sn. 4–13 a Kovanice 06 O sn. 4–18 doplnily č. 17 a č. 21 a další jmenovce. V Nymburku 08 venkovské oddavky 1767 až květen 1778 bez hledaného páru. Karlův křest 1719 a křest Johanny Doroty 1722 mají shodně pojmenované rodiče, totožnost s obyvateli domu č. 21 otevřená. Hlavní dvojice si zaslouží souběžnou přímou kontrolu ohlášek a služebních písemností. Pro gubernium určen ve snímcích inventáře index 1786, chybí důkaz projednání sňatku. [Zpráva](../2026-12-03-hlavsovi-spachovsky-most/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1363–1371)
+
+Kovanice: Kateřina 1778 jmenuje Josefa Hlavsu synem ovčáka. Identifikovány dvě generace Jana Francžika a sňatek Jana Hlavsy s Magdalenou roku 1775. Pozemkové knihy inv. 5190–5198 ve Vs Poděbrady a josefský operát inv. 1123 kart. 461 ověřeny v pomůckách. Powidzko DGS 008245428 a 008245429, jmenné pasáže 1736–leden 1750 bez hledaných oddavek. Pro přímý důkaz vedou dále nerozpoznané sňatkové přílohy a přesně určené archivní evidence. [Zpráva](../2026-12-03-herolt-a-ovcaci/README.md)

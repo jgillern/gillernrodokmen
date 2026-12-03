@@ -6627,7 +6627,10 @@
       "vazba": "Brzežský knížecí rada, manžel vlastní sestry Barbory Gillerové z Lilienfeldu.",
       "fakta": [
         "V osobáliích Johanna Kunsche je Andreas Langius z Langenau jmenován jako brzežský kancléř, který byl ženatý s vlastní sestrou Johannovy matky Barbory Gillerové z Lilienfeldu. Johann k němu byl poslán roku 1628.",
-        "Dne 23. 12. 1657 zaznamenala evangelická kniha pohřeb knížecího rady Andrease Langeho u zámeckého kostela v Břehu. Datum úmrtí 13. 12. 1657 je uvedeno v názvu Biermannova pohřebního kázání a u Sinapia."
+        "Dne 23. 12. 1657 zaznamenala evangelická kniha pohřeb knížecího rady Andrease Langeho u zámeckého kostela v Břehu. Datum úmrtí 13. 12. 1657 je uvedeno v názvu Biermannova pohřebního kázání a u Sinapia.",
+        "Ve Vratislavi byl roku 1640 ohlášen jeho další sňatek. Svatební tisk Johannesa Naticia nese přípis „Hennemann Susanna“.",
+        "Zuzana Hennemannová z Reisinghu byla potvrzena jako Langova vdova titulním listem tisku z roku 1668. Roku 1628 jí byl v Namysłówě ohlášen sňatek s Johannem Benckem. Byla dcerou Johanna Hennemanna zvaného Reysig.",
+        "Jméno jeho dřívější manželky, vlastní sestry Barbory Gillerové z Lilienfeldu, zatím není známé."
       ],
       "vztahy": [],
       "zdroje": [
@@ -6642,11 +6645,18 @@
         {
           "nazev": "J. W. Biermann, Leich-Predigt na Andrease Langia z Langenau, Harvard, Houghton Library, Ger 1920.117*, katalogový záznam",
           "odkaz": "https://openlibrary.org/show-records/harvard_bibliographic_metadata/20220215_020.bib.mrc:179074797:1051"
+        },
+        {
+          "nazev": "B. Camen, Alchymistische Kunst-Stücke in gutter Ordnungk (2018), s. 11, obr. 7–8",
+          "odkaz": "https://phaidra.univie.ac.at/detail/o:1344242"
         }
       ],
       "zaznamy": [
         "z_1657_breh_lange_andreas",
-        "j_1681_schmettau_kunsch_giller"
+        "j_1681_schmettau_kunsch_giller",
+        "j_1628_namyslov_bencke_johann_svatebni_tisk",
+        "j_1640_vratislav_lange_andreas_svatebni_tisk",
+        "j_1668_vratislav_lange_zuzana_pohrebni_tisk"
       ]
     }
   },

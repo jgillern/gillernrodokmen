@@ -6556,5 +6556,47 @@
   ],
   "status": "ok",
   "note": "23. 12. 1657, Andreas Lange, zámecký kostel v Břehu."
+ },
+ "j_1628_namyslov_bencke_johann_svatebni_tisk": {
+  "boxes": [
+   [
+    0.19,
+    0.12,
+    0.86,
+    0.84
+   ],
+   [
+    0.2,
+    0.845,
+    0.86,
+    0.885
+   ]
+  ],
+  "status": "ok",
+  "note": "Titulní list dobového tisku v reprodukci u Birte Camenové, s. 11."
+ },
+ "j_1640_vratislav_lange_andreas_svatebni_tisk": {
+  "boxes": [
+   [
+    0.05,
+    0.1,
+    0.8,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": "Titulní list dobového tisku v reprodukci u Birte Camenové, s. 11."
+ },
+ "j_1668_vratislav_lange_zuzana_pohrebni_tisk": {
+  "boxes": [
+   [
+    0.04,
+    0.15,
+    0.91,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": "Titulní list dobového tisku v reprodukci u Birte Camenové, s. 11."
  }
 }

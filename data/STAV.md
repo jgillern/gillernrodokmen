@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dvě manželství Andrease Langa z Langenau (č. 1329–1331)
+
+- Osobálie Johanna Kunsche jmenují Andrease Langa jako manžela vlastní sestry Barbory Gillerové z Lilienfeldu. Johann k němu přijel roku 1628.
+- Dobový svatební tisk ohlásil Langovu pozdější svatbu ve Vratislavi v roce 1640. Zuzana Hennemannová je jako jeho vdova výslovně doložena titulním listem pohřebního tisku z roku 1668. Titul k její první svatbě v roce 1628 jmenuje otce Johanna Hennemanna.
+- Jméno Barbořiny sestry a Matyášovo otcovství zůstávají otevřené. Starší ohlášky a pozůstalosti mohou doložit její rodiče nebo sourozence. [Tisky, přepisy a kontrolované snímky](badani/2026-12-03-lilienfeld-lang-dve-manzelstvi/README.md).
+
 ## ★ 3. 12. 2026 – Beneš z Lilienfeldu a jeho děti v opavských deskách
 
 - **5. 6. 1572:** Vklad domu v Zámkové ulici a Malého dvora jmenuje Beneše Gillera z Lilienfeldu, kniha VII, fol. 29v–30r, ed. Rohlík s. 241–243, č. 72.

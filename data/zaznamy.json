@@ -6058,5 +6058,38 @@
   "svazek": "ap_opole_breh_ev_z_31",
   "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/efaba2ccc096257607ff0e7a2d33ef753e2d8292bf42b84134a7f610ab3cda38",
   "pozn": "Datum pohřbu ověřeno na obraze. Úmrtí 13. 12. 1657 uvádí katalogizovaný název Biermannova pohřebního kázání a Sinapius. Jméno manželky v tomto zápisu chybí."
+ },
+ {
+  "klic": "j_1628_namyslov_bencke_johann_svatebni_tisk",
+  "druh": "J",
+  "datum": "24. 10. 1628",
+  "nazev": "Namysłów: svatební tisk Johanna Benckeho a Zuzany Hennemannové",
+  "shrnuti": "Tisk k první svatbě Zuzany Hennemannové ji jmenuje pozůstalou dcerou vratislavského lékaře Johanna Hennemanna zvaného Reysig. Svatba byla ohlášena na 24. 10. 1628 v Namysłówě.",
+  "strana": "titulní list, č. 544015 a 544016 na reprodukci, s. 11, obr. 7 vlevo, PDF sn. 17",
+  "svazek": "camen_hennemann_dobove_tisky_2018",
+  "odkaz": "https://phaidra.univie.ac.at/detail/o:1344242",
+  "pozn": "Datum a místo plánovaného obřadu podle titulního listu. Čísla jsou převzata z obrazu."
+ },
+ {
+  "klic": "j_1640_vratislav_lange_andreas_svatebni_tisk",
+  "druh": "J",
+  "datum": "1640",
+  "nazev": "Vratislav: svatební tisk Andrease Langia z Langenau",
+  "shrnuti": "Johannes Naticius blahopřeje Andreasovi Langovi ke svatbě ohlášené ve Vratislavi. Na obraze je vedle tištěného názvu přípis „Hennemann Susanna“. Její skutečné manželství dokládá vdovský titul z roku 1668.",
+  "strana": "titulní list, č. 546907 na reprodukci, s. 11, obr. 7 vpravo, PDF sn. 17",
+  "svazek": "camen_hennemann_dobove_tisky_2018",
+  "odkaz": "https://phaidra.univie.ac.at/detail/o:1344242",
+  "pozn": "Tisk datuje plánovaný obřad „XVII. Kal: Februarij“, tj. 16. ledna v kalendářním stylu tisku. Popisek Camenové uvádí 17. února. Přesný den konání obřadu čeká na ověření v matrice."
+ },
+ {
+  "klic": "j_1668_vratislav_lange_zuzana_pohrebni_tisk",
+  "druh": "J",
+  "datum": "26. 6. 1668",
+  "nazev": "Vratislav: pohřební tisk Zuzany Hennemannové z Reisinghu, Langovy vdovy",
+  "shrnuti": "Titulní list uvádí Zuzanu rozenou Hennemannovou z Reisinghu jako pozůstalou vdovu po Andreasovi Langovi z Langenau. Zemřela 26. 6. 1668 a byla pohřbena 1. 7. u farního kostela sv. Máří Magdalény ve Vratislavi.",
+  "strana": "titulní list Wahre Freyheit, č. 565783 a 565784 na reprodukci, s. 11, obr. 8, PDF sn. 17",
+  "svazek": "camen_hennemann_dobove_tisky_2018",
+  "odkaz": "https://phaidra.univie.ac.at/detail/o:1344242",
+  "pozn": "Rok 1668 a den 26. 6. patří podle větné stavby Zuzaně. Popisek Camenové mylně přiřazuje datum Andreasovi, jehož pohřeb dokládá břežská matrika už roku 1657."
  }
 ]

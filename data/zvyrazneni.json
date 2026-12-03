@@ -6040,5 +6040,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1643_roudno_hampel_niederhutte": {
+  "boxes": [
+   [
+    0.15,
+    0.6,
+    0.82,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": "Jméno, místo a prodej"
+ },
+ "j_1747_oberkrehlau_wostrowsky_adresar": {
+  "boxes": [
+   [
+    0.01,
+    0.81,
+    0.98,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Záznam o Wostrowském"
  }
 }

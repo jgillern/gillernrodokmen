@@ -570,3 +570,7 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 - `007253010`, inv. 35, sn. 3–9. Úvodní karlovecká rychta a paralelní zápis Hampelova/Kuntzova ručení, 19. 1. 1712. Friedrichova svobodná usedlost dosud nebyla umístěna. Pozemková a účetní vazba jmenovaných Gillerů zahrnuje Roudno, Kunčice i Karlovec.
 
 [Zpráva, přepisy a přesné snímky](../2026-12-02-roudno-krehlau/README.md).
+
+### Doplněk 3. 12. 2026 (č. 1179–1180)
+
+Roudno DGS 007253618 sn. 180 fol. 175r obsahuje vypořádání po Bartelu Hampelovi. Zachariáš Leig(?) je svobodný hospodář z Dolní Huti pod Roudným a smlouva zmiňuje jeho prodej Bartelu z roku 1636. Roudenský rychtář Michal Englisch je doložen roku 1643. Dolní Huť je kandidát pro Friedrichovo sídlo z roku 1677. Karlovecké sn. 495–497 DGS 007253594 už v č. 1015 četli jako kupní zápisy. [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).

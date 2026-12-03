@@ -5518,7 +5518,7 @@
   "strana": "inv. 45, sign. 6086, sn. 4 vpravo (začátek), sn. 5 (cena), sn. 6 vlevo (přítomní)",
   "svazek": "roudno_6086_7253636",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FWMQ?i=5&groupId=1918632&lang=en",
-  "pozn": "Výřez ukazuje výčet přítomných. Vztah k Friedrichu Wilhelmovi (1688) je pravděpodobný. Hüt(?) zatím není přesně lokalizována."
+  "pozn": "Výřez ukazuje výčet přítomných. Vztah k Friedrichu Wilhelmovi (1688) je pravděpodobný. Hüt(?) dosud není bezpečně lokalizována. Dolní Huť pod Roudným je kandidát podle roudenského fol. 175r a popisu dvou hutí."
  },
  {
   "klic": "j_1692_roudno_giller_splatka",
@@ -5552,5 +5552,27 @@
   "svazek": "krehlau_8244729",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-B9H7-L?i=247&lang=en",
   "pozn": "Oprava čtení č. 646. Měsíc listopad a znění „Ober und Nieder“ potvrzeny na originálu. Přepis výběru."
+ },
+ {
+  "klic": "j_1643_roudno_hampel_niederhutte",
+  "druh": "J",
+  "datum": "23. 1. 1643",
+  "nazev": "Svobodný hospodář z Dolní Huti při vypořádání po Bartelu Hampelovi",
+  "shrnuti": "Zachariáš Leig(?) z Dolní Huti pod Roudným prodal roku 1636 dva grunty s domy Bartelu Hampelovi. Roku 1643 je při vypořádání uveden i roudenský rychtář Michal Englisch.",
+  "strana": "DGS 007253618, sn. 180, fol. 175r",
+  "svazek": "roudno_sirotci_7253618",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FP6",
+  "pozn": "Příjmení Leig(?) je nejisté. Vyobrazeno záhlaví, prodej a sídlo. Druhý výřez s Englischem je v podrobné zprávě. Srovnání s Friedrichovým bydlištěm z roku 1677 je hypotéza o místě."
+ },
+ {
+  "klic": "j_1747_oberkrehlau_wostrowsky_adresar",
+  "druh": "J",
+  "datum": "1747",
+  "nazev": "Wostrowsky und Schalka na Horním Krehlau v ročníku 1747",
+  "shrnuti": "Nicolaus Gottlieb Joseph von Wostrowsky und Schalka je uveden auf Ober-Krehlau jako pruský ředitel vrchního úřadu v Hlohově.",
+  "strana": "s. 61, sn. 69",
+  "svazek": "schlesische_instantien_notitz_1747",
+  "odkaz": "https://sachsen.digital/werk/143022/69",
+  "pozn": "Ročník uveden na titulu. Adresář neobsahuje datum ani smluvní strany převodu od Gillera."
  }
 ]

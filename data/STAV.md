@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dolní Huť, Horní Krehlau a Josefova služba (č. 1179–1186)
+
+- **Christoph.** V sirotčím registru Roudna sn. 180 fol. 175r je Zachariáš Leig(?), svobodný hospodář v Dolní Huti pod Roudným. Prodal roku 1636 dva grunty Bartelu Hampelovi. Při vypořádání 1643 je jmenován i roudenský rychtář Michal Englisch. Dolní Huť je kandidát pro Friedrichovo bydliště z roku 1677. Vazbu mezi držbami je třeba ověřit v převodech.
+- **Maximilián a Johanna.** Hlohovský oddíl adresáře ročníku 1747 přímo jmenuje Wostrowského na Horním Krehlau. Sedm snímků z Index Expedit 1748 je bez Stumpfa. Pro Prausnitz dohledána dvě filmování oddavek, obrazy 1746–1749 zbývají. První český doklad o páru zůstává 23. 1. 1750 v Boru.
+- **Josef.** Dočtena mezera v Ovčáry 02 sn. 41–46 i Poděbrady 18 sn. 38 bez dalšího bezpečného výskytu. Dubnového myslivce v Sánech čteme Jan František Duch. Pro rodiště zůstává hlavním cílem vlastní výkaz hospodářských úředníků a cesta k jeho krajskému opisu přes evidenční protokol.
+
+[Zpráva, přepisy a výřezy](badani/2026-12-03-roudno-hut-krehlau/README.md).
+
 ## ★ 2. 12. 2026 – Roudenská rychta, Horní Krehlau a pluk Daun (č. 1172–1178)
 
 - **Christoph.** V nově otevřené gruntovní knize Roudna, Vs Karlovec inv. 45 sign. 6086, DGS 007253636 sn. 4–12, se 10. 12. 1677 při převodu svobodné rychty z Matěje Hampela na syna Michala potkávají Christoph Giller, kunčický rychtář, a Friedrich Giller, svobodný držitel ze vsi Hüt(?) pod Karlovcem. Roku 1692 se účtuje Christophovi 36 tolarů za koupenou pohledávku. Účet 1709 dokládá Michalova bratra Jörga, pravděpodobně Georga z kunčických splátek za Elisabeth. Starší odkaz na převod rychty 1656 a místní rejstřík karlovecké knihy smluv dávají dvě cesty k předchozí generaci. Christophův původ zůstává otevřený.

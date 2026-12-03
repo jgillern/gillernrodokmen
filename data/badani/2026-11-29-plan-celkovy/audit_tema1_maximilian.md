@@ -685,3 +685,7 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 - Nymburk 04 O sn. 204–212 a Chomutice 57-8323 křty od 1744 do ledna 1750 včetně vedlejších řad a dodatku už doloženy č. 538 a 1153.
 
 [Zpráva, rozsah četby a další postup](../2026-12-02-roudno-krehlau/README.md).
+
+### Doplněk 3. 12. 2026 (č. 1181–1186)
+
+Ročník 1747, s. 61, přímo jmenuje Wostrowského na Horním Krehlau, přesné datum převodu zůstává otevřeno. Olešnická pozůstalostní stopa má jen katalogové údaje. Index Expedit 1748, S_68–S_74, Stumpfa neuvádí. Pro Prausnitz jsou evidována dvě filmování, obrazy zbývají. V Poděbrady 18 sn. 38 a Ovčáry 02 sn. 41–46 žádný nový jistý výskyt Josefa. V Ovčáry 02 sn. 39 je kmotrem Jan František Duch. [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).

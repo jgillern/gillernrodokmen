@@ -6474,5 +6474,60 @@
   "svazek": "bsb_rang_preussen_1828",
   "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594865_00129/full/full/0/default.jpg",
   "pozn": "Všechny tři obrazy ověřeny. Křestní jméno chybí, párování s Leopoldem (1786–1846) podle seznamu důstojníků pluku. Obrazy 1829 https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594866_00139/full/full/0/default.jpg a 1830 https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594867_00145/full/full/0/default.jpg"
+ },
+ {
+  "klic": "j_1806_berlin_gillern_kornet",
+  "druh": "J",
+  "datum": "1806",
+  "nazev": "Baron von Gillern, kornet 10. kyrysnického pluku v Berlíně",
+  "shrnuti": "Ročenka uvádí v seznamu kornetů kyrysnického pluku Gensdarmes č. 10 barona von Gillern. Záhlaví na předchozí straně uvádí posádku Berlín. Kornet byla nižší důstojnická hodnost jezdectva.",
+  "strana": "s. 106–107, PDF sn. 114–115. Jméno na s. 107 vpravo nahoře, záhlaví útvaru na s. 106 dole.",
+  "svazek": "sbc_rang_preussen_1806",
+  "odkaz": "https://sbc.org.pl/Content/367107/PDF/rl-1806-00-0001.pdf#page=115",
+  "pozn": "Přečteno z obrazu. Křestní jméno chybí. Berlín je sídlo posádky podle ročenky. Výřez spojuje záhlaví útvaru a následující stranu."
+ },
+ {
+  "klic": "j_1808_brandenburg_gillern_kyrysnik",
+  "druh": "J",
+  "datum": "1808",
+  "nazev": "Podporučík von Gillern u braniborských kyrysníků, dříve Gensdarmes",
+  "shrnuti": "Rukopisná ročenka uvádí von Gillern v seznamu podporučíků braniborského kyrysnického pluku a v pravé rubrice připisuje jeho dřívější jednotku Gensdarmes. Původní záhlaví Auer’sche Cuirassier Brigade je přeškrtnuté a nahrazené názvem pluku.",
+  "strana": "s. 33, archivní sn. 00000040, řádek pod von Mejerinck a nad von Reitzenstein",
+  "svazek": "gsta_rang_preussen_1808",
+  "odkaz": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/iv_ha_rep_1/mets/IV.%20HA,%20Rep.%201,%20Nr.%2022/Default/00000040.jpg",
+  "pozn": "Přečteno z obrazu. Křestní jméno chybí. Spojení s kornetem 1806 zakládá výslovná zmínka o Gensdarmes, ztotožnění s Leopoldem silně podporuje jmenovitý dobový doklad 1809 o službě v témže braniborském pluku."
+ },
+ {
+  "klic": "j_1812_ohlau_gillern_kyrysnik",
+  "druh": "J",
+  "datum": "1812",
+  "nazev": "Gillern jako podporučík u braniborských kyrysníků",
+  "shrnuti": "Rukopisný seznam vede Gillerna mezi podporučíky, mezi Bÿernem a Dannenbergem. V záhlaví útvaru jsou Ohlau, Loewen a Grottkau. Pravděpodobně jde o Leopolda z Kulmikau, jmenovitě doloženého roku 1809 u stejného pluku.",
+  "strana": "s. 90–91, archivní sn. 00000104–00000105, jméno vlevo na s. 90",
+  "svazek": "gsta_rang_preussen_1812",
+  "odkaz": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/iv_ha_rep_1/mets/IV.%20HA,%20Rep.%201,%20Nr.%2023/Default/00000104.jpg",
+  "pozn": "Rukopis z dubna 1812, katalog jednotku vede s doplňky do 1813. Křestní jméno chybí. Uvedená města jsou posádky pluku."
+ },
+ {
+  "klic": "j_1819_halberstadt_gillern_rytmistr",
+  "druh": "J",
+  "datum": "1819",
+  "nazev": "Rytmistr von Gillern u magdeburských kyrysníků",
+  "shrnuti": "V ročence je rytmistrem magdeburského kyrysnického pluku, tehdy č. 4, s posádkami Halberstadt a Quedlinburg. Řádek má značku kříže s číslem 2 a zkratku RW4. Pozdější 7. pluk navazuje na stejný útvar.",
+  "strana": "s. 117, levý sloupec, PDF sn. 125",
+  "svazek": "sbc_rang_preussen_1819",
+  "odkaz": "https://sbc.org.pl/Content/367108/PDF/rl-1819-00-0001.pdf#page=125",
+  "pozn": "Křestní jméno chybí. S Leopoldem z Kulmikau jej spojuje doložená služba u kyrysníků a jméno v novodobém seznamu důstojníků téhož pluku (Leopold 1786–1846)."
+ },
+ {
+  "klic": "j_1819_breslau_gillern_podporucik",
+  "druh": "J",
+  "datum": "1819",
+  "nazev": "Podporučík von Gillern u slezských kyrysníků",
+  "shrnuti": "V ročence je v seznamu podporučíků vratislavského 1. slezského kyrysnického pluku zapsán von Gillern. Šéfem pluku je v ročence i v oznámení o svatbě Carla Friedricha Wilhelma v roce 1817 princ Friedrich Pruský.",
+  "strana": "s. 115, pravý sloupec, PDF sn. 123",
+  "svazek": "sbc_rang_preussen_1819",
+  "odkaz": "https://sbc.org.pl/Content/367108/PDF/rl-1819-00-0001.pdf#page=123",
+  "pozn": "Křestní jméno chybí. Pluk a hodnost odpovídají údajům o svatbě v roce 1817. Rytmistr téhož příjmení je v ročence veden současně u magdeburských kyrysníků."
  }
 ]

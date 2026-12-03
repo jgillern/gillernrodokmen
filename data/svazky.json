@@ -2251,5 +2251,33 @@
   "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee, 1830",
   "popis": "Roční seznam pruských důstojníků podle útvaru, hodnosti a zařazení.",
   "url": "https://www.digitale-sammlungen.de/de/view/bsb10594867"
+ },
+ "sbc_rang_preussen_1806": {
+  "archiv": "Archiwum Państwowe w Katowicach, Oddział w Gliwicach, sign. 3689",
+  "portal": "Śląska Biblioteka Cyfrowa, edice 367107",
+  "svazek": "Rangliste der Königl. Preußischen Armee für das Jahr 1806, druhé vydání do 10. 8. 1806",
+  "popis": "Důstojníci podle pluků a zázemí útvarů. Gensdarmes č. 10, s. 106–107, PDF sn. 114–115.",
+  "url": "https://sbc.org.pl/dlibra/publication/389484"
+ },
+ "gsta_rang_preussen_1808": {
+  "archiv": "Geheimes Staatsarchiv Preußischer Kulturbesitz, IV. HA Rep. 1 Geheime Kriegskanzlei, Nr. 22",
+  "portal": "Digitální badatelna GStA PK",
+  "svazek": "Rang- und Quartierliste der Preußischen Armee von 1808 (rukopis)",
+  "popis": "39 listů. S. 33, archivní sn. 00000040, braniborský kyrysnický pluk a předchozí útvary důstojníků.",
+  "url": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/iv_ha_rep_1/xml/inhalt/GStA_iv_ha_rep_1_3_3.htm"
+ },
+ "gsta_rang_preussen_1812": {
+  "archiv": "GStA PK, IV. HA Rep. 1 Geheime Kriegskanzlei, Nr. 23",
+  "portal": "Digitální badatelna GStA PK",
+  "svazek": "Rang- und Quartierliste der Preußischen Armee von April 1812 (rukopis)",
+  "popis": "93 listů, katalogově 1812–1813. Braniborští kyrysníci s. 90–91, archivní sn. 104–105.",
+  "url": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/iv_ha_rep_1/xml/inhalt/GStA_iv_ha_rep_1_3_3.htm"
+ },
+ "sbc_rang_preussen_1819": {
+  "archiv": "Archiwum Państwowe w Katowicach, Oddział w Gliwicach, sign. 3690",
+  "portal": "Śląska Biblioteka Cyfrowa, edice 367108",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1819",
+  "popis": "Slezští a magdeburští kyrysníci s. 115 a 117, sn. 123 a 125. Magdeburský pluk je ještě v pořadí č. 4.",
+  "url": "https://sbc.org.pl/dlibra/publication/389485"
  }
 }

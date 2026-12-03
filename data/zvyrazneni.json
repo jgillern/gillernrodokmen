@@ -7017,5 +7017,65 @@
   ],
   "status": "ok",
   "note": "Shora dolů roky 1828, 1829 a 1830. Roku 1828 začíná 7. pluk uprostřed strany."
+ },
+ "j_1806_berlin_gillern_kornet": {
+  "boxes": [
+   [
+    0.53,
+    0.922,
+    0.91,
+    0.969
+   ]
+  ],
+  "status": "ok",
+  "note": "Poslední řádek kornetů na druhé straně výřezu."
+ },
+ "j_1808_brandenburg_gillern_kyrysnik": {
+  "boxes": [
+   [
+    0.199,
+    0.864,
+    0.682,
+    0.908
+   ]
+  ],
+  "status": "ok",
+  "note": "Jméno von Gillern a dřívější jednotka Gensdarmes vpravo."
+ },
+ "j_1812_ohlau_gillern_kyrysnik": {
+  "boxes": [
+   [
+    0.09,
+    0.879,
+    0.268,
+    0.912
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1819_halberstadt_gillern_rytmistr": {
+  "boxes": [
+   [
+    0.062,
+    0.608,
+    0.502,
+    0.681
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1819_breslau_gillern_podporucik": {
+  "boxes": [
+   [
+    0.527,
+    0.564,
+    0.805,
+    0.61
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

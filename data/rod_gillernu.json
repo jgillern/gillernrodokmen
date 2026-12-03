@@ -6122,7 +6122,9 @@
       "stav": "doc",
       "vazba": "Bratr paní von Hayn v Lehnici, pravděpodobný syn Johanna Christopha z Kulmikau.",
       "fakta": [
+        "Podporučík Gillern je u braniborských kyrysníků i v rukopise z dubna 1812. Téhož příjmení je rytmistr v magdeburském pluku roku 1819. Magdeburský pluk při vzniku převzal jednu eskadronu právě od braniborských kyrysníků. Křestní jméno v nových soupisech chybí.",
         "Oznamuje se předčasné zplnoletnění Leopolda roku 1809. Starší Leopold z lehnické akademie měl 21 let už roku 1775 a představuje samostatnou osobu.",
+        "Druhý tisk ročenky z roku 1806 uvádí barona von Gillern jako korneta kyrysníků Gensdarmes v Berlíně. Rukopis roku 1808 vede podporučíka Gillerna u braniborských kyrysníků a jmenuje jeho předchozí útvar Gensdarmes. [úsudek] V souvislosti se jmenovitým dokladem z roku 1809 jde velmi pravděpodobně o Leopolda z Kulmikau.",
         "V prosinci 1809 uveden jako poručík 1. braniborského kyrysnického pluku a jako pozůstalý po baronovi z Kulmikau.",
         "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Seznamy tohoto pluku mají Gillernova rytmistra ve službě v letech 1828–1829 a se shodnou funkcí majora až v ročence 1830. [úsudek] Pokud je to Leopold, lehnický kmotr z října 1828 byl spíše jiným Gillernem. Totožnost s majorem z Peiswitz zůstává otevřená."
       ],
@@ -6133,7 +6135,11 @@
         }
       ],
       "zaznamy": [
+        "j_1812_ohlau_gillern_kyrysnik",
+        "j_1819_halberstadt_gillern_rytmistr",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
+        "j_1806_berlin_gillern_kornet",
+        "j_1808_brandenburg_gillern_kyrysnik",
         "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
       ]
     },
@@ -7065,12 +7071,14 @@
       "stav": "doc",
       "vazba": "Oswaldův pravděpodobný stejnojmenný kmotr. Příbuzenský vztah k jeho otci Moritzovi zůstává otevřený.",
       "fakta": [
+        "Ročenka 1819 uvádí u vratislavských slezských kyrysníků podporučíka von Gillern. Podle pluku a hodnosti jde pravděpodobně o ženicha z roku 1817. Současný stejnojmenný rytmistr v magdeburském pluku představuje druhého Gillerna.",
         "Dne 15. 10. 1817 se podle dobového tisku oženil ve Vratislavi se slečnou Friedr. Gottliebe Sophie Carol. von König. Byl podporučíkem slezského kyrysnického pluku prince Friedricha Pruského. Tisk neuvádí kostel ani rodiče.",
         "Podporučík baron von Gillern z 1. kyrysnického pluku je roku 1828 přidělen k olešnické zeměbraně. Ročenky 1829 a 1830 uvádějí u vratislavského pluku nadporučíka tohoto příjmení ve 3. eskadroně. [úsudek] Pluk a hodnost podporují totožnost s ženichem z roku 1817.",
         "Dne 9. 10. 1828 je u Oswaldova křtu v Goldbergu kmotrem poručík Carl Friedrich Wilhelm von Giller z Lehnice. [úsudek] Shoda všech křestních jmen s ženichem z Vratislavi podporuje společnou totožnost. Olešnice je služební přidělení podle ročenky, které samo nerozhoduje o bydlišti v době křtu.",
         "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova. Křest a rodiče ještě čekají na vlastní obrazový doklad."
       ],
       "zaznamy": [
+        "j_1819_breslau_gillern_podporucik",
         "o_1817_breslau_gillern_carl_von_koenig",
         "n_1828_goldberg_giller_oswald",
         "j_1828_breslau_gillern_kyrysnik",

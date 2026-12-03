@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Johana Hliněná v Bobnicích, Přelouč a Kunčice (č. 1288–1295)
+
+- **Johanna.** V soupisu poddaných Vs Poděbrady 1745, inv. 544, fol. 150v, je Johana Hliněná z Hořátve ve službě v Bobnicích. Nymburský křest roku 1721 jmenuje stejné rodiče. Rozdíl ve věku je v téže rodině doložen i u sourozenců. Vztah k Johanně Gillerové a případný přechod z poddanského stavu vyžadují další doklad.
+- **Josef.** V Přelouči byly čteny běžné křty ve starším okně, obě věková okna ve zvláštních řadách a oddavky 1736–1742. Hledaná rodina se v čitelných údajích neobjevila. Shoda věku 48 let s jiným ženichem v oddavkách roku 1786 sama nedokládá opis. Ohlášky z roku 1786, evidence nástupu a platu mají přednost pro určení rodiště nezávisle na věku.
+- **Nejstarší linie.** Bílčice sign. 5933 W100–107 nově čtené jmenné pasáže z let 1665–1669 bez hledaného propojení. Šternberský soupis 1691 DOZA/Mei 11/5 zahrnuje Kunčice ve zpracování jako součet. Soupisy H 787 a H 754 věkovou stopu pro karlovecký díl nepokrývají. Přednost mají Bílčice k Bartschům a Hampelům, úplný akt povýšení z roku 1700 a případné jmenné přílohy k převodům Karlovce.
+
+[Rešerše, přepisy, obrazy a další cíle](badani/2026-12-03-revize-dvou-linii/README.md).
+
 ## ★ 3. 12. 2026 – Prusické oddavky a prameny k Hynčicím (č. 1277–1286)
 
 - **Maximilián a Johanna.** V obou řadách prusických oddavek 1746–1749 DGS 008245413 v čitelných zápisech bez shody. Na pravých sn. 192 a 194 jsou části jmen vybledlé. Sn. 425 ve skutečnosti patří roku 1744. Obě konfese v knize. Nový katalogový cíl je Powidzko.

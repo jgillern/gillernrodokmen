@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Kovanické domy Hlavsových a Špachovský most (č. 1354–1362)
+
+- Václav z roku 1785 je manželský syn Josefa Hlavsy a Kateřiny v Kovanicích č. 17. Pravděpodobně totožný rodičovský pár s č. 1 roku 1778. Oddavky v přečtených venkovských zápisech Nymburka 1767 až květen 1778 nenalezeny.
+- V domě č. 21 zemřela podruhyně Johanna (1781) i sedlák Karel (1782). Karlova dcera Kateřina se roku 1783 provdala za Jiřího Franciuse. Karel a Johanna Dorota z křtů 1719 a 1722 mají shodně pojmenované rodiče. Ztotožnění Karla a Johanny z křtů s obyvateli domu zůstává otevřené.
+- Matrika odkryla Richterovy jako pány kovanického statku před rokem 1762 a roku 1767. Farní legitimace inv. 65 začínají 1850. Zjištěny konkrétní indexy guberniálních podání roku 1786, případ Josefa v nich zatím nedoložen.
+- Krčmu z roku 1602 spojuje odborná literatura se Špachovským mostem v urbáři okolo 1590. Samostatný původní soupis uzavřený 1678 uvádí krčmáře Michela Hampela a 80 měřic III. třídy. Tentýž soupis jmenuje Christiana Gillera s 60 měřicemi ve Dvorcích. Záznam z roku 1640 o kunčické rychtě dává konkrétní razovský nárok k dalšímu prověření.
+
+[Zápis výzkumu](badani/2026-12-03-hlavsovi-spachovsky-most/README.md)
+
 ## ★ 3. 12. 2026 – Ezechielův dvůr u jeho zetě Jeremiáše Kunsche (č. 1350–1353)
 
 - Podle Zukalova výtahu ze zprávy městské účtárny z roku 1692 byl Ezechiel držitelem dvora od února 1607, jeho zeť Jeremiáš Kunsch roku 1619 a Jiří Petrasch od roku 1622.

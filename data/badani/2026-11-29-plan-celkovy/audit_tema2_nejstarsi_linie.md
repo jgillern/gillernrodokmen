@@ -633,3 +633,7 @@ Ve dvoreckých kupních knihách inv. 23 (DGS 005119867, sn. 429) a inv. 25 (DGS
 ## Krčma na Moravici (3. 12. 2026, č. 1349)
 
 Novotného opisy 1652 a 1664 v bílčické rubrice jmenují Michela Hampela krčmářem, zápis 1664 „an der Mora“. Tím je posílena spojitost s ručitelem roku 1646 a s krčmou staršího Michela převáděnou roku 1675. U pole je uveden letopočet 1626. Hledat originál dávky, konkrétní krčmářské privilegium nebo hranice mezi doklady 1602, 1624 a 1626. Žádné nové určení Christophových rodičů. [Zpráva](../2026-12-03-kovanice-josef-hampel/hampel.md)
+
+### Doplněk 3. 12. 2026 (č. 1361–1362)
+
+V Koudelkově citaci urbáře kolem 1590 lokalizována krčma u Špachovského mostu, kterou spojuje s koupí roku 1602 od Michla Pešky. Výměnek 1675 uvádí horní louku nad starou cestou. Podle originálního lánového soupisu uzavřeného 1678 je Michel Hampel krčmář a drží pozemek o 80 měřicích III. třídy. Hledat spoj s rokem 1624 a s pozemkovým údajem 1626. Pro Christophovo příbuzenstvo má přednost příčina pohledávky Hanse Herolta z Razové v převodu kunčické rychty 1640. Další konkrétní otázka je nabytí Christianova dvoreckého pozemku po Paulu Schwartzovi (?). [Zpráva](../2026-12-03-hlavsovi-spachovsky-most/README.md)

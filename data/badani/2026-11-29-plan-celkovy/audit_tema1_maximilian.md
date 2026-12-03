@@ -721,3 +721,7 @@ Přednost má Maximiliánova služba a domácnost před Borem. Nově doložen ad
 ## Kovanická větev Hlavsových (3. 12. 2026, č. 1343–1349)
 
 Kandidát z křtu 1746 zůstává otevřený. Domácnost ovčáckého pacholka Josefa Hlavsy a manželky Kateřiny je doložena roku 1778. Poděbradský ženich Josef z Gillernů je roku 1786 označen jako svobodný. Hledat oddavky ovčáka s údajem o jeho rodičích a hledat spojení přes Kateřinino rodné příjmení či dům č. 1. Johanna Hlavsová zemřelá v Kovanicích 1781 je pravděpodobně podruhyně doložená už 1751. Ztotožnění s Johannou Dorotou z roku 1722 zůstává otevřené. Kovanická matrika 01 od roku 1757 vyžaduje samostatnou četbu. [Zpráva](../2026-12-03-kovanice-josef-hampel/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1354–1362)
+
+Kovanice 01 Z dočteny sn. 121–149, vlastní zápisy do sn. 146. Kovanice 03 N sn. 4–13 a Kovanice 06 O sn. 4–18 doplnily č. 17 a č. 21 a další jmenovce. V Nymburku 08 venkovské oddavky 1767 až květen 1778 bez hledaného páru. Karlův křest 1719 a křest Johanny Doroty 1722 mají shodně pojmenované rodiče, totožnost s obyvateli domu č. 21 otevřená. Hlavní dvojice si zaslouží souběžnou přímou kontrolu ohlášek a služebních písemností. Pro gubernium určen ve snímcích inventáře index 1786, chybí důkaz projednání sňatku. [Zpráva](../2026-12-03-hlavsovi-spachovsky-most/README.md)

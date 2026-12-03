@@ -6652,5 +6652,17 @@
   ],
   "status": "ok",
   "note": "Poznámka 4 pod hlavním textem na s. 65. Jména a držba jsou v prvních třech řádcích poznámky."
+ },
+ "j_1678_dvorce_christian_giller_lanovy_rejstrik": {
+  "boxes": [
+   [
+    0.06,
+    0.377,
+    0.925,
+    0.443
+   ]
+  ],
+  "status": "ok",
+  "note": "Třetí řádek seznamu, sloupce Aecker a Metzen."
  }
 }

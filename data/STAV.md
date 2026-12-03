@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dva Josefové a dva urbářové doklady krčmáře Hampela (č. 1343–1349)
+
+- V Kovanicích č. 1 měli roku 1778 ovčácký pacholek Josef Hlavsa a manželka Kateřina syna Josefa. Josef z Gillernů je roku 1786 v poděbradských oddavkách označen ve sloupci svobodných. Další osud Josefa z nemanželského křtu 1746 zůstává otevřený.
+- Roku 1781 v Kovanicích č. 21 zemřela Johanna Hlavsová, podruhyně a kovanická poddaná, 54 let. Shoda s podruhyní z roku 1751 je pravděpodobná. Pohřeb nejmenuje její děti. Kupní smlouva Kovanic z roku 1738 je určena v inventáři pod manžely Tempisovými.
+- Urbářové opisy 1652 a 1664 jmenují Michela Hampela v bílčickém oddíle jako krčmáře, druhý výslovně u Moravice. Údaj o dávce z pole k roku 1626 pomáhá hledat dřívější držbu. Christophův původ zůstává otevřený.
+
+[Přepisy, výřezy, prohledané matriky a další kroky](badani/2026-12-03-kovanice-josef-hampel/README.md)
+
 ## ★ 3. 12. 2026 – Hořátev, kovanický křest Josefa a Bílčice (č. 1303–1310 a 1332–1342)
 
 - Johana Hliněná z Hořátve se 21. 8. 1753 provdala za Petra Daňhelku. Ve stejné matrice je Johanna Gillerová v říjnu 1754 kmotrou jako manželka vrchního myslivce z Hradištka. Záznam je přidán k profilům.

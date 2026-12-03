@@ -629,3 +629,7 @@ Ve dvoreckých kupních knihách inv. 23 (DGS 005119867, sn. 429) a inv. 25 (DGS
 ### Doplněk 3. 12. 2026 (č. 1309–1310 a 1340–1341)
 
 - **Bílčice, inv. 20 sign. 5933.** DGS 007253597, W108–126, jmenné pasáže z let 1669–1692. Prodej krčmy a účty W118r–122l rozlišují otce a syna Michely Hampely. W121l má Friedricha Gillera na straně kupujícího 1676. W121r výslovně správce Friedricha Wilhelma Gillera, vdovu Annu Marii a starší vazbu Mariny Hampelové na Christopha Bartsche. W125r–126l jmenují Andrease Micka. Ztotožnění Michela z W111 s mladším krčmářem neprokázáno. [Přepisy a rozsahy](../2026-12-03-hlavsova-hampel/bilcice.md)
+
+## Krčma na Moravici (3. 12. 2026, č. 1349)
+
+Novotného opisy 1652 a 1664 v bílčické rubrice jmenují Michela Hampela krčmářem, zápis 1664 „an der Mora“. Tím je posílena spojitost s ručitelem roku 1646 a s krčmou staršího Michela převáděnou roku 1675. U pole je uveden letopočet 1626. Hledat originál dávky, konkrétní krčmářské privilegium nebo hranice mezi doklady 1602, 1624 a 1626. Žádné nové určení Christophových rodičů. [Zpráva](../2026-12-03-kovanice-josef-hampel/hampel.md)

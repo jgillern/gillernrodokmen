@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Hochkirch a Rettkau, dva křty a kladská rodina (č. 1467–1476)
+
+- **1753.** Nově Ernst Wilhelm z Rettkau. Matrika jmenuje Marii Francisku von Osteschau a mezi kmotry výslovně baronku rozenou Fellner a bankovního radu Karla Josefa von Giller.
+- **1754.** Leopoldův křest výslovně jmenuje Franze Josepha. Dítě velmi pravděpodobně odpovídá lehnickému žáku z roku 1775. Tato rettkauská rodina má nyní doloženo pět dětí.
+- **Kladsko.** V posádkové matrice je potvrzena dimise Barbary rozené Stehr, vdovy po sedláku Ignazi Gillerovi z Idzikówa. V posádkovém křtu je jmenná stopa k Johanně Wihanové.
+- **Pokračování.** Státní archiv má dvě doplňující řady pro Hochkirch a Grębocice. U Oswalda zůstávají hlavním cílem rodiče Moritze. [Prameny, přepisy a výřezy](badani/2026-12-03-hochkirch-a-kladsky-okruh/README.md).
+
 ## ★ 3. 12. 2026 – Lehnice, Kulmikau a Kladsko (č. 1418–1422)
 
 - **Kulmikau.** Gillernové získali statek roku 1785, v červnu 1804 je držitelem Johann Christoph. Jeho pravděpodobné děti Leopold a paní von Hahn v Lehnici jsou mezi pozůstalými roku 1809. Přesná data bydliště a převodu statku čekají na další doklady.

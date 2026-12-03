@@ -6897,5 +6897,41 @@
   ],
   "status": "ok",
   "note": "Zápis č. 27 a jeho pozdější poznámky. Kmotři jsou v dolní polovině textového sloupce."
+ },
+ "n_1753_rettkau_giller_ernst_wilhelm": {
+  "boxes": [
+   [
+    0.014,
+    0.08,
+    0.981,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček ohraničuje celý křestní zápis."
+ },
+ "n_1754_rettkau_giller_leopold_antonius": {
+  "boxes": [
+   [
+    0.018,
+    0.035,
+    0.984,
+    0.973
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček ohraničuje celý křestní zápis."
+ },
+ "j_1788_glatz_giller_stehr_dimise": {
+  "boxes": [
+   [
+    0.017,
+    0.14,
+    0.99,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 54. Reprodukce GStA PK / Matricula Online (CC BY-NC-ND 2.0)."
  }
 }

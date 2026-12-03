@@ -2216,5 +2216,12 @@
   "svazek": "Schlesische privilegirte Zeitung, č. 107, 12. 9. 1778",
   "popis": "Dobový tisk.",
   "url": "https://bibliotekacyfrowa.pl/Content/45747/PDF/directory.pdf#page=2"
+ },
+ "glatz_matricula_ir33_2": {
+  "archiv": "Geheimes Staatsarchiv Preußischer Kulturbesitz, Garnisons-Kirchenbücher Glatz, Infanterie-Regiment Nr. 33-2",
+  "portal": "Matricula Online, rejstřík DES na genealogy.net",
+  "svazek": "Glatz, 33. pěší pluk, kniha křtů, oddavek a úmrtí",
+  "popis": "Křty 1772–1795, oddavky a dimise 1778–1795. Číslování obrazu odlišné od čísel jednotlivých zápisů. Jedná se o posádkovou řadu, městská katolická farnost má vlastní knihy.",
+  "url": "https://data.matricula-online.eu/de/deutschland/preussischer_kulturbesitz/garnisons-kirchenbuecher-glatz/Infanterie-Regiment+Nr.+33-2/"
  }
 }

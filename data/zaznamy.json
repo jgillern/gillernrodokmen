@@ -6375,5 +6375,49 @@
   "svazek": "tisk_schlesische_zeitung_1778_107",
   "odkaz": "https://bibliotekacyfrowa.pl/Content/45747/PDF/directory.pdf#page=2",
   "pozn": "Místo uváděné v zářijové zprávě je v kladském hrabství. Přepis výňatku."
+ },
+ {
+  "klic": "n_1753_rettkau_giller_ernst_wilhelm",
+  "druh": "N",
+  "datum": "28. 5. 1753",
+  "nazev": "Křest Ernsta Wilhelma von Giller z Rettkau",
+  "shrnuti": "Druhý zápis na s. 647 křtí Ernsta Wilhelma Josepha Mariu Nicolause Franciscuse Johanna Nepomuceniho. Matka je Maria Francisca rozená hraběnka von Osteschau, otec baron von Giller, pán na Rettkau. Zápis mezi kmotry výslovně jmenuje baronku von Giller rozenou Fellner a císařsko-královského ministeriálního bankovního dvorského radu Carla Josepha von Giller. Jde o shodu s koryčanským párem.",
+  "strana": "D 1420, DGS 008246291, sn. 329, s. 647, druhý zápis",
+  "svazek": "hochkirch_d1420_8246291",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-G3YQ-V?view=explore&groupId=TH-909-75352-104207-45&lang=en",
+  "pozn": "Jde o datum křtu. Otcova křestní jména chybějí. Kmotřino rodné příjmení je zřetelné. Plné jméno matky umožňuje spojit zápis s křty 1750–1752 a 1754."
+ },
+ {
+  "klic": "n_1754_rettkau_giller_leopold_antonius",
+  "druh": "N",
+  "datum": "30. 5. 1754",
+  "nazev": "Křest Leopolda Antonia von Giller z Rettkau",
+  "shrnuti": "Novorozeného Leopolda Antonia pokřtil v Hochkirchu zdejší arcikněz Johann Pusch. Otec je výslovně Franz Joseph baron von Giller, matka je uvedena jako hraběnka von Ostischau. Kmotři jsou svobodná paní von Giller, svobodný pán Carl Joseph von Giller a hrabě Antonius Paul von Bechda (?). Jméno, Rettkau a věk odpovídají žáku lehnické akademie roku 1775.",
+  "strana": "D 1420, DGS 008246290, sn. 338, s. 666, dole",
+  "svazek": "hochkirch_d1420_8246290",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-G32J-C?view=explore&groupId=TH-909-75352-98992-36&lang=en",
+  "pozn": "Rok 1754 je mezi lednovým oddílem na sn. 335 a novým záhlavím roku 1755 na sn. 343. Formule „neu gebohrnes“ označuje novorozence, datum narození se zvlášť nepíše. Křest matku jmenuje rodným příjmením, plná jména Maria Francisca uvádí zápis 1753. Poslední kmotrovo příjmení nejisté."
+ },
+ {
+  "klic": "j_1772_glatz_wihan_marie_johanne_kmotra",
+  "druh": "J",
+  "datum": "1772–1795",
+  "nazev": "Svobodná Marie Johanne Wihanová jako kmotra v kladské posádce",
+  "shrnuti": "Jmenný rejstřík uvádí ve křtu č. 39 Marii Johanne Wihanovou jako svobodnou kmotru. Ve spodní části obrazu lze přečíst Johanne Wihanin. K prověření zůstává datum, případná totožnost s Johannou Wihanin z městského katolického křtu 1778 a případná vazba na Kulmikau.",
+  "strana": "IR 33-2, křty, sn. 20, č. 39; DES č. 23310029",
+  "svazek": "glatz_matricula_ir33_2",
+  "odkaz": "https://data.matricula-online.eu/de/deutschland/preussischer_kulturbesitz/garnisons-kirchenbuecher-glatz/Infanterie-Regiment+Nr.+33-2/?pg=20",
+  "pozn": "Doslovná pole rejstříku DES, nikoli celý přepis křtu. Rozpětí let označuje knihu. Pro publikaci je připojen přímý snímek Matricula; výřez v použitelném rozlišení se nepodařilo získat."
+ },
+ {
+  "klic": "j_1788_glatz_giller_stehr_dimise",
+  "druh": "J",
+  "datum": "19. 10. 1788",
+  "nazev": "Dimise Barbary Gillerové rozené Stehr v Kladsku",
+  "shrnuti": "V dimisi z 19. října 1788 stojí vedle sebe Ignaz Schaar a Barbara Gillerová rozená Stehr, vdova po Ignazi Gillerovi, sedlákovi z Kieslingswalde (dnes Idzików). Dimise umožnila oddání mimo příslušnou posádkovou farnost. Vztah k hlavnímu kmeni není znám.",
+  "strana": "IR 33-2, oddavky a dimise, sn. 233, č. 54; DES č. 23538508 a 23538514",
+  "svazek": "glatz_matricula_ir33_2",
+  "odkaz": "https://data.matricula-online.eu/de/deutschland/preussischer_kulturbesitz/garnisons-kirchenbuecher-glatz/Infanterie-Regiment+Nr.+33-2/?pg=233",
+  "pozn": "Přečteno z obrazu. Poslední zkratka je nejasná. Datum patří k dimisi. Digitální reprodukce: GStA PK / Matricula Online (CC BY-NC-ND 2.0), přímý odkaz na celý snímek v poli odkaz."
  }
 ]

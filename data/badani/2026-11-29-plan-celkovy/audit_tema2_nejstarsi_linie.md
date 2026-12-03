@@ -616,3 +616,7 @@ Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílč
 ### Doplněk 3. 12. 2026 (č. 1258–1259)
 
 - AM Moravská Třebová, fond č. 34. Podle Studeničové přicházejí v úvahu inv. č. 236–242 (právní jednání), 356–357 (svatební smlouvy), 358 (pozůstalosti) a 854–913 (purkmistrovská registra). Jedna svatební kniha končí v roce 1677. ARON má kartu fondu, katalogové obrazy a pokrytí let 1679–1680 nebyly doloženy. [Výsledek](../2026-12-03-trebova-dcera-krnov-pozustalost/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1260–1265)
+
+Ve dvoreckých kupních knihách inv. 23 (DGS 005119867, sn. 429) a inv. 25 (DGS 005121115, rejstřík G sn. 1100, smlouvy a přípisy sn. 234–235, 374–375, 948–949 a 1079–1083) čteny jednotlivé zápisy. Koupě z 20. 8. 1719 dosvědčuje podpis purkmistra Franze Leopolda. U domu č. 117 po Kašparovi uvádí roku 1776 příbuzenstvo a dědice zesnulého Franze Leopolda. V letech 1777 a 1783 za ně jedná Augustin. Jde o možnou vazbu rodin Kašpara a Francisca Leopolda s Elisabeth. Pro napojení na Christiana a jeho rodiče je třeba doložit totožnost Kašpara a vznik pohledávky. [Přehled obrazů a přepisy](../2026-12-03-prusti-baroni-a-dvorce/README.md)

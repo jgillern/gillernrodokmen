@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Dvorecký dům č. 117 a Oswaldovi Gillernové (č. 1260–1272)
+
+- **Dvorce.** Anna Rosa přebírá 1. 2. 1776 domek č. 117 po Kašparu Gillerovi. Fol. 391 uvádí manželskou smlouvu z roku 1757 a dědice zesnulého Franze Leopolda Gillera. Roku 1777 za ně přijal splátku Augustin Giller. Jde o první konkrétní majetkovou vazbu mezi těmito dvěma kandidátními rodinami. Jejich přesný příbuzenský vztah zůstává otevřený.
+- **Další dvorecké doklady.** Čteny koupě Carlova domku roku 1719, Kašparova roku 1752 a Augustinova roku 1756. Augustin je spoludědic Friedricha Leistnera a ve stejném účtu jsou dědicové Davida Wunderlicha. Kvitance 1791 jmenuje Annu Marii a její matku Annu Rosu. Pro dům č. 31 hledáme vlastní převod.
+- **Pruští baroni.** V Gothě 1884 je v Oswaldově rodině vedle Arthura i Olga provdaná za Arthura Ackermanna. Poznaňská karta potvrzuje Arthurovo narození v Altwasseru a Annin původ v Alfeldu. Gillern z Altwasseru roku 1854 a inspektor v Groß-Gräditz roku 1865 jsou možné Oswaldovy výskyty, oba bez křestního jména.
+- **Původ Oswalda a Dominiky.** Sňatek Gillern–Hinke roku 1827 je nejkonkrétnější cesta k Oswaldovým předkům. Rodový spis I. HA Rep. 176 Nr. 2707 je ověřený v katalogu bez obrazu. Maria Anna z Rettkau, abatyše Dominika, má vlastní kartu v části Zatím nezařazení.
+
+[Zpráva, přepisy, výřezy a další postup](badani/2026-12-03-prusti-baroni-a-dvorce/README.md)
+
 ## ★ 3. 12. 2026 – Dcera třebovského felčara a Benediktova rodina (č. 1253–1257)
 
 - **Moravská Třebová.** Dne 12. 7. 1680 zemřela nejmenovaná dcera Jana Kryštofa Gillera, pohřbena 13. 7. u Svatého Kříže. M-11 1680, s. 289, sn. 147. Otec je výslovně felčar. Dítě je v rodokmenu pod otcem.

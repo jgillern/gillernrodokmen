@@ -6352,5 +6352,149 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1719_dvorce_giller_carl_schober": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1752_dvorce_giller_caspar_morbitzer": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1756_dvorce_giller_augustin_koupe": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1776_dvorce_giller_caspar_vdova_dum117": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1788_dvorce_giller_magdalena_kvitance": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1791_dvorce_giller_anna_maria_kvitance": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1854_altwasser_gillern_hospodarsky_urad": {
+  "boxes": [
+   [
+    0.02,
+    0.04,
+    0.98,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1865_gross_graeditz_gillern_inspektor": {
+  "boxes": [
+   [
+    0.036,
+    0.613,
+    0.94,
+    0.648
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1882_poznan_gillern_arthur_karta": {
+  "boxes": [
+   [
+    0.053,
+    0.357,
+    0.747,
+    0.627
+   ],
+   [
+    0.728,
+    0.668,
+    0.969,
+    0.875
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1887_poznan_gillern_max_karta": {
+  "boxes": [
+   [
+    0.055,
+    0.355,
+    0.72,
+    0.541
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1884_gotha_gillern_oswald_olga": {
+  "boxes": [
+   [
+    0.091,
+    0.625,
+    0.92,
+    0.827
+   ],
+   [
+    0.079,
+    0.897,
+    0.923,
+    0.987
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

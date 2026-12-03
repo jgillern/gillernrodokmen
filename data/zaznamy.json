@@ -6419,5 +6419,60 @@
   "svazek": "glatz_matricula_ir33_2",
   "odkaz": "https://data.matricula-online.eu/de/deutschland/preussischer_kulturbesitz/garnisons-kirchenbuecher-glatz/Infanterie-Regiment+Nr.+33-2/?pg=233",
   "pozn": "Přečteno z obrazu. Poslední zkratka je nejasná. Datum patří k dimisi. Digitální reprodukce: GStA PK / Matricula Online (CC BY-NC-ND 2.0), přímý odkaz na celý snímek v poli odkaz."
+ },
+ {
+  "klic": "o_1817_breslau_gillern_carl_von_koenig",
+  "druh": "O",
+  "datum": "15. 10. 1817",
+  "nazev": "Sňatek poručíka Carla Friedricha Wilhelma von Gillern ve Vratislavi",
+  "shrnuti": "Podle dobového oznámení se Carl Friedr. Wilh. von Gillern, podporučík slezského kyrysnického pluku prince Friedricha Pruského, oženil s Friedr. Gottliebe Sophie Carol. von König. Jméno a hodnost odpovídají Oswaldovu lehnickému kmotrovi z roku 1828.",
+  "strana": "s. 365 dole a s. 366 nahoře, PDF sn. 71–72. Záhlaví říjnového oddílu na s. 364, sn. 70.",
+  "svazek": "tisk_provinzialblaetter_1817_10",
+  "odkaz": "https://sbc.org.pl/Content/19760/PDF/i4002-1817-10-0001.pdf#page=71",
+  "pozn": "Přečten na obraze. Tisk uvádí Breslau. Rodiče, kostel ani čtvrť neuvádí."
+ },
+ {
+  "klic": "j_1828_breslau_gillern_kyrysnik",
+  "druh": "J",
+  "datum": "1828",
+  "nazev": "Podporučík baron von Gillern u 1. kyrysnického pluku",
+  "shrnuti": "Seznam 1. kyrysnického pluku vratislavské posádky uvádí podporučíka barona von Gillern s přidělením k 10. zeměbraneckému pluku. Šéfem pluku je stejně jako v oznámení o sňatku prince Friedrich Pruský.",
+  "strana": "s. 117, levý sloupec, sn. 125",
+  "svazek": "bsb_rang_preussen_1828",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594865_00125/full/full/0/default.jpg",
+  "pozn": "Přečteno na obraze. Křestní jména se neuvádějí. Totožnost s ženichem z roku 1817 je pravděpodobná na základě pluku, hodnosti a příjmení."
+ },
+ {
+  "klic": "j_1828_oels_gillern_zemebrana",
+  "druh": "J",
+  "datum": "1828",
+  "nazev": "Přidělení barona von Gillern k zeměbraně v Olešnici",
+  "shrnuti": "V olešnickém 2. praporu 10. zeměbraneckého pluku je v rubrice jezdectva k výkonu služby uveden podporučík baron von Gillern z 1. kyrysnického pluku.",
+  "strana": "s. 208, nahoře vpravo, sn. 216",
+  "svazek": "bsb_rang_preussen_1828",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594865_00216/full/full/0/default.jpg",
+  "pozn": "Přečteno na obraze. Olešnice je služební zařazení podle ročenky. Oswaldův křest v říjnu téhož roku uvádí lehnického poručíka."
+ },
+ {
+  "klic": "j_1829_breslau_gillern_nadporucik",
+  "druh": "J",
+  "datum": "1829–1830",
+  "nazev": "Nadporučík baron von Gillern ve 3. eskadroně 1. kyrysnického pluku",
+  "shrnuti": "V obou ročenkách následuje pod zkratkou P.-L. ve stejném oddíle a eskadroně. Tím lze sledovat službu vratislavského důstojníka i po roce 1828.",
+  "strana": "1829 s. 126, sn. 134. 1830 s. 134, sn. 140.",
+  "svazek": "bsb_rang_preussen_1829",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594866_00134/full/full/0/default.jpg",
+  "pozn": "Oba obrazy ověřeny. V řádku je opakovací znaménko. Ročník 1830 je ve svazku bsb_rang_preussen_1830, přímý obraz https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594867_00140/full/full/0/default.jpg"
+ },
+ {
+  "klic": "j_1828_halberstadt_gillern_7_kyrysnicky_pluk",
+  "druh": "J",
+  "datum": "1828–1830",
+  "nazev": "Rytmistr a pozdější major von Gillern u 7. kyrysnického pluku",
+  "shrnuti": "Přidělený důstojník a předseda komise pro nákup remont byl v ročenkách 1828 a 1829 rytmistrem. Roku 1830 je s touto funkcí u téhož pluku zapsán jako major. Chronologie mluví proti ztotožnění tohoto důstojníka s majorem ve výslužbě, kmotrem z října 1828.",
+  "strana": "1828 s. 121, sn. 129. 1829 s. 131, sn. 139. 1830 s. 139, sn. 145.",
+  "svazek": "bsb_rang_preussen_1828",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594865_00129/full/full/0/default.jpg",
+  "pozn": "Všechny tři obrazy ověřeny. Křestní jméno chybí, párování s Leopoldem (1786–1846) podle seznamu důstojníků pluku. Obrazy 1829 https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594866_00139/full/full/0/default.jpg a 1830 https://api.digitale-sammlungen.de/iiif/image/v2/bsb10594867_00145/full/full/0/default.jpg"
  }
 ]

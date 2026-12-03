@@ -2223,5 +2223,33 @@
   "svazek": "Glatz, 33. pěší pluk, kniha křtů, oddavek a úmrtí",
   "popis": "Křty 1772–1795, oddavky a dimise 1778–1795. Číslování obrazu odlišné od čísel jednotlivých zápisů. Jedná se o posádkovou řadu, městská katolická farnost má vlastní knihy.",
   "url": "https://data.matricula-online.eu/de/deutschland/preussischer_kulturbesitz/garnisons-kirchenbuecher-glatz/Infanterie-Regiment+Nr.+33-2/"
+ },
+ "tisk_provinzialblaetter_1817_10": {
+  "archiv": "Śląska Biblioteka Cyfrowa, i4002-1817-10-0001",
+  "portal": "SBC",
+  "svazek": "Schlesische Provinzialblätter 66 (1817), č. 10 (říjen)",
+  "popis": "Rubrika Heyrathen, oddíl Im October od s. 364.",
+  "url": "https://sbc.org.pl/Content/19760/PDF/i4002-1817-10-0001.pdf"
+ },
+ "bsb_rang_preussen_1828": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594865",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee, 1828",
+  "popis": "Roční seznam pruských důstojníků podle útvaru, hodnosti a zařazení.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10594865"
+ },
+ "bsb_rang_preussen_1829": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594866",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee, 1829",
+  "popis": "Roční seznam pruských důstojníků podle útvaru, hodnosti a zařazení.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10594866"
+ },
+ "bsb_rang_preussen_1830": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594867",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee, 1830",
+  "popis": "Roční seznam pruských důstojníků podle útvaru, hodnosti a zařazení.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10594867"
  }
 }

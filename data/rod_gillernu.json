@@ -1667,6 +1667,7 @@
       "stav": "lit",
       "vazba": "Gillernové v pruském Slezsku a Prusku. Generál Ernst Heinrich (1730–1792) byl mladší bratr našeho Maximiliána. Přesné napojení Oswaldovy větve zůstává otevřené.",
       "fakta": [
+        "Carl Friedrich Wilhelm von Gillern se 15. 10. 1817 oženil s von Königovou ve Vratislavi. Je pravděpodobně totožný s lehnickým poručíkem z Oswaldova křtu. Samostatný profil sleduje jeho matriční a vojenské stopy.",
         "V katolické matrice Hochkirchu je v Rettkau v letech 1750–1754 doloženo pět dětí Marie Franciscy rozené hraběnky von Osteschau. Nově Ernst Wilhelm (28. 5. 1753) a Leopold Antonius (30. 5. 1754). Leopoldův zápis výslovně jmenuje Franze Josepha a rok 1753 přesně potvrzuje kmotrovství koryčanského páru.",
         "Gotha 1884 označuje Kristiána Matyáše Antonína z Koryčan za Oswaldova praděda, dvě mezilehlé generace nejmenuje. Kristiánův dosud doložený syn Carl zemřel jako dítě. Oswaldův křest v Goldbergu uvádí dva Gillerny z Lehnice včetně poručíka Carla Friedricha Wilhelma. Rodiče Moritze Eduarda Alexandra zatím nejsou přímo doloženi.",
         "Oswald svobodný pán z Gillernů se narodil 17. 9. 1828 v Goldbergu ve Slezsku a byl tam 9. 10. 1828 katolicky pokřtěn. Matrika jmenuje rodiče, svobodného pána Moritze Eduarda Alexandra von Giller, majitele poplužního dvora, a Henriettu Dorotheu rozenou Hincke. Oswald později žil jako penzista ve Štětíně a zemřel 7. 5. 1897 v Bydhošti, kde je uveden jako evangelík. Byl ženatý s Marií rozenou Lutze (1829–1877).",
@@ -1775,7 +1776,9 @@
         "j_1884_gotha_gillern_oswald_olga",
         "j_1887_poznan_gillern_max_karta",
         "n_1753_rettkau_giller_ernst_wilhelm",
-        "n_1754_rettkau_giller_leopold_antonius"
+        "n_1754_rettkau_giller_leopold_antonius",
+        "o_1817_breslau_gillern_carl_von_koenig",
+        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
       ]
     },
     "dominika_rettkau": {
@@ -6121,7 +6124,7 @@
       "fakta": [
         "Oznamuje se předčasné zplnoletnění Leopolda roku 1809. Starší Leopold z lehnické akademie měl 21 let už roku 1775 a představuje samostatnou osobu.",
         "V prosinci 1809 uveden jako poručík 1. braniborského kyrysnického pluku a jako pozůstalý po baronovi z Kulmikau.",
-        "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Pro totožnost s Franze Leopoldem z Peiswitz i s lehnickým kmotrem z roku 1828 jsou potřeba křestní jména nebo další služební doklady."
+        "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Seznamy tohoto pluku mají Gillernova rytmistra ve službě v letech 1828–1829 a se shodnou funkcí majora až v ročence 1830. [úsudek] Pokud je to Leopold, lehnický kmotr z října 1828 byl spíše jiným Gillernem. Totožnost s majorem z Peiswitz zůstává otevřená."
       ],
       "zdroje": [
         {
@@ -6130,7 +6133,8 @@
         }
       ],
       "zaznamy": [
-        "j_1809_kulmikau_gillern_leopold_von_hahn"
+        "j_1809_kulmikau_gillern_leopold_von_hahn",
+        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
       ]
     },
     "giller_hayn_lehnice": {
@@ -6157,6 +6161,7 @@
       "stav": "prob",
       "vazba": "Lehnická domácnost s Annou Marianou. Carl Friedrich Wilhelm z Oswaldova křtu je kandidát na stejnojmenného syna.",
       "fakta": [
+        "Dobové oznámení dokládá Carla Friedricha Wilhelma jako ženicha ve Vratislavi 15. 10. 1817. Jde o nezávislou stopu k lehnickému kmotrovi. Ženichovy rodiče může určit až příslušný matriční zápis nebo hlohovský křest.",
         "Školní matrika uvádí katolíka Carla svobodného pána von Giller, ročník 1793, rodové sídlo Hlohov, v Lehnici 1809–1812. Údaje odpovídají starší stopě k Carlu Friedrichu Wilhelmovi. Školní zápis neuvádí rodiče.",
         "Evangelický rejstřík 43. pěšího pluku Lehnice uvádí křest Sophie Ernestine Friederike dne 7. 3. 1797 a rodiče Friedricha Wilhelma a „Ama. Marianu“ Gillernovy.",
         "Starší rešerše uvádí rok 1793 a Hlohov u Carla Friedricha Wilhelma. Místa událostí z let 1796 a 1798 vyžadují ověření proti konkrétním knihám.",
@@ -6165,7 +6170,8 @@
       "zaznamy": [
         "n_1797_liegnitz_gillern_sophie_ernestine_friederike",
         "n_1828_goldberg_giller_oswald",
-        "j_1809_liegnitz_giller_carl_akademie"
+        "j_1809_liegnitz_giller_carl_akademie",
+        "o_1817_breslau_gillern_carl_von_koenig"
       ]
     },
     "moritz_eduard": {
@@ -6174,6 +6180,8 @@
       "stav": "doc",
       "vazba": "otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg)",
       "fakta": [
+        "Sňatek stejnojmenného poručíka Carla Friedricha Wilhelma 15. 10. 1817 ve Vratislavi je doložen dobovým oznámením. Stupeň příbuznosti mezi poručíkem a Moritzem není doložen.",
+        "Důstojník Gillern od 7. kyrysnického pluku je jako rytmistr veden i roku 1829, jako major se objevuje v ročence 1830. [úsudek] Lehnický major ve výslužbě z října 1828 byl spíše jiným Gillernem. Franz Leopold z Peiswitz zůstává kandidátem.",
         "Pravděpodobná totožnost Oswaldova lehnického kmotra Carla Friedricha Wilhelma s Carlem z Hlohova narozeným roku 1793 získala nezávislou oporu v lehnické školní matrice. Jejich rodiče a stupeň příbuznosti zápis neřeší.",
         "14. 11. 1827 se v Goldbergu ve Slezsku (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henriettou Dorotheou Wilhelminou Hinke.",
         "Katolický křest z 9. 10. 1828 jmenuje Moritze Eduarda Alexandra von Giller jako Oswaldova otce a Henriettu Dorotheu rozenou Hincke jako matku. Mezi kmotry jsou uvedeni dva Gillernové z Lehnice, pruský poručík Carl Friedrich Wilhelm a major ve výslužbě bez křestního jména.",
@@ -6184,7 +6192,9 @@
         "n_1828_gillern_oswald",
         "n_1828_goldberg_giller_oswald",
         "j_1884_gotha_gillern_oswald_olga",
-        "j_1809_liegnitz_giller_carl_akademie"
+        "j_1809_liegnitz_giller_carl_akademie",
+        "o_1817_breslau_gillern_carl_von_koenig",
+        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
       ],
       "vztahy": [
         {
@@ -7045,6 +7055,41 @@
         {
           "vztah": "první manžel",
           "profil": "ignaz_giller_idzikow"
+        }
+      ]
+    },
+    "carl_friedrich_wilhelm_lehnice": {
+      "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
+      "krest": "Carl Friedrich Wilhelm",
+      "roky": "× 15. 10. 1817 Vratislav, doložen v Lehnici jako kmotr 1828",
+      "stav": "doc",
+      "vazba": "Oswaldův pravděpodobný stejnojmenný kmotr. Příbuzenský vztah k jeho otci Moritzovi zůstává otevřený.",
+      "fakta": [
+        "Dne 15. 10. 1817 se podle dobového tisku oženil ve Vratislavi se slečnou Friedr. Gottliebe Sophie Carol. von König. Byl podporučíkem slezského kyrysnického pluku prince Friedricha Pruského. Tisk neuvádí kostel ani rodiče.",
+        "Podporučík baron von Gillern z 1. kyrysnického pluku je roku 1828 přidělen k olešnické zeměbraně. Ročenky 1829 a 1830 uvádějí u vratislavského pluku nadporučíka tohoto příjmení ve 3. eskadroně. [úsudek] Pluk a hodnost podporují totožnost s ženichem z roku 1817.",
+        "Dne 9. 10. 1828 je u Oswaldova křtu v Goldbergu kmotrem poručík Carl Friedrich Wilhelm von Giller z Lehnice. [úsudek] Shoda všech křestních jmen s ženichem z Vratislavi podporuje společnou totožnost. Olešnice je služební přidělení podle ročenky, které samo nerozhoduje o bydlišti v době křtu.",
+        "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova. Křest a rodiče ještě čekají na vlastní obrazový doklad."
+      ],
+      "zaznamy": [
+        "o_1817_breslau_gillern_carl_von_koenig",
+        "n_1828_goldberg_giller_oswald",
+        "j_1828_breslau_gillern_kyrysnik",
+        "j_1828_oels_gillern_zemebrana",
+        "j_1829_breslau_gillern_nadporucik",
+        "j_1809_liegnitz_giller_carl_akademie"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manželka",
+          "text": "Friedr. Gottliebe Sophie Carol. von König"
+        },
+        {
+          "vztah": "možná rodina",
+          "profil": "friedrich_wilhelm_liegnitz"
+        },
+        {
+          "vztah": "otec kmotřence Oswalda",
+          "profil": "moritz_eduard"
         }
       ]
     }
@@ -8640,6 +8685,14 @@
                 "profil": "friedrich_wilhelm_liegnitz"
               }
             ]
+          },
+          {
+            "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
+            "stav": "doc",
+            "roky": "× 15. 10. 1817 Vratislav, pravděpodobně lehnický kmotr 1828",
+            "manzel": "Friedr. Gottliebe Sophie Carol. von König",
+            "pozn": "Samostatný profil. Pravděpodobný syn Friedricha Wilhelma podle starší rešerše. Vztah k Moritzovi a přesná filiace čekají na doklad.",
+            "profil": "carl_friedrich_wilhelm_lehnice"
           },
           {
             "jmeno": "Maria Anna von Gillern, abatyše Dominika",

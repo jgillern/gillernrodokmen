@@ -6933,5 +6933,89 @@
   ],
   "status": "ok",
   "note": "Zápis č. 54. Reprodukce GStA PK / Matricula Online (CC BY-NC-ND 2.0)."
+ },
+ "o_1817_breslau_gillern_carl_von_koenig": {
+  "boxes": [
+   [
+    0.0227,
+    0.2068,
+    0.972,
+    0.3611
+   ],
+   [
+    0.0518,
+    0.6636,
+    0.9827,
+    0.8117
+   ]
+  ],
+  "status": "ok",
+  "note": "Nahoře závěr s. 365, dole pokračování na s. 366."
+ },
+ "j_1828_breslau_gillern_kyrysnik": {
+  "boxes": [
+   [
+    0.0175,
+    0.7439,
+    0.515,
+    0.8233
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček ohraničuje důstojníka a dovětek o zeměbraně. Záhlaví pluku je nahoře."
+ },
+ "j_1828_oels_gillern_zemebrana": {
+  "boxes": [
+   [
+    0.4961,
+    0.581,
+    0.9786,
+    0.8333
+   ]
+  ],
+  "status": "ok",
+  "note": "V rámečku jezdectvo k výkonu služby, nad ním záhlaví olešnického praporu."
+ },
+ "j_1829_breslau_gillern_nadporucik": {
+  "boxes": [
+   [
+    0.0368,
+    0.4012,
+    0.4863,
+    0.4291
+   ],
+   [
+    0.0463,
+    0.9443,
+    0.4948,
+    0.9716
+   ]
+  ],
+  "status": "ok",
+  "note": "Nahoře rok 1829 a dole 1830. Značka P.-L. je v obou případech nad řádkem."
+ },
+ "j_1828_halberstadt_gillern_7_kyrysnicky_pluk": {
+  "boxes": [
+   [
+    0.0203,
+    0.418,
+    0.9797,
+    0.4574
+   ],
+   [
+    0.0058,
+    0.6558,
+    0.9826,
+    0.6957
+   ],
+   [
+    0.0213,
+    0.9335,
+    0.9855,
+    0.9707
+   ]
+  ],
+  "status": "ok",
+  "note": "Shora dolů roky 1828, 1829 a 1830. Roku 1828 začíná 7. pluk uprostřed strany."
  }
 }

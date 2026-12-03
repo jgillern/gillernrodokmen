@@ -1394,7 +1394,7 @@
       "jmeno": "Matouš Giller",
       "roky": "16. století",
       "stav": "lit",
-      "vazba": "nejstarší známý nositel šlechtictví „von Lilienfeld“ – nejspíš předek slezských Gillernů (doklad chybí)",
+      "vazba": "Opavský erbovní měšťan s přídomkem „von Lilienfeld“ z roku 1568. Vazba na kunčickou linii Gillernů zůstává nedoložená.",
       "fakta": [
         "10. 4. 1568 dostal ve Vídni český erbovní list s přídomkem „von Lilienfeld“.",
         "Jeho syn Beneš (Benedikt) studoval podle Pilnáčka roku 1556 ve Wittenbergu. Potvrzuje to tištěný seznam studentů z Čech a Moravy: mezi zapsanými roku 1556 je „Benedictus Giller Oppaviensis“ (Časopis Musea království Českého 71, 1897, s. 257). Beneš byl 1591 radním v Opavě a 1595 obchodoval se železem.",
@@ -1410,7 +1410,7 @@
       ],
       "vztahy": [
         {
-          "vztah": "nejspíš potomek",
+          "vztah": "zkoumaná, nedoložená rodová souvislost",
           "osoba": "heinrich-christof-giller"
         }
       ],
@@ -5295,8 +5295,8 @@
     "matyas_lilienfeld": {
       "jmeno": "Matyáš Giller z Lilienfeldu",
       "roky": "† 1655/1656 Krnov",
-      "stav": "lit",
-      "vazba": "lékař v Olomouci, Opavě a Krnově; otec krnovského lékárníka Benedikta – vztah k Matoušovi a k pozdějším Gillernům neznámý",
+      "stav": "doc",
+      "vazba": "Lékař v Olomouci, Opavě a Krnově. Otcovství Ignáce je doloženo jeho sňatkem z roku 1662. Benedikta Josefa mezi syny řadí Tesař.",
       "fakta": [
         "V 1. polovině 17. století byl městským lékařem v Olomouci; v Žerotínských rukopisech se uvádí jeho spis o chování za moru (1633) a zpráva o čarodějnických procesech.",
         "Podle německé Wikipedie se narodil roku 1591, lékařský a filozofický doktorát získal v Padově a dopisoval si s Jakobem Böhmem.",
@@ -5306,7 +5306,7 @@
         "Roku 1642 se přestěhoval do Krnova, kde po tchyni zdědil svobodný dům s dvorem; otcovský dům v Opavě prodal roku 1644. Zemřel 1655/1656.",
         "Zukal uvádí manželku Zuzanu z Götzu, dceru Hanse z Götzu a Zuzany rozené Dresslerové. Tesař uvádí Zuzanu z Görtzu a Zuzanu Dresslerovou jako dvě Matyášovy manželky. Mezi syny patřili krnovský lékárník Benedikt Josef a Ignác. Pilnáček zmiňuje také Jana.",
         "V opavské křestní matrice je 12. 6. 1636 zapsán křest Ignáce, syna „D. Matthias …ieller“ a Zuzany (kmotři Daniel Meltzer a Alžběta Anna Kohlisová (?)); první písmeno příjmení má tvar G téhož písaře, jisté to ale není, a „D.“ může znamenat pána (Dominus) i doktora. Roku 1638 je v Opavě dvakrát kmotrem „Matthias G(?)ieller“, jednou spolu s kmotrou z hraběcího rodu Oppersdorffů.",
-        "Při sňatku syna Ignáce v Krnově v listopadu 1662 je zapsán jako zesnulý: „weylandt H. Matthias …iller von Lilienfelt“.",
+        "Při sňatku syna Ignáce v Krnově dne 26. 11. 1662 je Matyáš uveden jako zesnulý „H. Matthias giller von Lilienfelt“.",
         "Podle Zukala (Troppauer Ärztewesen, 1910/11, s. 108–109) byl blízkým příbuzným dr. Lukase, poprvé je jmenován 1623; za dánské okupace 1626–1627 léčil vojáky, po jejich odchodu přestoupil ke katolictví a v letech 1629–1630 byl knížecím rychtářem v Opavě; roku 1632 se v jeho domě na Horním náměstí (č. or. 5) ubytoval kníže Karel Eusebius z Lichtenštejna. Za moru 1633 odešel do Olomouce, odkud poslal stavům tištěné recepty proti moru; od roku 1639 byl stavovským koncipistou. Po smrti tchyně (1642) převzal svobodný dům s dvorem (bývalou rychtu) v Krnově a přestěhoval se tam; otcovský zadlužený dům v Opavě byl prodán roku 1644 i s mešní nadací pro dominikány, kterou zřídil 6. 10. 1637. Zemřel 1655. Zukal dodává, že jeho potomci získali stav svobodných pánů – Pilnáček takové ztotožnění s Gillerny pokládá za omyl.",
         "V březnu–srpnu 1635 (ÖStA FHKA, Hoffinanz Expedit kniha 753, fol. 82v–83r, 182v, 390r; paralelně Registratur 756, str. 97) žádal ve Vídni „Herr Mathias Gieller vonn Lillienfeldt“, výslovně označovaný „M[edicinae] Doctor zu Troppau“, o prominutí pokuty 300 zl. uložené mu roku 1630 u opavské exekuční (konfiskační) komise. Jde o nejstarší dosud zjištěný úřední vídeňský doklad přídomku „vonn Lillienfeldt“ i doktorského titulu u Matyáše v Opavě."
       ],
@@ -5372,22 +5372,24 @@
       ],
       "zaznamy": [
         "j_1681_schmettau_kunsch_giller",
-        "j_1635_hf_matthias_gieller_lilienfeld_opava"
+        "j_1635_hf_matthias_gieller_lilienfeld_opava",
+        "o_1662_krnov_giller_ignac_lilienfeld"
       ]
     },
     "benedikt_lilienfeld": {
       "jmeno": "Benedikt Josef Giller z Lilienfeldu",
       "roky": "lékárník v Krnově, doložen 1646 – † 1671 (pohřben 13. 1. 1671 v Krnově)",
       "stav": "doc",
-      "vazba": "syn lékaře Matyáše Gillera z Lilienfeldu; zda souvisí se slezskými Gillerny, nevíme",
+      "vazba": "Krnovský lékárník, podle Tesaře syn lékaře Matyáše. Jeho syn Jan Kryštof (* 1652) je pravděpodobně ranhojič doložený v Moravské Třebové od roku 1679.",
       "fakta": [
-        "Podle Zukala byl synem lékaře Matyáše Gillera z Lilienfeldu a lékárníkem v Krnově; jeho bratrem byl Ignác Giller z Lilienfeldu.",
+        "Podle Tesařovy edice byl synem lékaře Matyáše Gillera z Lilienfeldu a bratrem Ignáce. Tesař k Benediktovi odkazuje na Házovu a Skopalíkovu práci o krnovských lékárnách (s. 54).",
         "Snad je totožný s Benediktem Gillerem z Opavy, zapsaným 26. 2. 1634 v olomoucké univerzitní matrice ve třídě gramatiky.",
-        "V krnovské matrice je zapsán jako „Benedictus Ignatius Giller“, manželka Zuzana; roku 1652 výslovně „ein Apotecker“. Písaři psali jeho příjmení různě (i Diller), ale ve dvou zápisech z roku 1648 je zřetelné G – stejné jako v okolních slovech „Gotfried“ a „Georg“.",
+        "V křtu Gottfrieda Benedikta 26. 3. 1648 jsou rodiče „Benedictus Giller“ a Zuzana. U křtu Jana Kryštofa 18. 4. 1652 je stejný pár a otec je „Benedict Diller ein Apotecker“. V obou zápisech je kmotrem Georg Küntze (?).",
         "Děti pokřtěné v Krnově: Anna Zuzana (asi 7. 1. 1646), Gotfried Benedikt (26. 3. 1648), Anna Rosina (4. 8. 1650), Jan Kryštof (18. 4. 1652) a druhá Anna Rosina (listopad 1666).",
-        "Pohřben byl 13. 1. 1671 v Krnově jako „H. Benedict …iller von Lillienfeldt“ – „mit gantzer Schul“, tedy slavnostně za doprovodu celé školy. Při křtech dětí stojí bez přídomku, v pohřebním zápisu s ním.",
-        "Vdova Zuzana se v listopadu 1671 v Krnově znovu provdala za lékárníka Jakuba Eberhardta (?), syna měšťana z Württemberska; ten byl pohřben 9. 12. 1678. Dcera Anna Zuzana, „pozůstalá dcera pana Benedikta …illera, bývalého měšťana a lékárníka“, se v dubnu 1682 v Krnově vdala za Adama Brechtela (?), měšťana a kloboučníka v Hlubčicích (?).",
-        "Pilnáček uvádí jako syna Matouše Gillera (erb 1568) Beneše (Benedikta) a mezi Matoušovými vnuky lékárníka Gotharda; jak se tyto údaje kryjí s krnovským lékárníkem Benediktem a jeho synem Gotfriedem (* 1648), není jasné."
+        "Jeho krnovský pohřeb 13. 1. 1671 uvádí „H. Benedict Diller von Lillienfeldt“ a účast celé školy. Oddavka později téhož roku potvrzuje, že jeho vdova Zuzana byla manželkou lékárníka Benedikta Dillera.",
+        "Vdova Zuzana se 24. 11. 1671 v Krnově znovu provdala za lékárníka Jakuba Eberhardta, syna měšťana z Württemberska; ten byl pohřben 9. 12. 1678. Dcera Anna Zuzana, „pozůstalá dcera pana Benedikta …illera, bývalého měšťana a lékárníka“, se v dubnu 1682 v Krnově vdala za Adama Brechtela (?), měšťana a kloboučníka v Hlubčicích (?).",
+        "Pilnáček uvádí jako syna Matouše Gillera (erb 1568) Beneše (Benedikta) a mezi Matoušovými vnuky lékárníka Gotharda; jak se tyto údaje kryjí s krnovským lékárníkem Benediktem a jeho synem Gotfriedem (* 1648), není jasné.",
+        "[úsudek] Syn Jan Kryštof z roku 1652 je nejlepším kandidátem na stejnojmenného ranhojiče z Krnova, který se roku 1679 oženil v Moravské Třebové. Při sňatku by mu bylo 26 let."
       ],
       "vztahy": [
         {
@@ -5397,6 +5399,10 @@
         {
           "vztah": "bratr",
           "profil": "ignac_lilienfeld"
+        },
+        {
+          "vztah": "pravděpodobně syn ztotožněný s třebovským ranhojičem",
+          "profil": "johann_christoph_lilienfeldt_mt"
         }
       ],
       "zdroje": [
@@ -5422,7 +5428,21 @@
         {
           "nazev": "Nejstarší matrika olomoucké univerzity, edice s. 156, č. 3763",
           "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Nejstarsi-matrika-olomoucke-univerzity.pdf#page=156"
+        },
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 1, s. 240, sn. 163 vpravo, měsíc a rok na s. 239",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KD-1"
+        },
+        {
+          "nazev": "P. Tesař (ed.), Kostelní urbář města Opavy z roku 1652, s. 18 a pozn. 48",
+          "odkaz": "https://www.academia.edu/79419579/Kosteln%C3%AD_urb%C3%A1%C5%99_m%C4%9Bsta_Opavy_z_roku_1652_Church_urbarium_of_town_of_Opava_from_1652"
         }
+      ],
+      "zaznamy": [
+        "n_1648_krnov_giller_gottfried_benedikt",
+        "n_1652_krnov_giller_jan_krystof_benedikt",
+        "z_1671_krnov_giller_benedikt_lilienfeld",
+        "o_1671_krnov_eberhardt_giller_zuzana"
       ]
     },
     "ignac_lilienfeld": {
@@ -5432,11 +5452,12 @@
       "vazba": "syn lékaře Matyáše Gillera z Lilienfeldu (doloženo zápisem sňatku 1662), bratr krnovského lékárníka Benedikta; vztah k ostatním Gillerům neznámý",
       "fakta": [
         "Nejspíš je to Ignác, syn „D. Matthias …ieller“ a Zuzany, pokřtěný 12. 6. 1636 v Opavě; první písmeno příjmení tam má tvar G téhož písaře, jisté to ale není.",
-        "V listopadu 1662 se v Krnově oženil: „H. Ignatius …iller von Lilienfelt ein Junggesell, weylandt H. Matthias …iller von Lilienfelt nachgelassener Sohn“ – mládenec, pozůstalý syn zesnulého pana Matyáše z Lilienfeldu. Nevěstou byla panna Mar[iana ?], dcera pana Jiřího Wei… (?), nějakého správce (část zápisu je nečitelná). Svědky byli Friedrich Dornwald a Friedrich Schmidt (?).",
-        "Děti pokřtěné v Krnově: Jan Kryštof (září 1663) a Anna Rosina (březen 1666; kmotrem byl kapitán-poručík Jan Ball (?) z Wallburgu (?)).",
+        "26. 11. 1662 se v Krnově oženil jako „Ignatius Diller(?) von Lilienfelt“, mládenec a pozůstalý syn zesnulého pana Matyáše Gillera z Lilienfeldu. Nevěsta je v oddavce Marie, dcera správce Jiřího Weytischen (?). Při křtu syna roku 1663 je uvedena jako Mariana.",
+        "Děti pokřtěné v Krnově: Jan Kryštof (12. 9. 1663) a Anna Rosina (březen 1666; kmotrem byl kapitán-poručík Jan Ball (?) z Wallburgu (?)).",
         "V letech 1660–1674 šel v Krnově asi dvanáctkrát za kmotra, manželka Mariana naposledy v červnu 1674.",
         "Písaři jeho příjmení psali většinou s D („Diller“); díky přídomku „von Lilienfelt“ v zápisu sňatku je ale totožnost jasná.",
-        "Pilnáček uvádí, že „Ignác G.“ měl 10. 7. 1658 snad na Krnovsku dvůr."
+        "Pilnáček uvádí, že „Ignác G.“ měl 10. 7. 1658 snad na Krnovsku dvůr.",
+        "[úsudek] Jeho syn Jan Kryštof by při sňatku stejnojmenného třebovského ranhojiče v lednu 1679 měl 15 let. Věkem lépe odpovídá stejnojmenný syn lékárníka Benedikta, pokřtěný roku 1652."
       ],
       "vztahy": [
         {
@@ -5446,6 +5467,10 @@
         {
           "vztah": "bratr",
           "profil": "benedikt_lilienfeld"
+        },
+        {
+          "vztah": "syn (křest 12. 9. 1663)",
+          "profil": "johann_christoph_lilienfeld_1663"
         }
       ],
       "zdroje": [
@@ -5467,6 +5492,10 @@
         {
           "nazev": "J. Pilnáček, Rody starého Slezska 2 (1972), s. 15–16"
         }
+      ],
+      "zaznamy": [
+        "o_1662_krnov_giller_ignac_lilienfeld",
+        "n_1663_krnov_giller_jan_krystof_ignac"
       ]
     },
     "frantisek_mikulas": {
@@ -5904,15 +5933,16 @@
     },
     "johann_christoph_lilienfeldt_mt": {
       "jmeno": "Jan Kryštof (Johann Christoph) Güller z Lilienfeldu",
-      "roky": "rodák z Krnova (doložen 1679) – † 30. 7. 1715 Moravská Třebová",
+      "roky": "doložen 1679 v Moravské Třebové – † 30. 7. 1715",
       "stav": "doc",
-      "vazba": "člen opavsko-krnovské lékařské větve „von Lilienfeld“ usazený v Moravské Třebové; s přímou kunčickou linií rychtáře Christopha souvislost nedoložena",
+      "vazba": "Ranhojič z Krnova, usazený v Moravské Třebové. Pravděpodobně syn krnovského lékárníka Benedikta a Zuzany [úsudek].",
       "fakta": [
         "Dne 16. 1. 1679 se v Moravské Třebové (lichtenštejnské panství) oženil jako mládenec „Johanß Christopff Güller von Lilliumfeldt(?), gebürtig von Jägendörff auß ober Schlesien, Seiner Kunst Nach Ein balbierer“ (rodák z Krnova v Horním Slezsku, ranhojič/lazebník) s pannou Annou Rosinou, dcerou radního měšťana a mydláře Jana Wälsche.",
         "Po úmrtí první manželky Anny Rosiny (25. 4. 1700) se 2. 8. 1700 v Moravské Třebové podruhé oženil jako „den Kunstreichen Herrn Johan Christoph Güller von Lilienfeldt, mit bürger undt Barbierer alhier“ s pannou Annou, pozůstalou dcerou po † Bartlovi Haschkem.",
-        "Z druhého manželství jsou v moravskotřebovských matrikách doloženy děti: novorozený syn Franz (* a † 19. 6. 1701, „Sechswochen Söhnlein“) a syn Hanß Carl (* 7. 11. / 7. 12. 1705), u něhož je otec už zapsán jako „Feldtscherer alhier“ (felčar / vojenský ranhojič).",
-        "Dne 30. 7. 1715 zemřel jako „Hanß Christoph Gieller, geweßener FeldtScherer alhier“ (věk v matrice nevyplněn) a v letní epidemii ho během čtyř dnů následovaly dvě děti vdovy Anny („Anna Güllerin, Feldtschererin“): 1. 8. 1715 tříletá dcera a 3. 8. 1715 dvanáctiletý syn.",
-        "Jeho doložený původ z Krnova spojuje moravskotřebovskou větev přímo s opavsko-krnovskými lékaři a lékárníky Gillerovými z Lilienfeldu (dr. Mathias přesídlil po roce 1642 z Opavy do Krnova; lékárník Benedikt Josef působil v Krnově). Tato větev užívala přídomek „von Lilienfeldt“ souvisle ještě roku 1679 i 2. 8. 1700 – osmnáct dní před udělením nového českého šlechtického stavu bratřím Christophu Heinrichovi a Friedrichu Wilhelmovi z kunčické linie (20. 8. 1700)."
+        "Při úmrtí 19. 6. 1701 je zapsán jeho šestitýdenní syn, v rejstříku Franz. Roku 1705 byl pokřtěn Hanß Carl, syn Jana Kryštofa a jeho manželky Anny. V zápisu je otec „Feldtscherer alhier“. Rejstřík uvádí 7. 12., ve výřezu je den 7 bez záhlaví měsíce.",
+        "Dne 30. 7. 1715 zemřel jako „Hanß Christoph Gieller, geweßener FeldtScherer alhier“ bez uvedeného věku. V následných zápisech vdovy Anny zemřela 1. 8. její tříletá dcera a 3. 8. její dvanáctiletý syn. Hanß Carl by měl podle křtu roku 1705 v létě 1715 necelých deset let.",
+        "[úsudek] Při prvním sňatku by Janu Kryštofovi, synovi Benedikta a Zuzany pokřtěnému v Krnově 18. 4. 1652, bylo 26 let. Jeho jméno, rodiště a rodinný přídomek odpovídají. Stejnojmennému synovi Ignáce a Mariany, pokřtěnému 12. 9. 1663, by bylo 15 let. Třebovské oddavky ženichova otce nejmenují.",
+        "Přídomek „von Lilienfeldt“ je doložen i ve sňatku z 2. 8. 1700. Příbuzenský vztah k rychtáři Christophovi v Hořejších Kunčicích zůstává otevřený."
       ],
       "zdroje": [
         {
@@ -5926,12 +5956,27 @@
         {
           "nazev": "SOA Zámrsk (ARON), Moravská Třebová sign. M-11 1664 (N 1676–1709, sn. 306) a M-11 1681 (Z 1695–1784, sn. 35, 42, 125, 126)",
           "odkaz": "https://aron.vychodoceskearchivy.cz/apu/3e9540bc-ccd6-404a-ae4b-f1c1dd6a6616/dao/3e9540bc-ccd6-404a-ae4b-f1c1dd6a6616/file/26a10d9a-2478-48d7-99f2-0f90088096bf"
+        },
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 1, s. 240, sn. 163 vpravo, měsíc a rok na s. 239",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KD-1"
+        },
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 1, s. 412, sn. 249 vpravo nahoře, měsíc a rok na s. 411",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KD-X"
         }
       ],
       "zaznamy": [
         "o_1679_moravska_trebova_guller_lilienfeldt",
         "o_1700_moravska_trebova_guller_lilienfeldt",
-        "z_1715_moravska_trebova_gieller_feldtscherer"
+        "z_1715_moravska_trebova_gieller_feldtscherer",
+        "n_1652_krnov_giller_jan_krystof_benedikt"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný otec",
+          "profil": "benedikt_lilienfeld"
+        }
       ]
     },
     "jacob_ursula_giller_brno_1657": {
@@ -5992,6 +6037,37 @@
       ],
       "zaznamy": [
         "j_1635_hf_veit_giller_ceska_komora"
+      ]
+    },
+    "johann_christoph_lilienfeld_1663": {
+      "jmeno": "Jan Kryštof Giller, syn Ignáce",
+      "krest": "Joannes Christoph Diller",
+      "roky": "křest 12. 9. 1663 v Krnově",
+      "stav": "doc",
+      "vazba": "Syn Ignáce Gillera z Lilienfeldu a Mariany. Slabší kandidát na ztotožnění s třebovským ranhojičem [úsudek].",
+      "fakta": [
+        "12. 9. 1663 ho v Krnově dali pokřtít Ignatius Diller a Mariana. Kmotry byli student Tomáš Strauch (?) a panna Zuzana, dcera Martina Wermische (?).",
+        "Ve sňatku z 26. 11. 1662 se otec píše z Lilienfeldu a je pozůstalým synem lékaře Matyáše.",
+        "[úsudek] Při sňatku stejnojmenného ranhojiče v Třebové 16. 1. 1679 by měl 15 let a čtyři měsíce. Pravděpodobnější je starší jmenovec pokřtěný roku 1652."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "ignac_lilienfeld"
+        }
+      ],
+      "zaznamy": [
+        "n_1663_krnov_giller_jan_krystof_ignac"
+      ],
+      "zdroje": [
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 1, s. 412, sn. 249 vpravo nahoře, měsíc a rok na s. 411",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KD-X"
+        },
+        {
+          "nazev": "ZA Opava, Krnov, Kr I 2, sn. 12 vlevo, pod nadpisem Novembris 1662",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KL-R"
+        }
       ]
     }
   },
@@ -7216,13 +7292,13 @@
       },
       {
         "nadpis": "Gillerové z Lilienfeldu – Opava, Krnov, Olomouc",
-        "text": "Opavská patricijská a lékařská rodina s erbem a přídomkem „von Lilienfeld“ (1568). Erb je téměř shodný s erbem Gillernů a napojení na náš rod ale zatím doložené není – zjistit ho je jeden z úkolů výzkumu. Vazby uvnitř rodiny jsou zčásti z literatury (Tesař, Zukal); že Ignác byl synem Matyáše, potvrzuje krnovský zápis sňatku z roku 1662. Měšťanský rod Gillerů ze Dvorců se k nim ve 19. století hlásil: Ignác Leopold Giller (* 1771 Dvorce), správce v Doloplazích, je v soudním spisu 1822–1826 zapsán jako „Giller v. Lilienfeld“. Josef Pilnáček (Rody starého Slezska) soudí, že Gillernové byli s opavskými Gillery z Lilienfeldu „omylem ztotožňováni“ – nobilitováni byli samostatně (1700, 1726) a erb mají jiný.",
+        "text": "Opavská erbovně měšťanská rodina s přídomkem „von Lilienfeld“ (1568). V Krnově jsou doloženi lékař Matyáš, jeho syn Ignác a lékárník Benedikt Josef, kterého Tesař také označuje za Matyášova syna. Benediktův syn pokřtěný 18. 4. 1652 je nejpravděpodobnějším kandidátem na ranhojiče Jana Kryštofa z Moravské Třebové. Sňatek z roku 1679 dokládá ženichův původ z Krnova. Přesná posloupnost k Matoušovi ze 16. století i vazba ke kunčickým Gillernům jsou otevřené. Matoušův erb z roku 1568 podle Pilnáčkovy reprodukce obsahuje dvě lilie a lví hlavu, v klenotu pelikána. Ignác Leopold ze Dvorců (* 1771) je s přídomkem uveden v inventáři soudního spisu z let 1822–1826.",
         "uzly": [
           {
             "jmeno": "Matouš Giller",
             "stav": "lit",
             "roky": "erb 1568",
-            "pozn": "český erbovní list s přídomkem „von Lilienfeld“ (1568); erb (hvězda a šikmé břevno se třemi liliemi) je v podstatě týž jako erb pozdějších Gillernů – napojení na náš rod zatím nedoloženo",
+            "pozn": "Erbovní list s přídomkem „von Lilienfeld“, 10. 4. 1568. Dvě lilie, lví hlava a v klenotu pelikán podle Pilnáčka.",
             "profil": "matous",
             "deti": [
               {
@@ -7235,7 +7311,7 @@
               },
               {
                 "jmeno": "Matyáš Giller z Lilienfeldu",
-                "stav": "lit",
+                "stav": "doc",
                 "vazba": "nejiste",
                 "roky": "† 1655/1656 Krnov",
                 "pozn": "lékař v Olomouci a Opavě, roku 1652 sestavil kostelní urbář Opavy; od 1642 v Krnově; manželky Zuzana a Zuzana (Götzová?); v listopadu 1662 už zesnulý; vztah k Matoušovi neznámý",
@@ -7244,17 +7320,69 @@
                     "jmeno": "Benedikt Josef Giller z Lilienfeldu",
                     "stav": "doc",
                     "vazba": "lit",
-                    "pozn": "lékárník v Krnově; v matrice „Benedictus Ignatius Giller“ (písaři též Diller), při pohřbu 13. 1. 1671 „von Lillienfeldt“; × Zuzana; děti pokřtěné v Krnově: Anna Zuzana (asi 7. 1. 1646), Gotfried Benedikt (26. 3. 1648), Anna Rosina (4. 8. 1650), Jan Kryštof (18. 4. 1652) a Anna Rosina (11/1666)",
+                    "pozn": "Lékárník v Krnově, pohřben 13. 1. 1671 s přídomkem z Lilienfeldu.",
                     "profil": "benedikt_lilienfeld",
-                    "roky": "doložen 1646 – † 1671"
+                    "roky": "doložen 1646 – † 1671",
+                    "manzel": "× Zuzana",
+                    "deti": [
+                      {
+                        "jmeno": "Jan Kryštof Güller z Lilienfeldu",
+                        "stav": "doc",
+                        "vazba": "prob",
+                        "popis": "pravděpodobný syn",
+                        "roky": "doložen v Moravské Třebové 1679–1715",
+                        "pozn": "Ranhojič. Pravděpodobně chlapec pokřtěný v Krnově 18. 4. 1652.",
+                        "manzel": "× 1679 Anna Rosina Wälschová · × 1700 Anna Haschková",
+                        "profil": "johann_christoph_lilienfeldt_mt",
+                        "deti": [
+                          {
+                            "jmeno": "Syn (Franz podle rejstříku)",
+                            "stav": "doc",
+                            "vazba": "doc",
+                            "roky": "† 19. 6. 1701, šest týdnů"
+                          },
+                          {
+                            "jmeno": "Hanß Carl",
+                            "stav": "doc",
+                            "vazba": "doc",
+                            "roky": "křest 1705"
+                          },
+                          {
+                            "jmeno": "Nejmenovaná dcera",
+                            "stav": "doc",
+                            "vazba": "prob",
+                            "roky": "† 1. 8. 1715, tři roky",
+                            "pozn": "Zapsána jako dcera vdovy Anny."
+                          },
+                          {
+                            "jmeno": "Nejmenovaný syn",
+                            "stav": "doc",
+                            "vazba": "prob",
+                            "roky": "† 3. 8. 1715, dvanáct let",
+                            "pozn": "Zapsán jako syn vdovy Anny."
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "jmeno": "Ignác Giller z Lilienfeldu",
                     "stav": "doc",
                     "vazba": "doc",
                     "roky": "* 1636 Opava (?) – doložen do 1674",
-                    "pozn": "× 11/1662 Krnov Mariana; ve sňatku „pozůstalý syn zesnulého pana Matyáše …illera von Lilienfelt“; děti Jan Kryštof (1663) a Anna Rosina (1666)",
-                    "profil": "ignac_lilienfeld"
+                    "pozn": "Při sňatku 26. 11. 1662 výslovně syn zesnulého Matyáše z Lilienfeldu. Dcera Anna Rosina pokřtěna 1666.",
+                    "profil": "ignac_lilienfeld",
+                    "manzel": "× 1662 Marie (při křtu syna Mariana)",
+                    "deti": [
+                      {
+                        "jmeno": "Jan Kryštof Giller",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 12. 9. 1663",
+                        "pozn": "Mladší krnovský jmenovec třebovského ranhojiče.",
+                        "profil": "johann_christoph_lilienfeld_1663"
+                      }
+                    ]
                   }
                 ],
                 "profil": "matyas_lilienfeld"

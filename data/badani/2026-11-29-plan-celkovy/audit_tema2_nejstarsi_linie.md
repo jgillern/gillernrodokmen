@@ -592,3 +592,10 @@ Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílč
 - Mülverstedt 1906 s. 82 a tab. 69 přímo čteny. Spojení rodů je odvozeno z Ledebura. Rok 1654 stojí na sousední s. 83 pod Glaubitz. Repertář AP Wrocław 82/167/0/1/8 prověřen jen katalogově.
 - Fundace, Cerr II 122c kart. 226 fol. 369–375 a 377–380 mají přímé katalogové karty. Nová stopa k účtování 300 zl. v MZA E 5, Knihy a rukopisy č. 9. Obrazy knihy a příslušných listů Glätzlova deníku nebyly v tomto kole otevřeny. [Rozsahy a odkazy](../2026-12-03-vojenska-stopa-bobnice/README.md)
 - Hynčice u Vražného v oderském urbáři 1650 podle Rolledera, s. 207–209, obrazová četba. Andreas Kuntschig rychtář, příjmení Kuntschig a Schwiertlig v soupisu. K bílčické Marině zůstává identita otevřená, další konkrétní urbář je z roku 1683 (Vs Odry inv. 9), bez čtených obrazů.
+
+### Doplněk 3. 12. 2026 (č. 1233–1238) – Krnovští jmenovci a třebovský ranhojič
+
+- Kr I 1, DGS 005398576, sn. 115, 163 a 249 cíleně znovu čteny. Benedikt a Zuzana mají Jana Kryštofa pokřtěného 18. 4. 1652, Ignác a Mariana jiného Jana Kryštofa 12. 9. 1663. U křtu z roku 1652 je otec lékárník. Kr I 2, DGS 005398577, sn. 12, 37 a 303 dávají předchozí generaci, přídomek, pohřeb a nové manželství vdovy. Kr I 3, DGS 005398578, sn. 3 a 5 pouze orientačně.
+- [úsudek] Třebovskému ženichovi z 16. 1. 1679 odpovídá věkem a povoláním lépe Benediktův syn. Větev z Třebové tak má pravděpodobné umístění uvnitř Lilienfeldů. Vazba ke Kunčicím zůstává otevřená.
+- Vs Krnov NAD 189 inv. 76, DGS 005330786, sn. 4–5, 8, 18, 20, 26 a 236. V hledaném výběru jmenného indexu pod B, H, I/J a M bez shody. Je to kniha nemovitostí pod krnovským zámkem. K městským převodům jsou v literatuře identifikována trhová registra inv. 45, A-15-8 a Spatzier inv. 6.
+- [Výsledek](../2026-12-03-lilienfeld-krnov-trebova/README.md)

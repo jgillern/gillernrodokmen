@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Jan Kryštof z Lilienfeldu, Krnov a Moravská Třebová (č. 1233–1238)
+
+- **Pravděpodobná totožnost.** Ranhojič z Krnova oddaný v Třebové 16. 1. 1679 nejlépe odpovídá synovi Benedikta a Zuzany, pokřtěnému v Krnově 18. 4. 1652 (26 let při sňatku). Synu Ignáce a Mariany z 12. 9. 1663 by bylo 15 let. Oba křty a pohřeb Benedikta s přídomkem ověřeny na snímcích FamilySearch.
+- **Rozsah dokladu.** Třebovské oddavky určují původ, řemeslo a přídomek. Rodiče ženicha a příbuzenství s kunčickou linií dosud zůstávají otevřené. V profilu je opraven věk syna při úmrtí roku 1701 na šest týdnů.
+- **Další cesta.** Po sňatku vdovy Zuzany s Jakubem Eberhardtem 24. 11. 1671 sledovat vypořádání lékárnické domácnosti. Určena jsou krnovská městská trhová registra inv. 45, sign. A-15-8, a opisné výpisky Spatzier inv. 6. V omezené sondě zámeckého indexu DGS 005330786 hledané osoby nenalezeny.
+- [Přehled, přesný rozsah, přepisy a výřezy](badani/2026-12-03-lilienfeld-krnov-trebova/README.md)
+
 ## ★ 3. 12. 2026 – Vojenská stopa k Christophovi a účetní prameny pro Bor a Býchory (č. 1224–1232)
 
 - **Christoph.** V lednu 1620 je Jan z Vrbna, pán na Bruntále, doložen v Prešpurku jako zmocněnec Fridricha Falckého. Pokyn k žoldu v Opavě z 29. 5. 1620 jmenuje Speische Regiment. K hejtmanovi Gillerovi z 7. 5. 1637 jsme upřesnili vídeňský kart. 58 a možný účetní protějšek GB 336. Originál příkazu a křestní jméno hledáme dál. Samostatný Giller z roku 1647 se nesmí automaticky ztotožnit. Mülverstedtova s. 82 nepotvrzuje rok 1654.

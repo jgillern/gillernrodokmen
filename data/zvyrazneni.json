@@ -6196,5 +6196,77 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1648_krnov_giller_gottfried_benedikt": {
+  "boxes": [
+   [
+    0.058,
+    0.7009,
+    0.9772,
+    0.9231
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1652_krnov_giller_jan_krystof_benedikt": {
+  "boxes": [
+   [
+    0.0185,
+    0.7925,
+    0.9815,
+    0.9712
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1662_krnov_giller_ignac_lilienfeld": {
+  "boxes": [
+   [
+    0.0209,
+    0.7844,
+    0.977,
+    0.9789
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1663_krnov_giller_jan_krystof_ignac": {
+  "boxes": [
+   [
+    0.0302,
+    0.2637,
+    0.9798,
+    0.6813
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1671_krnov_giller_benedikt_lilienfeld": {
+  "boxes": [
+   [
+    0.0774,
+    0.7912,
+    0.9491,
+    0.9042
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1671_krnov_eberhardt_giller_zuzana": {
+  "boxes": [
+   [
+    0.0842,
+    0.141,
+    0.9856,
+    0.8722
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Další podoby erbu a osobní pečeti (č. 1311–1315)
+
+- **Nové vyobrazení.** Dorst II, s. 52 a tab. 101 č. 318, má stříbrný srdeční štítek, stříbrné lemy modrých polí a modré i červené křídlo se zlatou hvězdou. Osobní užití zůstává otevřené.
+- **Koryčany.** Na portálu zámku je Gillernův štít s hlavou v turbanu ve společné kartuši Karla Josefa a Marie Josefy Fellnerové, podle Karla Müllera z poloviny 18. století.
+- **Osobní pečeti.** Pečetidlo abatyše Dominiky je doloženo ve vratislavském muzejním katalogu pod č. 129. U Maximiliána nepřinesla cílená kontrola dalších podpisových míst v hlohovském spisu jeho otisk. Přednost mají originály žádostí z let 1778 a 1783.
+
+[Obrazy, prameny a rozsah hledání](badani/2026-12-03-dalsi-podoby-erbu/README.md).
+
 ## ★ 3. 12. 2026 – Matyáš Giller z Lilienfeldu, jeho původ a opavský dům
 
 - Padovský zápis č. 1286 z 2. 12. 1611 označuje Matyáše z Lilienfeldu za Opavana. Beneš Giller je jako Opavan doložen 27. 8. 1556 ve Vitemberku.

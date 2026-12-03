@@ -141,7 +141,7 @@
             }
           ],
           "odstavce": [
-            "Zlatý srdeční štítek s hlavou v turbanu je doložen u Kristiána Matyáše z koryčanské větve při jeho povýšení roku 1766. Ozdoby nad oběma přilbami odpovídají barevnému znaku Karla Josefa z roku 1726.",
+            "Štítek s hlavou v turbanu je vidět na společném erbu Karla Josefa a Marie Josefy Fellnerové nad portálem koryčanského zámku. Karel Müller klade reliéf do poloviny 18. století. Zlatý štítek je doložen roku 1766 při povýšení Kristiána Matyáše.",
             "Ledebur spojuje štítek už s českým baronátem Karla Josefa a jeho bratrance Jana Kryštofa z roku 1732. Datum prvního užití této podoby i přesný erb našeho Maximiliána zůstávají otevřené."
           ],
           "zdroje": [
@@ -150,8 +150,50 @@
               "odkaz": "/zdroj/j_1732_vratislav_gillern_baroni_repertar/"
             },
             {
+              "nazev": "Fotografie erbu na zámku v Koryčanech",
+              "odkaz": "https://www.korycany.cz/modules/file_storage/download.php?file=ce48b060%7C2545&inline=1#page=20"
+            },
+            {
               "nazev": "Kristiánovo povýšení roku 1766",
               "odkaz": "https://katedry.osu.cz/khi/nhm/publikace/prehled-tabulka.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "nadpis": "Baronský erb se stříbrným štítkem",
+          "obrazky": [
+            {
+              "src": "/erb/gillern-dorst.webp",
+              "alt": "Dorstův baronský erb Gillernů se stříbrným štítkem a zlatou hvězdou na modrém i červeném křídle",
+              "popisek": "Slezský erbovník, 19. století",
+              "zdroj": {
+                "nazev": "Leonhard Dorst · tab. 101, č. 318",
+                "odkaz": "https://sbc.org.pl/Content/4111/PDF/4111.pdf#page=196"
+              }
+            },
+            {
+              "src": "/erb/gillern-600.webp",
+              "alt": "Baronský erb se zlatým štítkem a dvěma modrými křídly",
+              "popisek": "Podoba se zlatým štítkem pro srovnání",
+              "zdroj": {
+                "nazev": "LeoDavid · Wikimedia Commons (CC0)",
+                "odkaz": "https://commons.wikimedia.org/wiki/File:Gillern-Frhr-Wappen.png"
+              },
+              "velky": "/erb/gillern.webp"
+            }
+          ],
+          "odstavce": [
+            "Leonhard Dorst v 19. století vyobrazil baronský erb se stříbrným štítkem a stříbrným lemem modrých polí. Nad první přilbou nakreslil jedno modré a jedno červené křídlo, obě se zlatou hvězdou.",
+            "Tisk označuje erb jménem rodu. Kdo a kdy tuto podobu používal, zůstává otevřené."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Dorstův popis erbu, s. 52",
+              "odkaz": "https://sbc.org.pl/Content/4111/PDF/4111.pdf#page=64"
+            },
+            {
+              "nazev": "Další výzkum a pečetidlo abatyše Dominiky",
+              "odkaz": "https://github.com/jgillern/gillernrodokmen/blob/claude/nice-dirac-8inizg/data/badani/2026-12-03-dalsi-podoby-erbu/README.md"
             }
           ]
         }
@@ -1321,6 +1363,7 @@
         "K jeho rytířskému stavu vede vídeňský archiv několik aktů z let 1724 a 1726. Akt z roku 1726 dokládá také dobový vratislavský repertář, v němž lze spolehlivě přečíst den a rok. Schimon píše u 5. 3. 1726 o službách předků ve švédských válkách a při uherských nepokojích. Modelhart (1917, s. 89) podle intimace vratislavského vrchního úřadu opavskému zemskému hejtmanství (Vídeň 5. 3. 1726, Vratislav 1. 10. 1732) píše: „Sein Großvater diente im schwedischen Krieg und in bayrischen Kriegen. Er selbst war ein kluger, gebildeter Mann.“ Dědem po otci byl kunčický rychtář Christoph Giller; jméno děda ani strana rodiny ve výtahu nejsou. K 4. 6. 1732 je společný český stav svobodných pánů s Johannem Christophem nově doložen vratislavským úředním repertářem. Datum odpovídá Doerrově citaci pražského salbuchu (Ledebur uvádí 24. 9.).",
         "29. 12. 1742 koupil panství Koryčany na Moravě od Antona Emericha Horeckého z Horky za 164 000 zlatých. (zemské desky, d'Elvert 1874; podle knihy Hrad Cimburk 1940 17. 12. 1742)",
         "V Koryčanech v letech 1747–1750 kmotroval poddaným i úředníkům panství, roku 1750 spolu s manželkou Josefou; jeho sekretářem tam byl Adam Effenberger.",
+        "Nad portálem koryčanského zámku je společný erb Karla Josefa a Marie Josefy Fellnerové, podle Karla Müllera z poloviny 18. století. Na Gillernově štítu je vidět štítek s hlavou v turbanu. Stejnou dvojici rodových znaků popisuje Müller nad vstupem do kostela v Jestřabicích a na panské lavici v Koryčanech.",
         "Manželka Maria Josepha roz. von Fellner. Jediný syn jim zemřel mladý, a tak roku 1759 odkázal Koryčany manželce a jako dalšího dědice určil příbuzného („Vetter“) Kristiána Matyáše; závěť je z 9. 2. 1759, vyhlášena 22. 11. 1762; vdova ve své závěti (1765) jmenuje už jen své sourozence.",
         "Zemřel 11. 8. 1762 ve Vídni v lichtenštejnském domě na Starém selském trhu, ve věku 70 let; podle Wikipedie pohřben u sv. Štěpána.",
         "Jeho knihovna byla po smrti vydražena: rukopis „Index seu Extractus … declaratoriarum Moravicarum“ (dnes v souboru Žerotínských rukopisů z Bludova, č. 51) nese poznámku „In licitatione Gilleriana erkauft … Ex libris Caroli Josephi nobilis domini de Gillern, sacrae caes. et cath. Mtis actualis consiliarii“.",
@@ -1431,6 +1474,7 @@
       "zaznamy": [
         "j_1726_vratislav_gillern_karel_josef_rytir_repertar",
         "j_1732_vratislav_gillern_baroni_repertar",
+        "j_1750_korycany_gillern_fellner_aliancni_erb",
         "j_1724_dvorce_prodej_posty_karel_josef",
         "n_1690_giller_hans_carl",
         "o_1723_giller_mohr",
@@ -1730,12 +1774,14 @@
       "vazba": "Dcera mladšího barona Josepha von Güller a Marie Antonie von Rüffer z Rettkau. Přesná vazba jejího otce ke známé slezské linii zůstává otevřená.",
       "fakta": [
         "Dne 29. 3. 1739 byla v matrice fary Hochkirch pokřtěna Maria Anna z Rettkau. Otec je označen jako mladší baron von Güller a matka jako Maria Antonia. Křest její sestry Marie Gustavy v roce 1740 doplňuje otcovo jméno Joseph a matčino rodné příjmení von Rüffer.",
-        "Jako Dominika von Gillern se stala poslední abatyší cisterciaček v Třebnici (Trebnitz, dnes Trzebnica), kde 17. 8. 1810 zemřela."
+        "Jako Dominika von Gillern se stala poslední abatyší cisterciaček v Třebnici (Trebnitz, dnes Trzebnica), kde 17. 8. 1810 zemřela.",
+        "Její pečetidlo z doby, kdy byla abatyší (1789–1810), je v katalogu Muzea Narodowego we Wrocławiu pod č. 129. Beata Marcisz-Czapla je uvádí mezi třebnickými pečetidly s motivem Madony a dítěte. Zobrazení celého pečetidla a případný rodový štít zbývá ověřit."
       ],
       "zaznamy": [
         "n_1739_hochkirch_maria_anna_giller",
         "n_1740_rettkau_maria_gustava_guller",
-        "z_1810_gillern_dominika"
+        "z_1810_gillern_dominika",
+        "j_1789_trzebnica_dominika_pecetidlo"
       ],
       "zdroje": [
         {

@@ -1,0 +1,36 @@
+# Další podoby erbu Gillernů a osobní pečeti
+
+3. 12. 2026
+
+## Stříbrný srdeční štítek v Dorstově erbovníku
+
+Prohlédl jsem tištěnou s. 52 a barevnou tabuli 101, č. 318 v druhém dílu knihy Leonharda Dorsta von Schatzberg, *Schlesisches Wappenbuch*, Görlitz, 19. století. Ve svazku Śląské digitální knihovny jde o strany PDF 64 a 196. Pod vyobrazením je „Frh. von Gillern“. V popisu se čte „mit silbernem Mittelschild“ (se stříbrným středním štítkem) a „in jedem Flügel einen goldnen Stern“ (v každém křídle zlatá hvězda). Barvy jsou vidět i na tisku. [Popis, s. 52](https://sbc.org.pl/Content/4111/PDF/4111.pdf#page=64) · [Tab. 101, č. 318, vpravo dole](https://sbc.org.pl/Content/4111/PDF/4111.pdf#page=196)
+
+| Znak | Dorst, tab. 101 | Baronská podoba na kresbě LeoDavida |
+|---|---|---|
+| Malý štítek s hlavou v turbanu | Stříbrný | Zlatý |
+| Modrá pole s hvězdami | Stříbrný lem | Bez stříbrného lemu |
+| Křídla nad první přilbou | Modré a červené, na každém zlatá hvězda | Obě modrá, na každém zlatá hvězda |
+| Rohy nad druhou přilbou | Příčně dělené červeně a stříbrně | Jeden červený a jeden stříbrný |
+
+Dorst připsal znak rodu a zapsal český baronát od roku 1732. Kdo a kdy používal právě stříbrnou variantu, zůstává otevřené. Černobílá rytina v pruském erbovníku z Tyroffovy řady také ukazuje světlý lem polí s hvězdami, štítek s hlavou a příčně dělené rohy. U ní jsme ověřili zveřejněnou reprodukci jediného listu. Svazek a původní číslo tabule zůstávají neurčeny. Barvu štítku určuje přímo Dorst. [Dorstův výřez](../../../web/public/erb/gillern-dorst.webp) · [Kresba LeoDavida](https://commons.wikimedia.org/wiki/File:Gillern-Frhr-Wappen.png) · [Rytina v pruském erbovníku](https://www.dokumentyslaska.pl/pruska%20monarchia/g/gillern%20f.jpg) · [Popis digitálního souboru Tyroffovy řady](https://www.dokumentyslaska.pl/pruska%20monarchia/index.html)
+
+## Skutečné užití baronského znaku v Koryčanech
+
+Karel Müller, *Heraldické památky v Koryčanech – Gillernové*, Koryčany, jaro 2026, s. 20–21. Prohlédl jsem obě strany vydání a všechny čtyři fotografie na nich. Článek jsme dříve použili ke sňatku a závěti. Tentokrát jsem porovnal vyobrazení a údaje o jejich umístění. [Portál zámku, s. 20](https://www.korycany.cz/modules/file_storage/download.php?file=ce48b060%7C2545&inline=1#page=20) · [Lavice a hrobka, s. 21](https://www.korycany.cz/modules/file_storage/download.php?file=ce48b060%7C2545&inline=1#page=21)
+
+- **Zámecký portál.** Na fotografii společného erbu Karla Josefa a jeho manželky Marie Josefy Fellnerové je v divákově levém štítu vidět čtvrcení, hvězdy, šikmá břevna s liliemi i malý korunovaný štítek s hlavou. Vpravo je znak Fellnerů se třemi růžemi a orlicí. Müller klade reliéf do poloviny 18. století. Šrafování na kameni potvrzuje modrou v polích s hvězdami. Zlatou tinkturu štítku uvádí Müllerův heraldický popis. Reliéf dokládá užití štítku Karlem Josefem a posouvá jeho doložené používání u koryčanské větve před povýšení Kristiána Matyáše roku 1766. O původním znění privilegia z roku 1732 rozhodne příslušná listina.
+- **Kostely.** Müller uvádí tutéž dvojici na portálu kostela sv. Anny v Jestřabicích a na intarzovaném opěradle panské lavice u sv. Vavřince v Koryčanech. Ve zpravodaji na s. 21 je vlevo kamenný štít s lebkou, který podle popisu a srovnání s památkovým záznamem patří nad vstup do krypty. Dva dřevěné štíty vpravo jsou Gillernové a Fellnerové na lavici. Popisky na této straně nejsou spolehlivým vodítkem k přiřazení snímků. Farnost datuje stavbu v Jestřabicích rokem 1753. Datum vytesání portálové kartuše uvádí Müller jen v souvislosti se stavbou. [Kostel sv. Vavřince, památkový popis](https://www.archmap.cz/cs/objekt/94346) · [Dějiny kostela sv. Anny](https://www.farnostkorycany.cz/historie/kostely-a-kaple/filialni-kostel-sv-anny-v-jestrabicich/)
+- **Erb Marie Josefy z Gillernů.** Müller datuje sochu Panny Marie Immaculaty podle nápisu rokem 1806 a popisuje na soklu spojené znaky Marie Josefy a Konstantina Münch-Bellinghausena. Podle jeho citace farní kroniky dnešní znak nahradil zničený originál v roce 1911. Hraběcí korunu v nynější kompozici proto nelze použít jako doklad rodového titulu. Ověřen je publikovaný popis. [Popis na s. 21](https://www.korycany.cz/modules/file_storage/download.php?file=ce48b060%7C2545&inline=1#page=21)
+
+## Dochované pečetidlo abatyše Dominiky
+
+Beata Marcisz-Czapla, *Aspekty badawcze tłoków pieczętnych z sekularyzowanych klasztorów śląskich*, **Śląski Kwartalnik Historyczny Sobótka 73, 2018, č. 2**, s. 9, pozn. 14, přiřazuje třebnické pečetidlo Dominice von Giller, abatyši v letech **1789–1810**, a odkazuje na katalog č. **129**. Na s. 20, pozn. 71, je totéž číslo mezi třebnickými pečetidly s Madonou a dítětem. Úplná položka je v kapitole *Tłoki pieczętne i pieczęcie kościelne z terenu Śląska*, in *Gloria Deo. Rzemiosło sakralne*, díl II, Wrocław 2010. Ve veřejném katalogu muzea dalo hledání „Giller“ 0 výsledků. Zkontroloval jsem též seznam k dotazu „tłok pieczęci“, včetně dostupných klášterních položek. Obraz č. 129 zůstává k ověření, stejně jako případný rodový štít vedle mariánského motivu. [Studie, pozn. 14](https://bibliotekacyfrowa.pl/Content/104835/PDF/Slaski_Kwartalnik_Historyczny_Sobotka_2018-02.pdf#page=9) · [Studie, pozn. 71](https://bibliotekacyfrowa.pl/Content/104835/PDF/Slaski_Kwartalnik_Historyczny_Sobotka_2018-02.pdf#page=20) · [Digitální sbírka muzea](https://muzeumcyfrowe.mnwr.pl/)
+
+Dobová zpráva *Vom Kloster Trebnitz* popisuje i medaili, kterou dala Dominika razit roku 1803. Na líci je sv. Hedvika a na rubu klášter. Jde o jiný předmět než dochované pečetidlo. [Schlesische Provinzialblätter, červen 1803, PDF s. 67](https://sbc.org.pl/Content/11536/PDF/i4002-1803-06-0001.pdf#page=67)
+
+## Přímá linie
+
+- **Maximilián, Hlohov 1777–1778.** V jednotce Archiwum Państwowe w Zielonej Górze, **89/92/0/1.3/121**, jsem prohlédl obrazy 25–26 a 28–32, rukopisné s. 39–41 a 43–48. Kontroloval jsem typ písemnosti, podpisy a místa vyhrazená pro pečeti. Jsou tu úřední vyřízení, kvitance a opisy. Na sn. 30 napravo je v opisu královského potvrzení zakresleno „L. S.“. V tomto rozsahu nebyl nalezen Maximiliánův otisk. Snímky závěti se seznamem dědiců už byly čteny v předchozí rešerši. [Přehled 54 snímků](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6658845) · [Dříve přečtená závěť](../2026-11-28-primarni-prameny/rache/zavet.md)
+- **Maximilián, konkrétní originály k dalšímu hledání.** Přednost mají doložené žádosti o převedení dědictví, Národní archiv, Česká finanční prokuratura, NAD 877, inv. č. 1199, sign. **6/232/1, kart. 262** (1778) a **6/284/1, kart. 263** (1783). V projektu jsou jmenovité katalogové popisy. Zatím zůstává otevřené, zda originály obsahují vlastní dopis, plnou moc nebo pečetní otisk. [Žádost 1778](https://digitalnibadatelna.nacr.cz/proarchiv_vade/entityDetail/ad585e3b446e46b78f04979103231155) · [Žádost 1783](https://digitalnibadatelna.nacr.cz/proarchiv_vade/entityDetail/2ba72966cde24890850b1396f712580e)
+- **Christoph Heinrich, list z roku 1700.** Byl jedním ze dvou adresátů povýšení. U něho by podobu rodového znaku nejlépe určil originál či opis s vyobrazením nebo osobní pečeť z výkonu hejtmanského úřadu v Preichau. Nový výsledek pro list z roku 1700 v tomto kole nevznikl. [Dosavadní hledání listu a signatury](../2026-11-29-list-1700-online/README.md)

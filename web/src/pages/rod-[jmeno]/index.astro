@@ -144,7 +144,14 @@ const HVEZDA = (cx, cy, r) => {
             <div class="rg-erb-obrazky">
               {cast.obrazky.map((obrazek) => (
                 <figure class="rg-erb-doklad">
-                  <a class="rg-erb-obrazek" href={obrazek.velky ?? obrazek.src} aria-label={`Zvětšit vyobrazení – ${obrazek.popisek}`}>
+                  <a
+                    class="rg-erb-obrazek"
+                    href={obrazek.velky ?? obrazek.src}
+                    data-erb-popisek={obrazek.popisek}
+                    aria-label={`Zvětšit vyobrazení – ${obrazek.popisek}`}
+                    aria-haspopup="dialog"
+                    aria-controls="rg-erb-nahled"
+                  >
                     <img src={obrazek.src} alt={obrazek.alt} loading="lazy" decoding="async" />
                   </a>
                   <figcaption class="small">
@@ -164,6 +171,17 @@ const HVEZDA = (cx, cy, r) => {
         ))}
       </div>
       <p class="small"><a href={vyvojErbu.podrobnosti.odkaz}>{vyvojErbu.podrobnosti.nazev}</a></p>
+      <dialog id="rg-erb-nahled" class="rg-erb-nahled" aria-labelledby="rg-erb-nahled-popisek">
+        <div class="rg-erb-nahled-obsah">
+          <div class="rg-erb-nahled-hlavicka">
+            <h3 id="rg-erb-nahled-popisek"></h3>
+            <form method="dialog">
+              <button type="submit" autofocus>Zavřít</button>
+            </form>
+          </div>
+          <img alt="" />
+        </div>
+      </dialog>
     </section>
   )}
 
@@ -484,6 +502,31 @@ const HVEZDA = (cx, cy, r) => {
   </div>
 </Base>
 
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#rg-erb-nahled');
+  if (dialog && typeof dialog.showModal === 'function') {
+    const popisek = dialog.querySelector('#rg-erb-nahled-popisek')!;
+    const nahled = dialog.querySelector('img')!;
+
+    document.querySelectorAll<HTMLAnchorElement>('#erb .rg-erb-obrazek').forEach((odkaz) => {
+      const obrazek = odkaz.querySelector('img')!;
+      odkaz.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        popisek.textContent = odkaz.dataset.erbPopisek ?? obrazek.alt;
+        nahled.alt = obrazek.alt;
+        nahled.src = odkaz.href;
+        odkaz.focus({ preventScroll: true });
+        dialog.showModal();
+      });
+    });
+
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
+</script>
+
 <style>
   .rg-hero-s-erbem { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 1.5rem; align-items: start; }
   .rg-uvod { max-width: 46rem; }
@@ -509,13 +552,41 @@ const HVEZDA = (cx, cy, r) => {
   .rg-erb-cast h3 { grid-area: nadpis; margin: 0; font-size: 1.35rem; }
   .rg-erb-obrazky { grid-area: obrazy; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
   .rg-erb-doklad { margin: 0; }
-  .rg-erb-obrazek { display: block; height: 12.5rem; padding: 0.4rem; border: 1px solid var(--line); border-radius: 8px; background: #faf8f3; }
+  .rg-erb-obrazek { display: block; height: 12.5rem; padding: 0.4rem; border: 1px solid var(--line); border-radius: 8px; background: #faf8f3; cursor: zoom-in; }
   .rg-erb-obrazek:hover { border-color: var(--accent); }
   .rg-erb-obrazek img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .rg-erb-doklad figcaption { display: grid; gap: 0.1rem; margin-top: 0.45rem; line-height: 1.4; }
   .rg-erb-popis { grid-area: popis; }
   .rg-erb-popis p { margin: 0 0 0.7rem; }
   .rg-erb-prameny { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; list-style: none; padding: 0; margin: 0.85rem 0 0; }
+  :global(html:has(.rg-erb-nahled[open])) { overflow: hidden; scrollbar-gutter: stable; }
+  .rg-erb-nahled {
+    width: min(48rem, calc(100% - 1.5rem));
+    max-height: calc(100% - 1.5rem);
+    padding: 0;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 12px 48px rgb(43 38 32 / 28%);
+  }
+  .rg-erb-nahled::backdrop { background: rgb(43 38 32 / 72%); }
+  .rg-erb-nahled-obsah { padding: clamp(0.75rem, 2vw, 1.25rem); }
+  .rg-erb-nahled-hlavicka { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.75rem; }
+  .rg-erb-nahled-hlavicka h3 { margin: 0; font-size: 1.2rem; }
+  .rg-erb-nahled button {
+    min-height: 44px;
+    padding: 0.35rem 0.8rem;
+    color: inherit;
+    font: inherit;
+    font-size: 0.9rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .rg-erb-nahled button:hover { background: var(--accent-soft); }
+  .rg-erb-nahled img { display: block; width: 100%; max-height: 74vh; max-height: 74dvh; object-fit: contain; background: #faf8f3; border-radius: 8px; }
   .rg-toc { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); margin: 1rem 0; }
   .st-lit { background: #f5ece0; color: #7a4f24; }
   .rg-chip-svedek { background: #e6eef6; color: #3e6488; }

@@ -11,6 +11,47 @@
     "vyvoj": {
       "casti": [
         {
+          "nadpis": "Hvězdy, růže a lilie u Bartschů a Gillernů",
+          "obrazky": [
+            {
+              "src": "/erb/bartsch-1695.webp",
+              "alt": "Erb Bartschů ze Sterneggu s hvězdami a šikmými břevny se třemi růžemi",
+              "popisek": "Bartschové ze Sterneggu, 1695",
+              "zdroj": {
+                "nazev": "Herbarz szlachty śląskiej I, s. 122",
+                "odkaz": "https://obc.opole.pl/Content/15871/PDF/16776sI.pdf#page=126"
+              }
+            },
+            {
+              "src": "/erb/gillern-1721.webp",
+              "alt": "Čtvrcený štít s hvězdami a liliemi a jedna přilba s modrým a červeným křídlem",
+              "popisek": "Karel Josef, 1721",
+              "zdroj": {
+                "nazev": "ÖStA · RAA 143.33, fol. 11",
+                "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
+              }
+            }
+          ],
+          "odstavce": [
+            "Znak Jiřího Antonína Bartsche ze Sterneggu má podobný rozvrh hvězd a šikmých břeven jako znak Gillernů. Na břevnech mají Bartschové růže a Gillernové lilie. Bartschův znak mohl být předlohou.",
+            "Podle dosavadní rekonstrukce byla Susanna Bartschová první ženou kunčického rychtáře Christopha Gillera. Roku 1665 jej Lorentz Bartsch označil za zetě. Jiří Antonín ze Sterneggu roku 1700 jednal za dědice Susannina bratra a podíl za ni převzal její syn Friedrich Wilhelm. Přesné spojení mezi oběma větvemi Bartschů zůstává otevřené."
+          ],
+          "zdroje": [
+            {
+              "nazev": "Christoph jako Bartschův zeť",
+              "odkaz": "/zdroj/j_1665_kuncice_giller_zet_bartsch/"
+            },
+            {
+              "nazev": "Susanna v bílčické pozůstalosti",
+              "odkaz": "/zdroj/j_1700_bilcice_fw_giller_za_matku/"
+            },
+            {
+              "nazev": "Bartschovy erby z let 1695 a 1720",
+              "odkaz": "/erb/bartsch-sternegg.webp"
+            }
+          ]
+        },
+        {
           "nadpis": "Erb s jednou přilbou",
           "obrazky": [
             {
@@ -111,47 +152,6 @@
             {
               "nazev": "Kristiánovo povýšení roku 1766",
               "odkaz": "https://katedry.osu.cz/khi/nhm/publikace/prehled-tabulka.pdf#page=11"
-            }
-          ]
-        },
-        {
-          "nadpis": "Hvězdy, růže a lilie u Bartschů a Gillernů",
-          "obrazky": [
-            {
-              "src": "/erb/bartsch-1695.webp",
-              "alt": "Erb Bartschů ze Sterneggu s hvězdami a šikmými břevny se třemi růžemi",
-              "popisek": "Bartschové ze Sterneggu, 1695",
-              "zdroj": {
-                "nazev": "Herbarz szlachty śląskiej I, s. 122",
-                "odkaz": "https://obc.opole.pl/Content/15871/PDF/16776sI.pdf#page=126"
-              }
-            },
-            {
-              "src": "/erb/gillern-1721.webp",
-              "alt": "Čtvrcený štít s hvězdami a liliemi a jedna přilba s modrým a červeným křídlem",
-              "popisek": "Karel Josef, 1721",
-              "zdroj": {
-                "nazev": "ÖStA · RAA 143.33, fol. 11",
-                "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=2263871"
-              }
-            }
-          ],
-          "odstavce": [
-            "Znak Jiřího Antonína Bartsche ze Sterneggu má podobný rozvrh hvězd a šikmých břeven jako znak Gillernů. Na břevnech mají Bartschové růže a Gillernové lilie. Bartschův znak mohl být předlohou.",
-            "Podle dosavadní rekonstrukce byla Susanna Bartschová první ženou kunčického rychtáře Christopha Gillera. Roku 1665 jej Lorentz Bartsch označil za zetě. Jiří Antonín ze Sterneggu roku 1700 jednal za dědice Susannina bratra a podíl za ni převzal její syn Friedrich Wilhelm. Přesné spojení mezi oběma větvemi Bartschů zůstává otevřené."
-          ],
-          "zdroje": [
-            {
-              "nazev": "Christoph jako Bartschův zeť",
-              "odkaz": "/zdroj/j_1665_kuncice_giller_zet_bartsch/"
-            },
-            {
-              "nazev": "Susanna v bílčické pozůstalosti",
-              "odkaz": "/zdroj/j_1700_bilcice_fw_giller_za_matku/"
-            },
-            {
-              "nazev": "Bartschovy erby z let 1695 a 1720",
-              "odkaz": "/erb/bartsch-sternegg.webp"
             }
           ]
         }

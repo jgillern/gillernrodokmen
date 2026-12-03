@@ -3,6 +3,15 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Hořátev, kovanický křest Josefa a Bílčice (č. 1303–1310 a 1332–1342)
+
+- Johana Hliněná z Hořátve se 21. 8. 1753 provdala za Petra Daňhelku. Ve stejné matrice je Johanna Gillerová v říjnu 1754 kmotrou jako manželka vrchního myslivce z Hradištka. Záznam je přidán k profilům.
+- Dne 10. 3. 1746 byl zapsán křest nemanželského Josefa z Kovanic, syna Johanny Hlavsové, s neuvedeným otcem. Věk při úmrtí Josefa z Gillernů souhlasí. Totožnost zůstává otevřená, zejména kvůli rozporu s věkem z oddavek a označení Johanny Hlavsové za kovanickou podruhyni v září 1751.
+- Hořická matrika 11. 1. 1721 dokládá křest Baltazara Clannera jako syna tamního hejtmana Karla Maximiliána a Ludmily. Oddavky 1749 v Kosově Hoře dokládají ovčáckého mistra Václava Gyllera z Hodětic. Jeho vazba na Maximiliána zůstává otevřená.
+- Převody moravické krčmy v letech 1675 a 1676 rozlišují staršího Michela Hampela od mladšího. V roce 1676 je v převodu Friedrich Giller. Při vypořádání roku 1692 už je správce Friedrich Wilhelm Giller uveden plným jménem a účet dokládá Marinu Hampelovou jako manželku bílčického rychtáře Christopha Bartsche. Ztotožnění ručitele z roku 1646 se starším Michelem je silně pravděpodobné.
+
+[Hořátev a Bobnice](badani/2026-12-03-horatev-oddavky/README.md) · [Kovanice, Clannerovi a Hampelové](badani/2026-12-03-hlavsova-hampel/README.md)
+
 ## ★ 3. 12. 2026 – Dvě manželství Andrease Langa z Langenau (č. 1329–1331)
 
 - Osobálie Johanna Kunsche jmenují Andrease Langa jako manžela vlastní sestry Barbory Gillerové z Lilienfeldu. Johann k němu přijel roku 1628.

@@ -710,3 +710,10 @@ Přednost má Maximiliánova služba a domácnost před Borem. Nově doložen ad
 - Prusice, kat. O, koha:14984 = DGS 008245413, sn. 170 a 173 velmi vybledlé, sn. 375 1737 a sn. 425 1749 v čitelnější levé řadě. Ve druhém filmování koha:440069, 1618440 = DGS 008021854, omezený přístup na centrum a přidružené knihovny.
 - Pro Josefovu službu nově vídeňské podací a rezoluční knihy NHK Dom 52–53 a 57 z let 1787–1789 v katalogu. [Rozsahy a odkazy](../2026-12-03-hejtman-hyncice-podebrady/README.md)
 - NA NAD 12 Robotní abolice, inventář s. 10 sn. 12 dává tabelu úředníků a dalších svobodných osob z roku 1781, inv. 14 kart. 1. Místní rejstřík s. 30–31 nepřinesl položku Býchory, dvě kolínské položky nezachycují nástup. [Zpráva](../2026-12-03-hejtman-hyncice-podebrady/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1303–1308 a 1332–1339)
+
+- **Hořátev a Bobnice.** Přespolní oddavky Nymburk 06 sn. 408l–425l a Nymburk 07 sn. 191r–200l a 218–224. Johana Hliněná oddána 21. 8. 1753 Petru Daňhelkovi. V říjnu 1754 je Nymburk 07 sn. 84l Gillerová z Hradištka výslovně manželkou fořta a kmotrou v Bobnicích. [Přepisy](../2026-12-03-horatev-oddavky/README.md)
+- **Kovanice.** Křest 10. 3. 1746 na sn. 180r, v oddíle nemanželských křtů, jmenuje matku Johannu Hlavsovou. Otec neuveden, totožnost Josefa otevřená. Z sn. 309–335 a O 224r–254r nově kontrolovány přespolní zápisy. [Kovanice](../2026-12-03-hlavsova-hampel/hlavsova.md)
+- **Hořice a Kosova Hora.** Hořice 47-2 sn. 193l potvrzuje Baltazarův křest 11. 1. 1721 a rodiče. Kosova Hora 04 N sn. 25–29 a 67–81, O sn. 121r–137r. Obě věková okna křtů v čitelných jménech bez hledaných rodičů. Oddavky ovčáckého mistra Václava Gyllera roku 1749. [Rozsahy a obrazy](../2026-12-03-hlavsova-hampel/README.md)
+- **Josefův sňatek a služba.** Ohlášky 1786 hledat v inventáři 1045 a NAD 2667. Mapa pod Býchory/Beychow neurčila dům č. 11. Plat a deputát z let 1787–1789 zůstává cílem. [Ohlášky](../2026-12-03-horatev-oddavky/josef.md) · [Služba](../2026-12-03-hlavsova-hampel/josef-sluzba.md)

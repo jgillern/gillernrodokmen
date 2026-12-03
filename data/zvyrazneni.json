@@ -6598,5 +6598,47 @@
   ],
   "status": "ok",
   "note": "Titulní list dobového tisku v reprodukci u Birte Camenové, s. 11."
+ },
+ "n_1754_bobnice_johanna_gillerova_kmotra": {
+  "boxes": [
+   [
+    0.04,
+    0.53,
+    0.97,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1676_bilcice_friedrich_giller_moravicka_krcma": {
+  "boxes": [
+   [
+    0.54,
+    0.17,
+    0.89,
+    0.32
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1692_bilcice_friedrich_wilhelm_hampel_ucet": {
+  "boxes": [
+   [
+    0.08,
+    0.12,
+    0.83,
+    0.45
+   ],
+   [
+    0.12,
+    0.75,
+    0.86,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

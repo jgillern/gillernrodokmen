@@ -625,3 +625,7 @@ Ve dvoreckých kupních knihách inv. 23 (DGS 005119867, sn. 429) a inv. 25 (DGS
 
 - U kresby s vodorovnými stříbrnými břevny je nejbližší předlohou starý popis německé Wikipedie z roku 2013. Homilet jej roku 2019 změnil ve smyslu šikmých břeven a LeoDavidovu kresbu odstranil. Kadich–Blažek 1899, obraz s. 37 a tab. 27, mají šikmá červená břevna ve stříbrných polích.
 - U listu Christopha Heinricha a Friedricha Wilhelma z 20. 8. 1700 chybí obraz úplného znění i erbu. Ve vyhledaných památkových a sfragistických popisech se neobjevila osobní pečeť ani náhrobní znak Christopha Heinricha. [Revize, přesné snímky a meze hledání](../2026-12-03-puvod-vodorovneho-erbu/README.md)
+
+### Doplněk 3. 12. 2026 (č. 1309–1310 a 1340–1341)
+
+- **Bílčice, inv. 20 sign. 5933.** DGS 007253597, W108–126, jmenné pasáže z let 1669–1692. Prodej krčmy a účty W118r–122l rozlišují otce a syna Michely Hampely. W121l má Friedricha Gillera na straně kupujícího 1676. W121r výslovně správce Friedricha Wilhelma Gillera, vdovu Annu Marii a starší vazbu Mariny Hampelové na Christopha Bartsche. W125r–126l jmenují Andrease Micka. Ztotožnění Michela z W111 s mladším krčmářem neprokázáno. [Přepisy a rozsahy](../2026-12-03-hlavsova-hampel/bilcice.md)

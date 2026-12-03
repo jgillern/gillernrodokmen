@@ -766,3 +766,9 @@ V Krehlau D 527a sn. 238, s. 36, přečten křest Johanna Josepha Caßnera, s ob
 ### Doplněk 3. 12. 2026 (č. 1495–1506)
 
 Vlčice sn. 126 dočten do 2. 2. 1747, po 30. lednu následuje 7. únor. Obě věková okna bez Josefa hledaného jako syn Maximiliána. Krehlau D 527a sn. 236–240 spojuje dva Vorsty a Hammer opakovanými křty, s. 38 odlišuje Dolní Krehlau. Wernerův rukopis sn. 305–311 obsahuje Hammer u Malého Krehlau a samostatný biskupský obvod. Ověřeny konkrétní jednotky účtů AAWr III a. 13c⁸⁰ a 13c²³⁰/², zatím katalogově. Poděbrady 09 sn. 79vpr–85vpr, oddavky pro Sokoleč 1756–1770 bez svatby Alžběty Hoffmannové. Na Stínavě znovu jen dosavadní s. 180. Priorita Josefovy vlastní ohlášky či přihláška; Johannina totožnost otevřená. [Výzkumná zpráva](../2026-12-03-vorst-a-videnske-oddani/README.md)
+
+### Doplněk 3. 12. 2026 (doplňující deník, ř. 1–4)
+
+Poděbrady 33 sn. 7 mají u Anny Kochové věk 26 proti 27 po křtu Poděbrady 11 sn. 45. Její úmrtí Poděbrady 43 sn. 147 má 61 místo 63. Pravděpodobně ztotožněná Kateřina Kulichová má při sňatku 19 proti 20 letům od narození. Tento rozsah nepodporuje žádnou konkrétní opravu Josefova věku. Centrální Komise pro dědickou daň NAD 137 bez použitelné položky z roku 1799, fond po obnově dochován zlomkovitě. Konkretizovat místní kolínskou pozůstalost a přednostně hledat Josefovy vlastní ohlášky či služební jmenování. U Johanny Hoffinanz 1187 příchozí index 1741 v N a ve slezských rubrikách bez pozůstalosti Nerlicha. Hledat její vlastní sňatek, stav nebo bydliště a dál jméno Kornteÿerovy vdovy ve Vidnavě. [Výzkumná zpráva](../2026-12-03-vek-a-pozustalosti/README.md)
+
+[Doplňující deník](../2026-12-03-vek-a-pozustalosti/denik.md)

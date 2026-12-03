@@ -678,3 +678,9 @@ Regest MZA E 5 kart. 15 P 11 z 9. 2. 1759 jmenuje svatební smlouvy z 16. 2. 172
 ### Doplněk 3. 12. 2026 (č. 1495–1506)
 
 Ve vídeňské matrice St. Stephan 02-043 s. 651 potvrzen předběžný výklad okraje „u alžbětinek“ a číslo 2. Doložen svědek Johann Jacob Königshofen ve vlastním dopise z roku 1723. Nalezena signatura závěti Marie Josefy ÖStA OMaA 639-30. Znovu ověřený výtah 1762 u dolnorakouské správy jmenuje příbuznou hraběnku Osteschau, velmi pravděpodobně z Rettkau. Ve veřejném jmenném soupisu ÖStA NÖLR Testamente 1 A–G 1–57 její karta chybí, tři kontrolní osoby z téže strany se našly. MZA C 2 G 68 potvrzuje datum koryčanského inventáře 7. 5. 1763, moravská kvitance inv. 227 má Františku pod jménem z Gillernu už 6. 2. 1748. Původ Christopha před 1646 zůstává otevřený. [Výzkumná zpráva](../2026-12-03-vorst-a-videnske-oddani/README.md)
+
+### Doplněk 3. 12. 2026 (doplňující deník, ř. 5–7)
+
+V Bílčicích Vs Karlovec sign. 5933, W89l a W90l, výslovné zasedání 18. 2. 1669 v účtech jiných rodin. Stejný den uvádí sign. 5932 sn. 14 u Bartschových. Vs Šternberk NAD 1547 pom. 375 zahrnuje správu Karlovce a starší listiny a potvrzovací knihy. Konkrétní paralelní zápis se zatím nepodařilo určit. W145r přečten, roku 1682 má převod od Hanse Richtera na Hanse Jäckella. Dvorecký sn. 3 z D 2 sign. 172 opakuje Christiana Gillera a 60 měřic ze soupisu 1678. Kunčický oddíl této fase zůstává evidován z dřívějška. Pro otcovskou linii dál hledat ve starém vypořádání Bartschových a v úplném šlechtickém listu. [Výzkumná zpráva](../2026-12-03-vek-a-pozustalosti/README.md)
+
+[Doplňující deník](../2026-12-03-vek-a-pozustalosti/denik.md)

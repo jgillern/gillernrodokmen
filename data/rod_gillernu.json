@@ -5557,7 +5557,8 @@
         "V 1. polovině 17. století byl městským lékařem v Olomouci; v Žerotínských rukopisech se uvádí jeho spis o chování za moru (1633) a zpráva o čarodějnických procesech.",
         "V matrice německé univerzitní obce artistů v Padově byl 2. 12. 1611 zapsán jako „Matthias Giller a Lilienfeldt Oppaviensis“, tedy z Opavy. Zonta ho v Padově uvádí také roku 1612. Matrika neuvádí datum narození ani promoce. Rok 1591 a padovský lékařský a filozofický doktorát uvádí německá Wikipedie, stejně jako údaj o korespondenci s Jakobem Böhmem.",
         "Josef Zukal (1898, s. 9, pozn. 3) označuje za Matyášova otce Ezechiela Gillera a za děda Beneše. Tesař (s. 17, pozn. 40) podle Házy a Skopalíka řadí Matyáše přímo mezi Benešovy syny. Jméno Matyášova otce zatím vychází z těchto dvou rozdílných výkladů.",
-        "Beneš Giller, možný děd či otec, se ve vitemberské univerzitní matrice 27. 8. 1556 zapsal jako Opavan. Pohřební kázání na Johanna Kunsche z roku 1681 dokládá jinou větev Ezechielovy rodiny přes jeho dceru Barboru.",
+        "Beneš Giller se 27. 8. 1556 zapsal ve vitemberské univerzitní matrice jako Opavan. Při pozemkovém vkladu 5. 6. 1572 byl zapsán s predikátem z Lilienfeldu. Jeho syn Ezechiel jej v převodu z roku 1588 nazývá zesnulým otcem a jmenuje mladší sourozence Gottharda, Elžbětu a Marynu.",
+        "Matyáš mezi jmenovanými Benešovými spoludědici v převodu z roku 1588 chybí. Jde o zápis k určitému majetku. Pohřební kázání na Johanna Kunsche z roku 1681 dokládá jinou větev Ezechielovy rodiny přes jeho dceru Barboru. Ezechielovo otcovství u Matyáše zůstává pracovní hypotézou.",
         "Podle Josefa Zukala působil v letech 1629–1630 jako knížecí sudí v Opavě. Roku 1632 u něj na Horním náměstí bydlel kníže Karel Eusebius z Lichtenštejna. Podle Gottlieba Biermanna byl Matyáš členem komise pro navrácení majetku krnovským minoritům.",
         "Roku 1652 sestavil „Matthias Gieller von Lilienfeldt“ kostelní urbář města Opavy.",
         "Dne 7. 4. 1628 doporučil Jiří z Oppersdorfu purkmistrovi Velkého Hlohova lékaře Gullera z Opavy. Mohlo jít o Matyáše nebo Lukáše. Totožnost lékaře i jeho případný nástup zůstávají nejisté.",
@@ -5583,6 +5584,14 @@
         }
       ],
       "zdroje": [
+        {
+          "nazev": "M. Rohlík (ed.), Opavské zemské desky. Knihy zadní 1537–1613, s. 354–355, č. 6b. Ezechiel a další děti Beneše.",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:19f31160-e999-4097-86a3-cf28093caac6"
+        },
+        {
+          "nazev": "M. Rohlík (ed.), tamtéž, s. 241–243, č. 72. Benešův přídomek v roce 1572.",
+          "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:5b0b27d5-f81a-4401-9e72-11b1ec34084a"
+        },
         {
           "nazev": "C. Zonta, Schlesier an italienischen Universitäten der Frühen Neuzeit (2000), s. 207, heslo 416, padovský zápis č. 1286",
           "odkaz": "https://elib.uni-stuttgart.de/server/api/core/bitstreams/696824bb-78e4-4377-a4ee-846a1513afd6/content#page=207"
@@ -5641,6 +5650,8 @@
         }
       ],
       "zaznamy": [
+        "j_1588_opava_giller_ezechiel_dedici",
+        "j_1572_opava_giller_benes_maly_dvur",
         "j_1611_padova_giller_matyas",
         "j_1556_vitemberk_giller_benes",
         "j_1898_opava_giller_matyas_zukal",

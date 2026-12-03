@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Beneš z Lilienfeldu a jeho děti v opavských deskách
+
+- **5. 6. 1572:** Vklad domu v Zámkové ulici a Malého dvora jmenuje Beneše Gillera z Lilienfeldu, kniha VII, fol. 29v–30r, ed. Rohlík s. 241–243, č. 72.
+- **1588:** Ezechiel nazývá zesnulého Beneše otcem a jedná za mladší sourozence Gottharda, Elžbětu a Marynu. Kniha VIII, fol. 7r, s. 354–355, č. 6b.
+- Fol. 29 knihy VIII v edici pokrývá Vojnovice, Rohozany a Buchvalovy. Odkaz na fol. 29 v Zukalově poznámce nejspíše míří k Benešovu predikátu v knize VII.
+- Zapsané spoludědice známe. Matyáš v tomto převodu chybí a jeho rodiče zůstávají otevření. Nejbližší cíle jsou Ezechielova pozůstalost a Matyášův vklad z 1. 12. 1656. [Zápis výzkumu](badani/2026-12-03-matyas-dedici-benese/README.md)
+
 ## ★ 3. 12. 2026 – Další podoby erbu a osobní pečeti (č. 1311–1315)
 
 - **Nové vyobrazení.** Dorst II, s. 52 a tab. 101 č. 318, má stříbrný srdeční štítek, stříbrné lemy modrých polí a modré i červené křídlo se zlatou hvězdou. Osobní užití zůstává otevřené.

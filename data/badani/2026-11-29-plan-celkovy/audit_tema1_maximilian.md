@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Nider Vorst a prameny k oběma sňatkům
+
+V Krehlau D 526 sn. 495 je Hedwig výslovně v Nider Vorstu. V mapě Niska z roku 1736 se jméno objevuje u dnešního Dolního Fořtu u Uhelné vedle Ober Forstu a Sorgsdorfu. Dobová mapa volovského Hammeru žádný tak pojmenovaný díl v okolí neukázala. Identifikaci zatím nelze považovat za prokázanou. Prověřen jmenný index vlčických křtů a několik položek přímo. Vidnavský radní protokol inv. 310 z roku 1749 je možný jmenovitý pramen pro Kornteuerovu vdovu. Dekrety z let 1783–1784 vymezují krajskou příslušnost jen u případného prominutí ohlášek. Josefovy řádné ohlášky mají nadále přednost. [Četba a další kroky](../2026-12-03-nider-vorst-a-inkolat/README.md)
+
 ### Vidnavská vdova, první služba a Býchory
 
 Vidnavská superrevize DGS 100262267 sn. 11r fol. 51r přímo potvrzuje vdovu po Johannovi Baptistovi v domě čp. 6/9 při revizi 4.–9. 10. 1747. Vdova je bez křestního jména. Převod na Weydingera a možnost Marie Franciscy čekají na další doklad. Z dobových vídeňských novin je zajištěna zářijová trasa Františka Štěpána pro rok 1746. Pro jmenovitý výskyt má význam Seemanův deník 26. 7. 1745 a 18. 9. 1747 v Poděbradech. U Josefa má přednost stále evidence 1787–1788. Čp. 11 a pozdější myslivnu odlišují mapy 1841. [Nové ověření](../2026-12-03-moravice-medlice-a-bychory/README.md)

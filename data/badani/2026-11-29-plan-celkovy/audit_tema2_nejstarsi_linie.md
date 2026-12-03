@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Dvě nezávislé cesty k úplnému znění před rokem 1732
+
+Pro nobilitaci synů 20. 8. 1700 určená paralela v českých stavovských deskách, NAD 172/3, kvaterny 38–39. Pro inkolát Karla Josefa 5. 3. 1726 určen slezský jmenný seznam ZA Opava inv. 143 sign. II-76, český Doerrův rejstřík NAD 89 inv. 35–37 a moravský repertář A 3 inv. 72. Tisk 1863 dokládá variantu Gilloi a obě konkurenční datace téže nobilitace. Úplná znění listin ani jméno Christophova rodiče zatím nové prameny neukázaly. [Obrazy a ověřené signatury](../2026-12-03-nider-vorst-a-inkolat/README.md)
+
 ### Medlice, Kerhartice a český protějšek šternberské intabulace
 
 V Medlicích nově doložen dvořecký Simon Bartsch u sňatku 1664. Kerhartické sirotčí účty DGS 007253610 sn. 48r evidují Petra a Urbana s podobnými příjmeními. Znovu obrazově přečten prodej Urbana Bartsche v Bílčicích 29. 6. 1629. Případná totožnost obou Urbanů zůstává hypotézou. Moravické křty DGS 005398489 sn. 3r–6r přidávají Andrease jako správce kostelního majetku v ročníku 1681. Tato funkce zpevňuje jméno místního muže napříč roky, vazbu na kunčického rychtáře nedokládá. V MZA A 3 určen trhový kvatern 331, repertář 582 a protokoly 444 a 445 ke šternberské intabulaci 1653–1654. Snímky cílového vkladu se zatím neotevřely. [Nové ověření](../2026-12-03-moravice-medlice-a-bychory/README.md)

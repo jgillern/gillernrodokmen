@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Vidnavská vdova, první služba a Býchory
+
+Vidnavská superrevize DGS 100262267 sn. 11r fol. 51r přímo potvrzuje vdovu po Johannovi Baptistovi v domě čp. 6/9 při revizi 4.–9. 10. 1747. Vdova je bez křestního jména. Převod na Weydingera a možnost Marie Franciscy čekají na další doklad. Z dobových vídeňských novin je zajištěna zářijová trasa Františka Štěpána pro rok 1746. Pro jmenovitý výskyt má význam Seemanův deník 26. 7. 1745 a 18. 9. 1747 v Poděbradech. U Josefa má přednost stále evidence 1787–1788. Čp. 11 a pozdější myslivnu odlišují mapy 1841. [Nové ověření](../2026-12-03-moravice-medlice-a-bychory/README.md)
+
 ### Příjemce platby v Łączniku, účty odměny a domácnost Dvořákových
 
 Přípis v AM Vidnava C-27-10 fol. 98r uvádí příjemce 100 tolarů, kněze Adama Gottfrieda Weydingera z Łączniku, potvrzeného i v originále oddavek roku 1746. Oddavky Łączniku od ledna 1744 do 20. 1. 1750 zatím bez bezpečně ztotožněného páru. Křest z 23. 1. 1748 má oba Weydingery jako kmotry dcery Caroliny a správce obilí Maximiliána […tzinger] z Chrzelic. Dva zápisy potvrzují jmenovce a skutečný kontakt obou Weydingerů. Majetková návaznost na Baptistu zůstává otevřená. Nově určené vídeňské účty GDPFF ÄR 72-2, 59-6 a 59-4 mohou obsahovat odměnu poslanou po nálezu v Křečkově. V Býchorech čp. 23 se mezi dvěma křty dcer Dvořákových doložitelně změnila myslivcová mezi kmotrami z Anny Höferové na Annu Gillerovou. První okno pro test převodu služby je podzim 1787 až jaro 1788. [Prameny a jejich dopad](../2026-12-03-bilcice-weydinger-a-kreckov/README.md)

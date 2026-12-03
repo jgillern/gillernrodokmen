@@ -2,6 +2,10 @@
 
 ## Doplnění 3. 12. 2026
 
+### Medlice, Kerhartice a český protějšek šternberské intabulace
+
+V Medlicích nově doložen dvořecký Simon Bartsch u sňatku 1664. Kerhartické sirotčí účty DGS 007253610 sn. 48r evidují Petra a Urbana s podobnými příjmeními. Znovu obrazově přečten prodej Urbana Bartsche v Bílčicích 29. 6. 1629. Případná totožnost obou Urbanů zůstává hypotézou. Moravické křty DGS 005398489 sn. 3r–6r přidávají Andrease jako správce kostelního majetku v ročníku 1681. Tato funkce zpevňuje jméno místního muže napříč roky, vazbu na kunčického rychtáře nedokládá. V MZA A 3 určen trhový kvatern 331, repertář 582 a protokoly 444 a 445 ke šternberské intabulaci 1653–1654. Snímky cílového vkladu se zatím neotevřely. [Nové ověření](../2026-12-03-moravice-medlice-a-bychory/README.md)
+
 ### Bílčická dohoda pod sirotky a vrchnostenský protějšek
 
 DGS 007253597, W147–W158, souvislá prohlídka jmenných formulí, přípisů, žádná známá přímá zmínka o Susanně nebo Christophu Gillerovi. Dva nové příklady, W152–153 a W158, ověřují zapsání svatebního ujednání pod sirotky po dřívějším manželovi a za účty gruntu. Stuttgart G 99 Bü 1 obsahuje přípisy k intabulaci Šternberka 1653/54. Pro srovnání po válce slouží Vs Šternberk inv. 48 a 170, obrazy cílových stran zatím nečteny. [Doklady a zkouška kopiářů](../2026-12-03-bilcice-weydinger-a-kreckov/README.md)

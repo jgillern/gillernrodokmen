@@ -689,3 +689,7 @@ Podnět Jana: Maximilián ani Johanna se v prošlých knihách nevyskytují ani 
 ### Doplněk 3. 12. 2026 (č. 1181–1186)
 
 Ročník 1747, s. 61, přímo jmenuje Wostrowského na Horním Krehlau, přesné datum převodu zůstává otevřeno. Olešnická pozůstalostní stopa má jen katalogové údaje. Index Expedit 1748, S_68–S_74, Stumpfa neuvádí. Pro Prausnitz jsou evidována dvě filmování, obrazy zbývají. V Poděbrady 18 sn. 38 a Ovčáry 02 sn. 41–46 žádný nový jistý výskyt Josefa. V Ovčáry 02 sn. 39 je kmotrem Jan František Duch. [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).
+
+### Doplněk 3. 12. 2026, další kolo
+
+Přednost má Maximiliánova služba a domácnost před Borem. Nově doložen advokát Karel z Rache v ročníku 1747, přesně odlišeno od dříve čtené s. 42 o Maximiliánově otci. Expedit 1749 S_61–S_63 bez Stumpfa, kontrolovaný trnavský regest byl již v SOL-04. L17/8 sn. 288–294, L17/B G sn. 26–27 a L49/3 sn. 62–72 jsme skutečně otevřeli. V částech s čitelnými jmény bez hledané rodiny. Pro staroboleslavské zpovědní seznamy 1748–1783 určen inv. 437, kart. 40, zatím katalog bez obrazů. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).

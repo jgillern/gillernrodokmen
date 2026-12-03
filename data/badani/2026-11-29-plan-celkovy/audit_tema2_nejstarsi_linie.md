@@ -574,3 +574,7 @@ Související odhady: Christoph Heinrich syn rychtáře 98 %; Susanna matkou Chr
 ### Doplněk 3. 12. 2026 (č. 1179–1180)
 
 Roudno DGS 007253618 sn. 180 fol. 175r obsahuje vypořádání po Bartelu Hampelovi. Zachariáš Leig(?) je svobodný hospodář z Dolní Huti pod Roudným a smlouva zmiňuje jeho prodej Bartelu z roku 1636. Roudenský rychtář Michal Englisch je doložen roku 1643. Dolní Huť je kandidát pro Friedrichovo sídlo z roku 1677. Karlovecké sn. 495–497 DGS 007253594 už v č. 1015 četli jako kupní zápisy. [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).
+
+### Doplněk 3. 12. 2026, další kolo
+
+Ověřeno proti obrazům: smlouva z 16. 3. 1646 jmenuje Christopha zetěm bílčického rychtáře. Pro určení jeho dřívějšího bydliště je potřeba oddací zápis, křest dítěte nebo jiný přímý doklad. Brno sv. Jakub, index 16926 sn. 37, nemá pod G souvislý záběr pro polovinu 17. století. Christianovo věkové okno pokryto v křestním prvopisu 16857, sn. 165–193, bez bezpečné shody. Rozlišení tří jmenovců a zápisu bez rodičů viz č. 1198. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).

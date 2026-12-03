@@ -3,6 +3,14 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 3. 12. 2026 – Maximilián před Borem a Christoph před koupí rychty (č. 1187–1199)
+
+- **Maximilián.** Adresář ročníku 1747 dokládá bratrance Karla z Rache jako advokáta hlohovského vrchního úřadu s působností pro Volovsko. Akt převodu a Maximiliánův vlastní pobyt zatím chybějí. V České Kamenici a Chřibské byly otevřeny dosud nečtené konkrétní matriky, v čitelných částech bez hledaného páru či otce Josefa.
+- **Josef.** Mladší věkové okno bylo nově testováno v L49/3 pro farnost zahrnující rynartické lovecké sídlo. Hledaný otec se v čitelných zápisech neobjevil. Přednost má starší služební či domovní zápis přímo o Maximiliánovi, který může vybrat správnou farnost.
+- **Christoph.** V originálu smlouvy z 16. 3. 1646 je zeť bílčického rychtáře. Pro Christianův odhadovaný křest jsme poprvé prošli sn. 165–193 brněnské matriky sv. Jakuba 16857. Žádný bezpečný křest s odpovídajícím otcem. Význam Dolní Huti pro původ Christopha závisí na konkrétní majetkové nebo příbuzenské vazbě.
+
+[Zpráva a přesný rozsah](badani/2026-12-03-maximilian-a-christoph/README.md).
+
 ## ★ 3. 12. 2026 – Dolní Huť, Horní Krehlau a Josefova služba (č. 1179–1186)
 
 - **Christoph.** V sirotčím registru Roudna sn. 180 fol. 175r je Zachariáš Leig(?), svobodný hospodář v Dolní Huti pod Roudným. Prodal roku 1636 dva grunty Bartelu Hampelovi. Při vypořádání 1643 je jmenován i roudenský rychtář Michal Englisch. Dolní Huť je kandidát pro Friedrichovo bydliště z roku 1677. Vazbu mezi držbami je třeba ověřit v převodech.

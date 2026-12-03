@@ -6064,5 +6064,17 @@
   ],
   "status": "ok",
   "note": "Záznam o Wostrowském"
+ },
+ "j_1747_instantien_notitz_rache_carl": {
+  "boxes": [
+   [
+    0.1,
+    0.88,
+    0.52,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Jméno Karla z Rache"
  }
 }

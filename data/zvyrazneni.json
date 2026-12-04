@@ -7533,5 +7533,77 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1713_stinava_nerlich_johanna_susanna": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": "Výřez celých oddavek"
+ },
+ "o_1715_stinava_giller_scholtz": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": "Výřez celých oddavek"
+ },
+ "o_1717_stinava_buehl_schubert": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": "Výřez celých oddavek"
+ },
+ "o_1721_stinava_reichart_kraemer": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": "Výřez celých oddavek"
+ },
+ "o_1723_stinava_wittmann_lindauer": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": "Výřez celých oddavek"
+ },
+ "o_1724_stinava_reissner_hoffmann": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.935
+   ]
+  ],
+  "status": "ok",
+  "note": "Výřez celých oddavek"
  }
 }

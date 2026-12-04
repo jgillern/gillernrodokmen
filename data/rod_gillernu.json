@@ -2532,96 +2532,108 @@
       ]
     },
     "johann_christoph": {
-      "jmeno": "Johann Christoph svobodný pán z Gillernů",
-      "roky": "doložen 1705–1744",
-      "stav": "doc",
-      "vazba": "bratr Carla Heinricha – strýc našeho Maximiliána",
-      "fakta": [
-        "Pokřtěn 3. (?) 7. 1683 v Preichau jako syn Christopha Gillera, hejtmana v Preichau, a jeho první manželky Cathariny Juliany, která o tři dny později zemřela; Carl Heinrich a Franz Joseph byli jeho nevlastní bratři (matka Anna Victoria Hentschelová). Jako hejtman v Preichau byl svědkem na sňatcích 1713, 1714 (bratr Franz Joseph), 1717, 1719 a 1723 („Ritter … auf G…“).",
-        "Nejspíš byl totožný s Janem de Giller, slezským rytířem z Preichau, který se v prosinci 1698 zapsal do třídy poetiky na olomoucké univerzitě.",
-        "Syn Christopha Heinricha von Giller; bratři Carl Heinrich (náš předek) a Franz Joseph.",
-        "Hejtman (správce) biskupského panství Preichau (dnes Przychowa u Stínavy) – v matrice roku 1710 „Administrator Capitaneatus Preichaviensis“, později „Hauptmann allhier in Preichau“; pán na Schwebedowě ve svobodném stavovském panství Milicz (v matrikách Preichau čteno „Schwibendorf / Schreibendorf“), na Rettkau a od roku 1730 na Priedemostu u Hlohova. Úřad v Preichau zastával asi do roku 1742.",
-        "Manželka Maria Martha. Děti pokřtěné v Preichau: Joseph Anton Leopold (6. 9. 1710), Maria Anna Friederica (narozena 12., pokřtěna 13. 4. 1718) a Maria Barbara Francisca (křest pravděpodobně 8. 9. 1721); dalšími dcerami byly Maria Carolina a Maria Ludovica, které v letech 1722–1725 v Preichau kmotrovaly.",
-        "Dne 22. 5. 1742 je při sňatku své dcery Marie Anny Fridericy s Johannem Carlem von Unruh uveden jako dědičný pán na Rettkau. Dne 7. 5. 1744 je jako první kmotr stejně označen při křtu jejich syna ve farní knize Schabenau.",
-        "Roku 1714 byl v Krehlau kmotrem synovce Carla Wilhelma Vita.",
-        "4. 6. 1732 získal spolu s bratrancem Karlem Josefem český stav svobodných pánů. Obě jména a datum uvádí dobový repertář císařských písemností vratislavského vrchního úřadu.",
-        "Rettkau zůstalo „rodovým sídlem“ – ještě roku 1792 se jeho vnučka, kanovnice Maria Josepha svobodná paní von Giller, psala „z dědova rodového sídla Rettkau“.",
-        "Z jeho linie pocházejí svobodní páni z Gillernů na Polnisch-Gandau u Vratislavi.",
-        "Nejspíš on je „Perill. Joannes de Giller eques, Silesius, Preichensis“, zapsaný na olomoucké univerzitě 17.–18. 12. 1698 (Matrika olomoucké univerzity, edice 2023).",
-        "Podle J. P. Cerroniho (MZA Brno, G 12, Cerr I, č. 39, fol. 182r) sloužil jako kornet u falckraběcích kyrysníků (Pfalzgraf Curassier), poté 10 let jako poručík a rytmistr v taženích v Uhrách a v Říši, odešel ze služby a stal se slezským deputátem hlohovského knížectví; roku 1724 držel rod v Hlohovsku královská léna Ratkau, podíl Heydmost (Priedemost?) a les Petersheyden. Povýšen společně s bratrancem Karlem Josefem (4. 4. 1724 – 4. 7. 1732 český svobodný pán; Cerroni je omylem řadí jako bratry)."
-      ],
-      "vztahy": [
-        {
-          "vztah": "otec",
-          "osoba": "christoph-heinrich-von-giller-christophorus-henricus-1646"
-        },
-        {
-          "vztah": "bratr",
-          "osoba": "karl-heinrich-von-giller-carl-heinrich-1686"
-        },
-        {
-          "vztah": "bratr",
-          "profil": "franz_joseph"
-        },
-        {
-          "vztah": "syn",
-          "profil": "joseph_anton"
-        },
-        {
-          "vztah": "bratranec",
-          "profil": "karel_josef"
-        },
-        {
-          "vztah": "synovec",
-          "osoba": "maximilian-z-gillernu-1719"
-        }
-      ],
-      "zdroje": [
-        {
-          "nazev": "Křty Preichau 1696–1750 (katolická matrika, FamilySearch, film 8218293)"
-        },
-        {
-          "nazev": "Křty Krehlau 1707–1736 (katolická matrika, FamilySearch, film 8244728)",
-          "odkaz": "https://www.familysearch.org/search/catalog/koha:357669"
-        },
-        {
-          "nazev": "Gotha – Freiherrliche Häuser 1884, s. 275–277",
-          "odkaz": "https://sbc.org.pl/Content/859298/i635235-1884-00-0001.pdf#page=302"
-        },
-        {
-          "nazev": "J. Sinapius, Des Schlesischen Adels anderer Theil (1728), s. 641",
-          "odkaz": "https://archive.org/details/11852987bsb/page/n644/mode/1up"
-        },
-        {
-          "nazev": "F. A. Zimmermann, Beyträge zur Beschreibung von Schlesien, sv. 8 (1789)",
-          "odkaz": "https://archive.org/details/10014531bsb"
-        },
-        {
-          "nazev": "Schlesische Provinzialblätter, sv. 15 (1792)",
-          "odkaz": "https://archive.org/details/bub_gb_bZABAAAAYAAJ"
-        },
-        {
-          "nazev": "Matrika olomoucké univerzity, edice s. 256, č. 7680",
-          "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf#page=256"
-        },
-        {
-          "nazev": "MZA Brno, fond Cerroniho sbírka (NAD 604, G 12), Cerr I, č. 39, kart. 40, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
-          "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
-        }
-      ],
-      "zaznamy": [
-        "j_1732_vratislav_gillern_baroni_repertar",
-        "n_1705_preichau_giller_kmotr",
-        "n_1683_giller_johann_christoph",
-        "o_1714_giller_klinge",
-        "o_1723_preichau_svedci_giller",
-        "o_1742_rettkau_friderica_giller_unruh",
-        "n_1718_preichau_maria_anna_friderica",
-        "n_1721_preichau_maria_barbara_francisca",
-        "n_1744_schabenau_unruh_johann_anton",
-        "j_1800_cerroni_giller_fol182r_a",
-        "j_1800_cerroni_giller_fol182r_b"
-      ]
+     "jmeno": "Johann Christoph svobodný pán z Gillernů",
+     "roky": "doložen 1705–1744",
+     "stav": "doc",
+     "vazba": "bratr Carla Heinricha – strýc našeho Maximiliána",
+     "fakta": [
+      "Dne 26. 11. 1715 svědčil ve Stínavě u oddavek spolu s radním Valentinem Scholtzem. Tentýž radní je v letech 1717 a 1723 mezi svědky společně s Johannem Bernhardem Nerlichem.",
+      "Dne 11. 7. 1724 je při oddavkách Marie Eleonory Hoffmannové s Johannem Christophem Reißnerem (?) ve Stínavě výslovně svědkem jako hejtman v Preichau.",
+      "Pokřtěn 3. (?) 7. 1683 v Preichau jako syn Christopha Gillera, hejtmana v Preichau, a jeho první manželky Cathariny Juliany, která o tři dny později zemřela; Carl Heinrich a Franz Joseph byli jeho nevlastní bratři (matka Anna Victoria Hentschelová). Jako hejtman v Preichau byl svědkem na sňatcích 1713, 1714 (bratr Franz Joseph), 1717, 1719 a 1723 („Ritter … auf G…“).",
+      "Nejspíš byl totožný s Janem de Giller, slezským rytířem z Preichau, který se v prosinci 1698 zapsal do třídy poetiky na olomoucké univerzitě.",
+      "Syn Christopha Heinricha von Giller; bratři Carl Heinrich (náš předek) a Franz Joseph.",
+      "Hejtman (správce) biskupského panství Preichau (dnes Przychowa u Stínavy) – v matrice roku 1710 „Administrator Capitaneatus Preichaviensis“, později „Hauptmann allhier in Preichau“; pán na Schwebedowě ve svobodném stavovském panství Milicz (v matrikách Preichau čteno „Schwibendorf / Schreibendorf“), na Rettkau a od roku 1730 na Priedemostu u Hlohova. Úřad v Preichau zastával asi do roku 1742.",
+      "Manželka Maria Martha. Děti pokřtěné v Preichau: Joseph Anton Leopold (6. 9. 1710), Maria Anna Friederica (narozena 12., pokřtěna 13. 4. 1718) a Maria Barbara Francisca (křest pravděpodobně 8. 9. 1721); dalšími dcerami byly Maria Carolina a Maria Ludovica, které v letech 1722–1725 v Preichau kmotrovaly.",
+      "Dne 22. 5. 1742 je při sňatku své dcery Marie Anny Fridericy s Johannem Carlem von Unruh uveden jako dědičný pán na Rettkau. Dne 7. 5. 1744 je jako první kmotr stejně označen při křtu jejich syna ve farní knize Schabenau.",
+      "Roku 1714 byl v Krehlau kmotrem synovce Carla Wilhelma Vita.",
+      "4. 6. 1732 získal spolu s bratrancem Karlem Josefem český stav svobodných pánů. Obě jména a datum uvádí dobový repertář císařských písemností vratislavského vrchního úřadu.",
+      "Rettkau zůstalo „rodovým sídlem“ – ještě roku 1792 se jeho vnučka, kanovnice Maria Josepha svobodná paní von Giller, psala „z dědova rodového sídla Rettkau“.",
+      "Z jeho linie pocházejí svobodní páni z Gillernů na Polnisch-Gandau u Vratislavi.",
+      "Nejspíš on je „Perill. Joannes de Giller eques, Silesius, Preichensis“, zapsaný na olomoucké univerzitě 17.–18. 12. 1698 (Matrika olomoucké univerzity, edice 2023).",
+      "Podle J. P. Cerroniho (MZA Brno, G 12, Cerr I, č. 39, fol. 182r) sloužil jako kornet u falckraběcích kyrysníků (Pfalzgraf Curassier), poté 10 let jako poručík a rytmistr v taženích v Uhrách a v Říši, odešel ze služby a stal se slezským deputátem hlohovského knížectví; roku 1724 držel rod v Hlohovsku královská léna Ratkau, podíl Heydmost (Priedemost?) a les Petersheyden. Povýšen společně s bratrancem Karlem Josefem (4. 4. 1724 – 4. 7. 1732 český svobodný pán; Cerroni je omylem řadí jako bratry)."
+     ],
+     "vztahy": [
+      {
+       "vztah": "otec",
+       "osoba": "christoph-heinrich-von-giller-christophorus-henricus-1646"
+      },
+      {
+       "vztah": "bratr",
+       "osoba": "karl-heinrich-von-giller-carl-heinrich-1686"
+      },
+      {
+       "vztah": "bratr",
+       "profil": "franz_joseph"
+      },
+      {
+       "vztah": "syn",
+       "profil": "joseph_anton"
+      },
+      {
+       "vztah": "bratranec",
+       "profil": "karel_josef"
+      },
+      {
+       "vztah": "synovec",
+       "osoba": "maximilian-z-gillernu-1719"
+      }
+     ],
+     "zdroje": [
+      {
+       "nazev": "Křty Preichau 1696–1750 (katolická matrika, FamilySearch, film 8218293)"
+      },
+      {
+       "nazev": "Křty Krehlau 1707–1736 (katolická matrika, FamilySearch, film 8244728)",
+       "odkaz": "https://www.familysearch.org/search/catalog/koha:357669"
+      },
+      {
+       "nazev": "Gotha – Freiherrliche Häuser 1884, s. 275–277",
+       "odkaz": "https://sbc.org.pl/Content/859298/i635235-1884-00-0001.pdf#page=302"
+      },
+      {
+       "nazev": "J. Sinapius, Des Schlesischen Adels anderer Theil (1728), s. 641",
+       "odkaz": "https://archive.org/details/11852987bsb/page/n644/mode/1up"
+      },
+      {
+       "nazev": "F. A. Zimmermann, Beyträge zur Beschreibung von Schlesien, sv. 8 (1789)",
+       "odkaz": "https://archive.org/details/10014531bsb"
+      },
+      {
+       "nazev": "Schlesische Provinzialblätter, sv. 15 (1792)",
+       "odkaz": "https://archive.org/details/bub_gb_bZABAAAAYAAJ"
+      },
+      {
+       "nazev": "Matrika olomoucké univerzity, edice s. 256, č. 7680",
+       "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf#page=256"
+      },
+      {
+       "nazev": "MZA Brno, fond Cerroniho sbírka (NAD 604, G 12), Cerr I, č. 39, kart. 40, fol. 182r–182v (heslo „v. Giller Freyherrn“)",
+       "odkaz": "https://www.mza.cz/aron/apu/e17e5163-d907-47f8-b9a3-5f12a1ecb825"
+      },
+      {
+       "nazev": "Stínava D 1492, 26. 11. 1715 – Johann Christoph z Gilleru a Valentin Scholtz společně svědky ve Stínavě",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H388-V?lang=en&i=235"
+      },
+      {
+       "nazev": "Stínava D 1492, 11. 7. 1724 – Johann Christoph z Gilleru, hejtman v Preichau, svědkem ve Stínavě",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H386-X?lang=en&i=240"
+      }
+     ],
+     "zaznamy": [
+      "j_1732_vratislav_gillern_baroni_repertar",
+      "n_1705_preichau_giller_kmotr",
+      "n_1683_giller_johann_christoph",
+      "o_1714_giller_klinge",
+      "o_1723_preichau_svedci_giller",
+      "o_1742_rettkau_friderica_giller_unruh",
+      "n_1718_preichau_maria_anna_friderica",
+      "n_1721_preichau_maria_barbara_francisca",
+      "n_1744_schabenau_unruh_johann_anton",
+      "j_1800_cerroni_giller_fol182r_a",
+      "j_1800_cerroni_giller_fol182r_b",
+      "o_1715_stinava_giller_scholtz",
+      "o_1724_stinava_reissner_hoffmann"
+     ]
     },
     "joseph_anton": {
       "jmeno": "Joseph Anton z Gillernů",
@@ -4826,31 +4838,77 @@
       ]
     },
     "johann_bernhard_nerlich_stinava": {
-      "jmeno": "Johann Bernhard Nerlich ze Stínavy",
-      "roky": "† pohřben 5. 2. 1741 ve věku 59 let",
-      "stav": "doc",
-      "vazba": "Otec Johanny Susanny Nerlichové ze Stínavy. Její totožnost s Maximiliánovou manželkou je otevřená.",
-      "fakta": [
-        "Při křtu dcery Charloty Juliany 17. 9. 1722 je uváděn jako radní a císařský výběrčí cla. Manželka je zapsána jako Johanna Susanna.",
-        "Dne 15. 8. 1728 byla pokřtěna jeho dcera Josefa Rozálie. U matky Johanny Susanny je uvedeno rodné příjmení Schl[…]schin (?), jeho úplné čtení potřebuje další doklad.",
-        "Josefa Rozálie byla pohřbena 18. 8. 1728 ve věku čtyř dnů. Otec byl pohřben ve Stínavě 5. 2. 1741 ve věku 59 let.",
-        "Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Otcem Johanny Nerlichové pokřtěné 5. 1. 1724 byl radní Johann Georg."
-      ],
-      "zaznamy": [
-        "z_1741_stinava_nerlich_johann_bernhard",
-        "n_1728_stinava_nerlich_josepha_rosalia",
-        "z_1728_stinava_nerlich_josepha_rosalia"
-      ],
-      "zdroje": [
-        {
-          "nazev": "Stínava D 1492, s. 239, 18. 3. 1744 – Johanna, pozůstalá dcera radního",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZN-J"
-        },
-        {
-          "nazev": "Stínava D 1492, s. 32, 5. 1. 1724 – Johanna, dcera Johanna Georga Nerlicha",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38N-D?lang=en&i=162"
-        }
-      ]
+     "jmeno": "Johann Bernhard Nerlich ze Stínavy",
+     "roky": "† pohřben 5. 2. 1741 ve věku 59 let",
+     "stav": "doc",
+     "vazba": "Otec Johanny Susanny Nerlichové ze Stínavy. Její totožnost s Maximiliánovou manželkou je otevřená.",
+     "fakta": [
+      "Dne 24. 10. 1713 se ve Stínavě oženil s Johannou Susannou, dcerou chirurga Eliase Rakunského (?). Ženich je v oddavkách licentát obojího práva, městský soudní aktuár a manželský syn Johanna Georga Nerlicha, nejstaršího radního ve Volově.",
+      "Ve Stínavě roku 1717 svědčil jako radní s Valentinem Scholtzem. Roku 1721 je doložen jako radní i císařský výběrčí cla, roku 1723 opět svědčil společně se Scholtzem.",
+      "Při křtu dcery Charloty Juliany 17. 9. 1722 je uváděn jako radní a císařský výběrčí cla. Manželka je zapsána jako Johanna Susanna.",
+      "Dne 15. 8. 1728 byla pokřtěna jeho dcera Josefa Rozálie. U matky Johanny Susanny je uvedeno rodné příjmení Schl[…]schin (?), jeho úplné čtení potřebuje další doklad.",
+      "Josefa Rozálie byla pohřbena 18. 8. 1728 ve věku čtyř dnů. Otec byl pohřben ve Stínavě 5. 2. 1741 ve věku 59 let.",
+      "Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Otcem Johanny Nerlichové pokřtěné 5. 1. 1724 byl radní Johann Georg."
+     ],
+     "zaznamy": [
+      "z_1741_stinava_nerlich_johann_bernhard",
+      "n_1728_stinava_nerlich_josepha_rosalia",
+      "z_1728_stinava_nerlich_josepha_rosalia",
+      "o_1713_stinava_nerlich_johanna_susanna",
+      "o_1717_stinava_buehl_schubert",
+      "o_1721_stinava_reichart_kraemer",
+      "o_1723_stinava_wittmann_lindauer"
+     ],
+     "zdroje": [
+      {
+       "nazev": "Stínava D 1492, s. 239, 18. 3. 1744 – Johanna, pozůstalá dcera radního",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZN-J"
+      },
+      {
+       "nazev": "Stínava D 1492, s. 32, 5. 1. 1724 – Johanna, dcera Johanna Georga Nerlicha",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38N-D?lang=en&i=162"
+      },
+      {
+       "nazev": "Stínava D 1492, 24. 10. 1713 – Oddavky Johanna Bernharda Nerlicha a Johanny Susanny ve Stínavě",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZG-M?lang=en&i=91"
+      },
+      {
+       "nazev": "Stínava D 1492, 22. 8. 1717 – Valentin Scholtz a Johann Bernhard Nerlich společně svědky ve Stínavě",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZV-8?lang=en&i=92"
+      },
+      {
+       "nazev": "Stínava D 1492, 6. 5. 1721 – Bernhard Nerlich je už roku 1721 stínavským radním a císařským výběrčím cla",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZJ-W?lang=en&i=94"
+      },
+      {
+       "nazev": "Stínava D 1492, 19. 10. 1723 – Valentin Scholtz a Johann Bernhard Nerlich znovu společně svědky ve Stínavě",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38Z-D?lang=en&i=239"
+      }
+     ]
+    },
+    "johann_georg_nerlich_volov": {
+     "jmeno": "Johann Georg Nerlich z Volova",
+     "krest": "Johann Georg",
+     "roky": "doložen roku 1713",
+     "stav": "doc",
+     "vazba": "Otec Johanna Bernharda Nerlicha ze Stínavy a děd kandidátky Johanny Susanny. Jeho vztah k hlohovským Nerlichům zůstává otevřený.",
+     "fakta": [
+      "Dne 24. 10. 1713 je ve Stínavě při sňatku syna Johanna Bernharda jmenován jako nejstarší radní v královském městě Volově.",
+      "Köllnerův popis volovského magistrátu roku 1726 uvádí stejně pojmenovaného nejstaršího radního. Ztotožnění s otcem druhé stínavské Johanny, pokřtěné roku 1724, vyžaduje samostatný doklad."
+     ],
+     "zaznamy": [
+      "o_1713_stinava_nerlich_johanna_susanna"
+     ],
+     "zdroje": [
+      {
+       "nazev": "Stínava D 1492, 24. 10. 1713 – Oddavky Johanna Bernharda Nerlicha a Johanny Susanny ve Stínavě",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZG-M?lang=en&i=91"
+      },
+      {
+       "nazev": "Köllner, Wolaviographia (1726), s. 554",
+       "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10010204_00568/full/full/0/default.jpg"
+      }
+     ]
     },
     "christian_st_1643": {
       "jmeno": "Christian Giller starší",

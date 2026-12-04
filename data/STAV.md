@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Oddavky Nerlichových a stínavští svědci (č. 1624–1628)
+
+- **Stínava 1713.** Nalezeny oddavky rodičů Johanny Susanny z 24. 10. 1713. Otcem ženicha Johanna Bernharda je Johann Georg Nerlich, nejstarší radní ve Volově. Nevěsta je dcerou chirurga Eliase. Jeho příjmení zatím čteme jako Rakunski (?).
+- **Styk rodin.** Valentin Scholtz svědčil ve Stínavě s Johannem Christophem z Gilleru (1715) i s Bernhardem Nerlichem (1717, 1723). Johann Christoph je při dalších oddavkách roku 1724 výslovně hejtmanem v Preichau. Příbuznost Johanna Georga s Johannem Adamem Nerlichem z Hlohova ani totožnost kandidátky s Annou Johannou doložené nejsou.
+- **Josef 1786.** Potvrzeny katalogové karty pro vikariát a konzistoř. Ohlášky ani jejich opis se nepodařilo otevřít. [Zpráva s přepisy, výřezy a stavem přístupu](badani/2026-12-04-nerlich-stinava-oddavky/README.md)
+
 ## ★ 4. 12. 2026 – Nezařazení, Oswald a Auguste (č. 1618–1623)
 
 - **Oswald.** Okraj křestního zápisu uvádí sňatek roku 1854. V sedmi katolických oddavkách Goldbergu tohoto roku není. Dál hledat místo svatby s Marií Lutze podle Dobberphulu z Gothy a Altwasseru. Rodiče Moritze zatím neznáme.

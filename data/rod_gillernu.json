@@ -2339,6 +2339,7 @@
       "stav": "doc",
       "vazba": "manžel Antonie von Nerlich. Rejstřík jejich sňatku jmenuje otce ženicha Josepha Antona z Gillernů.",
       "fakta": [
+        "Dobový tisk potvrzuje úmrtí ovdovělé Antonie rozené von Nerlich 18. 10. 1830 v Horním Hlohově v 72. roce života. To odpovídá přibližně roku narození 1759.",
         "Roku 1770 studoval v Lehnici devatenáctiletý Carl Joseph von Giller z Rettkau. Údaje velmi silně ukazují na syna Franze Josepha a Franzisky z Rettkau pokřtěného roku 1751. Ztotožnění s pozdějším manželem Antonie von Nerlich zůstává otevřené.",
         "Rejstřík sňatku z roku 1785 jmenuje jako otce ženicha Josepha Antona a ženichovi připisuje 40 let, tedy narození kolem roku 1745. Věk 73 let uváděný při úmrtí ukazuje na narození kolem roku 1751.",
         "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Úloha místa na těchto stranách není označena. Oba letopočty odpovídají věkům snoubenců ve sňatkovém indexu a mohly z nich být vypočteny.",
@@ -2382,6 +2383,7 @@
         }
       ],
       "zaznamy": [
+        "z_1830_ober_glogau_gillern_antonia_nerlich_tisk",
         "j_1770_liegnitz_giller_carl_joseph_akademie"
       ]
     },
@@ -6167,11 +6169,13 @@
       "stav": "doc",
       "vazba": "Dcera nejmenovaného majora von Gillern. V Lehnici jsou doloženy dvě blízké stopy ke jménu Sophie. Totožnost s dívkou z indexu 1797 nebo z oznámení 1798 zůstává otevřená.",
       "fakta": [
+        "Dne 23. 10. 1821 se v Lehnici narodila Adelgunde Christiane Mathilde Emilie Ottilie manželce poručíka von König rozené von Gillern. [úsudek] Místo, příjmení a hodnost odpovídají Sophiiným oddavkám z roku 1818. Přesná křestní jména rodičů může určit matriční křest.",
         "Dne 20. 1. 1818 se v Lehnici oženil poručík von König se Sophií, dcerou majora von Gillern, podle dobového oznámení.",
         "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují.",
         "Dobový tisk vede Sophii Amal. Fridr. narozenou 21. 4. 1798 v Lehnici v rodině kapitána von Gillern a jeho ženy rozené von Rochow. Jde o druhou kandidátku vedle Sophie Ernestiny Friederiky z rejstříku roku 1797. Obě stopy čekají na ověření originálními zápisy."
       ],
       "zaznamy": [
+        "n_1821_liegnitz_koenig_adelgunde_tisk",
         "o_1818_liegnitz_gillern_sophie_von_koenig",
         "n_1798_liegnitz_gillern_sophie_amalie_friederike"
       ]
@@ -6197,12 +6201,15 @@
       "stav": "doc",
       "vazba": "Slezský baron doložený v Rosnochau. Příbuznost s hlavním kmenem ani s Oswaldem dosud nebyla doložena.",
       "fakta": [
+        "Dobový tisk uvádí rodinu poručíka barona von Gillern v Horních Marklowicích při narození dvou synů 4. 6. 1819 a 19. 5. 1823. Jména synů chybějí. Místo, titul, hodnost i návaznost na sňatek podporují, že jde o domácnost Josepha a Charlotty von Winkler.",
         "Dne 30. 6. 1818 se v Rosnochau oženil baron Joseph von Gillern, poručík a rytíř, s Charlottou von Winkler. Otec nevěsty byl úřední rada, okresní policejní komisař a dědičný pán na Rosnochau.",
         "Knieho soupis vydaný roku 1830 jmenuje Josepha jako držitele Horních Marklowic. Soud za panství spravoval justiciár Ranoschek v Loslau. Soupis vydaný v Opolí roku 1819 ještě jmenuje zemského radu von Birkhahna. Novodobý přehled klade převod na Josepha do roku 1818 a roku 1837 uvádí Theodora von Garnier. Knieho vydání 1845 uvádí nabytí statku podplukovníkem Stöckelem roku 1843. Převody mezi jednotlivými držiteli čekají na listiny.",
         "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa.",
         "Knie uvádí pro Horní Marklowice katolický kostel v Dolních Marklowicích, který byl filiálkou farnosti Loslau. Katolický křestní prvopis od 1822 je evidován v Katovicích, veřejné duplikáty začínají roku 1842."
       ],
       "zaznamy": [
+        "n_1819_ober_marklowitz_gillern_syn_tisk",
+        "n_1823_ober_marklowitz_gillern_syn_tisk",
         "o_1818_rosnochau_gillern_joseph_von_winkler",
         "j_1830_ober_marklowitz_gillern_joseph"
       ],
@@ -7154,6 +7161,152 @@
         }
       ]
     },
+    "friedr_gottliebe_sophie_carol_von_koenig": {
+      "jmeno": "Friedr. Gottliebe Sophie Carol. von Gillern, rozená von König",
+      "roky": "× 15. 10. 1817 Vratislav, pravděpodobně † 9. 7. 1830 Klinkenhaus",
+      "stav": "doc",
+      "vazba": "První manželka Carla Friedricha Wilhelma. Ztotožnění se zemřelou v Klinkenhausu vychází z rodného jména a vojenského útvaru manžela.",
+      "fakta": [
+        "Manželce poručíka 1. kyrysnického pluku von Gillern, rozené von König, se ve Vratislavi narodila dcera Frd. Wilh. Ottilie.",
+        "V Klinkenhausu u Reichenbachu zemřela ve věku 32 let žena nadporučíka von Gillern od 1. kyrysnického pluku, rozená von König."
+      ],
+      "zaznamy": [
+        "o_1817_breslau_gillern_carl_von_koenig",
+        "n_1818_breslau_gillern_august_friedrich_wilhelm_tisk",
+        "n_1820_breslau_gillern_friederike_wilhelmine_ottilie_tisk",
+        "z_1830_klinkenhaus_koenig_gillern_manzelka_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "profil": "carl_friedrich_wilhelm_lehnice"
+        }
+      ]
+    },
+    "august_friedrich_wilhelm_gillern_breslau": {
+      "jmeno": "Aug. Friedr. Wilh. von Gillern",
+      "roky": "* 3. 8. 1818 Vratislav",
+      "stav": "doc",
+      "vazba": "Pravděpodobný syn Carla Friedricha Wilhelma a jeho první manželky. Tisk uvádí u otce hodnost a útvar.",
+      "fakta": [
+        "Ve Vratislavi se baronce von Gillern, manželce poručíka 1. kyrysnického pluku, narodil syn Aug. Friedr. Wilh. Útvar a město odpovídají Carlu Friedrichu Wilhelmovi z oddavek roku 1817."
+      ],
+      "zaznamy": [
+        "n_1818_breslau_gillern_august_friedrich_wilhelm_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný otec",
+          "profil": "carl_friedrich_wilhelm_lehnice"
+        },
+        {
+          "vztah": "pravděpodobná matka",
+          "profil": "friedr_gottliebe_sophie_carol_von_koenig"
+        }
+      ]
+    },
+    "friederike_wilhelmine_ottilie_gillern_breslau": {
+      "jmeno": "Frd. Wilh. Ottilie von Gillern",
+      "roky": "* 21. 12. 1820 Vratislav",
+      "stav": "doc",
+      "vazba": "Pravděpodobná dcera Carla Friedricha Wilhelma a jeho první manželky rozené von König.",
+      "fakta": [
+        "Manželce poručíka 1. kyrysnického pluku von Gillern, rozené von König, se ve Vratislavi narodila dcera Frd. Wilh. Ottilie."
+      ],
+      "zaznamy": [
+        "n_1820_breslau_gillern_friederike_wilhelmine_ottilie_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný otec",
+          "profil": "carl_friedrich_wilhelm_lehnice"
+        },
+        {
+          "vztah": "pravděpodobná matka",
+          "profil": "friedr_gottliebe_sophie_carol_von_koenig"
+        }
+      ]
+    },
+    "adelgunde_von_koenig_liegnitz": {
+      "jmeno": "Adelgunde Christiane Mathilde Emilie Ottilie von König",
+      "roky": "* 23. 10. 1821 Lehnice",
+      "stav": "doc",
+      "vazba": "Pravděpodobná dcera Sophie rozené von Gillern, provdané v Lehnici roku 1818. Tisk při narození neuvádí křestní jména rodičů.",
+      "fakta": [
+        "V Lehnici se manželce poručíka von König rozené von Gillern narodila dcera Adelgunde Christiane Mathilde Emilie Ottilie."
+      ],
+      "zaznamy": [
+        "n_1821_liegnitz_koenig_adelgunde_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobná matka",
+          "profil": "sophie_liegnitz_von_koenig"
+        }
+      ]
+    },
+    "caroline_auguste_gillern_arnold": {
+      "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
+      "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
+      "stav": "doc",
+      "vazba": "Manželka vládního sekretáře a nadporučíka ve výslužbě Arnolda. Rodiče dosud neurčeni.",
+      "fakta": [
+        "Ve Vratislavi zemřela Caroline Auguste rozená von Gillern v 39. roce života. Manžel Arnold byl nadporučík ve výslužbě a vládní sekretář.",
+        "Podle kombinace příjmení, místa, hodnosti a úřadu manžela velmi pravděpodobně matka Clary Emilie Leopold., narozené 17. 5. 1825."
+      ],
+      "zaznamy": [
+        "z_1827_breslau_arnold_caroline_auguste_gillern_tisk",
+        "n_1825_breslau_arnold_clara_emilie_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobná dcera",
+          "profil": "clara_emilie_leopold_arnold"
+        }
+      ]
+    },
+    "clara_emilie_leopold_arnold": {
+      "jmeno": "Clara Emilie Leopold. Arnoldová",
+      "roky": "* 17. 5. 1825 Vratislav",
+      "stav": "doc",
+      "vazba": "Dcera Arnolda a ženy rozené von Gillern. Přiřazení ke Caroline Auguste je velmi pravděpodobné.",
+      "fakta": [
+        "Manželce vratislavského vládního sekretáře a nadporučíka ve výslužbě Arnolda, rozené von Gillern, se narodila dcera Clara Emilie Leopold."
+      ],
+      "zaznamy": [
+        "n_1825_breslau_arnold_clara_emilie_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobná matka",
+          "profil": "caroline_auguste_gillern_arnold"
+        }
+      ]
+    },
+    "woyciechowsky_gillern_otmuchow": {
+      "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
+      "roky": "doložena 21. 3. 1820 v Otmuchově",
+      "stav": "doc",
+      "vazba": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dcery neznámá.",
+      "fakta": [
+        "Paní von Woyciechowsky rozené svobodné paní von Gillern se v Otmuchově narodila dcera. Manžel je uveden jako kapitán ve výslužbě."
+      ],
+      "zaznamy": [
+        "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk"
+      ]
+    },
+    "eleonore_gillern_breslau_vdova": {
+      "jmeno": "Eleonore Gillernová",
+      "roky": "asi * 1746/1747, † 18. 1. 1828 Vratislav",
+      "stav": "doc",
+      "vazba": "Vdova po vratislavském truhlářském mistru. Rodiště, rodné příjmení a jméno manžela neznámé.",
+      "fakta": [
+        "Eleonore Gillernová, vdova po truhlářském mistru, zemřela ve Vratislavi ve věku 81 let."
+      ],
+      "zaznamy": [
+        "z_1828_breslau_gillern_eleonore_tisk"
+      ]
+    },
     "carl_friedrich_wilhelm_lehnice": {
       "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
       "krest": "Carl Friedrich Wilhelm",
@@ -7161,6 +7314,8 @@
       "stav": "doc",
       "vazba": "Oswaldův pravděpodobný stejnojmenný kmotr. Příbuzenský vztah k jeho otci Moritzovi zůstává otevřený.",
       "fakta": [
+        "Ve Vratislavi se 3. 8. 1818 narodil Aug. Friedr. Wilh. baronce von Gillern, manželce poručíka 1. kyrysnického pluku. Dne 21. 12. 1820 se důstojnické manželce rozené von König téhož pluku ve Vratislavi narodila Frd. Wilh. Ottilie. [úsudek] Oba záznamy odpovídají Carlově domácnosti.",
+        "Dne 9. 7. 1830 zemřela v Klinkenhausu u Reichenbachu 32letá manželka nadporučíka von Gillern z 1. kyrysnického pluku, rozená von König. [úsudek] Údaje odpovídají první manželce Carla Friedricha Wilhelma.",
         "Ročenka 1819 uvádí u vratislavských slezských kyrysníků podporučíka von Gillern. Podle pluku a hodnosti jde pravděpodobně o ženicha z roku 1817. Současný stejnojmenný rytmistr v magdeburském pluku představuje druhého Gillerna.",
         "Dne 15. 10. 1817 se podle dobového tisku oženil ve Vratislavi se slečnou Friedr. Gottliebe Sophie Carol. von König. Byl podporučíkem slezského kyrysnického pluku prince Friedricha Pruského. Tisk neuvádí kostel ani rodiče.",
         "Podporučík baron von Gillern z 1. kyrysnického pluku je roku 1828 přidělen k olešnické zeměbraně. Ročenky 1829 a 1830 uvádějí u vratislavského pluku nadporučíka tohoto příjmení ve 3. eskadroně. [úsudek] Pluk a hodnost podporují totožnost s ženichem z roku 1817.",
@@ -7168,6 +7323,9 @@
         "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova. Křest a rodiče ještě čekají na vlastní obrazový doklad."
       ],
       "zaznamy": [
+        "n_1818_breslau_gillern_august_friedrich_wilhelm_tisk",
+        "n_1820_breslau_gillern_friederike_wilhelmine_ottilie_tisk",
+        "z_1830_klinkenhaus_koenig_gillern_manzelka_tisk",
         "j_1819_breslau_gillern_podporucik",
         "o_1817_breslau_gillern_carl_von_koenig",
         "n_1828_goldberg_giller_oswald",
@@ -8615,6 +8773,36 @@
         "text": null,
         "uzly": [
           {
+            "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
+            "stav": "doc",
+            "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
+            "pozn": "Manželka vládního sekretáře a nadporučíka ve výslužbě Arnolda. Rodiče dosud neurčeni.",
+            "profil": "caroline_auguste_gillern_arnold",
+            "deti": [
+              {
+                "jmeno": "Clara Emilie Leopold. Arnoldová",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 17. 5. 1825 Vratislav",
+                "profil": "clara_emilie_leopold_arnold"
+              }
+            ]
+          },
+          {
+            "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
+            "stav": "doc",
+            "roky": "doložena 21. 3. 1820 v Otmuchově",
+            "pozn": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dcery neznámá.",
+            "profil": "woyciechowsky_gillern_otmuchow"
+          },
+          {
+            "jmeno": "Eleonore Gillernová",
+            "stav": "doc",
+            "roky": "asi * 1746/1747, † 18. 1. 1828 Vratislav",
+            "pozn": "Vdova po vratislavském truhlářském mistru. Rodiště, rodné příjmení a jméno manžela neznámé.",
+            "profil": "eleonore_gillern_breslau_vdova"
+          },
+          {
             "jmeno": "František Mikuláš (Franz Niklas) svobodný pán z Gillernů",
             "stav": "lit",
             "roky": "doložen 1703–1713",
@@ -8627,16 +8815,41 @@
             "stav": "doc",
             "roky": "× 20. 1. 1818 Lehnice",
             "manzel": "Poručík von König",
-            "pozn": "Otec byl major von Gillern. Jeho křestní jméno a vazba ke kmotrovi Oswalda čekají na ověření.",
-            "profil": "sophie_liegnitz_von_koenig"
+            "pozn": "Otec byl major von Gillern. Pravděpodobná dcera Adelgunde se narodila roku 1821 v Lehnici.",
+            "profil": "sophie_liegnitz_von_koenig",
+            "deti": [
+              {
+                "jmeno": "Adelgunde Christiane Mathilde Emilie Ottilie von König",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 23. 10. 1821 Lehnice",
+                "profil": "adelgunde_von_koenig_liegnitz"
+              }
+            ]
           },
           {
             "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
             "stav": "doc",
             "roky": "× 30. 6. 1818 Rosnochau",
             "manzel": "Charlotte von Winkler",
-            "pozn": "Poručík a rytíř. Podle historiografie držitel Horních Marklowic od roku 1818.",
-            "profil": "joseph_rosnochau_marklowice"
+            "pozn": "Baron poručík. Domácnost v Horních Marklowicích je doložená v letech 1819 a 1823.",
+            "profil": "joseph_rosnochau_marklowice",
+            "deti": [
+              {
+                "jmeno": "Nejmenovaný syn von Gillern",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 4. 6. 1819 Horní Marklowice",
+                "profil": "joseph_rosnochau_marklowice"
+              },
+              {
+                "jmeno": "Nejmenovaný syn von Gillern",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 19. 5. 1823 Horní Marklowice",
+                "profil": "joseph_rosnochau_marklowice"
+              }
+            ]
           },
           {
             "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",
@@ -8814,7 +9027,23 @@
             "roky": "× 15. 10. 1817 Vratislav, pravděpodobně lehnický kmotr 1828",
             "manzel": "Friedr. Gottliebe Sophie Carol. von König",
             "pozn": "Samostatný profil. Pravděpodobný syn Friedricha Wilhelma podle starší rešerše. Vztah k Moritzovi a přesná filiace čekají na doklad.",
-            "profil": "carl_friedrich_wilhelm_lehnice"
+            "profil": "carl_friedrich_wilhelm_lehnice",
+            "deti": [
+              {
+                "jmeno": "Aug. Friedr. Wilh. von Gillern",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 3. 8. 1818 Vratislav",
+                "profil": "august_friedrich_wilhelm_gillern_breslau"
+              },
+              {
+                "jmeno": "Frd. Wilh. Ottilie von Gillern",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 21. 12. 1820 Vratislav",
+                "profil": "friederike_wilhelmine_ottilie_gillern_breslau"
+              }
+            ]
           },
           {
             "jmeno": "Maria Anna von Gillern, abatyše Dominika",

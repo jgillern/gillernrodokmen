@@ -7173,5 +7173,137 @@
     ],
     "status": "ok",
     "note": "Vyznačen zápis v dobovém tisku."
-  }
+  },
+ "n_1818_breslau_gillern_august_friedrich_wilhelm_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.631,
+    0.965,
+    0.804
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "n_1819_ober_marklowitz_gillern_syn_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.6,
+    0.965,
+    0.739
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.438,
+    0.965,
+    0.786
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "n_1820_breslau_gillern_friederike_wilhelmine_ottilie_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.297,
+    0.965,
+    0.523
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "n_1821_liegnitz_koenig_adelgunde_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.257,
+    0.965,
+    0.565
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "n_1823_ober_marklowitz_gillern_syn_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.437,
+    0.965,
+    0.714
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "n_1825_breslau_arnold_clara_emilie_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.493,
+    0.965,
+    0.77
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "z_1827_breslau_arnold_caroline_auguste_gillern_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.234,
+    0.965,
+    0.599
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "z_1828_breslau_gillern_eleonore_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.681,
+    0.965,
+    0.812
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "z_1830_klinkenhaus_koenig_gillern_manzelka_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.308,
+    0.965,
+    0.64
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ },
+ "z_1830_ober_glogau_gillern_antonia_nerlich_tisk": {
+  "boxes": [
+   [
+    0.029,
+    0.371,
+    0.965,
+    0.594
+   ]
+  ],
+  "status": "ok",
+  "note": "Relevantní řádky v dobovém oznámení."
+ }
 }

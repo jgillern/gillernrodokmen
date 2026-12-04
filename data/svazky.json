@@ -2468,5 +2468,33 @@
   "svazek": "Novotného výpisy z urbáře panství Šternberk z roku 1664, 45 snímků",
   "popis": "K předloze sn. 2. Roudno od sn. 31l, Karlovec od sn. 34r. Drathütte a Nová Pláň na sn. 35r. Předloha Zemský archiv v Opavě, Velkostatek Šternberk, inv. 49.",
   "url": "https://www.mza.cz/aron/apu/8bc4ff8d-590c-4b82-addd-f569f736debd"
+ },
+ "mob_adressbuch_breslau_1835": {
+  "archiv": "Martin-Opitz-Bibliothek, Herne, 0000870-1835",
+  "portal": "Digitale Bibliothek der Martin-Opitz-Bibliothek",
+  "svazek": "Friedrich Mehwald, Adress-Buch der Haupt- und Residenz-Stadt Breslau, 1835",
+  "popis": "306 snímků. Vojenské osoby, sl. 235–236 na sn. 120. Obyvatelé bez určitého zaměstnání, sl. 603–604 na sn. 267.",
+  "url": "https://digital.martin-opitz-bibliothek.de/resolver/0000870-1835"
+ },
+ "tisk_provinzialblaetter_1832_07": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "ŚBC",
+  "svazek": "Schlesische Provinzialblätter, sv. 96, červenec 1832",
+  "popis": "Vojenská personální oznámení, s. 61–62.",
+  "url": "https://sbc.org.pl/Content/22335/PDF/i4002-1832-07-0001.pdf"
+ },
+ "sbc_rang_preussen_1826": {
+  "archiv": "Śląska Biblioteka Cyfrowa, objekt 368650",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1826",
+  "popis": "Vratislavské oddíly střelců na s. 107, PDF sn. 117.",
+  "url": "https://sbc.org.pl/Content/368650/PDF/rl-1826-00-0001.pdf"
+ },
+ "tisk_breslauer_zeitung_1837_168": {
+  "archiv": "Śląska Biblioteka Cyfrowa, objekt 712738",
+  "portal": "ŚBC",
+  "svazek": "Breslauer Zeitung, č. 168 z 21. července 1837 a příloha",
+  "popis": "Úmrtní oznámení v příloze na s. 1219, PDF sn. 5.",
+  "url": "https://sbc.org.pl/Content/712738/PDF/iv352191-1837-168-0001.pdf"
  }
 }

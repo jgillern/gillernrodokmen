@@ -1134,6 +1134,10 @@
           "profil": "moritz_eduard"
         },
         {
+          "vztah": "poručík uvedený u kmotrů",
+          "profil": "carl_friedrich_wilhelm_lehnice"
+        },
+        {
           "vztah": "syn",
           "profil": "arthur_gillern"
         },
@@ -1731,6 +1735,10 @@
         {
           "vztah": "příbuzný a dědic Koryčan",
           "profil": "kristian"
+        },
+        {
+          "vztah": "rodina, v níž kmotroval",
+          "profil": "franz_joseph_rettkau_osteschau"
         }
       ],
       "zdroje": [
@@ -6434,6 +6442,95 @@
         "j_1715_liegnitz_giller_carl_akademie"
       ]
     },
+    "franz_joseph_rettkau_osteschau": {
+      "jmeno": "Franz Joseph svobodný pán von Giller z Rettkau",
+      "krest": "Franz Joseph",
+      "roky": "doložen 1750–1754 v Rettkau",
+      "stav": "doc",
+      "vazba": "Manžel Marie Franciscy rozené hraběnky von Osteschau. Pět křtů v Hochkirchu dokládá jejich domácnost v Rettkau.",
+      "fakta": [
+        "V letech 1750–1754 dali pokřtít Marii Barboru Josefu Jáchymu, Carla Josepha, Johanna Christopha, Ernsta Wilhelma a Leopolda Antonia. Tři křty jmenují otce jako Franze Josepha, jeden jako Josepha a jeden jen podle titulu a sídla. U matky se opakuje rodné příjmení von Ostischau či von Osteschau.",
+        "Při křtu Ernsta Wilhelma jsou kmotry Karel Josef z Koryčan a jeho manželka rozená Fellner. Matrika neuvádí jejich příbuzenský stupeň k rodičům.",
+        "Joseph Anton je doložen na Rettkau a podílu Priedemostu jako kmotr roku 1751 a v lenní tabulce roku 1752. Případná totožnost s otcem z rettkauských křtů čeká na doklad.",
+        "Marie Franziska rozená von Osteschau je roku 1765 uváděna jako vdova v Priedemostu. Totožnost s rettkauskou matkou je podle jména a místní návaznosti pravděpodobná."
+      ],
+      "zaznamy": [
+        "n_1750_rettkau_maria_barbara_giller",
+        "n_1751_rettkau_carl_joseph_giller",
+        "n_1752_rettkau_giller_johann_christoph",
+        "n_1753_rettkau_giller_ernst_wilhelm",
+        "n_1754_rettkau_giller_leopold_antonius"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manželka",
+          "text": "Marie Francisca hraběnka von Osteschau"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_barbara_rettkau_1750"
+        },
+        {
+          "vztah": "syn",
+          "profil": "carl_joseph_rettkau_1751"
+        },
+        {
+          "vztah": "velmi pravděpodobný syn, pozdější pán na Kulmikau",
+          "profil": "johann_christoph_kulmikau"
+        },
+        {
+          "vztah": "syn",
+          "profil": "ernst_wilhelm_rettkau_1753"
+        },
+        {
+          "vztah": "syn",
+          "profil": "leopold_rettkau_1775"
+        },
+        {
+          "vztah": "kmotr syna Ernsta Wilhelma",
+          "profil": "karel_josef"
+        }
+      ]
+    },
+    "maria_barbara_rettkau_1750": {
+      "jmeno": "Maria Barbara Josepha Joachima von Giller",
+      "krest": "Maria Barbara Josepha Joachima",
+      "roky": "křest 20. 3. 1750 Hochkirch",
+      "stav": "doc",
+      "vazba": "Dcera Franze Josepha von Giller a Marie Franciscy rozené von Osteschau z Rettkau.",
+      "fakta": [
+        "Pokřtěna jako novorozená dcera pána na Rettkau. Mezi kmotry byl dospělý baron Carl Joseph von Giller, tehdy ve Vídni."
+      ],
+      "zaznamy": [
+        "n_1750_rettkau_maria_barbara_giller"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "franz_joseph_rettkau_osteschau"
+        }
+      ]
+    },
+    "carl_joseph_rettkau_1751": {
+      "jmeno": "Carl Joseph svobodný pán von Giller z Rettkau",
+      "krest": "Carolus Josephus Maria Nicolaus Franciscus Ignatius Joachimus",
+      "roky": "křest 21. 3. 1751 Hochkirch",
+      "stav": "doc",
+      "vazba": "Syn Franze Josepha von Giller a Marie Franciscy rozené von Osteschau.",
+      "fakta": [
+        "Pokřtěn jako novorozený syn pána na Rettkau. Kmotrem byl dospělý jmenovec Carl Joseph von Giller.",
+        "Totožnost s dvouletým Carlem z lenní tabulky 1752 nebo s ženichem Antonie von Nerlich z roku 1785 zůstává otevřená. Oba další prameny uvádějí jako otce Josepha Antona."
+      ],
+      "zaznamy": [
+        "n_1751_rettkau_carl_joseph_giller"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "franz_joseph_rettkau_osteschau"
+        }
+      ]
+    },
     "leopold_rettkau_1775": {
       "jmeno": "Leopold Antonius svobodný pán von Giller z Rettkau",
       "roky": "křest 30. 5. 1754 Hochkirch; lehnická akademie pravděpodobně 1775–1778",
@@ -6450,6 +6547,10 @@
       ],
       "krest": "Leopoldus Antonius Josephus Maria Nicolaus Nepomuceni Franciscus de Paula Maximianus",
       "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "franz_joseph_rettkau_osteschau"
+        },
         {
           "vztah": "bratr",
           "profil": "ernst_wilhelm_rettkau_1753"
@@ -6476,7 +6577,7 @@
       "vazba": "Držitel Kulmikau, velmi pravděpodobně z rettkauské rodiny Josepha a Franciscy von Osteschau. Příbuznost s hlavním kmenem zůstává otevřená.",
       "fakta": [
         "Svatba Augusty s lehnickým lékařem Haynem 28. 5. 1804 v Kulmikau dává jméno dceři zdejšího barona. Jméno držitele Johanna Christopha doplňuje jeho úmrtní oznámení z června téhož roku. Oznámení z roku 1809 jmenuje Haynovou a jejího bratra Leopolda jako pozůstalé po baronovi na Kulmikau.",
-        "V témže domě a u téže matky jsou nově doloženy křty Ernsta Wilhelma roku 1753 a Leopolda Antonia roku 1754. Kmotrovství Karla Josefa a jeho manželky rozené Fellner je doložené roku 1753. U křtu Leopolda je otec výslovně Franz Joseph, stejně jako v letech 1750 a 1751.",
+        "Do téže domácnosti v Rettkau patří křty Marie Barbory roku 1750, Carla Josepha roku 1751, Ernsta Wilhelma roku 1753 a Leopolda Antonia roku 1754. Kmotrovství Karla Josefa a jeho manželky rozené Fellner je doložené roku 1753. Ve třech křtech je otec výslovně Franz Joseph.",
         "V Rettkau byl 5. 6. 1752 pokřtěn Johann Christoph Joseph Maria Ernestus Nepomucenus Nicolaus Bonifacius Antonius, syn barona Josepha von Giller a Franciscy rozené von Ostischau. Jméno, datum a rodové sídlo dobře odpovídají žákovi v Lehnici a věku držitele Kulmikau při úmrtí roku 1804. Ztotožnění je velmi pravděpodobné.",
         "Lehnická rytířská akademie eviduje v letech 1766–1769 čtrnáctiletého katolíka „Joh. Frh. v. Giller“ z „Gretgau“ v Hlohovském knížectví. Uvádí Kleistův husarský pluk č. 1. Pravděpodobně jde o Rettkau a křtěnce z roku 1752.",
         "V listopadu 1793 zemřela nejmladší dcera barona von Gillern z Kulmikau, Johanne Augustine Barbara Caroline. Otcova křestní jména chybějí. Je možné, že byla dcerou Johanna Christopha.",
@@ -6506,6 +6607,10 @@
         "n_1754_rettkau_giller_leopold_antonius"
       ],
       "vztahy": [
+        {
+          "vztah": "velmi pravděpodobný otec",
+          "profil": "franz_joseph_rettkau_osteschau"
+        },
         {
           "vztah": "velmi pravděpodobná dcera",
           "profil": "giller_hayn_lehnice"
@@ -7565,6 +7670,10 @@
       ],
       "vztahy": [
         {
+          "vztah": "otec",
+          "profil": "franz_joseph_rettkau_osteschau"
+        },
+        {
           "vztah": "bratr",
           "profil": "leopold_rettkau_1775"
         },
@@ -7741,10 +7850,12 @@
       "stav": "doc",
       "vazba": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dcery neznámá.",
       "fakta": [
-        "Paní von Woyciechowsky rozené svobodné paní von Gillern se v Otmuchově narodila dcera. Manžel je uveden jako kapitán ve výslužbě."
+        "Paní von Woyciechowsky rozené svobodné paní von Gillern se v Otmuchově narodila dcera. Manžel je uveden jako kapitán ve výslužbě.",
+        "[úsudek] Kandidátem na manžela je kapitán ve výslužbě H. Woyciechowski, zemřelý 17. 7. 1837. Oznámení z Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželku ani Otmuchov zpráva nejmenuje."
       ],
       "zaznamy": [
-        "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk"
+        "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk",
+        "z_1837_breslau_woyciechowski_kapitan"
       ]
     },
     "eleonore_gillern_breslau_vdova": {
@@ -7766,6 +7877,8 @@
       "stav": "doc",
       "vazba": "Oswaldův pravděpodobný stejnojmenný kmotr. Příbuzenský vztah k jeho otci Moritzovi zůstává otevřený.",
       "fakta": [
+        "V červenci 1832 dobový tisk uvádí povýšení nadporučíka barona von Gillern od 1. kyrysnického pluku na rytmistra a velitele eskadrony. [úsudek] Navažuje na hodnost a útvar v ročenkách 1829 a 1830. Může tedy jít o rytmistra von Gillern na Kurzegasse 14a ve vratislavském adresáři 1835.",
+        "V témže adresáři je na Weidenstraße 14 nadporučík baron von Gillern u střelců. [úsudek] Od rytmistra u kyrysníků jej odlišují hodnost a zbraň. Pravděpodobným kandidátem je Dominikus von Gillern, pozdější velitel praporu slezských myslivců.",
         "Ve Vratislavi se 3. 8. 1818 narodil Aug. Friedr. Wilh. baronce von Gillern, manželce poručíka 1. kyrysnického pluku. Dne 21. 12. 1820 se důstojnické manželce rozené von König téhož pluku ve Vratislavi narodila Frd. Wilh. Ottilie. [úsudek] Oba záznamy odpovídají Carlově domácnosti.",
         "Dne 9. 7. 1830 zemřela v Klinkenhausu u Reichenbachu 32letá manželka nadporučíka von Gillern z 1. kyrysnického pluku, rozená von König. [úsudek] Údaje odpovídají první manželce Carla Friedricha Wilhelma.",
         "Ročenka 1819 uvádí u vratislavských slezských kyrysníků podporučíka von Gillern. Podle pluku a hodnosti jde pravděpodobně o ženicha z roku 1817. Současný stejnojmenný rytmistr v magdeburském pluku představuje druhého Gillerna.",
@@ -7775,6 +7888,9 @@
         "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova. Křest a rodiče ještě čekají na vlastní obrazový doklad."
       ],
       "zaznamy": [
+        "j_1832_breslau_gillern_povyseni_rytmistr",
+        "j_1835_breslau_gillern_adresar_rytmistr",
+        "j_1835_breslau_gillern_adresar_nadporucik",
         "n_1818_breslau_gillern_august_friedrich_wilhelm_tisk",
         "n_1820_breslau_gillern_friederike_wilhelmine_ottilie_tisk",
         "z_1830_klinkenhaus_koenig_gillern_manzelka_tisk",
@@ -7796,8 +7912,65 @@
           "profil": "friedrich_wilhelm_liegnitz"
         },
         {
-          "vztah": "otec kmotřence Oswalda",
-          "profil": "moritz_eduard"
+          "vztah": "křtěnec z Goldbergu (1828)",
+          "profil": "oswald_goldberg"
+        }
+      ]
+    },
+    "dominikus_gillern_breslau": {
+      "jmeno": "Dominikus svobodný pán von Gillern",
+      "krest": "Dominikus",
+      "roky": "Vratislav, doložen v literatuře 1853–1854",
+      "stav": "lit",
+      "vazba": "Podle životopisu jeho syna manžel Henrietty rozené Krügerové a otec pěvce Huga. Rodiče Dominika zatím neznáme.",
+      "fakta": [
+        "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854.",
+        "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí."
+      ],
+      "zdroje": [
+        {
+          "nazev": "Soupis velitelů 2. slezského praporu myslivců podle Güntera Wegnera",
+          "odkaz": "https://de.wikipedia.org/wiki/2._Schlesisches_J%C3%A4ger-Bataillon_Nr._6"
+        },
+        {
+          "nazev": "Austria-Forum, Hugo Krüger (Sänger)",
+          "odkaz": "https://austria-forum.org/af/AustriaWiki/Hugo_Kr%C3%BCger_%28S%C3%A4nger%29"
+        }
+      ],
+      "zaznamy": [
+        "j_1835_breslau_gillern_adresar_nadporucik",
+        "j_1826_breslau_gillern_strelci_pobocnik"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manželka podle životopisu syna",
+          "text": "Henriette Krügerová"
+        },
+        {
+          "vztah": "syn podle životopisu",
+          "profil": "hugo_gillern_kruger"
+        }
+      ]
+    },
+    "hugo_gillern_kruger": {
+      "jmeno": "Hugo svobodný pán von Gillern",
+      "krest": "Theodor Karl Hugo",
+      "roky": "* 11. 1. 1829 Vratislav – † 19. 11. 1871 Berlín",
+      "stav": "lit",
+      "vazba": "Podle životopisu syn pruského důstojníka Dominika svobodného pána von Gillern a Henrietty rozené Krügerové.",
+      "fakta": [
+        "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Roku 1862 se podle životopisu oženil s Annou von Zimmermann."
+      ],
+      "zdroje": [
+        {
+          "nazev": "Austria-Forum, Hugo Krüger (Sänger)",
+          "odkaz": "https://austria-forum.org/af/AustriaWiki/Hugo_Kr%C3%BCger_%28S%C3%A4nger%29"
+        }
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec podle životopisu",
+          "profil": "dominikus_gillern_breslau"
         }
       ]
     }
@@ -9393,18 +9566,84 @@
             "pozn": "Zatím nezařazený student lehnické rytířské akademie."
           },
           {
-            "jmeno": "Leopold Antonius svobodný pán von Giller z Rettkau",
-            "roky": "křest 30. 5. 1754; pravděpodobně 1775–1778 na lehnické akademii",
+            "jmeno": "Franz Joseph svobodný pán von Giller z Rettkau",
+            "roky": "doložen 1750–1754 v Rettkau",
             "stav": "doc",
-            "profil": "leopold_rettkau_1775",
-            "pozn": "Syn Franze Josepha a Marie Franciscy rozené von Osteschau. Shoda s lehnickým žákem je velmi silná."
+            "manzel": "× Marie Francisca hraběnka von Osteschau",
+            "profil": "franz_joseph_rettkau_osteschau",
+            "pozn": "Rodiče pěti dětí podle křtů v Hochkirchu. U Ernsta Wilhelma kmotroval Karel Josef z Koryčan.",
+            "deti": [
+              {
+                "jmeno": "Maria Barbara Josepha Joachima von Giller",
+                "roky": "křest 20. 3. 1750 Hochkirch",
+                "stav": "doc",
+                "vazba": "doc",
+                "profil": "maria_barbara_rettkau_1750"
+              },
+              {
+                "jmeno": "Carl Joseph svobodný pán von Giller z Rettkau",
+                "roky": "křest 21. 3. 1751 Hochkirch",
+                "stav": "doc",
+                "vazba": "doc",
+                "profil": "carl_joseph_rettkau_1751"
+              },
+              {
+                "jmeno": "Johann Christoph svobodný pán von Giller (Kulmikau)",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "křest pravděpodobně 5. 6. 1752 Hochkirch – † 26. 6. 1804 Lehnice",
+                "pozn": "Dědičný pán na Kulmikau, velmi pravděpodobně zdejší křtěnec z Rettkau. Jeho děti určují zprávy z let 1804 a 1809.",
+                "profil": "johann_christoph_kulmikau",
+                "deti": [
+                  {
+                    "jmeno": "Leopold svobodný pán von Gillern",
+                    "stav": "doc",
+                    "vazba": "prob",
+                    "roky": "doložen 1809",
+                    "profil": "leopold_kulmikau"
+                  },
+                  {
+                    "jmeno": "Auguste von Gillern, provdaná Haynová",
+                    "stav": "doc",
+                    "vazba": "prob",
+                    "roky": "× 28. 5. 1804 Kulmikau",
+                    "profil": "giller_hayn_lehnice",
+                    "manzel": "lékař Hayn z Lehnice"
+                  }
+                ]
+              },
+              {
+                "jmeno": "Ernst Wilhelm svobodný pán von Giller z Rettkau",
+                "roky": "křest 28. 5. 1753 Hochkirch",
+                "stav": "doc",
+                "vazba": "doc",
+                "profil": "ernst_wilhelm_rettkau_1753"
+              },
+              {
+                "jmeno": "Leopold Antonius svobodný pán von Giller z Rettkau",
+                "roky": "křest 30. 5. 1754 Hochkirch",
+                "stav": "doc",
+                "vazba": "doc",
+                "profil": "leopold_rettkau_1775"
+              }
+            ]
           },
           {
-            "jmeno": "Ernst Wilhelm svobodný pán von Giller z Rettkau",
-            "roky": "křest 28. 5. 1753 Hochkirch",
-            "stav": "doc",
-            "profil": "ernst_wilhelm_rettkau_1753",
-            "pozn": "Rettkauský bratr Leopolda. Kmotrem je Karel Josef z Koryčan."
+            "jmeno": "Dominikus svobodný pán von Gillern",
+            "stav": "lit",
+            "roky": "Vratislav, velitel praporu 1853–1854",
+            "manzel": "Henriette Krügerová podle životopisu syna",
+            "profil": "dominikus_gillern_breslau",
+            "deti": [
+              {
+                "jmeno": "Hugo svobodný pán von Gillern",
+                "stav": "lit",
+                "vazba": "lit",
+                "roky": "* 11. 1. 1829 Vratislav – † 19. 11. 1871 Berlín",
+                "profil": "hugo_gillern_kruger",
+                "pozn": "Operní pěvec Hugo Krüger."
+              }
+            ]
           },
           {
             "jmeno": "Ignaz Giller a Barbara rozená Stehr z Kieslingswalde",
@@ -9420,30 +9659,6 @@
             "stav": "doc",
             "profil": "johanne_augustine_kulmikau",
             "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804."
-          },
-          {
-            "jmeno": "Johann Christoph svobodný pán von Giller (Kulmikau)",
-            "stav": "doc",
-            "roky": "křest pravděpodobně 5. 6. 1752 Hochkirch – † 26. 6. 1804 Lehnice",
-            "pozn": "Dědičný pán na Kulmikau. Dobová oznámení silně spojují s jeho domácností Augustu a Leopolda. Jeho vlastní původ v Rettkau zůstává pravděpodobný.",
-            "profil": "johann_christoph_kulmikau",
-            "deti": [
-              {
-                "jmeno": "Leopold svobodný pán von Gillern",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "doložen 1809",
-                "profil": "leopold_kulmikau"
-              },
-              {
-                "jmeno": "Auguste von Gillern, provdaná Haynová",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "× 28. 5. 1804 Kulmikau",
-                "profil": "giller_hayn_lehnice",
-                "manzel": "lékař Hayn z Lehnice"
-              }
-            ]
           },
           {
             "jmeno": "Baron Johann Christoph Giller (hrabství Kladsko)",

@@ -7006,5 +7006,60 @@
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H386-X?lang=en&i=240",
   "pozn": "Jméno a funkce odpovídají Johannovi Christophovi z Gilleru, synu Christopha Heinricha a polorodému bratru Carla Heinricha. Srov. Sinapius, Des Schlesischen Adels anderer Theil, s. 641, a matriky Preichau."
+ },
+ {
+  "klic": "j_1835_breslau_gillern_adresar_nadporucik",
+  "druh": "J",
+  "datum": "1835",
+  "nazev": "Baron von Gillern, nadporučík u střelců ve Vratislavi",
+  "shrnuti": "Nadporučík baron von Gillern od střelců bydlel na Weidenstraße 14. Adresář v samostatném oddíle uvádí také rytmistra von Gillern.",
+  "strana": "sl. 236, oddíl Militair, sn. 120",
+  "svazek": "mob_adressbuch_breslau_1835",
+  "odkaz": "https://digital.martin-opitz-bibliothek.de/detailseite?tx_dlf%5Bhighlight_word%5D=Gillern&tx_dlf%5Bid%5D=1602&tx_dlf%5Bpage%5D=120&cHash=3c4ecd6689155fd5f1aa304b398bd660",
+  "pozn": "Čteno na obraze. Křestní jméno chybí. [úsudek] Kandidátem je Dominikus, pozdější velitel praporu slezských myslivců."
+ },
+ {
+  "klic": "j_1835_breslau_gillern_adresar_rytmistr",
+  "druh": "J",
+  "datum": "1835",
+  "nazev": "Rytmistr von Gillern bytem v Kurzegasse ve Vratislavi",
+  "shrnuti": "Vratislavský adresář uvádí rytmistra von Gillern na Kurzegasse č. 14a. V této položce chybí křestní jméno a útvar.",
+  "strana": "sl. 603, oddíl Particuliers, sn. 267",
+  "svazek": "mob_adressbuch_breslau_1835",
+  "odkaz": "https://digital.martin-opitz-bibliothek.de/detailseite?tx_dlf%5Bhighlight_word%5D=Gillern&tx_dlf%5Bid%5D=1602&tx_dlf%5Bpage%5D=267&cHash=8fab9ada5d80cf9439100f6196ad2f7f",
+  "pozn": "Čteno na obraze. [úsudek] Pravděpodobným kandidátem je Carl Friedrich Wilhelm, jehož povýšení na rytmistra u 1. kyrysnického pluku hlásí tisk v roce 1832."
+ },
+ {
+  "klic": "j_1832_breslau_gillern_povyseni_rytmistr",
+  "druh": "J",
+  "datum": "červenec 1832",
+  "nazev": "Nadporučík baron von Gillern od 1. kyrysnického pluku povýšen na rytmistra",
+  "shrnuti": "Personální přehled uvádí povýšení barona von Gillern z nadporučíka na rytmistra a velitele eskadrony. Slovo „densf.“ odkazuje na 1. kyrysnický pluk v předcházející položce.",
+  "strana": "s. 62, PDF sn. 66, Im Militair",
+  "svazek": "tisk_provinzialblaetter_1832_07",
+  "odkaz": "https://sbc.org.pl/Content/22335/PDF/i4002-1832-07-0001.pdf#page=66",
+  "pozn": "Přečten strojový přepis a kontext. Obraz PDF se nepodařilo načíst. Výřez chybí. Datum označuje vydání čísla, den povýšení zpráva neuvádí."
+ },
+ {
+  "klic": "j_1826_breslau_gillern_strelci_pobocnik",
+  "druh": "J",
+  "datum": "1826",
+  "nazev": "Baron von Gillern jako pobočník 2. oddílu střelců ve Vratislavi",
+  "shrnuti": "Ročenka uvádí v oddílu společném 1. a 2. střeleckému oddílu barona von Gillern jako pobočníka s číslem 2. Jde o možný starší doklad služby Dominika von Gillern.",
+  "strana": "s. 107, PDF sn. 117, 1ste und 2te Schützen-Abtheilung",
+  "svazek": "sbc_rang_preussen_1826",
+  "odkaz": "https://sbc.org.pl/Content/368650/PDF/rl-1826-00-0001.pdf#page=117",
+  "pozn": "Přečten strojový přepis. Obraz PDF se nepodařilo načíst. Výřez chybí. Křestní jméno ročenka neuvádí."
+ },
+ {
+  "klic": "z_1837_breslau_woyciechowski_kapitan",
+  "druh": "Z",
+  "datum": "17. 7. 1837",
+  "nazev": "Úmrtní oznámení kapitána ve výslužbě H. Woyciechowského ve Vratislavi",
+  "shrnuti": "Kapitán ve výslužbě H. Woyciechowski, nositel několika řádů, zemřel 17. července v 51 letech a 9 měsících. Oznámení z 18. července ve Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželka není jmenována.",
+  "strana": "příloha č. 168, s. 1219, PDF sn. 5",
+  "svazek": "tisk_breslauer_zeitung_1837_168",
+  "odkaz": "https://sbc.org.pl/Content/712738/PDF/iv352191-1837-168-0001.pdf#page=5",
+  "pozn": "Přečten strojový přepis originálu. Přímý obraz PDF se nepodařilo načíst. Výřez chybí. Totožnost s kapitánem ohlášeným roku 1820 v Otmuchově je pracovní hypotéza."
  }
 ]

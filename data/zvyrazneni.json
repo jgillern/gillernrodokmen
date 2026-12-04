@@ -7605,5 +7605,29 @@
   ],
   "status": "ok",
   "note": "Výřez celých oddavek"
+ },
+ "j_1835_breslau_gillern_adresar_nadporucik": {
+  "boxes": [
+   [
+    0.01,
+    0.725,
+    0.835,
+    0.781
+   ]
+  ],
+  "status": "ok",
+  "note": "Jmenný řádek barona von Gillern."
+ },
+ "j_1835_breslau_gillern_adresar_rytmistr": {
+  "boxes": [
+   [
+    0.125,
+    0.37,
+    0.805,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": "Jmenný řádek rytmistra von Gillern."
  }
 }

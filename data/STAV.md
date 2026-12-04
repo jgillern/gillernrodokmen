@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Rettkau, Štětín a vratislavští důstojníci (č. 1636–1643)
+
+- **Rettkau a Kulmikau.** Pět křtů v Hochkirchu dokládá domácnost Franze Josepha a Marie Franciscy von Osteschau. Pán na Kulmikau Johann Christoph k ní byl přiřazen jako velmi pravděpodobný syn. Karel Josef z Koryčan a jeho žena Fellnerová u rodiny prokazatelně kmotrovali.
+- **Oswald.** Č. 1857–1889, sn. 157–189, civilní úmrtí ve Štětíně hlášená 1.–4. 10. 1877 jsou bez Marie Lutze. Pro původ Moritze má přednost jeho oddací akt z roku 1827 nebo převod dvora. Povýšení barona Gillern od kyrysníků roku 1832 upřesňuje pravděpodobnou stopu k Oswaldovu kmotrovi.
+- **Vratislav a Otmuchov.** Adresář odlišuje dva důstojníky. Střelec je pravděpodobně Dominikus, otec operního pěvce podle literatury. Pro Hugův křest je určena vojenská matrika. Úmrtní oznámení H. Woyciechowského z roku 1837 dává kandidáta na manžela otmuchovské baronky. [Zpráva, přepisy a přesný rozsah](badani/2026-12-04-rettkau-stetin-a-vratislav/README.md)
+
 ## ★ 4. 12. 2026 – Oddavky Nerlichových a stínavští svědci (č. 1624–1628)
 
 - **Stínava 1713.** Nalezeny oddavky rodičů Johanny Susanny z 24. 10. 1713. Otcem ženicha Johanna Bernharda je Johann Georg Nerlich, nejstarší radní ve Volově. Nevěsta je dcerou chirurga Eliase. Jeho příjmení zatím čteme jako Rakunski (?).

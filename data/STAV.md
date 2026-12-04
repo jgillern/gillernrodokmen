@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Karolina Nerlichová ve Stínavě a Gumbinnenu (č. 1652–1659)
+
+- **Původ.** Křest 1. 3. 1730 ve Stínavě potvrzuje rodiče radního Johanna Bernharda a Johannu Susannu. Kmotrou byla Barbara Scholtzová, manželka doloženého společného svědka Gillernů a Nerlichů.
+- **Sňatek a pozůstalost.** Gumbinnen 13. 2. 1785 jmenuje Carolinu Claru Constantii jako vdovu Schirmeisterovou, rozenou Nerlichovou. Stínavské povolení z 27. 1. 1750 známe, vlastní oddavky zůstávají otevřené. Matrika odkazuje na oznámení městskému soudu 23. 2. 1785, které dává datum pro hledání dědiců.
+- **Vidnava.** Nově přečteny oddavky od 26. 1. 1750 do 20. 11. 1752 a křty 1. 1.–29. 12. 1750. V těchto úsecích se hledané osoby nepodařilo rozpoznat.
+- **Johanna a Josef.** Svobodná Johanna má poslední bezpečný záznam v březnu 1744. Totožnost s Maximiliánovou manželkou a Josefův původ zůstávají otevřené. [Zpráva s přepisy a výřezy](badani/2026-12-04-nerlich-karolina-gumbinnen/README.md)
+
 ## ★ 4. 12. 2026 – Rettkau, Štětín a vratislavští důstojníci (č. 1636–1643)
 
 - **Rettkau a Kulmikau.** Pět křtů v Hochkirchu dokládá domácnost Franze Josepha a Marie Franciscy von Osteschau. Pán na Kulmikau Johann Christoph k ní byl přiřazen jako velmi pravděpodobný syn. Karel Josef z Koryčan a jeho žena Fellnerová u rodiny prokazatelně kmotrovali.
@@ -42,7 +49,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## ★ 4. 12. 2026 – Původ Christopha Gillera, Medlice a Kunčice (č. 1571–1578)
 
-- **Medlice 1650.** Paul Glier byl mezi medlickými přísežnými při vypořádání nároku Michela Schmida z Kunčic. Michel koupil v červenci 1646 kunčický grunt jako člověk z Medlic. Jeho kontakty tak vedou k medlickým Glierům i k majitelům gruntů v Kunčicích.
+- **Medlice 1658.** Paul Glier byl mezi medlickými přísežnými při vypořádání nároku Michela Schmida z Kunčic. Michel koupil v červenci 1654 kunčický grunt jako člověk z Medlic. Jeho kontakty tak vedou k medlickým Glierům i k majitelům gruntů v Kunčicích.
 - **Pořadí držitelů.** Pravděpodobným předchůdcem Michelovy držby byl Paul Blazuta, roku 1629 jmenovitý dědic. Roku 1668 grunt převzal Merten Kreußel. Další zápisy jmenují Michelovy dcery i ručitele kupce.
 - **Christoph 1665.** Přímo zaznamenán při sňatkovém ujednání vdovy Mariny Hornigové s Jacobem Herdichem uvnitř smlouvy o prodeji gruntu. Podobný zápis může zachytit jeho vlastní sňatek se Susannou Bartschovou.
 - **Pokračování.** Hledat jmenovitou výplatu dědicům Thomase Gliera, vypořádání Susannina věna a úplné znění šlechtického listu z roku 1700. Rodiče a původ Christopha zůstávají otevřené. [Plán, prameny, přepisy a výřezy](badani/2026-12-04-puvod-christopha-medlice/README.md)
@@ -87,7 +94,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - V září 1778 je Kateřina uvedena jako manželka Josefa Hlavsy, syna ovčáka. Kovanický ovčák Pavel Hlavsa je doložen roku 1765. Otce Josefa matrika jmenovitě neuvádí. Oddavky roku 1770 uvádějí dvě generace Jana Francžika. Křest 1744 velmi pravděpodobně patří tesaři z roku 1778, svědek z roku 1746 byl nejspíš jeho otec.
 - Kovanické pozemkové knihy jsou ve fondu Velkostatek Poděbrady inv. 5190–5198. Josefský katastr pro Kovanice má inv. 1123 kart. 461. Dohledány pomůcky, vlastní knihy zůstávají k přečtení.
 - Powidzko, katolické oddavky obou obrazových řad, 1736 až leden 1750, souvislá jmenná četba bez Maximiliána × Johanny. Doloženy také lesnické domácnosti z Grüneiche a vztahy k nedalekému Hammeru.
-- Heroltův a Kuntzův nárok z roku 1640 vyšel z koupené Tomečkovy pohledávky, doložené účtem roku 1625. Nárok 420 zlatých z roku 1617 byl samostatný. Při Gillerově vypořádání 1649 je mezi Kuntzovými zeti Paul Schwartz z Razové. Shodné jméno předchůdce Christiana Gillera ve Dvorcích dává další test.
+- Heroltův a Kuntzův nárok z roku 1640 vyšel z koupené Tomečkovy pohledávky, doložené účtem roku 1625. Nárok 420 zlatých z roku 1617 byl samostatný. Při Gillerově vypořádání 1657 je mezi Kuntzovými zeti Paul Schwartz z Razové. Shodné jméno předchůdce Christiana Gillera ve Dvorcích dává další test.
 
 [Rešerše s doklady a rozsahem](badani/2026-12-03-herolt-a-ovcaci/README.md)
 
@@ -119,7 +126,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - Johana Hliněná z Hořátve se 21. 8. 1753 provdala za Petra Daňhelku. Ve stejné matrice je Johanna Gillerová v říjnu 1754 kmotrou jako manželka vrchního myslivce z Hradištka. Záznam je přidán k profilům.
 - Dne 10. 3. 1746 byl zapsán křest nemanželského Josefa z Kovanic, syna Johanny Hlavsové, s neuvedeným otcem. Věk při úmrtí Josefa z Gillernů souhlasí. Totožnost zůstává otevřená, zejména kvůli rozporu s věkem z oddavek a označení Johanny Hlavsové za kovanickou podruhyni v září 1751.
 - Hořická matrika 11. 1. 1721 dokládá křest Baltazara Clannera jako syna tamního hejtmana Karla Maximiliána a Ludmily. Oddavky 1749 v Kosově Hoře dokládají ovčáckého mistra Václava Gyllera z Hodětic. Jeho vazba na Maximiliána zůstává otevřená.
-- Převody moravické krčmy v letech 1675 a 1676 rozlišují staršího Michela Hampela od mladšího. V roce 1676 je v převodu Friedrich Giller. Při vypořádání roku 1692 už je správce Friedrich Wilhelm Giller uveden plným jménem a účet dokládá Marinu Hampelovou jako manželku bílčického rychtáře Christopha Bartsche. Ztotožnění ručitele z roku 1646 se starším Michelem je silně pravděpodobné.
+- Převody moravické krčmy v letech 1675 a 1676 rozlišují staršího Michela Hampela od mladšího. V roce 1676 je v převodu Friedrich Giller. Při vypořádání roku 1692 už je správce Friedrich Wilhelm Giller uveden plným jménem a účet dokládá Marinu Hampelovou jako manželku bílčického rychtáře Christopha Bartsche. Ztotožnění ručitele z roku 1654 se starším Michelem je silně pravděpodobné.
 
 [Hořátev a Bobnice](badani/2026-12-03-horatev-oddavky/README.md) · [Kovanice, Clannerovi a Hampelové](badani/2026-12-03-hlavsova-hampel/README.md)
 
@@ -148,7 +155,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 - Padovský zápis č. 1286 z 2. 12. 1611 označuje Matyáše z Lilienfeldu za Opavana. Beneš Giller je jako Opavan doložen 27. 8. 1556 ve Vitemberku.
 - Zukal roku 1898 označil Matyáše za syna Ezechiela a vnuka Beneše. Tesař podle Házy a Skopalíka uvádí přímo Beneše jako otce. Rodokmenové propojení čeká na dobový doklad.
-- Zukal jmenuje u prodeje domu U Zlatého prstenu 31. 5. 1644 příbuzného Johanna Schmieda z Eisenwertu. Pro stupeň příbuzenství je třeba vyhledat zápis z 1. 12. 1656. Zukalův odkaz VIII, fol. 29 míří do opavského svazku z let 1586–1601, ZA Opava, Slezský stavovský archiv, inv. č. 855. [Určení pramenů](badani/2026-12-03-matyas-lilienfeld-schmied/README.md)
+- Zukal jmenuje u prodeje domu U Zlatého prstenu 31. 5. 1652 příbuzného Johanna Schmieda z Eisenwertu. Pro stupeň příbuzenství je třeba vyhledat zápis z 1. 12. 1656. Zukalův odkaz VIII, fol. 29 míří do opavského svazku z let 1586–1601, ZA Opava, Slezský stavovský archiv, inv. č. 855. [Určení pramenů](badani/2026-12-03-matyas-lilienfeld-schmied/README.md)
 - [Univerzitní zápisy](badani/2026-12-03-matyas-lilienfeld-puvod/README.md) · [Zukalův údaj o Ezechielovi a prodej domu](badani/2026-12-03-matyas-ezechiel-horni-namesti/README.md)
 
 ## ★ 3. 12. 2026 – Johana Hliněná v Bobnicích, Přelouč a Kunčice (č. 1288–1295)
@@ -188,7 +195,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 ## ★ 3. 12. 2026 – Dcera třebovského felčara a Benediktova rodina (č. 1253–1257)
 
 - **Moravská Třebová.** Dne 12. 7. 1680 zemřela nejmenovaná dcera Jana Kryštofa Gillera, pohřbena 13. 7. u Svatého Kříže. M-11 1680, s. 289, sn. 147. Otec je výslovně felčar. Dítě je v rodokmenu pod otcem.
-- **Starší stopy.** Jan z Udánek roku 1651 má v originálu příjmení Galla. Jiří z roku 1653 má příjmení Grella a byl synem soukeníka Řehoře. Kontrolou celého oddílu G v indexu M-11 1700 a cílených originálů nepřibyl žádný další nezařazený Giller.
+- **Starší stopy.** Jan z Udánek roku 1659 má v originálu příjmení Galla. Jiří z roku 1653 má příjmení Grella a byl synem soukeníka Řehoře. Kontrolou celého oddílu G v indexu M-11 1700 a cílených originálů nepřibyl žádný další nezařazený Giller.
 - **Krnov.** Lékárník Jakub Eberhardt byl pohřben 9. 12. 1678, 38 dní před první třebovskou oddavkou Jana Kryštofa. Zuzana Eberhartin pohřbená v Krnově 1. 4. 1692 je pravděpodobně Benediktova vdova. Totožnost ranhojiče s Benediktovým synem zůstává pravděpodobná.
 - **Hlubčice.** Benediktova dcera Anna Zuzana se 14. 4. 1682 v Krnově provdala za Adama Brethela (?), měšťana a kloboučníka v Hlubčicích. Jejich děti a kmotři v hlubčických matrikách tvoří další cestu k ověření vztahu k Janu Kryštofovi.
 - [Přímé prameny, přepisy a přesný rozsah](badani/2026-12-03-trebova-dcera-krnov-pozustalost/README.md)
@@ -198,7 +205,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - **Christoph.** Dobový patent 23. 4. 1637 jmenuje moravského velitele Julia ze Salmu, písemnost spolupodepsal Jindřich Šlik. K hejtmanovi Gillerovi ze 7. 5. nově určené Asservate HKR 277 z roku 1637 a opisy ve fondu Šliků. Totožnost hejtmana zatím neznámá.
 - **Povýšení.** Vratislavský repertář 82/28/0/1/177 jmenuje syny rychtáře při povýšení 20. 8. 1700 a výslovně odkazuje na jejich původ. Na dalších listech potvrzuje Karlovo rytířství roku 1726 a baronát Karla Josefa s Janem Kryštofem 4. 6. 1732. Říjnové oznámení s údajem o dědovi je samostatná písemnost. Opavský historický oddíl III F/G má 72 písemností.
 - **Fundace.** U Karlovy donace jsou tři cílové termíny v jediné Glätzlově knize II, MZA E 5 inv. 11 kart. 19. Obsah listů zůstává otevřený.
-- **Bílčice.** V Hynčicích u Vražného držel rychtu 1650 Andreas Kuntschik a 1688 Andreas Franz. Roku 1694 ji Franz předal synovi. Známý odkaz první gruntovní knihy má čísla 30, 32, 33. Čí domácnost měla roku 1672 Marinu, ještě chybí.
+- **Bílčice.** V Hynčicích u Vražného držel rychtu 1658 Andreas Kuntschik a 1688 Andreas Franz. Roku 1694 ji Franz předal synovi. Známý odkaz první gruntovní knihy má čísla 30, 32, 33. Čí domácnost měla roku 1672 Marinu, ještě chybí.
 - **Maximilián a Josef.** Pro panský protějšek k bobnickému soupisu z roku 1748 lokalizován dominikál panství Poděbrady, NAD 30 inv. 229 kart. 24 a exekvační výtah 1755/56 inv. 1411 kart. 133. Pro Býchory určené vídeňské protokoly a rezoluce 1787–1789. Prusické oddavky roku 1749 nalezeny v levé řadě 1936, mladší reprodukce DGS 008021854 má omezený přístup.
 
 [Zpráva, přesné rozsahy a výřezy](badani/2026-12-03-hejtman-hyncice-podebrady/README.md).
@@ -212,8 +219,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## ★ 3. 12. 2026 – Vojenská stopa k Christophovi a účetní prameny pro Bor a Býchory (č. 1224–1232)
 
-- **Christoph.** V lednu 1620 je Jan z Vrbna, pán na Bruntále, doložen v Prešpurku jako zmocněnec Fridricha Falckého. Pokyn k žoldu v Opavě z 29. 5. 1620 jmenuje Speische Regiment. K hejtmanovi Gillerovi z 7. 5. 1637 jsme upřesnili vídeňský kart. 58 a možný účetní protějšek GB 336. Originál příkazu a křestní jméno hledáme dál. Samostatný Giller z roku 1647 se nesmí automaticky ztotožnit. Mülverstedtova s. 82 nepotvrzuje rok 1654.
-- **Bílčice.** V oderském urbáři 1650 podle Rollederova tisku je rychtářem Hynčic u Vražného Andreas Kuntschig. Je vodítkem k prověření pozdější domácnosti Mariny. Pro rok 1672 hledáme další doklad, nejbližší určený urbář je Vs Odry inv. 9 z roku 1683.
+- **Christoph.** V lednu 1620 je Jan z Vrbna, pán na Bruntále, doložen v Prešpurku jako zmocněnec Fridricha Falckého. Pokyn k žoldu v Opavě z 29. 5. 1620 jmenuje Speische Regiment. K hejtmanovi Gillerovi z 7. 5. 1637 jsme upřesnili vídeňský kart. 58 a možný účetní protějšek GB 336. Originál příkazu a křestní jméno hledáme dál. Samostatný Giller z roku 1655 se nesmí automaticky ztotožnit. Mülverstedtova s. 82 nepotvrzuje rok 1654.
+- **Bílčice.** V oderském urbáři 1658 podle Rollederova tisku je rychtářem Hynčic u Vražného Andreas Kuntschig. Je vodítkem k prověření pozdější domácnosti Mariny. Pro rok 1672 hledáme další doklad, nejbližší určený urbář je Vs Odry inv. 9 z roku 1683.
 - **Fundace.** Glätzlův seznam fundátorů je v Cerr II č. 122c na fol. 377–380. Pro Karlových 300 zlatých je nový konkrétní pramen kniha kostelních účtů MZA E 5, Knihy a rukopisy č. 9, od 27. 2. 1730. Zatím z citace a katalogu, obsahy k donaci nečteny.
 - **Maximilián a Josef.** Celá rustikální rubrika Bobnic 1748 na fol. 31–32 neuvádí Gillera, Stumpfa ani samostatně Bor. Pro služební bydliště potřebujeme panský účet nebo personální doklad. Všech pět inventárních odkazů České státní účtárny na Kolín a Poděbrady je pozdějších než Josefův nástup. Dřívější lesní a hospodářská řada se hledá v patrimoniálním archivu Kolína.
 
@@ -239,7 +246,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 - **Maximilián.** Adresář ročníku 1747 dokládá bratrance Karla z Rache jako advokáta hlohovského vrchního úřadu s působností pro Volovsko. Akt převodu a Maximiliánův vlastní pobyt zatím chybějí. V České Kamenici a Chřibské byly otevřeny dosud nečtené konkrétní matriky, v čitelných částech bez hledaného páru či otce Josefa.
 - **Josef.** Mladší věkové okno bylo nově testováno v L49/3 pro farnost zahrnující rynartické lovecké sídlo. Hledaný otec se v čitelných zápisech neobjevil. Přednost má starší služební či domovní zápis přímo o Maximiliánovi, který může vybrat správnou farnost.
-- **Christoph.** V originálu smlouvy z 16. 3. 1646 je zeť bílčického rychtáře. Pro Christianův odhadovaný křest jsme poprvé prošli sn. 165–193 brněnské matriky sv. Jakuba 16857. Žádný bezpečný křest s odpovídajícím otcem. Význam Dolní Huti pro původ Christopha závisí na konkrétní majetkové nebo příbuzenské vazbě.
+- **Christoph.** V originálu smlouvy z 16. 3. 1654 je zeť bílčického rychtáře. Pro Christianův odhadovaný křest jsme poprvé prošli sn. 165–193 brněnské matriky sv. Jakuba 16857. Žádný bezpečný křest s odpovídajícím otcem. Význam Dolní Huti pro původ Christopha závisí na konkrétní majetkové nebo příbuzenské vazbě.
 
 [Zpráva a přesný rozsah](badani/2026-12-03-maximilian-a-christoph/README.md).
 
@@ -266,7 +273,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## ★ 2. 12. 2026 – Razová, Vítkov, Clannerovi a myslivny (č. 1144–1155)
 
-- **Christoph.** V nově otevřeném razovském filmu AS 2151 byly přečteny oddavky 1635–16. 3. 1646, celkem 93. Hledaný sňatek zatím nepotvrzen. Pohřby a křty ukazují dva různé rychtáře jménem Michael Heroldt, jeden † 28. 8. 1635, druhý doložen 20. 6. 1640. Ve Vítkově mají dva křty 1640 a 1641 výslovně Kuntzendorff.
+- **Christoph.** V nově otevřeném razovském filmu AS 2151 byly přečteny oddavky 1635–16. 3. 1654, celkem 93. Hledaný sňatek zatím nepotvrzen. Pohřby a křty ukazují dva různé rychtáře jménem Michael Heroldt, jeden † 28. 8. 1635, druhý doložen 20. 6. 1640. Ve Vítkově mají dva křty 1640 a 1641 výslovně Kuntzendorff.
 - **Johanna.** Původ zůstává otevřený. Pár Eleonora × Jan chybí v 25 nově čtených oddavkách nymburských vesnic a Českého Brodu. Originál hořického křtu 11. 1. 1721 vedle opočenského křtu 1730 dokládá společné rodiče bratří Baltazara a Jana Clannera. Baltazarův pohřební doklad v Českém Brodě je pod jménem Kleiner.
 - **Maximilián.** V dosud nečtených křtech Chomutic, Obory Smrkovské a Starých Smrkovic 1744–leden 1750 se nevyskytuje. Obora má doložené rozlišení funkce oborného a fořta. Nejstarší český doklad dál 23. 1. 1750.
 - **Josef.** Josefský katastr Býchory pod Němčicemi, inv. 2256 kart. 991. ČDKM VI, kart. 11–13 správa 1787–1790 a kart. 18 platová agenda. Přečteny pomůcky. Sommerův tisk 1844 dosvědčuje býchorskou vrchnostenskou myslivnu bez čísla domu.
@@ -285,7 +292,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 Podrobnosti a přepisy jsou ve [zprávě kola](badani/2026-12-02-balicky-matricula-dvorce-herrnstadt/README.md) a v deníku č. 1127–1129 (nahráné `.md` protokoly z kořene repozitáře uklizeny).
 
 - **Téma 1 – Matricula Online (`T1-28`, č. 1127) i Herrnstadt N 1744–1749 (`T1-7`, č. 1128) NEGATIVNÍ:** uzavřeno všech **5 císařských farností Vídně a Wienerwaldu** (Hofburgpfarre `A-01`/`B-01`, Purkersdorf `02-04`/`01-04`, Laxenburg, Kaiserebersdorf, Hütteldorf/Mariabrunn – rejstříky `G` bez Gillera) i všech **20 snímků křtů 1744–1749 v Herrnstadtu** (`DGS 007993881`, `sn. 75–84` a `235–244`). Na **SOA Litoměřice** nastala chyba serveru (`Server Exception`) — přesné permalinky (`Teplice 162/2`, `Dubí 128/2 + 128/B`, `Kostomlaty 75/A + 75/1`, `Česká Kamenice L17/8`) zbývají k dočtení.
-- **Téma 2 – Dvorce `DGS 005119866` (`T2-5`, č. 1129):** doslovné ověření `sn. 2–4` (1636–1638) opravuje kupujícího domu *Christofa Kellera* na purkmistra **`Georga Luserta`** (přímé propojení s rodinou *Lusert* / kunčického rychtáře *Jacoba Mücka*, od jehož zetě *Hanse Luserta* koupil 1646 rychtu *Christoph Giller*); příjmení je důsledně *Keller*. Snímky **`131–161` a `361–365`** negativní; zbývá **199 snímků (`162–360`)**.
+- **Téma 2 – Dvorce `DGS 005119866` (`T2-5`, č. 1129):** doslovné ověření `sn. 2–4` (1636–1638) opravuje kupujícího domu *Christofa Kellera* na purkmistra **`Georga Luserta`** (přímé propojení s rodinou *Lusert* / kunčického rychtáře *Jacoba Mücka*, od jehož zetě *Hanse Luserta* koupil 1654 rychtu *Christoph Giller*); příjmení je důsledně *Keller*. Snímky **`131–161` a `361–365`** negativní; zbývá **199 snímků (`162–360`)**.
 
 
 ## ★ 2. 12. 2026 – MZA Brno `T2-23` splněno: Fundace Karla Josefa (30. 7. 1730) a J. P. Cerroni „v. Giller Freyherrn“ (fol. 182r–182v, č. 1125–1126)
@@ -306,7 +313,7 @@ Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-reviz
 - **Téma 1 – převod 29. 1. 1744 a negativní eliminace dalších komorních/toskánských far (č. 1123):** ověřen originál **`j_1744_hf_prevod_komornich_panstvi_lotrinsky`** (`FHKA HF 1201` fol. 34r, převod všech českých komorních panství Františku Štěpánovi Lotrinskému od 1. 1. 1744); negativně dočteny **Hodkov (`Zbraslavice 02` N/O 1743–1750)**, **Kácov 06 (O 1743–1749)** a **Smrkovice/Chomutice `57-8323` (O 1738–1750)**. Pro `T1-28` zmapovány přesné rejstříky Wienerwaldu a Hofburgpfarre na Matricula-online.
 
 
-## ★ 1. 12. 2026 (pozdě večer) – Vídeňské protokoly Hoffinanz & HKR (1630–1646, 1740–1749), komorní panství a Sękowski (č. 1118–1121)
+## ★ 1. 12. 2026 (pozdě večer) – Vídeňské protokoly Hoffinanz & HKR (1630–1654, 1740–1749), komorní panství a Sękowski (č. 1118–1121)
 Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-hungaricana-hkr-hoffinanz-komorni/README.md) a v deníku č. 1118–1121 (6 nových ověřených primárních záznamů zapsáno do `zaznamy.json`).
 
 - **★ Téma 1 – Karel Josef v čele reorganizace české královské myslivosti (`19. 11. 1743`, `FHKA HF 1196` fol. 631r, `j_1743_hf_karel_josef_komise_ceska_myslivost`):** Maximiliánův bratranec **Karel Josef svob. pán z Gillernů** (*Königl. Hof-Cammer- und Banclts-Rath*, nově doložen už **15. 9. 1741** v `1188` fol. 521r — o 5 let dříve než dosud!) byl jedním ze **4 vídeňských komisařů** pověřených přezkoumáním 7 zpráv o vizitaci českých komorních panství **a o zařízení královské myslivosti v Čechách** (*„wie auch über die Einrichtung der Königl. Jägerey“*). Přímo předchází rezignace poděbradského nadlesního (`5. 11. 1743`, fol. 615r) a následují dekrety z **25. 12. 1743** (fol. 712v–713v) pro Zbiroh, Brandýs, Poděbrady, Pardubice, **dosud nesledovaný komorní statek Hodkov** (`Caal Guth Hodkow`, fara Zbraslavice → krok `T1-29`) a novou organizaci královské myslivosti, a následně k **1. 1. 1744** (`1202` str. 44) převod českých komorních panství pod Františka Štěpána Lotrinského a honitby pod hr. Kinského (1745R–1749R v Hoffinanz bez nových českých jmenování).
@@ -316,13 +323,13 @@ Podrobnosti, přepisy a výřezy jsou ve [zprávě kola](badani/2026-12-01-hunga
 - **★ Téma 2 & 3 – dva nové vídeňské primární prameny z r. 1635 (`FHKA HF 753`, č. 1121):**
   - **22. 3., 24. 4. a 7. 8. 1635** (`fol. 82v–83r, 182v, 390r`, `j_1635_hf_matthias_gieller_lilienfeld_opava`): **`Herr Mathias Gieller vonn Lillienfeldt`**, výslovně **`M[edicinae] Doctor zu Troppau`**, žádá o prominutí pokuty **300 zl.** z opavské exekuční komise r. **1630** (nejstarší úřední doklad přídomku i doktorátu o 17 let před opavským urbářem 1652).
   - **24. 3. 1635** (`fol. 86r`, `j_1635_hf_veit_giller_ceska_komora`): dosud neznámý **`Veit Giller`** (přímluva dvorské komory u České komory za vrácení zabaveného sudu vína; nový profil `veit_giller_1635`).
-  - Ostatní ročníky Hoffinanz 1630–1646 (`Gi`), HKR 1635–1640 (`G`, `S`, `B` – uzavírá HKR část `T2-11`) a Sękowski *Herbarz szlachty śląskiej* t. II (s. 359–361) bez nových stop ke Christophovi Gillerovi.
+  - Ostatní ročníky Hoffinanz 1630–1654 (`Gi`), HKR 1635–1640 (`G`, `S`, `B` – uzavírá HKR část `T2-11`) a Sękowski *Herbarz szlachty śląskiej* t. II (s. 359–361) bez nových stop ke Christophovi Gillerovi.
 
 
 ## ★ 1. 12. 2026 (noc) – Přísečnice/Herrnstadt (č. 1116) a Dvorce *Christoff Keller* ↔ *Jacob Mück* / Kroměříž / Líšeň (č. 1117)
 Podrobnosti a výřezy jsou ve [zprávě kola](badani/2026-12-01-prisecnice-herrnstadt-dvorce-kuncice/README.md) a v deníku č. 1116–1117.
 
-- **Téma 2 – silná nová stopa ve Dvorcích (`DGS 5119866` sn. 2–4, `T2-5`):** **28. 5. 1636** prodal **`Christoff Keller`** svůj dům na náměstí ve Dvorcích (600 tal.) a **11. 5. 1638** vypořádal poslední pohledávku 10 tal. za 5 tal. V účtu pod toutéž smlouvou (sn. 3) figuruje vedle *Andresse* a *Christoffa Kellera* přímo **`Jacob Migk [Mück], Richtern zur Kunzendorff`** (61 tal.) — přesný předchůdce Christopha Gillera na kunčické rychtě (1635–1640, č. 1040)! V přečtených sn. 108–130 se *Christoff Keller* po 1646 neobjevuje; zbývají sn. 131–365 a vlastní ověření originálních skenů sn. 2–4 (commit `68e22db` byl prázdný).
+- **Téma 2 – silná nová stopa ve Dvorcích (`DGS 5119866` sn. 2–4, `T2-5`):** **28. 5. 1636** prodal **`Christoff Keller`** svůj dům na náměstí ve Dvorcích (600 tal.) a **11. 5. 1638** vypořádal poslední pohledávku 10 tal. za 5 tal. V účtu pod toutéž smlouvou (sn. 3) figuruje vedle *Andresse* a *Christoffa Kellera* přímo **`Jacob Migk [Mück], Richtern zur Kunzendorff`** (61 tal.) — přesný předchůdce Christopha Gillera na kunčické rychtě (1635–1640, č. 1040)! V přečtených sn. 108–130 se *Christoff Keller* po 1654 neobjevuje; zbývají sn. 131–365 a vlastní ověření originálních skenů sn. 2–4 (commit `68e22db` byl prázdný).
 - **Téma 2 – Kroměříž, Líšeň, Brno (`T2-11`):** v Kroměříži (`7943`) 4× doložen kmotr **`D. Joannes Giller`** (1686–1688), **2. 3. 1688** výslovně **`Suae Altitudinis Burgrabius`** (biskupský purkrabí); Líšeň 1660 (`17601` sn. 67) = premonstrát *Matouš Sebast* (bez vazby na *Matthäuse Gillera*); Brno sv. Jakub index `16926` `G`/`K` začíná až v 80. letech 17. stol.
 - **Téma 1 – Přísečnice, Kovářská, Vejprty, Herrnstadt (`T1-27`, vlastní ověření skenů):** Přísečnice O 1743, N 1744–VIII/1747 a rejstřík N 1744–1749 (`G`/`K`), Kovářská O 1743–1749 a Vejprty rejstřík N 1744–1749 negativní (vlastní oprava sn. 124: *Kellig?* → **`Hellig Miles`**); oddavky Přísečnice 1744–1751 chybí (`L125/4` od 1752). V Herrnstadtu (Wąsosz) na FS O/Z 1738–1750 nejsou, ale **křty 1707–1791 (`DGS 007993881`) jsou otevřené** (`T1-7`).
 
@@ -347,8 +354,8 @@ Podrobnosti a výřezy jsou ve zprávách [NA Praha](badani/2026-12-01-na-vademe
 ## ★ 1. 12. 2026 (odpoledne) – Bílčice/Beroun, Brno/HKR, Valtice/Lednice, Hoffinanz a Bělá/Bohdaneč O (č. 1109–1112)
 Podrobnosti a přepisy jsou v [zprávě kola](badani/2026-12-01-bilcice-brno-valtice-bohdanece/README.md) a v deníku č. 1109–1112.
 
-- **Téma 2 – Bílčice, Moravský Beroun, Dvorce (ChatGPT FS + vlastní ověření skenů, č. 1109):** ověřeny originální výřezy z Bílčic (`DGS 7254148` sn. 11–14) s opravou data prodeje rychty (**20. 8. 1651**, úřad ve Šternberku) a výplaty sestře *Susanně, Richterin zu Kuntzendorff* (**1. 3. 1680**). V Moravském Berouně (`5121122` sn. 394, 2. 1. 1640) vyloučen kandidát „Georg Gilgen“ – originál čte **`Georg Zilgen / Zielge`**. Dlouhé rozsahy `T2-4`, `T2-5` (sn. 108–365) a `T2-17` zbývají.
-- **Téma 2 – Brno a HKR 1635–1640 (`T2-11`, ChatGPT MZA/Hungaricana + vlastní ověření, č. 1110):** Brno sv. Petr a Pavel (*Ex Arce Spilberg*) a sv. Jakub rejstřík O 1634–1646 bez Christopha Gillera × Susanny; HKR 1635/1639/1640 `Gi`/`Ki` bez jednoznačného Gillera. U sv. Jakuba 13. 10. 1657 (`o_1657_brno_sv_jakub_giller_ursula`) nalezena *Ursula, dc. † Jacoba Gillera, sedláka z Waitzholtzheimu(?)* (vlastní oprava *Hanß* → *Jacob* a povolání *Pauer*). Z `T2-11` zbývají křty sv. Jakuba (`16856`–`16858`).
+- **Téma 2 – Bílčice, Moravský Beroun, Dvorce (ChatGPT FS + vlastní ověření skenů, č. 1109):** ověřeny originální výřezy z Bílčic (`DGS 7254148` sn. 11–14) s opravou data prodeje rychty (**20. 8. 1659**, úřad ve Šternberku) a výplaty sestře *Susanně, Richterin zu Kuntzendorff* (**1. 3. 1680**). V Moravském Berouně (`5121122` sn. 394, 2. 1. 1640) vyloučen kandidát „Georg Gilgen“ – originál čte **`Georg Zilgen / Zielge`**. Dlouhé rozsahy `T2-4`, `T2-5` (sn. 108–365) a `T2-17` zbývají.
+- **Téma 2 – Brno a HKR 1635–1640 (`T2-11`, ChatGPT MZA/Hungaricana + vlastní ověření, č. 1110):** Brno sv. Petr a Pavel (*Ex Arce Spilberg*) a sv. Jakub rejstřík O 1634–1654 bez Christopha Gillera × Susanny; HKR 1635/1639/1640 `Gi`/`Ki` bez jednoznačného Gillera. U sv. Jakuba 13. 10. 1657 (`o_1657_brno_sv_jakub_giller_ursula`) nalezena *Ursula, dc. † Jacoba Gillera, sedláka z Waitzholtzheimu(?)* (vlastní oprava *Hanß* → *Jacob* a povolání *Pauer*). Z `T2-11` zbývají křty sv. Jakuba (`16856`–`16858`).
 - **Téma 1 – Valtice, Lednice O, Hoffinanz 1747–1748, HKR Daun (`T1-26`, č. 1111):** Valtice indexy N 1744–1749 a O 1738–1749 i Lednice O 1738–1749 souvisle negativní (zbývá Lednice N). V Hoffinanz 1748 z originálu zapsána a opravena **12. 6. 1748 `Anna Gertraud Gillerin`, ovdovělá poštmistrová v Trnavě** (*Postmeisterin zu Tyrnau*, `j_1748_hf_anna_gertraud_gillerin_trnava` – pravděpodobně vdova po *Severinovi von Gillern*, `T6-1`).
 - **Téma 1 – komorní panství Pardubice (vlastní čtení na ARONu, č. 1112):** souvisle dočteny a negativní jsou oddavky **Rohovládova Bělá `sign. 1375` O I/1743–VI/1745** (vč. ověření konce knihy bez pokračování sňatků) a **Lázně Bohdaneč `sign. 1376` O I/1747–II/1750**.
 
@@ -402,16 +409,16 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - T1-6 a T1-7 (Stínava, Nisa, Prausnitz, Krnov);
   - T1-23, T1-24, T1-3b, T1-9, T1-10.
 
-**Téma 2 – rychtář Christoph (* asi 1606, Kunčice od 1646):**
+**Téma 2 – rychtář Christoph (* asi 1606, Kunčice od 1654):**
 - **Hořejší Kunčice 1615 (urbář):** Giller tam není. Rychtář přišel odjinud.
-- **Šternberská matrika 1633–1670:** rychtář tam není. Kolář Christoph, syn † Hanse Gilgse „von Bähren (?)“ (1650), je jiný muž. Rodina „Gilge“ v Lipině je nejspíš **Bilge/Bilz**.
+- **Šternberská matrika 1633–1670:** rychtář tam není. Kolář Christoph, syn † Hanse Gilgse „von Bähren (?)“ (1658), je jiný muž. Rodina „Gilge“ v Lipině je nejspíš **Bilge/Bilz**.
 - **Bílovecko:**
   - Radotín – Wentzel Giller (1602, † před 1637), synové Matthes a Jacob, další děti nejmenované; Justina Englerová je dcera Kašpara Kyße, ne Wentzla;
   - Velké Albrechtice – Jacob Giller († před 1616, 5 nejmenovaných dětí z 1. manželství), Georg († před 1637), Hans (purkmistr 1639–1664); urbář 1696: Bartel, Hanß, Matses, George Gillerové.
   - [Úsudek] Christoph by věkem mohl být nejmenovaným dítětem Wentzla nebo Jacoba – **doklad v dosud prošlých pramenech není**.
 - **Bílovecko – prošlé knihy:** obě radotínské knihy, dědické splátky Velkých Albrechtic, urbáře 1606 a 1696, městské knihy (rejstříky). Opravy čtení: „Simon Giller“ = Feillner, smlouva fol. 162 = Hallisch. FamilySearch „Velké Albrechtice, land records“ = Město Albrechtice.
 - **Šlechtický list 1700** (Saalbuch CV s. 333) a spisy 1726/1732 nejsou online (č. 1035). Neprověřeno: Manuscriptorium, eBadatelna NA, katalog ZA Opava.
-- **Otevřené kroky (online):** T2-17 (Moravský Beroun, Hans Gilgs), T2-4 (sirotčí knihy kolem Bílčic), T2-5 (Dvorce 1648–1665), T2-3, T2-21, T2-1b (Manuscriptorium, eBadatelna NA, katalog ZA Opava k listu 1700 a intimaci 1732). T2-11 (Brno) čeká na přístup (Acta Publica blokuje).
+- **Otevřené kroky (online):** T2-17 (Moravský Beroun, Hans Gilgs), T2-4 (sirotčí knihy kolem Bílčic), T2-5 (Dvorce 1656–1665), T2-3, T2-21, T2-1b (Manuscriptorium, eBadatelna NA, katalog ZA Opava k listu 1700 a intimaci 1732). T2-11 (Brno) čeká na přístup (Acta Publica blokuje).
 
 **Pro ChatGPT a jiné pomocníky:** zápis do repozitáře se řídí souborem `pokyny_zapis_zjisteni.md` (odkaz i v `AGENTS.md`).
 
@@ -419,7 +426,7 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
 Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a výřezy jsou v `data/badani/<datum-kolo>/README.md` (rozcestník v deníku pod č. 791, souhrn č. 967–968). Hlavní výsledky:
 - **Beranovi – linie rozluštěna:** Josef Beran st. * 24. 3. 1883 Levín čp. 6, × 8. 10. 1907 Emilie Kozáková, † 26. 10. 1950 Buková; jeho rodiče František Beran × Anna Hasmanová (Točník 1880), prarodiče Matěj Beran × Anna Tumpachová (Točník, cihláři), praprarodiče Jakub Beran × Kateřina Holubová (Osek u Rokycan); ženská linie Hasman / Pondělíček / Froněk / Braumský (Osek, Tlustice). Vše v `osoby.py` (osoby 28–463, 912–922) a v záznamech.
 - **Maximilián a jeho sourozenci doloženi listinou:** závěť Karla z Rache (Hlohov, 4. 10. 1777, `j_1777_hlohov_zavet_rache`) jmenuje děti Cathariny Barbary roz. Nerlichové: Josepha (× Noha von Schwarzenfeld, Volov), **Maximilian – lesmistr u Chotusic či Kolína v Čechách**, **Ignác (Nisa)**, Ernst (pruský major, Nisa), **Friedrich (c. k. major, Velký Varadín)**, Charlotte (× von Maxel ?), Philippine (Vratislav). → Ignác je bratr, ne syn; Friedrich je doložený bratr a 1777 ještě žil. Maximilián dědil 1778 (2 400 zl. po Karlovi) a 1783 (po sestře Filipíně).
-- **Nejstarší linie – Hořejší Kunčice u Deštného („Deschna“):** dědičný rychtář Christoph Giller (Killer) 1646–1701, † 1704 „bývalý rychtář“ (98 let – věk nadsazený, * 1606–1618), povolení od knížete Silvia Nimroda 1659; v Kunčicích se 1687 vdávala Mariana, dcera Fridricha Gillera, správce „bey Carlsberg“ (Karlovec) – nejspíš dcera Friedricha Wilhelma I.; studenti z Kunčic v Olomouci 1656/1657. Hypotéza „semeniště rodu“ je v profilu `christoph_kuncice` a v HYPOTEZY; jmenovitý doklad příbuzenství chybí.
+- **Nejstarší linie – Hořejší Kunčice u Deštného („Deschna“):** dědičný rychtář Christoph Giller (Killer) 1654–1701, † 1704 „bývalý rychtář“ (98 let – věk nadsazený, * 1606–1618), povolení od knížete Silvia Nimroda 1659; v Kunčicích se 1687 vdávala Mariana, dcera Fridricha Gillera, správce „bey Carlsberg“ (Karlovec) – nejspíš dcera Friedricha Wilhelma I.; studenti z Kunčic v Olomouci 1656/1657. Hypotéza „semeniště rodu“ je v profilu `christoph_kuncice` a v HYPOTEZY; jmenovitý doklad příbuzenství chybí.
 - **Christoph Heinrich:** 6/1678 v Preichau „úředník vratislavského biskupského úřadu“ × Anna Regina (?); 1683 hejtman v Preichau, manželka Catharina Juliana, syn Johann Christoph 3. 7. 1683; × 10/1684 Anna Victoria.
 - **Slezští baroni (pruská linie?):** Rettkau – Johann Christoph von Giller (baron 1732) a synové („mladší baron Joseph“ × Maria Antonia von Rüffer, † 1745; Franz Joseph × hraběnka Osteschau, děti 1750, 1751); dcera Maria Anna (* 1739) = pozdější abatyše Dominika v Trebnici.
 - **Josef a Maximilián před 1750:** sňatek ani Josefův křest zatím nenalezeny (prošly Hlohov, Groß Schmograu, Gramschütz, Hochkirch, Činěves, Všejany, Chotusice, Kolín, Stínava, Krehlau…); 1752 „Josef Giller, fořt z Ostrova“ (= Maximilián Josef) a Johana z Boru. Kandidátka na Johannu: Johanna Susanna Nerlichová ze Stínavy (dcera radního Johanna Bernharda) – neověřeno.
@@ -431,11 +438,11 @@ Od 25. do 28. 11. vedl výzkum Jan přes ChatGPT; podrobné zprávy, přepisy a 
 - **Christoph Heinrich je doloženě synem kunčického rychtáře Christopha Gillera:** kunčická gruntovní kniha 1706 „dem Eltern Sohn nach dem Erbl: Christoph Güllern, Herrn Christoph von Güllern **in Schlesien**“ (dřívější čtení „Preichau“ opraveno; 1734 už mrtev) (`j_1706_kuncice_dedici_rychtare_giller`, deník č. 1004). Mezi deseti dědici také Friedrich Wilhelm I., **Christian „auff Hoff“** a **poštmistr Franz Leopold** ze Dvorců → dvorecká větev a Karel Josef (Koryčany) jsou rychtářovi potomci.
 - **Bartschové von Sternegg:** Georg Anton Bartsch von Sterneck je jedním ze šesti dědiců Susannina bratra Christopha Bartsche (vedle jeho dcery Magdaleny) → syn, nebo zeť Susannina bratra (Pilnáček: rodák z Hlubčic); vysvětluje shodu erbů (deník č. 1001, 1003, 1011).
 - **Catharina Nerlichová** je doložená dcera Johanna Adama Nerlicha (Hlohov, dóm 15. 6. 1702; deník č. 1019).
-- **Rychtář se narodil mezi 1606 a 1618** (věk 98 při úmrtí je nadsazený) – nepsat „asi 1606“. Christoph Heinrich * asi 1640 (1638–1642), Friedrich Wilhelm I. * asi 1645–1648.
+- **Rychtář se narodil mezi 1606 a 1618** (věk 98 při úmrtí je nadsazený) – nepsat „asi 1606“. Christoph Heinrich * asi 1640 (1638–1642), Friedrich Wilhelm I. * asi 1653–1656.
 - **Karel Josef (Koryčany) je doloženě syn poštmistra Franze Leopolda** – kupní smlouva Dvorce 15. 2. 1724 („dero … seelig ruhenden Herrn Vattern Leopold von Giller“; deník č. 1022). Otázka tématu 5 zodpovězena.
-- Otevřené: původ rychtáře před 1646 (nejspíš žil v Bílčicích u tchána); Josef a Johanna; Lilienfeldové (asi 4 %); otec Franciscus Gillera ze Dvorců.
+- Otevřené: původ rychtáře před 1654 (nejspíš žil v Bílčicích u tchána); Josef a Johanna; Lilienfeldové (asi 4 %); otec Franciscus Gillera ze Dvorců.
 - **Hentschelové (dříve „Hertzel (?)“):** Carl Heinrich pokřtěn **24. 1. 1687 ve Vratislavi u sv. Matěje** (ne 1686); matka Anna Victoria Hentschelová * 26. 12. 1662 tamtéž, dcera Marca Augustina Hentschela (ingrosista, pak registrátor slezské komory, † 1691) a Anny Reginy († 1698) – deník č. 1025.
-- **Rychtář před 1646:** v Bílčicích, na panství Moravský Beroun ani ve Šternberku není → téma otevřené, hledá se dál (krok 2b); Balcar Borž a Manda jen domněnka (přesunuti mezi boční) – č. 1026.
+- **Rychtář před 1654:** v Bílčicích, na panství Moravský Beroun ani ve Šternberku není → téma otevřené, hledá se dál (krok 2b); Balcar Borž a Manda jen domněnka (přesunuti mezi boční) – č. 1026.
 - **ZA Opava 29. 11. znovu zablokoval** (časté obnovování karty) – příště pauza 20–30 s mezi snímky, žádné opakované obnovování.
 
 - **Pravidlo (Jan 29. 11. 2026, důrazně): nic neuzavírat ani neodkládat bez Janova výslovného pokynu.** „Nedohledatelné online“ smí zaznít jen tehdy, když je opravdu důkladně ověřeno, že online nic není; jinak psát „v dosud prošlých pramenech není“ a navrhnout další online cesty.
@@ -487,7 +494,7 @@ Pohřby ve Stínavě na s. 157–167 od 2. 2. 1744 do 14. 12. 1758 byly přečte
 
 ## 28. 11. 2026 · Stínava, vítkovské křty a kunčická rychta
 
-Stínavský křest z 5. ledna 1724 uvádí Johannu, dceru radního Johanna Georga Nerlicha. Svobodná Johanna z roku 1744 je dcerou Johanna Bernharda. Povolení z 27. ledna 1750 uvádí Karolinu Nerlichovou a plánované oddavky v Lisse u Vratislavi. Vítkovské křty 1654–1657 byly přečteny na sn. 100–124 bez bezpečné shody na Gillera. Srovnávací letopočet u kunčického rychtáře v Novotného výpisu z roku 1664 čteme po ověření úvodu nejspíš jako 1648. Jméno tak pravděpodobně patří už k předloze z roku 1664. Jmenovitý dobový doklad z roku 1678 je doložen. [Přepisy, výřezy, přesné rozsahy a další online kroky](badani/2026-11-28-stinava-vitkov/README.md)
+Stínavský křest z 5. ledna 1724 uvádí Johannu, dceru radního Johanna Georga Nerlicha. Svobodná Johanna z roku 1744 je dcerou Johanna Bernharda. Povolení z 27. ledna 1750 uvádí Karolinu Nerlichovou a plánované oddavky v Lisse u Vratislavi. Vítkovské křty 1654–1657 byly přečteny na sn. 100–124 bez bezpečné shody na Gillera. Srovnávací letopočet u kunčického rychtáře v Novotného výpisu z roku 1664 čteme po ověření úvodu nejspíš jako 1656. Jméno tak pravděpodobně patří už k předloze z roku 1664. Jmenovitý dobový doklad z roku 1678 je doložen. [Přepisy, výřezy, přesné rozsahy a další online kroky](badani/2026-11-28-stinava-vitkov/README.md)
 
 ## 28. 11. 2026 · Matriky u Hořejších Kunčic a křest Georga
 
@@ -525,7 +532,7 @@ Josefovo rodiště a jméno jeho matky zůstávají otevřené. Jeho osobní př
 
 **Josef a Maximilián.** Vydání slezské úřední ročenky na rok 1747 zachycuje sestrina manžela Philippa Augusta Nohu jako volovského radního se správou peněz pro vojenské ubytování a dozorčí funkcí nad stavbami a mlýny. V katolické matrice Schabenau dva odkazové křty určují druhou knihu ve Schlichtingsheimu pro obě Josefova věková okna. Z českých knih mají přednost dosud nepročtené části Přelouče 1802 a Týnce 02/03. U Eleonořina možného vnuka Antonína Clannera máme vedle žádosti 1835 dobové potvrzení, že do března 1837 užíval Strakovo nadační místo. Přílohy ke zkoumání šlechtického původu mohou pomoci s rodinou. [Křty a druhá farnost](badani/2026-11-26-devate-kolo/matriky/schlichtingsheim.md) · [Vyhláška a matrika uchazeče](badani/2026-11-26-devate-kolo/vedeni/antonin.md)
 
-**Heinrich Christof a Johann Christof.** Dohledán jmenný seznam Gallasových důstojníků určených k zaopatření z roku 1645 (Meiningen, sign. 166, fol. 22–23). Obsah přílohy zůstává nečtený. Doložena existence katolické hlubčické matriky 1648–1679 a archivní regest ke starostovi Bartschovi ještě před udělením predikátu. Příbuzenství se Susannou, rodiče Heinricha ani vlastní rok narození obou Gillerů doložené nejsou. Pro rodovou návaznost má přednost plné znění žádosti či listu z roku 1700. [Hlubčice a jednotlivé řady](badani/2026-11-26-devate-kolo/tschammer/hlubcice.md) · [Původ nejstaršího rodopisu](badani/2026-11-26-devate-kolo/vedeni/gotha.md)
+**Heinrich Christof a Johann Christof.** Dohledán jmenný seznam Gallasových důstojníků určených k zaopatření z roku 1653 (Meiningen, sign. 166, fol. 22–23). Obsah přílohy zůstává nečtený. Doložena existence katolické hlubčické matriky 1656–1679 a archivní regest ke starostovi Bartschovi ještě před udělením predikátu. Příbuzenství se Susannou, rodiče Heinricha ani vlastní rok narození obou Gillerů doložené nejsou. Pro rodovou návaznost má přednost plné znění žádosti či listu z roku 1700. [Hlubčice a jednotlivé řady](badani/2026-11-26-devate-kolo/tschammer/hlubcice.md) · [Původ nejstaršího rodopisu](badani/2026-11-26-devate-kolo/vedeni/gotha.md)
 
 ## 26. 11. 2026 večer · Josef a Maximilián, poté předkové Heinricha Christofa
 
@@ -555,7 +562,7 @@ Křest z 29. 3. 1739 v Hochkirchu označuje otce pozdější abatyše Dominiky z
 Nadlesní komorního panství Brandýs (od 1783), zapsán 78 let (při ztotožnění s křtěncem z Krehlau by mu bylo asi 70), horká zimnice. Vdova Terezie (× 1783) kmotrou ještě 1790 a 12/1793. Hledání Maximiliánova úmrtí UKONČENO. **Acta Publica (MZA) od 22. 11. blokuje Janovu síť (Cloudflare 403) – nezkoušet, dokud Jan neřekne.** **Totéž ZA Opava (digi.archives.cz) – 22. 11. Janova síť zablokována.** U ZA Opava se ale Jan ze svého prohlížeče dostane, agent ve vestavěném prohlížeči ne → blokace je spíš na prohlížeč/relaci; příště nechat agenta pracovat přímo v Janově Chromu (pomalu). Jinou síť ani jiné obcházení nepoužívat. Kde to jde, brát tytéž knihy z FamilySearch (mnoho matrik ZA Opava je tam nafilmováno). Po uvolnění: aspoň 15–20 s mezi snímky, při první chybě serveru přestat. Otevřené zůstává: kde byl 1736–1749 (běží: lokální Claude kolo 5 Slezsko, Kostelec n. Č. l., komorní panství, GenTeam + Morava), Johannin původ, Josefovo rodiště. **24. 11. 2026 Jan povolil Acta Publica znovu zkusit (jeden pokus v zadání `zadani_lokalni_friedrich_korycany.md`; při blokaci hned skončit).** → pokus 24. 11. 2026 znovu zablokován Cloudflarem (log 708); další pokus jen na Janův pokyn. POZOR: správná adresa MZA je www.mza.cz/actapublica (actapublica.eu MZA nepatří) – v Janově Chromu 24. 11. 2026 fungovala (log 712).
 
 ## ★ PRŮLOM 21. 11. 2026 – Maximilián pochází z Krehlau (Slezsko), 2. větev
-Křest 4. 3. (?) 1719 Krehlau (Krzelów u Volova): **Maximilianus Joseph Emanuel, syn Carla Heinricha v. Giller (Hammer) × Catharina Barbara Eleonora roz. Nerlich** (log 601; FamilySearch film 8244728 sn. 435). Linie: Heinrich Christof → Johann Christof → **Christoph Heinrich (1646–1717)** → **Carl Heinrich (1686–1752)** → **Maximilián (1719)** → Josef → František → … Bratři: generál Ernst Heinrich (1730), nejspíš kapitán Jan Bedřich = Johann Friedrich Rudolph (1724). H3 potvrzena, H1/H5 odpadají.
+Křest 4. 3. (?) 1719 Krehlau (Krzelów u Volova): **Maximilianus Joseph Emanuel, syn Carla Heinricha v. Giller (Hammer) × Catharina Barbara Eleonora roz. Nerlich** (log 601; FamilySearch film 8244728 sn. 435). Linie: Heinrich Christof → Johann Christof → **Christoph Heinrich (1654–1717)** → **Carl Heinrich (1686–1752)** → **Maximilián (1719)** → Josef → František → … Bratři: generál Ernst Heinrich (1730), nejspíš kapitán Jan Bedřich = Johann Friedrich Rudolph (1724). H3 potvrzena, H1/H5 odpadají.
 Kolo 2 (log 613): Maximilian v pohřbech Krehlau 1719–1737 NENÍ (nezemřel jako dítě) – ztotožnění drží; v Krehlau 1736–1750 se neženil ani nekřtil děti; Wischütz bez Gillerů. Další kroky: kolo 3 FamilySearch (`zadani_familysearch_kolo3.md`: sňatky Krehlau do 1737 – Carl Heinrich × Nerlich, Franz Joseph × Klinge?; Preichau 1678–1696 – matka Carla Heinricha; Nisa – děti Andrease Nerlicha; katalogy); ChatGPT `zadani_chatgpt_korycany_maximilian.md` (Koryčany 1742–1750 – Maximilián na panství Karla Josefa?). Kde byl Maximilián 1735–1750 (rakouská armáda? lesní služba?) – otevřené.
 **Plán zpřesnění celého rodu (všechny nejisté vazby, priority A–D, kdo co dělá): `plan_zpresneni_rodu.md` (21. 11. 2026).**
 

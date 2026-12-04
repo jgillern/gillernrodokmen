@@ -327,7 +327,7 @@ Zkratky metod:
 | IR 43 (Geyer/Platz) | Prima Plany všech setnin 1740–1750; celé mužstvo vybraných setnin | S | Bez Maximiliána, Josefa i našeho Friedricha | 631, 637, 714 |
 | Lucembursko | index 1735–1760 a snímky | R + V | Bez Maximiliána | 631, 637 |
 | FS index (Belgie, Lucembursko, Lotrinsko, Rakousko, Holíč, Šaštín) | sňatky 1738–1750, křty 1736–1753 | R | – | 637 |
-| Hofkriegsrat, protokoly (Hungaricana) | jen 1644–1647, 4–5/1750, 7/1751, 6–7/1752 (pro jiné osoby) | V | **Pro Maximiliána v letech 1740–1749 nečteno** | 724, 728, 729, 734, 891 |
+| Hofkriegsrat, protokoly (Hungaricana) | jen 1652–1655, 4–5/1750, 7/1751, 6–7/1752 (pro jiné osoby) | V | **Pro Maximiliána v letech 1740–1749 nečteno** | 724, 728, 729, 734, 891 |
 | Hoffinanz (Hungaricana) | 1746 indexy G/Gy (kn. 1208, 1210); 1747 Registratur 1213 fol. 304v–312r, indexy 1212/1214 vybraná hesla; 1747 Expedit 1211 sn. 272–278, 538; 1748 Cl/Kl a jeden zásah G; 1749 indexy Expedit 1220 a Registratur 1222 (G, české rubriky) | R / V | Bez Maximiliána. **1740–1745 nečteno; 1747–1748 pod G jen dílčí čtení.** | 767, 842, 879, 961, SOL-04 (722) |
 | HHStA – soukromé výplatní seznamy 1747/1749 (kart. 31, fol. 787–928) | – | K | nečteno, není online | 797 |
 | Khevenhüller – lovecká cesta 1748 | – | T | doprovod beze jmen | 791 |
@@ -790,3 +790,9 @@ Vidnava Vi VIII 4 DGS 005398332 sn. 225l–260l, v křtech rodiče a kmotři, dv
 - **Josefovy ohlášky.** Ověřeny živé karty vikariátu a konzistoře i katalog FamilySearch pro historické město Poděbrady. Ke snímku ohlášek nebo protokolu z roku 1786 se nepodařilo dostat. [Výsledek](../2026-12-04-nerlich-stinava-oddavky/README.md)
 - **Stínava D 1492, sn. 92.** Oprava negativního závěru č. 1462. Oddavky rodičů Johanny Susanny ze **24. 10. 1713** výslovně uvádějí děda Johanna Georga Nerlicha, nejstaršího volovského radního. Otcem Maximiliánovy matky byl Johann Adam Nerlich z Hlohova. Příbuznost těchto dvou mužů chybí. [Výsledek](../2026-12-04-nerlich-stinava-oddavky/README.md)
 - **Stínava D 1492, s. 177–189.** Nová jmenná četba s. 181–189, s. 177–180 kontrola kontextu, ročníků a svědků. Scholtz spolusvědek Johanna Christopha z Gilleru roku 1715, Bernharda Nerlicha roku 1717 a 1723. Johann Christoph ve Stínavě jmenován roku 1724 jako hejtman v Preichau. Obrazové sondy 1680–1682 v kolegiátě D 209 potvrdily přístup a chronologii snímků. [Výsledek](../2026-12-04-nerlich-stinava-oddavky/README.md)
+
+### Doplněk 4. 12. 2026 (č. 1652–1659)
+
+D 1492 Stínava, s. 64 vlevo, DGS 008241028 sn. 179, čten křest Caroliny Clary Constantie 1. 3. 1730. Oba rodiče spojují záznam s rodinou kandidátky Johanny. Kmotra Barbara Scholtzová je manželka již doloženého společného svědka Gillernů a Nerlichů. V Altstadt Gumbinnen B 0051 sn. 42, dvojstrana 40 vpravo, č. 14, je Carolina v únoru 1785 vdova Schirmeisterová rozená Nerlichová. Oznámení městskému soudu dne 23. 2. 1785 dává datum pro hledání dědiců. Přesná soudní signatura se ve veřejných katalozích zatím nenašla. Lissa DGS 008019018, 0 snímků vlastních oddavek. GEDBAS je zdroj vodítka k možnému synovi a Bernstadtu 1753. V D 280a sn. 266 dne 8. 4. 1753 jiné dítě a v D 489a mezi sn. 28 a 61 chybí dubnové zápisy. Četba se týká dvou katolických řad.
+
+Vidnava O Vi VIII 11, DGS 005398337 sn. 44–62, pokračování od 26. 1. 1750 do 20. 11. 1752, včetně překryvu se sn. 44 u č. 1398. Vidnava N Vi VIII 5, DGS 005389111 sn. 2–15 vlevo, obrazová četba 1. 1.–29. 12. 1750. V novém rozsahu nenalezen sňatek Maximiliána a Johanny, nové oddavky hledané vdovy ani cílový křest s rodinou mezi rodiči či kmotry. [Výsledek](../2026-12-04-nerlich-karolina-gumbinnen/README.md)

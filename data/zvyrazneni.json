@@ -7629,5 +7629,29 @@
   ],
   "status": "ok",
   "note": "Jmenný řádek rytmistra von Gillern."
+ },
+ "n_1730_stinava_nerlich_carolina_constancia": {
+  "boxes": [
+   [
+    0.012,
+    0.02,
+    0.986,
+    0.955
+   ]
+  ],
+  "status": "ok",
+  "note": "První zápis na s. 64 vlevo, celý křest včetně kmotrů."
+ },
+ "z_1785_gumbinnen_schirmeister_carolina_nerlich": {
+  "boxes": [
+   [
+    0.01,
+    0.045,
+    0.985,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 14, věk a příčina smrti, vpravo dodatek městskému soudu."
  }
 }

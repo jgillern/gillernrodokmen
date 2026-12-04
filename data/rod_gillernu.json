@@ -2021,6 +2021,7 @@
       "stav": "lit",
       "vazba": "Gillernové v pruském Slezsku a Prusku. Generál Ernst Heinrich (1730–1792) byl mladší bratr našeho Maximiliána. Přesné napojení Oswaldovy větve zůstává otevřené.",
       "fakta": [
+       "V katolické Stínavě se 16. 6. 1744 ženil Johann Gottlieb Bergmann (?), myslivec u pana von Giller v Altwohlau. Zaměstnavatelovo křestní jméno zápis neuvádí.",
         "Carl Friedrich Wilhelm von Gillern se 15. 10. 1817 oženil s von Königovou ve Vratislavi. Je pravděpodobně totožný s lehnickým poručíkem z Oswaldova křtu. Samostatný profil sleduje jeho matriční a vojenské stopy.",
         "V katolické matrice Hochkirchu je v Rettkau v letech 1750–1754 doloženo pět dětí Marie Franciscy rozené hraběnky von Osteschau. Nově Ernst Wilhelm (28. 5. 1753) a Leopold Antonius (30. 5. 1754). Leopoldův zápis výslovně jmenuje Franze Josepha a rok 1753 přesně potvrzuje kmotrovství koryčanského páru.",
         "Gotha 1884 označuje Kristiána Matyáše Antonína z Koryčan za Oswaldova praděda, dvě mezilehlé generace nejmenuje. Kristiánův dosud doložený syn Carl zemřel jako dítě. Oswaldův křest v Goldbergu jmenuje v rubrice kmotrů dva Gillerny z Lehnice včetně poručíka Carla Friedricha Wilhelma. Zkratka mezi jmény může určovat, kdo koho zastupoval. Rodiče Moritze Eduarda Alexandra zatím nejsou přímo doloženi.",
@@ -2109,6 +2110,7 @@
         }
       ],
       "zaznamy": [
+       "o_1744_stinava_bergmann_kuntze",
         "o_1736_rettkau_maria_francisca_guller",
         "n_1737_hochkirch_maria_josepha_giller",
         "n_1739_hochkirch_maria_anna_giller",
@@ -2546,6 +2548,8 @@
      "stav": "doc",
      "vazba": "bratr Carla Heinricha – strýc našeho Maximiliána",
      "fakta": [
+      "Dne 23. 3. 1718 byl v katolické Stínavě jako hejtman v Preichau kmotrem Marie Františky, dcery radního Johanna Bernharda Nerlicha a Johanny Susanny. Jeho žena Maria Martha z Gilleru byla uvedena mezi kmotry dalších dětí této rodiny v letech 1715 a 1716.",
+      "Dne 4. 4. 1718 je Maria Martha Regina von Giller v matrice téže farnosti uvedena jako manželka hejtmana v Preichau a kmotra Antona Ambrože Hausnera. Dalšími kmotry byli Carl Heinrich z Hammeru a Franz Joseph z Horního Krehlau.",
       "Dne 26. 11. 1715 svědčil ve Stínavě u oddavek spolu s radním Valentinem Scholtzem. Tentýž radní je v letech 1717 a 1723 mezi svědky společně s Johannem Bernhardem Nerlichem.",
       "Dne 11. 7. 1724 je při oddavkách Marie Eleonory Hoffmannové s Johannem Christophem Reißnerem (?) ve Stínavě výslovně svědkem jako hejtman v Preichau.",
       "Pokřtěn 3. (?) 7. 1683 v Preichau jako syn Christopha Gillera, hejtmana v Preichau, a jeho první manželky Cathariny Juliany, která o tři dny později zemřela; Carl Heinrich a Franz Joseph byli jeho nevlastní bratři (matka Anna Victoria Hentschelová). Jako hejtman v Preichau byl svědkem na sňatcích 1713, 1714 (bratr Franz Joseph), 1717, 1719 a 1723 („Ritter … auf G…“).",
@@ -2629,6 +2633,10 @@
       }
      ],
      "zaznamy": [
+      "n_1718_stinava_nerlich_maria_francisca",
+      "n_1715_stinava_nerlich_johannes_josephus_bernardus",
+      "n_1716_stinava_nerlich_maria_johanna_martha",
+      "n_1718_stinava_hausner_antonius_ambrosius",
       "j_1732_vratislav_gillern_baroni_repertar",
       "n_1705_preichau_giller_kmotr",
       "n_1683_giller_johann_christoph",
@@ -2761,6 +2769,7 @@
       "stav": "doc",
       "vazba": "bratr Carla Heinricha – strýc našeho Maximiliána",
       "fakta": [
+       "Dne 4. 4. 1718 kmotrem Antona Ambrože Hausnera ve Stínavě jako „Herr Frantz Joseph von Giller auff Ober Krehlau“. Kmotrovali i jeho bratr Carl Heinrich a Maria Martha Regina z Gilleru z Preichau.",
         "Oženil se v Krehlau v květnu (?) 1714 s Leonorou Hedwig Klingeovou, dcerou Valentina Klinge, komorníka (?) ve Winzigu (?); ženich zapsán jako syn „bývalého hejtmana v Preichau“ Christopha Heinricha, svědky byli bratři Johann Christoph a Carl Heinrich.",
         "Syn Christopha Heinricha von Giller; bratři Carl Heinrich (náš předek) a Johann Christoph.",
         "Pán na Ober-Krehlau (Horní Krehlau, dnes část Krzelówa u Volova) – sousední statek bratra Carla Heinricha na Nieder-Krehlau; podle Sinapia (1728) také hejtman v Preichau.",
@@ -2813,6 +2822,7 @@
         }
       ],
       "zaznamy": [
+       "n_1718_stinava_hausner_antonius_ambrosius",
         "o_1714_giller_klinge",
         "o_1742_rettkau_friderica_giller_unruh",
         "n_1747_krehlau_franz_joseph_kmotr",
@@ -4852,6 +4862,11 @@
      "stav": "doc",
      "vazba": "Otec Johanny Susanny Nerlichové ze Stínavy. Její totožnost s Maximiliánovou manželkou je otevřená.",
      "fakta": [
+      "Při křtu syna Johanna Josefa Bernharda 19. 6. 1715 je mezi kmotry Maria Martha von Giller. Syn je pohřben 26. 6. téhož roku ve věku devíti dnů.",
+      "Při křtu dcery Marie Johanny Marthy v září 1716 zastoupila Marii Marthu von Giller Ursula Barbara Petzoldová. Dívka byla pohřbena 23. 5. 1717 ve věku 35 týdnů. Je odlišná od Bernhardovy později doložené dcery Johanny Susanny.",
+      "Dne 23. 3. 1718 byl při křtu dcery Marie Františky mezi kmotry Johann Christoph von Giller, hejtman v Preichau a Maximiliánův strýc. Bernhard 4. 4. 1718 kmotroval dceři Carla Hausnera, jehož syn měl téhož dne kmotry z rodu Giller.",
+      "Charlota Juliana, pokřtěná 17. 9. 1722, je jako Juliana Charlotta pohřbena 12. 10. téhož roku ve věku 24 dnů.",
+      "Anna Terezie je při oddavkách s hrabětem von Ranzau ve Vratislavi 23. 9. 1742 výslovně Bernhardovou dcerou. Křest 28. 6. 1743 odkazuje na tyto oddavky, jmenuje křtěncovu matku Marii Terezii rozenou Nerlichovou a vedle ní jako kmotry Bernhardovu vdovu i dceru Johannu.",
       "Dne 24. 10. 1713 se ve Stínavě oženil s Johannou Susannou, dcerou chirurga Eliase Rakunského (?). Ženich je v oddavkách licentát obojího práva, městský soudní aktuár a manželský syn Johanna Georga Nerlicha, nejstaršího radního ve Volově.",
       "Ve Stínavě roku 1717 svědčil jako radní s Valentinem Scholtzem. Roku 1721 je doložen jako radní i císařský výběrčí cla, roku 1723 opět svědčil společně se Scholtzem.",
       "Při křtu dcery Charloty Juliany 17. 9. 1722 je uváděn jako radní a císařský výběrčí cla. Manželka je zapsána jako Johanna Susanna.",
@@ -4862,6 +4877,15 @@
       "Rodokmen GEDBAS uvádí jako Carolinina syna Georga Carla Christiana Schirmeistera. V křtu jeho vlastního prvorozeného syna 15. 1. 1788 je Georg samostatně doložen jako asistenční rada u zemského kolegia v Marienwerderu, s manželkou Annou Charlottou von Meyerovou. Jeho rodiče zápis nejmenuje."
      ],
      "zaznamy": [
+      "n_1715_stinava_nerlich_johannes_josephus_bernardus",
+      "z_1715_stinava_nerlich_johannes_josephus_bernardus",
+      "n_1716_stinava_nerlich_maria_johanna_martha",
+      "z_1717_stinava_nerlich_maria_johanna_martha",
+      "n_1718_stinava_nerlich_maria_francisca",
+      "n_1718_stinava_hausner_ursula_maria",
+      "z_1722_stinava_nerlich_charlotta_juliana",
+      "o_1742_stinava_ranzau_nerlich_anna_theresia",
+      "n_1743_stinava_ranzau_alexander_ludwig_anton",
       "z_1741_stinava_nerlich_johann_bernhard",
       "n_1728_stinava_nerlich_josepha_rosalia",
       "z_1728_stinava_nerlich_josepha_rosalia",

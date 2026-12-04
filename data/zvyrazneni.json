@@ -7845,5 +7845,149 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1715_stinava_nerlich_johannes_josephus_bernardus": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý zápis ze dvou stránek v pořadí rukopisu"
+ },
+ "z_1715_stinava_nerlich_johannes_josephus_bernardus": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1716_stinava_nerlich_maria_johanna_martha": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1717_stinava_nerlich_maria_johanna_martha": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1718_stinava_nerlich_maria_francisca": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý zápis ze dvou stránek v pořadí rukopisu"
+ },
+ "n_1718_stinava_hausner_antonius_ambrosius": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1718_stinava_hausner_ursula_maria": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1722_stinava_nerlich_charlotta_juliana": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1742_stinava_ranzau_nerlich_anna_theresia": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1743_stinava_ranzau_alexander_ludwig_anton": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1744_stinava_bergmann_kuntze": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1744_stinava_nerlich_johanna_oddavkovy_listek": {
+  "boxes": [
+   [
+    0.08,
+    0.22,
+    0.98,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

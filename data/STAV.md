@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Stínavská Johanna a oddavkový lístek (č. 1705–1711)
+
+- **18. 6. 1744** dostala Johanna Nerlichová lístek k oddavkám mimo Stínavu s kapitánem Adamem z Kolowrat (?) v Tyrolsku. Otec nevěsty ani provedení svatby nejsou v lístku uvedeny.
+- **Kmotrovství přímo mezi rodinami.** Marie Martha z Gilleru je zapsána u dvou dětí Bernharda Nerlicha a Johann Christoph z Gilleru je 23. 3. 1718 jmenovitě kmotrem jeho dcery Marie Františky. Křtěná jmenovkyně Maria Johanna Martha zemřela už 23. 5. 1717 jako dítě.
+- Anna Terezie, dcera Bernharda, se doloženě vdávala 23. 9. 1742 ve Vratislavi. Kartotéka důstojníků nemá v přečteném bloku Adama. Oddavky v Lisse jsou na FamilySearch přístupné ve středisku či přidružené knihovně.
+- Přednost má dohledání oddavek z povolení roku 1744 a určení, ke které domácnosti nevěsta patřila. [Zpráva s přepisy a výřezy](badani/2026-12-04-stinava-johanna-kolowrat/README.md)
+
 ## ★ 4. 12. 2026 – Leskovecké matriky a Marina Bartschová (č. 1701–1704)
 
 - Dva křty z let 1650 a 1652 jsou v obou knihách v různě podrobné podobě. Ve starším svazku začíná souvislý úsek roku 1650 zářím. Únorový křest Heinricha Schultze je doložen v Br VI 2.

@@ -684,3 +684,7 @@ Ve vídeňské matrice St. Stephan 02-043 s. 651 potvrzen předběžný výklad 
 V Bílčicích Vs Karlovec sign. 5933, W89l a W90l, výslovné zasedání 18. 2. 1669 v účtech jiných rodin. Stejný den uvádí sign. 5932 sn. 14 u Bartschových. Vs Šternberk NAD 1547 pom. 375 zahrnuje správu Karlovce a starší listiny a potvrzovací knihy. Konkrétní paralelní zápis se zatím nepodařilo určit. W145r přečten, roku 1682 má převod od Hanse Richtera na Hanse Jäckella. Dvorecký sn. 3 z D 2 sign. 172 opakuje Christiana Gillera a 60 měřic ze soupisu 1678. Kunčický oddíl této fase zůstává evidován z dřívějška. Pro otcovskou linii dál hledat ve starém vypořádání Bartschových a v úplném šlechtickém listu. [Výzkumná zpráva](../2026-12-03-vek-a-pozustalosti/README.md)
 
 [Doplňující deník](../2026-12-03-vek-a-pozustalosti/denik.md)
+
+### Doplněk 4. 12. 2026
+
+Vs Karlovec sign. 5933 W146 pravé fol. 157r, roku 1684 převod Mayer–Mayer s povinností vystrojit bratrovi svatbu. Výslovný odkaz na písemné potvrzení o kovárně v opisu urbáře 1652 G 371 inv. 499, sn. 35r. V opisu téhož typu z 1664 inv. 501 sn. 28r jmenován držitel rychty Christoph Bartsch. Dále hledat Susannin podíl ve vypořádání i uvnitř převodů. V českých stavovských deskách DZSt 38 pokrývá 1657–1731, DZSt 35 má inkoláty 1693–1730. Borovičkův popis 1915 s. 119 výslovně uvádí opisy ze Salbuchů 105, 154 a 163 v Doerrově sbírce, k ověření konkrétní listy Gillernů. [Výzkumná zpráva](../2026-12-04-vidnava-bilcice-a-josef/README.md) · [Doplňující deník](../2026-12-04-vidnava-bilcice-a-josef/denik.md)

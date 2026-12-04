@@ -7077,5 +7077,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1818_liegnitz_gillern_sophie_von_koenig": {
+  "boxes": [
+   [
+    0.025,
+    0.604,
+    0.987,
+    0.758
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1818_rosnochau_gillern_joseph_von_winkler": {
+  "boxes": [
+   [
+    0.018,
+    0.57,
+    0.971,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -6160,6 +6160,45 @@
         "z_1823_liegnitz_hayn_lekar"
       ]
     },
+    "sophie_liegnitz_von_koenig": {
+      "jmeno": "Sophie von Gillern, provdaná von König",
+      "krest": "Sophie",
+      "roky": "× 20. 1. 1818 Lehnice",
+      "stav": "doc",
+      "vazba": "Dcera nejmenovaného majora von Gillern. Totožnost se Sophií Ernestinou Friederikou pokřtěnou v Lehnici roku 1797 zůstává k ověření.",
+      "fakta": [
+        "Dne 20. 1. 1818 se v Lehnici oženil poručík von König se Sophií, dcerou majora von Gillern, podle dobového oznámení.",
+        "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují."
+      ],
+      "zaznamy": [
+        "o_1818_liegnitz_gillern_sophie_von_koenig"
+      ]
+    },
+    "joseph_rosnochau_marklowice": {
+      "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
+      "krest": "Joseph",
+      "roky": "× 30. 6. 1818 Rosnochau",
+      "stav": "doc",
+      "vazba": "Slezský baron doložený v Rosnochau. Příbuznost s hlavním kmenem ani s Oswaldem dosud nebyla doložena.",
+      "fakta": [
+        "Dne 30. 6. 1818 se v Rosnochau oženil baron Joseph von Gillern, poručík a rytíř, s Charlottou von Winkler. Otec nevěsty byl úřední rada, okresní policejní komisař a dědičný pán na Rosnochau.",
+        "Přehled dějin člení oba statky. Joseph podle něj držel Horní Marklowice (Ober-Marklowitz) od roku 1818 a je tam uváděn ještě roku 1830. Roku 1837 už přehled jmenuje Theodora von Garnier. Převodní listiny čekají na ověření.",
+        "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa."
+      ],
+      "zaznamy": [
+        "o_1818_rosnochau_gillern_joseph_von_winkler"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Damian Dąbrowski, Marklowice, dějiny Horních Marklowic",
+          "odkaz": "https://palaceslaska.pl/index.php/indeks-alfabetyczny/m/886-marklowice"
+        },
+        {
+          "nazev": "Silius Radicum, evangelická matrika Loslau 1802–1849, 14/148/0/1",
+          "odkaz": "https://siliusradicum.pl/ksiegi-metrykalne/asc-parafii-ewangelickiej-wodzislaw-dyhrngrund-loslau/"
+        }
+      ]
+    },
     "friedrich_wilhelm_liegnitz": {
       "jmeno": "Friedrich Wilhelm von Gillern",
       "krest": "Friedrich Wilhelm",
@@ -8531,6 +8570,22 @@
             "pozn": "major pevnosti Cheb, říšský rytířský stav 1703; 1712–1713 „Baron von Giller“ v Kronbergu (Taunus). Jak je spřízněn s ostatními Gillery, nevíme.",
             "manzel": "× Eleonore von Cronberg",
             "profil": "frantisek_mikulas"
+          },
+          {
+            "jmeno": "Sophie von Gillern, provdaná von König",
+            "stav": "doc",
+            "roky": "× 20. 1. 1818 Lehnice",
+            "manzel": "Poručík von König",
+            "pozn": "Otec byl major von Gillern. Jeho křestní jméno a vazba ke kmotrovi Oswalda čekají na ověření.",
+            "profil": "sophie_liegnitz_von_koenig"
+          },
+          {
+            "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
+            "stav": "doc",
+            "roky": "× 30. 6. 1818 Rosnochau",
+            "manzel": "Charlotte von Winkler",
+            "pozn": "Poručík a rytíř. Podle historiografie držitel Horních Marklowic od roku 1818.",
+            "profil": "joseph_rosnochau_marklowice"
           },
           {
             "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",

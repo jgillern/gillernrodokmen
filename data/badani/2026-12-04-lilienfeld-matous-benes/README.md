@@ -1,0 +1,30 @@
+# Matouš a Beneš Gillerové z Lilienfeldu
+
+4. 12. 2026 · T3-5
+
+## Hledaná vazba
+
+V části „Gillerové z Lilienfeldu – Opava, Krnov, Olomouc“ začíná jedna skupina Matoušem, držitelem erbovního listu z roku 1568, a druhá Benešem a jeho doloženými dětmi. Matouš je od roku 1557 uváděn v opavské městské radě. Beneš je od roku 1556 doložen jako opavský student ve Vitemberku a jeho přídomek z Lilienfeldu potvrzuje vklad z 5. 6. 1572. V převodu téhož majetku roku 1588 Ezechiel jmenuje svého zesnulého otce Beneše, bratra Gottharda a sestry Elžbětu a Marynu. K Matoušovi se ani tento převod, ani vklad z roku 1572 podle dosavadního čtení nevyjadřují. [Wittenberg, s. 320](https://archive.org/details/bub_gb_DbEOAAAAQAAJ/page/n331/mode/1up?q=Giller) · [Edice desk, kniha VII, s. 243](https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:5b0b27d5-f81a-4401-9e72-11b1ec34084a) · [Přepisy a kontrola knihy VIII](../2026-12-03-matyas-dedici-benese/README.md)
+
+[Úsudek] Stejné příjmení a přídomek v Opavě už čtyři roky po erbovním listu silně podporují příslušnost obou mužů k téže rodině. Pilnáček a Tesař uvádějí otce a syna. Korbelářová a Žáček uvádějí příbuzného a jako možnost zmiňují bratra. Pilnáčkův odkaz na fol. 324 míří k udělení erbu Matoušovi. Odkazy na Zukala a Praska jsou u něj souhrnné. Určení otcovství z nich zatím nelze nezávisle ověřit. Chronologie dovoluje obě varianty. [Pilnáček, heslo 865, dříve přečtený obraz a přepis](../2026-11-29-lilienfeld-tisk/README.md#13-heslo-giller-z-lilienfeldu-d%C3%ADl-2-go-1972-s-1516) · [Tesař, s. 17](https://www.academia.edu/79419579/) · [Korbelářová a Žáček, s. 14, pozn. 46](https://www.szm.cz/media/docs/slsb-113-2015-c-1-5ee7234c25c12.pdf#page=14)
+
+Pilnáček připisuje Benešovi také členství v radě v roce 1591 a obchod se železem v roce 1595. Oba letopočty jsou po převodu, v němž Beneš vystupuje jako zesnulý. Tesař uvádí u radního a kupce Ezechiela. Ezechiel je kandidát k ověření těchto pozdějších zmínek. Dokud nebudou přečteny původní záznamy, nelze je připsat konkrétní osobě. [Pilnáček, s. 15–16](https://ndk.cz/view/uuid:9eea46e0-6da1-11ee-9a22-5ef3fc9bb22f?page=uuid:6c5670e4-c392-4ec5-b76b-2193e6354858) · [Zukal, 1898, s. 9, pozn. 3](https://www.digitalniknihovna.cz/mzk/view/uuid:227a50f0-3df7-11eb-b577-005056827e52?page=uuid:80cdd444-64c8-479a-98bb-e9cfb6815117)
+
+## Kde leží text erbovního listu
+
+| Pramen | Ověřený obsah a rozsah |
+|---|---|
+| Národní archiv, Salbuchy, Vídeň, NAD 21, inv. č. 122, kniha 287 | Katalog popisuje 358 folií z let 1560–1570. Doerrův tištěný regest na s. 47 odkazuje na fol. 324. U pražské položky se nezobrazily digitální přílohy. [Katalog svazku](https://digitalnibadatelna.nacr.cz/proarchiv_vade/entityDetail/cbebb00d79574534ac43f7f5a2b75b5c) · [Doerr, s. 47](https://www.historie.hranet.cz/heraldika/pdf/doerr1900.pdf#page=29) |
+| Rakouský státní archiv, AT-OeStA/AVA Adel HAA AR 287.47 | Podrobný katalog k dříve evidované signatuře potvrzuje český opis z roku 1923, fol. 1–3, a udělení 10. 4. 1568 ve Vídni. Katalogová poznámka „an die tschechoslowakische Regierung ausgefolgt“ uvádí předání československé vládě. U položky nebyl zobrazen obraz opisu. [Archivní detail](https://www.archivinformationssystem.at/detail.aspx?ID=4474530) |
+
+Doerrův regest jmenuje u položky 324 Matouše Gillera a povolení k přídomku. I u sousedních aktů uvádí jmenované příjemce, například tři bratry Gloczmanovy. Z regestu u Gillera lze tedy převzít jméno pojmenovaného příjemce. Rozsah oprávnění dalších členů rodiny a případné údaje o Benešovi může upřesnit plné znění. Katalogové údaje neobsahují text listiny. [Doerr, svazek 287, s. 47](https://www.historie.hranet.cz/heraldika/pdf/doerr1900.pdf#page=29)
+
+## Kontrola dalších online pramenů
+
+- **Rohlík, Opavské zemské desky, knihy zadní 1537–1613.** Ve veřejném OCR vrátil dotaz Gieler jen s. 354–355 a Lilienfeldu s. 243 a 354. Pro Giller, Geller, Giler a Gelorovský se shoda neobjevila. Tvar Giler je přitom v předchozím ručním čtení s. 243, takže nulový výsledek OCR nevylučuje další zápis. Při dotazu Olšanský se na s. 645, č. 29a zobrazil úryvek s polovinou Malého olšanského dvora, dvěma zahradami a domkem. Úryvek neukázal datum ani držitele. Obraz edice v tomto sezení vyžadoval přihlášení k DNNT. [S. 645](https://www.digitalniknihovna.cz/mzk/view/uuid:f3efe1e0-51ce-11ec-a74c-005056827e52?page=uuid:14e52af6-4de1-4032-ab77-313aa8f566a7&fulltext=Ol%C5%A1ansk%C3%BD)
+- **Malý dvůr.** Viktor Pohanka ve studii o Ratibořském předměstí (2011, s. 19–22) klade někdejší knížecí Malý dvůr do Kateřinek a sleduje jeho držbu od Václava Olšanského k Šťastnému Mošovskému. Studie míří na starší dobu a Gillerovy v těchto pasážích nejmenuje. Gelorovský dům v Zámkové ulici je ve vkladu z roku 1588 veden odděleně od předměstského dvora. V knize hledat obě nemovitosti také podle sousedů a spoludržitelů. [Pohanka, s. 19–22](https://www.academia.edu/4700244/Prom%C4%9Bny_zem%C4%9Bpansk%C3%A9_dom%C3%A9ny_v_prostoru_st%C5%99edov%C4%9Bk%C3%A9ho_Ratibo%C5%99sk%C3%A9ho_p%C5%99edm%C4%9Bst%C3%AD_Opavy) · [Starý, 2015, s. 253, pozn. 116](https://www.szm.cz/media/docs/slsb-113-2015-c-2-5ee7235e10c1d.pdf#page=51)
+- **Originální opavské desky.** Archiv zveřejnil odkazy na digitalizované jednotky Slezského stavovského archivu. Rozcestník snímků zůstal při otevření na ověření prohlížeče. Obrazy knih a rukopis k soudu z roku 1581 se v tomto kole nečetly. [Archivní oznámení](https://www.archives.cz/web/aktualne/index.php?post_id=31)
+
+## Další doložitelný krok
+
+Přednost má úplný text erbovního listu, zejména příjemci, příbuzní, formulace o dědicích a případné rozšíření práva na další osoby. Pro majetkovou cestu je konkrétním cílem svobodný dům a Malý dvůr v knihách VII a VIII a zpětné odkazy v jejich převodech. Hledat Matoušův vlastní majetek a jeho dědice v opavských deskách či městských výpiscích Josefa Zukala, inv. č. 198 a 212–213. Samostatnou otázkou zůstává vztah Ezechiela k lékaři Matyášovi. [Dosavadní podklady k domu a pozůstalosti](../2026-12-03-matyas-ezechiel-horni-namesti/README.md)

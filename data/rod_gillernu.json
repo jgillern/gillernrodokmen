@@ -1949,10 +1949,11 @@
       "jmeno": "Matouš Giller",
       "roky": "16. století",
       "stav": "lit",
-      "vazba": "Opavský erbovní měšťan s přídomkem „von Lilienfeld“ z roku 1568. Vazba na kunčickou linii Gillernů zůstává nedoložená.",
+      "vazba": "Opavský erbovní měšťan s přídomkem „von Lilienfeld“ z roku 1568. Přesný vztah k Benešovi i vazba na kunčickou linii zůstávají otevřené.",
       "fakta": [
         "10. 4. 1568 dostal ve Vídni český erbovní list s přídomkem „von Lilienfeld“.",
-        "Jeho syn Beneš (Benedikt) studoval podle Pilnáčka roku 1556 ve Wittenbergu. Potvrzuje to tištěný seznam studentů z Čech a Moravy: mezi zapsanými roku 1556 je „Benedictus Giller Oppaviensis“ (Časopis Musea království Českého 71, 1897, s. 257). Beneš byl 1591 radním v Opavě a 1595 obchodoval se železem.",
+        "Josef Pilnáček a Petr Tesař pokládají Beneše (Benedikta) za Matoušova syna. Irena Korbelářová a Rudolf Žáček uvádějí příbuzného, možná bratra. Beneš je doložen roku 1556 ve vitemberské univerzitní matrice a dne 5. 6. 1572 v opavských zemských deskách s přídomkem z Lilienfeldu. Přesný stupeň příbuzenství zatím žádný přečtený dobový zápis neurčuje.",
+        "Pražský záznam erbovního listu je v Národním archivu, Salbuchy, NAD 21, inv. č. 122, kniha 287, fol. 324. Rakouský státní archiv eviduje český opis z roku 1923 na třech listech.",
         "Gillerové „von Lilienfeld“ byli patricijskou rodinou v Opavě. Patřil k nim i Lucas Giller de Lilienfeld, rodák z Opavy: studoval ve Vratislavi, roku 1604 se stal v Basileji doktorem medicíny, byl lékařem v Greiffenbergu (Gryfów Śląski) a pak mnoho let osobním lékařem Karla staršího ze Žerotína v Rosicích.",
         "Roku 1652 sestavil kostelní urbář města Opavy „Matthias Gieller von Lilienfeldt“ – Matyáš je tak v Opavě doložen k přesnému roku. U Christopha Heinricha a Friedricha Wilhelma I. zůstávají roky narození neověřené. Přímou vazbu na Matyáše matriky zatím neukázaly.",
         "Podle Zeitschrift des Vereines für die Geschichte Mährens und Schlesiens (1914) se Lukas Giller z Lilienfeldu, doktor filozofie a medicíny a spolužák Stephana Henela ve Vratislavi, narodil roku 1578 v Opavě a podle pozdějšího přípisu v památníku Matthäuse Schmolla zemřel roku 1632 v Řezně. Matyáš Giller z Lilienfeldu byl v 1. polovině 17. století městským lékařem v Olomouci; Žerotínské rukopisy uvádějí jeho spis o chování za moru a zprávu o čarodějnických procesech.",
@@ -1961,7 +1962,7 @@
         "Příbuzenství opavských Gillerů z Lilienfeldu s kunčickými Gillerny zůstává nedoložené. Erb Karla Josefa z roku 1721 má podobnou skladbu jako znak Bartschů ze Sterneggu z roku 1695. Rodinnou vazbu na bílčické Bartsche dokládá pozůstalost, v níž Friedrich Wilhelm I. dědil za matku.",
         "Podle rodového podání (německá Wikipedie, bez uvedeného pramene) pochází rod od měšťanů Gillerů z Laufenburgu a Waldshutu v jihozápadním Německu (14.–16. století).",
         "Ve 2. polovině 16. století měli opavští Gillerové svobodný dvůr zvaný „Gillerovský“ (1588) a Olšanský dvůr; „Gillerův dvůr“ před Hradeckou branou koupil roku 1619 dr. Jeremias Kuntschik (Pilnáček, Zukal).",
-        "Moderní výzkum (I. Korbelářová – R. Žáček, Slezský sborník 113, 2015, č. 1, s. 13–14, 17–19, podle NA Salbuchy inv. č. 287 fol. 324 a ZA Opava Zukal inv. č. 198) upřesňuje, že Matyáš Giller byl v Opavě r. 1557 členem městské rady, r. 1565 fojtem a nejpozději r. 1572 vlastnil svobodný dvůr; jeho příbuzný (snad bratr) Benedikt studoval r. 1556 ve Wittenberku. Zásadní právní vymezení jejich postavení přináší spor z roku 1581: když Gabriel Giller z Lilienfeldu urazil Petra Laryše ze Lhoty, opavský zemský soud odmítl případ projednat s odůvodněním, že Gabriel Giller „stavu rytířského nepožívá“ – šlo tedy o erbovní měšťany (Wappenbürger), nikoli o starou rytířskou šlechtu."
+        "Irena Korbelářová a Rudolf Žáček uvádějí Matouše v opavské městské radě roku 1557 a jako fojta roku 1565. Roku 1572 je svobodný dům a Malý dvůr v zemských deskách zapsán Benešovi. Spor Petra Laryše z roku 1581 dokládá, že příslušník rodiny tehdy nepožíval rytířského stavu. V přepisu Miroslava Janka je žalovaným Ezechiel, Benešův syn. Korbelářová a Žáček v popisu zřejmě stejné události uvádějí Gabriela."
       ],
       "vztahy": [
         {
@@ -2009,7 +2010,20 @@
           "nazev": "J. Siebmacher, Der Adel von Oesterreichisch-Schlesien (1885), s. 21 a 115, tab. 12 a 60"
         },
         {
-          "nazev": "I. Korbelářová – R. Žáček, Opavští erbovní měšťané předbělohorské doby, Slezský sborník 113 (2015), č. 1, s. 13–14, 17–19, 21"
+          "nazev": "I. Korbelářová – R. Žáček, Opavští erbovní měšťané předbělohorské doby, Slezský sborník 113 (2015), č. 1, s. 13–14, 17–19, 21",
+          "odkaz": "https://www.szm.cz/media/docs/slsb-113-2015-c-1-5ee7234c25c12.pdf#page=14"
+        },
+        {
+          "nazev": "Národní archiv, Salbuchy, NAD 21, inv. č. 122, kniha 287, fol. 324 (katalog svazku)",
+          "odkaz": "https://digitalnibadatelna.nacr.cz/proarchiv_vade/entityDetail/cbebb00d79574534ac43f7f5a2b75b5c"
+        },
+        {
+          "nazev": "ÖStA, AVA Adel HAA AR 287.47, český opis erbovního listu Matouše Gillera (katalog)",
+          "odkaz": "https://www.archivinformationsystem.at/detail.aspx?ID=4474530"
+        },
+        {
+          "nazev": "M. Janek, Drobné črty z minulosti Opavska (1935), s. 32, přepis ze sporu roku 1581",
+          "odkaz": "https://www.sbc.org.pl/Content/832903/ii29929-1935-00-0001.pdf?handler=pdf#page=40"
         }
       ]
     },
@@ -7241,7 +7255,8 @@
       "fakta": [
         "V univerzitní matrice ve Vitemberku je 27. 8. 1556 zapsán jako Benedictus Giller Oppaniensis, tedy z Opavy.",
         "Dne 5. 6. 1572 je v opavských zemských deskách uveden jako Beneš Giler z Lilienfeldu při vkladu svobodného domu v Zámkové ulici a Malého dvora.",
-        "Při převodu tohoto majetku roku 1588 jej Ezechiel označuje za zesnulého otce a zastupuje tři mladší sourozence."
+        "Při převodu tohoto majetku roku 1588 jej Ezechiel označuje za zesnulého otce a zastupuje tři mladší sourozence.",
+        "Přídomek z Lilienfeldu užíval čtyři roky po erbovním listu uděleném Matoušovi Gillerovi. Podle Pilnáčka a Tesaře byl Matoušovým synem. Korbelářová a Žáček připouštějí, že mohl být jeho bratrem."
       ],
       "vztahy": [
         {
@@ -8973,7 +8988,7 @@
       },
       {
         "nadpis": "Gillerové z Lilienfeldu – Opava, Krnov, Olomouc",
-        "text": "Opavská erbovně měšťanská rodina s přídomkem „von Lilienfeld“ (1568). Opavské zemské desky z roku 1588 dokládají čtyři děti Beneše z Lilienfeldu. Tečkovaná spojnice od Ezechiela k Matyášovi znázorňuje Zukalovu hypotézu. V Krnově jsou doloženi lékař Matyáš, jeho syn Ignác a lékárník Benedikt Josef, kterého Tesař také označuje za Matyášova syna. Benediktův syn pokřtěný 18. 4. 1652 je nejpravděpodobnějším kandidátem na ranhojiče Jana Kryštofa z Moravské Třebové. Sňatek z roku 1679 dokládá ženichův původ z Krnova. Příbuzenský vztah Beneše k Matoušovi i napojení na kunčické Gillerny zůstávají otevřené. Matoušův erb z roku 1568 podle Pilnáčkovy reprodukce obsahuje dvě lilie a lví hlavu, v klenotu pelikána. Ignác Leopold ze Dvorců (* 1771) je s přídomkem uveden v inventáři soudního spisu z let 1822–1826.",
+        "text": "Matouš Giller dostal erbovní list s přídomkem „z Lilienfeldu“ roku 1568. Beneše s týmž přídomkem dokládají opavské zemské desky roku 1572. Pilnáček a Tesař jej považují za Matoušova syna, Korbelářová a Žáček připouštějí možnost, že byli bratři. Přesný vztah zůstává otevřený. Opavské zemské desky z roku 1588 dokládají čtyři Benešovy děti. Tečkovaná spojnice od Ezechiela k Matyášovi znázorňuje Zukalovu hypotézu. V Krnově jsou doloženi lékař Matyáš, jeho syn Ignác a lékárník Benedikt Josef, kterého Tesař také označuje za Matyášova syna. Benediktův syn pokřtěný 18. 4. 1652 je nejpravděpodobnějším kandidátem na ranhojiče Jana Kryštofa z Moravské Třebové. Sňatek z roku 1679 dokládá ženichův původ z Krnova. Napojení na kunčické Gillerny zůstává otevřené. Matoušův erb podle Pilnáčkovy reprodukce obsahuje dvě lilie a lví hlavu, v klenotu pelikána. Ignác Leopold ze Dvorců (* 1771) je s přídomkem uveden v inventáři soudního spisu z let 1822–1826.",
         "uzly": [
           {
             "jmeno": "Matouš Giller",

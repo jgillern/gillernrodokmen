@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Gumbinnen a rodina Schirmeisterových v Marienwerderu (č. 1676–1683)
+
+- **Možný Carolinin syn.** Přímý křest jeho prvorozeného syna z 15. 1. 1788 v Marienwerderu, B 3030 s. 394 sn. 220, dokládá Georga Carla Christiana Schirmeistera a Annu Charlottu von Meyerovou. Georg je asistenční rada u zdejšího zemského kolegia. Jeho rodiče uvádí zatím rodokmen GEDBAS.
+- **Marienwerder 1822.** Index rozlišuje úmrtí 19. 3. a pohřeb 22. 3. 1822, EZA 980/6954, s. 127, DGS 102550665 sn. 130. Obraz FamilySearch omezuje.
+- **Gumbinnen 1785.** Soudní jednotka k datu 23. 2. dosud neurčená. Olsztyn 42/1697/0 má až mladší materiál, DGS 007993348 jsou okresní pozemkové záznamy. Nově určené vydání Seelenregister 1780–1788 je VFFOW SO 40. [Zpráva s přepisem a výřezem](badani/2026-12-04-gumbinnen-marienwerder-schirmeister/README.md)
+
 ## ★ 4. 12. 2026 – Dominikus, Hugo a berlínské oddavky (č. 1662–1668)
 
 - **Dominikus.** Dobový tisk zachycuje jmenování k 8. praporu myslivců roku 1847. Obrazy ročenek 1852–1853 potvrzují velení ve Wetzlaru a přesun k 6. praporu do Vratislavi.

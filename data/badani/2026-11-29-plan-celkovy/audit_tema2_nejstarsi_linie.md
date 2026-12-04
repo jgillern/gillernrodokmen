@@ -716,3 +716,9 @@ Vs Karlovec sign. 5933 W146 pravé fol. 157r, roku 1684 převod Mayer–Mayer s 
 ### Doplněk 4. 12. 2026 (č. 1660–1661)
 
 V novopláňské gruntovnici, inv. 41, DGS 007236484, čteny jmenné a datovací pasáže sn. 3r, 5, 18r, 19, 20l, 21r, 22 a 27r. Sn. 21r popisuje Tätzlův domek jako nově postavený roku 1697 a sn. 27r jmenuje Christopha Seeligera. Sn. 20l nabízí pracovní čtení jména Michel Maur (?) u svědka roku 1687. Ztotožnění s kupcem Drothütten zůstává otevřeno. Sonda nepřinesla nabývací titul. Obraz urbářového opisu inv. 50 se neotevřel. [Rozsah a výřezy](../2026-12-04-drothutten-nova-plan/README.md)
+
+### Doplněk 4. 12. 2026 (č. 1684–1688)
+
+- **Leskovec, Br VI 2, DGS 005396992, sn. 12–15.** Sn. 12 obsahuje tři jmenovité kmotrovské zápisy Christopha Gillera z let 1642, 1647 a 1650 a „Herr Giller Von Contzydorff“ z 20. 3. 1646. Křest z 12. 7. 1642 jmenuje Christopha dědičným rychtářem v Kunčicích. Kniha má zápisy seskupené po rodinách, titul mohl být doplněn při pozdějším přepisu. Datace koupě rychty 16. 3. 1646 zůstává pevná. Marina Bartschová je manželka bílčického rychtáře. Podle majetkových pramenů je pravděpodobnou kandidátkou na Lorentzovu manželku, její mateřství zatím neznáme.
+- **Razová, Br IX 1, DGS 008018586, sn. 173–183.** Pročtena mezera N 1637–1639 bez bezpečného Gillera. Svazek zachytil Michaela Englische v roli roudenského rychtáře a kmotra 1637–1638. Farář se ke konci 1639 hlásí k Benešovu, Razové i Leskovci. Zpráva o vizitaci z roku 1641 ukazuje omezení této správy.
+- **Další srovnání.** Leskovec Br VI 1, sonda sn. 40, zatím bez ověřeného přepisu únorového křtu 1650. V šternberském rejstříku oddacích smluv cílené sondy v písmenech L a S bez relevantní shody, kniha začíná 1647. [Přepisy, překlady, výřezy a přesný rozsah](../2026-12-04-leskovec-christoph/README.md)

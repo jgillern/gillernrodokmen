@@ -7701,5 +7701,53 @@
   ],
   "status": "ok",
   "note": "Celý křest č. 3, rodiče, dvě data a kmotři."
+ },
+ "n_1642_leskovec_giller_christoph_kmotr": {
+  "boxes": [
+   [
+    0.035,
+    0.09,
+    0.974,
+    0.956
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1646_leskovec_giller_kmotr": {
+  "boxes": [
+   [
+    0.04,
+    0.09,
+    0.96,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1647_leskovec_giller_christoph_kmotr": {
+  "boxes": [
+   [
+    0.04,
+    0.13,
+    0.95,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1650_leskovec_giller_christoph_kmotr": {
+  "boxes": [
+   [
+    0.035,
+    0.08,
+    0.966,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

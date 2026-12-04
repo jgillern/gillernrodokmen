@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Christoph Giller v Leskovci (č. 1684–1688)
+
+- V leskovecké matrice je Christoph Giller kmotrem u křtů datovaných 1642, 1647 a 1650. Dne 20. 3. 1646 je pravděpodobným kmotrem pod označením „Herr Giller Von Contzydorff“.
+- U křtu 1642 je již dědičným rychtářem v Kunčicích. Kniha uvádí několik let na jedné straně podle rodiny, úřad mohl být zapsán zpětně. Nákup rychty je doložen 16. 3. 1646.
+- Kmotra Marina Bartschová je manželka bílčického rychtáře, možná Lorentzova. Srovnávací zápis a přímý doklad vztahu se zatím nenašly. Razovské křty 1637–1639 byly dočteny bez bezpečné shody. [Přepisy a výřezy](badani/2026-12-04-leskovec-christoph/README.md)
+
 ## ★ 4. 12. 2026 – Gumbinnen a rodina Schirmeisterových v Marienwerderu (č. 1676–1683)
 
 - **Možný Carolinin syn.** Přímý křest jeho prvorozeného syna z 15. 1. 1788 v Marienwerderu, B 3030 s. 394 sn. 220, dokládá Georga Carla Christiana Schirmeistera a Annu Charlottu von Meyerovou. Georg je asistenční rada u zdejšího zemského kolegia. Jeho rodiče uvádí zatím rodokmen GEDBAS.

@@ -1111,6 +1111,210 @@
     }
   ],
   "profily": {
+    "michel_giller_grebocice_1723": {
+      "jmeno": "Michel Giller",
+      "krest": "Michel",
+      "roky": "doložen v listopadu 1723",
+      "stav": "doc",
+      "vazba": "Obyvatel Grębocic. Vazba k hlavnímu kmeni a k dalším zdejším domácnostem Gillerů zatím otevřená.",
+      "fakta": [
+        "Oddavky v listopadu 1723 ho uvádějí jako otce nevěsty Marie Gillerové a obyvatele Grębocic."
+      ],
+      "zaznamy": [
+        "o_1723_grebocice_miske_giller"
+      ],
+      "vztahy": [
+        {
+          "vztah": "dcera",
+          "profil": "maria_giller_miske_grebocice_1723"
+        }
+      ]
+    },
+    "maria_giller_miske_grebocice_1723": {
+      "jmeno": "Maria Miskeová (?), rozená Gillerová",
+      "krest": "Maria",
+      "roky": "× 21. (?) 11. 1723 u Hlohova",
+      "stav": "doc",
+      "vazba": "Dcera Michela Gillera z Grębocic. Ve sňatku svědčil zdejší chalupník George Giller.",
+      "fakta": [
+        "V listopadu 1723 se vdala za Georga Miskeho (?)."
+      ],
+      "zaznamy": [
+        "o_1723_grebocice_miske_giller"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "michel_giller_grebocice_1723"
+        },
+        {
+          "vztah": "manžel",
+          "profil": "george_miske_grebocice_1723"
+        }
+      ]
+    },
+    "george_giller_grebocice_1723": {
+      "jmeno": "George Giller",
+      "krest": "George",
+      "roky": "doložen v listopadu 1723",
+      "stav": "doc",
+      "vazba": "Chalupník v Grębocicích. Příbuzenství s nevěstou a totožnost s jinými jmenovci zůstávají otevřené.",
+      "fakta": [
+        "V listopadu 1723 svědčil u Hlohova při oddavkách Marie Gillerové, dcery zdejšího obyvatele Michela Gillera."
+      ],
+      "zaznamy": [
+        "o_1723_grebocice_miske_giller"
+      ]
+    },
+    "george_miske_grebocice_1723": {
+      "jmeno": "George Miske (?)",
+      "krest": "George",
+      "roky": "× 21. (?) 11. 1723 u Hlohova",
+      "stav": "doc",
+      "vazba": "Manžel Marie rozené Gillerové z Grębocic.",
+      "fakta": [
+        "Oddavky jej uvádějí jako syna zesnulého jmenovce, obyvatele vsi čtené Raußwitz (?). [Úsudek] Pravděpodobným místem jsou Ruszowice. Podobnost jména se svědkem z roku 1734 je zatím pouze stopa."
+      ],
+      "zaznamy": [
+        "o_1723_grebocice_miske_giller"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manželka",
+          "profil": "maria_giller_miske_grebocice_1723"
+        }
+      ]
+    },
+    "hanns_giller_grebocice_1725": {
+      "jmeno": "Hanns Giller",
+      "krest": "Hanns",
+      "roky": "doložen 8. 12. 1725",
+      "stav": "doc",
+      "vazba": "Domácnost v Grębocicích doložená v roce 1725. Vazba k hlavnímu kmeni a k ženichovi z roku 1734 zatím otevřená.",
+      "fakta": [
+        "Při křtu dcery Marie byl označen za chalupníka („Gärtner“) v Grębocicích."
+      ],
+      "zaznamy": [
+        "n_1725_grebocice_giller_maria"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manželka",
+          "profil": "elisabeth_giller_grebocice_1725"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_giller_grebocice_1725"
+        }
+      ]
+    },
+    "elisabeth_giller_grebocice_1725": {
+      "jmeno": "Elisabeth Gillerová, rozená Wäntzel (?)",
+      "krest": "Elisabeth",
+      "roky": "doložena 8. 12. 1725",
+      "stav": "doc",
+      "vazba": "Domácnost v Grębocicích doložená v roce 1725. Vazba k hlavnímu kmeni a k ženichovi z roku 1734 zatím otevřená.",
+      "fakta": [
+        "Manželka grębocického chalupníka Hanse Gillera. Křest dcery Marie uvádí rodné příjmení čtené jako Wäntzelin (?)."
+      ],
+      "zaznamy": [
+        "n_1725_grebocice_giller_maria"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "profil": "hanns_giller_grebocice_1725"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_giller_grebocice_1725"
+        }
+      ]
+    },
+    "maria_giller_grebocice_1725": {
+      "jmeno": "Maria Gillerová",
+      "krest": "Maria",
+      "roky": "křest 8. 12. 1725 u Hlohova",
+      "stav": "doc",
+      "vazba": "Domácnost v Grębocicích doložená v roce 1725. Vazba k hlavnímu kmeni a k ženichovi z roku 1734 zatím otevřená.",
+      "fakta": [
+        "Dcera Hanse Gillera a jeho manželky Elisabeth z Grębocic. Kmotři byli uvedeni ze stejné vsi."
+      ],
+      "zaznamy": [
+        "n_1725_grebocice_giller_maria"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "hanns_giller_grebocice_1725"
+        },
+        {
+          "vztah": "matka",
+          "profil": "elisabeth_giller_grebocice_1725"
+        }
+      ]
+    },
+    "adam_giller_zaran_1734": {
+      "jmeno": "Adam Giller",
+      "krest": "Adam",
+      "roky": "† před 6. 11. 1734",
+      "stav": "doc",
+      "vazba": "Otec ženicha oddaného v Grębocicích. Jeho bydliště a vztah k hlavnímu kmeni zůstávají otevřené.",
+      "fakta": [
+        "V synově oddacím zápisu je zesnulý chalupník („gewester Gärtner“) z místa zapsaného přibližně jako Zaran (?)."
+      ],
+      "zaznamy": [
+        "o_1734_grebocice_giller_schieder"
+      ],
+      "vztahy": [
+        {
+          "vztah": "syn",
+          "profil": "hanns_george_giller_grebocice_1734"
+        }
+      ]
+    },
+    "hanns_george_giller_grebocice_1734": {
+      "jmeno": "Hanns George Giller",
+      "krest": "Hanns George",
+      "roky": "× 6. 11. 1734 Grębocice",
+      "stav": "doc",
+      "vazba": "Syn Adama Gillera. Vztah k chalupníku Hannsovi z roku 1725 zatím otevřený.",
+      "fakta": [
+        "V Grębocicích se jako svobodný oženil s Evou Schiederovou, dcerou zesnulého domkáře Hanse Schiedera."
+      ],
+      "zaznamy": [
+        "o_1734_grebocice_giller_schieder"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "adam_giller_zaran_1734"
+        },
+        {
+          "vztah": "manželka",
+          "profil": "eva_schieder_grebocice_1734"
+        }
+      ]
+    },
+    "eva_schieder_grebocice_1734": {
+      "jmeno": "Eva Gillerová, rozená Schiederová",
+      "krest": "Eva",
+      "roky": "× 6. 11. 1734 Grębocice",
+      "stav": "doc",
+      "vazba": "Manželka Hanse Georga Gillera. Vazba manželovy domácnosti k hlavnímu kmeni zatím otevřená.",
+      "fakta": [
+        "Dcera zesnulého domkáře Hanse Schiedera z místa čteného Sabitzgen (?)."
+      ],
+      "zaznamy": [
+        "o_1734_grebocice_giller_schieder"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "profil": "hanns_george_giller_grebocice_1734"
+        }
+      ]
+    },
     "cenek": {
       "jmeno": "Čeněk z Gillernů",
       "krest": "Vincenc",
@@ -8772,6 +8976,71 @@
         "nadpis": "Zatím nezařazení",
         "text": null,
         "uzly": [
+          {
+            "jmeno": "Michel Giller",
+            "stav": "doc",
+            "roky": "doložen v listopadu 1723",
+            "pozn": "Obyvatel Grębocic. Vazba k hlavnímu kmeni a k dalším zdejším domácnostem Gillerů zatím otevřená.",
+            "profil": "michel_giller_grebocice_1723",
+            "deti": [
+              {
+                "jmeno": "Maria Miskeová (?), rozená Gillerová",
+                "stav": "doc",
+                "roky": "× 21. (?) 11. 1723 u Hlohova",
+                "pozn": "Dcera Michela Gillera z Grębocic. Ve sňatku svědčil zdejší chalupník George Giller.",
+                "profil": "maria_giller_miske_grebocice_1723",
+                "manzel": "× v listopadu 1723 George Miske (?)"
+              }
+            ]
+          },
+          {
+            "jmeno": "George Giller",
+            "stav": "doc",
+            "roky": "doložen v listopadu 1723",
+            "pozn": "Chalupník v Grębocicích. Příbuzenství s nevěstou a totožnost s jinými jmenovci zůstávají otevřené.",
+            "profil": "george_giller_grebocice_1723"
+          },
+          {
+            "jmeno": "Hanns Giller",
+            "stav": "doc",
+            "roky": "doložen 8. 12. 1725",
+            "pozn": "Domácnost v Grębocicích doložená v roce 1725. Vazba k hlavnímu kmeni a k ženichovi z roku 1734 zatím otevřená.",
+            "profil": "hanns_giller_grebocice_1725",
+            "manzel": "Elisabeth rozená Wäntzel (?)",
+            "deti": [
+              {
+                "jmeno": "Maria Gillerová",
+                "stav": "doc",
+                "roky": "křest 8. 12. 1725 u Hlohova",
+                "pozn": "Domácnost v Grębocicích doložená v roce 1725. Vazba k hlavnímu kmeni a k ženichovi z roku 1734 zatím otevřená.",
+                "profil": "maria_giller_grebocice_1725"
+              }
+            ]
+          },
+          {
+            "jmeno": "Adam Giller",
+            "stav": "doc",
+            "roky": "† před 6. 11. 1734",
+            "pozn": "Otec ženicha oddaného v Grębocicích. Jeho bydliště a vztah k hlavnímu kmeni zůstávají otevřené.",
+            "profil": "adam_giller_zaran_1734",
+            "deti": [
+              {
+                "jmeno": "Hanns George Giller",
+                "stav": "doc",
+                "roky": "× 6. 11. 1734 Grębocice",
+                "pozn": "Syn Adama Gillera. Vztah k chalupníku Hannsovi z roku 1725 zatím otevřený.",
+                "profil": "hanns_george_giller_grebocice_1734",
+                "manzel": "× 6. 11. 1734 Eva Schiederová"
+              }
+            ]
+          },
+          {
+            "jmeno": "Eva Gillerová, rozená Schiederová",
+            "stav": "doc",
+            "roky": "× 6. 11. 1734 Grębocice",
+            "pozn": "Manželka Hanse Georga Gillera. Vazba manželovy domácnosti k hlavnímu kmeni zatím otevřená.",
+            "profil": "eva_schieder_grebocice_1734"
+          },
           {
             "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
             "stav": "doc",

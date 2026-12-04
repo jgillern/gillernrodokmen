@@ -6738,5 +6738,38 @@
   "svazek": "tisk_provinzialblaetter_1830_11",
   "odkaz": "https://sbc.org.pl/Content/737546/PDF/i4002-1830-11-0001.pdf#page=86",
   "pozn": "Čteno přímo z dobového tisku. Potvrzuje již známé datum a místo smrti manželky Carla Josepha. Věk v tisku ukazuje na narození přibližně roku 1759 a liší se od odhadu z rejstříku oddavek."
+ },
+ {
+  "klic": "n_1725_grebocice_giller_maria",
+  "druh": "N",
+  "datum": "8. 12. 1725",
+  "nazev": "Křest Marie, dcery Hanse Gillera z Grębocic",
+  "shrnuti": "Marie, dcera grębocického chalupníka Hanse Gillera a jeho ženy Elisabeth, byla pokřtěna u Hlohova. Kniha uvádí tři kmotry z Grębocic.",
+  "strana": "s. 107, sn. 111",
+  "svazek": "grebocice_apzg_89_113_10",
+  "odkaz": "https://photos.szukajwarchiwach.gov.pl/efd442912cca806b02b50e0f37e513ae80beb47193fb2753d180099aaa6c2737_max",
+  "pozn": "Den zapsán jako „8ten dito“, prosinec je na předchozím sn. 110 a rok 1725 začíná na sn. 99. Rodné jméno matky a část jmen kmotrů mají nejisté čtení."
+ },
+ {
+  "klic": "o_1734_grebocice_giller_schieder",
+  "druh": "O",
+  "datum": "6. 11. 1734",
+  "nazev": "Sňatek Hanse Georga Gillera a Evy Schiederové v Grębocicích",
+  "shrnuti": "Ženich Hanns George Giller byl synem zesnulého Adama Gillera, bývalého chalupníka v místě zapsaném přibližně jako Zaran (?). Nevěsta Eva Schiederová byla dcerou zesnulého domkáře Hanse Schiedera.",
+  "strana": "s. 172, sn. 175",
+  "svazek": "grebocice_apzg_89_113_11",
+  "odkaz": "https://photos.szukajwarchiwach.gov.pl/443085b3fb71fb93aba4645aedb7d8fda19ab82ba93bdf60ee574b9cc11f8208_max",
+  "pozn": "Den zapsán jako „6ten dito“, listopad je na sn. 174, rok v záhlaví na sn. 170. Čtení názvů obcí i některých jmen je nejisté. Obec otce ženicha zatím není určena."
+ },
+ {
+  "klic": "o_1723_grebocice_miske_giller",
+  "druh": "O",
+  "datum": "21. (?) 11. 1723",
+  "nazev": "Sňatek Georga Miskeho a Marie Gillerové z Grębocic",
+  "shrnuti": "U Hlohova se ženil George Miske (?) s Marií Gillerovou, dcerou Michela Gillera, obyvatele Grębocic. Mezi svědky je zdejší chalupník George Giller.",
+  "strana": "s. 157, sn. 161",
+  "svazek": "grebocice_apzg_89_113_10",
+  "odkaz": "https://photos.szukajwarchiwach.gov.pl/0d148b2cd0b65423106d7a42be64c3c29094638d2f1649a97027a77d84091c37_max",
+  "pozn": "List má záhlaví 1723. Listopad je na sn. 160. Číslice dne je čtena jako 21 (?). Zápis nerozvádí příbuzenství svědka Georga Gillera s nevěstou."
  }
 ]

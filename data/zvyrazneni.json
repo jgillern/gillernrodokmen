@@ -7125,5 +7125,53 @@
     ],
     "status": "ok",
     "note": "Spodní heslo Marklowitz, Ober-. Předchozí řádky se vztahují k Dolním Marklowicím."
+  },
+  "j_1795_liegnitz_gillern_kapitan_43_pluk": {
+    "boxes": [
+      [
+        0.52,
+        0.382,
+        0.89,
+        0.457
+      ]
+    ],
+    "status": "ok",
+    "note": "Vyznačen zápis v dobovém tisku."
+  },
+  "j_1798_liegnitz_gillern_kapitan_43_pluk": {
+    "boxes": [
+      [
+        0.066,
+        0.705,
+        0.415,
+        0.796
+      ]
+    ],
+    "status": "ok",
+    "note": "Vyznačen zápis v dobovém tisku."
+  },
+  "j_1799_liegnitz_gillern_major_vysluzba": {
+    "boxes": [
+      [
+        0.018,
+        0.585,
+        0.98,
+        0.671
+      ]
+    ],
+    "status": "ok",
+    "note": "Vyznačen zápis v dobovém tisku."
+  },
+  "z_1817_liegnitz_gillern_mariane_rochow_tisk": {
+    "boxes": [
+      [
+        0.012,
+        0.4,
+        0.984,
+        0.68
+      ]
+    ],
+    "status": "ok",
+    "note": "Vyznačen zápis v dobovém tisku."
   }
 }

@@ -6220,10 +6220,12 @@
     "friedrich_wilhelm_liegnitz": {
       "jmeno": "Friedrich Wilhelm von Gillern",
       "krest": "Friedrich Wilhelm",
-      "roky": "doložen v lehnickém rejstříku 1797",
+      "roky": "Lehnice, jménem doložen 1797, pravděpodobně doklady z let 1795–1817",
       "stav": "prob",
       "vazba": "Lehnická domácnost s Annou Marianou. Carl Friedrich Wilhelm z Oswaldova křtu je kandidát na stejnojmenného syna.",
       "fakta": [
+        "Při úmrtí Mariany rozené von Rochow 9. 3. 1817 v Lehnici dobový tisk označuje jejího manžela jako majora von Gillern ve výslužbě. [úsudek] Hodnost, město a rodné jméno ženy spojují kapitána s manželem Mariany. Friedrich Wilhelm je znám jménem z křestního rejstříku 1797. Ztotožnění s kmotrem z roku 1828 vyžaduje doklad, že tehdy ještě žil.",
+        "Kapitán von Gillern od granátníků lehnického 43. pěšího pluku je doložen v ročenkách 1795 a 1798. Ročenka 1799 uvádí jeho odchod jako majora s penzí. V roce 1795 byl pluk podle ročenky právě v Jižním Prusku.",
         "Dobové oznámení dokládá Carla Friedricha Wilhelma jako ženicha ve Vratislavi 15. 10. 1817. Jde o nezávislou stopu k lehnickému kmotrovi. Ženichovy rodiče může určit až příslušný matriční zápis nebo hlohovský křest.",
         "Školní matrika uvádí katolíka Carla svobodného pána von Giller, ročník 1793, rodové sídlo Hlohov, v Lehnici 1809–1812. Údaje odpovídají starší stopě k Carlu Friedrichu Wilhelmovi. Školní zápis neuvádí rodiče.",
         "Evangelický rejstřík 43. pěšího pluku Lehnice uvádí křest Sophie Ernestine Friederike dne 7. 3. 1797 a rodiče Friedricha Wilhelma a „Ama. Marianu“ Gillernovy.",
@@ -6232,11 +6234,37 @@
         "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad."
       ],
       "zaznamy": [
+        "j_1795_liegnitz_gillern_kapitan_43_pluk",
+        "j_1798_liegnitz_gillern_kapitan_43_pluk",
+        "j_1799_liegnitz_gillern_major_vysluzba",
+        "z_1817_liegnitz_gillern_mariane_rochow_tisk",
         "n_1797_liegnitz_gillern_sophie_ernestine_friederike",
         "n_1798_liegnitz_gillern_sophie_amalie_friederike",
         "n_1828_goldberg_giller_oswald",
         "j_1809_liegnitz_giller_carl_akademie",
         "o_1817_breslau_gillern_carl_von_koenig"
+      ]
+    },
+    "mariane_rochow_liegnitz": {
+      "jmeno": "Mariane von Gillern, rozená von Rochow",
+      "krest": "Mariane",
+      "roky": "† 9. 3. 1817 Lehnice, 45 let",
+      "stav": "doc",
+      "vazba": "Manželka lehnického majora von Gillern ve výslužbě. Pravděpodobně Mariana z posádkového křestního rejstříku 1797.",
+      "fakta": [
+        "Dobový tisk zaznamenal v Lehnici 9. 3. 1817 úmrtí Mariany von Gillern, rozené von Rochow, na mrtvici ve věku 45 let. Manžel je uveden jako major ve výslužbě.",
+        "Oznámení z dubna 1798 uvádí ženu rozenou von Rochow a kapitána von Gillern z Wartenslebenova pluku jako rodiče Sophie Amal. Fridr. [úsudek] Její jméno a osud upřesňuje oznámení z roku 1817. Podoba Anna Mariana je založena na nejistém čtení jmenného rejstříku z roku 1797."
+      ],
+      "zaznamy": [
+        "z_1817_liegnitz_gillern_mariane_rochow_tisk",
+        "n_1798_liegnitz_gillern_sophie_amalie_friederike",
+        "n_1797_liegnitz_gillern_sophie_ernestine_friederike"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný manžel",
+          "profil": "friedrich_wilhelm_liegnitz"
+        }
       ]
     },
     "moritz_eduard": {
@@ -6245,6 +6273,7 @@
       "stav": "doc",
       "vazba": "otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg)",
       "fakta": [
+        "V Lehnici je roku 1817 doložen major von Gillern ve výslužbě, manžel Mariany von Rochow. Jeho služební stopa vede od kapitána 43. pluku k odchodu jako major s penzí v ročence 1799. [úsudek] Jde o konkrétního kandidáta na Oswaldova kmotra z roku 1828. Jeho totožnost i vztah k Moritzovi vyžadují další doklad.",
         "Sňatek stejnojmenného poručíka Carla Friedricha Wilhelma 15. 10. 1817 ve Vratislavi je doložen dobovým oznámením. Stupeň příbuznosti mezi poručíkem a Moritzem není doložen.",
         "Důstojník Gillern od 7. kyrysnického pluku je jako rytmistr veden i roku 1829, jako major se objevuje v ročence 1830. [úsudek] Lehnický major ve výslužbě z října 1828 byl spíše jiným Gillernem. Franz Leopold z Peiswitz zůstává kandidátem.",
         "Pravděpodobná totožnost Oswaldova lehnického kmotra Carla Friedricha Wilhelma s Carlem z Hlohova narozeným roku 1793 získala nezávislou oporu v lehnické školní matrice. Jejich rodiče a stupeň příbuznosti zápis neřeší.",
@@ -6253,6 +6282,8 @@
         "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Křest dává přímou vazbu na osoby z lehnického okruhu, mezi nimiž je poručík shodného jména s Carlem Friedrichem Wilhelmem narozeným roku 1793 Friedrichu Wilhelmovi von Gillern a Marianě von Rochow. Rodiče Moritze Eduarda Alexandra dosud neznáme."
       ],
       "zaznamy": [
+        "j_1799_liegnitz_gillern_major_vysluzba",
+        "z_1817_liegnitz_gillern_mariane_rochow_tisk",
         "o_1827_gillern_hinke",
         "n_1828_gillern_oswald",
         "n_1828_goldberg_giller_oswald",
@@ -8756,8 +8787,8 @@
             "jmeno": "Friedrich Wilhelm von Gillern (Lehnice)",
             "stav": "prob",
             "roky": "doložen v rejstříku 1797",
-            "manzel": "Anna Mariana, pravděpodobně rozená von Rochow",
-            "pozn": "Rodina doložená v rejstříku lehnického 43. pěšího pluku. Křest Sofie je dohledatelný jmenným indexem. Vztah k Oswaldově větvi je otevřený.",
+            "manzel": "Mariana rozená von Rochow († 1817)",
+            "pozn": "Rodinu dokládají posádkový rejstřík, dobový tisk a vojenské ročenky. Ztotožnění majora s kmotrem z roku 1828 a vztah k Moritzovi jsou otevřené.",
             "profil": "friedrich_wilhelm_liegnitz",
             "deti": [
               {

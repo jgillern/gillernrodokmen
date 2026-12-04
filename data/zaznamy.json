@@ -6573,5 +6573,49 @@
   "svazek": "bsb_knie_melcher_schlesien_1830",
   "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10013403_00487/full/max/0/default.jpg",
   "pozn": "Ověřeno v obraze prvního vydání. Údaj „vor 1818 Kr. Pleß“ datuje správní příslušnost obce, rok převodu statku je zatím otevřený."
+ },
+ {
+  "klic": "j_1795_liegnitz_gillern_kapitan_43_pluk",
+  "druh": "J",
+  "datum": "1795",
+  "nazev": "Von Gillern jako kapitán 43. pluku v pruském seznamu 1795",
+  "shrnuti": "Seznam řadí von Gillerna mezi kapitány 43. pěšího pluku. Poznámka „Jetzt in Südpreussen“ se vztahuje k útvaru, posádkovým městem je Lehnice.",
+  "strana": "s. 70, sn. 140",
+  "svazek": "sbb_preussen_rangliste_1795",
+  "odkaz": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1012160122&PHYSID=PHYS_0140",
+  "pozn": "Přečten originální obraz. Ročenka uvádí příjmení bez křestních jmen. [Úsudek] Odpovídá kapitánovi z lehnického oznámení roku 1798. Rok je datem vydání ročenky."
+ },
+ {
+  "klic": "j_1798_liegnitz_gillern_kapitan_43_pluk",
+  "druh": "J",
+  "datum": "1798",
+  "nazev": "Von Gillern jako kapitán 43. pluku v pruském seznamu 1798",
+  "shrnuti": "V lehnickém Wartenslebenově 43. pěším pluku je von Gillern veden mezi kapitány. Hodnost, útvar i místo odpovídají oznámení narození jeho dcery Sophie z dubna 1798.",
+  "strana": "s. 82, sn. 166",
+  "svazek": "sbb_preussen_rangliste_1798",
+  "odkaz": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1012160114&PHYSID=PHYS_0166",
+  "pozn": "Přečten originální obraz. Ročenka uvádí příjmení bez křestních jmen. [Úsudek] Odpovídá kapitánovi z lehnického oznámení roku 1798. Rok je datem vydání ročenky."
+ },
+ {
+  "klic": "j_1799_liegnitz_gillern_major_vysluzba",
+  "druh": "J",
+  "datum": "1799",
+  "nazev": "Kapitán 43. pluku von Gillern odešel jako major s penzí",
+  "shrnuti": "V přehledu odchodů a přeložení 43. pěšího pluku ročenka uvádí, že kapitán von Gillern odešel ze služby jako major s penzí. Oddíl pluku začíná na s. 79, sn. 87.",
+  "strana": "s. 80, sn. 88",
+  "svazek": "sbb_preussen_rangliste_1799",
+  "odkaz": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1012160106&PHYSID=PHYS_0088",
+  "pozn": "Přečten originální obraz. Ročenka uvádí příjmení bez křestních jmen. [Úsudek] Odpovídá kapitánovi z lehnického oznámení roku 1798. Rok je datem vydání ročenky."
+ },
+ {
+  "klic": "z_1817_liegnitz_gillern_mariane_rochow_tisk",
+  "druh": "Z",
+  "datum": "9. 3. 1817",
+  "nazev": "Úmrtí Mariany von Gillern, rozené von Rochow, v Lehnici",
+  "shrnuti": "V Lehnici zemřela ve věku 45 let Mariane rozená von Rochow, manželka majora von Gillern ve výslužbě. Tisk uvádí mrtvici.",
+  "strana": "s. 277, PDF sn. 91, březnová rubrika začíná na s. 274, sn. 88",
+  "svazek": "tisk_provinzialblaetter_1817_03",
+  "odkaz": "https://sbc.org.pl/Content/19472/PDF/i4002-1817-03-0001.pdf#page=91",
+  "pozn": "Přečteno z obrazu dobového úmrtního oznámení. Jména manžela a rodičů článek neuvádí. [Úsudek] Jde velmi pravděpodobně o Marianu z posádkového rejstříku roku 1797."
  }
 ]

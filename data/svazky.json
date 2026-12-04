@@ -2307,5 +2307,33 @@
   "svazek": "J. G. Knie a J. M. L. Melcher, Alphabetisch-Statistisch-Topographische Uebersicht aller Dörfer, Flecken, Städte und andern Orte der Königl. Preuß. Provinz Schlesien, Breslau 1830",
   "popis": "Dvě samostatná hesla Nieder- a Ober-Marklowitz na s. 459, digitální sn. 487.",
   "url": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10013403-6"
+ },
+ "sbb_preussen_rangliste_1795": {
+  "archiv": "Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Sy 881-1795<a>",
+  "portal": "Digitalisierte Sammlungen der Staatsbibliothek zu Berlin",
+  "svazek": "Rangliste der Königl. Preußischen Armee, Berlin 1795",
+  "popis": "Pěší pluk č. 43, s. 70, digitální sn. 140.",
+  "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1012160122&PHYSID=PHYS_0140"
+ },
+ "sbb_preussen_rangliste_1798": {
+  "archiv": "Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Sy 884-1798<b>",
+  "portal": "Digitalisierte Sammlungen der Staatsbibliothek zu Berlin",
+  "svazek": "Rangliste der Königl. Preußischen Armee, Berlin 1798",
+  "popis": "Pěší pluk č. 43, s. 82, digitální sn. 166.",
+  "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1012160114&PHYSID=PHYS_0166"
+ },
+ "sbb_preussen_rangliste_1799": {
+  "archiv": "Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Sy 886-1799<b>",
+  "portal": "Digitalisierte Sammlungen der Staatsbibliothek zu Berlin",
+  "svazek": "Rangliste der Königl. Preußischen Armee, Berlin 1799",
+  "popis": "Pěší pluk č. 43, s. 80, digitální sn. 88.",
+  "url": "https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1012160106&PHYSID=PHYS_0088"
+ },
+ "tisk_provinzialblaetter_1817_03": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter 1817, sv. 65",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 1817, č. 3, březen",
+  "popis": "Rubrika Todesfälle, Im März, s. 274 a 277, PDF snímky 88 a 91.",
+  "url": "https://sbc.org.pl/Content/19472/PDF/i4002-1817-03-0001.pdf"
  }
 }

@@ -736,3 +736,7 @@ Waldshutská stopa má nezávislou oporu pro radního Hanse Gillera roku 1525 u 
 ### Doplněk 4. 12. 2026 (č. 1750–1753)
 
 Peter Giller z Laufenburgu nemá v prohlédnuté edici SSRQ AG I/6 jmennou oporu. V katalogu je určen soupis lén z roku 1318. Za Württembersko jsou pro jednání v Maulbronnu roku 1564 jmenováni Fessler a Gerhard. Dobový heidelberský tisk v úvodu zmiňuje dvorský doprovod souhrnně, Martina Gillera v prohlédnuté části nejmenuje. U obou mužů chybí doklad o vztahu k Lilienfeldům či kunčickému Christophovi. [Zpráva, rozsah a výřezy](../2026-12-04-laufenburg-maulbronn/README.md)
+
+### Doplněk 4. 12. 2026 (č. 1754–1757)
+
+Waldshutská etapa doložila existenci soupisu majetku po kapitulaci v odpovědi Ferdinanda z 19. 1. 1526 na Fuchsovo hlášení z 11. 1. 1526. Hlášení a jmenné přílohy zůstávají cílem. U Matoušova erbovního listu nový katalogový odkaz upřesňuje NA, Salbuchy, Vídeň, NAD 21, inv. č. 122, kniha 287, fol. 324 podle literatury. Katalog nemá obraz knihy. Rodinná vazba Waldshut–Opava ani Lilienfeld–Kunčice nedoložena. [Výňatky a snímky](../2026-12-04-waldshut-konfiskace/README.md)

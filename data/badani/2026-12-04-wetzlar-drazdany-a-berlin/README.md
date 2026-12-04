@@ -1,0 +1,30 @@
+# Nezařazení Gillernové ve Wetzlaru, Drážďanech a Berlíně
+
+## Dominikus a jeho rodina
+
+Dvě po sobě jdoucí úřední ročenky zachycují majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru a jako velitele 6. praporu ve Vratislavi. Ročenka 1853 výslovně uvádí přeložení od 8. k 6. praporu. Dvojici míst proto lze přiřadit témuž důstojníkovi. Jeho jméno **Dominikus** pro vratislavské velení uvádí [soupis velitelů podle Güntera Wegnera](https://de.wikipedia.org/wiki/2._Schlesisches_J%C3%A4ger-Bataillon_Nr._6). Noviny zachycují jak jmenování do Wetzlaru roku 1847, tak předchozí působení u 5. a 6. oddílu. [Starší doklady o střelci a kyrysníkovi ve Vratislavi](../2026-12-04-rettkau-stetin-a-vratislav/README.md).
+
+| Doklad | Přepis a překlad | Obraz |
+|---|---|---|
+| Görlitzer Anzeiger, č. 51, 23. 12. 1847, s. 1, Personal-Chronik | „[…] der Hauptmann der Königl. 6. Jäger-Abtheilung Baron v. Gillern (früher Compagniechef in der 5.) zum Kommandeur der Königl. 8. Jäger-Abtheilung ernannt worden.“ Kapitán 6. oddílu myslivců a bývalý velitel roty v 5. oddílu byl jmenován velitelem 8. oddílu. | [PDF, sn. 1](https://jbc.bj.uj.edu.pl/Content/699944/0048_NDIGCZAS041862_113339953.pdf#page=1), textová vrstva; obraz se nepodařilo načíst. Obdobné oznámení zachycuje [Breslauer Zeitung, č. 303, s. 1](https://sbc.org.pl/Content/635777/PDF/iv352191-1847-303-0001.pdf#page=1). |
+| Rang- und Quartier-Liste 1852, s. 123, BSB sn. 129 | „8. Jäger-Bataillon. Wetzlar. Com.: Maj. Bar. v. Gillern [řádová značka] 4 (BZL2).“ 8. prapor myslivců ve Wetzlaru, velitel major baron von Gillern. | [Originál](https://digitale-sammlungen.de/en/view/bsb10594889?page=129) · [Výřez](../../../vyrezy/j_1852_wetzlar_gillern_major.jpg) |
+| Rang- und Quartier-Liste 1853, s. 123, BSB sn. 131 | „6. Jäger-Bataillon. Breslau. Com.: Maj. Bar. v. Gillern [řádová značka] 4 [řádová značka] (BZL2).“ 6. prapor myslivců ve Vratislavi, velitel major baron von Gillern. | [Originál](https://digitale-sammlungen.de/en/view/bsb10594890?page=131) · [Výřez](../../../vyrezy/j_1853_breslau_gillern_major.jpg) |
+| Rang- und Quartier-Liste 1853, s. 124, BSB sn. 132 | „8. Jäger-Bataillon. Wetzlar. […] Abg. Com. Maj. Bar. v. Gillern als Com. z. 6.“ U odchodů od 8. praporu je uveden major baron von Gillern převelený k 6. praporu jako velitel. Na obraze je **Gillern**. | [Originál](https://digitale-sammlungen.de/en/view/bsb10594890?page=132) · [Výřez](../../../vyrezy/j_1853_wetzlar_gillern_preveleni.jpg) |
+
+V [katalogu dvorních divadelních spisů z roku 1856](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=09253112-32ac-4c88-8217-6ee74627c613) je u signatury **10711, Loc. 43 Nr. 03** položka „Freiherr von Gillern, genannt Krüger, Sänger“, folia **107–112, 222a a 290–292**. Soupis potvrzuje užívání obou příjmení a dává přesnou lokaci spisu. Folia nebyla čtena. Jmenovitý křest Huga v lednu 1829 zůstává k ověření ve vratislavské vojenské matrice **GStA VIII. HA MKB 1470** a rejstříku **1460**. Pro Wetzlar je doložena vojenská matrika **EKiR II/I 54** s křty, sňatky a pohřby do roku 1848. Pro rodinu má smysl ověřit nejprve roky 1847–1848. [Inventář EKiR, PDF sn. 15](https://archiv.ekir.de/wp-content/uploads/2023/03/Truppeneinheitskirchenbuecher.pdf#page=15).
+
+**Eva** je v životopisu Huga uvedena jako jeho dcera a v životopisu Friedricha Wachenhusena jako jeho žena. Datum **1. 3. 1897** a rok úmrtí **1910** jsou z druhotné biografie. Do podstromu je připojena k Hugovi s označením „z literatury“. Dostupné životopisy zatím nedokládají její matku ani místo svatby. [Životopis Huga](https://de.wikipedia.org/wiki/Hugo_Kr%C3%BCger_%28S%C3%A4nger%29) · [Životopis Friedricha](https://lastmuseum.com/artist/friedrich-wachenhusen).
+
+## Pokrytí pátrání po Oswaldově rodině
+
+| Pramen | Přečtený rozsah | Výsledek |
+|---|---|---|
+| [Landesarchiv Berlin, Standesamt Berlin I, P Rep. 800 Nr. 208](https://content.landesarchiv-berlin.de/labsa/pdf/P_Rep_800_0208.pdf#page=39) | PDF sn. 39–40, úplná jmenná rubrika **G** ročníku 1882. Navíc sn. 133, úplná rubrika **St**. Na sn. 142 je například „v. Unruh“ řazen pod U. | Arthur Gillern v G není. Tento rejstřík v prošlých rubrikách uvádí ženichy, takže nepřítomnost Anny pod St sňatek dále neupřesňuje. Další obvody zatím nečteny. |
+| [Štětínský adresář 1876](https://zbc.ksiaznica.szczecin.pl/publication/30428) | PDF sn. 45–46, s. 39–40, přechod Gierke/Gierow a průchod k Gläger. | Gillern na očekávaném abecedním místě v hlavním soupisu nezjištěn. Samostatné části města a jiné řazení zůstávají otevřené. |
+| [Štětínský adresář 1897](https://zbc.ksiaznica.szczecin.pl/dlibra/publication/30151) | PDF sn. 64–65, s. 50–51, mezi Giesz/Gilg/Gille a Glas. | Stejný výsledek pro hlavní soupis. Oswaldovo úředně doložené pozdní bydliště ve Štětíně zůstává v platnosti. |
+
+Sňatek Arthura a Anny se podle [Personenlexikonu](https://stammreihen.de/?people=I855404G) konal v Berlíně **30. 3. 1882**. Originál by mohl upřesnit poslední bydliště jeho matky Marie, proto má smysl najít správný obvod. Pro generační spojení Oswalda s hlavním stromem má dál větší váhu oddací akt jeho rodičů **14. 11. 1827 v Goldbergu** a převod Moritzova dvora. [Dosavadní stopy a rozsah](../2026-12-03-dvorce-fundace-a-goldberg/README.md).
+
+## Georg z Vratislavi
+
+Soupis **GStA PK VIII. HA MKB 2412**, s. **85–97**, a **2413**, s. **107–122**, vymezuje záznamy padlých 2. pomořanského praporu myslivců pro roky 1870–1871. Georgův zápis by mohl uvést původ podrobněji než dosavadní seznam ztrát. Katalog nepotvrzuje, která z položek obsahuje konkrétně Georga. V [civilním katalogu Champigny](https://archives.valdemarne.fr/recherches/archives-en-ligne/etat-civil) byla vyhledána tabulka 1792–1872, **1MI 1007**. Prohlížeč snímků ohlásil chybu, proto zatím není znám civilní výsledek. Vratislav a zbraň jsou důvod přezkoumat souvislost s Dominikem, samy o sobě však neumožňují připojit Georga jako příbuzného. [Pruské polní matriky 2412 a 2413](https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/viii_ha_mkb/xml/inhalt/GStA_viii_ha_mkb_2_1_2.htm).

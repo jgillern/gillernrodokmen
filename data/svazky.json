@@ -2503,5 +2503,26 @@
   "svazek": "Gumbinnen, evangelická farnost Altstadt, B 0051, část zemřelých",
   "popis": "Snímkování po polovinách původní dvojstrany. Dvojstrana 40 vpravo, DGS 102492909 sn. 42, č. 14 pod rokem 1785.",
   "url": "https://www.familysearch.org/search/film/102492909"
+ },
+ "preuss_rang_und_quartier_1852": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594889",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1852",
+  "popis": "Úřední ročenka pruské armády s posádkami a personálními seznamy. Tištěná strana a číslo obrazu jsou uvedeny u dokladu.",
+  "url": "https://digitale-sammlungen.de/en/details/bsb10594889"
+ },
+ "preuss_rang_und_quartier_1853": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594890",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1853",
+  "popis": "Úřední ročenka pruské armády s posádkami a personálními seznamy. Tištěná strana a číslo obrazu jsou uvedeny u dokladu.",
+  "url": "https://digitale-sammlungen.de/en/details/bsb10594890"
+ },
+ "goerlitzer_anzeiger_1847_51": {
+  "archiv": "Biblioteka Jagiellońska, NDIGCZAS041862, č. 51/1847",
+  "portal": "Jagiellońska Biblioteka Cyfrowa",
+  "svazek": "Görlitzer Anzeiger, čtvrtek 23. 12. 1847",
+  "popis": "První strana, Chronik / Personal-Chronik. Zpráva o obsazení velení praporu.",
+  "url": "https://jbc.bj.uj.edu.pl/Content/699944/0048_NDIGCZAS041862_113339953.pdf"
  }
 }

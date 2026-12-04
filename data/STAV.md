@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Dominikus, Hugo a berlínské oddavky (č. 1662–1668)
+
+- **Dominikus.** Dobový tisk zachycuje jmenování k 8. praporu myslivců roku 1847. Obrazy ročenek 1852–1853 potvrzují velení ve Wetzlaru a přesun k 6. praporu do Vratislavi.
+- **Hugo a Eva.** Drážďanský divadelní inventář spojuje Gillern a Krüger a určuje listy spisu z roku 1856. Eva byla připojena k Hugovi jako dcera podle životopisů. Pramenné ověření vztahu čeká na matriku.
+- **Oswald.** V rejstříku ženichů Berlín I pod G v roce 1882 Arthur není. Na očekávaných místech ve dvou štětínských adresářích žádný Gillern. Původ Moritze a poslední bydliště Marie zůstávají otevřené.
+- **Georg.** Určeny strany dvou pruských polních matrik, které zaznamenávají padlé jeho praporu. Francouzský prohlížeč matriky ohlásil chybu. [Zpráva s přepisy a výřezy](badani/2026-12-04-wetzlar-drazdany-a-berlin/README.md)
+
 ## ★ 4. 12. 2026 – Karolina Nerlichová ve Stínavě a Gumbinnenu (č. 1652–1659)
 
 - **Původ.** Křest 1. 3. 1730 ve Stínavě potvrzuje rodiče radního Johanna Bernharda a Johannu Susannu. Kmotrou byla Barbara Scholtzová, manželka doloženého společného svědka Gillernů a Nerlichů.

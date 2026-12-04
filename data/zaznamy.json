@@ -7083,5 +7083,49 @@
   "svazek": "gumbinnen_altstadt_b51_102492909",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSZP-25FP?cat=koha%3A554559&view=explore&lang=en&groupId=M9X2-HCT",
   "pozn": "Datum úmrtí čtu jako 13. února. Slabě psané Sonntags (?) odpovídá neděli 13. 2. 1785. Rodokmen GEDBAS uvádí 14. února. Údaj o nezletilých dědicích připouští dospělé dědice."
+ },
+ {
+  "klic": "j_1852_wetzlar_gillern_major",
+  "druh": "J",
+  "datum": "1852",
+  "nazev": "Major baron von Gillern velí 8. praporu myslivců ve Wetzlaru",
+  "shrnuti": "8. prapor myslivců. Wetzlar. Velitel: major baron von Gillern [řádová značka] 4 (BZL2).",
+  "strana": "s. 123, BSB sn. 129, 8. Jäger-Bataillon",
+  "svazek": "preuss_rang_und_quartier_1852",
+  "odkaz": "https://digitale-sammlungen.de/en/view/bsb10594889?page=129",
+  "pozn": "Obraz přečten. Ročenka neuvádí křestní jméno. Soupis velitelů 6. praporu a záznam o převelení roku 1853 podporují ztotožnění s Dominikem."
+ },
+ {
+  "klic": "j_1853_breslau_gillern_major",
+  "druh": "J",
+  "datum": "1853",
+  "nazev": "Major baron von Gillern velí 6. praporu myslivců ve Vratislavi",
+  "shrnuti": "6. prapor myslivců. Vratislav. Velitel: major baron von Gillern [řádová značka] 4 [řádová značka] (BZL2).",
+  "strana": "s. 123, BSB sn. 131, 6. Jäger-Bataillon",
+  "svazek": "preuss_rang_und_quartier_1853",
+  "odkaz": "https://digitale-sammlungen.de/en/view/bsb10594890?page=131",
+  "pozn": "Obraz přečten. Pozdější soupis velitelů v tomto roce jmenuje Dominika, samo křestní jméno v ročence chybí."
+ },
+ {
+  "klic": "j_1853_wetzlar_gillern_preveleni",
+  "druh": "J",
+  "datum": "1853",
+  "nazev": "Záznam o převelení barona von Gillern z Wetzlaru k 6. praporu",
+  "shrnuti": "Dobová ročenka u 8. praporu ve Wetzlaru uvádí, že major baron von Gillern přešel jako velitel k 6. praporu. Předchozí strana uvádí jeho nové velení ve Vratislavi.",
+  "strana": "s. 124, BSB sn. 132, 8. Jäger-Bataillon, odchody",
+  "svazek": "preuss_rang_und_quartier_1853",
+  "odkaz": "https://digitale-sammlungen.de/en/view/bsb10594890?page=132",
+  "pozn": "Obraz přečten. Sazba potvrzuje Gillern. Na předchozí stránce je výslovně doplněna posádka Vratislav."
+ },
+ {
+  "klic": "j_1847_wetzlar_gillern_velitel",
+  "druh": "J",
+  "datum": "23. 12. 1847",
+  "nazev": "Kapitán baron von Gillern je jmenován velitelem 8. praporu myslivců",
+  "shrnuti": "Oznámení uvádí přechod od královského 6. oddílu myslivců k velení 8. oddílu a výslovně zmiňuje předchozí velení rotě u 5. oddílu. Datum vydání novin.",
+  "strana": "č. 51, s. 1, PDF sn. 1, Chronik / Personal-Chronik",
+  "svazek": "goerlitzer_anzeiger_1847_51",
+  "odkaz": "https://jbc.bj.uj.edu.pl/Content/699944/0048_NDIGCZAS041862_113339953.pdf#page=1",
+  "pozn": "Čtena textová vrstva, obraz PDF se při přímém načtení neotevřel a výřez chybí. Zprávu lze porovnat s Breslauer Zeitung č. 303. Křestní jméno chybí."
  }
 ]

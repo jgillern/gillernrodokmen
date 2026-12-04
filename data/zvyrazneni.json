@@ -7653,5 +7653,41 @@
   ],
   "status": "ok",
   "note": "Zápis č. 14, věk a příčina smrti, vpravo dodatek městskému soudu."
+ },
+ "j_1852_wetzlar_gillern_major": {
+  "boxes": [
+   [
+    0.04,
+    0.125,
+    0.655,
+    0.205
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1853_breslau_gillern_major": {
+  "boxes": [
+   [
+    0.069,
+    0.16,
+    0.74,
+    0.217
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1853_wetzlar_gillern_preveleni": {
+  "boxes": [
+   [
+    0.071,
+    0.868,
+    0.63,
+    0.925
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

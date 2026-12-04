@@ -2043,7 +2043,7 @@
         "Franz Joseph von Giller a Franziska rozená von Osteschau nechali v Rettkau 21. 3. 1751 pokřtít syna jmény Carolus Josephus Maria Nicolaus Franciscus Ignatius Joachimus. Velmi pravděpodobně jde o devatenáctiletého katolíka Carla Josepha z Rettkau, zapsaného roku 1770 na rytířskou akademii v Lehnici.",
         "Carl Joseph svobodný pán z Gillernů († 1824 Ober-Glogau), × 1785 Antonia von Nerlich, pán na Polnisch-Gandau. Dobové oznámení z roku 1804 jmenuje držitelem Kulmikau Johanna Christopha von Giller.",
         "Hugo z Gillernů alias Hugo Krüger (* 11. 1. 1829 Vratislav, † 19. 11. 1871 Berlín), tenorista berlínské dvorní opery, syn vysokého pruského důstojníka – podle Wikipedie Dominika svobodného pána z Gillernů a Henriette roz. Krüger.",
-        "Georg svobodný pán z Gillernů z Vratislavi, hejtman 1. roty pomořanského mysliveckého praporu č. 2, padl 2. 12. 1870 u Champigny.",
+        "Georg svobodný pán z Gillernů z Vratislavi, hejtman 1. roty pomořanského mysliveckého praporu č. 2, padl 2. 12. 1870 u Champigny. Původ lze ověřovat v polních matrikách GStA PK VIII. HA MKB 2412 (s. 85–97) a 2413 (s. 107–122). Zatím je ověřen katalog obou svazků.",
         "V lehnické posádkové matrice 43. pěšího pluku je podle rejstříku křest Sophie Ernestine Friederike Gillern v březnu 1797. Rodiči jsou Friedrich Wilhelm a „Ama. Mariana“ Gillernovi. Christoph Eduard Carl, pokřtěný podle staršího rejstříkového nálezu 1. 2. 1796, je osobou k dalšímu ověření.",
         "Starší rešerše jmenuje u téže dvojice Carla Friedricha Wilhelma (* 29. 6. 1793, podle rejstříku Hlohov), Christopha Eduarda Carla (křest 1. 2. 1796) a Sophii Amalii Friedericke (* 21. 4. 1798). Další rejstříkové údaje čekají na ověření proti matrikám. Carl Friedrich Wilhelm se 15. 10. 1817 oženil v Grüneiche u Vratislavi s Friederike von Koenig a 5. 1. 1834 s Emilií von Grumbkow; Eduard Heinrich Ernst von Gillern (* 1792) se 6. 7. 1832 oženil v Postupimi s Friederike von Woldeck. Rodiče Moritze Eduarda Alexandra (× 1827 Goldberg) neznáme.",
         "Karl-Joseph von Gillern (1743–1793), uváděný jako pruský major a nositel řádu Pour le Mérite, zatím bez ověřeného dokladu k totožnosti a příbuznosti."
@@ -7924,10 +7924,12 @@
     "dominikus_gillern_breslau": {
       "jmeno": "Dominikus svobodný pán von Gillern",
       "krest": "Dominikus",
-      "roky": "Vratislav, doložen v literatuře 1853–1854",
+      "roky": "Wetzlar a Vratislav, velitel praporů 1847–1854",
       "stav": "lit",
       "vazba": "Podle životopisu jeho syna manžel Henrietty rozené Krügerové a otec pěvce Huga. Rodiče Dominika zatím neznáme.",
       "fakta": [
+        "Dobový tisk v prosinci 1847 ohlásil jmenování kapitána barona von Gillern od 6. oddílu myslivců velitelem 8. oddílu. Výslovně připomněl, že dříve velel rotě u 5. oddílu.",
+        "Pruská ročenka z roku 1852 uvádí majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru. Ročenka 1853 potvrzuje jeho přesun k 6. praporu ve Vratislavi. [úsudek] Křestní jméno do této řady doplňuje soupis velitelů 6. praporu u roku 1853.",
         "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854.",
         "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí."
       ],
@@ -7943,7 +7945,11 @@
       ],
       "zaznamy": [
         "j_1835_breslau_gillern_adresar_nadporucik",
-        "j_1826_breslau_gillern_strelci_pobocnik"
+        "j_1826_breslau_gillern_strelci_pobocnik",
+        "j_1847_wetzlar_gillern_velitel",
+        "j_1852_wetzlar_gillern_major",
+        "j_1853_breslau_gillern_major",
+        "j_1853_wetzlar_gillern_preveleni"
       ],
       "vztahy": [
         {
@@ -7963,18 +7969,58 @@
       "stav": "lit",
       "vazba": "Podle životopisu syn pruského důstojníka Dominika svobodného pána von Gillern a Henrietty rozené Krügerové.",
       "fakta": [
-        "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Roku 1862 se podle životopisu oženil s Annou von Zimmermann."
+        "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Katalog drážďanských dvorních divadelních spisů z roku 1856 jej uvádí jako „Freiherr von Gillern, genannt Krüger, Sänger“, folia 107–112, 222a a 290–292.",
+        "Roku 1862 se podle životopisu oženil s Annou von Zimmermann. Životopisy jmenují dceru Evu, provdanou za malíře Friedricha Wachenhusena."
       ],
       "zdroje": [
         {
           "nazev": "Austria-Forum, Hugo Krüger (Sänger)",
           "odkaz": "https://austria-forum.org/af/AustriaWiki/Hugo_Kr%C3%BCger_%28S%C3%A4nger%29"
+        },
+        {
+          "nazev": "Sächsisches Staatsarchiv, 10711, Loc. 43 Nr. 03, dvorní divadlo 1856 (katalog)",
+          "odkaz": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=09253112-32ac-4c88-8217-6ee74627c613"
         }
       ],
       "vztahy": [
         {
           "vztah": "otec podle životopisu",
           "profil": "dominikus_gillern_breslau"
+        },
+        {
+          "vztah": "dcera podle životopisu",
+          "profil": "eva_gillern_wachenhusen"
+        }
+      ]
+    },
+    "eva_gillern_wachenhusen": {
+      "jmeno": "Eva baronka von Gillern",
+      "krest": "Eva",
+      "roky": "× 1. 3. 1897 – † 1910 podle životopisu",
+      "stav": "lit",
+      "vazba": "Podle životopisů dcera operního pěvce Huga von Gillern, vystupujícího jako Hugo Krüger. Matka a přesné místo sňatku zatím nejsou ověřeny.",
+      "fakta": [
+        "Drážďanská operní pěvkyně. Dne 1. 3. 1897 se podle životopisu provdala za malíře Friedricha Wachenhusena, spoluzakladatele umělecké kolonie v Ahrenshoopu.",
+        "Životopis Friedricha klade Evino úmrtí do roku 1910. Původní oddací ani úmrtní zápis zatím není ověřen."
+      ],
+      "zdroje": [
+        {
+          "nazev": "Životopis Huga Krügera s údajem o dceři Evě",
+          "odkaz": "https://de.wikipedia.org/wiki/Hugo_Kr%C3%BCger_%28S%C3%A4nger%29"
+        },
+        {
+          "nazev": "The Last Museum, Friedrich Wachenhusen",
+          "odkaz": "https://lastmuseum.com/artist/friedrich-wachenhusen"
+        }
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec podle životopisu",
+          "profil": "hugo_gillern_kruger"
+        },
+        {
+          "vztah": "manžel",
+          "text": "Friedrich Wachenhusen"
         }
       ]
     }
@@ -9635,7 +9681,7 @@
           {
             "jmeno": "Dominikus svobodný pán von Gillern",
             "stav": "lit",
-            "roky": "Vratislav, velitel praporu 1853–1854",
+            "roky": "Wetzlar a Vratislav, velitel praporů 1847–1854",
             "manzel": "Henriette Krügerová podle životopisu syna",
             "profil": "dominikus_gillern_breslau",
             "deti": [
@@ -9645,7 +9691,17 @@
                 "vazba": "lit",
                 "roky": "* 11. 1. 1829 Vratislav – † 19. 11. 1871 Berlín",
                 "profil": "hugo_gillern_kruger",
-                "pozn": "Operní pěvec Hugo Krüger."
+                "pozn": "Operní pěvec Hugo Krüger.",
+                "deti": [
+                  {
+                    "jmeno": "Eva baronka von Gillern",
+                    "stav": "lit",
+                    "vazba": "lit",
+                    "roky": "× 1. 3. 1897",
+                    "profil": "eva_gillern_wachenhusen",
+                    "manzel": "Friedrich Wachenhusen"
+                  }
+                ]
               }
             ]
           },

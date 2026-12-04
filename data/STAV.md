@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Innsbruck a povolení k oddavkám Johanny Nerlichové (č. 1731–1734)
+
+- **Tyrolské matriky.** Sv. Jakub TR 9, sn. 0004–0010, od lístku z 18. 6. 1744 do konce ročníku a cílená písmena v rejstříku ženichů. Wilten TR 1, sn. 0063–0064, 1744–1750. Hledaný zápis v tomto rozsahu nenalezen.
+- **Vídeňské vojenské protokoly.** Heslo Kollowrath, licenz ve sv. 0770 vede ve sv. 0771 na fol. 355 a 587. V únoru se vyřizuje dovolená Karla hraběte z Kolowrat kvůli rodinné záležitosti. Čtená osobní hesla Ko a Co nepřinesla bezpečnou shodu s kapitánem Adamem.
+- **Význam pro Maximiliána.** Totožnost jeho manželky i nevěsty ze stínavského lístku zůstává otevřená. Další test má určit stav a rodinu obou kandidátek ve Stínavě po červnu 1744. [Zpráva](badani/2026-12-04-tyrol-oddavky-nerlich/README.md)
+
 ## ★ 4. 12. 2026 – Jędrzejów, Łowicz a doložený sňatek bratrance se sestřenicí (č. 1722–1730)
 
 - **Sylwester Ludwik.** Dvě vlastní oddavky jmenují Rudolfa a Otylii Raseckou za jeho rodiče. Doložena první manželka Felicja Wierzbická a druhá Władysława Wacowská a celkem sedm Sylwestrových dětí včetně dříve pravděpodobných tří varšavských synů.

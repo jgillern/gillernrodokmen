@@ -1,0 +1,35 @@
+# Maximilián před lednem 1750. Zručská správa a česká cesta roku 1748
+
+## Poděbrady a Kolín
+
+V projektovém deníku jsou z účtů české komory dostupné obrazy pomůcek. NA, Česká komora, NAD 178, 1611/08 s. 1480, č. 12 693, odkazuje na `1747/I/f/2, IV/f/3, VIII/f/8, IX/f/1` a `KK 434, 1748 VII č. 1`. Pomůcka 1611/06 s. 48, č. 9194, odkazuje k `KK 434, 1748 IV č. 11 a IX č. 10` pro vyúčtování počtů lesních úřadů. Tento průchod nezpřístupnil obraz žádné z cílových položek. [Poděbradská pomůcka](https://vademecum.nacr.cz/vademecum/permalink?xid=298392dbf8cc182bcdd08f4aff2506b1&scan=22b49087-024e-4aa6-a36e-2ca0f0c7e652&parentType=10026)
+
+Ve [Veřejném vyhledávači archiválií SOA Praha](https://ebadatelna.soapraha.cz/pages/SearchArchivaliePage) jsem zkontroloval 46 výsledků přes výběr fondu Velkostatek Poděbrady. Obsahují mimo jiné mapy, pozemkové knihy a soupisy 1711, 1732, 1738 a 1745. Výplaty, účetní revize nebo jmenovací doklady 1747–1749 v tomto výpisu nejsou. Kolínský velkostatek v nabídce tohoto vyhledávače chybí. Veřejná karta NAD 298 a pomůcka 339, II 187 už byly zkontrolovány v dřívějším kole bez prvotních účetních obrazů. [Fond Poděbrady](https://aron.soapraha.cz/apu/178006b2-3e38-4fb1-940a-cb14b8d8a3cd) · [Fond Kolín](https://aron.soapraha.cz/apu/2e5052cd-613b-441c-9b69-e40b1b28a227) · [Kolínská pomůcka](https://aron.soapraha.cz/apu/7eef756c-b153-4e71-9d00-5db1d9dfb67e)
+
+## Zruč. Původní matrika z okruhu Rausenbachu
+
+Baltazar Clanner byl doložen jako lesník komorních panství Poděbrady a Kolín 13. 10. 1747. Při sňatku v Opočně svědčili Jindřich a panna Marie Anna z Rausenbachu. Doložený Jan Ferdinand Raus z Rausenbachu je odlišné jméno od Jindřicha. Preinfalk uvádí Jana Ferdinanda jako majitele Zruče a místní historie klade prodej rodině Rausů do roku 1749. Starší projektové čtení uvádí vydání predikátu roku 1735 a nejistou totožnost Marie Anny s Janovou dcerou. Akt nabytí ani vztah Jindřicha k Janovi jsem z nových obrazů nezjistil. [Opočenské oddavky](https://aron.vychodoceskearchivy.cz/apu/1215ac03-cbfc-4b1c-9f7f-0a0ebf8f4f45/dao/1215ac03-cbfc-4b1c-9f7f-0a0ebf8f4f45/file/b9e3cc97-718c-4d26-b1e9-11212f8921e8) · [Preinfalk](https://www.academia.edu/119891445/Noble_families_in_Slovenia_vol_7_18th_Century_Part_2_From_Del_Negro_to_%C5%A0kerpin) · [Historie zámku](https://www.zamek-zruc.cz/o-zamku)
+
+Z matriky **Zruč nad Sázavou 03**, oddílu narozených, jsem četl sn. **78–85**, s. 148–163. Mezi snímky 79 a 80 navazuje jeden křest. Na s. 153 je výslovně `Anno 1749`, na s. 162 `Anno 1750`. Zápisy dokládají přítomnost zručské vrchnostenské správy. Ve zkoumaných zápisech jsem nezjistil Maximiliána Gillera ani Baltazara Clannera.
+
+| Datum | Četba obrazu | Obraz |
+|---|---|---|
+| 18. 11. 1748 | Při křtu Františka Antonína je kmotrem „Jan Antoni Ehrenfrid Sprawcze Zruczsky“. Svědkem je Jan František, příjmení předběžně Asinberger / Aschenberger, obroční zručský. Jiří Jan Aschenbrenner z komorních Poděbrad a Brandýsa má jiná křestní jména. Příbuznost nebyla doložena. | [s. 151](https://ebadatelna.soapraha.cz/d/9497/79) · [s. 152](https://ebadatelna.soapraha.cz/d/9497/80) · [výřez](snimky/05-zruc-1748-urednici.jpg) |
+| 15. 7. 1749 | Při křtu Marie Magdaleny, dcery Václava a Barbory, stojí v rubrice kmotry Johanna Ehrenfriedová, správcová ze Zruče. | [s. 157](https://ebadatelna.soapraha.cz/d/9497/82) · [výřez](snimky/07-zruc-1749-spravcova.jpg) |
+| 7. 8. 1749 | Křest Marie Magdaleny, dcery Antonína Ehrenfrieda, „Pana Sprawcze Zruczskeho“, a Johanny. Mezi kmotry je označen urozený Jan Jiří [Gütter?], hejtman kácovský. Četba jeho příjmení je předběžná. | [s. 158](https://ebadatelna.soapraha.cz/d/9497/83) · [výřez](snimky/08-zruc-1749-spravce-krest.jpg) |
+| 30. 8. 1749 | Při křtu Františka Karla zastupuje zahradník Karel [Pross?] Františka s nejasně čitelným příjmením, jehož titul je obroční zručský. Příjmení nelze bezpečně srovnat se zápisem 1748. | [s. 159](https://ebadatelna.soapraha.cz/d/9497/83) · [výřez](snimky/09-zruc-1749-obrocni.jpg) |
+| 20. 3. 1750 | Při křtu Kateřiny je kmotrou „Pani Johanna Ehrenfrydowa Sprawczowa Zruczka“. | [s. 163](https://ebadatelna.soapraha.cz/d/9497/85) · [výřez](snimky/10-zruc-1750-spravcova.jpg) |
+
+Ze 17 veřejných položek fondu Velkostatek Zruč má rozhodný počáteční rok kontraktní kniha, inv. 1, sign. Dolní Kralovice 110, katalog 1749–1871. Obrazově jsem ověřil začátek, sondy v prostředku a abecední rejstřík. Na s. 3 je potvrzení s podpisem úředního správce s datem 1. listopadu 1785. Na s. 23 stojí kontrakt z 25. srpna 1786. Rejstřík od sn. 140 uvádí konkrétní domovní a pozemkové úkony. Ve zkontrolovaných písmenech C, G a R (sn. 142, 146 a 156) jsem nenašel Clannera, Gillera ani Rausenbacha. Jediná položka pod R směřuje k Jakobovi ze Zruče. Záznam z roku 1749 jsem v provedené sondě nedohledal. Z obsahu prohlédnutých míst nelze určit, proč katalog začíná rokem 1749. [Kniha](https://ebadatelna.soapraha.cz/a/40/1) · [s. 3](https://ebadatelna.soapraha.cz/a/40/3) · [s. 23](https://ebadatelna.soapraha.cz/a/40/13) · [rejstřík](https://ebadatelna.soapraha.cz/a/40/140) · [R](https://ebadatelna.soapraha.cz/a/40/156)
+
+## Česká cesta Františka Štěpána, 1748
+
+Nově jsem přečetl tři dobové tisky z digitálních obrazů KB. Krátké pasáže se vztahují k téže cestě. Jde o předběžnou zprávu a politické pověsti, které nemají jmenné údaje o lesním personálu.
+
+| Vydání a místo v čísle | Četba | Obraz |
+|---|---|---|
+| Oprechte Saturdagse Haerlemse Courant, č. 36, 7. 9. 1748, s. 1, sl. 1. Vídeň 24. 8. | Tvrdí, že cesta má získat souhlas stavů s převodem české koruny na císaře. Výsledek se v článku pouze předjímá. | [Originál](https://resolver.kb.nl/resolve?urn=ddd:011223897:mpeg21:pdf) · [výřez](snimky/01_dutch_011223897.jpg) |
+| Leydse Maandagse Courant, č. 109, 9. 9. 1748, s. 1, sl. 1. Vídeň 28. 8. | Výslovně očekává odjezd do Čech příští den ráno s doprovodem osmi vozů. Větu o možném vztahu cesty ke spoluvládě uvádí slovy „Sommige meenen“. Formulace o vozech patří k ohlášenému plánu. | [Originál](https://resolver.kb.nl/resolve?urn=ddd:010908982:mpeg21:pdf) · [výřez](snimky/02_dutch_010908982.jpg) |
+| ’s Gravenhaegse Maandagse Courant, č. 115, 23. 9. 1748, s. 1, sl. 2. Hamburk 17. 9. | Připomíná lov a přidává pověst o uznání císaře českými stavy za krále. O místních účastnících či ustanovení lesníka nic nepíše. | [Originál](https://resolver.kb.nl/resolve?urn=ddd:010724745:mpeg21:pdf) · [výřez](snimky/03_dutch_010724745.jpg) |
+
+Podle už ověřeného deníku Khevenhüllera císař odjel 29. 8. s bratrem a několika lovci na česká panství. Dříve přečtené vídeňské noviny uvádějí Brandýs 5. 9., odjezd z Brandýsa do Poděbrad 7. 9. a návrat do Vídně 16. 9. Proto má cesta význam pro případné místní poděbradské mimořádné výdaje nebo jmenné výkazy v září 1748. K doložení Maximiliánova nástupu by daný účet musel obsahovat jeho jméno a vykonávanou funkci. Žádné z nově čtených míst takový údaj nepřineslo. Lednové datum z Boru se tím neposouvá. [Khevenhüller, s. 257](https://www.digital.wienbibliothek.at/i3f/v20/3310754/full/1400,/0/default.jpg)

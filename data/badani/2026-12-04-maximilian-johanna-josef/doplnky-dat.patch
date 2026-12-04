@@ -1,0 +1,314 @@
+--- a/data/prepisy.json
++++ b/data/prepisy.json
+@@ -2543,4 +2543,16 @@
+   "orig": "Beÿ vorbeschriebenem Kauff ist auch eine Christliche Eheberednuß abgehandelt, und volzogen worden Zwischen der Marina Weyland Barthel Hornigs von Kuntzendorff hinderlassenen Wittib, mit dem Ehrlichen Junggesellen Jacob Herdich von dannen, andern theils, folgender gestaldt daß sie beÿde nach ordnung und einsetzung der Hoch Christl: Kirchen zusammen Heürathen, beÿderseits auß Ihrem vermögen nichts außnehmen, Darbeÿ Ist gewest H. Christoph Giller ErbRichter Zur Kuntzendorff.",
+   "cs": "Při výše popsané koupi bylo rovněž dojednáno a uzavřeno křesťanské sňatkové ujednání mezi Marinou, pozůstalou vdovou po Barthelu Hornigovi z Kunčic, a na druhé straně počestným svobodným Jacobem Herdichem odtamtud. Oba se mají vzít podle řádu a ustanovení svaté křesťanské církve a ani jeden si nemá nic vyjmout ze svého majetku. Přítomen byl pan Christoph Giller, dědičný rychtář v Kunčicích."
++ },
++ "o_1737_grebocice_krause_giller": {
++  "orig": "Den 20ten dito hat der Wohl Ehr Würdige / Herr Johannes Wentzel (?) […] Capelan allhier / Copulliret den ehrsamen Junggesellen Christo- / ph Krause, des Weillandes Hannß Krause / gewester bauer in schabitzin sein Ehl hinter- / laßener Sohn, mit Jungfer dorothea Gill- / erin, des ehrsamen George Giller in- / wohner allhier sein Ehl. tochter; die beÿstä- / nder wahren Hannß George Rümbel (?) / häußler in Gregersdorff und George / scholtz gärtner allhier.",
++  "cs": "Dne 20. téhož měsíce oddal velectěný pan Johannes Wentzel (?), zdejší kaplan, počestného svobodného Christopha Krauseho, pozůstalého manželského syna zesnulého Hanse Krauseho, někdejšího sedláka v Schabitzin, s pannou Dorotheou Gillerovou, manželskou dcerou počestného zdejšího obyvatele Georga Gillera. Svědky byli Hans George Rümbel (?), domkář v Gregersdorffu, a George Scholtz, zdejší chalupník."
++ },
++ "o_1740_grebocice_giller_otte": {
++  "orig": "Den 25ten (?) Febarÿ hat der Wohl Ehr Würdige / Herr Casparus Anton Edner (?) Pfarr allhier / Copuliret den erbahrem Junggesellen Hannß / Christopf Giller des erbahrem Christopf / Giller inwohner in Tschirnitz (?) sein Ehl. / Sohn, mit der tugsame Anna Ottin des / Weillandes Hannß Otte gewester Gärtner / in Priedtmos sein hinter laßene Wittib / die beÿstandere wahren Hannß Dieblich (?) / baur in Priedtmos, und gotfrider scholtz / häußler in Priedtmos.",
++  "cs": "Dne 25. (?) února oddal velectěný pan Casparus Anton Edner (?), zdejší farář, počestného svobodného Hanse Christopha Gillera, manželského syna počestného Christopha Gillera, obyvatele Tschirnitz, s ctnostnou Annou Otteovou, vdovou po zesnulém Hansi Ottovi, někdejším chalupníkovi v Przedmościu. Svědky byli Hans Dieblich (?), sedlák v Przedmościu, a Gottfried Scholtz, domkář v Przedmościu."
++ },
++ "o_1749_grebocice_schurtz_giller": {
++  "orig": "Den 9ten Novemb: ist der Erbahre Junggeselle / Hannß George Schürtz (?) des arbeithsamen / Häinrich Schürtz (?) Voÿt all hier sein Ehl. Sohn / mit der Tugendtsamen (?) Jungfer Elÿsabeth / Gillerin des Weillandes Hannß Giller / gewester Gärtner all hier seine Ehl. hinter / laßene tochter, die beÿstandere wahren / George scholtz Gärtner all hir und George / Bergman (?) Bauer all hir.",
++  "cs": "Dne 9. listopadu se ženil počestný svobodný Hans George Schürtz (?), manželský syn pracovitého Heinricha Schürtze (?), zdejšího fojta, s ctnostnou pannou Elisabeth Gillerovou, pozůstalou manželskou dcerou zesnulého Hanse Gillera, někdejšího zdejšího chalupníka. Svědky byli George Scholtz, zdejší chalupník, a George Bergman (?), zdejší sedlák."
+  }
+ }
+--- a/data/rod_gillernu.json
++++ b/data/rod_gillernu.json
+@@ -1329,4 +1329,119 @@
+       ]
+     },
++    "george_giller_grebocice_1737": {
++      "jmeno": "George Giller",
++      "krest": "George",
++      "roky": "doložen 20. 10. 1737",
++      "stav": "doc",
++      "vazba": "Obyvatel Grębocic. Jeho totožnost s místním svědkem z roku 1723 a vazba k hlavnímu kmeni jsou otevřené.",
++      "fakta": [
++        "Při sňatku byl uveden jako otec Dorothey Gillerové a zdejší obyvatel („inwohner allhier“)."
++      ],
++      "zaznamy": [
++        "o_1737_grebocice_krause_giller"
++      ],
++      "vztahy": [
++        {
++          "vztah": "dcera",
++          "profil": "dorothea_giller_grebocice_1737"
++        }
++      ]
++    },
++    "dorothea_giller_grebocice_1737": {
++      "jmeno": "Dorothea Krauseová, rozená Gillerová",
++      "krest": "Dorothea",
++      "roky": "× 20. 10. 1737 Grębocice",
++      "stav": "doc",
++      "vazba": "Manželská dcera Georga Gillera z Grębocic.",
++      "fakta": [
++        "V Grębocicích se vdala za Christopha Krauseho, syna zesnulého sedláka Hanse Krauseho z místa zapsaného Schabitzin, pravděpodobně dnešních Żabic."
++      ],
++      "zaznamy": [
++        "o_1737_grebocice_krause_giller"
++      ],
++      "vztahy": [
++        {
++          "vztah": "otec",
++          "profil": "george_giller_grebocice_1737"
++        }
++      ]
++    },
++    "christoph_giller_czernczyce_1740": {
++      "jmeno": "Christoph Giller",
++      "krest": "Christoph",
++      "roky": "doložen v únoru 1740",
++      "stav": "doc",
++      "vazba": "Obyvatel Czerńczyc v okruhu Grębocic. Vazba k hlavnímu kmeni zůstává otevřená.",
++      "fakta": [
++        "Synův oddací zápis uvádí jeho bydliště v Tschirnitz, dnešních Czerńczycích."
++      ],
++      "zaznamy": [
++        "o_1740_grebocice_giller_otte"
++      ],
++      "vztahy": [
++        {
++          "vztah": "syn",
++          "profil": "hanns_christoph_giller_grebocice_1740"
++        }
++      ]
++    },
++    "hanns_christoph_giller_grebocice_1740": {
++      "jmeno": "Hanns Christoph Giller",
++      "krest": "Hanns Christoph",
++      "roky": "× únor 1740 Grębocice",
++      "stav": "doc",
++      "vazba": "Manželský syn Christopha Gillera z Czerńczyc.",
++      "fakta": [
++        "V únoru 1740 se jako svobodný oženil s Annou, vdovou po Hansi Ottovi, někdejším chalupníkovi v Przedmościu. Oba svědci byli z Przedmościa."
++      ],
++      "zaznamy": [
++        "o_1740_grebocice_giller_otte"
++      ],
++      "vztahy": [
++        {
++          "vztah": "otec",
++          "profil": "christoph_giller_czernczyce_1740"
++        }
++      ]
++    },
++    "hanns_giller_grebocice_1749": {
++      "jmeno": "Hanns Giller",
++      "krest": "Hanns",
++      "roky": "† před 9. 11. 1749",
++      "stav": "doc",
++      "vazba": "Grębocický chalupník. Pravděpodobně totožný s místním Hannsem Gillerem z křtu roku 1725.",
++      "fakta": [
++        "Při sňatku Elisabeth 9. 11. 1749 byl uveden jako její zesnulý otec a někdejší grębocický chalupník.",
++        "[Úsudek] Jméno, místo i povolání odpovídají otci v grębocickém křtu Marie z roku 1725. Oddavky matku Elisabeth nepřipomínají."
++      ],
++      "zaznamy": [
++        "o_1749_grebocice_schurtz_giller"
++      ],
++      "vztahy": [
++        {
++          "vztah": "dcera",
++          "profil": "elisabeth_giller_grebocice_1749"
++        }
++      ]
++    },
++    "elisabeth_giller_grebocice_1749": {
++      "jmeno": "Elisabeth Schürtzová (?), rozená Gillerová",
++      "krest": "Elisabeth",
++      "roky": "× 9. 11. 1749 Grębocice",
++      "stav": "doc",
++      "vazba": "Manželská dcera zesnulého grębocického chalupníka Hanse Gillera.",
++      "fakta": [
++        "Za svobodna se vdala za Hanse Georga Schürtze (?), syna místního fojta Heinricha. Zápis neuvádí její matku."
++      ],
++      "zaznamy": [
++        "o_1749_grebocice_schurtz_giller"
++      ],
++      "vztahy": [
++        {
++          "vztah": "otec",
++          "profil": "hanns_giller_grebocice_1749"
++        }
++      ]
++    },
+     "cenek": {
+       "jmeno": "Čeněk z Gillernů",
+@@ -9063,4 +9178,55 @@
+           },
+           {
++            "jmeno": "George Giller",
++            "stav": "doc",
++            "roky": "doložen 20. 10. 1737",
++            "pozn": "Obyvatel Grębocic a otec Dorothey. Ztotožnění s Georgem z roku 1723 zůstává otevřené.",
++            "profil": "george_giller_grebocice_1737",
++            "deti": [
++              {
++                "jmeno": "Dorothea Krauseová, rozená Gillerová",
++                "stav": "doc",
++                "roky": "× 20. 10. 1737 Grębocice",
++                "pozn": "Manželská dcera Georga Gillera z Grębocic.",
++                "profil": "dorothea_giller_grebocice_1737",
++                "manzel": "Christoph Krause"
++              }
++            ]
++          },
++          {
++            "jmeno": "Christoph Giller",
++            "stav": "doc",
++            "roky": "doložen v únoru 1740",
++            "pozn": "Obyvatel Czerńczyc v okruhu Grębocic.",
++            "profil": "christoph_giller_czernczyce_1740",
++            "deti": [
++              {
++                "jmeno": "Hanns Christoph Giller",
++                "stav": "doc",
++                "roky": "× únor 1740 Grębocice",
++                "pozn": "Manželský syn Christopha Gillera z Czerńczyc.",
++                "profil": "hanns_christoph_giller_grebocice_1740",
++                "manzel": "Anna, ovdovělá Otteová z Przedmościa"
++              }
++            ]
++          },
++          {
++            "jmeno": "Hanns Giller",
++            "stav": "doc",
++            "roky": "† před 9. 11. 1749",
++            "pozn": "Zesnulý grębocický chalupník. Pravděpodobně totožný s místním stejnojmenným chalupníkem z křtu roku 1725.",
++            "profil": "hanns_giller_grebocice_1749",
++            "deti": [
++              {
++                "jmeno": "Elisabeth Schürtzová (?), rozená Gillerová",
++                "stav": "doc",
++                "roky": "× 9. 11. 1749 Grębocice",
++                "pozn": "Manželská dcera Hanse Gillera.",
++                "profil": "elisabeth_giller_grebocice_1749",
++                "manzel": "Hanns George Schürtz (?)"
++              }
++            ]
++          },
++          {
+             "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
+             "stav": "doc",
+--- a/data/svazky.json
++++ b/data/svazky.json
+@@ -2434,4 +2434,18 @@
+   "popis": "Sirotčí účet Gregora Poppa na sn. 44–46. Na sn. 46r je nahoře staré fol. 49, dole novější číslování 50. Účty z let 1642 a 1650 jsou v rubrice Katharina.",
+   "url": "https://www.familysearch.org/search/film/007254241"
++ },
++ "grebocice_apzg_89_113_12": {
++  "archiv": "Archiwum Państwowe w Zielonej Górze, 89/113/0/-/12",
++  "portal": "Szukaj w Archiwach",
++  "svazek": "Grębocice / Gramschütz, sv. 12 (Kirchbuchstelle 382)",
++  "popis": "Křty a oddavky. Titulní list oddílu oddavek obou vyznání je na sn. 71, zápisy na sn. 72–104. Tento digitální svazek podle katalogu končí rokem 1741.",
++  "url": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/6659985"
++ },
++ "grebocice_d299b": {
++  "archiv": "Archiwum Archidiecezjalne we Wrocławiu",
++  "portal": "FamilySearch",
++  "svazek": "Grębocice / Gramschütz, oddavky D 299 B",
++  "popis": "Film 1202296, DGS 102649646, položka 6. Oddavky jsou snímkovány zvlášť po pravých a levých stranách. Rok 1749 je na sn. 573–575 vpravo a 619–621 vlevo. Titulní štítek D 299 B je na každém z těchto obrazů.",
++  "url": "https://www.familysearch.org/en/search/catalog/325630"
+  }
+ }
+--- a/data/zaznamy.json
++++ b/data/zaznamy.json
+@@ -6794,4 +6794,37 @@
+   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-FSB1?lang=en&i=127&groupId=1918632",
+   "pozn": "Sňatkové ujednání navazuje na kupní smlouvu datovanou 2. 7. 1665. Vlastní církevní sňatek je v ujednání předpokládán."
++ },
++ {
++  "klic": "o_1737_grebocice_krause_giller",
++  "druh": "O",
++  "datum": "20. 10. 1737",
++  "nazev": "Oddavky Dorothey Gillerové a Christopha Krauseho v Grębocicích",
++  "shrnuti": "Dorothea Gillerová, manželská dcera grębocického obyvatele Georga Gillera, se provdala za Christopha Krauseho, syna zesnulého sedláka Hanse Krauseho z místa zapsaného jako Schabitzin (nejspíše Żabice).",
++  "strana": "sn. 82",
++  "svazek": "grebocice_apzg_89_113_12",
++  "odkaz": "https://photos.szukajwarchiwach.gov.pl/3ea31d22deb6f17225ddf384e971fce21b2d16019bd77ca98dad102dc6f5421f_max",
++  "pozn": "Den je uveden jako „20ten dito“. Říjen je doložen na sn. 81. Totožnost otce s místním svědkem Georgem Gillerem z roku 1723 zůstává otevřená."
++ },
++ {
++  "klic": "o_1740_grebocice_giller_otte",
++  "druh": "O",
++  "datum": "25. (?) 2. 1740",
++  "nazev": "Oddavky Hanse Christopha Gillera a Anny Otteové v Grębocicích",
++  "shrnuti": "Svobodný Hanns Christopf Giller, manželský syn Christopha Gillera, obyvatele Czerńczyc, se oženil s Annou, vdovou po Hansi Ottovi, někdejším chalupníkovi v Przedmościu.",
++  "strana": "s. 91, sn. 95",
++  "svazek": "grebocice_apzg_89_113_12",
++  "odkaz": "https://photos.szukajwarchiwach.gov.pl/d3007addc83308a7e98b00c294b688ebd28c739cf371fa7c16e42ac33a4b136d_max",
++  "pozn": "Rok a měsíc jsou zřetelné. Číslice dne je čtena předběžně jako 25 (?). Tschirnitz jsou dnešní Czerńczyce, Priedtmos dnešní Przedmoście. Vazba k hlavnímu kmeni se v zápisu neuvádí."
++ },
++ {
++  "klic": "o_1749_grebocice_schurtz_giller",
++  "druh": "O",
++  "datum": "9. 11. 1749",
++  "nazev": "Oddavky Elisabeth Gillerové a Hanse Georga Schürtze (?) v Grębocicích",
++  "shrnuti": "Elisabeth Gillerová, manželská dcera zesnulého grębocického chalupníka Hanse Gillera, si vzala Hanse Georga Schürtze (?), syna místního fojta Heinricha. Jméno, místo i povolání nevěstina otce odpovídají otci v grębocickém křtu z roku 1725. Totožnost je pravděpodobná, matku nevěsty oddavky nejmenují.",
++  "strana": "D 299 B, s. 39 vlevo, sn. 621",
++  "svazek": "grebocice_d299b",
++  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8P-5LT?lang=en&i=620&cc=3015626&groupId=3015626",
++  "pozn": "Příjmení ženicha a druhého svědka má nejisté čtení. Rok je v horním záhlaví. Vazba k hlavnímu kmeni se v zápisu neuvádí."
+  }
+ ]
+--- a/data/zvyrazneni.json
++++ b/data/zvyrazneni.json
+@@ -7366,4 +7366,40 @@
+   "status": "ok",
+   "note": "Sňatkové ujednání a závěrečná doložka o přítomnosti rychtáře."
++ },
++ "o_1737_grebocice_krause_giller": {
++  "boxes": [
++   [
++    0.008,
++    0.015,
++    0.987,
++    0.977
++   ]
++  ],
++  "status": "ok",
++  "note": "Celý oddací zápis, sn. 82."
++ },
++ "o_1740_grebocice_giller_otte": {
++  "boxes": [
++   [
++    0.012,
++    0.018,
++    0.987,
++    0.976
++   ]
++  ],
++  "status": "ok",
++  "note": "Celý oddací zápis, s. 91, sn. 95. Den v první řádce má nejisté čtení."
++ },
++ "o_1749_grebocice_schurtz_giller": {
++  "boxes": [
++   [
++    0.008,
++    0.051,
++    0.985,
++    0.973
++   ]
++  ],
++  "status": "ok",
++  "note": "Celý oddací zápis a rok v záhlaví. D 299 B, s. 39 vlevo, sn. 621."
+  }
+ }
+--- a/data/research_log.md
++++ b/data/research_log.md
+@@ -1452,2 +1452,10 @@
+ | 1577 | 4. 12. 2026 | ChatGPT, Porta fontium | dostupnost obrazů k nobilitačnímu směru | Souběžné ověření online archivních obrazů | OVĚŘEN pokus o přístup. Portál vrátil 503, bez četby archiválie. | [Výsledek](badani/2026-12-04-puvod-christopha-medlice/README.md) |
+ | 1578 | 4. 12. 2026 | ChatGPT, ÖStA, katalogová karta říšského registru Ferdinanda III. č. 1, ID 1555411 | období Ferdinanda III. | Přístup ke jmennému registru pro starší vojenskou či šlechtickou stopu | OVĚŘENO katalogové vodítko. Obraz registru se kvůli chybě spojení v prohlížeči neotevřel. | [Výsledek](badani/2026-12-04-puvod-christopha-medlice/README.md) |
++| 1579 | 4. 12. 2026 | ChatGPT, AP Zielona Góra, Grębocice 89/113/0/-/12, sn. 67–104 | oddavky 1735–1741, čteny sn. 72–104 | Maximilián × Johanna a rodiny Gillerů u Hlohova | NALEZENO dva sňatky. Dorothea Gillerová, dcera Georga z Grębocic, 20. 10. 1737 na sn. 82. Hanns Christoph Giller, syn Christopha z Czerńczyc, v únoru 1740 na sn. 95. | [Prameny a přepisy](badani/2026-12-04-maximilian-johanna-josef/README.md) |
++| 1580 | 4. 12. 2026 | ChatGPT, FamilySearch film 1202296 DGS 102649646, D 299 B s. 31–39, sn. 567–575 a 613–621, sondy sn. 555–556, 558, 561, 564, 595, 601, 604, 607, 610, 576, 622 a 628 | od ledna 1746 do počátku 1750, sondy 1740–1752 | pokračování grębocických oddavek a hledaný sňatek | NEGATIVNÍ mezi čitelnými jmény snoubenců s. 31–39 pro svatbu Maximiliána a Johanny. Obě strany pokračují za rok 1741. Totožnost s kratší polskou kopií doložena na sn. 595. | [Rozsah a obrazy](badani/2026-12-04-maximilian-johanna-josef/README.md#nově-přečtené-oddavky-u-hlohova) |
++| 1581 | 4. 12. 2026 | ChatGPT, FamilySearch DGS 102649646 D 299 B, s. 39 vlevo, sn. 621 | 9. 11. 1749 | rodina Gillerů z Grębocic | NALEZENO oddavky Elisabeth Gillerové a Hanse Georga Schürtze (?). Otec nevěsty Hanns Giller, zesnulý zdejší chalupník, pravděpodobně odpovídá otci v grębocickém křtu 1725. | [Přepis, překlad a výřez](badani/2026-12-04-maximilian-johanna-josef/README.md) |
++| 1582 | 4. 12. 2026 | ChatGPT, FamilySearch DGS 102649646 D 299 B, s. 35 vpravo, sn. 571, a přehled fondů GStA | 12. 5. 1748 | pojmenovaná úřední správa Przedmościa | NALEZEN David Kretschmer (?) jako nájemce tamního královského úředního statku. Záznam je vodítko k pozemkové a platové agendě, Maximiliána nejmenuje. | [Originál a správní fond](badani/2026-12-04-maximilian-johanna-josef/README.md) |
++| 1583 | 4. 12. 2026 | ChatGPT, VieCPro, jmenná databáze císařského dvora | Giller 40 výsledků, Gillern 1, Gyller 19, první z šesti stran pro Güller | dvorská služba Maximiliána před rokem 1750 | NEGATIVNÍ v přečtených výsledcích. Maximilian Galler a Maximilian Füller patří k jiným obdobím. | [Rozsah](badani/2026-12-04-maximilian-johanna-josef/README.md#další-ověřené-sondy) |
++| 1584 | 4. 12. 2026 | ChatGPT, AP Zielona Góra, Głogów sv. Mikuláš, 89/92/0/3.3/405, sn. 3–12, 14, 16, 20, 30, 40 | od 1742, sondy | možný oddací soupis v městské farnosti | OVĚŘEN titul a sloupcové farní účty. V prohlédnutém rozsahu chybí soupis oddávaných. | [Rozsah](badani/2026-12-04-maximilian-johanna-josef/README.md#další-ověřené-sondy) |
++| 1585 | 4. 12. 2026 | ChatGPT, ÖStA FHKA Hofkammer Bücher 1189, index registratury 1741 na Hungaricaně | slezský oddíl, navázání za již čtené snímky | stopa k pozůstalosti stínavského celníka Nerlicha | OVĚŘENO pouze omezení přístupu. Pokus skončil HTTP 403, další listy v tomto kole nečteny. | [Rozsah a dřívější četba](badani/2026-12-04-maximilian-johanna-josef/README.md) |
++| 1586 | 4. 12. 2026 | ChatGPT, krehlavský D 526 sn. 435 a SOA Praha Nymburk 07 sn. 47, Poděbrady 37 sn. 86 a 33 sn. 7, Ovčáry 01 sn. 268 a 14 sn. 8 | 1719, 1750, 1782, 1786, 1799 | bezpečné mezníky a nezávislost Josefových věkových údajů | OVĚŘENY dříve nalezené obrazové mezníky. Josefův pohřeb v místní a společné knize je jedna věková zpráva. Zápis oddavek jmenuje otce a neuvádí matku ani rodiště. | [Časová osa](badani/2026-12-04-maximilian-johanna-josef/README.md#co-drží-pohromadě-časovou-osu) |

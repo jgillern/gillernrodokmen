@@ -776,3 +776,11 @@ Poděbrady 33 sn. 7 mají u Anny Kochové věk 26 proti 27 po křtu Poděbrady 1
 ### Doplněk 4. 12. 2026
 
 Vidnava Vi VIII 4 DGS 005398332 sn. 225l–260l, v křtech rodiče a kmotři, dva zápisy s advokátem Johannem Georgem Kornteuerem a jeho manželkou Johannou či Marií Franciskou. Červencová shoda s křestními jmény nevěsty ze Stínavy je důležitá. Jméno Johanna Baptisty na podpisové formuli koupě 1746 vyžaduje samostatné rozlišení. Ve Všejanech 03 sn. 300–308 mladší Josefovo okno bez hledaných rodičů, Všejany 04 sn. 69–82 do 15. 11. 1746 bez Maximiliána a Johanny. Vlkavský protokol doložen tiskem k 17. 4. 1747, přímá služební souvislost otevřená. IR 21 1785 DGS 007608147 sn. 588–618, v celé zbývající rotě bez Josefa. [Výzkumná zpráva](../2026-12-04-vidnava-bilcice-a-josef/README.md) · [Doplňující deník](../2026-12-04-vidnava-bilcice-a-josef/denik.md)
+
+
+### Doplněk 4. 12. 2026 (č. 1579–1586)
+
+- **Grębocice a Przedmoście.** AP Zielona Góra 89/113/0/-/12, sn. 72–104, oddavky 1735–1741. Bez hledaného páru v čitelných jménech, doložena Dorothea Gillerová, dcera Georga z Grębocic (1737), a Hanns Christoph, syn Christopha z Czerńczyc (1740). Shodný zápis roku 1740 je na FS DGS 102649646, D 299 B, sn. 595.
+- **Pokračování do mladšího okna.** V témž DGS ověřeny obě oddací řady rukopisu. Jmenná četba s. 31–39, sn. 567–575 a 613–621, leden 1746 až počátek 1750. Maximilián a Johanna se neukázali. Na sn. 621 byl nalezen sňatek Elisabeth Gillerové (1749), dcery zdejšího chalupníka Hanse, a na sn. 571 zachycen David Kretschmer (?) jako nájemce královského statku. Sondy starších stran a přesný rozsah jsou v nové zprávě.
+- **Další alternativy.** Hlohovské Regestum 89/92/0/3.3/405, sn. 3–12, 14, 16, 20, 30 a 40, má ve zkoumané části účty s víceletými sloupci. Jmenné dotazy do dvorské databáze VieCPro bez cílového výskytu ve čteném rozsahu. Pokus o rozšíření četby vídeňské registratury 1189 zůstal na HTTP 403.
+- **Priority.** Jmenovitý nástup Maximiliána po reorganizaci české myslivosti, Josefovy ohlášky 1786 a přihláška 1789, stínavská manželská agenda a rodina Nerlichových. Rettkau má skutečné dědičné příbuzenství v cílových letech. Pozdější bydliště vedlejších větví jsou podmíněná vodítka. [Výzkumná zpráva, plán a snímky](../2026-12-04-maximilian-johanna-josef/README.md)

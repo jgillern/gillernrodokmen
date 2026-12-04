@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Maximilián, Johanna a Josef a oddavky u Hlohova (č. 1579–1586)
+
+- **Maximilián.** Nejstarší osobní doklad v Čechách zůstává Bor Bobnický 23. 1. 1750. Mírnou přednost má služební přesun ze Slezska kolem 1746–1749. Další doklad hledat u českého nástupu a v pruském výkazu cizí služby.
+- **Johanna a Josef.** Stínavská Nerlichová je konkrétní kandidátka. Mezeru v oddavkách lze testovat konzistoří a pruskými souhlasy ke sňatku. Josefovy oddavky a pohřeb dávají okna 1737/38 a 1746/47. Přednost mají vlastní ohlášky 1786 a přihláška hospodářského úředníka 1789.
+- **Okruh Grębocic.** Nové doklady k rodinám Georga, Christopha a Hanse Gillera z let 1737, 1740 a 1749. FamilySearch D 299 B skutečně pokračuje po roce 1741. Čitelný oddací úsek 1746 až počátek 1750 neukázal Maximiliána a Johannu. [Plán, rozsah čtení, přepisy a výřezy](badani/2026-12-04-maximilian-johanna-josef/README.md)
+
 ## ★ 4. 12. 2026 – Původ Christopha Gillera, Medlice a Kunčice (č. 1571–1578)
 
 - **Medlice 1650.** Paul Glier byl mezi medlickými přísežnými při vypořádání nároku Michela Schmida z Kunčic. Michel koupil v červenci 1646 kunčický grunt jako člověk z Medlic. Jeho kontakty tak vedou k medlickým Glierům i k majitelům gruntů v Kunčicích.

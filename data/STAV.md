@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Leskovecké matriky a Marina Bartschová (č. 1701–1704)
+
+- Dva křty z let 1650 a 1652 jsou v obou knihách v různě podrobné podobě. Ve starším svazku začíná souvislý úsek roku 1650 zářím. Únorový křest Heinricha Schultze je doložen v Br VI 2.
+- Marina Bartschová je v Br VI 1 kmotrou v letech 1651 a 1652. Zvlášť zapsaná „Christofft Bartschin“, která jednou kmotruje s Lorentzem, podporuje rozlišení dvou žen. Přímý doklad k manželství Mariny a Lorentze zatím chybí.
+- Převod bílčické rychty na syna Christopha potvrzen k 30. 8. 1651. Čteny také jmenné pasáže bílčických sirotčích register na sn. 100–107. [Přepisy a výřezy](badani/2026-12-04-leskovec-bartsch/README.md)
+
 ## ★ 4. 12. 2026 – Rudolph z Rybnika a pruští Gillernové (č. 1689–1700)
 
 - **Rybnik, Żarki a Wiskitki.** Oddavky 1839 jmenují Rudolfovy rodiče Jana a Joannu. Oddavky 1859 dokládají dceru Celestynu Marii, Otyliino úmrtí před svatbou dcery a Rudolfa jako přednostu stanice v Rudě Guzowské. V Rybniku jsou určeny křestní knihy 50/390 a 50/375, snímky nebyly čteny.

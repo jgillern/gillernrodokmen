@@ -1111,6 +1111,19 @@
     }
   ],
   "profily": {
+    "paul_glier_medlice": {
+      "jmeno": "Paul Glier",
+      "krest": "Paul",
+      "roky": "doložen 30. 11. 1650",
+      "stav": "doc",
+      "vazba": "Přísežný v Medlicích. Příbuznost s Christophem Gillerem z Hořejších Kunčic zůstává otevřená.",
+      "fakta": [
+        "Dne 30. 11. 1650 vystupoval s Mertenem Schneiderem mezi přísežnými z Medlic při jednání o nároku Michela Schmida z Kunčic a jeho ženy Cathariny."
+      ],
+      "zaznamy": [
+        "j_1650_medlice_paul_glier_prisezny"
+      ]
+    },
     "michel_giller_grebocice_1723": {
       "jmeno": "Michel Giller",
       "krest": "Michel",
@@ -8976,6 +8989,13 @@
         "nadpis": "Zatím nezařazení",
         "text": null,
         "uzly": [
+          {
+            "jmeno": "Paul Glier",
+            "stav": "doc",
+            "roky": "doložen 30. 11. 1650",
+            "pozn": "Medlický přísežný při vypořádání jmenovitého nároku kunčického držitele. Příbuznost s Christophem Gillerem zůstává otevřená.",
+            "profil": "paul_glier_medlice"
+          },
           {
             "jmeno": "Michel Giller",
             "stav": "doc",

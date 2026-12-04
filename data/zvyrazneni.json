@@ -7341,5 +7341,29 @@
   ],
   "status": "ok",
   "note": "s. 157, sn. 161"
+ },
+ "j_1650_medlice_paul_glier_prisezny": {
+  "boxes": [
+   [
+    0.035,
+    0.465,
+    0.562,
+    0.988
+   ]
+  ],
+  "status": "ok",
+  "note": "Rubrika Katharina, jména přísežných ve spodním zápisu."
+ },
+ "j_1665_kuncice_giller_svatebni_ujednani": {
+  "boxes": [
+   [
+    0.045,
+    0.24,
+    0.965,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": "Sňatkové ujednání a závěrečná doložka o přítomnosti rychtáře."
  }
 }

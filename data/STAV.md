@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Původ Christopha Gillera, Medlice a Kunčice (č. 1571–1578)
+
+- **Medlice 1650.** Paul Glier byl mezi medlickými přísežnými při vypořádání nároku Michela Schmida z Kunčic. Michel koupil v červenci 1646 kunčický grunt jako člověk z Medlic. Jeho kontakty tak vedou k medlickým Glierům i k majitelům gruntů v Kunčicích.
+- **Pořadí držitelů.** Pravděpodobným předchůdcem Michelovy držby byl Paul Blazuta, roku 1629 jmenovitý dědic. Roku 1668 grunt převzal Merten Kreußel. Další zápisy jmenují Michelovy dcery i ručitele kupce.
+- **Christoph 1665.** Přímo zaznamenán při sňatkovém ujednání vdovy Mariny Hornigové s Jacobem Herdichem uvnitř smlouvy o prodeji gruntu. Podobný zápis může zachytit jeho vlastní sňatek se Susannou Bartschovou.
+- **Pokračování.** Hledat jmenovitou výplatu dědicům Thomase Gliera, vypořádání Susannina věna a úplné znění šlechtického listu z roku 1700. Rodiče a původ Christopha zůstávají otevřené. [Plán, prameny, přepisy a výřezy](badani/2026-12-04-puvod-christopha-medlice/README.md)
+
 ## ★ 3. 12. 2026 – Hochkirch a Rettkau, dva křty a kladská rodina (č. 1467–1476)
 
 - **1753.** Nově Ernst Wilhelm z Rettkau. Matrika jmenuje Marii Francisku von Osteschau a mezi kmotry výslovně baronku rozenou Fellner a bankovního radu Karla Josefa von Giller.

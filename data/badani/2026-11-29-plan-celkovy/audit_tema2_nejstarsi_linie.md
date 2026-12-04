@@ -688,3 +688,10 @@ V Bílčicích Vs Karlovec sign. 5933, W89l a W90l, výslovné zasedání 18. 2.
 ### Doplněk 4. 12. 2026
 
 Vs Karlovec sign. 5933 W146 pravé fol. 157r, roku 1684 převod Mayer–Mayer s povinností vystrojit bratrovi svatbu. Výslovný odkaz na písemné potvrzení o kovárně v opisu urbáře 1652 G 371 inv. 499, sn. 35r. V opisu téhož typu z 1664 inv. 501 sn. 28r jmenován držitel rychty Christoph Bartsch. Dále hledat Susannin podíl ve vypořádání i uvnitř převodů. V českých stavovských deskách DZSt 38 pokrývá 1657–1731, DZSt 35 má inkoláty 1693–1730. Borovičkův popis 1915 s. 119 výslovně uvádí opisy ze Salbuchů 105, 154 a 163 v Doerrově sbírce, k ověření konkrétní listy Gillernů. [Výzkumná zpráva](../2026-12-04-vidnava-bilcice-a-josef/README.md) · [Doplňující deník](../2026-12-04-vidnava-bilcice-a-josef/denik.md)
+
+### Doplněk 4. 12. 2026 (č. 1571–1578)
+
+- Medlice, Vs Karlovec inv. 26, DGS 007254241. Jmenovitě sn. 40–46 a 92–106, sondy 3–5, 39 a 64. Sn. 46r dne 30. 11. 1650 jmenuje přísežného Paula Gliera při vypořádání nároku kunčického Michela Schmida a jeho ženy Cathariny. Sn. 94r dne 23. 1. 1692 obsahuje jmenovitý účet jiné rodiny, Orligových. Ve čtených pasážích se Thomasovi dědici jménem ani Christoph neobjevili.
+- Hořejší Kunčice, DGS 007253013 sn. 171r–174r. Ověřen Schmidův příchod z Medlic 1646, převod na Mertena Kreußela 1668, jmenovití ručitelé a vypořádání se Schmidovými dcerami. Berounský inv. 19 DGS 007253594 sn. 407r–410l, 424 a 426. Rejstříkový odkaz na fol. 560 dovedl k pravděpodobnému předchozímu převodu téhož gruntu roku 1629.
+- Kunčická sirotčí kniha DGS 007253613 sn. 127–130, 132–133. Na sn. 128r zjištěno sňatkové ujednání uvnitř kupní smlouvy s Christophem Gillerem jako přítomným rychtářem (2. 7. 1665). V dostupném obrazu kolem odkazu na fol. 130 plné znění Schmidovy koupě nenalezeno.
+- Nejbližší cíl je jmenovitá výplata Glierových dědiců. Přímý doklad o Christophových rodičích hledat také v plném znění listu roku 1700 a ve vypořádání Susannina věna. Z prohlédnutých digitálních katalogů se úplný diplom neotevřel. [Plán, obrazy, přepisy a přesné pokrytí](../2026-12-04-puvod-christopha-medlice/README.md)

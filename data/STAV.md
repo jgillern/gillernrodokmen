@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Dvorecká větev Francisca Leopolda a Elisabeth (č. 1741–1745)
+
+- **Převod domu.** Franz Ignatz převzal dům od Christiana staršího roku 1710. Smlouva, kterou Franz Giller v roce 1744 dům prodal Heinrichu Scholzerovi za stejných 1400 moravských tolarů, výslovně přenáší splátku dědicům starého Christiana. V obou knihách navazují roky, částky a dědické podíly.
+- **Magdalena.** Scholzer se 30. 6. 1744 oženil s Magdalenou Gillerovou a prodávající ho 27. 7. označuje za zetě. Nevěsta velmi pravděpodobně odpovídá dceři Francisca a Elisabeth pokřtěné 9. 2. 1721. Rodina je na hlavním stromě pod Franzem Ignatzem s vyznačenou pravděpodobnou vazbou. Druhá křestní jména v pramenech zůstávají odlišná.
+- **Dědicové.** Augustin roku 1777 přebíral peníze u Scholzerova domu i za dědice Franze Leopolda z domu č. 117. Navazující test je příloha k vyúčtování z roku 1770 a samostatný jmenný rozpis Leopoldových dědiců. [Prameny, přepisy a výřezy](badani/2026-12-04-dvorce-scholzer-a-napojeni/README.md)
+
 ## ★ 4. 12. 2026 – Stínavský pohřeb Anny Terezie a stopa do Gumbinnenu (č. 1735–1740)
 
 - **Stínava D 1492, pohřeb 29. 4. 1759.** Urozená Anna Terezie rozená Nerlichová je zapsána mezi pohřby ve věku 39 let. Velmi pravděpodobně jde o dceru Bernharda provdanou za hraběte z Rantzau. Jméno manžela v pohřbu chybí.

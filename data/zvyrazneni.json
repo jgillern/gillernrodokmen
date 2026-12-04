@@ -8511,5 +8511,47 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1762_wien_gillern_fellner_osteschau_testament": {
+  "boxes": [
+   [
+    0.01,
+    0.5,
+    0.995,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": "Jmenné heslo Marie Josefy."
+ },
+ "j_1783_nove_syrovice_gillern_osteschau_prodej": {
+  "boxes": [
+   [
+    0.02,
+    0.28,
+    0.99,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": "Pět dědiček a datum prodeje."
+ },
+ "j_1854_gotha_locella_fellner_osteschau": {
+  "boxes": [
+   [
+    0.51,
+    0.06,
+    0.98,
+    0.14
+   ],
+   [
+    0.51,
+    0.48,
+    0.98,
+    0.61
+   ]
+  ],
+  "status": "ok",
+  "note": "Na pravé straně dva rodinné údaje."
  }
 }

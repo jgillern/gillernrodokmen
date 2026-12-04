@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Moritz, Rettkau a Rudolph (č. 1768–1776)
+
+- **Rettkau.** Gotha 1854 doložila vazbu přes Locellovy mezi Fellnerovými a Ostašovskými. To může vysvětlit příbuzenský termín ve výtahu z testamentu Marie Josefy vedeném k roku 1762. Na profily oba doklady připojeny. Rodiče Franze Josepha zůstávají otevření.
+- **Nové Syrovice.** Na obrazu Wolného popisu prodeje 1. 11. 1783 je ovdovělá Marie Františka psaná „Zillern“. Podle moravské kvitance a rodinných pozůstalostí jde velmi pravděpodobně o manželku z Rettkau. Další cíl je kupní smlouva ve fondu F 179 a vklad v zemských deskách.
+- **Moritz.** Katolické křty Goldberg od října 1828 do prosince 1833 další dítě páru nezachytily. V jmenných stranách lehnických pohřbů po 9. 6. 1829 až do 24. 3. 1830 bez hledaného majora.
+- **Rudolph.** Vytipovány knihy stálých obyvatel Radomska a přesná kniha pro sňatek Jana a Joanny v Rybniku. U úmrtí po červenci 1880 má přednost Radomsko a jmenovitý pobyt rodiny. [Doklady a rozsah](badani/2026-12-04-moritz-rettkau-radomsko/README.md)
+
 ## ★ 4. 12. 2026 – Fuchsova hlášení a hledání Hanse Gillera (č. 1762–1767)
 
 - **Vídeň.** Hlášení Christopha Fuchse z 1. 5. 1526 je v katalogu pod signaturou AT-OeStA/FHKA SUS RA 135.1.47. Ferdinandova odpověď z 5. 5. zmiňuje pátrání po nejmenovaných vyhnancích ve Švýcarské konfederaci či v Třech svazech. Původ těchto vyhnanců z pasáže nevyplývá.

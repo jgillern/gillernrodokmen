@@ -2818,5 +2818,33 @@
   "svazek": "Lehnice, sv. Petr a Pavel, evangelické oddavky 1767–1784",
   "popis": "Oddavky s věkem snoubenců na protilehlém snímku. Jmenný rejstřík ženichů na konci, záznamy Hoppe na sn. 756–757.",
   "url": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10990167"
+ },
+ "mza_listiny_zemskeho_soudu_brno": {
+  "archiv": "Moravský zemský archiv v Brně, Listiny vrchního zemského soudu Brno",
+  "portal": "MZA ARON",
+  "svazek": "Kvitance Marie Františky z Gillernu, 1748",
+  "popis": "Inv. 227, krab. 21, původní sign. VII/45. Katalogový popis listiny.",
+  "url": "https://www.mza.cz/aron/apu/799b2344-b413-4066-b09f-a77a3fc0ccc9"
+ },
+ "monatsblatt_adler_v_1904": {
+  "archiv": "Internet Archive, digitalizovaný historický tisk",
+  "portal": "Internet Archive",
+  "svazek": "Monatsblatt Adler, sv. V, č. 283, červenec 1904",
+  "popis": "Soupis testamentů publikovaných u dolnorakouské vlády. Strana 282 je snímek PDF 290.",
+  "url": "https://archive.org/download/bub_gb_PhAWAAAAYAAJ/bub_gb_PhAWAAAAYAAJ.pdf#page=290"
+ },
+ "wolny_mahren_iii_1837": {
+  "archiv": "Vědecká knihovna v Olomouci, sign. 33.660/3",
+  "portal": "Digitální knihovna Vědecké knihovny v Olomouci",
+  "svazek": "Gregor Wolny, Die Markgrafschaft Mähren, sv. III, Znaimer Kreis, Brno 1837",
+  "popis": "Oddíl Nové Syrovice. Tištěná strana 509 je snímek 513.",
+  "url": "https://kramerius.vkol.cz/view/uuid:20f4099d-e4c1-4f7c-a456-73909f2181ca?page=uuid:97253718-e196-11e4-86c0-90b11c419e63"
+ },
+ "gotha_freiherren_1854": {
+  "archiv": "Bayerische Staatsbibliothek, Res/Geneal. 101 p-4, bsb10917698",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Genealogisches Taschenbuch der freiherrlichen Häuser, Gotha 1854",
+  "popis": "Rod Locella, tištěné strany 318–319, sn. 326–327.",
+  "url": "https://www.digitale-sammlungen.de/de/details/bsb10917698"
  }
 }

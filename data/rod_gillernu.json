@@ -1693,6 +1693,7 @@
       "stav": "doc",
       "vazba": "pán Koryčan; vnuk kunčického rychtáře Christopha Gillera a syn poštmistra Franze Leopolda Gillera ze Dvorců (doloženo kupní smlouvou 1724) – tedy bratranec Carla Heinricha, otce našeho Maximiliána",
       "fakta": [
+        "Výtah z testamentu jeho manželky Marie Josefy vedený k roku 1762 jmenuje příbuznou z Gillernů rozenou z Ostašova, velmi pravděpodobně Marii Franciscu z Rettkau. V pozůstalosti Marie Josefy je jmenována její sestra Marie Terezie von Locella. Podle Gothajského almanachu byl Tereziin syn Ernst ženat s dcerou Františka z Ostašova a Kateřiny Sakové, velmi pravděpodobně sestrou Marie Franciscy.",
         "Křest v Rettkau z 28. 5. 1753 jmenuje svobodnou paní von Giller rozenou Fellner a Carla Josepha von Giller s titulem císařsko-královského ministeriálního bankovního dvorského rady. Rodné jméno ženy i mužův titul určují koryčanský pár. Tytéž osoby velmi pravděpodobně kmotrovaly už u křtu 5. 6. 1752. Příbuzenský stupeň matrika neuvádí.",
         "Syn poštmistra a purkmistra Franze Leopolda Gillera ze Dvorců u Bruntálu a jeho manželky Susanny – doloženo: 15. 2. 1724 prodal „Reichs Ritter Herr Carl Joseph von Giller, der Röm. Kays. Mayt. Rath“, dvorní rada a ředitel pokladny vévody opavského a krnovského (knížete z Lichtenštejna), jako zplnomocněnec matky a dvou sester poštovní a měšťanský dům ve Dvorcích, který zůstal po „dero in Gott seelig ruhenden Herrn Vattern Leopold von Giller“ a byl určen „jüngsten … Bruder Herrn Philipp von Gillern“; smlouvu podepsali „Susanna Verwittibte Gillerin“ a „Carl Jos. v. Gillern“ (městská kniha Dvorců 1721–1743, fol. 17). Nejspíš je tedy totožný s Hansem Carlem, pokřtěným 6. 2. 1690 ve Dvorcích; plným jménem se psal Johann Karl Joseph a při úmrtí roku 1762 mu bylo 70 let. Sinapius (1728) ho zaměnil s jmenovcem Josephem Carlem, synem Friedricha Wilhelma I. (* 1696), který byl roku 1723 lichtenštejnským sekretářem.",
         "V dubnu 1722 se ve Vídni u sv. Štěpána oženil s Marií Josefou von Fellner, dcerou Jiřího von Fellner (Kadich a Blažek ji uvádějí jako „geb. von Tallern“ – rozpor zatím nevyřešen); ohlášky ho uvádějí jako knížecího dvorního radu (?) „narozeného v Hofu na Moravě“, tedy ve Dvorcích u Bruntálu – to podporuje jeho totožnost s Hansem Carlem z roku 1690.",
@@ -1705,7 +1706,7 @@
         "29. 12. 1742 koupil panství Koryčany na Moravě od Antona Emericha Horeckého z Horky za 164 000 zlatých. (zemské desky, d'Elvert 1874; podle knihy Hrad Cimburk 1940 17. 12. 1742)",
         "V Koryčanech v letech 1747–1750 kmotroval poddaným i úředníkům panství, roku 1750 spolu s manželkou Josefou; jeho sekretářem tam byl Adam Effenberger.",
         "Nad portálem koryčanského zámku je společný erb Karla Josefa a Marie Josefy Fellnerové, podle Karla Müllera z poloviny 18. století. Na Gillernově štítu je vidět štítek s hlavou v turbanu. Stejnou dvojici rodových znaků popisuje Müller nad vstupem do kostela v Jestřabicích a na panské lavici v Koryčanech.",
-        "Manželka Maria Josepha roz. von Fellner. Jediný syn jim zemřel mladý, a tak roku 1759 odkázal Koryčany manželce a jako dalšího dědice určil příbuzného („Vetter“) Kristiána Matyáše; závěť je z 9. 2. 1759, vyhlášena 22. 11. 1762; vdova ve své závěti (1765) jmenuje už jen své sourozence.",
+        "Manželka Maria Josepha roz. von Fellner. Jediný syn jim zemřel mladý, a tak roku 1759 odkázal Koryčany manželce a jako dalšího dědice určil příbuzného („Vetter“) Kristiána Matyáše; závěť je z 9. 2. 1759, vyhlášena 22. 11. 1762; ve výtahu ze závěti sepsané roku 1764 jsou jmenováni její sourozenci.",
         "Zemřel 11. 8. 1762 ve Vídni v lichtenštejnském domě na Starém selském trhu, ve věku 70 let; podle Wikipedie pohřben u sv. Štěpána.",
         "Jeho knihovna byla po smrti vydražena: rukopis „Index seu Extractus … declaratoriarum Moravicarum“ (dnes v souboru Žerotínských rukopisů z Bludova, č. 51) nese poznámku „In licitatione Gilleriana erkauft … Ex libris Caroli Josephi nobilis domini de Gillern, sacrae caes. et cath. Mtis actualis consiliarii“.",
         "Na olomoucké univerzitě studoval nejspíš on: „Nob. Carolus Güller, Moravus, Hoffensis“ – zápis prosinec 1704, bakalář 31. 5. 1706, magistr 7. 7. 1707 (Matrika olomoucké univerzity, edice 2023).",
@@ -1820,6 +1821,8 @@
         "j_1726_vratislav_gillern_karel_josef_rytir_repertar",
         "j_1732_vratislav_gillern_baroni_repertar",
         "j_1750_korycany_gillern_fellner_aliancni_erb",
+        "j_1762_wien_gillern_fellner_osteschau_testament",
+        "j_1854_gotha_locella_fellner_osteschau",
         "j_1724_dvorce_prodej_posty_karel_josef",
         "n_1690_giller_hans_carl",
         "o_1723_giller_mohr",
@@ -6527,12 +6530,19 @@
       "stav": "doc",
       "vazba": "Manžel Marie Franciscy rozené hraběnky von Osteschau. Pět křtů v Hochkirchu dokládá jejich domácnost v Rettkau.",
       "fakta": [
+        "Kvitance z 6. 2. 1748 vede Marii Františku už jako z Gillernu, rozenou z Ostašova. Tím je dán nejpozdější termín její svatby. Katalogový popis listiny neuvádí jméno manžela.",
+        "Výtah z testamentu Marie Josefy Fellnerové vedený k roku 1762 jmenuje její příbuznou rozenou hraběnku z Ostašova, velmi pravděpodobně Františku z Rettkau. [úsudek] Příbuzenský styk může vysvětlovat sňatek synovce Marie Josefy, Ernsta von Locella, s dcerou týchž rodičů jako Františka, pravděpodobně její sestrou Marií Antonií. Rodiče Franze Josepha z tohoto spojení nevyplývají.",
+        "Wolny uvádí k prodeji Nových Syrovic 1. 11. 1783 mezi dědičkami ovdovělou Marii Františku rozenou z Ostašova, tištěnou jako „Zillern“. Podle souběžných moravských dokladů je to velmi pravděpodobně Františka z Rettkau.",
         "V letech 1750–1754 dali pokřtít Marii Barboru Josefu Jáchymu, Carla Josepha, Johanna Christopha, Ernsta Wilhelma a Leopolda Antonia. Tři křty jmenují otce jako Franze Josepha, jeden jako Josepha a jeden jen podle titulu a sídla. U matky se opakuje rodné příjmení von Ostischau či von Osteschau.",
         "Při křtu Ernsta Wilhelma jsou kmotry Karel Josef z Koryčan a jeho manželka rozená Fellner. Matrika neuvádí jejich příbuzenský stupeň k rodičům.",
         "Joseph Anton je doložen na Rettkau a podílu Priedemostu jako kmotr roku 1751 a v lenní tabulce roku 1752. Případná totožnost s otcem z rettkauských křtů čeká na doklad.",
         "Marie Franziska rozená von Osteschau je roku 1765 uváděna jako vdova v Priedemostu. Totožnost s rettkauskou matkou je podle jména a místní návaznosti pravděpodobná."
       ],
       "zaznamy": [
+        "j_1748_brno_gillern_osteschau_kvitance",
+        "j_1762_wien_gillern_fellner_osteschau_testament",
+        "j_1783_nove_syrovice_gillern_osteschau_prodej",
+        "j_1854_gotha_locella_fellner_osteschau",
         "n_1750_rettkau_maria_barbara_giller",
         "n_1751_rettkau_carl_joseph_giller",
         "n_1752_rettkau_giller_johann_christoph",
@@ -8122,7 +8132,8 @@
         "V křtech je Rudolf mezi lety 1845 a 1856 doložen v Płyćwi, Bobrownikách a Rudě Guzowské při službě na Varšavsko-vídeňské dráze.",
         "Po smrti Otylie se 18. 4. 1861 ve Wiskitkách oženil s Teresou Mühlbauerovou. Oddavky znovu jmenují oba Rudolfovy rodiče. Joannino rodné příjmení je čteno jako Soubert (?).",
         "V říjnu 1878 žila dcera Olga u otce na předměstí Novoradomska, dnešního Radomska. Oddací akt ho uvádí jako přednostu stanice. Název stanice v tomto zápisu vyžaduje další ověření.",
-        "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
+        "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. V roce 1880 je jako zemřelá výslovně označena Otylie. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
+        "Dcera Helena je v úmrtním aktu z roku 1926 vedena v knihách stálého obyvatelstva Radomska. Tehdy jsou v zápisu již oba rodiče označeni jako zemřelí.",
         "Jeho vnuk Stanisław Rudolf se 23. 11. 1904 oženil se sestřenicí Otylií Marií Szymkowskou, dcerou Michaliny Amalie. Matrika a dispenz dokládají jejich pokrevní příbuzenství."
       ],
       "zaznamy": [

@@ -7236,7 +7236,7 @@
   "strana": "akt č. 427, celý snímek aktu z ročníku 1899",
   "svazek": "warszawa_sw_aleksander_o_1899b",
   "odkaz": "https://www.sejm-wielki.pl/img/metrskan/3158043.jpg",
-  "pozn": "Datováno 12./24. 10. 1899, podle juliánského/gregoriánského kalendáře. Příslušnost Anny k rodině Rudolpha z Rybnika čeká na doklad jmenující její rodiče."
+  "pozn": "Datováno 12./24. 10. 1899 podle juliánského/gregoriánského kalendáře. Annini rodiče jsou doloženi jejím vlastním křtem z roku 1845 a oddavkami z roku 1861."
  },
  {
   "klic": "j_1855_breslau_gillern_penze",
@@ -7402,5 +7402,227 @@
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H388-W?lang=en&i=253",
   "pozn": "Zápis zaznamenává vydání povolení, datum ani provedení obřadu tím doložené nejsou. Otcovství Johanna Bernharda nelze určit. Čtení Adam a Tyrol je zřetelné, konec příjmení a závěr věty ruší průsvit. Po položce následuje nové záhlaví 1745."
+ },
+ {
+  "klic": "n_1845_godzianow_gillern_anna",
+  "druh": "N",
+  "datum": "23. 7. 1845",
+  "nazev": "Narození Anny Gillernové v Płyćwi",
+  "shrnuti": "Dívka se narodila 23. 7. 1845 ve vsi Płyćwia Rudolfu Gillernovi, železničnímu inženýrovi, a jeho manželce Otylii rozené Rasecké. Při křtu 24. 7. dostala jméno Anna. Kmotrou byla Seweryna Rasecká.",
+  "strana": "akt č. 42, vpravo dole, 37-42.jpg",
+  "svazek": "godzianow_n_1845",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=296&sy=1845&kt=1&plik=37-42.jpg",
+  "pozn": "Čten původní akt Godzianów N 1845 č. 42 i jeho ověřený opis ze dne 13. 11. 1856. Opis byl předložen k oddavkám č. 67 ve Wiskitkách roku 1861, fond 73/61/0, přílohy, snímek 70.jpg."
+ },
+ {
+  "klic": "n_1846_godzianow_gillern_stanislaw",
+  "druh": "N",
+  "datum": "28. 7. 1846",
+  "nazev": "Narození Stanisława Bronisława Gillern v Płyćwi",
+  "shrnuti": "Stanisław Bronisław se narodil v Płyćwi Rudolfovi, železničnímu úředníkovi, a Otylii rozené Rasecké. V Godzianówě byl zapsán a pokřtěn v srpnu 1846.",
+  "strana": "akt č. 30, vpravo dole, 27-30.jpg",
+  "svazek": "godzianow_n_1846",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=296&sy=1846&kt=1&plik=27-30.jpg"
+ },
+ {
+  "klic": "n_1848_godzianow_gillern_michalina",
+  "druh": "N",
+  "datum": "2. 7. 1848",
+  "nazev": "Narození Michaliny Amalie Gillernové v Płyćwi",
+  "shrnuti": "Michalina Amalia se narodila v Płyćwi Rudolfu Gillernovi a Otylii rozené Rasecké. Křest a zápis jsou z 12. 8. 1849.",
+  "strana": "akt č. 28, vlevo dole, 27-30.jpg",
+  "svazek": "godzianow_n_1849",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=296&sy=1849&kt=1&plik=27-30.jpg"
+ },
+ {
+  "klic": "n_1850_lowicz_gillern_sylwester",
+  "druh": "N",
+  "datum": "28. 4. 1850",
+  "nazev": "Narození Sylwestra Ludwika Gillern v Bobrownikách",
+  "shrnuti": "Železniční dozorce Rudolf Gillern z Bobrownik doložil narození syna z manželky Otylie rozené Rasecké 28. 4. 1850. Při křtu 19. 5. dostal jméno Sylwester Ludwik. Kmotrou byla Marya Rasecká.",
+  "strana": "akt č. 130, s. 33, vpravo dole, 127-130.jpg",
+  "svazek": "lowicz_kolegiata_n_1850",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=225&sy=1850&kt=1&plik=127-130.jpg"
+ },
+ {
+  "klic": "n_1852_godzianow_gillern_wanda",
+  "druh": "N",
+  "datum": "24. 3. 1852",
+  "nazev": "Narození Wandy Marie Gillernové",
+  "shrnuti": "Wanda Maria se narodila 24. 3. 1852 Rudolfu Gillernovi, přednostovi stanice Płyćwia, a Otylii rozené Rasecké. Křest a zápis jsou z 28. 9. 1852.",
+  "strana": "akt č. 33, vpravo nahoře, 31-34.jpg",
+  "svazek": "godzianow_n_1852",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=296&sy=1852&kt=1&plik=31-34.jpg",
+  "pozn": "Místo narození v textu je čteno nejistě jako „w Machach“. Záhlaví aktu a bydliště otce uvádějí Płyćwii."
+ },
+ {
+  "klic": "n_1853_godzianow_gillern_maria",
+  "druh": "N",
+  "datum": "10. 6. 1853",
+  "nazev": "Narození Marie Aniely Gillernové v Płyćwi",
+  "shrnuti": "Marya Aniela se narodila 10. 6. 1853 v Płyćwi Rudolfu Gillernovi a Otylii rozené Rasecké. Byla pokřtěna a zapsána 24. 6. 1853.",
+  "strana": "akt č. 28, vlevo dole, 27-30.jpg",
+  "svazek": "godzianow_n_1853",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=296&sy=1853&kt=1&plik=27-30.jpg"
+ },
+ {
+  "klic": "n_1854_godzianow_gillern_olga",
+  "druh": "N",
+  "datum": "21. 5. 1854",
+  "nazev": "Narození Olgy Antoniny Heleny Gillernové v Płyćwi",
+  "shrnuti": "Olga Antonina Helena se narodila 21. 5. 1854 v Płyćwi Rudolfu Gillernovi a Otylii rozené Rasecké. Zapsána byla při křtu 29. 10. 1854.",
+  "strana": "akt č. 55, vlevo nahoře, 55-58.jpg",
+  "svazek": "godzianow_n_1854",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=296&sy=1854&kt=1&plik=55-58.jpg",
+  "pozn": "U křtu je jmenována Teresa s příjmením, které se podobá podobě Mühlbauer. Její totožnost s druhou Rudolfovou manželkou je pravděpodobná."
+ },
+ {
+  "klic": "n_1856_wiskitki_gillern_helena",
+  "druh": "N",
+  "datum": "1. 6. 1856",
+  "nazev": "Narození Heleny Karoliny Gillernové v Rudě Guzowské",
+  "shrnuti": "Helena Karolina se narodila 1. 6. 1856 v Rudě Guzowské Rudolfu Gillernovi a Otylii rozené Rasecké. Pokřtěna byla 28. 9. ve Wiskitkách. Kmotry byli Hieronim a Karolina Pade.",
+  "strana": "akt č. 167, vlevo, třetí zápis, 165-172.jpg",
+  "svazek": "wiskitki_1856_umz",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1856&kt=1&plik=165-172.jpg"
+ },
+ {
+  "klic": "z_1856_wiskitki_gillern_stanislaw",
+  "druh": "Z",
+  "datum": "25. 8. 1856",
+  "nazev": "Úmrtí Stanisława Gillern v Rudě Guzowské",
+  "shrnuti": "Zápis z 26. 8. 1856 uvádí, že den předtím v šest ráno zemřel v Rudě desetiletý Stanisław Gillern, narozený v Płyćwi Rudolfovi a Otylii rozené Rasecké.",
+  "strana": "akt č. 354, vlevo, třetí zápis, 352-361.jpg",
+  "svazek": "wiskitki_1856_umz",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1856&kt=3&plik=352-361.jpg"
+ },
+ {
+  "klic": "z_1859_wiskitki_gillern_otylia",
+  "druh": "Z",
+  "datum": "1. 1. 1859",
+  "nazev": "Úmrtí Otylie Gillernové rozené Rasecké",
+  "shrnuti": "Otylia Gillernová zemřela 1. 1. 1859 v Rudě Guzowské. Podle zápisu jí bylo 35 let. Zůstal po ní ovdovělý manžel Rudolf Gillern.",
+  "strana": "akt č. 2, s. 231, vpravo, 001-003.jpg",
+  "svazek": "wiskitki_1859_umz",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1859&kt=3&plik=001-003.jpg",
+  "pozn": "Sňatek 1839 a pozdější křty dětí podle uvedených věků ukazují spíše na narození okolo 1821–1822."
+ },
+ {
+  "klic": "o_1861_wiskitki_gillern_muhlbauer",
+  "druh": "O",
+  "datum": "18. 4. 1861",
+  "nazev": "Druhý sňatek Rudolpha Gillern s Teresou Mühlbauerovou",
+  "shrnuti": "Rudolph Gillern, přednosta stanice Ruda a vdovec po Otylii rozené Rasecké, uvedl za rodiče zesnulé Jana a Joannu rozenou patrně Soubertovou. Jeho druhou ženou se stala Teresa Mühlbauerová, dcera Augusta a Katarzyny, narozená v Haliči.",
+  "strana": "akt č. 28, vlevo, celý akt, 028-029.jpg",
+  "svazek": "wiskitki_1861_umz",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1861&kt=2&plik=028-029.jpg",
+  "pozn": "Jako Joannino rodné příjmení je nejpravděpodobnější Soubert, čtení vyžaduje srovnání s oddavkami 1839. Místní údaj u ženicha v Prusku je obtížně čitelný. Při svatbě v roce 1839 uvedl Rybnik."
+ },
+ {
+  "klic": "o_1861_wiskitki_grytza_gillern_anna",
+  "druh": "O",
+  "datum": "12. 11. 1861",
+  "nazev": "Sňatek Anny Gillernové a Wincentyho Grytzy",
+  "shrnuti": "Ženich Wincenty Grytza, dvaadvacetiletý úředník Varšavsko-vídeňské dráhy, žil v Gorzkowicích. Šestnáctiletá nevěsta Anna Gillernová se narodila v Płyćwi dosud žijícímu Rudolfovi a zesnulé Otylii rozené Rasecké.",
+  "strana": "akt č. 67, s. 143, vpravo, 066-067.jpg",
+  "svazek": "wiskitki_1861_umz",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1861&kt=2&plik=066-067.jpg",
+  "pozn": "Rudolf dal souhlas ke sňatku. Ženich se podepsal Grytza. Narodil se ve Varšavě ve farnosti sv. Kříže Benediktovi a Zofii rozené Brzezińské."
+ },
+ {
+  "klic": "n_1862_wiskitki_gillern_adam",
+  "druh": "N",
+  "datum": "27. 11. 1862",
+  "nazev": "Narození Adama Seweryna Ksaweryho Gillern v Rudě",
+  "shrnuti": "Adam Seweryn Ksawery se narodil v Rudě 27. 11. 1862 Rudolfu Gillernovi, přednostovi stanice Ruda, a jeho manželce Terese rozené Mühlbauerové. Zapsán a pokřtěn byl 14. 10. 1863.",
+  "strana": "akt č. 359, vpravo uprostřed, 355-360.jpg",
+  "svazek": "wiskitki_1863_umz",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1863&kt=1&plik=355-360.jpg"
+ },
+ {
+  "klic": "n_1863_gorzkowice_grytza_jozef",
+  "druh": "N",
+  "datum": "4. 11. 1863",
+  "nazev": "Narození Józefa Aleksandra Stanisława Grytzy v Gorzkowicích",
+  "shrnuti": "Dne 4. 11. 1863 se v Gorzkowicích železničnímu dozorci Wincentymu Grytzovi a Anně rozené Gillernové narodil syn Józef Aleksander Stanisław.",
+  "strana": "akt č. 147, vpravo dole, 142-147.jpg",
+  "svazek": "gorzkowice_n_1863",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=1096&sy=1863&kt=1&plik=142-147.jpg"
+ },
+ {
+  "klic": "o_1878_kompina_domanski_gillern_olga",
+  "druh": "O",
+  "datum": "4. 10. 1878",
+  "nazev": "Oddavky Olgy Antoniny Heleny Gillernové s Janem Aleksandrem Domańským",
+  "shrnuti": "Jan Aleksander Domański se oženil s Olgou Antoninou Helenou Gillernovou, dcerou Rudolfa a zesnulé Otylie rozené Rasecké. Nevěsta žila u otce na předměstí Novoradomska, dnešního Radomska. Otec je zapsán jako přednosta stanice patrně v Płyćwi.",
+  "strana": "akt č. 14, s. 42, vlevo, 014-015.jpg",
+  "svazek": "kompina_o_1878",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=1131&sy=1878&kt=2&plik=014-015.jpg",
+  "pozn": "Akt v Kompině je datován 4. 10. 1878 a uvádí obřad v kostele sv. Kříže ve Varšavě. Nevěsta se podepsala „O. Domańska“. Stanice se pravděpodobně čte Płyćwia, zatímco bydliště otce bylo u Novoradomska."
+ },
+ {
+  "klic": "z_1916_warszawa_gillern_adam",
+  "druh": "Z",
+  "datum": "17. 6. 1916",
+  "nazev": "Úmrtí Adama Seweryna Ksaweryho Gillern ve Varšavě",
+  "shrnuti": "Ve Varšavě zemřel úředník Adam Seweryn Ksawery Gillern, svobodný, 53letý syn Rudolfa a Teresy rozené Milbaerové. V aktu je jako rodiště uveden Żyrardów.",
+  "strana": "akt č. 229, vpravo uprostřed, 225-230.jpg",
+  "svazek": "warszawa_sw_aleksander_z_1916",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=3&sy=538&kt=1&plik=225-230.jpg",
+  "pozn": "Plná shoda všech tří křestních jmen, rodičů a stáří s křtem ve Wiskitkách. Bližší místní údaj v rodném zápisu je Ruda."
+ },
+ {
+  "klic": "n_1894_warszawa_praga_gillern_ludwik",
+  "druh": "N",
+  "datum": "30. 12. 1894",
+  "nazev": "Křest Ludwika Karola Gillern ve Varšavě–Praze",
+  "shrnuti": "Ludwik Karol je syn železničního zaměstnance Sylwestra Gillern, který uvedl věk 45 let, a jeho dvaatřicetileté ženy Władysławy rozené Wacowské. Kmotrem je Kazimierz Bajkowski, v zápisu označený za penzionovaného kapitána.",
+  "strana": "akt č. 2302, vpravo dole, 2299-2302.jpg",
+  "svazek": "warsawpraga_n_1894",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=379&sy=1894&kt=1&plik=2299-2302.jpg",
+  "pozn": "Datum začátku aktu a křtu je 18./30. 12. 1894. Kazimierzovu příbuznost s Michałem Napoleonem Bajkowským zatím neznáme."
+ },
+ {
+  "klic": "n_1900_warszawa_praga_gillern_wladyslaw",
+  "druh": "N",
+  "datum": "4. 6. 1900",
+  "nazev": "Narození Władysława Jana Gillern ve Varšavě–Praze",
+  "shrnuti": "Władysław Jan se narodil ve varšavské části Praga 22. 5./4. 6. 1900. Otcem byl padesátiletý železniční zaměstnanec Sylwester Ludwik Gillern, matkou Władysława rozená Wacowská.",
+  "strana": "akt č. 1635, vlevo nahoře, 1635-1638.jpg",
+  "svazek": "warsawpraga_n_1900",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=379&sy=1900a&kt=1&plik=1635-1638.jpg"
+ },
+ {
+  "klic": "z_1917_warszawa_gillern_sylwester",
+  "druh": "Z",
+  "datum": "9. 1. 1917",
+  "nazev": "Úmrtí Sylwestra Ludwika Gillern ve Varšavě",
+  "shrnuti": "Ve Varšavě zemřel 9. 1. 1917 vdovec Sylwester Ludwik Gillern ve věku 67 let. Zápis z následujícího dne uvádí jako jeho otce Rudolfa a jako matku Annu.",
+  "strana": "akt č. 26, s. 5, vpravo uprostřed, 0022-27.jpg",
+  "svazek": "warsawws_z_1917",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=1&sy=542&kt=1&plik=0022-27.jpg",
+  "pozn": "Shoda obou křestních jmen, věku a otce podporuje totožnost s Rudolfovým synem z roku 1850. Čtený rodný zápis má jako matku Otylii rozenou Raseckou a jako místo narození Bobrowniki. Údaje z hlášení úmrtí zůstávají zaznamenány včetně rozporu."
+ },
+ {
+  "klic": "o_1921_warszawa_gillern_ranke",
+  "druh": "O",
+  "datum": "8. 2. 1921",
+  "nazev": "Sňatek Bronisława Edwarda Gillern a Eugenie Rankeové",
+  "shrnuti": "Osmadvacetiletý podporučík Bronisław Edward Gillern se oženil s Eugenií Rankeovou, zvanou také Rung. Matrika jmenuje jeho rodiče Sylwestra a Władysławu rozenou Wacowskou, oba již zemřelé.",
+  "strana": "akt č. 150, celostránkový akt č. 150, 150.jpg",
+  "svazek": "warsawws_o_1921",
+  "odkaz": "https://metryki.genealodzy.pl/metryka.php?ar=8&zs=9264d&sy=345&kt=1&skan=150.jpg",
+  "pozn": "Jednotka Skanoteka 9264d, 345, oddavky, 150.jpg. Ženich uvádí narození ve varšavské farnosti Narození Panny Marie."
+ },
+ {
+  "klic": "j_1861_wiskitki_gillern_souhlas_drahy",
+  "druh": "J",
+  "datum": "4. 1861",
+  "nazev": "Souhlas Varšavsko-vídeňské dráhy s druhým Rudolfovým sňatkem",
+  "shrnuti": "Ředitel Varšavsko-vídeňské dráhy vyhověl žádosti pana Gillern z 6. 4. 1861 a povolil mu sňatek s Teresou Mühlbauerovou. Listina ho výslovně označuje za přednostu stanice Ruda Guzowska. Rudolf listinu podepsal.",
+  "strana": "akt č. 28, příloha 3853, list 27, vpravo, 27.jpg",
+  "svazek": "wiskitki_alegata_1861",
+  "odkaz": "https://metryki.genealodzy.pl/index.php?id=43&kt=1861&op=pg&plik=27.jpg&sy=7000",
+  "pozn": "Součást příloh k Wiskitki O 1861 č. 28. Na předchozím snímku č. 26 je varšavská arcibiskupská dispenz z 12. 4. 1861, č. 815."
  }
 ]

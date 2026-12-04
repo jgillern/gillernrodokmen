@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Rodina z Rybnika, Godzianów a Wiskitki (č. 1712–1721)
+
+- **Anna a sourozenci.** Sňatek s Wincentym Grytzou a vlastní křest prokazují Anniny rodiče. Devět Rudolfových dětí je doloženo s Otylií Raseckou a syn Adam s druhou ženou Teresou Mühlbauerovou.
+- **Rybnik.** Oddavky 1861 znovu jmenují Rudolfa jako syna Jana a Joanny. Joannino rodné příjmení je čteno jako Soubert (?). Otylia zemřela 1. 1. 1859 v Rudě Guzowské.
+- **Pokračovatelé příjmení.** Sylwester z Bobrownik je velmi pravděpodobně varšavský železničář téhož plného jména a otec tří doložených synů. Oddavky v Łowiczi mohou pomoci ověřit pozdější osudy Sylwestra i Michaliny.
+- **Oswald.** Lehnický věstník, č. 43–50 ročníku 1827 a rejstříky 1827–1828, v OCR bez jmenné shody. Přímý doklad rodičů Moritze dál hledat ve sňatku 1827 a v nabývacím titulu dvora. [Doklady a pokračování](badani/2026-12-04-godzianow-wiskitki-gillern/README.md)
+
 ## ★ 4. 12. 2026 – Stínavská Johanna a oddavkový lístek (č. 1705–1711)
 
 - **18. 6. 1744** dostala Johanna Nerlichová lístek k oddavkám mimo Stínavu s kapitánem Adamem z Kolowrat (?) v Tyrolsku. Otec nevěsty ani provedení svatby nejsou v lístku uvedeny.

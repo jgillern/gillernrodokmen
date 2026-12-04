@@ -5179,17 +5179,19 @@
       "jmeno": "Joannes Caspar (Jan Kašpar) Giller",
       "roky": "křest 22. 11. 1713 Dvorce – † 30. 7. 1770",
       "stav": "prob",
-      "vazba": "Syn dvoreckého měšťana Christiana Gillera mladšího a Marie Magdaleny roz. Wunderlichové, tkadlec – vazba na naši linii neznámá.",
+      "vazba": "Tkadlec ve Dvorcích. Pravděpodobně syn Christiana Gillera mladšího a Marie Magdaleny rozené Wunderlichové, tedy pravnuk kunčického rychtáře Christopha.",
       "fakta": [
         "Pokřtěn 22. 11. 1713 ve Dvorcích u Bruntálu jako syn měšťana Christiana Gillera mladšího a Marie Magdaleny roz. Wunderlichové; v křestním zápisu je jeho jméno čteno „Franz (?) Caspar“.",
         "Byl tkadlcem ve Dvorcích.",
-        "Jeho první manželka Anna Maria zemřela roku 1757; jako sňatek je uváděn i rok 1751 (?) s Annou Marií Krumpholtzovou. Roku 1757 se oženil s Annou Rosou Kronesovou.",
+        "Při křtu dcery Anny Marie 11. 12. 1746 je otec výslovně Jan Kašpar Giller a matka Maria Elisabeth. Jde o první přímo doloženou domácnost tohoto jména ve Dvorcích. Rodné jméno matky ani totožnost se ženou pohřbenou roku 1757 zatím neznáme.",
+        "Starší výpis uvádí sňatek kolem roku 1751 s Annou Marií Krumpholtzovou a pohřeb ženy jménem Anna Maria roku 1757. Patří-li oba zápisy Janu Kašparovi, následovala tato manželka až po Marii Elisabeth. Roku 1757 se oženil s Annou Rosou Kronesovou.",
         "Děti: Anna Maria (roku 1770 se provdala za tkadlce Franze Kolbeho), Carl Joseph († 1759), Maria Magdalena († 1762) a dcera, která zemřela roku 1763.",
         "Kašpar Giller koupil 13. 7. 1752 domek Josepha Morbitzera nad dolní ulicí. Zápis z 1. 2. 1776 o domě č. 117 uvádí po zemřelém Kašparu Gillerovi vdovu Annu Rosu a jejich manželskou smlouvu z roku 1757. Dědicové zemřelého Franze Leopolda Gillera jsou v zápisu uvedeni jako věřitelé.",
         "Anna Maria Gillerová v kvitanci z 22. 1. 1791 jmenovala Annu Rosu z účtu domu č. 117 svou matkou. Její totožnost s Annou Marií provdanou roku 1770 za Franze Kolbeho zůstává otevřená.",
         "Zemřel 30. 7. 1770."
       ],
       "zaznamy": [
+        "n_1746_dvorce_giller_anna_maria_caspar",
         "j_1752_dvorce_giller_caspar_morbitzer",
         "j_1776_dvorce_giller_caspar_vdova_dum117",
         "j_1791_dvorce_giller_anna_maria_kvitance"
@@ -5201,7 +5203,7 @@
         },
         {
           "vztah": "manžel(ka)",
-          "text": "1) Anna Maria († 1757), × 2) 1751 (?) Anna Maria Krumpholtz, × 3) 1757 Anna Rosa Krones"
+          "text": "Maria Elisabeth (doložena 1746), Anna Maria († 1757, možná Krumpholtzová, uváděný sňatek kolem 1751), Anna Rosa Kronesová (× 1757)"
         },
         {
           "vztah": "dítě",
@@ -5237,7 +5239,11 @@
       "vazba": "Dcera tkadlce Joannese Caspara Gillera ze Dvorců u Bruntálu (vnučka Christiana Gillera mladšího) – vazba na naši linii neznámá.",
       "fakta": [
         "Dcera tkadlce Joannese Caspara Gillera ze Dvorců u Bruntálu.",
-        "Roku 1770 se provdala za Franze Kolbeho, tkadlce."
+        "Roku 1770 se provdala za Franze Kolbeho, tkadlce.",
+        "Kandidátkou na její křest je Anna Maria, dcera Jana Kašpara Gillera a Marie Elisabeth, pokřtěná 11. 12. 1746 ve Dvorcích. Pokud jde o tutéž ženu, při svatbě v roce 1770 jí bylo asi 23 let [úsudek]."
+      ],
+      "zaznamy": [
+        "n_1746_dvorce_giller_anna_maria_caspar"
       ],
       "vztahy": [
         {
@@ -5572,12 +5578,14 @@
       "vazba": "Dcera dvoreckého měšťana Francisca Gillera a Elisabeth. Po sňatku se Scholzerem je pravděpodobnou spojnicí této domácnosti s Franzem Ignatzem na hlavním stromě.",
       "fakta": [
         "Pokřtěna 9. 2. 1721 ve Dvorcích u Bruntálu jako dcera Francisca Gillera a Elisabeth. Kmotři byli Carolus Loserth a Elisabetha Tschamlerová.",
-        "Velmi pravděpodobně šlo o Magdalenu Gillerovou, která se 30. 6. 1744 ve Dvorcích provdala za Heinricha Scholzera z Křišťanovic. Jeho tchán Franz Giller mu 27. 7. 1744 prodal měšťanský dům. Oddavky rodiče nevěsty nejmenují [úsudek]."
+        "Velmi pravděpodobně šlo o Magdalenu Gillerovou, která se 30. 6. 1744 ve Dvorcích provdala za Heinricha Scholzera z Křišťanovic. Jeho tchán Franz Giller mu 27. 7. 1744 prodal měšťanský dům. Oddavky rodiče nevěsty nejmenují [úsudek].",
+        "Jindřich Scholzer a Magdaléna dali ve Dvorcích 23. 12. 1749 pokřtít syna Jana Michaela. Otec je zapsán jako Henricus Soltzer. Kmotry byli Václav Krumpholtz a Marie Alžběta Schoberová."
       ],
       "zaznamy": [
         "n_1721_dvorce_giller_magdalena",
         "o_1744_dvorce_scholzer_magdalena_giller",
-        "j_1744_dvorce_giller_scholzer_prodej"
+        "j_1744_dvorce_giller_scholzer_prodej",
+        "n_1749_dvorce_scholzer_joannes_michael"
       ],
       "vztahy": [
         {
@@ -5620,7 +5628,11 @@
       "stav": "doc",
       "vazba": "Dcera dvoreckého měšťana Františka (Franciscus) Gillera a Elisabeth. Přes pravděpodobné ztotožnění otce s Franzem Ignatzem má rodina vazbu na hlavní strom.",
       "fakta": [
-        "Pokřtěna 17. 10. 1725 ve Dvorcích u Bruntálu jako dcera měšťana Františka (Franciscus) Gillera a Elisabeth."
+        "Pokřtěna 17. 10. 1725 ve Dvorcích u Bruntálu jako dcera měšťana Františka (Franciscus) Gillera a Elisabeth.",
+        "Maria Elisabeth Gillerová, možná tato žena, byla 9. 11. 1745 ve Dvorcích kmotrou dcery Karla Josefa Millera a Anny Marie. Zápis neuvádí její rodiče ani manžela."
+      ],
+      "zaznamy": [
+        "n_1745_dvorce_giller_maria_elisabeth_kmotra"
       ],
       "vztahy": [
         {
@@ -6833,6 +6845,26 @@
         {
           "nazev": "Silius Radicum, evangelická matrika Loslau 1802–1849, 14/148/0/1",
           "odkaz": "https://siliusradicum.pl/ksiegi-metrykalne/asc-parafii-ewangelickiej-wodzislaw-dyhrngrund-loslau/"
+        }
+      ]
+    },
+    "gottfried_giller_lehnice_1776": {
+      "jmeno": "Gottfried Giller",
+      "roky": "doložen roku 1776 v Lehnici",
+      "stav": "doc",
+      "vazba": "Lehnický měšťan. Jeho příbuznost s hlavním stromem a pruskými barony zůstává otevřená.",
+      "fakta": [
+        "Při sňatku 14. 2. 1776 je označen za měšťana a obyvatele Jauergasse v Lehnici. Nevěsta Johanna Elisabeth Gillerová, 24 let, je jeho nejmladší manželská dcera. Vzala si hospodářského správce Johanna Gottlieba Hoppeho.",
+        "Johanna Elisabeth rozená Gillerová zemřela v Lehnici 4. 1. 1829 ve věku 77 let a 6 měsíců. Při pohřbu je Johann Gottlieb Hoppe jmenován jako její manžel. Věk v obou zápisech ukazuje na narození kolem července 1751."
+      ],
+      "zaznamy": [
+        "o_1776_liegnitz_hoppe_johanna_elisabeth_giller",
+        "z_1829_liegnitz_hoppe_johanna_elisabeth_giller"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Sv. Petr a Pavel, Lehnice, oddavky 1767–1784, AP Wrocław Oddział w Legnicy, 85/21/0/1/81",
+          "odkaz": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/10990167"
         }
       ]
     },

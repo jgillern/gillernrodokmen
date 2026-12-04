@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Lehnický Gottfried Giller a dvorecký Jan Kašpar (č. 1758–1761)
+
+- **Lehnice.** Oddavky 14. 2. 1776 dávají Johanně Elisabeth Gillerové otce Gottfrieda, měšťana z Jauergasse. Její pohřeb 7. 1. 1829 opakuje rodné jméno a jméno manžela Johanna Gottlieba Hoppeho. Věk v obou zápisech ukazuje na narození kolem července 1751.
+- **Oswald.** Jmenné strany lehnických pohřbů sv. Petra a Pavla, sn. 56–136 sudé, konec prosince 1827 až 9. 6. 1829, jsou prověřené. V tomto úseku bez hledaného majora nebo Moritze.
+- **Dvorce.** Jan Kašpar Giller a Marie Elisabeth jsou nově jmenováni jako rodiče Anny Marie, pokřtěné 11. 12. 1746. Její totožnost s nevěstou z roku 1770 a identita matky zůstávají otevřené. Křest 23. 12. 1749 dokládá Jindřicha Scholzera a Magdalénu ve Dvorcích. [Doklady a přepisy](badani/2026-12-04-lehnice-hoppe-a-dvorce/README.md)
+
 ## ★ 4. 12. 2026 – Dvorecká větev Francisca Leopolda a Elisabeth (č. 1741–1745)
 
 - **Převod domu.** Franz Ignatz převzal dům od Christiana staršího roku 1710. Smlouva, kterou Franz Giller v roce 1744 dům prodal Heinrichu Scholzerovi za stejných 1400 moravských tolarů, výslovně přenáší splátku dědicům starého Christiana. V obou knihách navazují roky, částky a dědické podíly.

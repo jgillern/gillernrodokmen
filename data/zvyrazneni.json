@@ -8451,5 +8451,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1746_dvorce_giller_anna_maria_caspar": {
+  "boxes": [
+   [
+    0.03,
+    0.22,
+    0.98,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1745_dvorce_giller_maria_elisabeth_kmotra": {
+  "boxes": [
+   [
+    0.025,
+    0.18,
+    0.95,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1749_dvorce_scholzer_joannes_michael": {
+  "boxes": [
+   [
+    0.03,
+    0.34,
+    0.97,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1829_liegnitz_hoppe_johanna_elisabeth_giller": {
+  "boxes": [
+   [
+    0.015,
+    0.15,
+    0.98,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1776_liegnitz_hoppe_johanna_elisabeth_giller": {
+  "boxes": [
+   [
+    0.035,
+    0.035,
+    0.97,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

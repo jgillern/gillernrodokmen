@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Fuchsova hlášení a hledání Hanse Gillera (č. 1762–1767)
+
+- **Vídeň.** Hlášení Christopha Fuchse z 1. 5. 1526 je v katalogu pod signaturou AT-OeStA/FHKA SUS RA 135.1.47. Ferdinandova odpověď z 5. 5. zmiňuje pátrání po nejmenovaných vyhnancích ve Švýcarské konfederaci či v Třech svazech. Původ těchto vyhnanců z pasáže nevyplývá.
+- **Innsbruck a Brno.** Pro došlé zprávy včetně hledaného listu z 11. 1. 1526 je určena archivní pomůcka B 343. Kontrola katalogu G 10 inv. 48 a fondu G 8 v MZA lednové hlášení neidentifikovala.
+- **Opava.** V prohlédnutých pasážích digitalizované kroniky G 10 inv. 85 nebyl nalezen Matouš Giller. Rodinné napojení na Lilienfeldy a Kunčice stále chybí. [Zpráva a výřezy](badani/2026-12-04-waldshut-fuchs-a-beck/README.md)
+
 ## ★ 4. 12. 2026 – Lehnický Gottfried Giller a dvorecký Jan Kašpar (č. 1758–1761)
 
 - **Lehnice.** Oddavky 14. 2. 1776 dávají Johanně Elisabeth Gillerové otce Gottfrieda, měšťana z Jauergasse. Její pohřeb 7. 1. 1829 opakuje rodné jméno a jméno manžela Johanna Gottlieba Hoppeho. Věk v obou zápisech ukazuje na narození kolem července 1751.

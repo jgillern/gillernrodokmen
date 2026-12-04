@@ -740,3 +740,7 @@ Peter Giller z Laufenburgu nemá v prohlédnuté edici SSRQ AG I/6 jmennou oporu
 ### Doplněk 4. 12. 2026 (č. 1754–1757)
 
 Waldshutská etapa doložila existenci soupisu majetku po kapitulaci v odpovědi Ferdinanda z 19. 1. 1526 na Fuchsovo hlášení z 11. 1. 1526. Hlášení a jmenné přílohy zůstávají cílem. U Matoušova erbovního listu nový katalogový odkaz upřesňuje NA, Salbuchy, Vídeň, NAD 21, inv. č. 122, kniha 287, fol. 324 podle literatury. Katalog nemá obraz knihy. Rodinná vazba Waldshut–Opava ani Lilienfeld–Kunčice nedoložena. [Výňatky a snímky](../2026-12-04-waldshut-konfiskace/README.md)
+
+### Doplněk 4. 12. 2026 (č. 1762–1767)
+
+Hofregistratur A odpovídá dnešnímu fondu Kaiserliche Kanzlei Wien v Tiroler Landesarchiv. Pro Fuchsovo hlášení z 11. 1. 1526 je určená pomůcka k došlým spisům B 343. Ve Vídni je podle katalogu další Fuchsovo hlášení o Waldshutu **AT-OeStA/FHKA SUS RA 135.1.47**, 1. 5. 1526. Čtená odpověď Ferdinanda z 5. 5. zmiňuje nejmenované vyhnance ve Švýcarské konfederaci nebo v Třech svazech. U G 10 inv. 48 a G 8 v MZA byla prověřena katalogová úroveň. V obrazové sondě opavské kroniky G 10 inv. 85 se Matouše nepodařilo identifikovat. Vazby Waldshut–Matouš a Lilienfeld–Kunčice zůstávají nedoložené. [Zpráva a výřezy](../2026-12-04-waldshut-fuchs-a-beck/README.md)

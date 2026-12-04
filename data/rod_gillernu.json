@@ -8024,10 +8024,11 @@
       "fakta": [
         "Vlastní oddavky ho roku 1839 uvádějí jako 33letého katolíka narozeného v Rybniku, kresliče v żareckých továrnách a obyvatele továrního domu č. 2. V zápisu se podepsal Rudolph Gillern.",
         "Oddací matrika uvádí 14. 10. 1839. Ve svatebním oznámení z Żarek uvedli novomanželé 20. 10. 1839 a podoby příjmení von Gillern a Rasetzki.",
-        "V září 1859 byl přednostou železniční stanice v Rudě Guzowské a žila u něj jeho dcera Celestyna Maria.",
+        "Dne 13. 6. 1853 jako 47letý přednosta stanice Płyćwia dodatečně ohlásil narození dcery Celestyny Marie. V září 1859 byl přednostou stanice v Rudě Guzowské a dcera žila u něj.",
         "[úsudek] Anna rozená Gillernová, manželka Wincentyho Grytzy, je podle rodopisu nejspíš jeho další dcera. Ověřený varšavský zápis z roku 1899 jmenuje pouze jejího manžela a syna."
       ],
       "zaznamy": [
+        "n_1841_zarki_gillern_celestyna_opis",
         "o_1839_zarki_gillern_rasecka",
         "j_1839_zarki_gillern_rasecka_oznameni",
         "o_1859_wiskitki_bajkowski_gillern_celestyna"
@@ -8048,9 +8049,10 @@
       "vazba": "Manželka Rudolpha Gillern a matka Celestyny Marie.",
       "fakta": [
         "Oddavky roku 1839 jmenují jako její rodiče Godfryda a Karolinu Rasecké, žijící v Żarkách v č. 80. Nevěsta byla 17letá katolička. Uvedená rodná ves v pruském Slezsku se pravděpodobně čte Łubniany.",
-        "Při svatbě dcery roku 1859 byla již po smrti."
+        "V dodatečném zápisu narození dcery z června 1853 je uvedena jako jednatřicetiletá. Při svatbě dcery roku 1859 byla již po smrti."
       ],
       "zaznamy": [
+        "n_1841_zarki_gillern_celestyna_opis",
         "o_1839_zarki_gillern_rasecka",
         "j_1839_zarki_gillern_rasecka_oznameni",
         "o_1859_wiskitki_bajkowski_gillern_celestyna"
@@ -8063,13 +8065,15 @@
     "celestyna_gillern_bajkowska": {
       "jmeno": "Celestyna Maria Bajkowská, rozená Gillernová",
       "krest": "Celestyna Maria",
-      "roky": "* asi 1840–1841 Żarki, × 8. 9. 1859 Wiskitki",
+      "roky": "* 13. 11. 1841 Żarki, × 8. 9. 1859 Wiskitki",
       "stav": "doc",
       "vazba": "Dcera Rudolpha Gillern a Otylie rozené Rasecké.",
       "fakta": [
-        "V osmnácti letech se provdala za železničního expedienta Michała Napoleona Bajkowského z Gorzkowic. V té době žila u ovdovělého otce v Rudě Guzowské."
+        "Narodila se 13. 11. 1841 v Żarkách a byla pokřtěna 7. 11. 1847 v Godzianówě. Otec ji nechal dodatečně zapsat v červnu 1853. Mezi lidmi u křtu je jmenována Antonina Gillernová, jejíž příbuznost zatím neznáme.",
+        "V září 1859 se provdala za železničního expedienta Michała Napoleona Bajkowského z Gorzkowic. V té době žila u ovdovělého otce v Rudě Guzowské."
       ],
       "zaznamy": [
+        "n_1841_zarki_gillern_celestyna_opis",
         "o_1859_wiskitki_bajkowski_gillern_celestyna"
       ],
       "vztahy": [
@@ -9847,7 +9851,7 @@
                     "jmeno": "Celestyna Maria Bajkowská, rozená Gillernová",
                     "stav": "doc",
                     "vazba": "doc",
-                    "roky": "* asi 1840–1841 Żarki, × 8. 9. 1859 Wiskitki",
+                    "roky": "* 13. 11. 1841 Żarki, × 8. 9. 1859 Wiskitki",
                     "manzel": "Michał Napoleon Bajkowski",
                     "profil": "celestyna_gillern_bajkowska"
                   }

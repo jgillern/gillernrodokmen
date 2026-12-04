@@ -6,7 +6,7 @@
 |---|---|
 | Jan a Joanna Gillernovi → Rudolph | Żarki, oddaní 1839, č. 47. Oba rodiče byli roku 1839 po smrti. Rodné příjmení Joanny se jeví jako Zaboková (?). |
 | Rudolph Gillern × Otylia Klementyna Rasecká | Stejný oddací akt. Rudolf byl 33letý katolík z Rybnika, kreslič v továrnách v Żarkách a obyvatel jejich domu č. 2. Sedmnáctiletá nevěsta byla dcerou Godfryda a Karoliny Raseckých. |
-| Rudolph a Otylia → Celestyna Maria | Wiskitki, oddaní 1859, č. 66. Osmnáctiletá nevěsta se narodila v Żarkách. Otec byl přednostou stanice v Rudě Guzowské, matka již nežila. |
+| Rudolph a Otylia → Celestyna Maria | Wiskitki, oddaní 1859, č. 66. Nevěsta se narodila 13. 11. 1841 v Żarkách podle přílohy k oddavkám. Otec byl při její svatbě přednostou stanice v Rudě Guzowské, matka již nežila. |
 | Celestyna Maria Gillernová × Michał Napoleon Bajkowski | Stejný oddací akt. Ženich byl železniční expedient, žil v Gorzkowicích. |
 | Anna Gillernová × Wincenty Grytza → Rudolf Stefan | Warszawa, sv. Alexandr, oddaní 1899, č. 427. Rodiče Anny akt neuvádí. Vazbu na Rudolpha a Otylii uvádí rodopis Minakowské, prozatím jde o vodítko. |
 
@@ -31,6 +31,16 @@ Archiwum Państwowe w Warszawie, oddział w Grodzisku Mazowieckim, fond 73/61/0,
 > Działo się w Mieście Wiskitkach dnia ósmego Września Tysiąc ośmset pięćdziesiątego dziewiątego roku […] między Michałem Napoleonem Bajkowskim kawalerem Ekspedytorem Stacyi Kolei żelaznej […] lat dwadzieścia dwa mającym w Gorzkowicach zamieszkałym, a Celestyną Maryą Gillern panną urodzoną w Żarkach córką Rudolfa Zawiadowcy Stacyi w Rudzie Guzowskiej zamieszkałego i Otylii z Raseckich już nieżyjącej małżonków Gillern, lat ośmnaście mającą przy ojcu zostającą.
 
 **Překlad.** Ve Wiskitkách 8. září 1859 byl uzavřen sňatek mezi 22letým svobodným železničním expedientem Michałem Napoleonem Bajkowským, bytem v Gorzkowicích, a 18letou svobodnou Celestynou Marií Gillernovou, narozenou v Żarkách. Byla dcerou manželů Gillernových, Rudolfa, přednosty stanice a obyvatele Rudy Guzowské, a již zemřelé Otylie rozené Rasecké. Žila u otce.
+
+### Godzianów 1853, dodatečný zápis narození Celestyny
+
+Wiskitki, přílohy k oddavkám 1859, Skanoteka 0061d, jednotka 7000, sn. 61/90, soubor 60.jpg, fol. 57 vpravo, se starým a novým číslem oddavek 64 a 66. Doplňkové sondy v souborech 55–72 zahrnuly 55–61, 63 a 66–72. Přečten byl i shodný akt v knize Godzianów N 1853 (1478d, 23-26.jpg, sn. 8/18, akt 24 vlevo dole). [Oddací příloha](https://metryki.genealodzy.pl/index.php?id=43&kt=1859&op=pg&plik=60.jpg&sy=7000) · [Výřez přílohy](../../../vyrezy/n_1841_zarki_gillern_celestyna_opis.jpg) · [Zápis v knize](https://skanoteka.genealodzy.pl/index.php?id=296&kt=1&op=pg&plik=23-26.jpg&sy=1853)
+
+> […] stawił się Rudolf Gillern, Zawiadowca Stacyi Płyćwia, lat czterdzieści siedm mający, w Płyćwi zamieszkały […] i przedstawił nam córkę swoję urodzoną na dniu trzynastym Listopada Tysiąc Ośmset czterdziestego pierwszego roku […] w mieście Żarkach, z Jego małżonki Otylii z Raseckich lat trzydzieści jeden mającej, córce tej na Chrzcie świętym odbytym w dniu siódmym Listopada Tysiąc Ośmset czterdziestego siódmego roku, w Kościele Parafialnym Godzianowskim nadane zostały imiona Celestyna Marya […] i Antonina Gillern.
+
+**Překlad.** Dne 13. 6. 1853 se dostavil 47letý Rudolf Gillern, přednosta stanice Płyćwia, a představil dceru narozenou 13. 11. 1841 v Żarkách z manželky Otylie rozené Rasecké, 31 let. Dítě dostalo při křtu 7. 11. 1847 ve farním kostele v Godzianówě jména Celestyna Maria. U křtu je jmenována Antonina Gillernová. Pozdní zápis byl vysvětlen Rudolfovými služebními povinnostmi.
+
+Rudolfova rodina má nově konkrétní farnost pro roky 1847 a 1853. Zdejší křestní a oddací kniha pomůže ověřit, zda Anna či Antonina patří k Rudolfově rodině a zda se v katolických knihách z přelomu let 1853–1859 dochovalo úmrtí Otylie. Svatba z roku 1859 uvádí věk Celestyny 18 let, křestní doklad určuje datum spolehlivěji.
 
 ### Warszawa 1899, Anna a Grytzovi
 
@@ -75,7 +85,7 @@ Arthur a Anna podle poznaňské pobytové karty přijeli do Poznaně 6. 5. 1882 
 ## Další prameny podle cíle
 
 1. **Oswaldův děd a Moritzovi rodiče.** Největší šanci na spojení s hlavním stromem má pořád Moritzův oddací akt z Goldbergu z roku 1827 nebo nabývací titul k tamnímu dvoru. Přehled prověřených pozemkových fondů je v [předchozí zprávě](../2026-12-04-lehnicky-kapitan-a-goldberg/README.md).
-2. **Rodina z Rybnika.** Katolická farnost Matki Bożej Bolesnej, křty 1791–1805, sign. 50/390, a 1805–1812, sign. 50/375. Cílit na 1805–1806 a poté oddavky Jana a Joanny. Zároveň hledat křest Celestyny kolem 1840–1841 v Żarkách a oddavky Anny Gillernové s Wincentym Grytzou podél železniční trati včetně Radomska. U Rudolfova otce chybí povolání i rodné místo. Blízkost Marklowic sama k propojení s baronskou rodinou nestačí. [Katovický inventář](https://archiwum.archidiecezjakatowicka.pl/files/wkz2026-2.pdf#page=11)
+2. **Rodina z Rybnika.** Katolická farnost Matki Bożej Bolesnej, křty 1791–1805, sign. 50/390, a 1805–1812, sign. 50/375. Cílit na 1805–1806 a poté oddavky Jana a Joanny. Zároveň prověřit Godzianów pro Annu, Antoninu a úmrtí Otylie a hledat oddavky Anny s Wincentym Grytzou podél železniční trati včetně Radomska. U Rudolfova otce chybí povolání i rodné místo. Blízkost Marklowic sama k propojení s baronskou rodinou nestačí. [Katovický inventář](https://archiwum.archidiecezjakatowicka.pl/files/wkz2026-2.pdf#page=11)
 3. **Arthur, Georg a Dominikus.** Alfeld ověřit kolem 30. 3. 1882. U Georga prověřit vedle již určených polních matrik GStA VIII. HA MKB 2412 a 2413 také posádkovou matriku Greifswald, VIII. HA MKB 1297, 1869–1895, zejména přelom 1870/71. U Dominika přidat první poválečné vratislavské adresáře po odchodu do penze a již určené knihy k Hugovu křtu v lednu 1829. [Katalog Greifswaldu](https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/viii_ha_mkb/xml/inhalt/GStA_viii_ha_mkb_3_15.htm)
 
 ## Zobrazení v rodokmenu

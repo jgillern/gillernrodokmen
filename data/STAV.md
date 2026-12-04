@@ -3,9 +3,10 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
-## ★ 4. 12. 2026 – Rudolph z Rybnika a pruští Gillernové (č. 1689–1699)
+## ★ 4. 12. 2026 – Rudolph z Rybnika a pruští Gillernové (č. 1689–1700)
 
 - **Rybnik, Żarki a Wiskitki.** Oddavky 1839 jmenují Rudolfovy rodiče Jana a Joannu. Oddavky 1859 dokládají dceru Celestynu Marii, Otyliino úmrtí před svatbou dcery a Rudolfa jako přednostu stanice v Rudě Guzowské. V Rybniku jsou určeny křestní knihy 50/390 a 50/375, snímky nebyly čteny.
+- **Godzianów a Płyćwia.** Celestyna se narodila 13. 11. 1841 v Żarkách, pokřtěna 7. 11. 1847. Při zápisu roku 1853 byl Rudolf přednostou stanice Płyćwia. U křtu byla Antonina Gillernová, příbuznost zatím neznáme.
 - **Anna Gillernová.** Varšavský akt 427/1899 přímo potvrzuje domácnost Grytza–Gillern. Připojení Anny k Rudolfovi a Otylii uvádí rodopis, ověřený akt rodiče Anny nejmenuje.
 - **Oswaldův okruh.** Arthur a Anna v patnácti dalších berlínských obvodech v čtených indexech nenalezeni. Příjezd manželů z Alfeldu 6. 5. 1882 otevírá farní knihu 04-01023 a civilní řadu. Původ Moritze zůstává otevřený.
 - **Georg a Dominikus.** Ztrátová listina a ročenka zachycují Georga u první roty 2. pomořanského praporu, posádka Greifswald. Ročenka 1855 dokládá penzionování Dominika. [Přepisy, obrazy a rozsah hledání](badani/2026-12-04-zarki-prusti-gillernove/README.md)

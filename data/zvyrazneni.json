@@ -6008,10 +6008,10 @@
  "j_1692_roudno_giller_splatka": {
   "boxes": [
    [
-    0.1,
-    0.4,
-    0.96,
-    0.865
+    0.018,
+    0.14,
+    0.945,
+    0.76
    ]
   ],
   "status": "ok",
@@ -7365,5 +7365,89 @@
   ],
   "status": "ok",
   "note": "Sňatkové ujednání a závěrečná doložka o přítomnosti rychtáře."
+ },
+ "j_1680_karlovec_giller_prodej_drotthutten": {
+  "boxes": [
+   [
+    0.02,
+    0.023,
+    0.98,
+    0.962
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1691_medlice_andres_glier_vdova": {
+  "boxes": [
+   [
+    0.02,
+    0.21,
+    0.98,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1688_moravice_rosina_kmotra_gellert": {
+  "boxes": [
+   [
+    0.02,
+    0.035,
+    0.95,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1692_moravice_richter_mathes": {
+  "boxes": [
+   [
+    0.105,
+    0.407,
+    0.88,
+    0.665
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1692_moravice_rab_susanna": {
+  "boxes": [
+   [
+    0.017,
+    0.06,
+    0.883,
+    0.675
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1700_moravice_gellert_dcera_thomase": {
+  "boxes": [
+   [
+    0.009,
+    0.205,
+    0.948,
+    0.827
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1706_moravice_gellert_thomas_syna_hanse": {
+  "boxes": [
+   [
+    0.036,
+    0.181,
+    0.958,
+    0.409
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

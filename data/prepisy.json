@@ -2084,12 +2084,12 @@
   "cs": "Dne 5. března byl pokřtěn Fridrich, syn dědičného rychtáře Michaela Heroldta a Susanny. Mezi kmotry je zřejmě Johann Hüttel (?), správce na Karlovci (?)."
  },
  "j_1677_roudno_hampel_prevody": {
-  "orig": "Verkauff deß Freÿen Erbgerichts zue Raudenberg durch Matheß Hampelln dem Michel Hampell seinem Sohne. Anno 1677 den 10ten Decembris […] bey beschehenem Kauff anwesendt gewesen […] Christoph Giller Erbrichtere zu Kuntzendorff, Mertn Raabe(?) Erbrichtere zu Medlitz, Friederrich(?) Giller Freÿsaß auß dem dorff Hüt(?) unter Carlsberg […]",
-  "cs": "Prodej svobodné dědičné rychty v Roudně Matějem Hampelem jeho synu Michalovi, 10. prosince 1677. Při koupi byli přítomni […] Christoph Giller, dědičný rychtář v Kunčicích, Martin Raabe(?), dědičný rychtář v Medlicích, a Friedrich Giller, svobodný držitel ze vsi Hüt(?) pod Karlovcem."
+  "orig": "Verkauff deß Freÿen Erbgerichts zue Raudenberg durch Matheß Hampelln dem Michel Hampell seinem Sohne. Anno 1677 den 10ten Decembris […] bey beschehenem Kauff anwesendt gewesen […] Christoph Giller Erbrichtere zu Kuntzendorff, Mertn Raabe(?) Erbrichtere zu Medlitz, Friedrich Giller Freÿsaß auß der dratt hüt(?) unter Carlßberg […]",
+  "cs": "Prodej svobodné dědičné rychty v Roudně Matějem Hampelem jeho synu Michalovi, 10. prosince 1677. Při koupi byli přítomni […] Christoph Giller, dědičný rychtář v Kunčicích, Martin Raabe (?), dědičný rychtář v Medlicích, a Friedrich Giller, svobodný držitel z Dratthüt (?) pod Karlovcem."
  },
  "j_1692_roudno_giller_splatka": {
-  "orig": "A[nn]o 1692 den 5tn Febr. ließ Ihm H. Gerichts Inhaber vorschreiben Vermög einer schrifftl. Specification was er bezahlet habe bis A[nn]o 1691 […] Item dem Richter zu Kuntzendorff Christopf Giller, der von dieser Rosina den Rest Ihrer Schuld(?) abkaufft hat, entricht […] 36.",
-  "cs": "Dne 5. února 1692 dal držitel rychty podle písemného rozpisu zapsat, co vyplatil do roku 1691. Kunčickému rychtáři Christophu Gillerovi, který od Rosiny odkoupil zbytek její pohledávky, bylo vyplaceno 36 tolarů."
+  "orig": "A[nn]o 1692 den 5tn Febr. ließ Ihm H. Gerichts Inhaber vorschreiben Vermög einer schrifftl. Specification was er bezahlet habe bis A[nn]o 1691. Zu deß Lorentz Bartels(?) Tochter [přepsáno na Dorothea] Schuld, so Waÿl: Michel Englisch schuldig worden, undt Von seiner Erbschafft zu zahlen Kembt Entricht […] 6 Th. Item dem Richter zu Kuntzendorff Christopf Giller, der Von dieser Rosina den rest Ihrer Schuld abkaufft hat, Entricht […] 36 [společná závorka 42]. […] [Sn. 7l] Mehr der Rosina Englischen den Rest was auf Ihre Helffte gehöret […] 24 Th.",
+  "cs": "Dne 5. února 1692 dal držitel rychty podle písemného rozpisu zapsat, co vyplatil do roku 1691. Na pohledávku dcery Lorentze Bartela (?) [opraveno na Dorothea], kterou dlužil zesnulý Michal Englisch a která má být zaplacena z jeho dědictví, bylo vyplaceno 6 tolarů. Dále bylo vyplaceno 36 tolarů kunčickému rychtáři Christophu Gillerovi, který od této Rosiny odkoupil zbytek její pohledávky [společný součet 42 tolarů]. […] [Sn. 7l] Dále Rosině Englischové 24 tolarů, zbytek náležející na její polovinu [podílu]."
  },
  "j_1709_roudno_hampel_bratr": {
   "orig": "A[nn]o 1709 den 13 Aprilis Zahlte Herr Gerichts Inhaber vermög seiner Quittung seinen Brueder Friedrich […] dem Brueder Jörg Hampel auff seine Vatters-Helfte vors 1708te […]",
@@ -2542,5 +2542,33 @@
  "j_1665_kuncice_giller_svatebni_ujednani": {
   "orig": "Beÿ vorbeschriebenem Kauff ist auch eine Christliche Eheberednuß abgehandelt, und volzogen worden Zwischen der Marina Weyland Barthel Hornigs von Kuntzendorff hinderlassenen Wittib, mit dem Ehrlichen Junggesellen Jacob Herdich von dannen, andern theils, folgender gestaldt daß sie beÿde nach ordnung und einsetzung der Hoch Christl: Kirchen zusammen Heürathen, beÿderseits auß Ihrem vermögen nichts außnehmen, Darbeÿ Ist gewest H. Christoph Giller ErbRichter Zur Kuntzendorff.",
   "cs": "Při výše popsané koupi bylo rovněž dojednáno a uzavřeno křesťanské sňatkové ujednání mezi Marinou, pozůstalou vdovou po Barthelu Hornigovi z Kunčic, a na druhé straně počestným svobodným Jacobem Herdichem odtamtud. Oba se mají vzít podle řádu a ustanovení svaté křesťanské církve a ani jeden si nemá nic vyjmout ze svého majetku. Přítomen byl pan Christoph Giller, dědičný rychtář v Kunčicích."
+ },
+ "j_1680_karlovec_giller_prodej_drotthutten": {
+  "orig": "Verkauff deß Freÿ Güttells oder Sogenante Drotthütten vnter Carlßbergk gelegen durch Christopß Gillern Erbrichtern Zu Kunczendorff dem Michaell Mader(?) von Raudenbergk.\nAnno 1680 den 22ten Junÿ auff der Burgk Sternbergk mit bewilligung deß Herren oberhaubtmanß […] verkauffte Christopf Giller ErbRichter Zu Kuntzendorff, sein bißhero gehaltenes Freÿ güttell die Drotthütten genandt, mit allen verliehenen freÿheit- undt gerechtigkeitten, wie Er undt seine vorfahren selches Jnnen gehabt undt genossen, dem Michaell Mauer(?) von Raudenbergk in der Suma für Vierhundertß fŭnff unndt Viertzig gulden Reinisch 20 Krz. […] auff Käuffers Seithen Hanß Rabb Erb- / Richters von Medlitz […]",
+  "cs": "Prodej svobodné usedlosti zvané Drotthütten pod Karlovcem, který sjednal Christoph Giller, dědičný rychtář v Kunčicích, s Michalem Maderem/Mauerem (?) z Roudna.\nDne 22. června 1680 na šternberském hradě se svolením vrchního hejtmana […] prodal Christoph Giller, dědičný rychtář v Kunčicích, svou dosud drženou svobodnou usedlost zvanou Drotthütten se všemi udělenými svobodami a právy, jak ji držel a užíval on i jeho předchůdci, Michalovi Mauerovi (?) z Roudna za 445 rýnských zlatých a 20 krejcarů. […] Na kupcově straně byl Hans Rabb, dědičný rychtář z Medlic […]."
+ },
+ "j_1691_medlice_andres_glier_vdova": {
+  "orig": "Anno 1674 den 26 Januarij vermög Testaments, überlies Merten Glier diesen Garthen seinem Sohne Andres, undt ist im Waÿsenbuch Fol: 90 verschriben worden.\nVerkauff dieses Garthen Haußes nach Andreß Glier, dem Heinrich Orlig Zur Medlitz. Anno 1691 den 1. Decembris mit Bewilligung Eines Hochfürstl. Ambts verkaufft[e] Dorothea nach Waÿl: Andres Glier hinterbliebene Witib ihr bißhero gehaltenes Garthen Heüßel […] dem Heinrich Orlig […] Umb Ein Und dreyßig Thl. […]",
+  "cs": "Dne 26. ledna 1674 podle závěti přenechal Merten Glier tuto zahradu svému synovi Andresovi. Bylo to zapsáno do sirotčí knihy na foliu 90.\nProdej zahradnického domku po Andresu Glierovi Heinrichu Orligovi v Medlicích. Dne 1. prosince 1691 se svolením knížecího úřadu prodala Dorothea, pozůstalá vdova po zesnulém Andresu Glierovi, svůj dosud držený zahradnický domek […] Heinrichu Orligovi […] za 31 tolarů."
+ },
+ "n_1688_moravice_rosina_kmotra_gellert": {
+  "orig": "28. Denn 17 Augustij Ist ein kind getaufft Rosi[n]a, der vatter hanß Schaller(?) von Morawiz, die mütter Eva, Paten michel Schindler von Altlieblitz(?) ein Junggesell und Eva gellertin Kirch Vatterin von Morawiz.",
+  "cs": "Dne 17. srpna bylo pokřtěno dítě Rosina. Otcem je Hans Schaller (?) z Moravice a matkou Eva. Kmotry jsou svobodný Michel Schindler ze Staré Libavé (?) a Eva Gellertová, Kirch Vatterin z Moravice."
+ },
+ "n_1692_moravice_richter_mathes": {
+  "orig": "2. Denn 13. dito. Ist dem Thomas Richter, gärtner zu Morawiz, und seinem Weibe Anna ein Söhnlein getaufft Mathes. Paten Andreß gellert gärtner und zur gleich Kirch Vatter zu Morawiz, und Mariana Wißurin(?) Heüßigerin in Morawiz.",
+  "cs": "Dne 13. téhož měsíce [ledna] byl Thomasi Richterovi, zahradníku v Moravici, a jeho ženě Anně pokřtěn syn Mathes. Kmotry byli Andreas Gellert, zahradník a zároveň správce kostelního majetku v Moravici, a Mariana Wißurin (?), domkářka v Moravici."
+ },
+ "n_1692_moravice_rab_susanna": {
+  "orig": "3. Denn 15. Januarij. Ist dem Paull Rab, Pauer zu Morawiz, und seinem Weibe [přeškrtnuto, na okraji Marzjanna(?)] ein Töchterlein getaufft Suſanna, Paten Andreß gellerth Kirch Vatter zu Morawiz, und Dorothea goldmanin, Gärttnerin zu Morawiz.",
+  "cs": "Dne 15. ledna byla Paullu Rabovi, sedláku v Moravici, a jeho ženě Marianě (?) pokřtěna dcerka Susanna. Kmotry byli Andreas Gellert, správce kostelního majetku v Moravici, a Dorothea Goldmanová, zahradnice v Moravici."
+ },
+ "z_1700_moravice_gellert_dcera_thomase": {
+  "orig": "3. Denn 28. Jan[uarii]. Ist dem Tomaß gellerts gärttner Von Morawitz sein Töchterlein Bestattet worden, welches gach(?) taufft ist worden.",
+  "cs": "Dne 28. ledna byla pochována dcerka Thomase Gellerta, zahradníka z Moravice, která byla pokřtěna narychlo (?)."
+ },
+ "z_1706_moravice_gellert_thomas_syna_hanse": {
+  "orig": "19. Den 25. xber Ist zur erden bestattet worden deß Hanß gelertß kirch Vatters von morawitz sein Söhnlein thomaß seines alters 7 tag.",
+  "cs": "Dne 25. prosince byl pochován synáček Thomas, syn Hanse Gellerta, správce kostelního majetku z Moravice, ve věku sedmi dnů."
  }
 }

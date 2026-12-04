@@ -1111,6 +1111,141 @@
     }
   ],
   "profily": {
+    "merten_glier_medlice": {
+      "jmeno": "Merten Glier",
+      "krest": "Merten",
+      "roky": "doložen 1633, † do 26. 1. 1674",
+      "stav": "doc",
+      "vazba": "Držitel zahradnického domku v Medlicích, otec Andrese.",
+      "fakta": [
+        "Přehled držby klade jeho koupi domku po Mertenu Drechslerovi do 1. 4. 1633. Doložka z 26. 1. 1674 podle Mertenovy závěti jmenuje jeho syna Andrese jako nástupce.",
+        "Sirotčí kniha jmenuje při tomto převodu i Andresovu sestru Marinu, která měla dostat polovinu ocenění domku."
+      ],
+      "zaznamy": [
+        "j_1691_medlice_andres_glier_vdova"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Medlice, sirotčí kniha inv. 26, fol. 90r, 26. 1. 1674",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-6H3Z?i=84&groupId=1918632&lang=en"
+        }
+      ],
+      "vztahy": [
+        {
+          "vztah": "syn",
+          "profil": "andres_glier_medlice"
+        }
+      ]
+    },
+    "andres_glier_medlice": {
+      "jmeno": "Andres Glier",
+      "krest": "Andres",
+      "roky": "doložen 1674, † před 1. 12. 1691",
+      "stav": "doc",
+      "vazba": "Syn Mertena Gliera z Medlic. Manžel Dorothey.",
+      "fakta": [
+        "Dne 26. 1. 1674 převzal podle otcovy závěti zahradnický domek v Medlicích.",
+        "Dne 1. 12. 1691 prodala jeho vdova Dorothea domek Heinrichu Orligovi za 31 tolarů."
+      ],
+      "zaznamy": [
+        "j_1691_medlice_andres_glier_vdova"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "merten_glier_medlice"
+        }
+      ]
+    },
+    "andreas_gellert_moravice": {
+      "jmeno": "Andreas Gellert (Giller)",
+      "krest": "Andreas",
+      "roky": "doložen 1692 a 1702",
+      "stav": "doc",
+      "vazba": "Zahradník a správce kostelního majetku v Moravici, otec Hanse.",
+      "fakta": [
+        "V Moravici je 13. a 15. 1. 1692 kmotrem Mathese Richtera a Susanny Rabové, s označením „Kirch Vatter“.",
+        "Oddavky jeho syna Hanse s Mariannou mají v moravické matrice tvar příjmení Gellerle a v kunčické matrice Giller."
+      ],
+      "zaznamy": [
+        "n_1692_moravice_richter_mathes",
+        "n_1692_moravice_rab_susanna"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Moravice, oddavky 1702, sn. 178",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98L-H?i=177&groupId=1804263&lang=en"
+        },
+        {
+          "nazev": "Hořejší Kunčice, oddavky 1702, sn. 13",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9M7-B94M-G?i=12&groupId=1804263&lang=en"
+        }
+      ],
+      "vztahy": [
+        {
+          "vztah": "syn",
+          "profil": "hans_gellerle_moravice"
+        }
+      ]
+    },
+    "hans_gellerle_moravice": {
+      "jmeno": "Hans Gellerle (Giller)",
+      "krest": "Hans",
+      "roky": "× 1702, pravděpodobně doložen 1706",
+      "stav": "doc",
+      "vazba": "Syn moravického zahradníka a správce kostelního majetku Andrease.",
+      "fakta": [
+        "Roku 1702 se oženil s Mariannou z Kerhartic. Jeho otce uvádějí oba zápisy o sňatku, moravický i kunčický.",
+        "Dne 25. 12. 1706 byl v Moravici pochován sedmidenní Thomas, syn zdejšího správce kostelního majetku Hanse Gelerta. Shoda obce a jména podporuje ztotožnění otce se ženichem z roku 1702. Funkci kostelního správce v Moravici zastával dříve také Andreas."
+      ],
+      "zaznamy": [
+        "z_1706_moravice_gellert_thomas_syna_hanse"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Moravice, oddavky 1702, sn. 178",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98L-H?i=177&groupId=1804263&lang=en"
+        }
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "andreas_gellert_moravice"
+        }
+      ]
+    },
+    "eva_gellert_moravice": {
+      "jmeno": "Eva Gellertová",
+      "krest": "Eva",
+      "roky": "doložena 1688–1692",
+      "stav": "doc",
+      "vazba": "Kmotra v Moravici. Označení „Kirch Vatterin“ podporuje možnost, že byla manželkou Andrease Gellerta.",
+      "fakta": [
+        "Dne 17. 8. 1688 byla kmotrou pokřtěné Rosiny. Stejné jméno s funkcí má také na sn. 22r a 25l v roce 1688 a na sn. 37r dne 3. 1. 1692."
+      ],
+      "zaznamy": [
+        "n_1688_moravice_rosina_kmotra_gellert"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Moravice, křty 1692, sn. 37r, č. 1",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98P-R?lang=en&i=36&groupId=1804263"
+        }
+      ]
+    },
+    "thomas_gellert_moravice": {
+      "jmeno": "Thomas Gellert",
+      "krest": "Thomas",
+      "roky": "doložen v lednu 1700",
+      "stav": "doc",
+      "vazba": "Zahradník z Moravice. Vztah k Andreasovi Gellertovi zůstává otevřený.",
+      "fakta": [
+        "Dne 28. 1. 1700 byla v Moravici pohřbena jeho v nouzi pokřtěná dcera. Matrika neudává jméno dívky ani matky."
+      ],
+      "zaznamy": [
+        "z_1700_moravice_gellert_dcera_thomase"
+      ]
+    },
     "paul_glier_medlice": {
       "jmeno": "Paul Glier",
       "krest": "Paul",
@@ -2229,7 +2364,7 @@
         "Dne 20. 8. 1700 získal s bratrem Christophem Heinrichem český šlechtický stav s přídomkem von Gillern. Vratislavský úřední repertář uvádí povýšení s ohledem na jejich původ, jména předků však v zápisu chybějí.",
         "Byl správcem (Amtmann) a od roku 1694 hejtmanem na Karlovci (Carlsberg) u Dvorců u Bruntálu. Karlovec byl tehdy samostatným dílem šternberského panství: do 13. 5. 1693 patřil Silviu Friedrichovi, vévodovi Württembersko-Olešnickému, pak hraběti Strattmannovi a od roku 1699 Lichtenštejnům. Rodopis ho uvádí i jako bývalého císařského hejtmana.",
         "V letech 1687–1691 ho jako „Amtmann in Karlsberg“ zmiňuje kniha hornického bratrstva: prohlížel doly a vykupoval pro vrchnost železnou rudu (K. Berger, Geschichte der Stadt Bärn, 1901, s. 172–173).",
-        "Při prodeji roudenské rychty 10. 12. 1677 byl spolu s kunčickým rychtářem Christophem přítomen Friedrich Giller, „Freÿsaß auß dem dorff Hüt(?) unter Carlsberg“. Nejspíše jde o téhož Friedricha Wilhelma, jehož roku 1688 jmenuje kunčický zápis jako správce na Karlovci a syna Christopha. Jméno vsi i totožnost držitele jsou k ověření.",
+        "Při prodeji roudenské rychty 10. 12. 1677 byl spolu s Christophem přítomen Friedrich Giller, „Freÿsaß auß der dratt hüt(?) unter Carlßberg“. Nejspíše jde o téhož Friedricha Wilhelma, jehož roku 1688 jmenuje kunčický zápis jako správce na Karlovci a syna Christopha. Christoph sám prodal 22. 6. 1680 svobodnou usedlost Drotthütten pod Karlovcem. Vztah Friedrichovy držby k této usedlosti zůstává otevřený.",
         "Manželka Anna Marie. Ve Dvorcích jim v letech 1688–1699 pokřtili nejméně osm dětí: Friedricha Wilhelma (1688), Johannu (1689), Marii Apollonii (1691), Marii Josephu (1694), Marii Theresii (1695), Carla Josepha (1696), Marii Elisabeth (1698) a Hanse Petera (1699). Dcera Magdalena se roku 1692 vdala na Karlovci.",
         "Později žil v Dolním Slezsku: jako rada císaře a komorní účetní knížectví Lehnického, Břežského a Volovského byl roku 1718 a 1721 kmotrem dětí synovce Johanna Christopha v Preichau.",
         "Roku 1723 (podle Sinapia, 1728) byl ještě naživu a měl pět synů: Franze Leopolda, zemského písaře knížectví Minstrberského a Frankenštejnska; Friedricha Wilhelma, hejtmana pluku barona Geyera v Sedmihradsku; Johanna Petera, praporčíka téhož pluku; Carla Ludwiga, dobrovolníka v armádě; a Carla Josepha, sekretáře knížete z Lichtenštejna v Opavě a Krnově (ten se roku 1723 oženil ve Vídni s Joannou Magdalenou von Mohr; pánem Koryčan byl jeho starší bratranec Karel Josef).",
@@ -6843,7 +6978,9 @@
         "Roku 1701 rychtu „pro vysoké stáří a nemohoucnost“ prodal zeti Johannu Georgu Heinrichovi, „který si vzal jeho nejmladší dceru Annu Justinu“. Z kupní ceny se v letech 1706–1736 vyplácely dědické díly jeho deseti dětem, každý rok jednomu: „staršímu synovi pana Christopha von Güllern“ (= Christoph Heinrich; přídomek „von“ nesli jen bratři povýšení roku 1700), dětem Marianny v Kreuzbergu, Christianu Gillerovi „auff Hoff“ (ve Dvorcích), panu Friedrichu Wilhelmovi von Güller, Elisabeth (manželce rychtáře Georga Hampela v Raudenbergu), Susanně, Barbaře (rychtářce v Petersdorfu), Magdaleně (manželce Lorentze Schl… z Lautsch), panu Franzi Leopoldovi Gillerovi (1735 „bývalý poštmistr ve Dvorcích“) a Anně Justině. Druhá manželka Marianna zemřela asi do roku 1708 a zanechala závěť.",
         "Předchůdce: rychtu prodal 30. 6. 1640 rychtář Jacob Mi… (?) svému zeti Hansi Eusertovi (?) z Hertzogwaldu; po jeho smrti ji 1646 koupil Christoph Giller. Odkud Christoph Giller přišel, zatím nevíme – v kunčickém oddílu berounské knihy smluv (asi 1590–1660) ani v medlických knihách není. Zápis o koupi ho neurčuje místem, jen jako zetě bílčického rychtáře – nejspíš tedy žil v Bílčicích u tchána.",
         "Při převodu majetku Hampelových v roce 1624 svědčili rychtáři z Razové a z Roudna. Roku 1640 byl Hans Herolt z Razové výslovně věřitelem kunčické rychty. Jeho právo vzniklo koupí pohledávky od Blasia Tomečka, kterou s Hansem Kuntzem dokládá účet z roku 1625. Christophovy rodiče nejmenují. Částka 61 tolarů v dvoreckém zápise z roku 1636 je mezi dluhy Hanse Mümlera. Totožnost s Christofem Kellerem zůstává pouze domněnkou.",
-        "10. 12. 1677 byl jako kunčický dědičný rychtář spolu s Friedrichem Gillerem ze vsi Hüt(?) pod Karlovcem přítomen převodu roudenské rychty z Matěje Hampela na jeho syna Michala. Ve vyúčtování z 5. 2. 1692 je doložena výplata 36 tolarů Christophovi za pohledávku, kterou odkoupil od Rosiny.",
+        "10. 12. 1677 byl jako kunčický dědičný rychtář spolu s Friedrichem Gillerem z Dratthüt (?) pod Karlovcem přítomen převodu roudenské rychty z Matěje Hampela na jeho syna Michala.",
+        "22. 6. 1680 prodal na šternberském hradě svou dosavadní svobodnou usedlost Drotthütten pod Karlovcem Michalovi Maderovi/Mauerovi (?) z Roudna za 445 rýnských zlatých a 20 krejcarů.",
+        "Přehled roudenských plateb z 5. 2. 1692 uvádí 36 tolarů Christophovi za pohledávku koupenou od Rosiny. Pod stejným součtem 42 tolarů se uvádí také částka 6 tolarů pro dceru Lorentze Bartela (?). Na dalším listu je další platba Rosině Englischové.",
         "Roudenský účet z roku 1709 dokládá Michalova bratra Jörga Hampela. Jméno, místo i rok odpovídají roudenskému rychtáři Georgovi Hampelovi, který v kunčických splátkách téhož roku přebíral podíl za Elisabeth Gillerovou. Ztotožnění je pravděpodobné."
       ],
       "zaznamy": [
@@ -6867,6 +7004,7 @@
         "j_1638_dvorce_keller_christof_vyrovnani",
         "j_1643_roudno_hampel_niederhutte",
         "j_1677_roudno_hampel_prevody",
+        "j_1680_karlovec_giller_prodej_drotthutten",
         "j_1692_roudno_giller_splatka",
         "j_1709_roudno_hampel_bratr"
       ],
@@ -8989,6 +9127,48 @@
         "nadpis": "Zatím nezařazení",
         "text": null,
         "uzly": [
+          {
+            "jmeno": "Merten Glier",
+            "stav": "doc",
+            "roky": "doložen 1633, † do 26. 1. 1674",
+            "pozn": "Medlický držitel domku. Převod na syna je doložen závětí.",
+            "profil": "merten_glier_medlice",
+            "deti": [
+              {
+                "jmeno": "Andres Glier",
+                "stav": "doc",
+                "roky": "† před 1. 12. 1691",
+                "profil": "andres_glier_medlice"
+              }
+            ]
+          },
+          {
+            "jmeno": "Andreas Gellert (Giller)",
+            "stav": "doc",
+            "roky": "doložen 1692 a 1702",
+            "pozn": "Správce kostelního majetku v Moravici.",
+            "profil": "andreas_gellert_moravice",
+            "deti": [
+              {
+                "jmeno": "Hans Gellerle (Giller)",
+                "stav": "doc",
+                "roky": "× 1702",
+                "profil": "hans_gellerle_moravice"
+              }
+            ]
+          },
+          {
+            "jmeno": "Eva Gellertová",
+            "stav": "doc",
+            "roky": "doložena 1688–1692",
+            "profil": "eva_gellert_moravice"
+          },
+          {
+            "jmeno": "Thomas Gellert",
+            "stav": "doc",
+            "roky": "doložen v lednu 1700",
+            "profil": "thomas_gellert_moravice"
+          },
           {
             "jmeno": "Paul Glier",
             "stav": "doc",

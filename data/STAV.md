@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Christophova svobodná usedlost Drothütten (č. 1587–1596)
+
+- **Karlovec 1680.** Christoph Giller jako dědičný rychtář v Kunčicích prodal svou svobodnou usedlost Drothütten kupci z Roudna za 445 rýnských zlatých a 20 krejcarů. Jde o první přímo doloženou držbu této konkrétní nemovitosti. Nabývací titul může určit předchozího držitele a způsob převodu.
+- **Roudno 1677 a 1692.** Friedrich, který je při koupi rychty jmenován s Christophem, je pravděpodobně z Dratthüt pod Karlovcem. Dobový název potvrzují další dvě karlovecké smlouvy. Pokračování roudenského účtu jmenuje Rosinu Englischovou. U Christophových 36 tolarů zůstává totožnost Rosiny otevřená.
+- **Medlice a Moravice.** Medlický Andres Glier byl přesvědčivě doložen jako zemřelý do prosince 1691, moravický Andreas Gellert byl v lednu 1692 kmotrem. Párová četba potvrzuje pravopis Glier/Klier a Gellerle/Giller u konkrétních osob. Přechod mezi Glier a Giller doložen zatím není.
+- **Pokračování.** Nabývací či výsadní titul Drothütten a jeho opis. Paralelně úplný šlechtický list 1700 a výbava Susanny Bartschové. [Doklady a plán](badani/2026-12-04-glier-giller-a-drotthutten/README.md)
+
 ## ★ 4. 12. 2026 – Maximilián, Johanna a Josef a oddavky u Hlohova (č. 1579–1586)
 
 - **Maximilián.** Nejstarší osobní doklad v Čechách zůstává Bor Bobnický 23. 1. 1750. Mírnou přednost má služební přesun ze Slezska kolem 1746–1749. Další doklad hledat u českého nástupu a v pruském výkazu cizí služby.

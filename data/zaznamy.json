@@ -5525,22 +5525,22 @@
   "druh": "J",
   "datum": "10. 12. 1677",
   "nazev": "Roudno – Christoph a Friedrich Gillerovi při převodu Hampelovy rychty",
-  "shrnuti": "Matěj Hampel převádí svobodnou dědičnou rychtu na syna Michala. Při koupi jsou Christoph Giller, dědičný rychtář v Kunčicích, a Friedrich Giller, svobodný držitel ze vsi Hüt(?) pod Karlovcem.",
+  "shrnuti": "Matěj Hampel převádí svobodnou dědičnou rychtu na syna Michala. Při koupi jsou Christoph Giller, dědičný rychtář v Kunčicích, a Friedrich Giller, svobodný držitel z Dratthüt (?) pod Karlovcem. Dobové smlouvy pod Karlovcem dokládají místo zvané Drotthütten a roku 1680 stejnojmennou svobodnou usedlost drženou Christophem.",
   "strana": "inv. 45, sign. 6086, sn. 4 vpravo (začátek), sn. 5 (cena), sn. 6 vlevo (přítomní)",
   "svazek": "roudno_6086_7253636",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FWMQ?i=5&groupId=1918632&lang=en",
-  "pozn": "Výřez ukazuje výčet přítomných. Vztah k Friedrichu Wilhelmovi (1688) je pravděpodobný. Hüt(?) dosud není bezpečně lokalizována. Dolní Huť pod Roudným je kandidát podle roudenského fol. 175r a popisu dvou hutí."
+  "pozn": "Ve zvětšeném originále je před „hüt“ pravděpodobně „dratt“. Vztah k Friedrichu Wilhelmovi (1688) je pravděpodobný. Vlastní titul k jeho svobodné držbě je třeba doložit."
  },
  {
   "klic": "j_1692_roudno_giller_splatka",
   "druh": "J",
   "datum": "5. 2. 1692",
   "nazev": "Roudno – kunčický rychtář Christoph Giller přijímá 36 tolarů",
-  "shrnuti": "V přehledu výplat z roudenské rychty do roku 1691 se uvádí úhrada 36 tolarů Christophu Gillerovi, kunčickému rychtáři. Odkoupil od Rosiny zbytek jejího nároku.",
-  "strana": "inv. 45, sign. 6086, sn. 6 vpravo",
+  "shrnuti": "V přehledu výplat z roudenské rychty do roku 1691 se uvádí úhrada 36 tolarů kunčickému rychtáři Christophu Gillerovi, který koupil zbytek nároku od Rosiny. V součtu 42 tolarů je i položka 6 tolarů, kde figuruje dcera Lorentze Bartela (?). Na dalším listu je další platba Rosině Englischové.",
+  "strana": "inv. 45, sign. 6086, sn. 6 vpravo a pokračování sn. 7 vlevo",
   "svazek": "roudno_6086_7253636",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FWMQ?i=5&groupId=1918632&lang=en",
-  "pozn": "Přehled je datován 5. 2. 1692. Jméno na předchozím řádku je opravováno na Dorothea a Rosinina přesná totožnost zůstává otevřená."
+  "pozn": "Křestní jméno Lorentzovy dcery v položce za 6 tolarů je přepsáno na Dorothea. Návaznost položek a Rosina Englischová dávají okruh k ověření, její totožnost s ženou z řádku o Christophovi zůstává otevřená. Pokračování: https://www.familysearch.org/ark:/61903/3:1:3QS7-L94K-F75Q?i=6&groupId=1918632&lang=en"
  },
  {
   "klic": "j_1709_roudno_hampel_bratr",
@@ -6793,5 +6793,77 @@
   "svazek": "kuncice_sirotci_7253613",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-FSB1?lang=en&i=127&groupId=1918632",
   "pozn": "Sňatkové ujednání navazuje na kupní smlouvu datovanou 2. 7. 1665. Vlastní církevní sňatek je v ujednání předpokládán."
+ },
+ {
+  "klic": "j_1680_karlovec_giller_prodej_drotthutten",
+  "druh": "J",
+  "datum": "22. 6. 1680",
+  "nazev": "Karlovec – Christoph Giller prodává svobodný statek Drothütten",
+  "shrnuti": "Kunčický dědičný rychtář Christoph Giller prodal na šternberském hradě svou dosavadní svobodnou usedlost Drothütten pod Karlovcem s příslušnými svobodami a právy. Kupcem byl Michal Mader/Mauer (?) z Roudna. Cena 445 rýnských zlatých a 20 krejcarů.",
+  "strana": "inv. 19, sign. 6093, sn. 504r, fol. 649r (tužkou 768), konec doložky na sn. 505l",
+  "svazek": "beroun_smlouvy_7253594",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94K-FZPX?i=503&groupId=1918632&lang=en",
+  "pozn": "V přepisu jsou jmenovité části smlouvy. Slovo „vorfahren“ v doložce k právům označuje předchůdce v držbě. Mezi přítomnými je Hans Rabb, dědičný rychtář v Medlicích. Závěr listiny https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FZT7?i=504&groupId=1918632&lang=en"
+ },
+ {
+  "klic": "j_1691_medlice_andres_glier_vdova",
+  "druh": "J",
+  "datum": "1. 12. 1691",
+  "nazev": "Medlice – Dorothea, vdova po Andresu Glierovi, prodává domek",
+  "shrnuti": "Dorothea, zapsaná jako vdova po zesnulém Andresu Glierovi, prodala Heinrichu Orligovi malou usedlost za 31 tolarů. Dřívější přípis na stejném listu dokládá Andresova otce Mertena Gliera a převod 26. 1. 1674 podle jeho závěti.",
+  "strana": "sn. 124r, fol. 127r, tužkou 136",
+  "svazek": "medlice_grunt_7253014",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZM-HHBZ?wc=QDLL-S4G%3A209907701%2C209017002%2C210182501%26cc%3D1918632&cc=1918632&lang=en&i=123&groupId=1918632",
+  "pozn": "Andres je v době prodeje zemřelý. V gruntovnici výslovný odkaz na originál závětního převodu v sirotčí knize, fol. 90r."
+ },
+ {
+  "klic": "n_1688_moravice_rosina_kmotra_gellert",
+  "druh": "N",
+  "datum": "17. 8. 1688",
+  "nazev": "Moravice – Eva Gellertová je kmotrou Rosiny",
+  "shrnuti": "Mezi kmotry pokřtěné Rosiny se píše Eva Gellertin, Kirch Vatterin z Moravice. Matka pokřtěné dívky je jiná Eva. Označení u kmotry je ženským protějškem titulu správce kostelního majetku.",
+  "strana": "sn. 24r, zápis č. 28",
+  "svazek": "moravice_j_iii_1_5398489",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y982-L?lang=en&i=23&groupId=1804263"
+ },
+ {
+  "klic": "n_1692_moravice_richter_mathes",
+  "druh": "N",
+  "datum": "13. 1. 1692",
+  "nazev": "Moravice – křest Mathese Richtera, kmotr Andreas Gellert",
+  "shrnuti": "Mathes, syn zahradníka Thomase Richtera a jeho ženy Anny, byl pokřtěn za účasti Andrease Gellerta, zahradníka a správce kostelního majetku v Moravici, a Mariany Wißurin (?) z téže vsi.",
+  "strana": "sn. 37r, str. 36, zápis č. 2",
+  "svazek": "moravice_j_iii_1_5398489",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98P-R?lang=en&i=36&groupId=1804263"
+ },
+ {
+  "klic": "n_1692_moravice_rab_susanna",
+  "druh": "N",
+  "datum": "15. 1. 1692",
+  "nazev": "Moravice – křest Susanny Rabové, kmotr Andreas Gellert",
+  "shrnuti": "U křtu dcery sedláka Paulla Raba z Moravice je mezi kmotry Andreas Gellerth, správce kostelního majetku. Matčino jméno je opravené na okraji.",
+  "strana": "sn. 37r, str. 36, zápis č. 3",
+  "svazek": "moravice_j_iii_1_5398489",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98P-R?lang=en&i=36&groupId=1804263"
+ },
+ {
+  "klic": "z_1700_moravice_gellert_dcera_thomase",
+  "druh": "Z",
+  "datum": "28. 1. 1700",
+  "nazev": "Moravice – pohřeb nejmenované dcery Thomase Gellerta",
+  "shrnuti": "Matrika zaznamenala pohřeb v nouzi pokřtěné dcery Thomase Gellerta, zahradníka z Moravice. Křestní jméno dítěte ani jméno matky neuvádí.",
+  "strana": "sn. 116r, zápis č. 3 dole",
+  "svazek": "moravice_j_iii_1_5398489",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98K-L?lang=en&i=115&groupId=1804263"
+ },
+ {
+  "klic": "z_1706_moravice_gellert_thomas_syna_hanse",
+  "druh": "Z",
+  "datum": "25. 12. 1706",
+  "nazev": "Moravice – pohřeb Thomase, syna Hanse Gellerta",
+  "shrnuti": "Dne 25. 12. 1706 byl pochován sedmidenní Thomas. Otcem byl Hans Gelert, správce kostelního majetku v Moravici.",
+  "strana": "sn. 123r, str. 122, zápis č. 19; nad záhlavím roku 1707",
+  "svazek": "moravice_j_iii_1_5398489",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MH-Y9DH-D?lang=en&i=122&groupId=1804263"
  }
 ]

@@ -6799,11 +6799,11 @@
   "druh": "J",
   "datum": "22. 6. 1680",
   "nazev": "Karlovec – Christoph Giller prodává svobodný statek Drothütten",
-  "shrnuti": "Kunčický dědičný rychtář Christoph Giller prodal na šternberském hradě svou dosavadní svobodnou usedlost Drothütten pod Karlovcem s příslušnými svobodami a právy. Kupcem byl Michal Mader/Mauer (?) z Roudna. Cena 445 rýnských zlatých a 20 krejcarů.",
+  "shrnuti": "Kunčický dědičný rychtář Christoph Giller prodal na šternberském hradě svou dosavadní svobodnou usedlost Drothütten pod Karlovcem s příslušnými svobodami a právy. Kupcem byl velmi pravděpodobně Michel Maurer (též Mauer) z Roudna. Cena 445 rýnských zlatých a 20 krejcarů.",
   "strana": "inv. 19, sign. 6093, sn. 504r, fol. 649r (tužkou 768), konec doložky na sn. 505l",
   "svazek": "beroun_smlouvy_7253594",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94K-FZPX?i=503&groupId=1918632&lang=en",
-  "pozn": "V přepisu jsou jmenovité části smlouvy. Slovo „vorfahren“ v doložce k právům označuje předchůdce v držbě. Mezi přítomnými je Hans Rabb, dědičný rychtář v Medlicích. Závěr listiny https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FZT7?i=504&groupId=1918632&lang=en"
+  "pozn": "Obtížný pravopis kupcova příjmení je v doslovném přepisu s otazníky. Čtení Maurer/Mauer podpírá lánový rejstřík 1678 pro Roudno a jmenný přípis u Firleho držby v urbáři 1664. „Vorfahren“ v doložce k právům označuje předchůdce v držbě. Mezi přítomnými je Hans Rabb, dědičný rychtář v Medlicích. Závěr listiny https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-FZT7?i=504&groupId=1918632&lang=en"
  },
  {
   "klic": "j_1691_medlice_andres_glier_vdova",
@@ -6865,5 +6865,71 @@
   "strana": "sn. 123r, str. 122, zápis č. 19; nad záhlavím roku 1707",
   "svazek": "moravice_j_iii_1_5398489",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9MH-Y9DH-D?lang=en&i=122&groupId=1804263"
+ },
+ {
+  "druh": "J",
+  "datum": "1652",
+  "nazev": "Karlovec – Michel Firle z Drathütten v urbáři",
+  "shrnuti": "V oddílu vsi Karlovec je u položky 13 jmenován „Michel Firle von der Drathütten“. V témže oddílu má Drathütten i vlastní zmínku v součtu usedlostí. Christoph Giller později prodal svobodnou usedlost téhož jména v Karlovci.",
+  "strana": "inv. 499, sn. 42r, s. 81, položka 13",
+  "svazek": "mza_g371_novotny_499_sternberk_1652",
+  "odkaz": "https://www.mza.cz/aron/apu/992fd2a0-b81f-49a3-8e49-f6b1dfbd5cc0/dao/992fd2a0-b81f-49a3-8e49-f6b1dfbd5cc0/file/33de0e7f-a906-4d63-bc0c-f7f592fef0a9",
+  "pozn": "Čtený pramen je Novotného výpis. Předloha je ZA Opava, Vs Šternberk, inv. 48.",
+  "klic": "j_1652_karlovec_firle_drathutte"
+ },
+ {
+  "druh": "J",
+  "datum": "27. 7. 1658",
+  "nazev": "Karlovec – Firle prodává Tätzlerovi domek a ponechává si svá práva",
+  "shrnuti": "Michel Firle prodal Georgu Tätzlerovi z Razové dům na Wunderhüblu s polem a pruhem louky za 93 slezských tolarů. Kupující přispívá na Firleho odvody a může za roční platbu pást svůj dobytek s jeho. Přednost k nové koupi domku má Firle nebo budoucí držitel jeho statku.",
+  "strana": "inv. 19, sign. 6093, sn. 498r–499l, fol. 641r–v",
+  "svazek": "beroun_smlouvy_7253594",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-FZ2D?i=497&groupId=1918632&lang=en",
+  "pozn": "Kupní zápis rozlišuje domek a Firleho držbu. Hranice se dotýká louky „Mertten Krußelß(?)“. Pokračování na fol. 641v.",
+  "klic": "j_1658_karlovec_firle_tetzler"
+ },
+ {
+  "druh": "J",
+  "datum": "1664 a pozdější přípis",
+  "nazev": "Karlovec – u Michela Firleho se v urbáři objevuje Michel Mauer",
+  "shrnuti": "V Novotného výpisu z urbáře 1664 je u původního Michela Firleho v hranaté závorce dopsán Michel Mauer. Přípis je bez data. Přípis k dávkám Drathütte z roku 1682 je na následující straně. V kupní smlouvě Christoph prodává Drothütten roku 1680 kupci z Roudna, kde má lánový rejstřík Michela Maurera.",
+  "strana": "inv. 501, sn. 34r, s. 65, položka 14. Dávky na sn. 35r, s. 67",
+  "svazek": "mza_g371_novotny_501_sternberk_1664",
+  "odkaz": "https://www.mza.cz/aron/apu/8bc4ff8d-590c-4b82-addd-f569f736debd/dao/8bc4ff8d-590c-4b82-addd-f569f736debd/file/fb8fd7e5-4e9a-4477-9053-630fba79f14c",
+  "pozn": "Hranatá závorka je součástí výpisu a označuje pozdější údaj. Datum ani způsob nabytí jmenný přípis neuvádí. Předloha je ZA Opava, Vs Šternberk, inv. 49.",
+  "klic": "j_1664_karlovec_firle_mauer_urbar"
+ },
+ {
+  "druh": "J",
+  "datum": "18. 7. 1667",
+  "nazev": "Karlovec – Firle mezi svědky prodeje Kuntzovy rychty",
+  "shrnuti": "Při prodeji svobodné krčmy neboli rychty Valentina Kuntze v Karlovci je mezi přítomnými jmenován Michel Firle, známý již z urbáře a prodeje domku u Drathütten. Smlouva nedatuje převod vlastní Firleho držby.",
+  "strana": "inv. 19, sign. 6093, sn. 500r (fol. 643r, datum), sn. 502r (fol. 645r, svědci)",
+  "svazek": "beroun_smlouvy_7253594",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-F8FS?i=501&groupId=1918632&lang=en",
+  "pozn": "Na snímku se svědky následuje přípis z 4. 2. 1668. Snímek 503 má na pravé straně fol. 648.",
+  "klic": "j_1667_karlovec_firle_svedek_kuntz"
+ },
+ {
+  "druh": "J",
+  "datum": "27. 3. 1675",
+  "nazev": "Karlovec – převod domku Tätzellových a povinnosti vůči Drothütten",
+  "shrnuti": "Georg Tätzell prodal Heinrichu Tätzellovi domek u Drothütten s polem, loukou a právy. Kupujícímu zůstává platba 18 stříbrných grošů vrchnosti a 12 stříbrných grošů držiteli Drothütten za pasení dvou kusů skotu. Stejné částky i jméno Wunderhübel spojují domek s převodem z roku 1658.",
+  "strana": "inv. 19, sign. 6093, sn. 503r, fol. 648r",
+  "svazek": "beroun_smlouvy_7253594",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-F8R8?i=502&groupId=1918632&lang=en",
+  "pozn": "Přípis nad řádkem u „Wirth“ čten „od[er] Jnhabern“. Držitel Drothütten zde není uveden jménem.",
+  "klic": "j_1675_karlovec_tetzell_drathutte"
+ },
+ {
+  "druh": "J",
+  "datum": "1678",
+  "nazev": "Roudno – Michel Maurer po Thomasovi Maurerovi v lánovém rejstříku",
+  "shrnuti": "Mezi středními sedláky na Roudně je Michel Maurer. Jeho předchůdcem na roudenském gruntu byl Thomas Maurer. Zápis uvádí 30 měřic III. třídy. Jméno a bydliště zpřesňují identifikaci kupce Christophovy usedlosti roku 1680.",
+  "strana": "sign. 96, sn. 138l, fol. 135v, druhá položka",
+  "svazek": "mza_d1_lanove_rejstriky_96",
+  "odkaz": "https://www.mza.cz/aron/apu/e45f4460-c7b3-4e1f-b8fd-db3196873b44/dao/e45f4460-c7b3-4e1f-b8fd-db3196873b44/file/f26cb2d0-635d-409a-b079-1f7e585b845c",
+  "pozn": "Citovaná poznámka uvádí předchozího držitele, příbuzenský vztah neupřesňuje. Vizitace je na sn. 147l uzavřena 18. 6. 1678.",
+  "klic": "j_1678_roudno_maurer_soupis"
  }
 ]

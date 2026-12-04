@@ -6979,7 +6979,8 @@
         "Předchůdce: rychtu prodal 30. 6. 1640 rychtář Jacob Mi… (?) svému zeti Hansi Eusertovi (?) z Hertzogwaldu; po jeho smrti ji 1646 koupil Christoph Giller. Odkud Christoph Giller přišel, zatím nevíme – v kunčickém oddílu berounské knihy smluv (asi 1590–1660) ani v medlických knihách není. Zápis o koupi ho neurčuje místem, jen jako zetě bílčického rychtáře – nejspíš tedy žil v Bílčicích u tchána.",
         "Při převodu majetku Hampelových v roce 1624 svědčili rychtáři z Razové a z Roudna. Roku 1640 byl Hans Herolt z Razové výslovně věřitelem kunčické rychty. Jeho právo vzniklo koupí pohledávky od Blasia Tomečka, kterou s Hansem Kuntzem dokládá účet z roku 1625. Christophovy rodiče nejmenují. Částka 61 tolarů v dvoreckém zápise z roku 1636 je mezi dluhy Hanse Mümlera. Totožnost s Christofem Kellerem zůstává pouze domněnkou.",
         "10. 12. 1677 byl jako kunčický dědičný rychtář spolu s Friedrichem Gillerem z Dratthüt (?) pod Karlovcem přítomen převodu roudenské rychty z Matěje Hampela na jeho syna Michala.",
-        "22. 6. 1680 prodal na šternberském hradě svou dosavadní svobodnou usedlost Drotthütten pod Karlovcem Michalovi Maderovi/Mauerovi (?) z Roudna za 445 rýnských zlatých a 20 krejcarů.",
+        "22. 6. 1680 prodal na šternberském hradě svou svobodnou usedlost Drotthütten pod Karlovcem za 445 rýnských zlatých a 20 krejcarů. Kupcem byl podle soupisu z roku 1678 a shodného urbářového přípisu velmi pravděpodobně Michel Maurer (též Mauer) z Roudna.",
+        "Urbář z roku 1652 jmenuje u Drathütten Michela Firleho. Při prodeji domku Georgu Tätzlerovi roku 1658 si Firle vyhradil práva pro sebe i budoucího držitele svého statku. Firle je roku 1667 mezi karloveckými svědky. V urbáři z roku 1664 má jako pozdější jméno u své položky Michela Mauera. Datum a způsob Christophova nabytí svobodné usedlosti zůstávají otevřené.",
         "Přehled roudenských plateb z 5. 2. 1692 uvádí 36 tolarů Christophovi za pohledávku koupenou od Rosiny. Pod stejným součtem 42 tolarů se uvádí také částka 6 tolarů pro dceru Lorentze Bartela (?). Na dalším listu je další platba Rosině Englischové.",
         "Roudenský účet z roku 1709 dokládá Michalova bratra Jörga Hampela. Jméno, místo i rok odpovídají roudenskému rychtáři Georgovi Hampelovi, který v kunčických splátkách téhož roku přebíral podíl za Elisabeth Gillerovou. Ztotožnění je pravděpodobné."
       ],
@@ -7003,7 +7004,13 @@
         "j_1636_dvorce_muemler_dluh_kuncice",
         "j_1638_dvorce_keller_christof_vyrovnani",
         "j_1643_roudno_hampel_niederhutte",
+        "j_1652_karlovec_firle_drathutte",
+        "j_1658_karlovec_firle_tetzler",
+        "j_1664_karlovec_firle_mauer_urbar",
+        "j_1667_karlovec_firle_svedek_kuntz",
+        "j_1675_karlovec_tetzell_drathutte",
         "j_1677_roudno_hampel_prevody",
+        "j_1678_roudno_maurer_soupis",
         "j_1680_karlovec_giller_prodej_drotthutten",
         "j_1692_roudno_giller_splatka",
         "j_1709_roudno_hampel_bratr"

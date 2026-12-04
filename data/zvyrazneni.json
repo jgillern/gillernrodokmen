@@ -7449,5 +7449,89 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1652_karlovec_firle_drathutte": {
+  "boxes": [
+   [
+    0.008,
+    0.455,
+    0.985,
+    0.557
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1658_karlovec_firle_tetzler": {
+  "boxes": [
+   [
+    0.01,
+    0.108,
+    0.825,
+    0.281
+   ],
+   [
+    0.012,
+    0.513,
+    0.855,
+    0.953
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1664_karlovec_firle_mauer_urbar": {
+  "boxes": [
+   [
+    0.01,
+    0.755,
+    0.965,
+    0.823
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1667_karlovec_firle_svedek_kuntz": {
+  "boxes": [
+   [
+    0.015,
+    0.468,
+    0.915,
+    0.555
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1675_karlovec_tetzell_drathutte": {
+  "boxes": [
+   [
+    0.013,
+    0.018,
+    0.822,
+    0.155
+   ],
+   [
+    0.021,
+    0.59,
+    0.866,
+    0.852
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1678_roudno_maurer_soupis": {
+  "boxes": [
+   [
+    0.025,
+    0.326,
+    0.885,
+    0.392
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

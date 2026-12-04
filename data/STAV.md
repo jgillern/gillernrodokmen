@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Starší držitel Drothütten a kupec roku 1680 (č. 1597–1606)
+
+- **Karlovec a urbáře.** Roku 1652 je „Michel Firle von der Drathütten“. Ve výpisu z urbáře 1664 je u něj pozdější přípis „Michel Mauer“. Firleho jmenuje i karlovecká smlouva z 18. 7. 1667, kde je svědkem. Přípis z roku 1682 zachycuje dávky Drathütte.
+- **Roudno.** Lánový rejstřík roku 1678 uvádí Michela Maurera po Thomasovi Maurerovi. Michel je velmi pravděpodobně kupcem, kterému Christoph prodal Drothütten roku 1680. Thomasův zápis se vztahuje k roudenskému gruntu.
+- **Domek na Wunderhüblu.** Smlouvy 1658 a 1675 zachovávají vázané dávky a pasení skotu. U domku je zvlášť uváděn držitel hlavní Drothütten. Christophův nabývací zápis stále schází. [Přepisy, výřezy a další kroky](badani/2026-12-04-drathutte-firle-a-maurer/README.md)
+
 ## ★ 4. 12. 2026 – Christophova svobodná usedlost Drothütten (č. 1587–1596)
 
 - **Karlovec 1680.** Christoph Giller jako dědičný rychtář v Kunčicích prodal svou svobodnou usedlost Drothütten kupci z Roudna za 445 rýnských zlatých a 20 krejcarů. Jde o první přímo doloženou držbu této konkrétní nemovitosti. Nabývací titul může určit předchozího držitele a způsob převodu.

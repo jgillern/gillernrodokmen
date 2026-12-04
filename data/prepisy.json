@@ -2545,7 +2545,7 @@
  },
  "j_1680_karlovec_giller_prodej_drotthutten": {
   "orig": "Verkauff deß Freÿ Güttells oder Sogenante Drotthütten vnter Carlßbergk gelegen durch Christopß Gillern Erbrichtern Zu Kunczendorff dem Michaell Mader(?) von Raudenbergk.\nAnno 1680 den 22ten Junÿ auff der Burgk Sternbergk mit bewilligung deß Herren oberhaubtmanß […] verkauffte Christopf Giller ErbRichter Zu Kuntzendorff, sein bißhero gehaltenes Freÿ güttell die Drotthütten genandt, mit allen verliehenen freÿheit- undt gerechtigkeitten, wie Er undt seine vorfahren selches Jnnen gehabt undt genossen, dem Michaell Mauer(?) von Raudenbergk in der Suma für Vierhundertß fŭnff unndt Viertzig gulden Reinisch 20 Krz. […] auff Käuffers Seithen Hanß Rabb Erb- / Richters von Medlitz […]",
-  "cs": "Prodej svobodné usedlosti zvané Drotthütten pod Karlovcem, který sjednal Christoph Giller, dědičný rychtář v Kunčicích, s Michalem Maderem/Mauerem (?) z Roudna.\nDne 22. června 1680 na šternberském hradě se svolením vrchního hejtmana […] prodal Christoph Giller, dědičný rychtář v Kunčicích, svou dosud drženou svobodnou usedlost zvanou Drotthütten se všemi udělenými svobodami a právy, jak ji držel a užíval on i jeho předchůdci, Michalovi Mauerovi (?) z Roudna za 445 rýnských zlatých a 20 krejcarů. […] Na kupcově straně byl Hans Rabb, dědičný rychtář z Medlic […]."
+  "cs": "Prodej svobodné usedlosti zvané Drotthütten pod Karlovcem, který sjednal Christoph Giller, dědičný rychtář v Kunčicích, s Michelem Maurerem (Mauerem) z Roudna.\nDne 22. června 1680 na šternberském hradě se svolením vrchního hejtmana […] prodal Christoph Giller, dědičný rychtář v Kunčicích, svou dosud drženou svobodnou usedlost zvanou Drotthütten se všemi udělenými svobodami a právy, jak ji držel a užíval on i jeho předchůdci, Michelovi Maurerovi z Roudna za 445 rýnských zlatých a 20 krejcarů. […] Na kupcově straně byl Hans Rabb, dědičný rychtář z Medlic […]. [Příjmení kupce upřesněno srovnáním se soupisem Roudna a jmenným přípisem k Drathütten.]"
  },
  "j_1691_medlice_andres_glier_vdova": {
   "orig": "Anno 1674 den 26 Januarij vermög Testaments, überlies Merten Glier diesen Garthen seinem Sohne Andres, undt ist im Waÿsenbuch Fol: 90 verschriben worden.\nVerkauff dieses Garthen Haußes nach Andreß Glier, dem Heinrich Orlig Zur Medlitz. Anno 1691 den 1. Decembris mit Bewilligung Eines Hochfürstl. Ambts verkaufft[e] Dorothea nach Waÿl: Andres Glier hinterbliebene Witib ihr bißhero gehaltenes Garthen Heüßel […] dem Heinrich Orlig […] Umb Ein Und dreyßig Thl. […]",
@@ -2570,5 +2570,29 @@
  "z_1706_moravice_gellert_thomas_syna_hanse": {
   "orig": "19. Den 25. xber Ist zur erden bestattet worden deß Hanß gelertß kirch Vatters von morawitz sein Söhnlein thomaß seines alters 7 tag.",
   "cs": "Dne 25. prosince byl pochován synáček Thomas, syn Hanse Gellerta, správce kostelního majetku z Moravice, ve věku sedmi dnů."
+ },
+ "j_1652_karlovec_firle_drathutte": {
+  "orig": "13. Michel Firle von der Drathütten […] 10 gr, Robotgeld […]",
+  "cs": "13. Michel Firle z Drathütten, [roční činže] 10 grošů, peněžní náhrada roboty […]."
+ },
+ "j_1658_karlovec_firle_tetzler": {
+  "orig": "Verkauff Eines Neü Auffgeführten Wohngebewdes, nebst etwaß Acker, von der Drothütten H. Michel Firles undterm Carlßbergh dem Georg Tätzler von der Rase. […] Darvor Sol er aber 12 Silbergroschen Hütlohn Jährl geben […] gibt Jhme Käuffer auff den Zinnß undt Robotgeldt, waß Er H. Firle in Ihr Fürstl. Gnd. Renthen Zue geben Schuldig, Jährl Zue Hülff 18 Silbergroschen Zue Michel[is] und Georgi […] Er H. Firle […] oder Künfftigen seines Gueths Jnhaber […] der Nechste Käuffer darzu sein solle […].",
+  "cs": "Prodej nově postaveného domu s polem u Drothütten pod Karlovcem od Michela Firleho Georgu Tätzlerovi z Razové. […] Za pasení dobytka má dávat ročně 12 stříbrných grošů. […] Na činži a peněžní náhradu roboty, kterou má pan Firle odvádět do knížecího důchodu, mu kupující přispívá ročně 18 stříbrnými groši o sv. Michalu a sv. Jiří. […] Pan Firle nebo budoucí držitel jeho statku má mít přednost při koupi [domku]."
+ },
+ "j_1664_karlovec_firle_mauer_urbar": {
+  "orig": "14. Michel Firle [Michel Mauer] 10 gr, Wiese 4½(?) gr, Robotgeld […].\n[Na sn. 35r] [Ao 1682 … Drathütte zinset zu Georgi u. Michael[i] …]",
+  "cs": "14. Michel Firle [Michel Mauer], 10 grošů, z louky 4½ (?) groše, peněžní náhrada roboty […].\n[Přípis na sn. 35r] [Roku 1682 … Drathütte platí dávky na sv. Jiří a sv. Michala …]."
+ },
+ "j_1667_karlovec_firle_svedek_kuntz": {
+  "orig": "Verkauff des Freÿen Kratschemb oder Richterguts Valentin Kuntzens in dem Freÿen Kammer-Merckts(?) Zue Carlsbergk. Anno 1667 den 18. July. […] H. Thomas Zöller Kupfferschmidt, Michl Firle […].",
+  "cs": "Prodej svobodné krčmy neboli rychty Valentina Kuntze ve svobodném komorním městečku Karlovec. Dne 18. července 1667. […] Pan Thomas Zöller, mědikovec, Michel Firle […]."
+ },
+ "j_1675_karlovec_tetzell_drathutte": {
+  "orig": "Heinrichs Tätzells Heüßell Kauff So an der Drotthütten negst Carlßbergk gelegen. […] Dabeÿ ist Käufer dem Wirthe [od[er] Jnhabern] dieser droothütten nebst erweisung deß Schuldigsten Respects auch der Obrigkeit zins 18 Silbg, die Helffte zu Georg: die andere Helffte aber zu Mich[…] jährlich zu geben Verplichtet […] der Besitzer besagter droothütten soll Ihme selbe nebst den seinigen gegen erlegung 12 Silbg. Jährlich zu hüten Verstatten.",
+  "cs": "Koupě domku Heinrichem Tätzellem u Drothütten poblíž Karlovce. […] Kupující má prokazovat hospodáři či držiteli Drothütten náležitý respekt a vrchnosti platit ročně 18 stříbrných grošů, polovinu o sv. Jiří a polovinu o sv. Michalu. […] Držitel uvedené Drothütten má za ročních 12 stříbrných grošů povolit pást [dva kusy kupujícího skotu] se svým dobytkem."
+ },
+ "j_1678_roudno_maurer_soupis": {
+  "orig": "Raudenberg. Mittlere Paüern. […] Michel Maurer, vor Thomaß Maurer […] 1 / 30.",
+  "cs": "Roudno. Střední sedláci. […] Michel Maurer, před ním Thomas Maurer […] jeden pozemek o 30 měřicích III. třídy."
  }
 }

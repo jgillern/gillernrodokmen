@@ -2144,7 +2144,7 @@
   "archiv": "Moravský zemský archiv v Brně, D 1 Lánové rejstříky, sign. 96",
   "portal": "Digitální archiv MZA",
   "svazek": "Lánový rejstřík. Panství Šternberk, Karlovec, 1656–1678",
-  "popis": "Místní oddíly Dvorce na fol. 110r, Lesy na fol. 120r–123r, Medlice na fol. 130r, Bílčice od fol. 132r. Závěrečný dovětek datuje uzavření ve Dvorcích 18. 6. 1678.",
+  "popis": "Dvorce na fol. 110r, Lesy na fol. 120r–123r, Medlice na fol. 130r, Bílčice od fol. 132r, Roudno fol. 135r–138r, Karlovec fol. 138v–139v, Nová Pláň fol. 143r. Závěrečný dovětek datuje uzavření ve Dvorcích 18. 6. 1678.",
   "url": "https://www.mza.cz/aron/apu/e45f4460-c7b3-4e1f-b8fd-db3196873b44"
  },
  "goldberg_katolicke_krty_1822_1833": {
@@ -2447,5 +2447,19 @@
   "svazek": "Medlice – gruntovní kniha, přibližně 1662–1805, se staršími zápisy (DGS 007253014)",
   "popis": "Na sn. 124r, fol. 127r, posloupnost malé držby Drechsler–Merten Glier–Andres Glier–Heinrich Orlig. Zápisy odkazují k fol. 50 a 90 sirotčí knihy; datace nejstarší koupi klade do roku 1633.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZM-HHPB"
+ },
+ "mza_g371_novotny_499_sternberk_1652": {
+  "archiv": "Moravský zemský archiv v Brně, G 371 Novotný Jaroslav, inv. 499, kart. 11",
+  "portal": "Digitální archiv MZA",
+  "svazek": "Novotného výpisy z urbáře panství Šternberk z roku 1652, 54 snímků",
+  "popis": "Roudno od sn. 38r. Karlovec od sn. 41r, Michel Firle z Drathütten na sn. 42r. Předloha Zemský archiv v Opavě, Velkostatek Šternberk, inv. 48.",
+  "url": "https://www.mza.cz/aron/apu/992fd2a0-b81f-49a3-8e49-f6b1dfbd5cc0"
+ },
+ "mza_g371_novotny_501_sternberk_1664": {
+  "archiv": "Moravský zemský archiv v Brně, G 371 Novotný Jaroslav, inv. 501, kart. 11",
+  "portal": "Digitální archiv MZA",
+  "svazek": "Novotného výpisy z urbáře panství Šternberk z roku 1664, 45 snímků",
+  "popis": "K předloze sn. 2. Roudno od sn. 31l, Karlovec od sn. 34r. Drathütte a Nová Pláň na sn. 35r. Předloha Zemský archiv v Opavě, Velkostatek Šternberk, inv. 49.",
+  "url": "https://www.mza.cz/aron/apu/8bc4ff8d-590c-4b82-addd-f569f736debd"
  }
 }

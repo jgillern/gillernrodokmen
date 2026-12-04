@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Jędrzejów, Łowicz a doložený sňatek bratrance se sestřenicí (č. 1722–1730)
+
+- **Sylwester Ludwik.** Dvě vlastní oddavky jmenují Rudolfa a Otylii Raseckou za jeho rodiče. Doložena první manželka Felicja Wierzbická a druhá Władysława Wacowská a celkem sedm Sylwestrových dětí včetně dříve pravděpodobných tří varšavských synů.
+- **Stanisław Rudolf a Otylia Maria.** Oddavky 23. 11. 1904 a dispenz č. 4874 potvrzují pokrevní příbuznost. Ověřené opisy a původní zápisy potvrzují snoubence jako vnuky Rudolpha a Otylie. Jejich dcera Maria Antonina je doložená v Łowiczi.
+- **Michalina a Helena.** Michalinin úmrtní akt uvádí Płyćwii a oba rodiče. Helena Karolina zemřela roku 1926 v Radomsku jako vdova Tiszenková. Její úmrtní akt odkazuje na domovskou knihu.
+- **Oswald.** Určen soubor místních goldberských novin z let 1827–1828 a městská pozemková kniha 85/309/0/8/771. Obrazy cílených čísel a pozemkové knihy zatím neotevřeny. [Doklady a pokračování](badani/2026-12-04-lowicz-jedrzejow-dispenz/README.md)
+
 ## ★ 4. 12. 2026 – Rodina z Rybnika, Godzianów a Wiskitki (č. 1712–1721)
 
 - **Anna a sourozenci.** Sňatek s Wincentym Grytzou a vlastní křest prokazují Anniny rodiče. Devět Rudolfových dětí je doloženo s Otylií Raseckou a syn Adam s druhou ženou Teresou Mühlbauerovou.

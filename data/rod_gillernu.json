@@ -8054,7 +8054,9 @@
         "Dne 13. 6. 1853 jako 47letý přednosta stanice Płyćwia dodatečně ohlásil narození dcery Celestyny Marie. V září 1859 byl přednostou stanice v Rudě Guzowské a dcera žila u něj.",
         "V křtech je Rudolf mezi lety 1845 a 1856 doložen v Płyćwi, Bobrownikách a Rudě Guzowské při službě na Varšavsko-vídeňské dráze.",
         "Po smrti Otylie se 18. 4. 1861 ve Wiskitkách oženil s Teresou Mühlbauerovou. Oddavky znovu jmenují oba Rudolfovy rodiče. Joannino rodné příjmení je čteno jako Soubert (?).",
-        "V říjnu 1878 žila dcera Olga u otce na předměstí Novoradomska, dnešního Radomska. Oddací akt ho uvádí jako přednostu stanice. Název stanice v tomto zápisu vyžaduje další ověření."
+        "V říjnu 1878 žila dcera Olga u otce na předměstí Novoradomska, dnešního Radomska. Oddací akt ho uvádí jako přednostu stanice. Název stanice v tomto zápisu vyžaduje další ověření.",
+        "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
+        "Jeho vnuk Stanisław Rudolf se 23. 11. 1904 oženil se sestřenicí Otylií Marií Szymkowskou, dcerou Michaliny Amalie. Matrika a dispenz dokládají jejich pokrevní příbuzenství."
       ],
       "zaznamy": [
         "n_1841_zarki_gillern_celestyna_opis",
@@ -8074,23 +8076,71 @@
         "j_1861_wiskitki_gillern_souhlas_drahy",
         "o_1861_wiskitki_grytza_gillern_anna",
         "n_1862_wiskitki_gillern_adam",
-        "o_1878_kompina_domanski_gillern_olga"
+        "o_1878_kompina_domanski_gillern_olga",
+        "o_1878_jedrzejow_gillern_wierzbicka",
+        "o_1880_jedrzejow_gillern_wacowska",
+        "z_1935_lowicz_szymkowska_michalina",
+        "o_1904_lowicz_gillern_szymkowska",
+        "j_1904_lowicz_gillern_szymkowska_dispenz",
+        "z_1926_radomsko_tiszenko_helena_karolina"
       ],
       "vztahy": [
-        {"vztah": "otec", "profil": "jan_gillern_rybnik"},
-        {"vztah": "matka", "profil": "joanna_gillern_rybnik"},
-        {"vztah": "manželka", "profil": "otylia_klementyna_gillern_zarki"},
-        {"vztah": "druhá manželka", "profil": "teresa_muhlbauer_gillern_ruda"},
-        {"vztah": "dcera", "profil": "celestyna_gillern_bajkowska"},
-        {"vztah": "dcera", "profil": "anna_gillern_grytza"},
-        {"vztah": "syn", "profil": "stanislaw_bronislaw_gillern_1846"},
-        {"vztah": "dcera", "profil": "michalina_amalia_gillern_1848"},
-        {"vztah": "syn", "profil": "sylwester_ludwik_gillern_1850"},
-        {"vztah": "dcera", "profil": "wanda_maria_gillern_1852"},
-        {"vztah": "dcera", "profil": "maria_aniela_gillern_1853"},
-        {"vztah": "dcera", "profil": "olga_antonina_helena_gillern_domanska"},
-        {"vztah": "dcera", "profil": "helena_karolina_gillern_1856"},
-        {"vztah": "syn", "profil": "adam_seweryn_ksawery_gillern_1862"}
+        {
+          "vztah": "otec",
+          "profil": "jan_gillern_rybnik"
+        },
+        {
+          "vztah": "matka",
+          "profil": "joanna_gillern_rybnik"
+        },
+        {
+          "vztah": "manželka",
+          "profil": "otylia_klementyna_gillern_zarki"
+        },
+        {
+          "vztah": "druhá manželka",
+          "profil": "teresa_muhlbauer_gillern_ruda"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "celestyna_gillern_bajkowska"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "anna_gillern_grytza"
+        },
+        {
+          "vztah": "syn",
+          "profil": "stanislaw_bronislaw_gillern_1846"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "michalina_amalia_gillern_1848"
+        },
+        {
+          "vztah": "syn",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "wanda_maria_gillern_1852"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_aniela_gillern_1853"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "olga_antonina_helena_gillern_domanska"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "helena_karolina_gillern_1856"
+        },
+        {
+          "vztah": "syn",
+          "profil": "adam_seweryn_ksawery_gillern_1862"
+        }
       ]
     },
     "otylia_klementyna_gillern_zarki": {
@@ -8117,19 +8167,53 @@
         "n_1853_godzianow_gillern_maria",
         "n_1854_godzianow_gillern_olga",
         "n_1856_wiskitki_gillern_helena",
-        "z_1859_wiskitki_gillern_otylia"
+        "z_1859_wiskitki_gillern_otylia",
+        "o_1878_jedrzejow_gillern_wierzbicka",
+        "o_1880_jedrzejow_gillern_wacowska",
+        "z_1935_lowicz_szymkowska_michalina",
+        "z_1926_radomsko_tiszenko_helena_karolina"
       ],
       "vztahy": [
-        {"vztah": "manžel", "profil": "rudolph_gillern_rybnik"},
-        {"vztah": "dcera", "profil": "celestyna_gillern_bajkowska"},
-        {"vztah": "dcera", "profil": "anna_gillern_grytza"},
-        {"vztah": "syn", "profil": "stanislaw_bronislaw_gillern_1846"},
-        {"vztah": "dcera", "profil": "michalina_amalia_gillern_1848"},
-        {"vztah": "syn", "profil": "sylwester_ludwik_gillern_1850"},
-        {"vztah": "dcera", "profil": "wanda_maria_gillern_1852"},
-        {"vztah": "dcera", "profil": "maria_aniela_gillern_1853"},
-        {"vztah": "dcera", "profil": "olga_antonina_helena_gillern_domanska"},
-        {"vztah": "dcera", "profil": "helena_karolina_gillern_1856"}
+        {
+          "vztah": "manžel",
+          "profil": "rudolph_gillern_rybnik"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "celestyna_gillern_bajkowska"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "anna_gillern_grytza"
+        },
+        {
+          "vztah": "syn",
+          "profil": "stanislaw_bronislaw_gillern_1846"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "michalina_amalia_gillern_1848"
+        },
+        {
+          "vztah": "syn",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "wanda_maria_gillern_1852"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_aniela_gillern_1853"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "olga_antonina_helena_gillern_domanska"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "helena_karolina_gillern_1856"
+        }
       ]
     },
     "celestyna_gillern_bajkowska": {
@@ -8210,16 +8294,23 @@
       ]
     },
     "michalina_amalia_gillern_1848": {
-      "jmeno": "Michalina Amalia Gillernová",
+      "jmeno": "Michalina Amalia Szymkowská, rozená Gillernová",
       "krest": "Michalina Amalia",
-      "roky": "* 2. 7. 1848 Płyćwia",
+      "roky": "* 2. 7. 1848 Płyćwia, † 18. 2. 1935 Łowicz",
       "stav": "doc",
-      "vazba": "Dítě Rudolpha Gillern a Otylie rozené Rasecké.",
+      "vazba": "Dcera Rudolpha Gillern a Otylie rozené Rasecké, manželka Władysława Szymkowského.",
       "fakta": [
-        "Michalina Amalia se narodila v Płyćwi Rudolfu Gillernovi a Otylii rozené Rasecké. Křest a zápis jsou z 12. 8. 1849."
+        "Michalina Amalia se narodila v Płyćwi Rudolfu Gillernovi a Otylii rozené Rasecké. Křest a zápis jsou z 12. 8. 1849.",
+        "Helena se narodila 16./28. 8. 1879 v Gołonógu. Rodiči byli dvaačtyřicetiletý železniční úředník Władysław Szymkowski a třicetiletá Michalina rozená Gillernová. Władysław akt podepsal.",
+        "Dne 18. 2. 1935 zemřela v Łowiczi šestaosmdesátiletá vdova Michalina Szymkowská, rodačka z Płyćwi ve farnosti Godzianów a dcera Rudolfa a Otylie rozené Rasecké. Smrt oznámil mj. Wacław Szymkowski."
       ],
       "zaznamy": [
-        "n_1848_godzianow_gillern_michalina"
+        "n_1848_godzianow_gillern_michalina",
+        "n_1879_golonog_szymkowska_helena",
+        "z_1883_lowicz_szymkowski_marian_ludwik",
+        "n_1884_wloclawek_szymkowska_otylia_maria",
+        "o_1904_lowicz_gillern_szymkowska",
+        "z_1935_lowicz_szymkowska_michalina"
       ],
       "vztahy": [
         {
@@ -8229,6 +8320,22 @@
         {
           "vztah": "matka",
           "profil": "otylia_klementyna_gillern_zarki"
+        },
+        {
+          "vztah": "manžel",
+          "text": "Władysław Szymkowski"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "helena_szymkowska_1879"
+        },
+        {
+          "vztah": "syn",
+          "profil": "marian_ludwik_szymkowski_1883"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "otylia_maria_szymkowska_gillern"
         }
       ]
     },
@@ -8237,10 +8344,13 @@
       "krest": "Sylwester Ludwik",
       "roky": "* 28. 4. 1850 Bobrowniki",
       "stav": "doc",
-      "vazba": "Syn Rudolpha Gillern a Otylie rozené Rasecké. Velmi pravděpodobně totožný s varšavským železničářem Sylwestrem Ludwikem, manželem Władysławy Wacowské.",
+      "vazba": "Syn Rudolpha Gillern a Otylie rozené Rasecké, doložený v obou vlastních oddacích zápisech. Železniční a telegrafní úředník.",
       "fakta": [
         "Železniční dozorce Rudolf Gillern z Bobrownik doložil narození syna z manželky Otylie rozené Rasecké 28. 4. 1850. Při křtu 19. 5. dostal jméno Sylwester Ludwik. Kmotrou byla Marya Rasecká.",
-        "[úsudek] Křest Władysława Jana v roce 1900 uvádí otce jako padesátiletého Sylwestra Ludwika Gillern, zaměstnance železnice. Vedle shody plného jména, věku a povolání pomáhá kmotr Kazimierz Bajkowski u syna Ludwika Karola z roku 1894. Sylwestrova sestra Celestyna se provdala za Michała Napoleona Bajkowského. Přesná příbuznost obou Bajkowských zatím není určena.",
+        "Sylwester Ludwik Gillern, osmadvacetiletý zaměstnanec telegrafní stanice Jędrzejów a syn Rudolfa a Otylie rozené Rasecké, se 7./19. 6. 1878 oženil s Felicjou Wierzbickou, dcerou Konstantina a Władysławy. Jako ženichovo rodiště je uveden Łowicz.",
+        "Třicetiletý vdovec Sylwester Gillern, úředník telegrafní stanice Jędrzejów a syn Rudolfa a zesnulé Otylie rozené Rasecké, se 26. 6./8. 7. 1880 oženil s osmnáctiletou Władysławou Wacowskou. Byla dcerou zesnulých Stanisława a Aleksandry.",
+        "Vlastní oddavky z let 1878 a 1880 dokládají oba Sylwestrovy rodiče. Oddací zápis Stanisława z roku 1904 uvádí jeho otce Sylwestra jako obyvatele Varšavy a matku Władysławu rozenou Wacowskou.",
+        "Ve Władysławově křtu roku 1900 je otec uveden plným jménem Sylwester Ludwik Gillern jako padesátiletý zaměstnanec železnice.",
         "[úsudek] Varšavský úmrtní zápis z 9. 1. 1917 se zřejmě vztahuje k témuž Sylwestrovi. Jeho věk a otec Rudolf odpovídají. Úmrtní zápis uvádí matku Annu a narození ve Varšavě, zatímco rodný zápis uvádí Otylii rozenou Raseckou a Bobrowniki."
       ],
       "zaznamy": [
@@ -8248,7 +8358,14 @@
         "n_1894_warszawa_praga_gillern_ludwik",
         "n_1900_warszawa_praga_gillern_wladyslaw",
         "z_1917_warszawa_gillern_sylwester",
-        "o_1921_warszawa_gillern_ranke"
+        "o_1921_warszawa_gillern_ranke",
+        "o_1878_jedrzejow_gillern_wierzbicka",
+        "o_1880_jedrzejow_gillern_wacowska",
+        "n_1879_jedrzejow_gillern_emilia",
+        "n_1881_jedrzejow_gillern_stanislaw_rudolf",
+        "n_1883_lodz_gillern_zofia_maria",
+        "n_1884_jedrzejow_gillern_otylia_helena",
+        "o_1904_lowicz_gillern_szymkowska"
       ],
       "vztahy": [
         {
@@ -8260,19 +8377,39 @@
           "profil": "otylia_klementyna_gillern_zarki"
         },
         {
-          "vztah": "pravděpodobná manželka",
-          "text": "Władysława Wacowská"
+          "vztah": "první manželka",
+          "profil": "felicja_wierzbicka_gillern"
         },
         {
-          "vztah": "pravděpodobný syn",
+          "vztah": "druhá manželka",
+          "profil": "wladyslawa_wacowska_gillern"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "emilia_maria_gillern_1879"
+        },
+        {
+          "vztah": "syn",
+          "profil": "stanislaw_rudolf_gillern_1881"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "zofia_maria_gillern_1883"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "otylia_helena_gillern_1884"
+        },
+        {
+          "vztah": "syn",
           "profil": "bronislaw_edward_gillern_warszawa"
         },
         {
-          "vztah": "pravděpodobný syn",
+          "vztah": "syn",
           "profil": "ludwik_karol_gillern_1894"
         },
         {
-          "vztah": "pravděpodobný syn",
+          "vztah": "syn",
           "profil": "wladyslaw_jan_gillern_1900"
         }
       ]
@@ -8353,16 +8490,19 @@
       ]
     },
     "helena_karolina_gillern_1856": {
-      "jmeno": "Helena Karolina Gillernová",
+      "jmeno": "Helena Karolina Tiszenková, rozená Gillernová",
       "krest": "Helena Karolina",
-      "roky": "* 1. 6. 1856 Ruda Guzowska",
+      "roky": "* 1. 6. 1856 Ruda Guzowska, † 24. 10. 1926 Radomsko",
       "stav": "doc",
       "vazba": "Dítě Rudolpha Gillern a Otylie rozené Rasecké.",
       "fakta": [
-        "Helena Karolina se narodila 1. 6. 1856 v Rudě Guzowské Rudolfu Gillernovi a Otylii rozené Rasecké. Pokřtěna byla 28. 9. ve Wiskitkách. Kmotry byli Hieronim a Karolina Pade."
+        "Helena Karolina se narodila 1. 6. 1856 v Rudě Guzowské Rudolfu Gillernovi a Otylii rozené Rasecké. Pokřtěna byla 28. 9. ve Wiskitkách. Kmotry byli Hieronim a Karolina Pade.",
+        "Helena Karolina Tiszenková zemřela v Radomsku večer 24. 10. 1926. Byla vdova narozená ve farnosti Wiskitki, dcera Rudolfa a Otylie rozené Rasecké. Akt uvádí zápis v domovské knize obyvatel Radomska.",
+        "Úmrtní matrika jí přisuzuje 74 let. Křestní zápis se stejnými rodiči a jmény dokládá, že jí bylo 70 let."
       ],
       "zaznamy": [
-        "n_1856_wiskitki_gillern_helena"
+        "n_1856_wiskitki_gillern_helena",
+        "z_1926_radomsko_tiszenko_helena_karolina"
       ],
       "vztahy": [
         {
@@ -8432,21 +8572,22 @@
       "krest": "Bronisław Edward",
       "roky": "* asi 1892–1893, × 8. 2. 1921 Varšava",
       "stav": "doc",
-      "vazba": "Doložený syn varšavského Sylwestra Gillern a Władysławy rozené Wacowské. Ztotožnění otce se synem Rudolpha z Rybnika je velmi pravděpodobné.",
+      "vazba": "Syn Sylwestra Ludwika Gillern a Władysławy rozené Wacowské.",
       "fakta": [
         "Sňatek 1921 potvrzuje oba rodiče, uvádí jeho hodnost podporučíka a jako rodiště varšavskou farnost Narození Panny Marie. Nevěsta Eugenia je v aktu uvedena příjmením Ranke, zvaná také Rung."
       ],
       "zaznamy": [
-        "o_1921_warszawa_gillern_ranke"
+        "o_1921_warszawa_gillern_ranke",
+        "o_1880_jedrzejow_gillern_wacowska"
       ],
       "vztahy": [
         {
-          "vztah": "pravděpodobně tento otec",
+          "vztah": "otec",
           "profil": "sylwester_ludwik_gillern_1850"
         },
         {
           "vztah": "matka",
-          "text": "Władysława Wacowská"
+          "profil": "wladyslawa_wacowska_gillern"
         },
         {
           "vztah": "manželka",
@@ -8459,21 +8600,22 @@
       "krest": "Ludwik Karol",
       "roky": "křest 30. 12. 1894 Varšava–Praga",
       "stav": "doc",
-      "vazba": "Doložený syn varšavského Sylwestra Gillern a Władysławy rozené Wacowské. Ztotožnění otce se synem Rudolpha z Rybnika je velmi pravděpodobné.",
+      "vazba": "Syn Sylwestra Ludwika Gillern a Władysławy rozené Wacowské.",
       "fakta": [
         "Křest potvrzuje Sylwestra a Władysławu rozenou Wacowskou. Kmotrem je penzionovaný kapitán Kazimierz Bajkowski."
       ],
       "zaznamy": [
-        "n_1894_warszawa_praga_gillern_ludwik"
+        "n_1894_warszawa_praga_gillern_ludwik",
+        "o_1880_jedrzejow_gillern_wacowska"
       ],
       "vztahy": [
         {
-          "vztah": "pravděpodobně tento otec",
+          "vztah": "otec",
           "profil": "sylwester_ludwik_gillern_1850"
         },
         {
           "vztah": "matka",
-          "text": "Władysława Wacowská"
+          "profil": "wladyslawa_wacowska_gillern"
         }
       ]
     },
@@ -8482,21 +8624,312 @@
       "krest": "Władysław Jan",
       "roky": "* 4. 6. 1900 Varšava–Praga",
       "stav": "doc",
-      "vazba": "Doložený syn varšavského Sylwestra Gillern a Władysławy rozené Wacowské. Ztotožnění otce se synem Rudolpha z Rybnika je velmi pravděpodobné.",
+      "vazba": "Syn Sylwestra Ludwika Gillern a Władysławy rozené Wacowské.",
       "fakta": [
         "Matrika potvrzuje padesátiletého železničního zaměstnance Sylwestra Ludwika a jeho manželku Władysławu rozenou Wacowskou."
       ],
       "zaznamy": [
-        "n_1900_warszawa_praga_gillern_wladyslaw"
+        "n_1900_warszawa_praga_gillern_wladyslaw",
+        "o_1880_jedrzejow_gillern_wacowska"
       ],
       "vztahy": [
         {
-          "vztah": "pravděpodobně tento otec",
+          "vztah": "otec",
           "profil": "sylwester_ludwik_gillern_1850"
         },
         {
           "vztah": "matka",
-          "text": "Władysława Wacowská"
+          "profil": "wladyslawa_wacowska_gillern"
+        }
+      ]
+    },
+    "felicja_wierzbicka_gillern": {
+      "jmeno": "Felicja Gillernová, rozená Wierzbická",
+      "krest": "Felicja",
+      "roky": "× 19. 6. 1878 Jędrzejów, † před 8. 7. 1880",
+      "stav": "doc",
+      "vazba": "První manželka Sylwestra Ludwika Gillern a matka Emilie Marie.",
+      "fakta": [
+        "Sylwester Ludwik Gillern, osmadvacetiletý zaměstnanec telegrafní stanice Jędrzejów a syn Rudolfa a Otylie rozené Rasecké, se 7./19. 6. 1878 oženil s Felicjou Wierzbickou, dcerou Konstantina a Władysławy. Jako ženichovo rodiště je uveden Łowicz.",
+        "Emilia Maria se narodila 11./23. 5. 1879 v Jędrzejówě třicetiletému Sylwestrovi Gillern a čtyřiadvacetileté Felicje. Příjmení matky je v Genetece přepsáno jako Wierzbińska. Rodiče odpovídají páru, který se v téže farnosti vzal roku 1878.",
+        "Třicetiletý vdovec Sylwester Gillern, úředník telegrafní stanice Jędrzejów a syn Rudolfa a zesnulé Otylie rozené Rasecké, se 26. 6./8. 7. 1880 oženil s osmnáctiletou Władysławou Wacowskou. Byla dcerou zesnulých Stanisława a Aleksandry."
+      ],
+      "zaznamy": [
+        "o_1878_jedrzejow_gillern_wierzbicka",
+        "n_1879_jedrzejow_gillern_emilia",
+        "o_1880_jedrzejow_gillern_wacowska"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "emilia_maria_gillern_1879"
+        }
+      ]
+    },
+    "wladyslawa_wacowska_gillern": {
+      "jmeno": "Władysława Gillernová, rozená Wacowská",
+      "krest": "Władysława",
+      "roky": "× 8. 7. 1880 Jędrzejów, † před 23. 11. 1904",
+      "stav": "doc",
+      "vazba": "Druhá manželka Sylwestra Ludwika Gillern. Dcera Stanisława a Aleksandry.",
+      "fakta": [
+        "Třicetiletý vdovec Sylwester Gillern, úředník telegrafní stanice Jędrzejów a syn Rudolfa a zesnulé Otylie rozené Rasecké, se 26. 6./8. 7. 1880 oženil s osmnáctiletou Władysławou Wacowskou. Byla dcerou zesnulých Stanisława a Aleksandry.",
+        "Stanisław Rudolf se narodil v Jędrzejówě 5./17. 4. 1881. Jeho otec Sylwester udával 31 let a matka Wacława rozená Wacowská 19 let. Křest byl 8./20. 4.",
+        "Otylia Helena se narodila v listopadu 1884 v Jędrzejówě třicetičtyřletému Sylwestrovi Gillern a dvaadvacetileté Władysławě rozené Wacowské. Křest je zapsán 10./22. 11. 1884.",
+        "Zofia Maria byla pokřtěna a zapsána roku 1883 v Łódźi jako dcera železničáře Sylwestra Gillern a Władysławy rozené Wacowské. Kmotrou byla Maria Wacowská.",
+        "Dne 10./23. 11. 1904 se v Łowiczi vzali 23letý Stanisław Gillern, syn Sylwestra a zesnulé Władysławy rozené Wacowské, a 19letá Otylia Maria Szymkowská, dcera Władysława a Michaliny rozené Gillernové. Ženich se narodil v Jędrzejówě, pracoval u Varšavsko-vídeňské dráhy a bydlel na stanici Służewo v okrese Nieszawa. Nevěsta se narodila ve Włocławku a žila s rodiči v Łowiczi. Zápis uvádí dispenz č. 4874 pro pokrevní příbuznost druhého stupně."
+      ],
+      "zaznamy": [
+        "o_1880_jedrzejow_gillern_wacowska",
+        "n_1881_jedrzejow_gillern_stanislaw_rudolf",
+        "n_1884_jedrzejow_gillern_otylia_helena",
+        "n_1883_lodz_gillern_zofia_maria",
+        "o_1904_lowicz_gillern_szymkowska"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "syn",
+          "profil": "stanislaw_rudolf_gillern_1881"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "zofia_maria_gillern_1883"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "otylia_helena_gillern_1884"
+        },
+        {
+          "vztah": "syn",
+          "profil": "bronislaw_edward_gillern_warszawa"
+        },
+        {
+          "vztah": "syn",
+          "profil": "ludwik_karol_gillern_1894"
+        },
+        {
+          "vztah": "syn",
+          "profil": "wladyslaw_jan_gillern_1900"
+        }
+      ]
+    },
+    "emilia_maria_gillern_1879": {
+      "jmeno": "Emilia Maria Gillernová",
+      "krest": "Emilia Maria",
+      "roky": "* 23. 5. 1879 Jędrzejów",
+      "stav": "doc",
+      "vazba": "Dcera Sylwestra Ludwika Gillern a jeho první manželky Felicje.",
+      "fakta": [
+        "Emilia Maria se narodila 11./23. 5. 1879 v Jędrzejówě třicetiletému Sylwestrovi Gillern a čtyřiadvacetileté Felicje. Příjmení matky je v Genetece přepsáno jako Wierzbińska. Rodiče odpovídají páru, který se v téže farnosti vzal roku 1878."
+      ],
+      "zaznamy": [
+        "n_1879_jedrzejow_gillern_emilia"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "matka",
+          "profil": "felicja_wierzbicka_gillern"
+        }
+      ]
+    },
+    "zofia_maria_gillern_1883": {
+      "jmeno": "Zofia Maria Gillernová",
+      "krest": "Zofia Maria",
+      "roky": "křest 1883 Łódź",
+      "stav": "doc",
+      "vazba": "Dcera Sylwestra Ludwika Gillern a Władysławy rozené Wacowské.",
+      "fakta": [
+        "Zofia Maria byla pokřtěna a zapsána roku 1883 v Łódźi jako dcera železničáře Sylwestra Gillern a Władysławy rozené Wacowské. Kmotrou byla Maria Wacowská."
+      ],
+      "zaznamy": [
+        "n_1883_lodz_gillern_zofia_maria"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "matka",
+          "profil": "wladyslawa_wacowska_gillern"
+        }
+      ]
+    },
+    "otylia_helena_gillern_1884": {
+      "jmeno": "Otylia Helena Gillernová",
+      "krest": "Otylia Helena",
+      "roky": "* listopad 1884 Jędrzejów",
+      "stav": "doc",
+      "vazba": "Dcera Sylwestra Ludwika Gillern a Władysławy rozené Wacowské.",
+      "fakta": [
+        "Otylia Helena se narodila v listopadu 1884 v Jędrzejówě třicetičtyřletému Sylwestrovi Gillern a dvaadvacetileté Władysławě rozené Wacowské. Křest je zapsán 10./22. 11. 1884."
+      ],
+      "zaznamy": [
+        "n_1884_jedrzejow_gillern_otylia_helena"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "matka",
+          "profil": "wladyslawa_wacowska_gillern"
+        }
+      ]
+    },
+    "stanislaw_rudolf_gillern_1881": {
+      "jmeno": "Stanisław Rudolf Gillern",
+      "krest": "Stanisław Rudolf",
+      "roky": "* 17. 4. 1881 Jędrzejów, × 23. 11. 1904 Łowicz",
+      "stav": "doc",
+      "vazba": "Syn Sylwestra Ludwika Gillern a Władysławy rozené Wacowské. Vnuk Rudolpha Gillern a Otylie Rasecké.",
+      "fakta": [
+        "Stanisław Rudolf se narodil v Jędrzejówě 5./17. 4. 1881. Jeho otec Sylwester udával 31 let a matka Wacława rozená Wacowská 19 let. Křest byl 8./20. 4.",
+        "Dne 10./23. 11. 1904 se v Łowiczi vzali 23letý Stanisław Gillern, syn Sylwestra a zesnulé Władysławy rozené Wacowské, a 19letá Otylia Maria Szymkowská, dcera Władysława a Michaliny rozené Gillernové. Ženich se narodil v Jędrzejówě, pracoval u Varšavsko-vídeňské dráhy a bydlel na stanici Służewo v okrese Nieszawa. Nevěsta se narodila ve Włocławku a žila s rodiči v Łowiczi. Zápis uvádí dispenz č. 4874 pro pokrevní příbuznost druhého stupně.",
+        "Varšavský arcibiskup Wincenty Teofil Chościak Popiel povolil sňatek přes kanonickou překážku pokrevního příbuzenství druhého stupně. List odkazuje na apoštolské breve Pia X. z Říma z 5. 7. 1904. Datum arcibiskupského povolení 8./21. 10. 1904 a číslo 4874 potvrzuje oddací akt.",
+        "Zápis z 9./22. 4. 1909 uvádí zpětně narození Marie Antoniny 8. 6. 1906 v Łowiczi. Otcem byl železniční úředník Stanisław Gillern bydlící v Aleksandrowě a matkou Otylia Maria rozená Szymkowská."
+      ],
+      "zaznamy": [
+        "n_1881_jedrzejow_gillern_stanislaw_rudolf",
+        "o_1904_lowicz_gillern_szymkowska",
+        "j_1904_lowicz_gillern_szymkowska_dispenz",
+        "n_1906_lowicz_gillern_maria_antonina"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "matka",
+          "profil": "wladyslawa_wacowska_gillern"
+        },
+        {
+          "vztah": "manželka a sestřenice",
+          "profil": "otylia_maria_szymkowska_gillern"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_antonina_gillern_1906"
+        }
+      ]
+    },
+    "otylia_maria_szymkowska_gillern": {
+      "jmeno": "Otylia Maria Gillernová, rozená Szymkowská",
+      "krest": "Otylia Maria",
+      "roky": "* 28. 11. 1884 Włocławek, × 23. 11. 1904 Łowicz",
+      "stav": "doc",
+      "vazba": "Dítě Władysława Szymkowského a Michaliny rozené Gillernové.",
+      "fakta": [
+        "Otylia Maria se narodila 16./28. 11. 1884 ve Włocławku Władysławu Szymkowskému a Michalině rozené Gillernové. Pokřtěna a zapsána byla 5./17. 1. 1885, akt č. 4. Kmotrou byla Zofia Grytza.",
+        "Dne 10./23. 11. 1904 se v Łowiczi vzali 23letý Stanisław Gillern, syn Sylwestra a zesnulé Władysławy rozené Wacowské, a 19letá Otylia Maria Szymkowská, dcera Władysława a Michaliny rozené Gillernové. Ženich se narodil v Jędrzejówě, pracoval u Varšavsko-vídeňské dráhy a bydlel na stanici Służewo v okrese Nieszawa. Nevěsta se narodila ve Włocławku a žila s rodiči v Łowiczi. Zápis uvádí dispenz č. 4874 pro pokrevní příbuznost druhého stupně.",
+        "Varšavský arcibiskup Wincenty Teofil Chościak Popiel povolil sňatek přes kanonickou překážku pokrevního příbuzenství druhého stupně. List odkazuje na apoštolské breve Pia X. z Říma z 5. 7. 1904. Datum arcibiskupského povolení 8./21. 10. 1904 a číslo 4874 potvrzuje oddací akt.",
+        "Zápis z 9./22. 4. 1909 uvádí zpětně narození Marie Antoniny 8. 6. 1906 v Łowiczi. Otcem byl železniční úředník Stanisław Gillern bydlící v Aleksandrowě a matkou Otylia Maria rozená Szymkowská."
+      ],
+      "zaznamy": [
+        "n_1884_wloclawek_szymkowska_otylia_maria",
+        "o_1904_lowicz_gillern_szymkowska",
+        "j_1904_lowicz_gillern_szymkowska_dispenz",
+        "n_1906_lowicz_gillern_maria_antonina"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "text": "Władysław Szymkowski"
+        },
+        {
+          "vztah": "matka",
+          "profil": "michalina_amalia_gillern_1848"
+        },
+        {
+          "vztah": "manžel a bratranec",
+          "profil": "stanislaw_rudolf_gillern_1881"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_antonina_gillern_1906"
+        }
+      ]
+    },
+    "maria_antonina_gillern_1906": {
+      "jmeno": "Maria Antonina Gillernová",
+      "krest": "Maria Antonina",
+      "roky": "* 1906 Łowicz, zapsána 1909",
+      "stav": "doc",
+      "vazba": "Dcera Stanisława Rudolfa Gillern a Otylie Marie rozené Szymkowské.",
+      "fakta": [
+        "Zápis z 9./22. 4. 1909 uvádí zpětně narození Marie Antoniny 8. 6. 1906 v Łowiczi. Otcem byl železniční úředník Stanisław Gillern bydlící v Aleksandrowě a matkou Otylia Maria rozená Szymkowská."
+      ],
+      "zaznamy": [
+        "n_1906_lowicz_gillern_maria_antonina"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "stanislaw_rudolf_gillern_1881"
+        },
+        {
+          "vztah": "matka",
+          "profil": "otylia_maria_szymkowska_gillern"
+        }
+      ]
+    },
+    "helena_szymkowska_1879": {
+      "jmeno": "Helena Szymkowská",
+      "krest": "Helena",
+      "roky": "* 28. 8. 1879 Gołonóg",
+      "stav": "doc",
+      "vazba": "Dítě Władysława Szymkowského a Michaliny rozené Gillernové.",
+      "fakta": [
+        "Helena se narodila 16./28. 8. 1879 v Gołonógu. Rodiči byli dvaačtyřicetiletý železniční úředník Władysław Szymkowski a třicetiletá Michalina rozená Gillernová. Władysław akt podepsal."
+      ],
+      "zaznamy": [
+        "n_1879_golonog_szymkowska_helena"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "text": "Władysław Szymkowski"
+        },
+        {
+          "vztah": "matka",
+          "profil": "michalina_amalia_gillern_1848"
+        }
+      ]
+    },
+    "marian_ludwik_szymkowski_1883": {
+      "jmeno": "Marian Ludwik Szymkowski",
+      "krest": "Marian Ludwik",
+      "roky": "† 1883 Niedźwiada",
+      "stav": "doc",
+      "vazba": "Dítě Władysława Szymkowského a Michaliny rozené Gillernové.",
+      "fakta": [
+        "Roku 1883 zemřel jako kojenec v Niedźwiadě Marian Ludwik Szymkowski, syn Władysława a Michaliny rozené Gillernové."
+      ],
+      "zaznamy": [
+        "z_1883_lowicz_szymkowski_marian_ludwik"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "text": "Władysław Szymkowski"
+        },
+        {
+          "vztah": "matka",
+          "profil": "michalina_amalia_gillern_1848"
         }
       ]
     },
@@ -10267,11 +10700,36 @@
                     "profil": "stanislaw_bronislaw_gillern_1846"
                   },
                   {
-                    "jmeno": "Michalina Amalia Gillernová",
+                    "jmeno": "Michalina Amalia Szymkowská, rozená Gillernová",
                     "stav": "doc",
                     "vazba": "doc",
-                    "roky": "* 2. 7. 1848 Płyćwia",
-                    "profil": "michalina_amalia_gillern_1848"
+                    "roky": "* 2. 7. 1848 Płyćwia, † 18. 2. 1935 Łowicz",
+                    "profil": "michalina_amalia_gillern_1848",
+                    "manzel": "Władysław Szymkowski",
+                    "deti": [
+                      {
+                        "jmeno": "Helena Szymkowská",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* 28. 8. 1879 Gołonóg",
+                        "profil": "helena_szymkowska_1879"
+                      },
+                      {
+                        "jmeno": "Marian Ludwik Szymkowski",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "† 1883 Niedźwiada",
+                        "profil": "marian_ludwik_szymkowski_1883"
+                      },
+                      {
+                        "jmeno": "Otylia Maria Gillernová, rozená Szymkowská",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* 28. 11. 1884 Włocławek, × 23. 11. 1904 Łowicz",
+                        "profil": "otylia_maria_szymkowska_gillern",
+                        "manzel": "Stanisław Rudolf Gillern, bratranec"
+                      }
+                    ]
                   },
                   {
                     "jmeno": "Sylwester Ludwik Gillern",
@@ -10279,12 +10737,51 @@
                     "vazba": "doc",
                     "roky": "* 28. 4. 1850 Bobrowniki",
                     "profil": "sylwester_ludwik_gillern_1850",
-                    "manzel": "pravděpodobně Władysława Wacowská",
+                    "manzel": "Felicja Wierzbická, poté Władysława Wacowská",
                     "deti": [
+                      {
+                        "jmeno": "Emilia Maria Gillernová",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* 23. 5. 1879 Jędrzejów",
+                        "profil": "emilia_maria_gillern_1879",
+                        "pozn": "Z prvního manželství s Felicjou Wierzbickou."
+                      },
+                      {
+                        "jmeno": "Stanisław Rudolf Gillern",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* 17. 4. 1881 Jędrzejów, × 23. 11. 1904 Łowicz",
+                        "profil": "stanislaw_rudolf_gillern_1881",
+                        "manzel": "Otylia Maria Szymkowská, sestřenice",
+                        "deti": [
+                          {
+                            "jmeno": "Maria Antonina Gillernová",
+                            "stav": "doc",
+                            "vazba": "doc",
+                            "roky": "* 1906 Łowicz, zapsána 1909",
+                            "profil": "maria_antonina_gillern_1906"
+                          }
+                        ]
+                      },
+                      {
+                        "jmeno": "Zofia Maria Gillernová",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "křest 1883 Łódź",
+                        "profil": "zofia_maria_gillern_1883"
+                      },
+                      {
+                        "jmeno": "Otylia Helena Gillernová",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* listopad 1884 Jędrzejów",
+                        "profil": "otylia_helena_gillern_1884"
+                      },
                       {
                         "jmeno": "Bronisław Edward Gillern",
                         "stav": "doc",
-                        "vazba": "prob",
+                        "vazba": "doc",
                         "roky": "* asi 1892–1893, × 8. 2. 1921 Varšava",
                         "profil": "bronislaw_edward_gillern_warszawa",
                         "manzel": "Eugenia Ranke"
@@ -10292,14 +10789,14 @@
                       {
                         "jmeno": "Ludwik Karol Gillern",
                         "stav": "doc",
-                        "vazba": "prob",
+                        "vazba": "doc",
                         "roky": "křest 30. 12. 1894 Varšava–Praga",
                         "profil": "ludwik_karol_gillern_1894"
                       },
                       {
                         "jmeno": "Władysław Jan Gillern",
                         "stav": "doc",
-                        "vazba": "prob",
+                        "vazba": "doc",
                         "roky": "* 4. 6. 1900 Varšava–Praga",
                         "profil": "wladyslaw_jan_gillern_1900"
                       }
@@ -10328,10 +10825,10 @@
                     "manzel": "Jan Aleksander Domański"
                   },
                   {
-                    "jmeno": "Helena Karolina Gillernová",
+                    "jmeno": "Helena Karolina Tiszenková, rozená Gillernová",
                     "stav": "doc",
                     "vazba": "doc",
-                    "roky": "* 1. 6. 1856 Ruda Guzowska",
+                    "roky": "* 1. 6. 1856 Ruda Guzowska, † 24. 10. 1926 Radomsko",
                     "profil": "helena_karolina_gillern_1856"
                   },
                   {

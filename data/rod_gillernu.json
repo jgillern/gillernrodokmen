@@ -6165,13 +6165,29 @@
       "krest": "Sophie",
       "roky": "× 20. 1. 1818 Lehnice",
       "stav": "doc",
-      "vazba": "Dcera nejmenovaného majora von Gillern. Totožnost se Sophií Ernestinou Friederikou pokřtěnou v Lehnici roku 1797 zůstává k ověření.",
+      "vazba": "Dcera nejmenovaného majora von Gillern. V Lehnici jsou doloženy dvě blízké stopy ke jménu Sophie. Totožnost s dívkou z indexu 1797 nebo z oznámení 1798 zůstává otevřená.",
       "fakta": [
         "Dne 20. 1. 1818 se v Lehnici oženil poručík von König se Sophií, dcerou majora von Gillern, podle dobového oznámení.",
-        "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují."
+        "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují.",
+        "Dobový tisk vede Sophii Amal. Fridr. narozenou 21. 4. 1798 v Lehnici v rodině kapitána von Gillern a jeho ženy rozené von Rochow. Jde o druhou kandidátku vedle Sophie Ernestiny Friederiky z rejstříku roku 1797. Obě stopy čekají na ověření originálními zápisy."
       ],
       "zaznamy": [
-        "o_1818_liegnitz_gillern_sophie_von_koenig"
+        "o_1818_liegnitz_gillern_sophie_von_koenig",
+        "n_1798_liegnitz_gillern_sophie_amalie_friederike"
+      ]
+    },
+    "sophie_amalie_liegnitz_1798": {
+      "jmeno": "Sophie Amal. Fridr. von Gillern",
+      "krest": "Sophie Amal. Fridr.",
+      "roky": "* 21. 4. 1798 Lehnice",
+      "stav": "doc",
+      "vazba": "Dcera kapitána von Gillern z Wartenslebenova pluku a ženy rozené von Rochow. [úsudek] Pravděpodobně domácnost Friedricha Wilhelma a Anny Mariany z lehnického indexu 1797.",
+      "fakta": [
+        "Dobové oznámení uvádí narození v Lehnici 21. 4. 1798 a zapisuje její jména jako „Sophie Amal. Fridr.“",
+        "Sophie Ernestine Friederike z indexu 1797 má jiné prostřední jméno a datum. Jejich osudy a totožnost nevěsty von König z roku 1818 čekají na samostatné ověření."
+      ],
+      "zaznamy": [
+        "n_1798_liegnitz_gillern_sophie_amalie_friederike"
       ]
     },
     "joseph_rosnochau_marklowice": {
@@ -6182,11 +6198,13 @@
       "vazba": "Slezský baron doložený v Rosnochau. Příbuznost s hlavním kmenem ani s Oswaldem dosud nebyla doložena.",
       "fakta": [
         "Dne 30. 6. 1818 se v Rosnochau oženil baron Joseph von Gillern, poručík a rytíř, s Charlottou von Winkler. Otec nevěsty byl úřední rada, okresní policejní komisař a dědičný pán na Rosnochau.",
-        "Přehled dějin člení oba statky. Joseph podle něj držel Horní Marklowice (Ober-Marklowitz) od roku 1818 a je tam uváděn ještě roku 1830. Roku 1837 už přehled jmenuje Theodora von Garnier. Převodní listiny čekají na ověření.",
-        "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa."
+        "Knieho soupis vydaný roku 1830 jmenuje Josepha jako držitele Horních Marklowic. Soud za panství spravoval justiciár Ranoschek v Loslau. Soupis vydaný v Opolí roku 1819 ještě jmenuje zemského radu von Birkhahna. Novodobý přehled klade převod na Josepha do roku 1818 a roku 1837 uvádí Theodora von Garnier. Knieho vydání 1845 uvádí nabytí statku podplukovníkem Stöckelem roku 1843. Převody mezi jednotlivými držiteli čekají na listiny.",
+        "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa.",
+        "Knie uvádí pro Horní Marklowice katolický kostel v Dolních Marklowicích, který byl filiálkou farnosti Loslau. Katolický křestní prvopis od 1822 je evidován v Katovicích, veřejné duplikáty začínají roku 1842."
       ],
       "zaznamy": [
-        "o_1818_rosnochau_gillern_joseph_von_winkler"
+        "o_1818_rosnochau_gillern_joseph_von_winkler",
+        "j_1830_ober_marklowitz_gillern_joseph"
       ],
       "zdroje": [
         {
@@ -6209,11 +6227,13 @@
         "Dobové oznámení dokládá Carla Friedricha Wilhelma jako ženicha ve Vratislavi 15. 10. 1817. Jde o nezávislou stopu k lehnickému kmotrovi. Ženichovy rodiče může určit až příslušný matriční zápis nebo hlohovský křest.",
         "Školní matrika uvádí katolíka Carla svobodného pána von Giller, ročník 1793, rodové sídlo Hlohov, v Lehnici 1809–1812. Údaje odpovídají starší stopě k Carlu Friedrichu Wilhelmovi. Školní zápis neuvádí rodiče.",
         "Evangelický rejstřík 43. pěšího pluku Lehnice uvádí křest Sophie Ernestine Friederike dne 7. 3. 1797 a rodiče Friedricha Wilhelma a „Ama. Marianu“ Gillernovy.",
-        "Starší rešerše uvádí rok 1793 a Hlohov u Carla Friedricha Wilhelma. Místa událostí z let 1796 a 1798 vyžadují ověření proti konkrétním knihám.",
+        "Starší rešerše uvádí rok 1793 a Hlohov u Carla Friedricha Wilhelma. Místo události z roku 1796 vyžaduje ověření proti konkrétní knize.",
+        "Dobové oznámení z dubna 1798 potvrzuje v Lehnici von Gillernovu manželku rozenou von Rochow a jejich dceru Sophie Amal. Fridr. Otec byl kapitánem pluku hraběte Wartenslebena. Jeho ztotožnění s Friedrichem Wilhelmem je pravděpodobné podle shody jména rodiny, místa a pluku.",
         "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad."
       ],
       "zaznamy": [
         "n_1797_liegnitz_gillern_sophie_ernestine_friederike",
+        "n_1798_liegnitz_gillern_sophie_amalie_friederike",
         "n_1828_goldberg_giller_oswald",
         "j_1809_liegnitz_giller_carl_akademie",
         "o_1817_breslau_gillern_carl_von_koenig"
@@ -8736,7 +8756,7 @@
             "jmeno": "Friedrich Wilhelm von Gillern (Lehnice)",
             "stav": "prob",
             "roky": "doložen v rejstříku 1797",
-            "manzel": "Anna Mariana, podle starší rešerše rozená von Rochow",
+            "manzel": "Anna Mariana, pravděpodobně rozená von Rochow",
             "pozn": "Rodina doložená v rejstříku lehnického 43. pěšího pluku. Křest Sofie je dohledatelný jmenným indexem. Vztah k Oswaldově větvi je otevřený.",
             "profil": "friedrich_wilhelm_liegnitz",
             "deti": [
@@ -8746,6 +8766,14 @@
                 "vazba": "prob",
                 "roky": "* 6. 3. 1797, křest 7. 3. Lehnice",
                 "profil": "friedrich_wilhelm_liegnitz"
+              },
+              {
+                "jmeno": "Sophie Amal. Fridr. von Gillern",
+                "stav": "doc",
+                "vazba": "prob",
+                "roky": "* 21. 4. 1798 Lehnice",
+                "pozn": "Dobový tisk jmenuje matku rozenou von Rochow a otce jako kapitána Wartenslebenova pluku. Jeho křestní jméno chybí.",
+                "profil": "sophie_amalie_liegnitz_1798"
               }
             ]
           },

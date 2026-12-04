@@ -6551,5 +6551,27 @@
   "svazek": "sbc_provinzialblaetter_1818_07",
   "odkaz": "https://sbc.org.pl/Content/18999/PDF/i4002-1818-07-0001.pdf#page=80",
   "pozn": "Přečteno z obrazu dobového oznámení. Útvar, rytířský řád a ženichovi rodiče nejsou uvedeni."
+ },
+ {
+  "klic": "n_1798_liegnitz_gillern_sophie_amalie_friederike",
+  "druh": "N",
+  "datum": "21. 4. 1798",
+  "nazev": "Narození Sophie Amal. Fridr. von Gillern v Lehnici",
+  "shrnuti": "Květnové oznámení uvádí lehnické narození dcery Sophie Amal. Fridr. 21. dubna 1798. Matka je rozená von Rochow, manželka kapitána von Gillern z pluku hraběte Wartenslebena.",
+  "strana": "s. 490–492, PDF sn. 86–88. Vlastní oznámení na s. 492.",
+  "svazek": "sbc_provinzialblaetter_1798_05",
+  "odkaz": "https://sbc.org.pl/Content/4808/PDF/i4002-1798-05-0001.pdf#page=88",
+  "pozn": "Ověřeno na snímku tisku. Otcovo křestní jméno chybí. Jména dcery jsou zkrácená. Pravděpodobně jde o domácnost Friedricha Wilhelma z lehnického indexu 1797. Ztotožnění s nevěstou z roku 1818 vyžaduje doklad."
+ },
+ {
+  "klic": "j_1830_ober_marklowitz_gillern_joseph",
+  "druh": "J",
+  "datum": "1830",
+  "nazev": "Baron Joseph von Gillern jako držitel Horních Marklowic",
+  "shrnuti": "Knieho soupis vydaný roku 1830 jmenuje Josepha jako držitele Horních Marklowic. Vrchnostenský soud spravoval justiciár Ranoschek v Loslau. Ves patřila ke katolickému kostelu v Dolních Marklowicích.",
+  "strana": "s. 459, digitální sn. 487, prostřední část stránky, samostatné heslo Marklowitz, Ober-",
+  "svazek": "bsb_knie_melcher_schlesien_1830",
+  "odkaz": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10013403_00487/full/max/0/default.jpg",
+  "pozn": "Ověřeno v obraze prvního vydání. Údaj „vor 1818 Kr. Pleß“ datuje správní příslušnost obce, rok převodu statku je zatím otevřený."
  }
 ]

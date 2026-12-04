@@ -7101,5 +7101,29 @@
   ],
   "status": "ok",
   "note": ""
- }
+ },
+  "n_1798_liegnitz_gillern_sophie_amalie_friederike": {
+    "boxes": [
+      [
+        0.033,
+        0.325,
+        0.985,
+        0.731
+      ]
+    ],
+    "status": "ok",
+    "note": "Narození Sophie je v prostředním odstavci. Záhlaví oddílu na předchozích stranách viz zpráva kola."
+  },
+  "j_1830_ober_marklowitz_gillern_joseph": {
+    "boxes": [
+      [
+        0.016,
+        0.548,
+        0.98,
+        0.937
+      ]
+    ],
+    "status": "ok",
+    "note": "Spodní heslo Marklowitz, Ober-. Předchozí řádky se vztahují k Dolním Marklowicím."
+  }
 }

@@ -1036,8 +1036,8 @@
     "cs": "Zpráva je německy. V září [1828] porodily syna: … baronka z Gillernů rozená Hinke v Goldbergu, dne 17."
   },
   "n_1828_goldberg_giller_oswald": {
-    "orig": "Am Siebenzehnten September früh um halb 11. Uhr gebar des Freyherrn Herrn Moritz Eduard Alexander v. Giller, Vorwerksbesitzers Ehegattin, Frau Henriette Dorothea, geb. Hincke einen Sohn, welcher den Neunten October vom Pfarrer Schramm getauft, und genannt wurde: Fridrich Benno Alexander Wilhelm Oswald. Pathen waren: 1.) der Herr Major außer Diensten Freyherr v. Giller in Liegnitz, pp. (?) der Königl. Preußl. Herr Lieutenant Carl Fridrich Wilhelm v. Giller zu Liegnitz; 2.) der Bürger und Lederhändler Fridrich Hincke, und 3.) die Frau Senator und […]meister Ernestine Ebert.",
-    "cs": "Dne 17. září v půl jedenácté dopoledne porodila paní Henriette Dorothea rozená Hincke, manželka svobodného pána Moritze Eduarda Alexandra von Giller, majitele poplužního dvora, syna. Farář Schramm ho pokřtil 9. října a dal mu jména Friedrich Benno Alexander Wilhelm Oswald. U kmotrů je uveden 1. svobodný pán von Giller, major ve výslužbě v Lehnici, a pruský poručík Carl Friedrich Wilhelm von Giller z Lehnice (přesný význam zkratky mezi oběma jmény je nejistý), 2. měšťan a obchodník s kůžemi Friedrich Hincke a 3. paní Ernestine Ebertová."
+    "orig": "Am Siebenzehnten September früh um halb 11. Uhr gebar des Freyherrn Herrn Moritz Eduard Alexander v. Giller, Vorwerksbesitzers Ehegattin, Frau Henriette Dorothea, geb. Hincke einen Sohn, welcher den Neunten October vom Pfarrer Schramm getauft, und genannt wurde: Fridrich Benno Alexander Wilhelm Oswald. Pathen waren: 1.) der Herr Major außer Diensten Freyherr v. Giller in Liegnitz, pp. (?) der Königl. Preußl. Herr Lieutenant Carl Fridrich Wilhelm v. Giller zu Liegnitz; 2.) der Bürger und Lederhändler Fridrich Hincke, und 3.) die Frau Senator und […]meister Ernestine Ebert. Randvermerk von späterer Hand: „1854 verheiratet“.",
+    "cs": "Dne 17. září v půl jedenácté dopoledne porodila paní Henriette Dorothea rozená Hincke, manželka svobodného pána Moritze Eduarda Alexandra von Giller, majitele poplužního dvora, syna. Farář Schramm ho pokřtil 9. října a dal mu jména Friedrich Benno Alexander Wilhelm Oswald. U kmotrů je uveden 1. svobodný pán von Giller, major ve výslužbě v Lehnici, a pruský poručík Carl Friedrich Wilhelm von Giller z Lehnice (přesný význam zkratky mezi oběma jmény je nejistý), 2. měšťan a obchodník s kůžemi Friedrich Hincke a 3. paní Ernestine Ebertová. Pozdější přípis: „1854 se oženil.“"
   },
   "z_1810_gillern_dominika": {
     "orig": "Den 17. zu Trebnitz, Frau Dominica Reichsfreyin v. Giller, des Fürstl. Stifts und Jungfräulichen Klosters St. Ord. Cisterc. regierende Frau u. Aebtissin, Lungenvereiterung, 71. J. 4 M. 19 T.",
@@ -2338,6 +2338,10 @@
  "n_1797_liegnitz_gillern_sophie_ernestine_friederike": {
   "orig": "[Údaje jmenného indexu.] Sophie Ernestine Friederike Gillern. Friedrich Wilhelm Gillern. Ama. Mariana Gillern. Regte, Legnica, Legnica, Schlesien, Deutschland.",
   "cs": "Sophie Ernestine Friederike se podle rejstříku narodila 6. 3. 1797 a byla pokřtěna 7. 3. v Lehnici. Rodiče jsou v rejstříku Friedrich Wilhelm Gillern a Ama. Mariana Gillern."
+ },
+ "o_1804_kulmikau_gillern_auguste_hayn": {
+  "orig": "Den 28. zu Cullmickau, Hayn, Doctor und öffentl. Geburtshelfer zu Liegnitz, mit des Baron v. [Gillern (?)] auf Cullmickau einzigen Fräul. Auguste.",
+  "cs": "Dne 28. [května] se v Kulmikau lékař a veřejný porodník v Lehnici Hayn oženil s Augustou, jedinou dcerou tamního barona von Gillern (?)."
  },
  "z_1804_liegnitz_giller_johann_christoph": {
   "orig": "Den 26. zu Liegnitz, Joh. Christoph Freyhr. v. Gillern, Erbherr auf Kulmikau bey Steinau, an Entkräftung, 52 Jahr 1 Monat alt.",

@@ -2771,7 +2771,7 @@
     "svazek": "goldberg_katolicke_krty_1822_1833",
     "strana": "snímek 51, položka č. 27, třetí zápis",
     "odkaz": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/e732a9a1cd333888868f209afb13066d19eb971b9e10f21722fa5849fe3d0030",
-    "pozn": "Katolická matrika. Oswald byl v úmrtním zápisu z roku 1897 uveden jako evangelík. Zkratka mezi oběma lehnickými jmény je nejistá. K záznamu byl doplněn výřez z originálu.",
+    "pozn": "Katolická matrika. Oswald byl v úmrtním zápisu z roku 1897 uveden jako evangelík. Zkratka mezi oběma lehnickými jmény je nejistá. Pozdější přípis na pravé straně uvádí „1854 verheiratet“. K záznamu byl doplněn výřez z originálu.",
     "shrnuti": "Friedrich Benno Alexander Wilhelm Oswald se narodil v Goldbergu 17. 9. 1828 v půl jedenácté dopoledne a farář Schramm jej pokřtil 9. 10. 1828. Otec svobodný pán Moritz Eduard Alexander von Giller byl majitelem poplužního dvora. Matka je zapsána jako Henriette Dorothea rozená Hincke. U kmotrů jsou uvedeni major ve výslužbě svobodný pán von Giller a pruský poručík Carl Friedrich Wilhelm von Giller, oba z Lehnice, dále měšťan a obchodník s kůžemi Friedrich Hincke a Ernestine Ebertová."
   },
   {
@@ -6232,6 +6232,17 @@
   "svazek": "fs_liegnitz_garnison_72112",
   "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QPVB-1L9J",
   "pozn": "Přečten index evangelické posádkové matriky. Snímky filmu jsou v prohlížeči uzamčené, výřez chybí. Rodné jméno von Rochow pochází ze starší rešerše."
+ },
+ {
+  "klic": "o_1804_kulmikau_gillern_auguste_hayn",
+  "druh": "O",
+  "datum": "28. 5. 1804",
+  "nazev": "Sňatek Augusty von Gillern s lékařem Haynem v Kulmikau (zpráva v tisku)",
+  "shrnuti": "V Kulmikau se lékař a veřejný porodník z Lehnice Hayn oženil s Augustou, dcerou zdejšího barona. Jméno držitele Johanna Christopha von Gillern dokládá oddělené úmrtní oznámení z června. Ztotožnění nevěsty s paní von Hayn, sestrou Leopolda, podporuje zpráva o pozůstalých z roku 1809.",
+  "strana": "s. 563, Heiraten, Im Mai, PDF sn. 71",
+  "svazek": "tisk_provinzialblaetter_1804_06",
+  "odkaz": "https://sbc.org.pl/Content/11142/PDF/i4002-1804-06-0001.pdf#page=71",
+  "pozn": "Přečtena digitální textová vrstva a srovnán rejstříkový přepis s podobou Gillern. OCR čte otcovo příjmení jako Gülten. Obraz strany nebylo možné načíst, výřez a přímé ověření hláskování zatím chybějí."
  },
  {
   "klic": "z_1804_liegnitz_giller_johann_christoph",

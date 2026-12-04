@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Nezařazení, Oswald a Auguste (č. 1618–1623)
+
+- **Oswald.** Okraj křestního zápisu uvádí sňatek roku 1854. V sedmi katolických oddavkách Goldbergu tohoto roku není. Dál hledat místo svatby s Marií Lutze podle Dobberphulu z Gothy a Altwasseru. Rodiče Moritze zatím neznáme.
+- **Kulmikau.** Oznámení sňatku z 28. 5. 1804 dalo paní Haynové jméno Auguste. S dalšími dvěma dobovými zprávami silně spojuje Augustu i Leopolda s Johannem Christophem z Kulmikau.
+- **Úklid.** Varianty Glier, Gellert a Gellerle a karty dvou bezejmenných marklowických synů byly odstraněny ze schématu. Ověření Clothildy v únorových pohřbech v Bytomi bez nálezu. [Rozsah, prameny a pokračování](badani/2026-12-04-nezarazeni-oswald-a-kulmikau/README.md)
+
 ## ★ 4. 12. 2026 – Starší držitel Drothütten a kupec roku 1680 (č. 1597–1606)
 
 - **Karlovec a urbáře.** Roku 1652 je „Michel Firle von der Drathütten“. Ve výpisu z urbáře 1664 je u něj pozdější přípis „Michel Mauer“. Firleho jmenuje i karlovecká smlouva z 18. 7. 1667, kde je svědkem. Přípis z roku 1682 zachycuje dávky Drathütte.

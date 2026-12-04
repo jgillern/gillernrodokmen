@@ -1111,152 +1111,131 @@
     }
   ],
   "profily": {
-    "merten_glier_medlice": {
-      "jmeno": "Merten Glier",
-      "krest": "Merten",
-      "roky": "doložen 1633, † do 26. 1. 1674",
+    "oswald_goldberg": {
+      "jmeno": "Oswald svobodný pán z Gillernů",
+      "krest": "Friedrich Benno Alexander Wilhelm Oswald",
+      "roky": "* 17. 9. 1828 Goldberg – † 7. 5. 1897 Bydhošť",
       "stav": "doc",
-      "vazba": "Držitel zahradnického domku v Medlicích, otec Andrese.",
+      "vazba": "Syn Moritze Eduarda Alexandra von Giller a Henrietty Dorothey rozené Hincke. Napojení Moritzovy rodiny na hlavní kmen zůstává otevřené.",
       "fakta": [
-        "Přehled držby klade jeho koupi domku po Mertenu Drechslerovi do 1. 4. 1633. Doložka z 26. 1. 1674 podle Mertenovy závěti jmenuje jeho syna Andrese jako nástupce.",
-        "Sirotčí kniha jmenuje při tomto převodu i Andresovu sestru Marinu, která měla dostat polovinu ocenění domku."
+        "Narozen 17. 9. 1828 v Goldbergu (Złotoryja), katolicky pokřtěn 9. 10. 1828. Matrika jmenuje oba rodiče, poručíka Carla Friedricha Wilhelma von Giller a majora ve výslužbě von Giller z Lehnice.",
+        "Později evangelík, penzista s bydlištěm ve Štětíně. Zemřel 7. 5. 1897 v Bydhošti. Úmrtí ohlásil syn Arthur.",
+        "Pozdější přípis u křtu uvádí „1854 verheiratet“. Rodopisný lexikon uvádí jako manželku Marii Lutze.",
+        "Manželka Marie rozená Lutze (1829–1877). Gotha uvádí děti Arthura a Olgu. Kristiána z Koryčan označuje za Oswaldova praděda, mezilehlé generace neuvádí."
       ],
       "zaznamy": [
-        "j_1691_medlice_andres_glier_vdova"
-      ],
-      "zdroje": [
-        {
-          "nazev": "Medlice, sirotčí kniha inv. 26, fol. 90r, 26. 1. 1674",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-6H3Z?i=84&groupId=1918632&lang=en"
-        }
-      ],
-      "vztahy": [
-        {
-          "vztah": "syn",
-          "profil": "andres_glier_medlice"
-        }
-      ]
-    },
-    "andres_glier_medlice": {
-      "jmeno": "Andres Glier",
-      "krest": "Andres",
-      "roky": "doložen 1674, † před 1. 12. 1691",
-      "stav": "doc",
-      "vazba": "Syn Mertena Gliera z Medlic. Manžel Dorothey.",
-      "fakta": [
-        "Dne 26. 1. 1674 převzal podle otcovy závěti zahradnický domek v Medlicích.",
-        "Dne 1. 12. 1691 prodala jeho vdova Dorothea domek Heinrichu Orligovi za 31 tolarů."
-      ],
-      "zaznamy": [
-        "j_1691_medlice_andres_glier_vdova"
+        "n_1828_goldberg_giller_oswald",
+        "z_1897_gillern_oswald",
+        "j_1884_gotha_gillern_oswald_olga"
       ],
       "vztahy": [
         {
           "vztah": "otec",
-          "profil": "merten_glier_medlice"
-        }
-      ]
-    },
-    "andreas_gellert_moravice": {
-      "jmeno": "Andreas Gellert (Giller)",
-      "krest": "Andreas",
-      "roky": "doložen 1692 a 1702",
-      "stav": "doc",
-      "vazba": "Zahradník a správce kostelního majetku v Moravici, otec Hanse.",
-      "fakta": [
-        "V Moravici je 13. a 15. 1. 1692 kmotrem Mathese Richtera a Susanny Rabové, s označením „Kirch Vatter“.",
-        "Oddavky jeho syna Hanse s Mariannou mají v moravické matrice tvar příjmení Gellerle a v kunčické matrice Giller."
-      ],
-      "zaznamy": [
-        "n_1692_moravice_richter_mathes",
-        "n_1692_moravice_rab_susanna"
-      ],
-      "zdroje": [
-        {
-          "nazev": "Moravice, oddavky 1702, sn. 178",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98L-H?i=177&groupId=1804263&lang=en"
+          "profil": "moritz_eduard"
         },
         {
-          "nazev": "Hořejší Kunčice, oddavky 1702, sn. 13",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9M7-B94M-G?i=12&groupId=1804263&lang=en"
-        }
-      ],
-      "vztahy": [
-        {
           "vztah": "syn",
-          "profil": "hans_gellerle_moravice"
+          "profil": "arthur_gillern"
+        },
+        {
+          "vztah": "dcera podle Gothy",
+          "profil": "olga_gillern"
         }
       ]
     },
-    "hans_gellerle_moravice": {
-      "jmeno": "Hans Gellerle (Giller)",
-      "krest": "Hans",
-      "roky": "× 1702, pravděpodobně doložen 1706",
-      "stav": "doc",
-      "vazba": "Syn moravického zahradníka a správce kostelního majetku Andrease.",
+    "arthur_gillern": {
+      "jmeno": "Arthur z Gillernů",
+      "krest": "Arthur Robert Ludwig Alexander",
+      "roky": "* 4. 4. 1855 Altwasser (Kr. Glogau) – † 4. 5. 1916 Berlín",
+      "stav": "lit",
+      "vazba": "Syn Oswalda svobodného pána z Gillernů a Marie rozené Lutze.",
       "fakta": [
-        "Roku 1702 se oženil s Mariannou z Kerhartic. Jeho otce uvádějí oba zápisy o sňatku, moravický i kunčický.",
-        "Dne 25. 12. 1706 byl v Moravici pochován sedmidenní Thomas, syn zdejšího správce kostelního majetku Hanse Gelerta. Shoda obce a jména podporuje ztotožnění otce se ženichem z roku 1702. Funkci kostelního správce v Moravici zastával dříve také Andreas."
+        "Poznaňská pobytová karta potvrzuje narození 4. 4. 1855 v Altwasseru u Hlohova a uvádí manželku Annu Strobellovou.",
+        "Sňatek připadá podle literatury na 30. 3. 1882 v Berlíně. Arthur roku 1897 ohlásil úmrtí otce v Bydhošti.",
+        "Pruský generálporučík, zemřel 4. 5. 1916 v Berlíně."
       ],
       "zaznamy": [
-        "z_1706_moravice_gellert_thomas_syna_hanse"
-      ],
-      "zdroje": [
-        {
-          "nazev": "Moravice, oddavky 1702, sn. 178",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98L-H?i=177&groupId=1804263&lang=en"
-        }
+        "j_1882_poznan_gillern_arthur_karta",
+        "z_1897_gillern_oswald",
+        "j_1884_gotha_gillern_oswald_olga"
       ],
       "vztahy": [
         {
           "vztah": "otec",
-          "profil": "andreas_gellert_moravice"
+          "profil": "oswald_goldberg"
+        },
+        {
+          "vztah": "syn",
+          "profil": "arnulf"
         }
-      ]
-    },
-    "eva_gellert_moravice": {
-      "jmeno": "Eva Gellertová",
-      "krest": "Eva",
-      "roky": "doložena 1688–1692",
-      "stav": "doc",
-      "vazba": "Kmotra v Moravici. Označení „Kirch Vatterin“ podporuje možnost, že byla manželkou Andrease Gellerta.",
-      "fakta": [
-        "Dne 17. 8. 1688 byla kmotrou pokřtěné Rosiny. Stejné jméno s funkcí má také na sn. 22r a 25l v roce 1688 a na sn. 37r dne 3. 1. 1692."
-      ],
-      "zaznamy": [
-        "n_1688_moravice_rosina_kmotra_gellert"
       ],
       "zdroje": [
         {
-          "nazev": "Moravice, křty 1692, sn. 37r, č. 1",
-          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y98P-R?lang=en&i=36&groupId=1804263"
+          "nazev": "Přehled k Arthurovi a Anně Strobellové",
+          "odkaz": "https://stammreihen.de/?people=I855404G"
         }
       ]
     },
-    "thomas_gellert_moravice": {
-      "jmeno": "Thomas Gellert",
-      "krest": "Thomas",
-      "roky": "doložen v lednu 1700",
-      "stav": "doc",
-      "vazba": "Zahradník z Moravice. Vztah k Andreasovi Gellertovi zůstává otevřený.",
+    "olga_gillern": {
+      "jmeno": "Olga Josefine Marie Margarethe von Gillern",
+      "krest": "Olga Josefine Marie Margarethe",
+      "roky": "* 10. 4. 1858 podle Gothy",
+      "stav": "lit",
+      "vazba": "Podle Gothy 1884 dcera Oswalda von Gillern a Marie rozené Lutze.",
       "fakta": [
-        "Dne 28. 1. 1700 byla v Moravici pohřbena jeho v nouzi pokřtěná dcera. Matrika neudává jméno dívky ani matky."
+        "Podle Gothy se narodila 10. 4. 1858. V době vydání ročenky byla provdaná za Arthura Ackermanna, pruského nadporučíka polního dělostřeleckého pluku č. 11."
       ],
       "zaznamy": [
-        "z_1700_moravice_gellert_dcera_thomase"
+        "j_1884_gotha_gillern_oswald_olga"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec podle Gothy",
+          "profil": "oswald_goldberg"
+        },
+        {
+          "vztah": "bratr podle Gothy",
+          "profil": "arthur_gillern"
+        }
       ]
     },
-    "paul_glier_medlice": {
-      "jmeno": "Paul Glier",
-      "krest": "Paul",
-      "roky": "doložen 30. 11. 1650",
-      "stav": "doc",
-      "vazba": "Přísežný v Medlicích. Příbuznost s Christophem Gillerem z Hořejších Kunčic zůstává otevřená.",
+    "sophie_ernestine_liegnitz_1797": {
+      "jmeno": "Sophie Ernestine Friederike Gillern",
+      "krest": "Sophie Ernestine Friederike",
+      "roky": "* 6. 3. 1797, křest 7. 3. Lehnice",
+      "stav": "prob",
+      "vazba": "Podle křestního rejstříku dcera Friedricha Wilhelma von Gillern a Mariany.",
       "fakta": [
-        "Dne 30. 11. 1650 vystupoval s Mertenem Schneiderem mezi přísežnými z Medlic při jednání o nároku Michela Schmida z Kunčic a jeho ženy Cathariny."
+        "Narodila se 6. 3. 1797 a podle rejstříku lehnické posádkové matriky byla pokřtěna 7. 3. 1797. Rejstřík uvádí matku jako „Ama. Mariana“. Původní zápis ještě nebyl ověřen.",
+        "Totožnost se Sophií provdanou za poručíka von König roku 1818 zůstává otevřená."
       ],
       "zaznamy": [
-        "j_1650_medlice_paul_glier_prisezny"
+        "n_1797_liegnitz_gillern_sophie_ernestine_friederike"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec podle křestního rejstříku",
+          "profil": "friedrich_wilhelm_liegnitz"
+        }
+      ]
+    },
+    "johannes_carolus_giller_kladskych": {
+      "jmeno": "Johannes Carolus Petrus Giller",
+      "krest": "Johannes Carolus Petrus",
+      "roky": "* 13. 8. 1778, křest 15. 8.",
+      "stav": "prob",
+      "vazba": "Podle křestního rejstříku syn Johanna Christopha barona von Giller a Johanny Wihanin.",
+      "fakta": [
+        "Podle rejstříku katolické farnosti Kladsko se narodil 13. 8. 1778 a byl pokřtěn 15. 8. 1778. Totožnost otce s držitelem Kulmikau zůstává otevřená."
+      ],
+      "zaznamy": [
+        "n_1778_glatz_giller_johannes_carolus_petrus"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec podle křestního rejstříku",
+          "profil": "giller_wihan_kladskych_1778"
+        }
       ]
     },
     "michel_giller_grebocice_1723": {
@@ -2035,8 +2014,9 @@
       "fakta": [
         "Carl Friedrich Wilhelm von Gillern se 15. 10. 1817 oženil s von Königovou ve Vratislavi. Je pravděpodobně totožný s lehnickým poručíkem z Oswaldova křtu. Samostatný profil sleduje jeho matriční a vojenské stopy.",
         "V katolické matrice Hochkirchu je v Rettkau v letech 1750–1754 doloženo pět dětí Marie Franciscy rozené hraběnky von Osteschau. Nově Ernst Wilhelm (28. 5. 1753) a Leopold Antonius (30. 5. 1754). Leopoldův zápis výslovně jmenuje Franze Josepha a rok 1753 přesně potvrzuje kmotrovství koryčanského páru.",
-        "Gotha 1884 označuje Kristiána Matyáše Antonína z Koryčan za Oswaldova praděda, dvě mezilehlé generace nejmenuje. Kristiánův dosud doložený syn Carl zemřel jako dítě. Oswaldův křest v Goldbergu uvádí dva Gillerny z Lehnice včetně poručíka Carla Friedricha Wilhelma. Rodiče Moritze Eduarda Alexandra zatím nejsou přímo doloženi.",
+        "Gotha 1884 označuje Kristiána Matyáše Antonína z Koryčan za Oswaldova praděda, dvě mezilehlé generace nejmenuje. Kristiánův dosud doložený syn Carl zemřel jako dítě. Oswaldův křest v Goldbergu jmenuje v rubrice kmotrů dva Gillerny z Lehnice včetně poručíka Carla Friedricha Wilhelma. Zkratka mezi jmény může určovat, kdo koho zastupoval. Rodiče Moritze Eduarda Alexandra zatím nejsou přímo doloženi.",
         "Oswald svobodný pán z Gillernů se narodil 17. 9. 1828 v Goldbergu ve Slezsku a byl tam 9. 10. 1828 katolicky pokřtěn. Matrika jmenuje rodiče, svobodného pána Moritze Eduarda Alexandra von Giller, majitele poplužního dvora, a Henriettu Dorotheu rozenou Hincke. Oswald později žil jako penzista ve Štětíně a zemřel 7. 5. 1897 v Bydhošti, kde je uveden jako evangelík. Byl ženatý s Marií rozenou Lutze (1829–1877).",
+        "Pozdější přípis u křtu uvádí „1854 verheiratet“. Rodopisný lexikon uvádí jako manželku Marii Lutze.",
         "V Gothě je Oswald uveden plnými jmény Friedrich Benno Alexander Wilhelm Oswald. Dobberphul v obvodu Štětína je samostatný místní údaj v závorce. Úmrtní zápis uvádí jako Oswaldovo rodiště Goldberg a jeho pozdější bydliště Štětín.",
         "Dne 9. 12. 1854 podepsal von Gillern inzerát za hospodářský úřad v Altwasseru u Hlohova. V červnu 1865 byl pro obvod zahrnující Altwasser ustanoven smírčím rozhodčím hospodářský inspektor von Gillern s bydlištěm v Groß-Gräditz. Oba záznamy jsou bez křestního jména. Shoda s Oswaldem je pravděpodobná zejména u Altwasseru, kde se narodil jeho syn Arthur [úsudek].",
         "Oswaldův syn Arthur Robert Ludwig Alexander (* 4. 4. 1855 Altwasser u Hlohova, † 4. 5. 1916 Berlín) byl pruský generálporučík. Poznaňská pobytová karta roku 1882 potvrzuje datum a místo narození Arthura a uvádí manželku Annu Strobellovou (* 15. 7. 1862 Alfeld). V Gothě je Anna uvedena plnými jmény Anna Christiane Elisabeth. Sňatek je podle druhotných zdrojů 30. 3. 1882 v Berlíně. Arthurův syn Arnulf (1884–1944) byl spolumajitelem firmy Polte v Magdeburku.",
@@ -2057,7 +2037,8 @@
         "Hugo z Gillernů alias Hugo Krüger (* 11. 1. 1829 Vratislav, † 19. 11. 1871 Berlín), tenorista berlínské dvorní opery, syn vysokého pruského důstojníka – podle Wikipedie Dominika svobodného pána z Gillernů a Henriette roz. Krüger.",
         "Georg svobodný pán z Gillernů z Vratislavi, hejtman 1. roty pomořanského mysliveckého praporu č. 2, padl 2. 12. 1870 u Champigny.",
         "V lehnické posádkové matrice 43. pěšího pluku je podle rejstříku křest Sophie Ernestine Friederike Gillern v březnu 1797. Rodiči jsou Friedrich Wilhelm a „Ama. Mariana“ Gillernovi. Christoph Eduard Carl, pokřtěný podle staršího rejstříkového nálezu 1. 2. 1796, je osobou k dalšímu ověření.",
-        "Starší rešerše jmenuje u téže dvojice Carla Friedricha Wilhelma (* 29. 6. 1793, podle rejstříku Hlohov), Christopha Eduarda Carla (křest 1. 2. 1796) a Sophii Amalii Friedericke (* 21. 4. 1798). Další rejstříkové údaje čekají na ověření proti matrikám. Carl Friedrich Wilhelm se 15. 10. 1817 oženil v Grüneiche u Vratislavi s Friederike von Koenig a 5. 1. 1834 s Emilií von Grumbkow; Eduard Heinrich Ernst von Gillern (* 1792) se 6. 7. 1832 oženil v Postupimi s Friederike von Woldeck. Rodiče Moritze Eduarda Alexandra (× 1827 Goldberg) neznáme."
+        "Starší rešerše jmenuje u téže dvojice Carla Friedricha Wilhelma (* 29. 6. 1793, podle rejstříku Hlohov), Christopha Eduarda Carla (křest 1. 2. 1796) a Sophii Amalii Friedericke (* 21. 4. 1798). Další rejstříkové údaje čekají na ověření proti matrikám. Carl Friedrich Wilhelm se 15. 10. 1817 oženil v Grüneiche u Vratislavi s Friederike von Koenig a 5. 1. 1834 s Emilií von Grumbkow; Eduard Heinrich Ernst von Gillern (* 1792) se 6. 7. 1832 oženil v Postupimi s Friederike von Woldeck. Rodiče Moritze Eduarda Alexandra (× 1827 Goldberg) neznáme.",
+        "Karl-Joseph von Gillern (1743–1793), uváděný jako pruský major a nositel řádu Pour le Mérite, zatím bez ověřeného dokladu k totožnosti a příbuznosti."
       ],
       "vztahy": [
         {
@@ -6436,13 +6417,13 @@
       "stav": "doc",
       "vazba": "Držitel Kulmikau, velmi pravděpodobně z rettkauské rodiny Josepha a Franciscy von Osteschau. Příbuznost s hlavním kmenem zůstává otevřená.",
       "fakta": [
+        "Svatba Augusty s lehnickým lékařem Haynem 28. 5. 1804 v Kulmikau dává jméno dceři zdejšího barona. Jméno držitele Johanna Christopha doplňuje jeho úmrtní oznámení z června téhož roku. Oznámení z roku 1809 jmenuje Haynovou a jejího bratra Leopolda jako pozůstalé po baronovi na Kulmikau.",
         "V témže domě a u téže matky jsou nově doloženy křty Ernsta Wilhelma roku 1753 a Leopolda Antonia roku 1754. Kmotrovství Karla Josefa a jeho manželky rozené Fellner je doložené roku 1753. U křtu Leopolda je otec výslovně Franz Joseph, stejně jako v letech 1750 a 1751.",
         "V Rettkau byl 5. 6. 1752 pokřtěn Johann Christoph Joseph Maria Ernestus Nepomucenus Nicolaus Bonifacius Antonius, syn barona Josepha von Giller a Franciscy rozené von Ostischau. Jméno, datum a rodové sídlo dobře odpovídají žákovi v Lehnici a věku držitele Kulmikau při úmrtí roku 1804. Ztotožnění je velmi pravděpodobné.",
         "Lehnická rytířská akademie eviduje v letech 1766–1769 čtrnáctiletého katolíka „Joh. Frh. v. Giller“ z „Gretgau“ v Hlohovském knížectví. Uvádí Kleistův husarský pluk č. 1. Pravděpodobně jde o Rettkau a křtěnce z roku 1752.",
         "V listopadu 1793 zemřela nejmladší dcera barona von Gillern z Kulmikau, Johanne Augustine Barbara Caroline. Otcova křestní jména chybějí. Je možné, že byla dcerou Johanna Christopha.",
         "V roce 1785 získal Kulmikau od zemského rady von Unruha svobodný pán von Gillern. Zimmermann neuvádí křestní jméno kupce.",
         "Johann Christoph byl v červnu 1804 podle dobového oznámení dědičným pánem na Kulmikau a zemřel v Lehnici ve věku 52 let a jednoho měsíce.",
-        "Roku 1809 výslovně vystupují Leopold a jeho sestra, paní von Hayn v Lehnici, jako pozůstalí po baronovi na témže statku. Jejich rodiče vyžadují přímý doklad.",
         "Rejstřík v hrabství Kladsko uvádí roku 1778 stejnojmenného barona s Johannou Wihanin. Křest jejich dítěte je konkrétní stopa k možnému dřívějšímu působišti."
       ],
       "zdroje": [
@@ -6456,6 +6437,7 @@
         }
       ],
       "zaznamy": [
+        "o_1804_kulmikau_gillern_auguste_hayn",
         "z_1804_liegnitz_giller_johann_christoph",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
         "n_1778_glatz_giller_johannes_carolus_petrus",
@@ -6464,6 +6446,16 @@
         "z_1793_kulmikau_gillern_johanne_augustine",
         "n_1753_rettkau_giller_ernst_wilhelm",
         "n_1754_rettkau_giller_leopold_antonius"
+      ],
+      "vztahy": [
+        {
+          "vztah": "velmi pravděpodobná dcera",
+          "profil": "giller_hayn_lehnice"
+        },
+        {
+          "vztah": "velmi pravděpodobný syn",
+          "profil": "leopold_kulmikau"
+        }
       ]
     },
     "giller_wihan_kladskych_1778": {
@@ -6488,8 +6480,9 @@
       "krest": "Leopold",
       "roky": "doložen 1809",
       "stav": "doc",
-      "vazba": "Bratr paní von Hayn v Lehnici, pravděpodobný syn Johanna Christopha z Kulmikau.",
+      "vazba": "Bratr Augusty von Gillern, provdané Haynové. Velmi pravděpodobně syn Johanna Christopha z Kulmikau.",
       "fakta": [
+        "Oznámení Augustina sňatku z 28. 5. 1804 výslovně jmenuje jejího otce jako barona na Kulmikau. Téhož roku zde držel statek Johann Christoph von Gillern. Tato kombinace s oznámením o obou sourozencích jako pozůstalých z roku 1809 posiluje přiřazení Leopolda k Johannovi Christophovi.",
         "Podporučík Gillern je u braniborských kyrysníků i v rukopise z dubna 1812. Téhož příjmení je rytmistr v magdeburském pluku roku 1819. Magdeburský pluk při vzniku převzal jednu eskadronu právě od braniborských kyrysníků. Křestní jméno v nových soupisech chybí.",
         "Oznamuje se předčasné zplnoletnění Leopolda roku 1809. Starší Leopold z lehnické akademie měl 21 let už roku 1775 a představuje samostatnou osobu.",
         "Druhý tisk ročenky z roku 1806 uvádí barona von Gillern jako korneta kyrysníků Gensdarmes v Berlíně. Rukopis roku 1808 vede podporučíka Gillerna u braniborských kyrysníků a jmenuje jeho předchozí útvar Gensdarmes. [úsudek] V souvislosti se jmenovitým dokladem z roku 1809 jde velmi pravděpodobně o Leopolda z Kulmikau.",
@@ -6503,29 +6496,53 @@
         }
       ],
       "zaznamy": [
+        "o_1804_kulmikau_gillern_auguste_hayn",
         "j_1812_ohlau_gillern_kyrysnik",
         "j_1819_halberstadt_gillern_rytmistr",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
         "j_1806_berlin_gillern_kornet",
         "j_1808_brandenburg_gillern_kyrysnik",
         "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "sestra",
+          "profil": "giller_hayn_lehnice"
+        },
+        {
+          "vztah": "velmi pravděpodobný otec",
+          "profil": "johann_christoph_kulmikau"
+        }
       ]
     },
     "giller_hayn_lehnice": {
-      "jmeno": "Paní Haynová, rozená von Gillern",
-      "roky": "doložena 7. 11. 1805 v Lehnici",
+      "jmeno": "Auguste von Gillern, provdaná Haynová",
+      "roky": "× 28. 5. 1804 Kulmikau",
       "stav": "doc",
-      "vazba": "Pravděpodobně paní von Hayn z oznámení v roce 1809, sestra Leopolda.",
+      "vazba": "Sestra Leopolda von Gillern. Velmi pravděpodobně dcera Johanna Christopha, dědičného pána na Kulmikau.",
       "fakta": [
-        "Obrazová kontrola tisku z roku 1809 potvrzuje příjmení „Frau v. Hayn“, stejně jako v roce 1805. Spolu s Lehnicí a rodem Gillern to silně podporuje ztotožnění. Jméno a rodiče ženy ještě vyžadují oddavky.",
-        "Žena lékaře Hayna, rozená von Gillern, měla v Lehnici 7. 11. 1805 dceru Constantii Emmu Cäsareu Augustu.",
-        "Roku 1809 byla v Lehnici paní von Hayn označena za Leopoldovu sestru a pozůstalou po baronovi z Kulmikau.",
-        "V prosinci 1823 zemřel v Lehnici lékař Hayn, 48 let. Podle města, příjmení a povolání může jít o otce dítěte z roku 1805. Konkrétní sňatek ani jméno jeho ženy zatím neznáme."
+        "Dne 28. 5. 1804 se v Kulmikau provdala za lékaře a veřejného porodníka Hayna z Lehnice. Oznámení ji uvádí jménem Auguste a označuje za dceru zdejšího barona. Otcovo křestní jméno chybí a podoba příjmení čeká na kontrolu obrazu.",
+        "Podle úmrtního oznámení zemřel necelý měsíc po svatbě Johann Christoph von Gillern, dědičný pán na témže Kulmikau. Rok 1809 dokládá paní von Hayn v Lehnici jako Leopoldovu sestru a oba jako pozůstalé po zesnulém baronovi z Kulmikau.",
+        "Dne 7. 11. 1805 se manželce lékaře Hayna, rozené von Gillern, v Lehnici narodila dcera Constantie Emma Cäsarea Augusta.",
+        "Dne 4. 12. 1823 zemřel v Lehnici lékař Hayn, 48 let. Jeho ztotožnění s Augustiným mužem podporuje město, příjmení a povolání. Křestní jméno ženicha dosud neznáme."
       ],
       "zaznamy": [
+        "o_1804_kulmikau_gillern_auguste_hayn",
+        "z_1804_liegnitz_giller_johann_christoph",
         "n_1805_liegnitz_hayn_constancie_emma",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
         "z_1823_liegnitz_hayn_lekar"
+      ],
+      "krest": "Auguste",
+      "vztahy": [
+        {
+          "vztah": "velmi pravděpodobný otec",
+          "profil": "johann_christoph_kulmikau"
+        },
+        {
+          "vztah": "bratr",
+          "profil": "leopold_kulmikau"
+        }
       ]
     },
     "sophie_liegnitz_von_koenig": {
@@ -6651,7 +6668,7 @@
         "Důstojník Gillern od 7. kyrysnického pluku je jako rytmistr veden i roku 1829, jako major se objevuje v ročence 1830. [úsudek] Lehnický major ve výslužbě z října 1828 byl spíše jiným Gillernem. Franz Leopold z Peiswitz zůstává kandidátem.",
         "Pravděpodobná totožnost Oswaldova lehnického kmotra Carla Friedricha Wilhelma s Carlem z Hlohova narozeným roku 1793 získala nezávislou oporu v lehnické školní matrice. Jejich rodiče a stupeň příbuznosti zápis neřeší.",
         "14. 11. 1827 se v Goldbergu ve Slezsku (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henriettou Dorotheou Wilhelminou Hinke.",
-        "Katolický křest z 9. 10. 1828 jmenuje Moritze Eduarda Alexandra von Giller jako Oswaldova otce a Henriettu Dorotheu rozenou Hincke jako matku. Mezi kmotry jsou uvedeni dva Gillernové z Lehnice, pruský poručík Carl Friedrich Wilhelm a major ve výslužbě bez křestního jména.",
+        "Katolický křest z 9. 10. 1828 jmenuje Moritze Eduarda Alexandra von Giller jako Oswaldova otce a Henriettu Dorotheu rozenou Hincke jako matku. Pod číslem 1 v rubrice kmotrů stojí major ve výslužbě bez křestního jména a pruský poručík Carl Friedrich Wilhelm, oba z Lehnice. Význam zkratky mezi jmény zatím není ověřen.",
         "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Křest dává přímou vazbu na osoby z lehnického okruhu, mezi nimiž je poručík shodného jména s Carlem Friedrichem Wilhelmem narozeným roku 1793 Friedrichu Wilhelmovi von Gillern a Marianě von Rochow. Rodiče Moritze Eduarda Alexandra dosud neznáme."
       ],
       "zaznamy": [
@@ -6675,8 +6692,8 @@
           "text": "Henriette Dorothea Wilhelmine Hinke"
         },
         {
-          "vztah": "dítě",
-          "text": "Oswald svobodný pán z Gillernů * 17. 9. 1828 Goldberg – † 7. 5. 1897 Bydhošť – viz profil pruské větve"
+          "vztah": "syn",
+          "profil": "oswald_goldberg"
         }
       ],
       "zdroje": [
@@ -6697,8 +6714,8 @@
       ],
       "vztahy": [
         {
-          "vztah": "otec Arthur z Gillernů (* 4. 4. 1855 Altwasser (Kr. Glogau) – † 4. 5. 1916 Berlín) – profil pruské větve",
-          "profil": "prusove"
+          "vztah": "otec",
+          "profil": "arthur_gillern"
         }
       ],
       "zdroje": [
@@ -9150,53 +9167,62 @@
         "text": null,
         "uzly": [
           {
-            "jmeno": "Merten Glier",
-            "stav": "doc",
-            "roky": "doložen 1633, † do 26. 1. 1674",
-            "pozn": "Medlický držitel domku. Převod na syna je doložen závětí.",
-            "profil": "merten_glier_medlice",
+            "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",
+            "stav": "lit",
+            "roky": "19.–20. století",
+            "pozn": "Gotha 1884 uvádí Kristiána z Koryčan jako Oswaldova praděda. Dvě mezilehlé generace dosud nejsou doložené.",
             "deti": [
               {
-                "jmeno": "Andres Glier",
+                "jmeno": "Moritz Eduard Alexander svobodný pán z Gillernů",
                 "stav": "doc",
-                "roky": "† před 1. 12. 1691",
-                "profil": "andres_glier_medlice"
+                "vazba": "prob",
+                "roky": "× 14. 11. 1827 Goldberg",
+                "pozn": "Majitel poplužního dvora v Goldbergu (Złotoryja). Oswaldův otec podle katolické křestní matriky. Rodiče Moritze Eduarda Alexandra zůstávají neznámí.",
+                "manzel": "× Henriette Dorothea Wilhelmine Hinke",
+                "deti": [
+                  {
+                    "jmeno": "Oswald svobodný pán z Gillernů",
+                    "stav": "doc",
+                    "roky": "* 17. 9. 1828 Goldberg – † 7. 5. 1897 Bydhošť",
+                    "profil": "oswald_goldberg",
+                    "deti": [
+                      {
+                        "jmeno": "Arthur z Gillernů",
+                        "stav": "lit",
+                        "roky": "* 4. 4. 1855 Altwasser (Kr. Glogau) – † 4. 5. 1916 Berlín",
+                        "pozn": "Arthur Robert Ludwig Alexander, pruský generálporučík. Narození v Altwasseru potvrzuje poznaňská pobytová karta.",
+                        "profil": "arthur_gillern",
+                        "manzel": "× Anna Christiane Elisabeth Strobell (1862–1894)",
+                        "vazba": "doc",
+                        "deti": [
+                          {
+                            "jmeno": "Arnulf svobodný pán z Gillernů",
+                            "stav": "lit",
+                            "vazba": "lit",
+                            "roky": "* 23. 2. 1884 Berlín – † 15. 1. 1944 Magdeburg",
+                            "pozn": "spolumajitel zbrojovky Polte v Magdeburku",
+                            "profil": "arnulf"
+                          }
+                        ]
+                      },
+                      {
+                        "jmeno": "Olga Josefine Marie Margarethe von Gillern",
+                        "stav": "lit",
+                        "vazba": "lit",
+                        "roky": "* 10. 4. 1858 podle Gothy",
+                        "manzel": "× Arthur Ackermann, pruský nadporučík",
+                        "profil": "olga_gillern"
+                      }
+                    ],
+                    "vazba": "doc",
+                    "manzel": "× Marie Lutze (1829–1877)",
+                    "pozn": "Friedrich Benno Alexander Wilhelm Oswald. Evangelík, později penzista ve Štětíně."
+                  }
+                ],
+                "profil": "moritz_eduard"
               }
-            ]
-          },
-          {
-            "jmeno": "Andreas Gellert (Giller)",
-            "stav": "doc",
-            "roky": "doložen 1692 a 1702",
-            "pozn": "Správce kostelního majetku v Moravici.",
-            "profil": "andreas_gellert_moravice",
-            "deti": [
-              {
-                "jmeno": "Hans Gellerle (Giller)",
-                "stav": "doc",
-                "roky": "× 1702",
-                "profil": "hans_gellerle_moravice"
-              }
-            ]
-          },
-          {
-            "jmeno": "Eva Gellertová",
-            "stav": "doc",
-            "roky": "doložena 1688–1692",
-            "profil": "eva_gellert_moravice"
-          },
-          {
-            "jmeno": "Thomas Gellert",
-            "stav": "doc",
-            "roky": "doložen v lednu 1700",
-            "profil": "thomas_gellert_moravice"
-          },
-          {
-            "jmeno": "Paul Glier",
-            "stav": "doc",
-            "roky": "doložen 30. 11. 1650",
-            "pozn": "Medlický přísežný při vypořádání jmenovitého nároku kunčického držitele. Příbuznost s Christophem Gillerem zůstává otevřená.",
-            "profil": "paul_glier_medlice"
+            ],
+            "profil": "prusove"
           },
           {
             "jmeno": "Michel Giller",
@@ -9268,23 +9294,7 @@
             "stav": "doc",
             "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
             "pozn": "Manželka vládního sekretáře a nadporučíka ve výslužbě Arnolda. Rodiče dosud neurčeni.",
-            "profil": "caroline_auguste_gillern_arnold",
-            "deti": [
-              {
-                "jmeno": "Clara Emilie Leopold. Arnoldová",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "* 17. 5. 1825 Vratislav",
-                "profil": "clara_emilie_leopold_arnold"
-              }
-            ]
-          },
-          {
-            "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
-            "stav": "doc",
-            "roky": "doložena 21. 3. 1820 v Otmuchově",
-            "pozn": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dcery neznámá.",
-            "profil": "woyciechowsky_gillern_otmuchow"
+            "profil": "caroline_auguste_gillern_arnold"
           },
           {
             "jmeno": "Eleonore Gillernová",
@@ -9307,16 +9317,7 @@
             "roky": "× 20. 1. 1818 Lehnice",
             "manzel": "Poručík von König",
             "pozn": "Otec byl major von Gillern. Pravděpodobná dcera Adelgunde se narodila roku 1821 v Lehnici.",
-            "profil": "sophie_liegnitz_von_koenig",
-            "deti": [
-              {
-                "jmeno": "Adelgunde Christiane Mathilde Emilie Ottilie von König",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "* 23. 10. 1821 Lehnice",
-                "profil": "adelgunde_von_koenig_liegnitz"
-              }
-            ]
+            "profil": "sophie_liegnitz_von_koenig"
           },
           {
             "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
@@ -9324,95 +9325,21 @@
             "roky": "× 30. 6. 1818 Rosnochau",
             "manzel": "Charlotte von Winkler",
             "pozn": "Baron poručík. Domácnost v Horních Marklowicích je doložená v letech 1819 a 1823.",
-            "profil": "joseph_rosnochau_marklowice",
-            "deti": [
-              {
-                "jmeno": "Nejmenovaný syn von Gillern",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "* 4. 6. 1819 Horní Marklowice",
-                "profil": "joseph_rosnochau_marklowice"
-              },
-              {
-                "jmeno": "Nejmenovaný syn von Gillern",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "* 19. 5. 1823 Horní Marklowice",
-                "profil": "joseph_rosnochau_marklowice"
-              }
-            ]
+            "profil": "joseph_rosnochau_marklowice"
           },
           {
-            "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",
-            "stav": "lit",
-            "roky": "19.–20. století",
-            "pozn": "napojení na slezský rod nejisté – Gotha 1884 je odvozuje od Kristiána z Koryčan",
-            "deti": [
-              {
-                "jmeno": "Moritz Eduard Alexander svobodný pán z Gillernů",
-                "stav": "doc",
-                "vazba": "prob",
-                "roky": "× 14. 11. 1827 Goldberg",
-                "pozn": "Majitel poplužního dvora v Goldbergu (Złotoryja). Oswaldův otec podle katolické křestní matriky. Rodiče Moritze Eduarda Alexandra zůstávají neznámí.",
-                "manzel": "× Henriette Dorothea Wilhelmine Hinke",
-                "deti": [
-                  {
-                    "jmeno": "Oswald svobodný pán z Gillernů",
-                    "stav": "doc",
-                    "roky": "* 17. 9. 1828 Goldberg – † 7. 5. 1897 Bydhošť",
-                    "profil": "prusove",
-                    "deti": [
-                      {
-                        "jmeno": "Arthur z Gillernů",
-                        "stav": "lit",
-                        "roky": "* 4. 4. 1855 Altwasser (Kr. Glogau) – † 4. 5. 1916 Berlín",
-                        "pozn": "Arthur Robert Ludwig Alexander, pruský generálporučík. Narození v Altwasseru potvrzuje poznaňská pobytová karta.",
-                        "profil": "prusove",
-                        "manzel": "× Anna Christiane Elisabeth Strobell (1862–1894)",
-                        "vazba": "doc",
-                        "deti": [
-                          {
-                            "jmeno": "Arnulf svobodný pán z Gillernů",
-                            "stav": "lit",
-                            "vazba": "lit",
-                            "roky": "* 23. 2. 1884 Berlín – † 15. 1. 1944 Magdeburg",
-                            "pozn": "spolumajitel zbrojovky Polte v Magdeburku",
-                            "profil": "arnulf"
-                          }
-                        ]
-                      },
-                      {
-                        "jmeno": "Olga Josefine Marie Margarethe von Gillern",
-                        "stav": "lit",
-                        "vazba": "lit",
-                        "roky": "* 10. 4. 1858 podle Gothy",
-                        "manzel": "× Arthur Ackermann, pruský nadporučík",
-                        "profil": "prusove"
-                      }
-                    ],
-                    "vazba": "prob",
-                    "manzel": "× Marie Lutze (1829–1877)",
-                    "pozn": "Friedrich Benno Alexander Wilhelm Oswald. Evangelík, později penzista ve Štětíně."
-                  }
-                ],
-                "profil": "moritz_eduard"
-              }
-            ],
-            "profil": "prusove"
+            "jmeno": "Carl von Giller z Lehnicka",
+            "roky": "asi 1697/1698, doložen 1715–1717",
+            "stav": "doc",
+            "profil": "carl_lehnice_1715",
+            "pozn": "Zatím nezařazený student lehnické rytířské akademie."
           },
           {
-           "jmeno": "Carl von Giller z Lehnicka",
-           "roky": "asi 1697/1698, doložen 1715–1717",
-           "stav": "doc",
-           "profil": "carl_lehnice_1715",
-           "pozn": "Zatím nezařazený student lehnické rytířské akademie."
-          },
-          {
-           "jmeno": "Leopold Antonius svobodný pán von Giller z Rettkau",
-           "roky": "křest 30. 5. 1754; pravděpodobně 1775–1778 na lehnické akademii",
-           "stav": "doc",
-           "profil": "leopold_rettkau_1775",
-           "pozn": "Syn Franze Josepha a Marie Franciscy rozené von Osteschau. Shoda s lehnickým žákem je velmi silná."
+            "jmeno": "Leopold Antonius svobodný pán von Giller z Rettkau",
+            "roky": "křest 30. 5. 1754; pravděpodobně 1775–1778 na lehnické akademii",
+            "stav": "doc",
+            "profil": "leopold_rettkau_1775",
+            "pozn": "Syn Franze Josepha a Marie Franciscy rozené von Osteschau. Shoda s lehnickým žákem je velmi silná."
           },
           {
             "jmeno": "Ernst Wilhelm svobodný pán von Giller z Rettkau",
@@ -9430,17 +9357,17 @@
             "pozn": "Ignaz byl sedlák. Barbara je jako vdova uvedena u dimise 19. 10. 1788."
           },
           {
-           "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
-           "roky": "asi červen 1790 – † 3. 11. 1793",
-           "stav": "doc",
-           "profil": "johanne_augustine_kulmikau",
-           "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804."
+            "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
+            "roky": "asi červen 1790 – † 3. 11. 1793",
+            "stav": "doc",
+            "profil": "johanne_augustine_kulmikau",
+            "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804."
           },
           {
             "jmeno": "Johann Christoph svobodný pán von Giller (Kulmikau)",
             "stav": "doc",
             "roky": "křest pravděpodobně 5. 6. 1752 Hochkirch – † 26. 6. 1804 Lehnice",
-            "pozn": "Velmi pravděpodobně pocházel z Rettkau, syn Josepha von Giller a Franciscy von Osteschau. Sňatek nebo pozůstalost mají potvrdit totožnost i vztah k Leopoldovi a paní Haynové.",
+            "pozn": "Dědičný pán na Kulmikau. Dobová oznámení silně spojují s jeho domácností Augustu a Leopolda. Jeho vlastní původ v Rettkau zůstává pravděpodobný.",
             "profil": "johann_christoph_kulmikau",
             "deti": [
               {
@@ -9451,22 +9378,12 @@
                 "profil": "leopold_kulmikau"
               },
               {
-                "jmeno": "Paní Haynová, rozená von Gillern",
+                "jmeno": "Auguste von Gillern, provdaná Haynová",
                 "stav": "doc",
                 "vazba": "prob",
-                "roky": "doložena 1805 v Lehnici",
+                "roky": "× 28. 5. 1804 Kulmikau",
                 "profil": "giller_hayn_lehnice",
-                "pozn": "Pravděpodobně Leopoldova sestra uvedená roku 1809 jako paní von Hayn v Lehnici.",
-                "manzel": "× lékař Hayn",
-                "deti": [
-                  {
-                    "jmeno": "Constantie Emma Cäsarea Augusta Haynová",
-                    "stav": "doc",
-                    "vazba": "doc",
-                    "roky": "* 7. 11. 1805 Lehnice",
-                    "profil": "giller_hayn_lehnice"
-                  }
-                ]
+                "manzel": "lékař Hayn z Lehnice"
               }
             ]
           },
@@ -9483,7 +9400,7 @@
                 "stav": "prob",
                 "vazba": "prob",
                 "roky": "* 13. 8. 1778, křest 15. 8.",
-                "profil": "giller_wihan_kladskych_1778"
+                "profil": "johannes_carolus_giller_kladskych"
               }
             ]
           },
@@ -9500,7 +9417,7 @@
                 "stav": "prob",
                 "vazba": "prob",
                 "roky": "* 6. 3. 1797, křest 7. 3. Lehnice",
-                "profil": "friedrich_wilhelm_liegnitz"
+                "profil": "sophie_ernestine_liegnitz_1797"
               },
               {
                 "jmeno": "Sophie Amal. Fridr. von Gillern",
@@ -9544,13 +9461,7 @@
             "profil": "dominika_rettkau"
           },
           {
-            "jmeno": "Pruští Gillernové 18.–20. století",
-            "stav": "lit",
-            "pozn": "Major Karl-Joseph (1743–1793, zatím bez ověřeného dokladu), tenorista Hugo von Gillern alias Hugo Krüger (* 11. 1. 1829 Vratislav, † 1871 Berlín), kapitán Georg svobodný pán z Gillernů z Vratislavi (padl 2. 12. 1870 u Champigny), Max von Gillern (* 12. 10. 1858 Vratislav). Jejich přesné napojení zůstává otevřené.",
-            "profil": "prusove"
-          },
-          {
-            "jmeno": "Vídeňská větev",
+            "jmeno": "Vídeňští Gillernové",
             "stav": "lit",
             "roky": "19.–20. století",
             "pozn": "Chemik Karl Gillern (1895–1971), rodiče zatím neurčeni.",

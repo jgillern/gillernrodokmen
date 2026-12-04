@@ -1155,7 +1155,8 @@
       "vazba": "Syn Oswalda svobodného pána z Gillernů a Marie rozené Lutze.",
       "fakta": [
         "Poznaňská pobytová karta potvrzuje narození 4. 4. 1855 v Altwasseru u Hlohova a uvádí manželku Annu Strobellovou.",
-        "Sňatek připadá podle literatury na 30. 3. 1882 v Berlíně. Arthur roku 1897 ohlásil úmrtí otce v Bydhošti.",
+        "Literatura klade sňatek na 30. 3. 1882 do Berlína. Poznaňská pobytová karta uvádí 6. 5. 1882 příjezd manželů z Alfeldu, odkud Anna pocházela.",
+        "Arthur roku 1897 ohlásil úmrtí otce v Bydhošti.",
         "Pruský generálporučík, zemřel 4. 5. 1916 v Berlíně."
       ],
       "zaznamy": [
@@ -2043,7 +2044,7 @@
         "Franz Joseph von Giller a Franziska rozená von Osteschau nechali v Rettkau 21. 3. 1751 pokřtít syna jmény Carolus Josephus Maria Nicolaus Franciscus Ignatius Joachimus. Velmi pravděpodobně jde o devatenáctiletého katolíka Carla Josepha z Rettkau, zapsaného roku 1770 na rytířskou akademii v Lehnici.",
         "Carl Joseph svobodný pán z Gillernů († 1824 Ober-Glogau), × 1785 Antonia von Nerlich, pán na Polnisch-Gandau. Dobové oznámení z roku 1804 jmenuje držitelem Kulmikau Johanna Christopha von Giller.",
         "Hugo z Gillernů alias Hugo Krüger (* 11. 1. 1829 Vratislav, † 19. 11. 1871 Berlín), tenorista berlínské dvorní opery, syn vysokého pruského důstojníka – podle Wikipedie Dominika svobodného pána z Gillernů a Henriette roz. Krüger.",
-        "Georg svobodný pán z Gillernů z Vratislavi, hejtman 1. roty pomořanského mysliveckého praporu č. 2, padl 2. 12. 1870 u Champigny. Původ lze ověřovat v polních matrikách GStA PK VIII. HA MKB 2412 (s. 85–97) a 2413 (s. 107–122). Zatím je ověřen katalog obou svazků.",
+        "Úřední ztrátová listina jmenuje Georga svobodného pána von Gillern „z Vratislavi“, hejtmana 1. roty 2. pomořanského praporu myslivců, padlého 2. 12. 1870 u Champigny. Služební ročenka zachycuje jeho rotu v Greifswaldu již roku 1869. Rodiče zůstávají otevření.",
         "V lehnické posádkové matrice 43. pěšího pluku je podle rejstříku křest Sophie Ernestine Friederike Gillern v březnu 1797. Rodiči jsou Friedrich Wilhelm a „Ama. Mariana“ Gillernovi. Christoph Eduard Carl, pokřtěný podle staršího rejstříkového nálezu 1. 2. 1796, je osobou k dalšímu ověření.",
         "Starší rešerše jmenuje u téže dvojice Carla Friedricha Wilhelma (* 29. 6. 1793, podle rejstříku Hlohov), Christopha Eduarda Carla (křest 1. 2. 1796) a Sophii Amalii Friedericke (* 21. 4. 1798). Další rejstříkové údaje čekají na ověření proti matrikám. Carl Friedrich Wilhelm se 15. 10. 1817 oženil v Grüneiche u Vratislavi s Friederike von Koenig a 5. 1. 1834 s Emilií von Grumbkow; Eduard Heinrich Ernst von Gillern (* 1792) se 6. 7. 1832 oženil v Postupimi s Friederike von Woldeck. Rodiče Moritze Eduarda Alexandra (× 1827 Goldberg) neznáme.",
         "Karl-Joseph von Gillern (1743–1793), uváděný jako pruský major a nositel řádu Pour le Mérite, zatím bez ověřeného dokladu k totožnosti a příbuznosti."
@@ -7932,7 +7933,7 @@
       "fakta": [
         "Dobový tisk v prosinci 1847 ohlásil jmenování kapitána barona von Gillern od 6. oddílu myslivců velitelem 8. oddílu. Výslovně připomněl, že dříve velel rotě u 5. oddílu.",
         "Pruská ročenka z roku 1852 uvádí majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru. Ročenka 1853 potvrzuje jeho přesun k 6. praporu ve Vratislavi. [úsudek] Křestní jméno do této řady doplňuje soupis velitelů 6. praporu u roku 1853.",
-        "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854.",
+        "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854. Ročenka 1855 uvádí odchod dosavadního velitele s penzí a s uniformou 8. praporu.",
         "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí."
       ],
       "zdroje": [
@@ -7951,7 +7952,8 @@
         "j_1847_wetzlar_gillern_velitel",
         "j_1852_wetzlar_gillern_major",
         "j_1853_breslau_gillern_major",
-        "j_1853_wetzlar_gillern_preveleni"
+        "j_1853_wetzlar_gillern_preveleni",
+        "j_1855_breslau_gillern_penze"
       ],
       "vztahy": [
         {
@@ -7962,6 +7964,140 @@
           "vztah": "syn podle životopisu",
           "profil": "hugo_gillern_kruger"
         }
+      ]
+    },
+    "georg_gillern_champigny": {
+      "jmeno": "Georg svobodný pán von Gillern",
+      "krest": "Georg",
+      "roky": "1869 Greifswald – † 2. 12. 1870 Champigny",
+      "stav": "lit",
+      "vazba": "Pruský hejtman uváděný z Vratislavi. Jeho rodiče zatím neznáme.",
+      "fakta": [
+        "Pruská ročenka 1869 uvádí svobodného pána von Gillern jako hejtmana u 1. roty 2. pomořanského praporu myslivců s posádkou v Greifswaldu.",
+        "Úřední ztrátová listina jmenuje plným jménem Georga svobodného pána von Gillern z Vratislavi u stejné roty a praporu. Dne 2. 12. 1870 padl v boji u Champigny."
+      ],
+      "zaznamy": [
+        "j_1869_greifswald_gillern_hejtman",
+        "z_1870_champigny_gillern_georg"
+      ]
+    },
+    "jan_gillern_rybnik": {
+      "jmeno": "Jan Gillern",
+      "krest": "Jan",
+      "roky": "† před 14. 10. 1839",
+      "stav": "doc",
+      "vazba": "Manžel Joanny Gillernové a otec Rudolpha narozeného v Rybniku.",
+      "fakta": [
+        "Oddavky v Żarkách roku 1839 jmenují Jana a Joannu jako rodiče Rudolpha. Oba tehdy již zemřeli."
+      ],
+      "zaznamy": [
+        "o_1839_zarki_gillern_rasecka"
+      ],
+      "vztahy": [
+        {"vztah": "manželka", "profil": "joanna_gillern_rybnik"},
+        {"vztah": "syn", "profil": "rudolph_gillern_rybnik"}
+      ]
+    },
+    "joanna_gillern_rybnik": {
+      "jmeno": "Joanna Gillernová",
+      "krest": "Joanna",
+      "roky": "† před 14. 10. 1839",
+      "stav": "doc",
+      "vazba": "Manželka Jana Gillern a matka Rudolpha narozeného v Rybniku.",
+      "fakta": [
+        "Ve sňatku syna je jako její rodné příjmení zapsáno zřejmě „z Zaboków“. Čtení ještě vyžaduje další doklad."
+      ],
+      "zaznamy": [
+        "o_1839_zarki_gillern_rasecka"
+      ],
+      "vztahy": [
+        {"vztah": "manžel", "profil": "jan_gillern_rybnik"},
+        {"vztah": "syn", "profil": "rudolph_gillern_rybnik"}
+      ]
+    },
+    "rudolph_gillern_rybnik": {
+      "jmeno": "Rudolph von Gillern",
+      "krest": "Rudolph",
+      "roky": "* asi 1805–1806 Rybnik, doložen 1839–1859",
+      "stav": "doc",
+      "vazba": "Syn Jana a Joanny Gillernových, manžel Otylie Klementyny Rasecké a otec Celestyny Marie. Vazba na hlavní strom zůstává otevřená.",
+      "fakta": [
+        "Vlastní oddavky ho roku 1839 uvádějí jako 33letého katolíka narozeného v Rybniku, kresliče v żareckých továrnách a obyvatele továrního domu č. 2. V zápisu se podepsal Rudolph Gillern.",
+        "Oddací matrika uvádí 14. 10. 1839. Ve svatebním oznámení z Żarek uvedli novomanželé 20. 10. 1839 a podoby příjmení von Gillern a Rasetzki.",
+        "V září 1859 byl přednostou železniční stanice v Rudě Guzowské a žila u něj jeho dcera Celestyna Maria.",
+        "[úsudek] Anna rozená Gillernová, manželka Wincentyho Grytzy, je podle rodopisu nejspíš jeho další dcera. Ověřený varšavský zápis z roku 1899 jmenuje pouze jejího manžela a syna."
+      ],
+      "zaznamy": [
+        "o_1839_zarki_gillern_rasecka",
+        "j_1839_zarki_gillern_rasecka_oznameni",
+        "o_1859_wiskitki_bajkowski_gillern_celestyna"
+      ],
+      "vztahy": [
+        {"vztah": "otec", "profil": "jan_gillern_rybnik"},
+        {"vztah": "matka", "profil": "joanna_gillern_rybnik"},
+        {"vztah": "manželka", "profil": "otylia_klementyna_gillern_zarki"},
+        {"vztah": "dcera", "profil": "celestyna_gillern_bajkowska"},
+        {"vztah": "možná dcera", "profil": "anna_gillern_grytza"}
+      ]
+    },
+    "otylia_klementyna_gillern_zarki": {
+      "jmeno": "Otylia Klementyna Gillernová, rozená Rasecká",
+      "krest": "Otylia Klementyna",
+      "roky": "* asi 1821–1822, † před 8. 9. 1859",
+      "stav": "doc",
+      "vazba": "Manželka Rudolpha Gillern a matka Celestyny Marie.",
+      "fakta": [
+        "Oddavky roku 1839 jmenují jako její rodiče Godfryda a Karolinu Rasecké, žijící v Żarkách v č. 80. Nevěsta byla 17letá katolička. Uvedená rodná ves v pruském Slezsku se pravděpodobně čte Łubniany.",
+        "Při svatbě dcery roku 1859 byla již po smrti."
+      ],
+      "zaznamy": [
+        "o_1839_zarki_gillern_rasecka",
+        "j_1839_zarki_gillern_rasecka_oznameni",
+        "o_1859_wiskitki_bajkowski_gillern_celestyna"
+      ],
+      "vztahy": [
+        {"vztah": "manžel", "profil": "rudolph_gillern_rybnik"},
+        {"vztah": "dcera", "profil": "celestyna_gillern_bajkowska"}
+      ]
+    },
+    "celestyna_gillern_bajkowska": {
+      "jmeno": "Celestyna Maria Bajkowská, rozená Gillernová",
+      "krest": "Celestyna Maria",
+      "roky": "* asi 1840–1841 Żarki, × 8. 9. 1859 Wiskitki",
+      "stav": "doc",
+      "vazba": "Dcera Rudolpha Gillern a Otylie rozené Rasecké.",
+      "fakta": [
+        "V osmnácti letech se provdala za železničního expedienta Michała Napoleona Bajkowského z Gorzkowic. V té době žila u ovdovělého otce v Rudě Guzowské."
+      ],
+      "zaznamy": [
+        "o_1859_wiskitki_bajkowski_gillern_celestyna"
+      ],
+      "vztahy": [
+        {"vztah": "otec", "profil": "rudolph_gillern_rybnik"},
+        {"vztah": "matka", "profil": "otylia_klementyna_gillern_zarki"},
+        {"vztah": "manžel", "text": "Michał Napoleon Bajkowski"}
+      ]
+    },
+    "anna_gillern_grytza": {
+      "jmeno": "Anna Grytzová, rozená Gillernová",
+      "krest": "Anna",
+      "roky": "doložena v oddavkách syna 1899",
+      "stav": "doc",
+      "vazba": "Manželka Wincentyho Grytzy a matka Rudolfa Stefana. Její rodiče zatím nejsou přímo doloženi.",
+      "fakta": [
+        "Dne 12./24. 10. 1899 se její syn oženil ve varšavské farnosti sv. Alexandra. Zápis potvrzuje její rodné příjmení Gillern a vztah k Wincentymu Grytzovi.",
+        "[úsudek] Minakowská uvádí v rodopisu jejího syna jako prarodiče po matce Rudolfa Gillern a Otylii Raseckou."
+      ],
+      "zaznamy": [
+        "o_1899_warszawa_grytza_gerlach"
+      ],
+      "zdroje": [
+        {"nazev": "Genealogia potomków Sejmu Wielkiego, Rudolf Stefan Grytza", "odkaz": "https://www.sejm-wielki.pl/b/sw.1158889"}
+      ],
+      "vztahy": [
+        {"vztah": "manžel", "text": "Wincenty Grytza"},
+        {"vztah": "syn", "text": "Rudolf Stefan Grytza"},
+        {"vztah": "možný otec", "profil": "rudolph_gillern_rybnik"}
       ]
     },
     "hugo_gillern_kruger": {
@@ -9566,20 +9702,6 @@
             ]
           },
           {
-            "jmeno": "Eva Gillerová, rozená Schiederová",
-            "stav": "doc",
-            "roky": "× 6. 11. 1734 Grębocice",
-            "pozn": "Manželka Hanse Georga Gillera. Vazba manželovy domácnosti k hlavnímu kmeni zatím otevřená.",
-            "profil": "eva_schieder_grebocice_1734"
-          },
-          {
-            "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
-            "stav": "doc",
-            "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
-            "pozn": "Manželka vládního sekretáře a nadporučíka ve výslužbě Arnolda. Rodiče dosud neurčeni.",
-            "profil": "caroline_auguste_gillern_arnold"
-          },
-          {
             "jmeno": "Eleonore Gillernová",
             "stav": "doc",
             "roky": "asi * 1746/1747, † 18. 1. 1828 Vratislav",
@@ -9593,14 +9715,6 @@
             "pozn": "major pevnosti Cheb, říšský rytířský stav 1703; 1712–1713 „Baron von Giller“ v Kronbergu (Taunus). Jak je spřízněn s ostatními Gillery, nevíme.",
             "manzel": "× Eleonore von Cronberg",
             "profil": "frantisek_mikulas"
-          },
-          {
-            "jmeno": "Sophie von Gillern, provdaná von König",
-            "stav": "doc",
-            "roky": "× 20. 1. 1818 Lehnice",
-            "manzel": "Poručík von König",
-            "pozn": "Otec byl major von Gillern. Pravděpodobná dcera Adelgunde se narodila roku 1821 v Lehnici.",
-            "profil": "sophie_liegnitz_von_koenig"
           },
           {
             "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
@@ -9702,6 +9816,40 @@
                     "roky": "× 1. 3. 1897",
                     "profil": "eva_gillern_wachenhusen",
                     "manzel": "Friedrich Wachenhusen"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "jmeno": "Georg svobodný pán von Gillern",
+            "stav": "lit",
+            "roky": "1869 Greifswald – † 2. 12. 1870 Champigny",
+            "pozn": "Hejtman 1. roty 2. pomořanského praporu myslivců, v úřední ztrátové listině z Vratislavi.",
+            "profil": "georg_gillern_champigny"
+          },
+          {
+            "jmeno": "Jan Gillern",
+            "stav": "doc",
+            "roky": "† před 14. 10. 1839",
+            "manzel": "Joanna Gillernová",
+            "profil": "jan_gillern_rybnik",
+            "deti": [
+              {
+                "jmeno": "Rudolph von Gillern",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "* asi 1805–1806 Rybnik, doložen 1839–1859",
+                "manzel": "Otylia Klementyna Rasecká",
+                "profil": "rudolph_gillern_rybnik",
+                "deti": [
+                  {
+                    "jmeno": "Celestyna Maria Bajkowská, rozená Gillernová",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "* asi 1840–1841 Żarki, × 8. 9. 1859 Wiskitki",
+                    "manzel": "Michał Napoleon Bajkowski",
+                    "profil": "celestyna_gillern_bajkowska"
                   }
                 ]
               }

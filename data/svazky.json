@@ -2538,5 +2538,54 @@
   "svazek": "Leskovec nad Moravicí, křty, sňatky a pohřby 1642–1679",
   "popis": "Křty od sn. 12, na sn. 12 některé zápisy seřazeny po rodinách. Ve FamilySearch vedeno jako Burials (Pohřby) 1642–1679 (vol. 548).",
   "url": "https://digi.archives.cz/da/entityDetail/be84328c-f13c-102f-8255-0050568c0263"
+ },
+ "preuss_verlustlisten_1870_1871_144": {
+  "archiv": "Universitäts- und Landesbibliothek Düsseldorf, urn:nbn:de:hbz:061-1-79262",
+  "portal": "CompGen, Datenerfassungssystem, Verlustlisten 1870/71 Preußen und Baden",
+  "svazek": "Verlust-Listen der Königlich Preußischen Armee und der Großherzoglich Badischen Division aus dem Feldzuge 1870–1871, Nr. 144",
+  "popis": "Oficiální seznam ztrát. Strana 1144 obsahuje příslušníky 2. pomořanského praporu myslivců u Champigny.",
+  "url": "https://des.genealogy.net/vl1870/list/overview"
+ },
+ "zarki_o_1837_1884": {
+  "archiv": "Archiwum Archidiecezji Częstochowskiej, katolická farnost Żarki, FamilySearch DGS 005079637",
+  "portal": "FamilySearch, sbírka 2115410",
+  "svazek": "Żarki, oddaní 1837–1856 a 1857–1884",
+  "popis": "Na sn. 45/641, s. 344 vlevo, je oddací zápis č. 47/1839. Stejnou stranu zachycuje sn. 342/362 v DGS 004429240.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GTRG-N37"
+ },
+ "wiskitki_1859_umz": {
+  "archiv": "Archiwum Państwowe w Warszawie, oddział w Grodzisku Mazowieckim, fond 73/61/0",
+  "portal": "Skanoteka, id 43, 0061d",
+  "svazek": "Wiskitki, katolická farnost, UMZ 1859",
+  "popis": "Oddací zápis č. 66 na s. 196 v souboru 66-67.jpg, sn. 34 z 51 oddacích snímků.",
+  "url": "https://metryki.genealodzy.pl/id43-sy1859-kt2"
+ },
+ "warszawa_sw_aleksander_o_1899b": {
+  "archiv": "Archiwum Państwowe w Warszawie, katolická farnost sv. Alexandra",
+  "portal": "Skanoteka, 0162d, 1899b, oddaní. Obraz také v Sejm Wielki.",
+  "svazek": "Warszawa, św. Aleksander, oddaní 1899",
+  "popis": "Druhá část ročníku, oddací zápis 427, ruský text s částmi polsky v závorce.",
+  "url": "https://metryki.genealodzy.pl/metryki.php?op=kt&ar=1&zs=0162d&sy=1899b&kt=2"
+ },
+ "tisk_breslauer_zeitung_1839_283": {
+  "archiv": "Śląska Biblioteka Cyfrowa, IV 352191",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Breslauer Zeitung, č. 283, 3. 12. 1839",
+  "popis": "Oznámení je na sn. 4, s. 1692 dole vlevo.",
+  "url": "https://sbc.org.pl/Content/631706/PDF/iv352191-1839-283-0001.pdf#page=4"
+ },
+ "rangliste_preussen_1855": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594892",
+  "portal": "BSB Digitale Sammlungen",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1855",
+  "popis": "Oddíl 6. praporu myslivců končí na s. 139, obr. 145. Důstojník je v rubrice odchodů.",
+  "url": "https://digitale-sammlungen.de/en/view/bsb10594892?page=145"
+ },
+ "rangliste_preussen_1869": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594906",
+  "portal": "BSB Digitale Sammlungen",
+  "svazek": "Rang- und Quartier-Liste der Königlich-Preußischen Armee und des XIII. (Königlich-Württembergischen) Armeekorps, 1869",
+  "popis": "2. pomořanský prapor myslivců na s. 271, obr. 275.",
+  "url": "https://digitale-sammlungen.de/en/view/bsb10594906?page=275"
  }
 }

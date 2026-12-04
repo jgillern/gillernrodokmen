@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 4. 12. 2026 – Stínavský pohřeb Anny Terezie a stopa do Gumbinnenu (č. 1735–1740)
+
+- **Stínava D 1492, pohřeb 29. 4. 1759.** Urozená Anna Terezie rozená Nerlichová je zapsána mezi pohřby ve věku 39 let. Velmi pravděpodobně jde o dceru Bernharda provdanou za hraběte z Rantzau. Jméno manžela v pohřbu chybí.
+- **Alexandr z Rantzau.** Rodopis Kleistů uvádí narození 27. 6. 1743, den před stínavským křtem stejnojmenného syna, a úmrtí v Gumbinnenu 19. 2. 1803. Tam roku 1785 zemřela jeho pravděpodobná teta Carolina rozená Nerlichová.
+- **Nově přečteno.** Z s. 168, 170–175, O s. 222–229 a N s. 264–271. Dvě nová kmotrovství Terezie roku 1757. Pohřby s. 157–167 a 169 už byly přečtené v dřívějším kole.
+- **Původ Maximiliánovy ženy.** Obě stínavské kandidátky zůstávají otevřené. Novým cílem jsou Alexandrovy oddavky s Charlottou Amalií z Kleistu z let 1777–1778 a oznámení z 30. 3. 1803. Hledaným dokladem je jméno jeho tety nebo příbuzných z Čech. [Zpráva s odkazy](badani/2026-12-04-stinava-nerlich-1759/README.md)
+
 ## ★ 4. 12. 2026 – Innsbruck a povolení k oddavkám Johanny Nerlichové (č. 1731–1734)
 
 - **Tyrolské matriky.** Sv. Jakub TR 9, sn. 0004–0010, od lístku z 18. 6. 1744 do konce ročníku a cílená písmena v rejstříku ženichů. Wilten TR 1, sn. 0063–0064, 1744–1750. Hledaný zápis v tomto rozsahu nenalezen.

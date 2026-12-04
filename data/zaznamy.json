@@ -7778,5 +7778,38 @@
   "druh": "N",
   "shrnuti": "Zofia Maria byla pokřtěna a zapsána roku 1883 v Łódźi jako dcera železničáře Sylwestra Gillern a Władysławy rozené Wacowské. Kmotrou byla Maria Wacowská.",
   "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=408&sy=1883&kt=1&plik=0039-0042.jpg"
+ },
+ {
+  "klic": "z_1759_stinava_nerlich_anna_theresia",
+  "druh": "Z",
+  "datum": "29. 4. 1759",
+  "nazev": "Pohřeb Anny Terezie rozené Nerlichové ve Stínavě",
+  "shrnuti": "V pohřbech je zapsána urozená paní Anna Theresia, rozená Nerlichová, ve věku 39 let. Velmi pravděpodobně jde o dceru Johanna Bernharda Nerlicha, která byla roku 1742 oddána s hrabětem z Ranzau.",
+  "strana": "AAWr D 1492, s. 168 vlevo, DGS 008241028 sn. 231, přibližně uprostřed strany pod rokem 1759.",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H384-P?lang=en&i=230",
+  "pozn": "Měsíc a část číslice u data jsou přeškrtané nebo obtáhnuté. Čtení 29. dubna podporuje chronologie strany a shoda data v druhotném rodokmenu. Prvopis neuvádí manžela, otce ani samostatné datum úmrtí. Odkaz vede na původní snímek. K publikaci výřezu nemáme písemný souhlas archivu."
+ },
+ {
+  "klic": "n_1757_stinava_mottner_carl_joseph_anton",
+  "druh": "N",
+  "datum": "18. 1. 1757",
+  "nazev": "Kmotrovství Terezie Nerlichové u Carla Josepha Antona ve Stínavě",
+  "shrnuti": "Při křtu syna Johanna Mottnera (?) a Marianny stojí Terezie Nerlichová, dcera někdejšího radního Nerlicha. Křestní jméno radního chybí. Patrně jde o stejnou kmotru, kterou zápis roku 1754 označuje jako dceru Bernharda.",
+  "strana": "AAWr D 1492, s. 264 vlevo, DGS 008241028 sn. 279, první zápis roku 1757. Konec zápisu na s. 265 vpravo, sn. 135.",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H387-J?lang=en&i=278",
+  "pozn": "Totožnost s Annou Terezií pohřbenou roku 1759 je otevřená. Odkaz vede na původní snímek. K publikaci výřezu nemáme písemný souhlas archivu."
+ },
+ {
+  "klic": "n_1757_stinava_klein_francisca_juliana_theresia",
+  "druh": "N",
+  "datum": "listopad 1757",
+  "nazev": "Kmotrovství Terezie Nerlichové u Franciscy Juliany Terezie Kleinové",
+  "shrnuti": "Terezie Nerlichová je kmotrou dcery kantora Carla Kleina a Juliany. V závěru je zapsán i zednický mistr Georg Heinrich Scholtz. Kmotra se objevuje u stejné rodiny už v říjnu 1756. Zápis z roku 1757 jejího otce ani manžela nejmenuje.",
+  "strana": "AAWr D 1492, s. 266 vlevo, DGS 008241028 sn. 280, poslední zápis.",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38G-P?lang=en&i=279",
+  "pozn": "Číslice dne je čtena jako 15 (?). Odkaz vede na původní snímek. K publikaci výřezu nemáme písemný souhlas archivu."
  }
 ]

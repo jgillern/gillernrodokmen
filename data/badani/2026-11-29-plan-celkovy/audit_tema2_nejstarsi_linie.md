@@ -732,3 +732,7 @@ Bílčice sign. 5933, čteny jmenné pasáže na sn. 100–107 bez přímého sp
 ### Doplněk 4. 12. 2026 (č. 1746–1749)
 
 Waldshutská stopa má nezávislou oporu pro radního Hanse Gillera roku 1525 u Toma Scotta, s. 44–45, pozn. 156. Scott odkazuje na dopis z 5. 5. 1525, GLA 74/4563, fol. 17r–v. Petr Tesař, s. 17, uvádí přesun Johanna Gillera na Moravu ve druhé čtvrtině 16. století. Tesařova pasáž však neurčuje jeho totožnost ani příbuzné a dosavadní čtení nedokládá vazbu na Matouše či na kunčického Christopha. Jmenné sondy v Beckovi a Loserthovi jsou evidované s uvedením omezení OCR. [Zpráva a přesné citace](../2026-12-04-waldshut-hans-giller/README.md)
+
+### Doplněk 4. 12. 2026 (č. 1750–1753)
+
+Peter Giller z Laufenburgu nemá v prohlédnuté edici SSRQ AG I/6 jmennou oporu. V katalogu je určen soupis lén z roku 1318. Za Württembersko jsou pro jednání v Maulbronnu roku 1564 jmenováni Fessler a Gerhard. Dobový heidelberský tisk v úvodu zmiňuje dvorský doprovod souhrnně, Martina Gillera v prohlédnuté části nejmenuje. U obou mužů chybí doklad o vztahu k Lilienfeldům či kunčickému Christophovi. [Zpráva, rozsah a výřezy](../2026-12-04-laufenburg-maulbronn/README.md)

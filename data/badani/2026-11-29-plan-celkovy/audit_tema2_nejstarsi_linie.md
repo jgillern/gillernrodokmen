@@ -712,3 +712,7 @@ Vs Karlovec sign. 5933 W146 pravé fol. 157r, roku 1684 převod Mayer–Mayer s 
 
 - **Vratislav, 82/28/0/1/130.** V nových sn. 433–440 bez hledaného listu v čitelných jmenných a datovacích pasážích. Na sn. 439–440 skutečný opis jiného císařského reskriptu z Neustadtu 12. srpna s vratislavským přípisem 2. října. Repertář 82/28/0/1/176, sondy sn. 7, 9–11 a 372, má věcné řazení. Pracovním pokračováním je zbytek říjnových zápisů, zvlášť sn. 441–459.
 - **Medlice, DGS 007254241.** Četba sn. 27–33 a 35–39 v jmenných a datovacích pasážích. Na sn. 38r je Paul Glier 12. 9. 1636 výslovně manželem Agnety, zapsané v účtu Simonových sirotků. Roku 1642 je tam i platba od Simona Naumana. Sn. 42r u Agnety z Kreußelova účtu nemá viditelný údaj o manželovi. Sn. 92–102 byly opakovanou kontrolou části rozsahu č. 1572. Nová četba dokládá před rokem 1646 kontakt Glierových s Hampelovými, Christophovu filiaci ponechává otevřenou. [Zpráva, přepis a výřezy](../2026-12-04-christoph-puvod-glier-hampel/README.md)
+
+### Doplněk 4. 12. 2026 (č. 1660–1661)
+
+V novopláňské gruntovnici, inv. 41, DGS 007236484, čteny jmenné a datovací pasáže sn. 3r, 5, 18r, 19, 20l, 21r, 22 a 27r. Sn. 21r popisuje Tätzlův domek jako nově postavený roku 1697 a sn. 27r jmenuje Christopha Seeligera. Sn. 20l nabízí pracovní čtení jména Michel Maur (?) u svědka roku 1687. Ztotožnění s kupcem Drothütten zůstává otevřeno. Sonda nepřinesla nabývací titul. Obraz urbářového opisu inv. 50 se neotevřel. [Rozsah a výřezy](../2026-12-04-drothutten-nova-plan/README.md)

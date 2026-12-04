@@ -1,0 +1,17 @@
+# Chřibská, Stínava, slezské výkazy a medličtí Glierové
+
+4. 12. 2026. Četba navazuje na [pruské soupisy, Stínavu a bílčickou rychtu](../2026-12-04-pruske-soupisy-a-stinava/README.md). [Deník kola](denik.md)
+
+| Otázka | Co upřesnila nová četba |
+| --- | --- |
+| **Kde se narodil Josef Emanuel?** | V Chřibské L49/2, která zahrnuje i Rynartice, byla jmenně dočtena křestní řada pro starší věkové okno **13. 6. 1737–12. 6. 1738** z oddavek. Shoda se nenašla. Četba snižuje pravděpodobnost místního křtu v tomto intervalu. Lokalitu mimo farnost ani mladší věkové okno sama netestuje. [Rozsah, hranice, jmenovci](josef.md) |
+| **Kdo byla Anna Johanna, Maximiliánova manželka?** | Stínavské křty odlišují Johannu Susannu Reicheltovou, manželku Carla Krügera. U kandidátky Nerlichové chybí doklad o manželovi nebo pozdějším působišti. Farní zápis mezitím ukázal na církevní archiv k obtížím duchovního a k biskupově přítomnosti v kapli 12. 1. 1749 uvnitř oddavkové mezery. [Rozsah a doklady](stinava.md) |
+| **Kde byl Maximilián před 23. 1. 1750?** | Ověřené rubriky slezského výkazu umožňují hledat Maximiliánovu službu přímo pod otcovou domácností. Ve skutečné tabulce z roku 1752 je u syna slezského šlechtice zaznamenána dvorská služba ve Vídni i s uvedením zaměstnavatele. To dává větší přednost jmennému soupisu před širším hledáním českých platů. Cílový rukopis zatím zůstává bez přečteného obrazu. Nově určená paralelní česká korespondence z roku 1748 má veřejně jen katalogovou kartu. [Formulář a archivní položky](maximilian.md) · [Korespondence](netolicky.md) |
+| **Odkud přišel Heinrich Christoph Giller?** | Medlický převod z roku 1630 jmenuje věřitele Thomase „Glyern(?)“. Roku **1636** Thomas Glier v Medlicích přímo prodal zahradu. Medlický urbář k roku 1652 má Thomase, Hanse a Mertena Glierovy. Opravené čtení pozůstalosti z roku 1674 a berní soupis potvrzují místní rodinu Glierových. Doklady před rokem 1646 dávají místní stopě větší váhu. Příbuzenský doklad s Christophem zatím chybí. [Originály a srovnání](christoph.md) |
+
+## Nejbližší čtecí kroky
+
+1. **Josef.** Upřednostnit jeho vlastní jmenovitou přihlášku, imatrikulaci nebo služební výkaz (NA, NAD 638, inv. 260, kart. 37), který by mohl uvést přímo rodiště. O poděbradských ohláškách máme stále [archivní prověrku bez zpřístupněného originálu](../2026-12-03-hlavsovi-spachovsky-most/ohlasky.md). Další plošná volba farnosti vyžaduje novou místní oporu.
+2. **Johanna.** V agendě vratislavské konzistoře dát přednost manželským spisům z roku 1749, heslům Steinau, Hoffmann a Menzel/Mentzel. Při dalším hledání totožnosti Nerlichové má hodnotu zápis, který ji jmenuje současně s otcem nebo manželem. [Farní poznámka](stinava.md#farní-poznámka-z-období-oddavkové-mezery)
+3. **Maximilián.** Po získání obrazu číst primárně berlínskou tabulku 426 P pro Krehlau/Hammer, hledat službu u synů a datované poznámky. Vratislavský výkaz 1752 s pozdějšími doplňky je doplňková možnost i pro případ, že česká služba před 1750 nebude v prvním dochovaném ročníku. U nově určených archiválií veřejný obraz zatím chybí.
+4. **Christoph.** Projít výplaty, podíly a svědky v medlické sirotčí knize **DGS 007254241, sn. 51–63**. Jmenovitě sledovat Glier/Glyern a doložené účastníky z medlických a kunčických smluv. Účelným výsledkem je zápis o původu či příbuznosti, nebo spolehlivé rozlišení místních Glierů a Christopha. [Kupní řada a další snímky](christoph.md)

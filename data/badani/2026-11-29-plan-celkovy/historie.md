@@ -890,3 +890,9 @@ K 4. 12. 2026 má téma 1 [aktualizované pořadí podle důkazní hodnoty](../2
 Původní znění řádku T6-1 před přeformulováním na postupné pročišťování (5. 12. 2026 večer, č. 1976):
 
 | T6-1 | Zatím nezařazení – zbytek (nově doložen i *Veit Giller* 1635 Česká komora); trnavští poštmistři *Severin v. Gillern* (1740, 1745) a vdova *Anna Gertraud* (1748–1749) ověřeni z originálů Hoffinanz (č. 1118) | 6 | nízká | malý | – | – | trnavská část doložena (č. 1118), zbytek volitelné Č. 1554, 1558–1560. Nový okruh Arnold–Gillern ve Vratislavi a paní von Woyciechowsky rozená Gillern v Otmuchově. Vdova Eleonore Gillernová zůstává samostatný případ. [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md) |
+
+## T6-7 průběh do 5. 12. 2026 večer
+
+Znění řádku T6-7 před zápisem výsledku 1. kola zadání (č. 1978–1981):
+
+| T6-7 | **Joseph von Gillern a Charlotte von Winkler.** Ověřit prvopis oddavek Rosnochau 30. 6. 1818, Josephův pluk a rytířský řád. V Horních Marklowicích získat jmenný soupis držby z roku 1830 a křest či pohřeb možné dcery Clothildy. | 6 | otevřená | střední | AP Katowice, SBC, AP Opole, FamilySearch, Geneteka | Opus | rozpracováno. **[Úsudek]** Joseph je pravděpodobně Josephus Antonius * 1790 z hlavního stromu (kandidát F, č. 1977). Sňatek potvrzen z tisku; Loslau ev. duplikát 1825 bez shody; Joseph u Knieho 1830; narození synů v Horních Marklowicích 1819 a 1823. Dál: prvopis oddavek Rosnochau 30. 6. 1818, katolický prvopis Loslau či jiný záznam 1825 (Clothilda), oba křty synů a nabytí statku nezávislou listinou. [Zadání](../../../zadani_lokalni_rosnochau_joseph_1790.md) · [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md) · [průběh](historie.md#průběh-otevřených-kroků-do-5-12-2026-přesunuto-z-tabulky-plánu-5-12-2026) |

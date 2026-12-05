@@ -2934,7 +2934,8 @@
         "[úsudek] Dobové oznámení ze září 1794 uvádí, že baron von Gillern prodal Polnisch Gandau a Jaszkotle baronu von Danckelmannovi za 41 000 říšských tolarů. Z matrik stejných statků vychází jako pravděpodobný prodávající Carl Joseph. Tisk křestní jména neuvádí.",
         "Zemřel 14. 4. 1824 v Ober-Glogau (Głogówek) ve věku 73 let; manželka Antonie tamtéž 18. 10. 1830.",
         "Jmenovec pokřtěný 21. 3. 1751 v Rettkau byl synem Franze Josepha a Franzisky rozené von Osteschau. Při sňatku v dubnu 1785 by mu bylo 34 let, při úmrtí v dubnu 1824 pak 73 let. Shoda s manželem Antonie von Nerlich zůstává otevřená.",
-        "Při křtech jeho synů v letech 1790 a 1793 je kmotrem Johann von Giller, držitel Kulmikau, velmi pravděpodobně totožný s Johannem Christophem († 1804). Propojuje obě domácnosti a posiluje možnost, že manžel Antonie pocházel z Rettkau. Přesný stupeň příbuznosti zůstává otevřený."
+        "Při křtech jeho synů v letech 1790 a 1793 je kmotrem Johann von Giller, držitel Kulmikau, velmi pravděpodobně totožný s Johannem Christophem († 1804). Propojuje obě domácnosti a posiluje možnost, že manžel Antonie pocházel z Rettkau. Přesný stupeň příbuznosti zůstává otevřený.",
+        "[úsudek] Paní von Woysciechowsky rozená svobodná paní von Gillern, doložená 1820 v Otmuchově a 1824 v Simsdorfu u Zülz, může být jeho dcera (Maria Ernestina * 1788 nebo Maria Henriette * 1791). Doklad chybí."
       ],
       "vztahy": [
         {
@@ -7239,7 +7240,7 @@
         "Knieho soupis vydaný roku 1830 jmenuje Josepha jako držitele Horních Marklowic. Soud za panství spravoval justiciár Ranoschek v Loslau. Soupis vydaný v Opolí roku 1819 ještě jmenuje zemského radu von Birkhahna. Novodobý přehled klade převod na Josepha do roku 1818 a roku 1837 uvádí Theodora von Garnier. Knieho vydání 1845 uvádí nabytí statku podplukovníkem Stöckelem roku 1843. Převody mezi jednotlivými držiteli čekají na listiny.",
         "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa.",
         "Knie uvádí pro Horní Marklowice katolický kostel v Dolních Marklowicích, který byl filiálkou farnosti Loslau. Katolický křestní prvopis od 1822 je evidován v Katovicích, veřejné duplikáty začínají roku 1842.",
-        "[úsudek] Možná jde o Josephuse Antonia von Giller, narozeného 15. 8. 1790 v Polnisch Gandau, syna Carla Josepha a Antonie von Nerlich. Ten by měl při sňatku 27 let, což odpovídá hodnosti poručíka. Jeho otec Carl Joseph zemřel 14. 4. 1824 v Ober-Glogau (Głogówek), nedaleko Rosnochau. Přímý doklad (oddací zápis se jmény rodičů) chybí."
+        "[úsudek] Možná jde o Josephuse Antonia von Giller, narozeného 15. 8. 1790 v Polnisch Gandau, syna Carla Josepha a Antonie von Nerlich. Ten by měl při sňatku 27 let, což odpovídá hodnosti poručíka. Jeho otec Carl Joseph zemřel 14. 4. 1824 v Ober-Glogau (Głogówek), nedaleko Rosnochau. Přímý doklad (oddací zápis se jmény rodičů) chybí. Vdova Antonie žila v Ober-Glogau ještě roku 1830 a paní von Woysciechowsky rozená von Gillern roku 1824 v nedalekém Simsdorfu u Zülz."
       ],
       "zaznamy": [
         "n_1819_ober_marklowitz_gillern_syn_tisk",
@@ -8354,15 +8355,18 @@
     },
     "woyciechowsky_gillern_otmuchow": {
       "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
-      "roky": "doložena 21. 3. 1820 v Otmuchově",
+      "roky": "doložena 21. 3. 1820 v Otmuchově a 29. 10. 1824 v Simsdorfu u Zülz",
       "stav": "doc",
-      "vazba": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dcery neznámá.",
+      "vazba": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dětí neznámá. Rodiče nejsou doloženi.",
       "fakta": [
         "Paní von Woyciechowsky rozené svobodné paní von Gillern se v Otmuchově narodila dcera. Manžel je uveden jako kapitán ve výslužbě.",
+        "Dne 29. 10. 1824 se jí v Simsdorfu u Zülz (dnes Biała) narodil syn. Manžel je opět uveden jako kapitán ve výslužbě. Jméno dítěte tisk neuvádí.",
+        "[úsudek] Možná jde o dceru Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich – Marii Ernestinu (* 1788) nebo Marii Henriettu (* 1791). Antonie pocházela z Reisewitz u Otmuchova, rodiče žili v Ober-Glogau (otec † 1824, matka † 1830), nedaleko Zülz. Přímý doklad (sňatek se jmény rodičů) chybí.",
         "[úsudek] Kandidátem na manžela je kapitán ve výslužbě J. (nebo I.) Woyciechowski, zemřelý 17. 7. 1837. Oznámení z Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželku ani Otmuchov zpráva nejmenuje."
       ],
       "zaznamy": [
         "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk",
+        "n_1824_simsdorf_woyciechowsky_gillern_syn_tisk",
         "z_1837_breslau_woyciechowski_kapitan"
       ]
     },
@@ -8435,7 +8439,8 @@
         "Dobový tisk v prosinci 1847 ohlásil jmenování kapitána barona von Gillern od 6. oddílu myslivců velitelem 8. oddílu. Výslovně připomněl, že dříve velel rotě u 5. oddílu.",
         "Pruská ročenka z roku 1852 uvádí majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru. Ročenka 1853 potvrzuje jeho přesun k 6. praporu ve Vratislavi. [úsudek] Křestní jméno do této řady doplňuje soupis velitelů 6. praporu u roku 1853.",
         "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854. Ročenka 1855 uvádí odchod dosavadního velitele s penzí a s uniformou 8. praporu.",
-        "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí."
+        "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí.",
+        "[úsudek] Ročenka pruské armády 1821 (s. 96) uvádí podporučíka barona von Gillern u 1. a 2. oddílu střelců ve Vratislavi. Pravděpodobně jde o téhož důstojníka jako pobočník 2. oddílu střelců v ročence 1826."
       ],
       "zdroje": [
         {
@@ -11265,7 +11270,7 @@
           {
             "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
             "stav": "doc",
-            "roky": "doložena 21. 3. 1820 v Otmuchově",
+            "roky": "doložena 1820 v Otmuchově a 1824 v Simsdorfu u Zülz",
             "profil": "woyciechowsky_gillern_otmuchow"
           },
           {

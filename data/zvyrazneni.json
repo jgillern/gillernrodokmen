@@ -9279,5 +9279,17 @@
   ],
   "status": "ok",
   "note": "celý zápis"
+ },
+ "n_1824_simsdorf_woyciechowsky_gillern_syn_tisk": {
+  "boxes": [
+   [
+    0.02,
+    0.42,
+    0.99,
+    0.65
+   ]
+  ],
+  "status": "ok",
+  "note": "Nahoře nadpis rubriky (s. 499), v rámečku zápis Woysciechowsky a den 29. (s. 500)."
  }
 }

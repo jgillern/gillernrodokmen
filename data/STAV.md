@@ -3,6 +3,11 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Tschammerové a konfiskace Oldřišova (č. 1897–1900)
+
+- **Rodopis.** Gotha uvádí rodné příjmení von Tschammer bez křestního jména. Nejbližší zkoumanou rodinou jsou Čamrové z Lambinova, doložení na Oldřišově. Vdova po Bedřichovi byla rozená Adelsbachová.
+- **Prameny.** Určen urbář Oldřišov a Služovice 1629 (HALV H 1052), pražský rejstřík konfiskační komise a rukopis konfiskačního protokolu 1630. Snímky rukopisů se neotevřely. Vazbu lze ověřovat přes nároky dědiců a závěť z roku 1635. [Signatury a rozsah](badani/2026-12-05-tschammer-oldrisov/README.md)
+
 ## ★ 5. 12. 2026 – Držba Polnisch Gandau a Jaszkotle (č. 1884–1889)
 
 - **Předchůdce.** Soudní výzva z 21. 3. 1786 potvrzuje nabytí obou statků rytmistrem Johannem Leopoldem Constantinem von Larisch a jmenuje vratislavskou Oberamtsregierung. Místní průvodce uvádí přímou koupi Gillernů od Larischa. Hledat její originál především v letech 1786–1788 a případně do srpna 1790.

@@ -744,3 +744,7 @@ Waldshutská etapa doložila existenci soupisu majetku po kapitulaci v odpovědi
 ### Doplněk 4. 12. 2026 (č. 1762–1767)
 
 Hofregistratur A odpovídá dnešnímu fondu Kaiserliche Kanzlei Wien v Tiroler Landesarchiv. Pro Fuchsovo hlášení z 11. 1. 1526 je určená pomůcka k došlým spisům B 343. Ve Vídni je podle katalogu další Fuchsovo hlášení o Waldshutu **AT-OeStA/FHKA SUS RA 135.1.47**, 1. 5. 1526. Čtená odpověď Ferdinanda z 5. 5. zmiňuje nejmenované vyhnance ve Švýcarské konfederaci nebo v Třech svazech. U G 10 inv. 48 a G 8 v MZA byla prověřena katalogová úroveň. V obrazové sondě opavské kroniky G 10 inv. 85 se Matouše nepodařilo identifikovat. Vazby Waldshut–Matouš a Lilienfeld–Kunčice zůstávají nedoložené. [Zpráva a výřezy](../2026-12-04-waldshut-fuchs-a-beck/README.md)
+
+### Doplněk 5. 12. 2026 (č. 1897–1900)
+
+Gotha 1884 s. 276 uvádí u údajné Christophovy matky rodné příjmení *von Tschammer* bez křestního jména. Ve srovnávaném Cerroniho hesle fol. 182r–v se nevyskytuje. Nově určen **HALV H 1052**, urbář Oldřišov a Služovice 1629, **NA IV kart. 174 sv. 7 fol. 604–607**, rejstřík komise s položkou Oders, a **rkp. č. 2**, opavský konfiskační protokol 1630. Čten Guzyho soupis a citace, rukopisné obrazy nepřečteny. Priorita nároky dědiců a testament Zuzany z roku 1635. Doklad příbuznosti s Gillerem chybí. [Výsledek](../2026-12-05-tschammer-oldrisov/README.md)

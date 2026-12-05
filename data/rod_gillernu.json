@@ -2721,7 +2721,7 @@
         "Dobový tisk potvrzuje úmrtí ovdovělé Antonie rozené von Nerlich 18. 10. 1830 v Horním Hlohově v 72. roce života. To odpovídá přibližně roku narození 1759.",
         "Roku 1770 studoval v Lehnici devatenáctiletý Carl Joseph von Giller z Rettkau. Údaje velmi silně ukazují na syna Franze Josepha a Franzisky z Rettkau pokřtěného roku 1751. Ztotožnění s pozdějším manželem Antonie von Nerlich zůstává otevřené.",
         "Rejstřík sňatku z roku 1785 jmenuje jako otce ženicha Josepha Antona a ženichovi připisuje 40 let, tedy narození kolem roku 1745. Věk 73 let uváděný při úmrtí ukazuje na narození kolem roku 1751.",
-        "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Úloha místa na těchto stranách není označena. Oba letopočty odpovídají věkům snoubenců ve sňatkovém indexu a mohly z nich být vypočteny.",
+        "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Záhlaví na sn. 8 označuje sloupec ženicha jako „Geburtstag“ (den narození). Letopočty odpovídají věkům snoubenců v oddacím indexu a mohly z nich být vypočteny. O kterou obec Gorkau šlo a zda je rok správný, zůstává otevřené.",
         "26. 4. 1785 se v Groß Karlowitz u Nisy oženil s Antonií von Nerlich († 1830, v dosavadním profilu nar. 1759, podle věku u sňatku asi 1761), dcerou Franze Christopha von Nerlich, biskupského vládního rady a pána na Reisewitz u Otmuchova. Z rodu Nerlichů pocházela i Maximiliánova matka.",
         "Držel statky Peiskern (1788), Polnisch-Gandau u Vratislavi (1790) a Jäschgüttel; děti se jim narodily v letech 1788–1793.",
         "Zemřel 14. 4. 1824 v Ober-Glogau (Głogówek) ve věku 73 let; manželka Antonie tamtéž 18. 10. 1830.",
@@ -2747,6 +2747,10 @@
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99GT-JSZR-W"
         },
         {
+          "nazev": "Groß Karlowitz, záhlaví rejstříku ženichů na sn. 8, DGS 004124433.",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99GT-V9W8?lang=en&i=7&groupId=4110912"
+        },
+        {
           "nazev": "Groß Karlowitz, protější s. 32, DGS 4124433, sn. 39. Antonia von Nerlich a datum 26. 4. 1785.",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99GT-JSZR-6"
         },
@@ -2763,6 +2767,7 @@
       ],
       "zaznamy": [
         "z_1830_ober_glogau_gillern_antonia_nerlich_tisk",
+        "j_1785_gross_karlowitz_gillern_carl_joseph_rejstrik",
         "j_1770_liegnitz_giller_carl_joseph_akademie"
       ]
     },

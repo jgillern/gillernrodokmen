@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Gorkau, Ruda Guzowska a Lehnice (č. 1820–1824)
+
+- **Rettkau.** „Gorkau 1745“ je u Karla Josefa v části pro narození ženicha. Rozlišeny tři možnosti. Nejsilnější místní rodová shoda je Górka Wąsoska u Herrnstadtu, kde už byly katolické křty 1744–1749 čteny bez Gillera. U Gorkau pod Ślężou je přesný DGS 008021203 dostupný ve středisku.
+- **Rudolf.** Inventář 73/3/0, jed. 12, obsahuje doklady k přestěhování z Rudy Guzowské 1873–1875. V radomských úmrtních rejstřících 1885–1887 v příslušných jmenných úsecích bez shody.
+- **Moritz.** Dočtena evangelická pohřební kniha sv. Petra a Pavla do 29. 2. 1832. Hledaný major a Moritz bez shody. [Prameny, přepisy a navazující kroky](badani/2026-12-05-gorkau-ruda-lehnice/README.md)
+
 ## ★ 5. 12. 2026 – Maximiliánův volovský okruh a Johannin lístek (č. 1801–1819)
 
 - **Volov.** Repertář jmenuje budoucího Maximiliánova švagra Nohu jako volovského radního a správce cihelny již 26. 10. 1738. Znovu je v letech 1740 a 1747. Ve městě je už roku 1710 doložen Johann Georg Nerlich. Zjistit držbu obou starovolovských dvorů kolem roku 1744. Wrede V/21 je známý z rejstříku.

@@ -8751,5 +8751,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1794_gandau_gillern_prodej_danckelmann": {
+  "boxes": [
+   [
+    0.02,
+    0.28,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1786_gandau_larisch_soudni_vyzva": {
+  "boxes": [
+   [
+    0.013,
+    0.02,
+    0.985,
+    0.972
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

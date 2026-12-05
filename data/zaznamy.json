@@ -8096,7 +8096,7 @@
   "svazek": "jaschguettel_d414_n_1757_1800",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-S9LC-S?view=explore&lang=en&groupId=TH-909-75212-44998-36",
   "shrnuti": "Mezi kmotry Karla Jakuba z Jäschgüttelu je dne 26. 7. 1792 jmenována slečna von Gillern. Zápis ve stejné větě zmiňuje barona von Giller, dědičného pána v Gandau.",
-  "pozn": "Křestní jméno a přesný příbuzenský údaj v rukopisu vyžadují další četbu. Slečna není přidána jako samostatná osoba."
+  "pozn": "Po nové četbě se křestní jméno jeví jako Lottel (?). Koncovka i formule u barona z Gandau zůstávají nejisté. Totožnost kmotry a příbuzenský vztah jsou otevřené."
  },
  {
   "klic": "j_1869_dabrowa_gillern_rudolf_draha",
@@ -8130,5 +8130,27 @@
   "odkaz": "https://jbc.bj.uj.edu.pl/Content/685019/0001_NDIGCZAS046344_114538455.pdf#page=101",
   "shrnuti": "Ročenka uvádí v Radomsku přednostu Rudolfa Gillerna, pokladníka a expedienta Ignacyho Majewského a železničního dozorce Wincentyho Grytzu.",
   "pozn": "Ročenka na rok 1872 vyšla roku 1871. Wincenty je v oddacím aktu z roku 1861 doložen jako manžel Rudolfovy dcery Anny."
+ },
+ {
+  "klic": "j_1794_gandau_gillern_prodej_danckelmann",
+  "druh": "J",
+  "datum": "září 1794",
+  "nazev": "Polnisch Gandau a Jaszkotle, oznámení prodeje Danckelmannovi",
+  "strana": "září 1794, č. 9, s. 295, PDF sn. 97, oddíl Gutsveränderungen",
+  "svazek": "tisk_provinzialblaetter_1794_09",
+  "odkaz": "https://sbc.org.pl/Content/3311/PDF/i4002-1794-09-0001.pdf#page=97",
+  "shrnuti": "Baron von Gillern prodal Polnisch Gandau a Jaszkotle královskému legačnímu radovi baronu von Danckelmannovi za 41 000 říšských tolarů.",
+  "pozn": "Ověřeno na snímku. Tisk uvádí příjmení a titul prodávajícího. [úsudek] Křty z let 1790–1793 u stejných statků silně ukazují na Carla Josepha von Giller. Datum patří vydání čísla. Den převodu, smlouva a rodiče prodávajícího zůstávají nedoloženi."
+ },
+ {
+  "klic": "j_1786_gandau_larisch_soudni_vyzva",
+  "druh": "J",
+  "datum": "21. 3. 1786",
+  "nazev": "Polnisch Gandau a Jaszkotle, výzva věřitelům po koupi Larischem",
+  "strana": "ročník 45, č. 66, s. 634, PDF sn. 6, horní oddíl",
+  "svazek": "tisk_schlesische_zeitung_1786_066",
+  "odkaz": "https://bibliotekacyfrowa.pl/Content/77109/PDF/GSL_P_31292_IV_1786_066.pdf#page=6",
+  "shrnuti": "Vratislavská Oberamtsregierung vyzvala věřitele poté, co rytmistr Johann Leopold Constantin von Larisch koupil Polnisch Gandau a Jaszkotle v dražbě od dědiců Anny Elisabeth von der Mosel.",
+  "pozn": "Datum je podpis výzvy. [úsudek] Oznámení dokládá předchozího držitele statků a úřad pro hledání převodu ke Gillernům. Přímý převod uvádí místní průvodce, kupní zápis se zatím nepodařilo dohledat."
  }
 ]

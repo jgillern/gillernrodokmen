@@ -3020,8 +3020,8 @@
   "cs": "Dne 10. ledna 1793 byl pokřtěn syn barona Carla von Giller a Antonie von Nerlich narozený 7. ledna v sedm večer. Prvním kmotrem je baron Johann von Giller, dědičný pán na Kulmikau."
  },
  "j_1792_jaschguettel_gillern_kmotra": {
-  "orig": "„d. 26 July 1792 […] die Hoch und Wohl gebohrne Fräule […] v. Gillern […] Baron v. Giller Erb H. in Gandau […]“",
-  "cs": "Dne 26. července 1792 je mezi kmotry slečna von Gillern. V témže údaji je zmíněn baron von Giller, dědičný pán v Gandau."
+  "orig": "„d. 26 July 1792 […] die Hoch und Wohl gebohrne Fräule Lottel (?) V: Gillern […] Baron V: Giller Erb H. in Ganda […]“",
+  "cs": "Dne 26. července 1792 je mezi kmotry slečna Lottel (?) von Gillern. V témže údaji je zmíněn baron von Giller, dědičný pán v Gandau. Význam spojovací formule zůstává otevřený."
  },
  "j_1869_dabrowa_gillern_rudolf_draha": {
   "orig": "„W Dąbrowie: Zawiadowca, Hillern Rudolf. — Kassyer, Majewski Ignacy.“",
@@ -3034,5 +3034,13 @@
  "j_1872_radomsko_gillern_rudolf_draha": {
   "orig": "„w Radomsku: Zawiadowca Stacji, Gillern Rudolf. — Pomocnicy: Knopf Mieczysław, Dramiński Antoni. — Kassjer i Ekspedytor, Majewski Ignacy. — Dozorcy drogi: Długosz Franciszek, Grytza Wincenty.“",
   "cs": "V Radomsku byl přednostou stanice Rudolf Gillern. Pomocníci byli Mieczysław Knopf a Antoni Dramiński. Pokladníkem a expedientem byl Ignacy Majewski. Traťovými dozorci byli Franciszek Długosz a Wincenty Grytza."
+ },
+ "j_1794_gandau_gillern_prodej_danckelmann": {
+  "orig": "„Im Breslauischen Creise. Herr Baron v. Gillern hat Pohlnisch Gandau und Jäschkittel an den Kgl. Legationsrath Hrn. Baron v. Danckelmann für 41000 Rthlr. verkaufet.“",
+  "cs": "Ve vratislavském okrese pan baron von Gillern prodal Polnisch Gandau a Jäschkittel královskému legačnímu radovi panu baronu von Danckelmannovi za 41 000 říšských tolarů."
+ },
+ "j_1786_gandau_larisch_soudni_vyzva": {
+  "orig": "„Edictal-Citatio der Gläubiger an die Güther Pohlnisch-Gandau und Jäschkittel. […] Johann Leopold Constantin v. Larisch und Groß Nimbsdorf […] von den Erben der Anna Elisabeth Freyin v. d. Mosel […] sub hasta erkaufte […]“",
+  "cs": "Výzva věřitelům statků Polnisch Gandau a Jäschkittel. Na žádost rytmistra Bohlenova kyrysnického pluku Johanna Leopolda Constantina von Larisch und Groß Nimbsdorf, který oba rytířské statky koupil v dražbě od dědiců Anny Elisabeth, svobodné paní von der Mosel, vyzvala vratislavská Oberamtsregierung všechny s věcnými nároky, aby je přihlásili. Poslední termín byl 8. července. Výzva byla podepsána ve Vratislavi 21. března 1786."
  }
 }

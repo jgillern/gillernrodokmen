@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Držba Polnisch Gandau a Jaszkotle (č. 1884–1889)
+
+- **Předchůdce.** Soudní výzva z 21. 3. 1786 potvrzuje nabytí obou statků rytmistrem Johannem Leopoldem Constantinem von Larisch a jmenuje vratislavskou Oberamtsregierung. Místní průvodce uvádí přímou koupi Gillernů od Larischa. Hledat její originál především v letech 1786–1788 a případně do srpna 1790.
+- **Carl Joseph.** Tisk ze září 1794 dokládá prodej obou statků baronem von Gillern královskému legačnímu radovi baronu von Danckelmannovi za 41 000 říšských tolarů. Pravděpodobná totožnost prodávajícího plyne z matrik stejných statků. Dále najít kupní nebo intabulační zápis z let 1793–1794.
+- **Kulmikau.** U kmotry v Jaszkotli roku 1792 se rýsuje jméno Lottel (?). Příbuzenský údaj zůstává otevřený.
+- **Moritz a Rudolf.** Evidována nepřímá katalogová stopa Gillern–Rochow v památníku z let 1790–1793. V osmi sondách pobytové knihy Radomska žádný rozpoznaný Gillern. [Prameny, výřez a další kroky](badani/2026-12-05-gandau-prodej-1794/README.md)
+
 ## ★ 5. 12. 2026 – Hans Giller a bernský průchod (č. 1867–1872)
 
 - **Bern.** Po příkazu k vykázání z 4. 1. 1526 rada 24. 1. přislíbila Waldshuťanům otevřený list a průchod. Klíčový zápis StAB A II 92, RM 208, s. 88. Opis listu hledat na konci A III 18, sv. P.

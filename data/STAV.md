@@ -3,6 +3,11 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Čamrové v Głuchołazech a Mikulovicích (č. 1931–1935)
+
+- **Před Oldřišovem.** Raczek s. 81 spojuje Bedřicha z Lambsdorfu s dědičnou rychtou v Głuchołazech a narovnáním po usmrcení Friedricha Nimptsche roku 1610. Adelsbachové jsou v sousedních Mikulovicích doloženi v literatuře pod rokem 1581. Totožnost s Bedřichem ze Žopov a Oldřišova se jeví možná a čeká na spojovací pramen.
+- **Prameny.** Prohlédnuty náhledy výpisků 1472–1620 AP Opole 45/10/0/1/4, v jemném kurentu pouze částečně čitelné. Ve vratislavské soudní řadě identifikován nedigitalizovaný kandidát 82/6/0/4/363. Nadále hledat nároky Bedřichových dědiců z roku 1629. [Rozsah a přímé odkazy](badani/2026-12-05-tschammer-glucholazy/README.md)
+
 ## ★ 5. 12. 2026 – Rudolfovo předměstí Radomska a ověření pramenů (č. 1923–1930)
 
 - **Rudolf.** Přečteny jmenné sloupce na chybějících 105 snímcích městské pobytové knihy Radomsko 151. Rodina nenalezena. Na sn. 122 je doložen Rudolfův železniční kolega Knopf s dřívějším bydlištěm Gmina Radomsk. Nejpřesnější další pobytový pramen je venkovská kniha 48/121/0/1.31/593 z období 1866–1885. Výsledek stále ponechává oba katolické křestní okruhy otevřené.

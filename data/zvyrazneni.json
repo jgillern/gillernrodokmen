@@ -9399,5 +9399,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1786_kulmikau_giller_johann_franz_leopold": {
+  "boxes": [
+   [
+    0.01,
+    0.23,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1772_glatz_wihan_marie_johanne_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.29,
+    0.99,
+    0.67
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1798_liegnitz_gillern_sophie_amalie_rejstrik": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "snímek rejstříku, obraz matriky zamčený"
  }
 }

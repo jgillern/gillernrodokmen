@@ -1336,8 +1336,8 @@
     "cs": "Z Rettkau. Dne 21. tohoto měsíce důstojný pan Jan Majunc[z]ke (?) z Kreidelwitzu pokřtil novorozeného synka pana Františka Josefa, barona von Giller a pána na Rettkau, a jeho manželky paní Františky, rozené hraběnky von Ostischau. Syn dostal jména Karel Josef Maria Mikuláš František Ignác Jáchym. Kmotry byli Barbora, svobodná paní von Skribenski, rozená svobodná paní von Sack, Arnošt Julius, hrabě von Gellhorn, a Karel Josef, baron von Giller."
   },
   "z_1745_wohlau_antonia_ruffer": {
-    "orig": "Den 27 February. Ist Ihro Freÿherrl. Gnaden Frau Frau Antonia von Gillerin gebohrne Von denen Rüffern, […] [z]u […] Altwohlau, bey d[enen] P. P. Carmelitern zur Erden bestättiget worden ihres Alters [bez čísla].",
-    "cs": "Dne 27. února byla u otců karmelitánů pohřbena vysoce urozená paní Antonia von Giller, rozená von Rüffer. V nejasné části před místem pohřbu je uveden Starý Volov."
+   "orig": "Den 27 february. Ist Ihro Freyherrl. Gnaden Frau Frau Antonia von Gillerin gebohrne Rüffern (?), Pächterin (?) der Freyherrl. Schweinitzischen (?) Güther Altwohlau, bey d[enen] P. P. Carmelitern zur Erden bestättiget worden ihres alters [bez čísla].",
+   "cs": "Dne 27. února byla u otců karmelitánů pohřbena Její Milost svobodná paní Antonia von Gillerová, rozená Rüffernová (?), nájemkyně (?) svobodnopanských Schweinitzovských (?) statků Starý Volov; věk nevyplněn."
   },
   "z_1746_wohlau_rosalia_schwarzenfeld": {
     "orig": "d: 22 Dito: ist deß Tit: H: H: Von Schwartzenfeld Rathmans alhir, seine Frau Ehegemahlin Rosalia zur Erden bestättiget worden, alt 36 Jahr.",
@@ -2404,8 +2404,8 @@
   "cs": "Z Rettkau dne 30. května. Zdejší důstojný pan Johann Pusch, arcikněz, pokřtil novorozeného synka vysoce urozeného pana Franze Josepha, barona von Giller. Dostal jména Leopoldus Antonius Josephus Maria Nicolaus Nepomuceni Franciscus de Paula Maximianus. Matkou byla vysoce urozená hraběnka von Ostischau. Kmotry byli Josepha (?) svobodná paní von Giller, svobodný pán Carl Joseph von Giller a hrabě Antonius Paul von Bechda (?)."
  },
  "j_1772_glatz_wihan_marie_johanne_kmotra": {
-  "orig": "[DES] Marie Johanne Wihan | ledig | Pate | Nr. 39",
-  "cs": "[Pole rejstříku] Marie Johanne Wihanová, svobodná, kmotra, zápis č. 39."
+  "orig": "d. 23 d[it]o 7br [geb.] d. 21 d[it]o — Johane Mariane Thecla Louisa. Vater Franz Elsner (?) Comp. Feldscher (?) v. Germar, Mutter Regine Scholzin. Pathen: 1. Jgfr. Mariane Adolphin, 2. Jgfr. Marie Johane Wihanin, 3. … (?) Carl Krumbholz.",
+  "cs": "23. září, narozena 21. září: Johanna Mariana Thekla Louisa. Otec Franz Elsner (?), felčar (?) setniny von Germar, matka Regina Scholzová. Kmotři: 1. panna Mariana Adolphová, 2. panna Marie Johanna Wihanová, 3. … (?) Carl Krumbholz."
  },
  "j_1788_glatz_giller_stehr_dimise": {
   "orig": "54. | 19ten 8br: [dim.] | Ignaz Schaar, Mou: C. H. Ob. v. Klingsporn, t. Fr. Barbara Gillerin, geb. Stehrin, des weyl. Ignaz Giller, gews. bauers zu Kieslingswaldau [zkratka].",
@@ -3156,8 +3156,8 @@
   "cs": "Dne 22. května pokřtil místní kaplan Marii Terezii ze Schmigrode, dceru panského hospodářského písaře Leopolda Constantina Güllera a jeho ženy Cathariny rozené Poppové (možné čtení Joppová). Kmotry byli Catharina, vdova po někdejším císařském invalidovi Hansi Kurtzovi, a Bulle, oba ze starého špitálu, a vysloužilý císařský kyrysník Hans Gig[ut] (?)."
  },
  "z_1747_schmiegrode_guller_catharina": {
-  "orig": "24. Schmigrode H[err] Constantin Güller Wirthschaffts Schreibers Ehefrau Catharina aet. 40 (?) jahr mit 4 (?) Fackeln […] Salve mit der Orgel.",
-  "cs": "Dne 24. [listopadu] je v Żmigródku zapsána Catharina, manželka hospodářského písaře pana Constantina Güllera, ve věku asi 40 let. Dále jsou uvedeny pochodně a pohřební liturgické úkony včetně Salve s doprovodem varhan."
+  "orig": "24. Schmigrode H[err] Constantin Güller Herrschafftl. (?) Schreibers Ehefrau Catharina aet. …0 (?) jahr [první číslice nejistá: 4 (?), 2 (?) nebo 3 (?)] mit 4 (?) Fackeln […] Salve mit der Orgel.",
+  "cs": "Dne 24. [listopadu] je v Żmigródku zapsána Catharina, manželka vrchnostenského (hospodářského) písaře pana Constantina Güllera; věk …0 let, první číslice nejistá (40 ?, 20 ?, 30 ?). Dále jsou uvedeny pochodně a pohřební liturgické úkony včetně Salve s doprovodem varhan."
  },
  "j_1750_korycany_gillern_fellner_aliancni_erb": {
   "orig": "[Popisek fotografie:] Alianční erb Gillernů a Fellnerů nad vstupem do zámku [Text článku, úryvek:] Osobnosti Karla Josefa a jeho manželky připomíná dodnes alianční erb zavěšený nad hlavní vstup do koryčanského zámku u jižního nároží někdy v polovině 18. století. Masivní barokní kartuš přidržovaná dnes již jen fragmentárně dochovanými festony nese dva oválné štíty. V pravém je rodový erb manželův, tak jak byl stanoven privilegiem v roce 1732 – čtvrcený štít se zlatým korunovaným středním štítkem, v něm hlava Turka, v 1. a 4. modrém poli zlatá hvězda, ve 2. a 3. stříbrném poli šikmé červené břevno se třemi zlatými liliemi. Z uvedených tinktur je ovšem v kartuši vyznačena pomocí šrafury jen modrá barva 1. a 4. pole. Erb manželky tvořil stříbrno-zlatě dělený štít se třemi (1, 2) červenými růžemi nahoře a černou orlicí v dolním poli. Obdobně pojatý erb Gillernů a Fellnerů, vytesaný však jiným kameníkem, byl umístěn nad vstupem do nově vybudovaného filiálního kostela sv. Anny v Jestřabicích. […]",
@@ -3202,5 +3202,13 @@
  "j_1820_breslau_gillern_strelci_podporucik": {
   "orig": "1stes Schützen-Bataillon (Schlesisch.) Breslau. Com.: Maj. Bar. v. Keller […] S.-Lt. […] Bar. v. Gillern. […]\nAbgang. S.-Lt. Quandt dim. […]",
   "cs": "1. slezský prapor střelců, Vratislav. Velitel major baron von Keller […] Podporučíci: […] baron von Gillern. […]\nOdchody: podporučík Quandt propuštěn […] (Gillern mezi odchody není)."
+ },
+ "n_1786_kulmikau_giller_johann_franz_leopold": {
+  "orig": "Den 8ten Aug. — Ist aus Culmicau des Hoch- und Wohlgebohrnen Freyherrn [nad řádkem: Johann] V: Giller als Herrschaft von seiner Gemahlin Catharina Hochwohlgebohrne V: Gillerin den 6 dito früh um 6 Uhr gebohrnes Söhnlein getauft, und ihme der Name Johann Franz Leopold beygeleget worden. Tauf Zeugen. Die hoch- und wohlgebohrne Baronne Barbara de Cocceji Erbfrau auf Barschau, Polach und Borschütz (?), der Hochwohlgebohrne Franz von Rey (?) Erbherr auf Großausten (?), der Hochwohlgebohrne Joseph von Langenickel (?) Erbherr auf Gurkau.",
+  "cs": "8. srpna. Z Kulmikau byl pokřtěn synáček vysoce urozeného svobodného pána Johanna von Giller, zdejší vrchnosti, a jeho choti, vysoce urozené Cathariny von Gillerové, narozený 6. téhož měsíce v 6 hodin ráno, a bylo mu dáno jméno Johann Franz Leopold. Kmotři: vysoce urozená baronka Barbara de Cocceji, dědičná paní na Barschau, Polach a Borschütz (?), vysoce urozený Franz von Rey (?), dědičný pán na Großausten (?), a vysoce urozený Joseph von Langenickel (?), dědičný pán na Gurkau."
+ },
+ "n_1798_liegnitz_gillern_sophie_amalie_rejstrik": {
+  "orig": "[Rejstřík FamilySearch] Name: Sophie Amalie Friedericke von Gillern | Sex: Weiblich | Birth Date: 21. April 1798 | Event Type: Baptism | Event Date: 22. April 1798 | Event Place (Original): Regte. Legnica, Legnica, Schlesien, Deutschland | Page Number: 124;124;125;125 | Note: Tauf, Index, Taufen, Heiraten u Tote 1745–1918 | Father: Friedrich Wilhelm von Gillern | Mother: Anne Mariane von Gillern | Image Number: 65 | Microfilm: 72112",
+  "cs": "[Pole rejstříku] Sophie Amalie Friedericke von Gillern, žena, narozena 21. 4. 1798, pokřtěna 22. 4. 1798, posádka v Lehnici, s. 124–125; otec Friedrich Wilhelm von Gillern, matka Anne Mariane von Gillern; snímek 65, mikrofilm 72112."
  }
 }

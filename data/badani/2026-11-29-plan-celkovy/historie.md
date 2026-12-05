@@ -948,3 +948,11 @@ Znění řádku T6-7 před zápisem výsledku 2. kola zadání (č. 2009–2013)
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 |---|---|---|---|---|---|---|---|
 | T6-7 | **Joseph von Gillern a Charlotte von Winkler.** Ověřit, zda je Joseph (× 30. 6. 1818 Rosnochau) Josephus Antonius * 1790, syn Carla Josepha (kandidát F), a zda je paní von Woysciechowsky rozená von Gillern jeho sestra (kandidát I). Dále Josephův pluk, soupis držby Horních Marklowic 1830 a možná dcera Clothilda 1825. | 6 | otevřená | střední | SBC, Polona, Google Books, AP Opole, FamilySearch | Sonnet | rozpracováno (č. 1978–1981). Oddací kniha Rosnochau a pohřby Ober-Glogau do 1825 na FamilySearch online zamčené; ročenka 1821 Josepha jmenovitě neuvádí. Nově: Woysciechowsky rozená von Gillern 29. 10. 1824 v Simsdorfu u Zülz (č. 1980). Dál: rodinná oznámení v novinách 1824 a 1830, Provinzialblätter 1810–1819 a 8–12/1824, ročenky 1816–1818 a 1820, katalog AP Opole. [Zadání 2. kolo](../../../zadani_lokalni_rosnochau_joseph_kolo2.md) · [Výsledek 5. 12.](../2026-12-05-rosnochau-joseph-1790/README.md) · [průběh](historie.md#t6-7-průběh-do-5-12-2026-večer) |
+
+## T6-1 průběh do 5. 12. 2026 noc
+
+Znění řádku T6-1 před zápisem výsledku 1. a 2. kola zadání pro kandidáty A, C, D, E, G a H (č. 2015–2021):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T6-1 | **Zatím nezařazení – postupné pročišťování.** Skupina vzrostla z 5 osob (21. 11.) na 81 osob v 7 skupinách podle místa (č. 1976). Ověřit kandidáty na sloučení A–I a pravidla pro nové zápisy. | 6 | otevřená | střední | podle kandidáta | – | rozpracováno. Rozděleno do 7 skupin, 9 skrytých profilů zařazeno, kandidáti A–I sepsáni, nic nesloučeno (č. 1976–1977). F a I: krok T6-7 (2. kolo). B: čeká na Janovo rozhodnutí. A, C, D, E, G, H: [zadání 1. kola](../../../zadani_lokalni_nezarazeni_kolo1.md). [Úklid a kandidáti](../2026-12-05-nezarazeni-uklid/README.md) · [průběh](historie.md#t6-1-průběh-do-5-12-2026-večer) |

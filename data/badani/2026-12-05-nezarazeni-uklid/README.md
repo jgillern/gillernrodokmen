@@ -45,7 +45,14 @@ Nic z toho zatím není provedeno. Každý bod potřebuje doklad, nebo Janovo ro
 | H | Sophie von König, rozená von Gillern (× 1818 Lehnice) = jedna z dcer Friedricha Wilhelma (1797 nebo 1798) | Dcera nejmenovaného majora von Gillern v Lehnici. | Obě kandidátky nesou jméno Sophie. | Oddací zápis 1818 se jmény rodičů. |
 | I | Paní von Woysciechowsky rozená von Gillern (Otmuchov 1820, Simsdorf u Zülz 1824) = dcera Carla Josepha a Antonie von Nerlich (Maria Ernestina * 1788 nebo Maria Henriette * 1791) | [úsudek] Titul, doba a místa: Antonie pocházela z Reisewitz u Otmuchova, rodiče žili v Ober-Glogau (otec † 1824, matka † 1830), nedaleko Zülz. Doplněno večer 5. 12. (č. 1980). | Přímý doklad chybí. | Sňatek s kapitánem Woysciechowským se jmény rodičů; úmrtní oznámení rodičů podepsaná dětmi. [Výsledek](../2026-12-05-rosnochau-joseph-1790/README.md) |
 
-**Kdo na kandidátech pracuje (5. 12. 2026 noc):** F a I – krok T6-7, 2. kolo hotovo (č. 2009–2013, [výsledek](../2026-12-05-rosnochau-joseph-kolo2/README.md): úmrtní oznámení Antonie 1830 podepsal syn, pobočník střelců, bez jmen sourozenců), [3. kolo](../../../zadani_lokalni_rosnochau_joseph_kolo3.md); B – čeká na Janovo rozhodnutí (přímý doklad je na FamilySearch jen ve středisku); A, C, D, E, G a H – [zadání 1. kola](../../../zadani_lokalni_nezarazeni_kolo1.md).
+**Kdo na kandidátech pracuje (5. 12. 2026 noc):** F a I – krok T6-7, 2. kolo hotovo (č. 2009–2013, [výsledek](../2026-12-05-rosnochau-joseph-kolo2/README.md): úmrtní oznámení Antonie 1830 podepsal syn, pobočník střelců, bez jmen sourozenců), [3. kolo](../../../zadani_lokalni_rosnochau_joseph_kolo3.md); B – čeká na Janovo rozhodnutí (přímý doklad je na FamilySearch jen ve středisku); A, C, D, E, G a H – 1. a 2. kolo hotovo (č. 2015–2021, [výsledek](../2026-12-05-nezarazeni-kolo1/README.md)), [3. kolo](../../../zadani_lokalni_nezarazeni_kolo3.md).
+
+**Výsledky 1. a 2. kola (5. 12. 2026 noc, č. 2015–2021) – nic nesloučeno, všichni kandidáti dál otevření:**
+- **D:** přečten křest 8. 8. 1786 ve Stínavě – Johann Franz Leopold, syn „Freyherrn Johann V: Giller“, vrchnosti v Kulmikau, a choti Cathariny. Pohřeb Johanne Augustine 1793 a její křest 1790 nejsou na FamilySearch (katolická kniha končí I/1787, evangelické knihy chybějí).
+- **E:** „Jgfr. Marie Johane Wihanin“ je kmotrou v kladské posádce 23. 9. 1776 (?), tedy ještě svobodná. Sňatek s Gillerem v dosud prošlých pramenech není. Roku 1786 se manželka barona z Kulmikau jmenuje Catharina. Husar Johann Christoph ze Stínavy (1780, 1783) je Bittner – vyřazen.
+- **G:** první číslice věku Cathariny (1747) zůstává nejistá (20, 30 nebo 40). Druhý sňatek do II/1751 a pohřeb písaře do III/1749 v prošlém rozsahu nejsou.
+- **H:** rejstřík uvádí i Sophii Amalii Friedericke (* 21. 4. 1798) se stejnými rodiči jako Sophie Ernestine (1797). Pohřby a oddavky jsou zamčené.
+- **A a C:** pohřeb 27. 2. 1745 neuvádí manžela ani věk a místo je Altwohlau, ne Rettkau. Hochkirch je na FamilySearch zamčený.
 
 ## Pravidla pro další zápisy
 

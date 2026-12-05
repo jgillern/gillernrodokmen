@@ -3564,14 +3564,15 @@
     "pozn": "„Den 21. hujus“ znamená 21. tohoto měsíce. Předchozí zápis uvádí 21. března, následující 22. března. Jde o datum křtu. Rodiče jsou shodně uvedeni u dcery Marie Barbory Josefy Jáchymy pokřtěné 20. 3. 1750."
   },
   {
-    "klic": "z_1745_wohlau_antonia_ruffer",
-    "druh": "Z",
-    "datum": "27. 2. 1745",
-    "nazev": "Pohřeb Antonie von Giller, rozené von Rüffer, u volovských karmelitánů",
-    "svazek": "wohlau_d1320_2",
-    "strana": "sn. 244 vlevo, druhý zápis, Doppelseite 00243",
-    "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-49B5-6",
-    "shrnuti": "Matrika uvádí 27. únor jako den pohřbu, jmenuje Starý Volov a karmelitány. Podle jména, rodného příjmení, titulu a místa jde velmi pravděpodobně o Marii Antonii z rodiny doložené v Rettkau. Datum úmrtí 25. 4. 1745 v Siebmacherovi z roku 1894 je s tímto pohřbem neslučitelné. Přesný den smrti chybí."
+   "klic": "z_1745_wohlau_antonia_ruffer",
+   "druh": "Z",
+   "datum": "27. 2. 1745",
+   "nazev": "Pohřeb Antonie von Giller, rozené von Rüffer, u volovských karmelitánů",
+   "svazek": "wohlau_d1320_2",
+   "strana": "sn. 244 vlevo, druhý zápis, Doppelseite 00243",
+   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-49B5-6",
+   "shrnuti": "Dne 27. února 1745 byla u volovských karmelitánů pohřbena „Ihro Freyherrl. Gnaden Frau Frau Antonia von Gillerin“, rozená Rüffern (?). Druhý řádek ji spojuje se „svobodnopanskými Schweinitzovskými (?) statky Altwohlau“ (Starý Volov); slovo před tím se čte nejistě (nájemkyně ?, držitelka ?, vdova ?). Jméno manžela zápis neuvádí a místo pro věk zůstalo prázdné. Podle jména, rodného příjmení, titulu a místa jde velmi pravděpodobně o Marii Antonii z rodiny doložené v Rettkau. Datum úmrtí 25. 4. 1745 v Siebmacherovi z roku 1894 je s tímto pohřbem neslučitelné.",
+   "pozn": "Znovu čteno 5. 12. 2026 (krok T6-1, 1. kolo; pomocník uvádí sn. 427 téhož odkazu). Pomocník četl u místa „Rettkau (?)“, Claude na výřezu „Altwohlau“; rodné příjmení pomocník „Röndern (?)“, dříve „von denen Rüffern“. Na výřezu stojí bez „von denen“. Jméno manžela v zápisu není. Přesný den smrti chybí."
   },
   {
     "klic": "z_1746_wohlau_rosalia_schwarzenfeld",
@@ -6412,13 +6413,13 @@
  {
   "klic": "j_1772_glatz_wihan_marie_johanne_kmotra",
   "druh": "J",
-  "datum": "1772–1795",
+  "datum": "23. 9. 1776 (?)",
   "nazev": "Svobodná Marie Johanne Wihanová jako kmotra v kladské posádce",
-  "shrnuti": "Jmenný rejstřík uvádí ve křtu č. 39 Marii Johanne Wihanovou jako svobodnou kmotru. Ve spodní části obrazu lze přečíst Johanne Wihanin. K prověření zůstává datum, případná totožnost s Johannou Wihanin z městského katolického křtu 1778 a případná vazba na Kulmikau.",
-  "strana": "IR 33-2, křty, sn. 20, č. 39; DES č. 23310029",
+  "shrnuti": "Přečtený zápis posádkové knihy: 23. září (rok na výřezu není, pomocník čte pravděpodobně 1776) byla pokřtěna Johane Mariane Thecla Louisa, dcera Franze Elsnera (?), felčara (?) setniny von Germar, a Reginy Scholzové. Druhou kmotrou byla „Jgfr. Marie Johane Wihanin“ – svobodná Marie Johanna Wihanová. Jméno a město odpovídají matce z katolického křtu Johannese Carola Petra v Kladsku 1778 (podle rejstříku Johanna Wihanin). Totožnost obou žen ani vazba na Kulmikau doložena není.",
+  "strana": "IR 33-2, Tauf- und Trauungsbuch, s. 15, sn. 20, č. 39; DES č. 23310029",
   "svazek": "glatz_matricula_ir33_2",
   "odkaz": "https://data.matricula-online.eu/de/deutschland/preussischer_kulturbesitz/garnisons-kirchenbuecher-glatz/Infanterie-Regiment+Nr.+33-2/?pg=20",
-  "pozn": "Doslovná pole rejstříku DES, nikoli celý přepis křtu. Rozpětí let označuje knihu. Pro publikaci je připojen přímý snímek Matricula; výřez v použitelném rozlišení se nepodařilo získat."
+  "pozn": "Původně jen pole rejstříku DES. Zápis na obraze přečetl pomocník 5. 12. 2026 (krok T6-1, 1. kolo), výřez ověřen v cloudu. Rok na okraji výřezu chybí; rozsah knihy 1772–1795."
  },
  {
   "klic": "j_1788_glatz_giller_stehr_dimise",
@@ -8480,11 +8481,11 @@
   "druh": "Z",
   "datum": "24. 11. 1747",
   "nazev": "Pohřeb Cathariny, manželky písaře Constantina Güllera",
-  "shrnuti": "Ve Schmigrode (Żmigródku) je zapsán pohřeb Cathariny, manželky hospodářského písaře Constantina Güllera. Jméno, místo i služba souhlasí s rodinou doloženou při křtu 22. 5. 1747. Věk je pravděpodobně 40 let.",
+  "shrnuti": "Ve Schmigrode (Żmigródku) je zapsán pohřeb Cathariny, manželky hospodářského písaře Constantina Güllera („H. Constantin Güller Herrschafftl. Schreibers Ehe Frau Catharina“). Jméno, místo i služba souhlasí s rodinou doloženou při křtu 22. 5. 1747. Věk stojí jen v textu („alt …0 jahr“); první číslice je nejistá – dřívější četba 40 (?), druhé čtení pomocníka 20 (?).",
   "strana": "D 1151, DGS 008245736, s. 443 vlevo, sn. 524",
   "svazek": "trachenberg_8245736",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SCLS?i=523&lang=en",
-  "pozn": "List je nadepsán November a v sousedních listech pokračuje prosinec 1747. Den 24 je připsán pod záznam z 30. Proto je listopad hodnocen jako pravděpodobný. Vlastní rodné příjmení zemřelé tu uvedeno není. Věk byl při první četbě nejistý mezi 40 a 48, zvětšení více podporuje 40.",
+  "pozn": "List je nadepsán November a v sousedních listech pokračuje prosinec 1747. Den 24 je připsán pod záznam z 30. Proto je listopad hodnocen jako pravděpodobný. Vlastní rodné příjmení zemřelé tu uvedeno není. Věk byl při první četbě nejistý mezi 40 a 48, zvětšení podporovalo 40. Při druhém čtení 5. 12. 2026 (krok T6-1) četl pomocník „20 (?)“, možná „30“; sloupec vpravo je u zápisu prázdný. Rozhodne snímek v plném rozlišení.",
   "snimek": 524
  },
  {
@@ -8596,5 +8597,27 @@
   "odkaz": "https://www.sbc.org.pl/dlibra/publication/389487/edition/367109",
   "pozn": "Křestní jméno ročenka neuvádí. [úsudek] Pravděpodobně týž důstojník jako podporučík u vratislavských střelců 1821, pobočník 2. oddílu střelců 1826 a pisatel úmrtního oznámení Antonie von Gillern 1830; v datech je kandidátem Dominikus. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-rosnochau-joseph-kolo2), výřez ověřen v cloudu.",
   "klic": "j_1820_breslau_gillern_strelci_podporucik"
+ },
+ {
+  "klic": "n_1786_kulmikau_giller_johann_franz_leopold",
+  "druh": "N",
+  "datum": "8. 8. 1786",
+  "nazev": "Křest Johanna Franze Leopolda, syna barona Johanna von Giller z Kulmikau (Stínava)",
+  "shrnuti": "8. srpna 1786 byl ve Stínavě pokřtěn synáček „des Hoch- und Wohlgebohrnen Freyherrn Johann V: Giller als Herrschaft“ z Kulmikau (Culmicau) a jeho choti Cathariny, narozený 6. 8. v 6 hodin ráno. Dostal jméno Johann Franz Leopold. Kmotry byli baronka Barbara de Cocceji, dědičná paní na Barschau, Polach a Borschütz (?), Franz von Rey (?), dědičný pán na Großausten (?), a Joseph von Langenickel (?), dědičný pán na Gurkau. Jméno otce Johann je připsáno nad řádek.",
+  "strana": "D 1493, s. 90 vlevo (Doppelseite 0090 links), sn. 474, poslední zápis",
+  "svazek": "steinau_d1493_8241028",
+  "odkaz": "https://www.familysearch.org/search/film/008241028?i=473",
+  "pozn": "Přečetl pomocník 5. 12. 2026 (krok T6-1, 1. kolo), výřez ověřen v cloudu. Rok 1786 stojí na okraji téže strany. Rodné příjmení matky zápis neuvádí. [úsudek] Otcem je velmi pravděpodobně Johann Christoph, držitel Kulmikau od roku 1785 († 1804), a dítě je Leopold z Kulmikau doložený roku 1809."
+ },
+ {
+  "klic": "n_1798_liegnitz_gillern_sophie_amalie_rejstrik",
+  "druh": "N",
+  "datum": "22. 4. 1798",
+  "nazev": "Rejstřík: křest Sophie Amalie Friedericke von Gillern, posádková obec Lehnice",
+  "shrnuti": "Jmenný rejstřík FamilySearch k evangelické posádkové matrice v Lehnici uvádí Sophii Amalii Friedericke von Gillern, narozenou 21. 4. 1798 a pokřtěnou 22. 4. 1798. Otcem je Friedrich Wilhelm von Gillern, matkou Anne Mariane von Gillern. Datum narození souhlasí s tištěným oznámením (kapitán von Gillern od Wartenslebenova pluku a manželka rozená von Rochow). Rejstřík tak přiřazuje Sophii z roku 1797 i Sophii z roku 1798 téže dvojici rodičů.",
+  "strana": "DGS 102469345, část 6, sn. 65, s. 124–125; indexovaná položka QPVB-JPC7 (?)",
+  "svazek": "fs_liegnitz_garnison_72112",
+  "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QPVB-JPC7",
+  "pozn": "Přečten jen rejstřík (snímek obrazovky pomocníka 5. 12. 2026, krok T6-1, 1. kolo). Obraz filmu je zamčený. Kód položky je čten ze zmenšeného snímku a může být nepřesný. [úsudek] Spojením s tiskem 1798 byla Anna Mariana rozená von Rochow."
  }
 ]

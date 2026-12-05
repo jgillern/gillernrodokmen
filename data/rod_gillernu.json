@@ -1356,7 +1356,8 @@
       "vazba": "Hospodářský písař v okruhu Hatzfeldů a doložený otec Marie Terezie. Velmi pravděpodobně totožný s Constantinem Leopoldem oddaným roku 1721. Jeho vztah k Maximiliánovi je otevřený.",
       "fakta": [
         "22. 5. 1747 je v žmigrodském křtu dcery Marie Terezie výslovně uveden jako Leopold Constantin Güller, panský hospodářský písař ze Schmigrode (dnes Żmigródek). Jeho žena Catharina je zapsána s rodným příjmením čteným Poppin (?), možné je i Joppin.",
-        "Při pohřbu Cathariny 24. 11. (?) 1747 je v Żmigródku hospodářský písař zapsán jen jako Constantin Güller. Její věk se čte pravděpodobně 40 let.",
+        "Při pohřbu Cathariny 24. 11. (?) 1747 je v Żmigródku hospodářský písař zapsán jen jako Constantin Güller. Věk stojí jen v textu a první číslice je nejistá: dřívější četba 40 (?), druhé čtení 20 (?) nebo 30 (?). Věk kolem 45–50 let by odpovídal nevěstě z roku 1721, 20 nebo 30 let by ji vylučovalo.",
+        "Druhý sňatek písaře ani jeho pohřeb zatím doloženy nejsou.",
         "Velmi podobný zápis z Korzeńska 24. 9. 1743 jmenuje Constantina Güllera jako hospodářského písaře téhož panství, pravděpodobně také ze Schmiegrode. Stejná funkce, jméno Constantin a místní údaj podporují pravděpodobnou totožnost.",
         "Constantin Leopold v oddavkách roku 1721 a Leopold Constantin v křtu roku 1747 mají dvě shodná křestní jména a žijí v témže farním okruhu. Nové čtení obou rodných příjmení jako Poppin podporuje pravděpodobnou totožnost, přímá spojovací listina chybí."
       ],
@@ -1500,10 +1501,12 @@
       "vazba": "Podle křestního rejstříku dcera Friedricha Wilhelma von Gillern a Mariany.",
       "fakta": [
         "Narodila se 6. 3. 1797 a podle rejstříku lehnické posádkové matriky byla pokřtěna 7. 3. 1797. Rejstřík uvádí matku jako „Ama. Mariana“. Původní zápis ještě nebyl ověřen.",
-        "Totožnost se Sophií provdanou za poručíka von König roku 1818 zůstává otevřená."
+        "Totožnost se Sophií provdanou za poručíka von König roku 1818 zůstává otevřená.",
+        "Týž rejstřík uvádí 22. 4. 1798 křest její sestry Sophie Amalie Friedericke se stejnými rodiči. Dvě dcery jménem Sophie během 13 měsíců naznačují, že starší nejspíš brzy zemřela [úsudek]. Její pohřeb doložen není."
       ],
       "zaznamy": [
-        "n_1797_liegnitz_gillern_sophie_ernestine_friederike"
+        "n_1797_liegnitz_gillern_sophie_ernestine_friederike",
+        "n_1798_liegnitz_gillern_sophie_amalie_rejstrik"
       ],
       "vztahy": [
         {
@@ -7126,12 +7129,15 @@
       "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
       "roky": "asi červen 1790 – † 3. 11. 1793",
       "stav": "doc",
-      "vazba": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804.",
+      "vazba": "Nejmladší dcera barona von Gillern z Kulmikau. Pravděpodobným otcem je baron Johann (Christoph), roku 1786 vrchnost v Kulmikau s manželkou Catharinou. Přímý doklad o jejích rodičích chybí.",
       "fakta": [
-        "Dobový tisk uvádí čtyři křestní jména a věk 3 roky a 5 měsíců. Jméno matky a místo narození v oznámení chybějí."
+        "Dobový tisk uvádí čtyři křestní jména a věk 3 roky a 5 měsíců. Jméno matky a místo narození v oznámení chybějí.",
+        "Roku 1786 je vrchností v Kulmikau „Freyherr Johann V: Giller“ s manželkou Catharinou, rodiči Johanna Franze Leopolda (křest ve Stínavě 8. 8. 1786).",
+        "Její křest (asi červen 1790) ani pohřeb (1793) zatím doloženy nejsou."
       ],
       "zaznamy": [
-        "z_1793_kulmikau_gillern_johanne_augustine"
+        "z_1793_kulmikau_gillern_johanne_augustine",
+        "n_1786_kulmikau_giller_johann_franz_leopold"
       ]
     },
     "johann_christoph_kulmikau": {
@@ -7149,7 +7155,8 @@
         "V listopadu 1793 zemřela nejmladší dcera barona von Gillern z Kulmikau, Johanne Augustine Barbara Caroline. Otcova křestní jména chybějí. Je možné, že byla dcerou Johanna Christopha.",
         "V roce 1785 získal Kulmikau od zemského rady von Unruha svobodný pán von Gillern. Zimmermann neuvádí křestní jméno kupce.",
         "Johann Christoph byl v červnu 1804 podle dobového oznámení dědičným pánem na Kulmikau a zemřel v Lehnici ve věku 52 let a jednoho měsíce.",
-        "Rejstřík v hrabství Kladsko uvádí roku 1778 stejnojmenného barona s Johannou Wihanin. Křest jejich dítěte je konkrétní stopa k možnému dřívějšímu působišti."
+        "Rejstřík v hrabství Kladsko uvádí roku 1778 stejnojmenného barona s Johannou Wihanin. Křest jejich dítěte je konkrétní stopa k možnému dřívějšímu působišti. Roku 1786 se manželka barona z Kulmikau jmenuje Catharina – jde tedy buď o dva různé muže, nebo o druhé manželství.",
+        "Dne 8. 8. 1786 dal ve Stínavě „Freyherr Johann V: Giller als Herrschaft“ z Kulmikau pokřtít syna Johanna Franze Leopolda, narozeného 6. 8.; matkou byla jeho choť Catharina. Křestní jméno Johann je připsáno nad řádek, jméno Christoph v zápisu není. [úsudek] Titul, statek a doba (Kulmikau od roku 1785) ukazují na Johanna Christopha."
       ],
       "zdroje": [
         {
@@ -7172,7 +7179,8 @@
         "n_1753_rettkau_giller_ernst_wilhelm",
         "n_1754_rettkau_giller_leopold_antonius",
         "n_1790_jaschguettel_joseph_antonius_giller_1790",
-        "n_1793_jaschguettel_carl_giller_gandau_1793"
+        "n_1793_jaschguettel_carl_giller_gandau_1793",
+        "n_1786_kulmikau_giller_johann_franz_leopold"
       ],
       "vztahy": [
         {
@@ -7200,7 +7208,8 @@
       "stav": "prob",
       "vazba": "Možná totožnost s držitelem Kulmikau. Křestní předloha může uvést bydliště, hodnost či kmotry.",
       "fakta": [
-        "V kladském posádkovém křtu č. 39 je v rejstříku svobodná kmotra Marie Johanne Wihanová. Podoba jména a město odpovídají matce z roku 1778. Přesná datace a totožnost se ještě ověřují.",
+        "V kladské posádkové knize 33. pěšího pluku (křest č. 39 z 23. 9., rok pravděpodobně 1776) je druhou kmotrou „Jgfr. Marie Johane Wihanin“ – svobodná Marie Johanna Wihanová. Zápis je přečten na obraze. Jméno a město odpovídají matce z roku 1778, totožnost obou žen doložena není.",
+        "Sňatek barona Gillera s Wihanovou zatím doložen není. Roku 1786 je manželkou barona Johanna z Kulmikau Catharina.",
         "Dne 13. 8. 1778 se podle rejstříku narodil Johannes Carolus Petrus Giller. Křest byl 15. 8. Film 007998280 patří katolické farnosti města Kladska.",
         "Otcem byl baron Johann Christoph Giller, matkou Johanna Wihanin.",
         "Křest v Rettkau roku 1752 a akademie v Lehnici dávají možného kandidáta na otce. Kladský záznam zatím nelze přímo propojit s tímto vojákem ani s baronem z Kulmikau."
@@ -7213,16 +7222,17 @@
     "leopold_kulmikau": {
       "jmeno": "Leopold svobodný pán von Gillern",
       "krest": "Leopold",
-      "roky": "doložen 1809",
+      "roky": "pravděpodobně * 6. 8. 1786 Kulmikau; doložen 1809",
       "stav": "doc",
-      "vazba": "Bratr Augusty von Gillern, provdané Haynové. Velmi pravděpodobně syn Johanna Christopha z Kulmikau.",
+      "vazba": "Bratr Augusty von Gillern, provdané Haynové. Velmi pravděpodobně syn Johanna Christopha z Kulmikau. [úsudek] Velmi pravděpodobně totožný s Johannem Franzem Leopoldem, pokřtěným 8. 8. 1786 ve Stínavě jako syn barona Johanna z Kulmikau a Cathariny.",
       "fakta": [
         "Oznámení Augustina sňatku z 28. 5. 1804 výslovně jmenuje jejího otce jako barona na Kulmikau. Téhož roku zde držel statek Johann Christoph von Gillern. Tato kombinace s oznámením o obou sourozencích jako pozůstalých z roku 1809 posiluje přiřazení Leopolda k Johannovi Christophovi.",
         "Podporučík Gillern je u braniborských kyrysníků i v rukopise z dubna 1812. Téhož příjmení je rytmistr v magdeburském pluku roku 1819. Magdeburský pluk při vzniku převzal jednu eskadronu právě od braniborských kyrysníků. Křestní jméno v nových soupisech chybí.",
         "Oznamuje se předčasné zplnoletnění Leopolda roku 1809. Starší Leopold z lehnické akademie měl 21 let už roku 1775 a představuje samostatnou osobu.",
         "Druhý tisk ročenky z roku 1806 uvádí barona von Gillern jako korneta kyrysníků Gensdarmes v Berlíně. Rukopis roku 1808 vede podporučíka Gillerna u braniborských kyrysníků a jmenuje jeho předchozí útvar Gensdarmes. [úsudek] V souvislosti se jmenovitým dokladem z roku 1809 jde velmi pravděpodobně o Leopolda z Kulmikau.",
         "V prosinci 1809 uveden jako poručík 1. braniborského kyrysnického pluku a jako pozůstalý po baronovi z Kulmikau.",
-        "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Seznamy tohoto pluku mají Gillernova rytmistra ve službě v letech 1828–1829 a se shodnou funkcí majora až v ročence 1830. [úsudek] Pokud je to Leopold, lehnický kmotr z října 1828 byl spíše jiným Gillernem. Totožnost s majorem z Peiswitz zůstává otevřená."
+        "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Seznamy tohoto pluku mají Gillernova rytmistra ve službě v letech 1828–1829 a se shodnou funkcí majora až v ročence 1830. [úsudek] Pokud je to Leopold, lehnický kmotr z října 1828 byl spíše jiným Gillernem. Totožnost s majorem z Peiswitz zůstává otevřená.",
+        "Dne 8. 8. 1786 byl ve Stínavě pokřtěn Johann Franz Leopold, syn „Freyherrn Johann V: Giller“, vrchnosti v Kulmikau, a jeho choti Cathariny, narozený 6. 8. 1786. [úsudek] Rok narození odpovídá Leopoldovi (1786–1846) z rejstříku důstojníků 7. kyrysnického pluku i předčasnému zplnoletnění roku 1809. Plné jméno Franz Leopold nese major ve výslužbě von Gillern z Peiswitz, jehož závěť z roku 1835 je známa jen z katalogu (Státní archiv ve Vratislavi, pobočka Lehnice, 85/309/0/18/12705). Podle dobového tisku (čtení zatím nejisté) zemřel roku 1835 v Lehnici major ve výslužbě svobodný pán von Gillern ve věku 87 let. Pokud by šlo o pisatele závěti, byl by Franz Leopold z Peiswitz jiný, starší muž."
       ],
       "zdroje": [
         {
@@ -7237,7 +7247,8 @@
         "j_1809_kulmikau_gillern_leopold_von_hahn",
         "j_1806_berlin_gillern_kornet",
         "j_1808_brandenburg_gillern_kyrysnik",
-        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
+        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk",
+        "n_1786_kulmikau_giller_johann_franz_leopold"
       ],
       "vztahy": [
         {
@@ -7290,12 +7301,14 @@
         "Dne 23. 10. 1821 se v Lehnici narodila Adelgunde Christiane Mathilde Emilie Ottilie manželce poručíka von König rozené von Gillern. [úsudek] Místo, příjmení a hodnost odpovídají Sophiiným oddavkám z roku 1818. Přesná křestní jména rodičů může určit matriční křest.",
         "Dne 20. 1. 1818 se v Lehnici oženil poručík von König se Sophií, dcerou majora von Gillern, podle dobového oznámení.",
         "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují.",
-        "Dobový tisk vede Sophii Amal. Fridr. narozenou 21. 4. 1798 v Lehnici v rodině kapitána von Gillern a jeho ženy rozené von Rochow. Jde o druhou kandidátku vedle Sophie Ernestiny Friederiky z rejstříku roku 1797. Obě stopy čekají na ověření originálními zápisy."
+        "Dobový tisk vede Sophii Amal. Fridr. narozenou 21. 4. 1798 v Lehnici v rodině kapitána von Gillern a jeho ženy rozené von Rochow. Jde o druhou kandidátku vedle Sophie Ernestiny Friederiky z rejstříku roku 1797. Obě stopy čekají na ověření originálními zápisy.",
+        "Rejstřík lehnické posádkové matriky přiřazuje obě Sophie (1797 i 1798) Friedrichu Wilhelmovi von Gillern a Anně Marianě. [úsudek] Pokud starší dívka zemřela, byla nevěstou roku 1818 spíše Sophie Amalie (* 1798). Oddací zápis z roku 1818 zatím doložen není."
       ],
       "zaznamy": [
         "n_1821_liegnitz_koenig_adelgunde_tisk",
         "o_1818_liegnitz_gillern_sophie_von_koenig",
-        "n_1798_liegnitz_gillern_sophie_amalie_friederike"
+        "n_1798_liegnitz_gillern_sophie_amalie_friederike",
+        "n_1798_liegnitz_gillern_sophie_amalie_rejstrik"
       ]
     },
     "sophie_amalie_liegnitz_1798": {
@@ -7303,13 +7316,15 @@
       "krest": "Sophie Amal. Fridr.",
       "roky": "* 21. 4. 1798 Lehnice",
       "stav": "doc",
-      "vazba": "Dcera kapitána von Gillern z Wartenslebenova pluku a ženy rozené von Rochow. [úsudek] Pravděpodobně domácnost Friedricha Wilhelma a Anny Mariany z lehnického indexu 1797.",
+      "vazba": "Dcera kapitána Friedricha Wilhelma von Gillern z Wartenslebenova pluku a Anny Mariany rozené von Rochow – rodiče podle rejstříku posádkové matriky, rodné jméno matky podle dobového tisku.",
       "fakta": [
         "Dobové oznámení uvádí narození v Lehnici 21. 4. 1798 a zapisuje její jména jako „Sophie Amal. Fridr.“",
-        "Sophie Ernestine Friederike z indexu 1797 má jiné prostřední jméno a datum. Jejich osudy a totožnost nevěsty von König z roku 1818 čekají na samostatné ověření."
+        "Rejstřík lehnické posádkové matriky uvádí narození 21. 4. a křest 22. 4. 1798 jako Sophie Amalie Friedericke von Gillern, rodiče Friedrich Wilhelm von Gillern a Anne Mariane.",
+        "Sophie Ernestine Friederike (křest 7. 3. 1797) je podle rejstříku dcerou týchž rodičů. [úsudek] Druhé jméno Sophie po 13 měsících naznačuje, že starší sestra nejspíš zemřela; pohřeb doložen není. Totožnost nevěsty von König z roku 1818 zůstává otevřená."
       ],
       "zaznamy": [
-        "n_1798_liegnitz_gillern_sophie_amalie_friederike"
+        "n_1798_liegnitz_gillern_sophie_amalie_friederike",
+        "n_1798_liegnitz_gillern_sophie_amalie_rejstrik"
       ]
     },
     "joseph_rosnochau_marklowice": {
@@ -11211,7 +11226,7 @@
                     "jmeno": "Leopold svobodný pán von Gillern",
                     "stav": "doc",
                     "vazba": "prob",
-                    "roky": "doložen 1809",
+                    "roky": "pravděpodobně * 6. 8. 1786; doložen 1809",
                     "profil": "leopold_kulmikau"
                   },
                   {
@@ -11252,7 +11267,7 @@
             "roky": "asi červen 1790 – † 3. 11. 1793",
             "stav": "doc",
             "profil": "johanne_augustine_kulmikau",
-            "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Možný otec je Johann Christoph, dědičný pán na Kulmikau doložený roku 1804."
+            "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Pravděpodobný otec je baron Johann (Christoph), roku 1786 vrchnost v Kulmikau s manželkou Catharinou."
           },
           {
             "jmeno": "Baron Johann Christoph Giller (hrabství Kladsko)",
@@ -11319,7 +11334,7 @@
                 "stav": "doc",
                 "vazba": "prob",
                 "roky": "* 21. 4. 1798 Lehnice",
-                "pozn": "Dobový tisk jmenuje matku rozenou von Rochow a otce jako kapitána Wartenslebenova pluku. Jeho křestní jméno chybí.",
+                "pozn": "Rejstřík posádkové matriky jmenuje rodiče Friedricha Wilhelma a Annu Marianu, dobový tisk matku rozenou von Rochow a otce jako kapitána Wartenslebenova pluku.",
                 "profil": "sophie_amalie_liegnitz_1798"
               },
               {

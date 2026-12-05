@@ -896,3 +896,9 @@ Původní znění řádku T6-1 před přeformulováním na postupné pročišťo
 Znění řádku T6-7 před zápisem výsledku 1. kola zadání (č. 1978–1981):
 
 | T6-7 | **Joseph von Gillern a Charlotte von Winkler.** Ověřit prvopis oddavek Rosnochau 30. 6. 1818, Josephův pluk a rytířský řád. V Horních Marklowicích získat jmenný soupis držby z roku 1830 a křest či pohřeb možné dcery Clothildy. | 6 | otevřená | střední | AP Katowice, SBC, AP Opole, FamilySearch, Geneteka | Opus | rozpracováno. **[Úsudek]** Joseph je pravděpodobně Josephus Antonius * 1790 z hlavního stromu (kandidát F, č. 1977). Sňatek potvrzen z tisku; Loslau ev. duplikát 1825 bez shody; Joseph u Knieho 1830; narození synů v Horních Marklowicích 1819 a 1823. Dál: prvopis oddavek Rosnochau 30. 6. 1818, katolický prvopis Loslau či jiný záznam 1825 (Clothilda), oba křty synů a nabytí statku nezávislou listinou. [Zadání](../../../zadani_lokalni_rosnochau_joseph_1790.md) · [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md) · [průběh](historie.md#průběh-otevřených-kroků-do-5-12-2026-přesunuto-z-tabulky-plánu-5-12-2026) |
+
+## T1-43 průběh do 5. 12. 2026 večer
+
+Znění řádku T1-43 před zápisem výsledku 1. kola zadání (č. 1982–1985):
+
+| T1-43 | **Kovanický Josef z 10. 3. 1746 (nemanželský syn Johanny Hlavsové).** Najít jeho další doklady: kovanické pohřby po srpnu 1761 souvisle, soupisy poddaných statku Kovanice po roce 1745, biřmování, odchod z poddanství; ověřit, zda manžel Kateřiny (1778, „syn ovčáka“) není týž Josef. | 1 | otevřená | velký | eBadatelna SOA Praha | Opus | Rozpracováno (č. 1343–1366, 1973). Křest 1746 a pohřeb Johanny 1781 přečteny, oddavky Kovanice 01–02 (1757–1784) bez Josefa. eBadatelna skriptu odmítá (č. 1975). [Zadání](../../../zadani_lokalni_kovanice_josef_1746.md) · [Kovanice](../2026-12-03-kovanice-josef-hampel/README.md) |

@@ -894,3 +894,9 @@ Sutom N, sn. 79, dne 27. 2. 1747 výslovně společná správa Dlažkovic, Podse
 ### Doplněk 5. 12. 2026 večer (č. 1974–1975)
 - **Katalog ÖStA (č. 1974, jen katalogové záznamy, žádné obrazy):** k Hatzfeldovi 1749–1750 jen jmenování Karla Friedricha tajným radou (HHStA StK Interiora Geheime Räte 6-84) a dopisy Cobenzlovi (Große Korrespondenz 335-21, 341-12, 355-13). Dotazy na Kufstein 1744, Kollwitz/Kolowitz, Poděbrady 1750 a Trachenberg 1748 bez výsledku. Prohledáno jen fulltextem katalogu; obsah spisů nečten.
 - **Neprověřeno a připraveno jako zadání:** Kufstein oddavky 1745–1747, křty 1745–1750, pohřby 1744–1752, rejstříky HKR 1744–1745 pod K ([zadání](../../../zadani_lokalni_kufstein_kapitan.md)); oddíl Trachenberg ve Schlesische Instantien-Notiz 1747, 1748, 1753 a vídeňský kalendář 1749–1751 ([zadání](../../../zadani_lokalni_hatzfeld_kalendare.md)); kovanické pohřby 8/1761–1786, oddavky Hlavsy v Budiměřicích, biřmování ([zadání](../../../zadani_lokalni_kovanice_josef_1746.md)).
+
+### Doplněk 5. 12. 2026 večer (č. 1982–1985)
+- **Kovanice, pohřby:** Kovanice 01 (id 7141) sn. 120–149 (VIII/1761–1770), Kovanice 02 (id 7142) sn. 71–95 (1771–1784), Kovanice 15 (id 13925) sn. 4–6 (I/1785–VIII/1786), každý zápis; rejstřík Kovanice 12 sn. 30 (heslo Hlawsa). Josef Hlavsa ve věku 15–40 let ani Josef, syn Johanny, v prošlém rozsahu není. Nejistý zápis 28. 12. 1785 (sn. 5) podle Clauda spíš syn Alžběty Šolcové (?), neověřeno v plném rozlišení.
+- **Nymburk 08 (id 10407), oddavky venkov sn. 158–182 (2/1767–2/1778):** ženich Hlavsa není.
+- **Katalog eBadatelny:** biřmování Nymburk/Kovanice není; soupisy poddaných pro lokalitu Kovanice nejsou (jen kronika 1926–1937).
+- **Neprověřeno:** Kovanice 15 sn. 3 (X–XII/1784), Nymburk 07 O 1765–II/1767, katalog VS Poděbrady ([zadání 2. kola](../../../zadani_lokalni_kovanice_josef_kolo2.md)).

@@ -140,3 +140,4 @@ Soubor má v repozitáři smíšené odsazení (začátek 2 mezery, novější �
 - **SLUB (sachsen.digital, digital.slub-dresden.de)** a **BSB (digitale-sammlungen.de)** mají ochranu Anubis (výpočetní výzva v prohlížeči) a v robots.txt zákaz pro ClaudeBot. Neobcházet; tištěné adresáře číst přes pomocníka v prohlížeči.
 - **ANNO (anno.onb.ac.at)** ukončilo spojení (reset) už u první stránky.
 - **ÖStA Archivinformationssystem** jde číst ručně přes Playwright jako „Claude-User“, po jednom dotazu (pole `#ctl00_cphMainArea_txtMitAllenWoertern`, tlačítko `#ctl00_cphMainArea_cmdSuchen`). Návrh: přidat do `slusne.py` seznam „jen prohlížeč“ i pro Matriken Tirol, SLUB a BSB, aby se na ně skript nepokoušel.
+- Doplněk večer 5. 12.: eBadatelna vrátila 403 i po vypršení brzdy, hned na první stránku prohlížeče `/d/<id>/<snímek>` (2. odmítnutí za 24 h). Pro eBadatelnu by `slusne.py` měl rovnou hlásit „jen prohlížeč“, jako u MZA.

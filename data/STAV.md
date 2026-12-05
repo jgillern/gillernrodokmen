@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Dlažkovice, Sutom a Hatzfeldovi úředníci (č. 1964–1969)
+
+- **Josef.** Dočteny celé ročníky křtů 1746–1747 v Dlažkovicích i Sutomě a 1737–1738 v Sutomě. Jmenovec Josef Heller z Podsedic patří jiné místní domácnosti.
+- **Sňatek.** Dlažkovice od listopadu 1743 do ledna 1750 bez hledaného páru. Sutom čtený ve stejném okně i před ním s rozsahem ve zprávě. Doloženy zejména samostatné místní rodiny Güllick/Tschüllick a Emanuel Güllanz.
+- **Hatzfeld.** Sutomský křest 1747 přímo jmenuje tři statky a jejich úředníky. Totéž území potvrzuje lesní atlas 1754. Český velkostatek bez evidovaných ročních účtů z cílových let. [Doklady a plán](badani/2026-12-05-dlazkovice-sutom/README.md)
+
 ## ★ 5. 12. 2026 – Güllerovi v Żmigródku a české statky Hatzfeldů (č. 1958–1963)
 
 - **Josef.** Obě křestní řady Žmigródu pro roky 1746–1747 bez hledaného otce v čitelných pasážích. Nově 126 začátků křtů ve vymezených levých a pravých úsecích.

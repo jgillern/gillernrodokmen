@@ -1114,17 +1114,17 @@
     "johann_joseph_constantin_giller_trachenberg": {
      "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
      "krest": "Johann Joseph Constantin",
-     "roky": "doložený 1737–1740, pravděpodobně také 1743",
+     "roky": "doložený 1737–1740",
      "stav": "doc",
      "vazba": "Doložený ve slezském Trachenbergu. Příbuzenský vztah k Maximiliánovi z Krehlau je otevřený.",
      "fakta": [
-      "Rytíř Joannes Constantin von Giller je jako kmotr tady doložen 6. 11. 1725. Oddavky 1721 a křty 1723–1724 dokládají ve městě také rytíře Constantina Leopolda Gillera s manželkou Annou Catharinou rozenou Joppovou. Komu patří zmínka z roku 1725, zůstává otevřené.",
+      "Rytíř Joannes Constantin von Giller je jako kmotr tady doložen 6. 11. 1725. Oddavky 1721 a křty 1723–1724 dokládají ve městě také rytíře Constantina Leopolda Gillera s manželkou Annou Catharinou rozenou Poppovou či Joppovou (?). Komu patří zmínka z roku 1725, zůstává otevřené.",
       "13. 10. 1737 kmotroval Hedwize Klingeové v Trachenbergu. Je uveden celým jménem a jako výběrčí akcízu (Accis Einnehmer).",
       "Johanna Eleonora, která při křtu v roce 1737 stála mezi kmotry s Constantinem, kmotrovala 5. 4. 1739 spolu s Marií Annou Elisabeth von Rohrscheidt. Jejich doložený společenský okruh zahrnoval lesmistrovu rodinu a vrchnostenského písaře Wenzela Herschela.",
-      "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera hraběcího lesmistra rytíře Carla Friedricha von Rohrscheidt a Marie Apollonie rozené von Giller.",
+      "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Poppová či Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera hraběcího lesmistra rytíře Carla Friedricha von Rohrscheidt a Marie Apollonie rozené von Giller.",
       "2. 11. 1740 je v Trachenbergu pohřben jeho osm dní starý syn pod jménem Henricus Maximilianus. Shoda otce, místa, druhého jména a času podporuje totožnost s dítětem pokřtěným 26. 10. První křestní jméno se liší.",
       "V letech 1738–1740 je v téže farnosti doložené příjmení Jopp, mimo jiné u hospodářského písaře Franze Joppa. Jeho případné příbuzenství s Evou Catharinou zůstává otevřené.",
-      "24. 9. 1743 je v korzeńském křtu Constantin Güller hospodářským písařem hatzfeldského panství Trachenberg. Spolu s ním kmotrovala Johanna Eleonora Herschelová stejně jako roku 1737 s výběrčím Johannem Josephem Constantinem. Pravděpodobně jde o téhož muže. Zápis z roku 1743 používá pouze jméno Constantin a uvádí jinou funkci."
+      "24. 9. 1743 je v Korzeńsku hospodářský písař Constantin Güller s touž kmotrou Johannou Eleonorou Herschelovou. Dne 22. 5. 1747 je ovšem v téže funkci výslovně Leopold Constantin Güller v Żmigródku. Podobnost čtení rodného jména Cathariny z let 1740 a 1747 je další vodítko. Přiřazení písaře z roku 1743 k výběrčímu zůstává otevřené."
      ],
      "vztahy": [
       {
@@ -1140,7 +1140,8 @@
       "n_1740_trachenberg_giller_franz_maximilian",
       "z_1740_trachenberg_giller_henricus_maximilian",
       "n_1740_trachenberg_jopp_maria_anna_elisabeth",
-      "n_1743_korzensko_kluge_maria_josepha_giller"
+      "n_1743_korzensko_kluge_maria_josepha_giller",
+      "n_1747_schmiegrode_guller_maria_theresia"
      ],
      "zdroje": [
       {
@@ -1150,6 +1151,10 @@
       {
        "nazev": "Constantin Leopold Giller doložený v Žmigrodě v letech 1721–1724",
        "odkaz": "/rod-gillernu/constantin_leopold_giller_trachenberg/"
+      },
+      {
+       "nazev": "Leopold Constantin Güller, hospodářský písař v Żmigródku",
+       "odkaz": "/rod-gillernu/leopold_constantin_guller_schmiegrode_1747/"
       }
      ]
     },
@@ -1158,7 +1163,7 @@
       "krest": "Frantz Maximilian",
       "roky": "křest 26. 10. 1740, Żmigród",
       "stav": "doc",
-      "vazba": "Syn Josepha Constantina Gillera a Evy Cathariny rozené Joppové (?). Napojení rodiny na hlavní strom zůstává otevřené.",
+      "vazba": "Syn Josepha Constantina Gillera a Evy Cathariny rozené Poppové či Joppové (?). Napojení rodiny na hlavní strom zůstává otevřené.",
       "fakta": [
         "Pokřtěn 26. 10. 1740 v Trachenbergu (dnes Żmigród). Jeho kmotrou byla Maria Anna Elisabeth von Rohrscheidt, dcera místního lesmistra a Marie Apollonie rozené von Giller.",
         "Zřejmě jde o osm dní starého syna Constantina Gillera, pohřbeného zde 2. 11. 1740. Pohřební zápis má první jméno Henricus, křestní zápis Frantz."
@@ -1235,10 +1240,11 @@
       "stav": "doc",
       "vazba": "Syn stejnojmenného vratislavského syndika. Příbuzenská vazba k Johannovi Josephu Constantinovi Gillerovi a k Maximiliánovi z Krehlau je otevřená.",
       "fakta": [
-        "Dne 14. 10. 1721 se v Žmigrodě oženil s Annou Catharinou Joppovou, dcerou Franze Adama Joppa, kancelisty v úřadě hrabat Hatzfeldů.",
+        "Dne 14. 10. 1721 se v Žmigrodě oženil s Annou Catharinou, dcerou Franze Adama, kancelisty Hatzfeldů. Po srovnání iniciál v matrice se její rodné příjmení čte pravděpodobně Poppin, dříve Joppin.",
         "Dne 19. 7. 1723 je Anna Catharina při křtu zapsána jako manželka zdejšího Constantina Leopolda Gillera.",
         "Dne 20. 2. 1724 je při křtu dvojčat Gottlieba a Frantze zapsána jako manželka zdejšího rytíře Constantina von Giller. Jako kmotr tam stojí také Franz Krumbholz, syn správce Friedricha, který páru roku 1721 svědčil při svatbě.",
-        "Dne 6. 11. 1725 je v Žmigrodě zapsán rytíř Joannes Constantin von Giller. Shoda titulu a místa podporuje ztotožnění s Constantinem Leopoldem, plná křestní jména se liší."
+        "Dne 6. 11. 1725 je v Žmigrodě zapsán rytíř Joannes Constantin von Giller. Shoda titulu a místa podporuje ztotožnění s Constantinem Leopoldem, plná křestní jména se liší.",
+        "Roku 1747 se u křtu v Żmigródku objevuje hospodářský písař Leopold Constantin Güller s manželkou Catharinou. Doslovné čtení jejího rodného příjmení je Poppin (?), paleograficky je možné i Joppin. Shoda obou mužových jmen, okolí i pravděpodobně rodného jména ženy podporuje totožnost těchto dvou párů. Přímý spojovací doklad zatím chybí."
       ],
       "vztahy": [
         {
@@ -1250,7 +1256,65 @@
         "o_1721_trachenberg_giller_constantin_leopold_jopp",
         "n_1723_trachenberg_haubge_maria_magdalena_giller",
         "n_1724_trachenberg_bonnert_gottlieb_frantz_giller",
-        "n_1725_trachenberg_giller_joannes_constantin_kmotr"
+        "n_1725_trachenberg_giller_joannes_constantin_kmotr",
+        "n_1747_schmiegrode_guller_maria_theresia"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Možný pozdější doklad stejného muže v Żmigródku",
+          "odkaz": "/rod-gillernu/leopold_constantin_guller_schmiegrode_1747/"
+        }
+      ]
+    },
+    "leopold_constantin_guller_schmiegrode_1747": {
+      "jmeno": "Leopold Constantin Güller z Żmigródku",
+      "krest": "Leopold Constantin",
+      "roky": "doložen 1747, pravděpodobně také 1743",
+      "stav": "doc",
+      "vazba": "Hospodářský písař v okruhu Hatzfeldů a doložený otec Marie Terezie. Velmi pravděpodobně totožný s Constantinem Leopoldem oddaným roku 1721. Jeho vztah k Maximiliánovi je otevřený.",
+      "fakta": [
+        "22. 5. 1747 je v žmigrodském křtu dcery Marie Terezie výslovně uveden jako Leopold Constantin Güller, panský hospodářský písař ze Schmigrode (dnes Żmigródek). Jeho žena Catharina je zapsána s rodným příjmením čteným Poppin (?), možné je i Joppin.",
+        "Při pohřbu Cathariny 24. 11. (?) 1747 je v Żmigródku hospodářský písař zapsán jen jako Constantin Güller. Její věk se čte pravděpodobně 40 let.",
+        "Velmi podobný zápis z Korzeńska 24. 9. 1743 jmenuje Constantina Güllera jako hospodářského písaře téhož panství, pravděpodobně také ze Schmiegrode. Stejná funkce, jméno Constantin a místní údaj podporují pravděpodobnou totožnost.",
+        "Constantin Leopold v oddavkách roku 1721 a Leopold Constantin v křtu roku 1747 mají dvě shodná křestní jména a žijí v témže farním okruhu. Nové čtení obou rodných příjmení jako Poppin podporuje pravděpodobnou totožnost, přímá spojovací listina chybí."
+      ],
+      "vztahy": [
+        {
+          "vztah": "dcera",
+          "profil": "maria_theresia_guller_schmiegrode_1747"
+        }
+      ],
+      "zaznamy": [
+        "n_1747_schmiegrode_guller_maria_theresia",
+        "z_1747_schmiegrode_guller_catharina",
+        "n_1743_korzensko_kluge_maria_josepha_giller"
+      ],
+      "zdroje": [
+        {
+          "nazev": "Constantin Leopold Giller doložený od roku 1721",
+          "odkaz": "/rod-gillernu/constantin_leopold_giller_trachenberg/"
+        }
+      ]
+    },
+    "maria_theresia_guller_schmiegrode_1747": {
+      "jmeno": "Maria Terezie Güllerová",
+      "krest": "Maria Theresia",
+      "roky": "křest 22. 5. 1747, Żmigródek",
+      "stav": "doc",
+      "vazba": "Dcera hospodářského písaře Leopolda Constantina Güllera a Cathariny rozené Poppové (?), možné je také čtení Joppová.",
+      "fakta": [
+        "Pokřtěna 22. 5. 1747 v katolické matrice Žmigródu. Zápis uvádí místo Schmigrode.",
+        "Její matka Catharina je v Żmigródku pravděpodobně pohřbena v listopadu 1747."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "leopold_constantin_guller_schmiegrode_1747"
+        }
+      ],
+      "zaznamy": [
+        "n_1747_schmiegrode_guller_maria_theresia",
+        "z_1747_schmiegrode_guller_catharina"
       ]
     },
     "oswald_goldberg": {
@@ -10886,7 +10950,7 @@
                 "stav": "doc",
                 "vazba": "doc",
                 "roky": "doložený 1721–1724",
-                "manzel": "× 14. 10. 1721 Anna Catharina Joppová",
+                "manzel": "× 14. 10. 1721 Anna Catharina Poppová (?)",
                 "profil": "constantin_leopold_giller_trachenberg"
               }
             ]
@@ -10894,8 +10958,8 @@
           {
             "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
             "stav": "doc",
-            "roky": "doložený 1737–1740, pravděpodobně také 1743",
-            "pozn": "Měšťan a výběrčí akcízu, pravděpodobně hospodářský písař Hatzfeldů roku 1743. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Pro místního rytíře Joannese Constantina z roku 1725 je další možností Constantin Leopold, doložený roku 1724 se stejným titulem.",
+            "roky": "doložený 1737–1740",
+            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Pro místního rytíře Joannese Constantina z roku 1725 je další možností Constantin Leopold, doložený roku 1724 se stejným titulem. Totožnost s hospodářským písařem ze 40. let je otevřená.",
             "profil": "johann_joseph_constantin_giller_trachenberg",
             "deti": [
               {
@@ -10904,6 +10968,23 @@
                 "vazba": "doc",
                 "roky": "křest 26. 10. 1740, Żmigród",
                 "profil": "franz_maximilian_giller_trachenberg"
+              }
+            ]
+          },
+          {
+            "jmeno": "Leopold Constantin Güller z Żmigródku",
+            "stav": "doc",
+            "roky": "doložen 1747, pravděpodobně také 1743",
+            "pozn": "Hospodářský písař. Pravděpodobně totožný s Constantinem Leopoldem z oddavek roku 1721.",
+            "manzel": "Catharina, rozená Poppová (?)",
+            "profil": "leopold_constantin_guller_schmiegrode_1747",
+            "deti": [
+              {
+                "jmeno": "Maria Terezie Güllerová",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "křest 22. 5. 1747, Żmigródek",
+                "profil": "maria_theresia_guller_schmiegrode_1747"
               }
             ]
           },

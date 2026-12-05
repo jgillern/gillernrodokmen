@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Güllerovi v Żmigródku a české statky Hatzfeldů (č. 1958–1963)
+
+- **Josef.** Obě křestní řady Žmigródu pro roky 1746–1747 bez hledaného otce v čitelných pasážích. Nově 126 začátků křtů ve vymezených levých a pravých úsecích.
+- **Leopold Constantin Güller.** Hospodářský písař a otec Marie Terezie, 22. 5. 1747. Catharina rozená Poppová či Joppová je jako manželka Constantina pohřbena pravděpodobně 24. 11. 1747. Profily otce a dcery přidány do nezařazených. Písař v Korzeńsku 1743 pravděpodobně patří k této domácnosti.
+- **Hatzfeldové v Čechách.** Regest dohody 1749 jmenuje Podsedice a Skalku vedle slezského Žmigródu a Prusic. Český služební test lze začít v knihách Dlažkovice 29/1 a Sutom 158/3 a 158/6. [Zpráva s přepisy a výřezy](badani/2026-12-05-zmigrod-gullerovi-1747/README.md)
+
 ## ★ 5. 12. 2026 – Korzeńsko 1737–1738 a oddavky do 1742 (č. 1953–1957)
 
 - **Josef.** Obě řady D 0511 pro roky 1737–1738 v čitelných jménech bez hledaného křtu. Červenec a srpen 1737 výslovně prázdné, další poškozené strany popsané.

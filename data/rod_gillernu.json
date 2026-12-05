@@ -3669,12 +3669,16 @@
         "Pokřtěna 22. 4. 1717 v Krehlau (dnes Krzelów u Volova v Dolním Slezsku) jako dcera urozeného pana Carla Heinricha von Giller na Hammeru a paní Cathariny Barbary Eleonory.",
         "Kmotry byli Franz Valentin Klinge, purkmistr ve Winzigu, paní Carolina von Gillerová, „hejtmanová z Preichau“, a teta Eleonora Hedwig von Gillerová, paní na Horním Krehlau.",
         "20. 5. 1726 byla v Krehlau kmotrou jako „slečna Maria Josepha von Gillerin z Hammeru“. V červenci 1736 byla kmotrou znovu – tehdy za ni u křtu stála v zastoupení jiná urozená dáma a zápis ji nazývá dcerou pana Carla Heinricha von Giller, dědičného pána na Hammeru a Dolním Krehlau.",
+        "Její budoucí manžel Filip Augustin Noha ze Schwarzenfeldu je 26. 10. 1738 doložen jako volovský městský radní a správce cihelny. Jako městského signatáře ho volovský karmelitánský repertář zaznamenává 7. 1. 1740 i 30. 7. 1747.",
         "24. 11. 1747 se v Krehlau vdala za Philippa Augusta Nohu von Schwarzenfeld, radního ve Volově (Wohlau, dnes Wołów). Matrika má zkrácenou či hůře čitelnou podobu příjmení Noa. Ročenka na rok 1747 ho ve Volově uvádí jako radního, správce prostředků pro vojenské ubytování, depozitáře a inspektora staveb a mlýnů. Jako radní je jmenován i v ročenkách na léta 1748, 1752, 1753, 1759, 1765 a 1770. Oddávající je čten jako Joannes Nepomucenus Vincentius (?) von …. Ve svědecké části jsou patrná dvě označení Pater. Celá jména svědků ani osobní účast Maximiliána z obrazu bezpečně nevyčteme.",
         "Ve Volově byla 22. 1. 1746 pohřbena Rosalia, šestatřicetiletá manželka tamějšího radního von Schwartzenfeld. Dne 15. 9. 1751 tam byl pohřben šestiletý Caspar, syn radního Augusta von Schwarzenfeld. Jméno, predikát a úřad podporují určení muže jako Philippa Augusta Nohy. Caspar se narodil před jeho sňatkem s Marií Josefou Alžbětou. Rosalia je jeho pravděpodobnou matkou, pohřeb ji nejmenuje.",
         "Závěť Karla z Rache (Hlohov, 4. 10. 1777) ji jmenuje na prvním místě mezi dětmi Cathariny Barbary roz. Nerlichové jako „Josepha von Schar(r)enfeld geb. von Giller“, paní radní ve Volově."
       ],
       "zaznamy": [
         "n_1736_krehlau_giller_kmotra",
+        "j_1738_volov_noha_cihelna",
+        "j_1740_volov_noha_vodovod",
+        "j_1747_volov_noha_strelecky_domek",
         "o_1747_krehlau_giller_maria_josepha",
         "z_1746_wohlau_rosalia_schwarzenfeld",
         "z_1751_wohlau_caspar_schwarzenfeld",
@@ -4881,6 +4885,7 @@
       "Josefa Rozálie byla pohřbena 18. 8. 1728 ve věku čtyř dnů. Otec byl pohřben ve Stínavě 5. 2. 1741 ve věku 59 let.",
       "Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Otcem Johanny Nerlichové pokřtěné 5. 1. 1724 byl radní Johann Georg.",
       "Dcera Carolina Clara Constantia byla pokřtěna 1. 3. 1730 ve Stínavě. Její kmotrou byla Barbara, manželka radního Valentina Scholtze. Dne 27. 1. 1750 dostala povolení k oddavkám s Georgem Ludwigem Schirmeisterem v Lisse. V Gumbinnenu zemřela 13. 2. 1785 jako vdova Schirmeisterová, rozená Nerlichová.",
+      "Dne 28. 6. 1747 Carolina kmotrovala ve Stínavě Carlu Josephovi Künzelovi (?). Je uvedena jako svobodná nejmladší dcera zesnulého radního Nerlicha. Spolukmotry byli Barbara, vdova po radním Scholtzovi, a stínavský měšťan a hrnčíř Johann Georg Fillerman (?), patrně jeden ze svědků Bergmannova sňatku z roku 1744.",
       "Rodokmen GEDBAS uvádí jako Carolinina syna Georga Carla Christiana Schirmeistera. V křtu jeho vlastního prvorozeného syna 15. 1. 1788 je Georg samostatně doložen jako asistenční rada u zemského kolegia v Marienwerderu, s manželkou Annou Charlottou von Meyerovou. Jeho rodiče zápis nejmenuje."
      ],
      "zaznamy": [
@@ -4905,6 +4910,7 @@
       "o_1721_stinava_reichart_kraemer",
       "o_1723_stinava_wittmann_lindauer",
       "n_1730_stinava_nerlich_carolina_constancia",
+      "n_1747_stinava_kunzel_carl_joseph",
       "j_1750_stinava_nerlich_carolina_oddavkovy_listek",
       "z_1785_gumbinnen_schirmeister_carolina_nerlich",
       "n_1788_marienwerder_schirmeister_wilhelm_august_adolph"
@@ -4943,14 +4949,16 @@
     "johann_georg_nerlich_volov": {
      "jmeno": "Johann Georg Nerlich z Volova",
      "krest": "Johann Georg",
-     "roky": "doložen roku 1713",
+     "roky": "doložen nejpozději roku 1713, pravděpodobně už 1710",
      "stav": "doc",
      "vazba": "Otec Johanna Bernharda Nerlicha ze Stínavy a děd kandidátky Johanny Susanny. Jeho vztah k hlohovským Nerlichům zůstává otevřený.",
      "fakta": [
+      "Dne 19. 7. 1710 je mezi signatáři Volova při dohodě s karmelitány uveden Johann George Nerlich. Velmi pravděpodobně jde o stejnojmenného člena městské rady doloženého roku 1713. Spolu s ním figuruje notář Johann Maximilian Korntheÿer (?).",
       "Dne 24. 10. 1713 je ve Stínavě při sňatku syna Johanna Bernharda jmenován jako nejstarší radní v královském městě Volově.",
       "Köllnerův popis volovského magistrátu roku 1726 uvádí stejně pojmenovaného nejstaršího radního. Ztotožnění s otcem druhé stínavské Johanny, pokřtěné roku 1724, vyžaduje samostatný doklad."
      ],
      "zaznamy": [
+      "j_1710_volov_nerlich_karmelitani",
       "o_1713_stinava_nerlich_johanna_susanna"
      ],
      "zdroje": [

@@ -3,6 +3,13 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Maximiliánův volovský okruh a Johannin lístek (č. 1801–1819)
+
+- **Volov.** Repertář jmenuje budoucího Maximiliánova švagra Nohu jako volovského radního a správce cihelny již 26. 10. 1738. Znovu je v letech 1740 a 1747. Ve městě je už roku 1710 doložen Johann Georg Nerlich. Zjistit držbu obou starovolovských dvorů kolem roku 1744. Wrede V/21 je známý z rejstříku.
+- **Stínava a Tyrolsko.** Křest 28. 6. 1747 má mezi kmotry Carolinu Nerlichovou a pravděpodobného svědka Bergmannova sňatku. Ve čtených stínavských křtech není Bergmannův pár jako rodiče. Šest tyrolských a hraničních oddacích řad bez hledané dvojice v prohlédnutém roce 1744. Stínavský lístek vyžaduje rozlišení jmenovkyň podle otce nebo původu.
+- **Josef.** Nová jmenná sonda v křtech Powidzka 1746 bez shody v čitelných pasážích. Předchozí oddavky Prusic 1746–1749 byly už čteny. Kolín 06 má přípis o nedokončeném opisu A VI. Hledat především Josefovy ohlášky a personální písemnost, jež uvede rodiště nebo předchozí působiště.
+- **Česká služba.** Hradištko 1745 čteno celé bez hledané rodiny. Pro služební nástup 1753–1754 zkusit i stopu 50 písemností Poděbrad zpracovaných Antonínem Haasem. [Zpráva, přepisy a výřezy](badani/2026-12-05-volov-a-tyrolsko/README.md)
+
 ## ★ 5. 12. 2026 – Maximilián před Borem, Johanna a Josef (č. 1791–1800)
 
 - **Maximilián.** Pracovní přednost slezskému rodinnému a lesnickému okruhu. Pro Starý Volov určen GStA I. HA GR Rep. 46 B Nr. 2454 k farním pravomocem. Pro český nástup zkusit i povýšení do Hradištka, kde mohl vzniknout protokol o předání revíru či nový plat.

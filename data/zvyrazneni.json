@@ -9435,5 +9435,53 @@
   ],
   "status": "ok",
   "note": "snímek rejstříku, obraz matriky zamčený"
+ },
+ "j_1734_opava_snem_carl_joseph_giller_purkrabi": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka, bod 7"
+ },
+ "j_1734_opava_snem_baron_giller_dopis": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka, bod 7"
+ },
+ "j_1744_hkr_kottwiz_hejtman_kufstein": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1748_hkr_baron_kottwiz_comando_kufstein": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

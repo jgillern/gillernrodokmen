@@ -956,3 +956,20 @@ Znění řádku T6-1 před zápisem výsledku 1. a 2. kola zadání pro kandidá
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 |---|---|---|---|---|---|---|---|
 | T6-1 | **Zatím nezařazení – postupné pročišťování.** Skupina vzrostla z 5 osob (21. 11.) na 81 osob v 7 skupinách podle místa (č. 1976). Ověřit kandidáty na sloučení A–I a pravidla pro nové zápisy. | 6 | otevřená | střední | podle kandidáta | – | rozpracováno. Rozděleno do 7 skupin, 9 skrytých profilů zařazeno, kandidáti A–I sepsáni, nic nesloučeno (č. 1976–1977). F a I: krok T6-7 (2. kolo). B: čeká na Janovo rozhodnutí. A, C, D, E, G, H: [zadání 1. kola](../../../zadani_lokalni_nezarazeni_kolo1.md). [Úklid a kandidáti](../2026-12-05-nezarazeni-uklid/README.md) · [průběh](historie.md#t6-1-průběh-do-5-12-2026-večer) |
+
+## T2-27 a T2-1b průběh do 5. 12. 2026 noc
+
+Znění řádků T2-27 a T2-1b před zápisem výsledku 2. kola zadání (č. 2022–2026):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T2-1b | **Intimát vratislavského Oberamtu z 1. 10. 1732** (Karel Josef, „děd sloužil ve švédské válce“) – intimáty online nejsou, náhradou je opavská stavovská agenda | 2, 3b | nízká | velký | ZA Opava (ručně, pauza 20–25 s) | Opus | rozpracováno: katalog ZA Opava – fascikly intimátů nedigitalizovány; sněmovní protokol inv. 1005 sn. 200–212 (sněmy 11. 12. 1732 a 7. 1. 1733) bez Gillera (č. 1989). Dál: inv. 1005 sněm 7. 9. 1734 (dopis barona Gillera), sněmy 1733 a 1726 (inkolát s diplomem); soupis inkolátů inv. 143 a Kniha památní inv. 824 jen katalog. [Zadání 2. kola](../../../zadani_lokalni_list_1700_acta_publica_kolo2.md) · [Výsledek](../2026-12-05-list-1700-acta-publica/README.md) · [průběh](historie.md#t2-27-a-t2-1b-průběh-do-5-12-2026-večer) |
+| T2-27 | **Cerroni a vojenská služba.** Ověřit konkrétní předlohy ÖStA RAA 143.33–35, opis 1700 a odůvodnění 1726/1764. Jmenovitě ověřit Wrbnu u Bruntálu a nezávisle hejtmana ze Špilberku 1637. | 2 | otevřená | velký | ÖStA, NA, ZA Opava, GStA | Sol | rozpracováno: Acta publica 1700 dočtena sn. 412–506, opis listu tam není (č. 1986); repertář 177 jen regesty bez folií (č. 1987); Acta publica 1732 sn. 76–101 bez Gillerna (č. 1988); ÖStA RAA 143.33 bez reprodukce, 143.35 online jen 2 náhledy (č. 1990); fond 82/28 = Akta miasta Wrocławia (č. 1991). Dál: 2. kolo (opavský sněmovní protokol, dvě slova v regestu 1732, rejstřík Acta publica 1732); pro 1637 HKR HR kart. 58 a FHKA GB 336 (zatím bez obrazů). [Zadání 2. kola](../../../zadani_lokalni_list_1700_acta_publica_kolo2.md) · [Výsledek](../2026-12-05-list-1700-acta-publica/README.md) · [průběh](historie.md#t2-27-a-t2-1b-průběh-do-5-12-2026-večer) |
+
+## T1-33 průběh do 5. 12. 2026 noc
+
+Znění řádku T1-33 před zápisem výsledku zadání Kufstein (č. 2027–2031):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T1-33 | **Rodina kandidátky Johanny Susanny.** Další výskyt rodného příjmení matky, původ otce doloženého ve Volově a Johannin vlastní doklad po březnu 1744. U císařského výběrčího cla Johanna Bernharda hledat zajištění vdovy a dědiců po 5. 2. 1741, pokračovat v nečtené části Hoffinanz pod místem a agendou. | 1 | otevřená | střední | FamilySearch, Hungaricana, AP Wrocław | – | Čteny mj. Vidnava O XI/1746–XI/1752, Łącznik O 1744–1750, Stínava Z s. 157–175, O s. 222–229, N s. 264–271, Innsbruck, Wilten, kartotéka Kollowrath. Kufstein O V/1744–I/1745 čteny bez shody (č. 1807). Dál: Kufstein od 1745 (O, N, Z), rejstříky HKR 1744–1745 pod K a posádka pevnosti, jméno číst i Kollwitz (?); slezský prvopis povolení; Bahl AOFF 26 s. 129–175; vdova po J. Baptistovi a převod na Weydingera 1747–1749. Katalog ÖStA bez Kufsteinu a Kollwitz (č. 1974). [Zadání Kufstein](../../../zadani_lokalni_kufstein_kapitan.md) · [Zpráva](../2026-12-04-stinava-johanna-kolowrat/README.md) · [průběh](historie.md#průběh-otevřených-kroků-do-5-12-2026-přesunuto-z-tabulky-plánu-5-12-2026) |

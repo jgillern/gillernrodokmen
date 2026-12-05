@@ -3094,15 +3094,15 @@
     "shrnuti": "Přehlídka 20. 5. 1756: hejtman „Fridrich Baron Gillern, gebürtig von Hammer aus Schlesien, alt 31 Jahr, Cath., ledig, dient 13 Jahr“ – Maximiliánův bratr, roku 1756 svobodný; v setnině (104 mužů) žádný další Giller ani nikdo z Hammeru či Krehlau."
   },
   {
-    "klic": "o_1743_trachenberg_giller_ebert",
-    "druh": "O",
-    "datum": "5. 2. 1743",
-    "nazev": "Sňatek Johanna Carla Ludwiga von Giller (syna Friedricha Wilhelma I.) s Johannou Leonorou, dcerou radního z Winzigu, Trachenberg",
-    "svazek": "trachenberg_8245736",
-    "strana": "sňatky, první zápis pod „Anno 1743“",
-    "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SCLK",
-    "pozn": "FamilySearch, film 8245736, snímek 456; lokální Claude, kolo 8 – výřez sám přečten. Příjmení nevěsty (Ebert / Eberl ?) a slovo „Buchhalters“ nejisté.",
-    "shrnuti": "5. 2. 1743 oddal v Trachenbergu farář a arcikněz Johann Franz Blasius (?) urozeného pana Johanna Carla Ludwiga, manželského syna zesnulého urozeného rytíře a pana Friedricha Wilhelma von Giller, bývalého císařsko-královského účetního (Buchhalter) a rady, s pannou Johannou Leonorou, dcerou zesnulého pana Johanna Carla Eberta (?), radního císařsko-královského města Winzig. Svědci Johann Franz Rock (?), knížecí trachenberský rentmistr, a Joseph Anton Gregory (?), polský kurát. Ženich je Carl Ludwig, syn Friedricha Wilhelma I. (kmotra Maximiliána 1719), tedy bratranec Maximiliánova otce."
+   "klic": "o_1743_trachenberg_giller_ebert",
+   "druh": "O",
+   "datum": "5. 2. 1743",
+   "nazev": "Sňatek Johanna Carla Ludwiga von Giller (syna Friedricha Wilhelma I.) s Johannou Leonorou, dcerou radního z Winzigu, Trachenberg",
+   "svazek": "trachenberg_8245736",
+   "strana": "sňatky, první zápis pod „Anno 1743“",
+   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SCLK",
+   "pozn": "FamilySearch, DGS 008245736, sn. 456. Opakovaná obrazová četba 5. 12. 2026 upřednostňuje Eberl (?), za čtením stojí tvar posledního písmene a souběžné Eberlin (?) v křestním zápisu z roku 1745. Rentmistr je Bock, s oporou v původních křtech 1740 a 1746 a v tisku 1907. Slovo „Buchhalters“ zůstává nejisté.",
+   "shrnuti": "5. 2. 1743 oddal v Trachenbergu farář a arcikněz Johann Franz Blasius (?) urozeného pana Johanna Carla Ludwiga, manželského syna zesnulého urozeného rytíře a pana Friedricha Wilhelma von Giller, bývalého císařsko-královského účetního (Buchhalter) a rady, s pannou Johannou Leonorou, dcerou zesnulého pana Johanna Carla Eberla (?), radního císařsko-královského města Winzig. Svědci Johann Franz Bock, knížecí trachenberský rentmistr, a Joseph Anton Gregory (?), polský kurát. Ženich je Carl Ludwig, syn Friedricha Wilhelma I. (kmotra Maximiliána 1719), tedy bratranec Maximiliánova otce."
   },
   {
     "klic": "n_1754_gillern_maria_elisabeth_juliana",
@@ -8377,5 +8377,41 @@
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-DFSC?i=29&lang=en",
   "pozn": "Rodné příjmení kmotry je doloženo ve křtu její dcery 29. 6. 1722. Závěr zápisu u třetího kmotra je při okraji.",
   "snimek": "D 1150, s. 53, sn. 30 vpravo"
+ },
+ {
+  "klic": "n_1745_trachenberg_giller_johann_franz_ludwig_amand",
+  "druh": "N",
+  "datum": "30. 12. 1745",
+  "nazev": "Křest Johanna Franze Ludwiga Amanda, syna Ludwiga von Giller",
+  "shrnuti": "Johann Franz Ludwig Amand je synem urozeného Ludwiga von Giller a Anny Eleonory rozené Eberlové (?). Kmotrují farář Johann Franz Blasia, Barbara, manželka knížecího rentmistra Johanna Franze, a Maria Victoria, manželka purkmistra Josepha Thalera.",
+  "strana": "D 1151, s. 133 vpravo, sn. 69",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZ4P?i=68&lang=en",
+  "pozn": "Dne 30. uzavírá rok 1745. Předchozí s. 132 (sn. 374) má 1. Decemb. až 29., následující s. 134 (sn. 375) má záhlaví Anno 1746 a začíná 2. ledna. Shoda s párem oddaným 5. 2. 1743 je velmi pravděpodobná. Matčino první křestní jméno se v oddavkách uvádí jako Johanna, v křtu Anna. Příjmení v oddavkách čteme Eberl (?), v křtu Eberlin (?).",
+  "snimek": "D 1151, s. 133, sn. 69 vpravo"
+ },
+ {
+  "klic": "n_1747_trachenberg_frey_eleonora_kmotra_apollonia",
+  "druh": "N",
+  "datum": "22. 8. 1747",
+  "nazev": "Maria Apollonia a rentmistr Bock kmotrují Eleonoře Freÿové",
+  "shrnuti": "Maria Appolonia je výslovně manželkou knížecího vrchního lesmistra, rytíře Carla Friedricha von Rohrscheydt. U stejného křtu je kmotrem Johann Franz Bock, knížecí vládní asesor a rentmistr.",
+  "strana": "D 1151, s. 157 vpravo, sn. 81",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZWZ?i=80&lang=en",
+  "pozn": "Rodné příjmení kmotry v tomto zápisu uvedeno není. Dokládají ho žmigrodské křty dětí Rohrscheidtových z let 1722, 1723 a 1738.",
+  "snimek": "D 1151, s. 157 vpravo, sn. 81"
+ },
+ {
+  "klic": "n_1747_trachenberg_rude_joanna_victoria_thaler",
+  "druh": "N",
+  "datum": "16. 6. 1747",
+  "nazev": "Victoria Thalerová kmotrou Johanny Victorie Elisabeth Rudeové",
+  "shrnuti": "Viktorie je kmotrou při křtu Johanny Victorie Elisabeth a je označena za manželku purkmistra Josepha Thalera.",
+  "strana": "D 1151, s. 155 vpravo, sn. 80",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZZ9?i=79&lang=en",
+  "pozn": "Přepsána jmenná pasáž a označení kmotry. Z příbuzensky důležitého titulu Bürgermeister vyplývá, že jde o domácnost staršího Thalera, syn je jinde doložen jako asesor.",
+  "snimek": "D 1151, s. 155 vpravo, sn. 80"
  }
 ]

@@ -9015,5 +9015,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1745_trachenberg_giller_johann_franz_ludwig_amand": {
+  "boxes": [
+   [
+    0.03,
+    0.12,
+    0.982,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1747_trachenberg_frey_eleonora_kmotra_apollonia": {
+  "boxes": [
+   [
+    0.04,
+    0.03,
+    0.975,
+    0.934
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1747_trachenberg_rude_joanna_victoria_thaler": {
+  "boxes": [
+   [
+    0.032,
+    0.02,
+    0.985,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

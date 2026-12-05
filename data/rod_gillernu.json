@@ -1176,20 +1176,30 @@
     "maria_victoria_giller_trachenberg": {
       "jmeno": "Maria Victoria Thalerová, rozená Gillerová",
       "krest": "Maria Victoria",
-      "roky": "doložena 1722–1723, Żmigród",
+      "roky": "doložena 1722–1747, Żmigród",
       "stav": "doc",
       "vazba": "Rodiče a vztah k hlavnímu rodu zatím nejsou známi.",
       "fakta": [
         "29. 6. 1722 v Trachenbergu (Żmigród) pokřtili její stejnojmennou dceru. Matrika jmenuje matku jako rozenou Gillerin a otce jako radního Josepha Thalera.",
         "Kmotrou její dcery byla Johanna, dcera Franze Adama Joppa (?) v kanceláři Hatzfeldů. Plné jméno kancelisty potvrzují žmigrodské oddavky z roku 1721 a městský soupis z roku 1723.",
         "Joseph Thaler se 8. 4. 1723 vlastnoručně podepsal jako Joseph Thaller pod městským majetkovým přiznáním. V domovním soupisu má jako vlastní obydlí dvě světnice a světničku.",
-        "29. 7. 1723 je Maria Victoria zapsána při křtu Marie Susanny jako kmotra a manželka místního radního Josepha Thalera. Kmotrou byla také komorná hraběnky Marie Anny von Hatzfeld."
+        "29. 7. 1723 je Maria Victoria zapsána při křtu Marie Susanny jako kmotra a manželka místního radního Josepha Thalera. Kmotrou byla také komorná hraběnky Marie Anny von Hatzfeld.",
+        "30. 12. 1745 kmotrovala synu Ludwiga von Giller a Anny Eleonory rozené Eberlové (?). Matrika ji označuje za manželku tehdejšího purkmistra Josepha Thalera.",
+        "Jako manželka purkmistra kmotrovala ještě 16. 6. 1747 při křtu Johanny Victorie Elisabeth."
+      ],
+      "vztahy": [
+        {
+          "vztah": "kmotřenec",
+          "profil": "johann_franz_ludwig_amand_trachenberg_1745"
+        }
       ],
       "zaznamy": [
         "n_1722_trachenberg_thaler_maria_victoria",
         "j_1723_trachenberg_thaler_podpis",
         "j_1723_trachenberg_thaler_mestsky_dum",
-        "n_1723_trachenberg_mauning_maria_susanna_thaler"
+        "n_1723_trachenberg_mauning_maria_susanna_thaler",
+        "n_1745_trachenberg_giller_johann_franz_ludwig_amand",
+        "n_1747_trachenberg_rude_joanna_victoria_thaler"
       ]
     },
     "constantin_leopold_giller_syndik": {
@@ -3493,6 +3503,7 @@
       "fakta": [
         "Pokřtěna 21. 8. 1691 ve farnosti Dvorce u Bruntálu jako dcera Friedricha Wilhelma Gillera, tehdy panského správce (Amtmann) na Karlovci, a Anny Marie.",
         "Pravděpodobně je totožná s Marií Apollonií rozenou von Giller, manželkou žmigrodského lesního a stájového mistra Carla Friedricha von Rohrscheidt. Žmigrodské matriky dokládají křest jejich dcery Marie Anny Elisabeth 5. 7. 1722 a jejich syna Johanna Antona 31. 1. 1738. Rodiče Marie Apollonie tyto zápisy nejmenují.",
+        "22. 8. 1747 byla žmigrodská Maria Apollonia kmotrou Eleonory Freÿové. Matrika jmenuje jejího manžela Carla Friedricha von Rohrscheydt knížecím vrchním lesmistrem. U stejného křtu je doložen i rentmistr Johann Franz Bock.",
         "Ročenka Gotha (1907, s. 643) uvádí 21. 11. 1708 a označení „von Giller auf Kayna“. Datum zatím stojí na ročence. V oddavkách Krehlau z roku 1708 se tento pár nenachází."
       ],
       "zaznamy": [
@@ -3501,7 +3512,8 @@
         "n_1723_trachenberg_bayer_joseph_anton_jopp_rohrscheidt",
         "n_1723_trachenberg_rohrscheidt_madalena_hedwigis_agnete",
         "n_1738_trachenberg_rohrscheidt_joannes_antonius",
-        "n_1740_trachenberg_werner_apollonia_catharina"
+        "n_1740_trachenberg_werner_apollonia_catharina",
+        "n_1747_trachenberg_frey_eleonora_kmotra_apollonia"
       ],
       "vztahy": [
         {
@@ -3659,17 +3671,18 @@
     },
     "johann_carl_1743": {
       "jmeno": "Johann Carl Ludwig von Giller",
-      "roky": "× 5. 2. 1743 Trachenberg",
+      "roky": "× 5. 2. 1743 Trachenberg, patrně doložen i 1745",
       "stav": "doc",
       "vazba": "Syn Friedricha Wilhelma I. Gillera, správce a od roku 1694 hejtmana na Karlovci u Dvorců, a Anny Marie – bratranec Carla Heinricha, otce našeho předka Maximiliána (* 1719).",
       "fakta": [
         "Slezský genealog Sinapius ho roku 1723 uvádí mezi syny Friedricha Wilhelma I. jako dobrovolníka (Volontaire) v armádě.",
-        "5. 2. 1743 se v Trachenbergu (dnes Żmigród) ve Slezsku oženil s pannou Johannou Leonorou, dcerou zesnulého Johanna Carla Eberta (?), radního města Winzig (dnes Wińsko). Oddával farář a arcikněz Johann Franz Blasius (?), svědky byli Johann Franz Rock (?), knížecí trachenberský rentmistr, a Joseph Anton Gregory (?), polský kurát v Trachenbergu.",
+        "5. 2. 1743 se v Trachenbergu (dnes Żmigród) ve Slezsku oženil s pannou Johannou Leonorou, dcerou zesnulého Johanna Carla Eberla (?), radního města Winzig (dnes Wińsko). Oddával farář a arcikněz Johann Franz Blasius (?), svědky byli Johann Franz Bock, knížecí trachenberský rentmistr, a Joseph Anton Gregory (?), polský kurát v Trachenbergu.",
         "Oddací zápis ho nazývá „urozeným panem“ a jeho otce „zesnulým rytířem a panem Friedrichem Wilhelmem von Giller, bývalým císařsko-královským účetním a radou“ – otec tedy roku 1743 už nežil.",
-        "Kam se rodina po svatbě odstěhovala, nevíme."
+        "Dne 30. 12. 1745 byl v Žmigrodě pokřtěn Johann Franz Ludwig Amand, syn Ludwiga von Giller a Anny Eleonory rozené Eberlové (?). Pravděpodobně jde o dítě téhož páru. Kmotrou byla Maria Victoria Thalerová, rozená Gillerová."
       ],
       "zaznamy": [
-        "o_1743_trachenberg_giller_ebert"
+        "o_1743_trachenberg_giller_ebert",
+        "n_1745_trachenberg_giller_johann_franz_ludwig_amand"
       ],
       "vztahy": [
         {
@@ -3677,8 +3690,12 @@
           "profil": "fw1"
         },
         {
+          "vztah": "pravděpodobný syn",
+          "profil": "johann_franz_ludwig_amand_trachenberg_1745"
+        },
+        {
           "vztah": "manžel(ka)",
-          "text": "5. 2. 1743 Trachenberg Johanna Leonora, dcera radního z Winzigu Johanna Carla Eberta (?)"
+          "text": "5. 2. 1743 Trachenberg Johanna Leonora, dcera radního z Winzigu Johanna Carla Eberla (?)"
         }
       ],
       "zdroje": [
@@ -3690,6 +3707,29 @@
           "nazev": "J. Sinapius, Des Schlesischen Adels anderer Theil (1728), s. 641",
           "odkaz": "https://archive.org/details/11852987bsb/page/n644/mode/1up"
         }
+      ]
+    },
+    "johann_franz_ludwig_amand_trachenberg_1745": {
+      "jmeno": "Johann Franz Ludwig Amand von Giller",
+      "krest": "Johann Franz Ludwig Amand",
+      "roky": "křest 30. 12. 1745, Żmigród",
+      "stav": "doc",
+      "vazba": "Doložený syn Ludwiga von Giller a Anny Eleonory rozené Eberlové (?). Pravděpodobně jde o syna Johanna Carla Ludwiga von Giller, bratrance Maximiliánova otce.",
+      "fakta": [
+        "Pokřtil ho zdejší farář. Kmotry byli arcikněz Johann Franz Blasia, rentmistrova manželka Barbara a Maria Victoria, manželka purkmistra Josepha Thalera."
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný otec",
+          "profil": "johann_carl_1743"
+        },
+        {
+          "vztah": "kmotra",
+          "profil": "maria_victoria_giller_trachenberg"
+        }
+      ],
+      "zaznamy": [
+        "n_1745_trachenberg_giller_johann_franz_ludwig_amand"
       ]
     },
     "maria_elisabeth_1705": {
@@ -10503,8 +10543,17 @@
                         "stav": "doc",
                         "vazba": "doc",
                         "pozn": "1723 dobrovolník v armádě (Sinapius)",
-                        "manzel": "× 5. 2. 1743 Trachenberg Johanna Leonora, dcera radního z Winzigu Johanna Carla Eberta (?)",
-                        "profil": "johann_carl_1743"
+                        "manzel": "× 5. 2. 1743 Trachenberg Johanna Leonora, dcera radního z Winzigu Johanna Carla Eberla (?)",
+                        "profil": "johann_carl_1743",
+                        "deti": [
+                          {
+                            "jmeno": "Johann Franz Ludwig Amand von Giller",
+                            "roky": "křest 30. 12. 1745, Żmigród",
+                            "stav": "doc",
+                            "vazba": "prob",
+                            "profil": "johann_franz_ludwig_amand_trachenberg_1745"
+                          }
+                        ]
                       }
                     ],
                     "id": "fw1",

@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Syn Ludwiga von Giller v Žmigrodě (č. 1942–1947)
+
+- **Křest 30. 12. 1745.** Johann Franz Ludwig Amand, syn Ludwiga von Giller a Anny Eleonory rozené Eberlin (?), velmi pravděpodobně patří k páru oddanému 1743. Kmotrou je Maria Victoria Thalerová, rozená Gillerová. Profil i zápis jsou přidané, rodičovská vazba je označená jako pravděpodobná.
+- **Služební okruh.** Opravena identifikace rentmistra Bocka, Joseph Constantin Thaler výslovně odlišen jako syn purkmistra. Žmigrodský vrchní lesmistr Rohrscheydt s manželkou Marií Apollonií doloženi roku 1747.
+- **Josef.** Nová pravá řada žmigrodských křtů v čitelných pasážích bez hledaného páru. Obraz křtů Korzeńska D 0511 je přístupný, v sondě doložena domácnost vrchního fořta Laubeho. Rok 1748 začíná na snímku 94. [Zpráva, přepisy a výřezy](badani/2026-12-05-zmigrod-potomek-carla-ludwiga/README.md)
+
 ## ★ 5. 12. 2026 – Dva Constantinové Leopoldové a rodina Joppových (č. 1936–1941)
 
 - **Žmigród a Vratislav.** Oddavky 14. 10. 1721 jmenují otce a syna Constantina Leopolda a nevěstu Annu Catharinu Joppovou. Otec byl vratislavským městským syndikem, syn je roku 1724 doložen jako rytíř. Oba mají profily mezi nezařazenými. Vztah k výběrčímu z let 1737–1740 je otevřený.

@@ -8655,5 +8655,101 @@
   ],
   "status": "ok",
   "note": "Celý křestní zápis s rubrikou kmotrů."
+ },
+ "n_1788_jaschguettel_maria_ernestina_giller_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1790_jaschguettel_joseph_antonius_giller_1790": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1791_jaschguettel_maria_henriette_giller_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1793_jaschguettel_carl_giller_gandau_1793": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1792_jaschguettel_gillern_kmotra": {
+  "boxes": [
+   [
+    0.18,
+    0.56,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1869_dabrowa_gillern_rudolf_draha": {
+  "boxes": [
+   [
+    0.02,
+    0.08,
+    0.98,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1870_radomsko_gillern_rudolf_draha": {
+  "boxes": [
+   [
+    0.02,
+    0.08,
+    0.98,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1872_radomsko_gillern_rudolf_draha": {
+  "boxes": [
+   [
+    0.02,
+    0.08,
+    0.98,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -2723,9 +2723,10 @@
         "Rejstřík sňatku z roku 1785 jmenuje jako otce ženicha Josepha Antona a ženichovi připisuje 40 let, tedy narození kolem roku 1745. Věk 73 let uváděný při úmrtí ukazuje na narození kolem roku 1751.",
         "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Záhlaví na sn. 8 označuje sloupec ženicha jako „Geburtstag“ (den narození). Letopočty odpovídají věkům snoubenců v oddacím indexu a mohly z nich být vypočteny. O kterou obec Gorkau šlo a zda je rok správný, zůstává otevřené.",
         "26. 4. 1785 se v Groß Karlowitz u Nisy oženil s Antonií von Nerlich († 1830, v dosavadním profilu nar. 1759, podle věku u sňatku asi 1761), dcerou Franze Christopha von Nerlich, biskupského vládního rady a pána na Reisewitz u Otmuchova. Z rodu Nerlichů pocházela i Maximiliánova matka.",
-        "Držel statky Peiskern (1788), Polnisch-Gandau u Vratislavi (1790) a Jäschgüttel; děti se jim narodily v letech 1788–1793.",
+        "Křty dětí uvádějí rodinu v Polnisch Gandau již 4. 10. 1788. V letech 1790–1793 je Carl dědičným pánem a patronem na Polnisch Gandau a Jäschgüttelu.",
         "Zemřel 14. 4. 1824 v Ober-Glogau (Głogówek) ve věku 73 let; manželka Antonie tamtéž 18. 10. 1830.",
-        "Jmenovec pokřtěný 21. 3. 1751 v Rettkau byl synem Franze Josepha a Franzisky rozené von Osteschau. Při sňatku v dubnu 1785 by mu bylo 34 let, při úmrtí v dubnu 1824 pak 73 let. Shoda s manželem Antonie von Nerlich zůstává otevřená."
+        "Jmenovec pokřtěný 21. 3. 1751 v Rettkau byl synem Franze Josepha a Franzisky rozené von Osteschau. Při sňatku v dubnu 1785 by mu bylo 34 let, při úmrtí v dubnu 1824 pak 73 let. Shoda s manželem Antonie von Nerlich zůstává otevřená.",
+        "Při křtech jeho synů v letech 1790 a 1793 je kmotrem Johann von Giller, držitel Kulmikau, velmi pravděpodobně totožný s Johannem Christophem († 1804). Propojuje obě domácnosti a posiluje možnost, že manžel Antonie pocházel z Rettkau. Přesný stupeň příbuznosti zůstává otevřený."
       ],
       "vztahy": [
         {
@@ -2735,6 +2736,26 @@
         {
           "vztah": "možný děd přes Josepha Antona z Preichau",
           "profil": "johann_christoph"
+        },
+        {
+          "vztah": "kmotr dvou synů z Kulmikau, velmi pravděpodobná totožnost",
+          "profil": "johann_christoph_kulmikau"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_ernestina_giller_1788"
+        },
+        {
+          "vztah": "syn",
+          "profil": "joseph_antonius_giller_1790"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "maria_henriette_giller_1791"
+        },
+        {
+          "vztah": "syn",
+          "profil": "carl_giller_gandau_1793"
         }
       ],
       "zdroje": [
@@ -2768,7 +2789,112 @@
       "zaznamy": [
         "z_1830_ober_glogau_gillern_antonia_nerlich_tisk",
         "j_1785_gross_karlowitz_gillern_carl_joseph_rejstrik",
-        "j_1770_liegnitz_giller_carl_joseph_akademie"
+        "j_1770_liegnitz_giller_carl_joseph_akademie",
+        "n_1788_jaschguettel_maria_ernestina_giller_1788",
+        "n_1790_jaschguettel_joseph_antonius_giller_1790",
+        "n_1791_jaschguettel_maria_henriette_giller_1791",
+        "n_1793_jaschguettel_carl_giller_gandau_1793",
+        "j_1792_jaschguettel_gillern_kmotra"
+      ]
+    },
+    "maria_ernestina_giller_1788": {
+      "jmeno": "Maria Ernestina Francisca Seraphica von Giller",
+      "krest": "Maria Ernestina",
+      "roky": "* 4. 10. 1788 Polnisch Gandau, křest 4. 10. 1788 Jäschgüttel",
+      "stav": "doc",
+      "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
+      "fakta": [
+        "Dítě barona Carla von Giller a Antonie von Nerlich se narodilo a bylo pokřtěno 4. 10. 1788. Domácnost je uvedena v Polnisch Gandau již roku 1788."
+      ],
+      "zaznamy": [
+        "n_1788_jaschguettel_maria_ernestina_giller_1788"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "carl_joseph"
+        },
+        {
+          "vztah": "matka",
+          "text": "Antonia von Nerlich"
+        }
+      ]
+    },
+    "joseph_antonius_giller_1790": {
+      "jmeno": "Maria Josephus Antonius Aloizius Carolus Boromeus Franciscus Borgius von Giller",
+      "krest": "Josephus Antonius",
+      "roky": "* 15. 8. 1790 Polnisch Gandau, křest 17. 8. 1790 Jäschgüttel",
+      "stav": "doc",
+      "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
+      "fakta": [
+        "Syn se narodil 15. 8. 1790 v Polnisch Gandau a byl pokřtěn 17. 8. 1790. Carl von Giller je dědičný pán a patron kostela. Mezi kmotry je Johann von Giller, držitel Kulmikau, a Theresia von Stillfried."
+      ],
+      "zaznamy": [
+        "n_1790_jaschguettel_joseph_antonius_giller_1790"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "carl_joseph"
+        },
+        {
+          "vztah": "matka",
+          "text": "Antonia von Nerlich"
+        },
+        {
+          "vztah": "kmotr z Kulmikau, velmi pravděpodobná totožnost",
+          "profil": "johann_christoph_kulmikau"
+        }
+      ]
+    },
+    "maria_henriette_giller_1791": {
+      "jmeno": "Maria Henriette Theresia Florentina Francisca von Giller",
+      "krest": "Maria Henriette",
+      "roky": "* 19. 10. 1791 Polnisch Gandau, křest 21. 10. 1791 Jäschgüttel",
+      "stav": "doc",
+      "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
+      "fakta": [
+        "Dcera Carla Josepha von Giller a Antonie von Nerlich se narodila 19. 10. 1791 v Polnisch Gandau a byla pokřtěna 21. 10. Kmotrami byly Theresia von Stillfried a Antonia von Nerlich, dědičná paní na Reisewitz."
+      ],
+      "zaznamy": [
+        "n_1791_jaschguettel_maria_henriette_giller_1791"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "carl_joseph"
+        },
+        {
+          "vztah": "matka",
+          "text": "Antonia von Nerlich"
+        }
+      ]
+    },
+    "carl_giller_gandau_1793": {
+      "jmeno": "Maria Carl Baromeo Anton Fidelis Casper Julianus von Giller",
+      "krest": "Carl",
+      "roky": "* 7. 1. 1793 Polnisch Gandau, křest 10. 1. 1793 Jäschgüttel",
+      "stav": "doc",
+      "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
+      "fakta": [
+        "Syn rodiny z Polnisch Gandau se narodil 7. 1. 1793 a byl pokřtěn 10. 1. 1793. Prvním kmotrem je baron Johann von Giller, dědičný pán na Kulmikau. Dále jsou jmenovány Theresia von Stillfried a Antonia von Nerlich z Reisewitz."
+      ],
+      "zaznamy": [
+        "n_1793_jaschguettel_carl_giller_gandau_1793"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "carl_joseph"
+        },
+        {
+          "vztah": "matka",
+          "text": "Antonia von Nerlich"
+        },
+        {
+          "vztah": "kmotr z Kulmikau, velmi pravděpodobná totožnost",
+          "profil": "johann_christoph_kulmikau"
+        }
       ]
     },
     "franz_joseph": {
@@ -6680,6 +6806,7 @@
       "stav": "doc",
       "vazba": "Držitel Kulmikau, velmi pravděpodobně z rettkauské rodiny Josepha a Franciscy von Osteschau. Příbuznost s hlavním kmenem zůstává otevřená.",
       "fakta": [
+        "Baron Johann von Giller je jmenován jako dědičný pán na Kulmikau a kmotr synů Carla Josepha von Giller a Antonie von Nerlich v letech 1790 a 1793. Shoda jména a téhož statku velmi silně ukazuje na Johanna Christopha zemřelého roku 1804. Sourozenecký vztah k otci obou dětí je otevřený.",
         "Svatba Augusty s lehnickým lékařem Haynem 28. 5. 1804 v Kulmikau dává jméno dceři zdejšího barona. Jméno držitele Johanna Christopha doplňuje jeho úmrtní oznámení z června téhož roku. Oznámení z roku 1809 jmenuje Haynovou a jejího bratra Leopolda jako pozůstalé po baronovi na Kulmikau.",
         "Do téže domácnosti v Rettkau patří křty Marie Barbory roku 1750, Carla Josepha roku 1751, Ernsta Wilhelma roku 1753 a Leopolda Antonia roku 1754. Kmotrovství Karla Josefa a jeho manželky rozené Fellner je doložené roku 1753. Ve třech křtech je otec výslovně Franz Joseph.",
         "V Rettkau byl 5. 6. 1752 pokřtěn Johann Christoph Joseph Maria Ernestus Nepomucenus Nicolaus Bonifacius Antonius, syn barona Josepha von Giller a Franciscy rozené von Ostischau. Jméno, datum a rodové sídlo dobře odpovídají žákovi v Lehnici a věku držitele Kulmikau při úmrtí roku 1804. Ztotožnění je velmi pravděpodobné.",
@@ -6708,7 +6835,9 @@
         "j_1766_liegnitz_giller_johann_akademie",
         "z_1793_kulmikau_gillern_johanne_augustine",
         "n_1753_rettkau_giller_ernst_wilhelm",
-        "n_1754_rettkau_giller_leopold_antonius"
+        "n_1754_rettkau_giller_leopold_antonius",
+        "n_1790_jaschguettel_joseph_antonius_giller_1790",
+        "n_1793_jaschguettel_carl_giller_gandau_1793"
       ],
       "vztahy": [
         {
@@ -6722,6 +6851,10 @@
         {
           "vztah": "velmi pravděpodobný syn",
           "profil": "leopold_kulmikau"
+        },
+        {
+          "vztah": "otec dvou dětí, u nichž je Johann z Kulmikau kmotrem",
+          "profil": "carl_joseph"
         }
       ]
     },
@@ -8150,7 +8283,9 @@
         "V říjnu 1878 žila dcera Olga u otce na předměstí Novoradomska, dnešního Radomska. Oddací akt ho uvádí jako přednostu stanice. Název stanice v tomto zápisu vyžaduje další ověření.",
         "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. V roce 1880 je jako zemřelá výslovně označena Otylie. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
         "Dcera Helena je v úmrtním aktu z roku 1926 vedena v knihách stálého obyvatelstva Radomska. Tehdy jsou v zápisu již oba rodiče označeni jako zemřelí.",
-        "Jeho vnuk Stanisław Rudolf se 23. 11. 1904 oženil se sestřenicí Otylií Marií Szymkowskou, dcerou Michaliny Amalie. Matrika a dispenz dokládají jejich pokrevní příbuzenství."
+        "Jeho vnuk Stanisław Rudolf se 23. 11. 1904 oženil se sestřenicí Otylií Marií Szymkowskou, dcerou Michaliny Amalie. Matrika a dispenz dokládají jejich pokrevní příbuzenství.",
+        "V adresáři pro rok 1869 je v Dąbrowě přednosta zapsaný Rudolf Hillern a pokladník Ignacy Majewski. [úsudek] Pravděpodobně jde o stejného Rudolfa, protože ročenka 1870 jmenuje v Radomsku přednostu Rudolfa Gillerna a expedienta Ignacyho Majewského.",
+        "Ročenka pro rok 1872 potvrzuje Rudolfa Gillerna jako přednostu stanice v Radomsku. U téže stanice je jeho zeť Wincenty Grytza traťovým dozorcem."
       ],
       "zaznamy": [
         "n_1841_zarki_gillern_celestyna_opis",
@@ -8176,7 +8311,10 @@
         "z_1935_lowicz_szymkowska_michalina",
         "o_1904_lowicz_gillern_szymkowska",
         "j_1904_lowicz_gillern_szymkowska_dispenz",
-        "z_1926_radomsko_tiszenko_helena_karolina"
+        "z_1926_radomsko_tiszenko_helena_karolina",
+        "j_1869_dabrowa_gillern_rudolf_draha",
+        "j_1870_radomsko_gillern_rudolf_draha",
+        "j_1872_radomsko_gillern_rudolf_draha"
       ],
       "vztahy": [
         {
@@ -8340,13 +8478,15 @@
         "Dívka se narodila 23. 7. 1845 ve vsi Płyćwia Rudolfu Gillernovi, železničnímu inženýrovi, a jeho manželce Otylii rozené Rasecké. Při křtu 24. 7. dostala jméno Anna. Kmotrou byla Seweryna Rasecká.",
         "Ženich Wincenty Grytza, dvaadvacetiletý úředník Varšavsko-vídeňské dráhy, žil v Gorzkowicích. Šestnáctiletá nevěsta Anna Gillernová se narodila v Płyćwi dosud žijícímu Rudolfovi a zesnulé Otylii rozené Rasecké.",
         "Dne 4. 11. 1863 se v Gorzkowicích železničnímu dozorci Wincentymu Grytzovi a Anně rozené Gillernové narodil syn Józef Aleksander Stanisław.",
-        "Dne 12./24. 10. 1899 se její syn oženil ve varšavské farnosti sv. Alexandra. Zápis potvrzuje její rodné příjmení Gillern a vztah k Wincentymu Grytzovi."
+        "Dne 12./24. 10. 1899 se její syn oženil ve varšavské farnosti sv. Alexandra. Zápis potvrzuje její rodné příjmení Gillern a vztah k Wincentymu Grytzovi.",
+        "V železniční ročence pro rok 1872 je Annin manžel Wincenty Grytza uveden jako traťový dozorce v Radomsku, kde byl přednostou stanice její otec Rudolf."
       ],
       "zaznamy": [
         "n_1845_godzianow_gillern_anna",
         "o_1861_wiskitki_grytza_gillern_anna",
         "n_1863_gorzkowice_grytza_jozef",
-        "o_1899_warszawa_grytza_gerlach"
+        "o_1899_warszawa_grytza_gerlach",
+        "j_1872_radomsko_gillern_rudolf_draha"
       ],
       "zdroje": [
         {
@@ -9682,7 +9822,37 @@
                                 "vazba": "nejiste",
                                 "manzel": "× 26. 4. 1785 Groß Karlowitz Antonia von Nerlich (1759–1830)",
                                 "pozn": "Peiskern, Polnisch-Gandau, děti 1788–1793. Rejstřík sňatku jmenuje otce Josepha Antona, jeho totožnost s výše uvedeným mužem je nejistá.",
-                                "profil": "carl_joseph"
+                                "profil": "carl_joseph",
+                                "deti": [
+                                  {
+                                    "jmeno": "Maria Ernestina von Giller",
+                                    "roky": "* 4. 10. 1788 Polnisch Gandau",
+                                    "stav": "doc",
+                                    "vazba": "doc",
+                                    "profil": "maria_ernestina_giller_1788"
+                                  },
+                                  {
+                                    "jmeno": "Josephus Antonius von Giller",
+                                    "roky": "* 15. 8. 1790 Polnisch Gandau",
+                                    "stav": "doc",
+                                    "vazba": "doc",
+                                    "profil": "joseph_antonius_giller_1790"
+                                  },
+                                  {
+                                    "jmeno": "Maria Henriette von Giller",
+                                    "roky": "* 19. 10. 1791 Polnisch Gandau",
+                                    "stav": "doc",
+                                    "vazba": "doc",
+                                    "profil": "maria_henriette_giller_1791"
+                                  },
+                                  {
+                                    "jmeno": "Carl von Giller",
+                                    "roky": "* 7. 1. 1793 Polnisch Gandau",
+                                    "stav": "doc",
+                                    "vazba": "doc",
+                                    "profil": "carl_giller_gandau_1793"
+                                  }
+                                ]
                               }
                             ],
                             "profil": "joseph_anton"

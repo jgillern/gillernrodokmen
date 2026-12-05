@@ -2867,5 +2867,33 @@
   "svazek": "Groß Karlowitz, Heiraten 1770–1875, abecední rukopisný rejstřík",
   "popis": "Sn. 7 titulní list, sn. 8 první strana s popisky sloupců. Na levé straně jsou ženichové, na protilehlé nevěsty a datum oddavek.",
   "url": "https://www.familysearch.org/en/search/catalog/koha:303744"
+ },
+ "jaschguettel_d414_n_1757_1800": {
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu, matrika D 414",
+  "portal": "FamilySearch",
+  "svazek": "Jäschgüttel (Jaszkotle), katolické křty 1757–1800",
+  "popis": "DGS 008244981 levé strany se jmény, DGS 008244980 pravé strany se součty. Číslo Doppelseite je na filmové tabulce.",
+  "url": "https://www.familysearch.org/en/records/images/search-results?place=9950869"
+ },
+ "warszawa_1869_drahni_soupis": {
+  "archiv": "Biblioteka Cyfrowa Politechniki Warszawskiej",
+  "portal": "Biblioteka Cyfrowa Politechniki Warszawskiej",
+  "svazek": "Przewodnik Warszawski Informacyjno-Adressowy na rok 1869",
+  "popis": "Tištěný jmenný soupis zaměstnanců stanice Varšavsko-vídeňské dráhy.",
+  "url": "https://bcpw.bg.pw.edu.pl/Content/12994/pwia_1869.pdf#page=144"
+ },
+ "warszawa_1870_drahni_soupis": {
+  "archiv": "Biblioteka Cyfrowa Politechniki Warszawskiej",
+  "portal": "Biblioteka Cyfrowa Politechniki Warszawskiej",
+  "svazek": "Przewodnik Warszawski Informacyjno-Adressowy na rok 1870",
+  "popis": "Tištěný jmenný soupis zaměstnanců stanice Varšavsko-vídeňské dráhy.",
+  "url": "https://bcpw.bg.pw.edu.pl/Content/12999/pwia_1870.pdf#page=98"
+ },
+ "warszawa_1872_drahni_soupis": {
+  "archiv": "Jagiellońska Biblioteka Cyfrowa",
+  "portal": "Jagiellońska Biblioteka Cyfrowa",
+  "svazek": "Kalendarz Drogi Żelaznej Warszawsko-Wiedeńskiej i Warszawsko-Bydgoskiej na rok przestępny 1872",
+  "popis": "Tištěný jmenný soupis zaměstnanců stanice Varšavsko-vídeňské dráhy.",
+  "url": "https://jbc.bj.uj.edu.pl/Content/685019/0001_NDIGCZAS046344_114538455.pdf#page=101"
  }
 }

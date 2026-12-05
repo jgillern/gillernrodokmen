@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Gandau, Kulmikau, Radomsko a lehnické pohřby (č. 1846–1850)
+
+- **Rettkau a Kulmikau.** Čtyři křty dětí Carla Josepha a Antonie z let 1788–1793 v Jaszkotli. Dvakrát je kmotrem Johann von Giller, držitel Kulmikau. Doložen kontakt domácností, stupeň příbuznosti otevřený.
+- **Rudolf.** Přednosta v Radomsku doložen ročenkami 1870 a 1872. Dąbrowa 1869 velmi pravděpodobná. Varšavská hedvábnická stopa vychází z rodinné zprávy. Radomský úmrtní rejstřík 1888 bez shody.
+- **Moritz.** Lehnické pohřby sv. Petra a Pavla po 21. 8. 1832 do začátku července 1833 ve čteném jmenném rozsahu bez shody. Březen až srpen 1832 mezi svazky chybí. [Doklady a další kroky](badani/2026-12-05-gandau-kulmikau-a-radomsko/README.md)
+
 ## ★ 5. 12. 2026 – Rüfferovi, dvě Johanny a Kolín A VI (č. 1825–1839)
 
 - **Maximilián.** Zeller s. 104–105 dokládá bratra a sestru z rodu Rüfferů ve Volově a Stínavě. K Antonii z Rettkau je nově konkrétní Salbuch 129 fol. 621v a stopa z roku 1731. Držbu Starého Volova zkusit přes dohledaný Wredeho svazek a daňový soupis 82/316/0/6/87. Cerhovice 02 jmenuje roku 1754 císařského fořtmistra Fridricha Kryštofa Štampacha, s novými přesnými paralelami k lesní agendě roku 1753.

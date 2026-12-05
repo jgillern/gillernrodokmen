@@ -8662,6 +8662,28 @@
   "strana": "kniha 830, fol. 1472v, č. 398",
   "svazek": "hkr_830_1748e",
   "odkaz": "https://library.hungaricana.hu/en/view/KA_HKR_830_1748E/",
-  "pozn": "Čtení obsahuje nejistá místa. Velitelem Kufsteinu byl Kottwiz prozatímně od října 1745 a znovu od června 1747; v letech 1749–1750 je komandantem plukovník Collhaimb (?). Hejtman Kottwiz je v rejstříku 1749 zmíněn naposledy (březen 1749, věc nejasná). Křestní jméno ani manželka se ve spisech dvorské válečné rady 1744–1750 neuvádějí."
+  "pozn": "Čtení obsahuje nejistá místa. Velitelem Kufsteinu byl Kottwiz prozatímně od října 1745 a znovu od června 1747; v letech 1749–1750 je komandantem plukovník Collhaimb (?), v říjnu 1752 nastupuje komandant Ebner (?). Křestní jméno ani manželka se ve spisech dvorské válečné rady 1743–1760 neuvádějí. Kottwiz žil i později: v říjnu 1752 se stal podplukovníkem tyrolského zemského a polního pluku (j_1752_hkr_kottwiz_obristlieutenant_tyrol), od jara 1755 je plukovníkem a jako plukovník je doložen ještě v III–IV/1760 (j_1760_hkr_kottwiz_obrist_tyrol)."
+ },
+ {
+  "klic": "j_1752_hkr_kottwiz_obristlieutenant_tyrol",
+  "druh": "J",
+  "datum": "říjen 1752",
+  "nazev": "Dvorská válečná rada: baron Kottwiz jmenován podplukovníkem tyrolského zemského a polního pluku",
+  "shrnuti": "Plukovník Colheimb hlásí, že velení tyrolského pluku řádně předá (?) „dem nun allerweil zum Tyrollerischen Regiment ernant wordenen Obristleuth. Baron Kottwiz“, tedy baronu Kottwizovi, právě jmenovanému podplukovníkem tyrolského pluku. V témže svazku (č. 406) se zdráhá předat velení „Baron Haubtmann Kottwiz“ a v prosinci 1752 (fol. 1944v) slibuje předat ho „Obrist Leuth. Baron Kotwiz bey seiner eintreffung in Ynsprugg“, až Kottwiz dorazí do Innsbrucku. Rejstřík 1752 ho vede jako „Hbtml. [jezo Obr. Leuth.]“, hejtmana, nyní podplukovníka. Křestní jméno ani manželku zápisy neuvádějí.",
+  "strana": "kniha 870, fol. 1682v (související fol. 1688r–v č. 406 a fol. 1944v č. 113)",
+  "svazek": "hkr_870_1752p",
+  "odkaz": "https://library.hungaricana.hu/en/view/KA_HKR_870_1752P/?pg=257",
+  "pozn": "Našel pomocník v Janově prohlížeči (2. kolo, výřezy K2-25–K2-35), Claude ověřil ve výřezech. [úsudek] Jde o téhož Kottwize jako hejtman v Kufsteinu 1744–1748: rejstřík spojuje hejtmana a podplukovníka v jednom hesle a pluk je tentýž. Od jara 1755 je v rejstřících plukovníkem a jako plukovník tyrolského pluku je doložen ještě v III–IV/1760 (j_1760_hkr_kottwiz_obrist_tyrol). Úmrtí, vdova ani svolení ke sňatku se v rejstřících 1752–1760 pod Ko- nenašly."
+ },
+ {
+  "klic": "j_1760_hkr_kottwiz_obrist_tyrol",
+  "druh": "J",
+  "datum": "březen–duben 1760",
+  "nazev": "Dvorská válečná rada: plukovník Kottwiz od tyrolského pluku navrhuje obsazení místa hejtmana",
+  "shrnuti": "„Kottwiz Obrister vom Tyrollerischen Regmt.“ předkládá rezignační revers hejtmana hraběte Kokořovy a atest plukovního chirurga o nezpůsobilosti furýra Martina Geißeleho a oznamuje, že k uprázdněnému místu hejtmana pošle obvyklý návrh. V sousedním zápisu č. 475 navrhuje pro hejtmana Triangiho hodnost podplukovníka s hejtmanskou gáží. Rejstřík 1760 vede „Kottwiz Obrister“ s mnoha čísly a zvlášť „Kottwiz Obristens Licenz 1048. 1123“, tedy dovolenou plukovníka. Křestní jméno ani manželku zápisy neuvádějí.",
+  "strana": "kniha 930, fol. 585v, č. 473 (související č. 475 na fol. 586r)",
+  "svazek": "hkr_930_1760p",
+  "odkaz": "https://library.hungaricana.hu/en/view/KA_HKR_930_1760P/?pg=136",
+  "pozn": "Našel pomocník v Janově prohlížeči (2. kolo, výřezy K2-52–K2-56), Claude ověřil ve výřezu. Přesné datum v zápisu chybí, svazek obsahuje březen a duben 1760, pomocník uvádí 20. 3. 1760. [úsudek] Týž Kottwiz jako hejtman v Kufsteinu 1744–1748 a podplukovník tyrolského pluku od X/1752 (j_1752_hkr_kottwiz_obristlieutenant_tyrol). Zápisy o dovolené (č. 1048, 1123) dosud nebyly otevřeny."
  }
 ]

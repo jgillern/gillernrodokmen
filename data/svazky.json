@@ -3007,5 +3007,19 @@
   "svazek": "Hofkriegsrat Expedit 1748, protokol kniha 830 (rejstřík kniha 827)",
   "popis": "Protokol dvorské válečné rady 1748, řada Expedit (asi IX–XII 1748); fol. 1431v a 1472v. Rejstřík 827 str. 283–285, heslo „Kottwiz Hbtmn.“ (166, 1431, 1472).",
   "url": "https://library.hungaricana.hu/en/view/KA_HKR_830_1748E/"
+ },
+ "hkr_870_1752p": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat protokol 1752 (řada „in Publicis“), kniha 870 (asi IX–XII 1752; rejstřík kniha 867)",
+  "popis": "Protokol dvorské válečné rady 1752; fol. 1682v = pg 257, fol. 1688r–v (č. 406) = pg 260, fol. 1944v (č. 113) = pg 482. Rejstřík 867, heslo „Kottwiz Hbtml. [jezo Obr. Leuth.]“ (944, 1344, 1345, 1681, 1688, 1944, 1779). Předchozí svazek 869 (fol. 943v–944r = pg 202).",
+  "url": "https://library.hungaricana.hu/en/view/KA_HKR_870_1752P/?pg=257"
+ },
+ "hkr_930_1760p": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat protokol III–IV 1760, kniha 930 (rejstřík kniha 928a)",
+  "popis": "Protokol dvorské válečné rady 1760; fol. 585v–586r (č. 469–475) = pg 136. Rejstřík 928a str. K_20–K_21 (pg 272–273): „Kottwiz Obrister 10. 49. 267. 297. 379. 456. 542. 561. 585. 586 …“ a „Kottwiz Obristens Licenz 1048. 1123“.",
+  "url": "https://library.hungaricana.hu/en/view/KA_HKR_930_1760P/?pg=136"
  }
 }

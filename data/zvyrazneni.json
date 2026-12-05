@@ -9483,5 +9483,29 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1752_hkr_kottwiz_obristlieutenant_tyrol": {
+  "boxes": [
+   [
+    0.01,
+    0.0,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1760_hkr_kottwiz_obrist_tyrol": {
+  "boxes": [
+   [
+    0.01,
+    0.0,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

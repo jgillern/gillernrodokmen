@@ -9123,5 +9123,161 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1750_korycany_gillern_fellner_aliancni_erb": {
+  "boxes": [
+   [
+    0.5,
+    0.1,
+    0.995,
+    0.86
+   ],
+   [
+    0.0,
+    0.74,
+    0.5,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": "erb a jeho popis"
+ },
+ "j_1789_trzebnica_dominika_pecetidlo": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    1.0,
+    0.32
+   ],
+   [
+    0.0,
+    0.94,
+    1.0,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": "věta o Třebnici a poznámka 14"
+ },
+ "o_1804_kulmikau_gillern_auguste_hayn": {
+  "boxes": [
+   [
+    0.0,
+    0.888,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Den 28. zu Cullmickau"
+ },
+ "j_1847_wetzlar_gillern_velitel": {
+  "boxes": [
+   [
+    0.28,
+    0.44,
+    0.72,
+    0.5
+   ],
+   [
+    0.05,
+    0.7,
+    0.5,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "datum a zpráva o Gillernovi"
+ },
+ "j_1832_breslau_gillern_povyseni_rytmistr": {
+  "boxes": [
+   [
+    0.0,
+    0.775,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": "Bar. v. Gillern"
+ },
+ "j_1826_breslau_gillern_strelci_pobocnik": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.17
+   ],
+   [
+    0.52,
+    0.44,
+    1.0,
+    0.51
+   ]
+  ],
+  "status": "ok",
+  "note": "záhlaví oddílu a Bar. v. Gillern Adj."
+ },
+ "z_1837_breslau_woyciechowski_kapitan": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celé oznámení"
+ },
+ "n_1879_golonog_szymkowska_helena": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.93,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis č. 201"
+ },
+ "z_1759_stinava_nerlich_anna_theresia": {
+  "boxes": [
+   [
+    0.0,
+    0.38,
+    1.0,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": "Anna Theresia geb. Nerlichin"
+ },
+ "n_1757_stinava_mottner_carl_joseph_anton": {
+  "boxes": [
+   [
+    0.0,
+    0.05,
+    1.0,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1757_stinava_klein_francisca_juliana_theresia": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
  }
 }

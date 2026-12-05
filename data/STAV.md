@@ -5,7 +5,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## ★ Stav k 5. 12. 2026 (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–1970)
 
-Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – deník č. 1102–1969, asi 110 složek `badani/2026-11-30-*` až `badani/2026-12-05-*`. **Jejich průběžné zprávy z jednotlivých kol jsou beze změny přesunuty do [stav_kola_2026-11-30_az_2026-12-05.md](badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md).** Platný plán: [celkový plán](badani/2026-11-29-plan-celkovy/README.md); soupisy prověřeného: [audit téma 1](badani/2026-11-29-plan-celkovy/audit_tema1_maximilian.md), [audit téma 2](badani/2026-11-29-plan-celkovy/audit_tema2_nejstarsi_linie.md). Čísla deníku 1579–1586 pomocníci vynechali (záznam v deníku č. 1970).
+Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – deník č. 1102–1969, asi 110 složek `badani/2026-11-30-*` až `badani/2026-12-05-*`. **Jejich průběžné zprávy z jednotlivých kol jsou beze změny přesunuty do [stav_kola_2026-11-30_az_2026-12-05.md](badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md).** Platný plán: [celkový plán](badani/2026-11-29-plan-celkovy/README.md); soupisy prověřeného: [audit téma 1](badani/2026-11-29-plan-celkovy/audit_tema1_maximilian.md), [audit téma 2](badani/2026-11-29-plan-celkovy/audit_tema2_nejstarsi_linie.md). Chybějící řádky deníku č. 1579–1586 byly doplněny podle složky kola (č. 1970).
 
 **Téma 1 – Maximilián, Johanna, Josef**
 - První bezpečný doklad Maximiliána v Čechách zůstává **23. 1. 1750 Bor Bobnický**. Bobnický křest 8. 1. 1745 patří Jiřímu Krejcarovi.

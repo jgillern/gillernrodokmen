@@ -130,3 +130,6 @@ Pomocník (Gillerové v kraji) nedodržoval pauzu mezi snímky a automatický fi
 
 ## 29. 11. 2026 – Acta Publica (MZA) blokuje i Janův prohlížeč
 Pomocníci dostávají od actapublica.eu „Sorry, you have been blocked“ (Cloudflare, HTTP 403) ve vestavěném prohlížeči i v Janově Chromu – nejspíš blokace IP adresy po dřívějších pokusech. Moravské matriky (MZA) tak teď nejdou číst. Do skillu: u MZA počítat s touto blokací a nechat Jana zkusit ruční otevření z jiné sítě.
+
+## 5. 12. 2026 – `tools/ramecek.py` přeuloží celý `data/zvyrazneni.json`
+Soubor má v repozitáři smíšené odsazení (začátek 2 mezery, novější část 1 mezera – zřejmě ho přeuložil jiný nástroj). `ramecek.py` ukládá celý soubor znovu s `indent=1`, takže i jeden nový rámeček vyrobí diff přes 12 000 řádků. Při kontrole 5. 12. jsem nové rámečky připsal textově na konec souboru. Návrh: sjednotit odsazení v souboru jednou provždy a v nástroji ukládat stejně (nebo připisovat jen nové položky).

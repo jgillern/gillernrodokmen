@@ -500,3 +500,387 @@ Některé kroky plánu už byly dříve hotové:
 ## Předávací přílohy a Bartschovy pozemkové doklady, 3. 12. 2026
 
 č. 1376–1382. Dohledáno dubnové hlášení a červencové přílohy v protokolu 1744, přesná pomůcka pokladny a alternativy v kartonu VHS 37. Bílčická smlouva potvrzena dvěma zněními k 30. 8. 1651. Určen původ Bartschova medlického nároku. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).
+
+## Průběh otevřených kroků do 5. 12. 2026 (přesunuto z tabulky plánu 5. 12. 2026)
+
+Plné původní znění sloupce „Stav“ u otevřených kroků, do kterého pomocníci po jednotlivých kolech (29. 11.–5. 12. 2026) připisovali své zprávy, takže tabulka v [plánu](README.md) přestala být čitelná. Přesunuty jsou řádky, kde měl sloupec „Stav“ víc než 450 znaků. V tabulce zůstalo stručné shrnutí s dalším online krokem a odkazem sem. Znění je beze změny slov, jen rozdělené do odstavců podle jednotlivých kol. Všechny tyto kroky zůstávají otevřené.
+
+### T1-3b
+
+volitelné Hliněná se provdala za Daňhelku. Dohledat osud Josefa Hlavsy a jeho matky (č. 1332). [Kovanice](../2026-12-03-hlavsova-hampel/hlavsova.md)
+
+Samostatné Kovanice 1757–1784 O bez dohledaného ovčákova sňatku. Kovanický Josef Hlavsa a manželka Kateřina 1778, možný pohřeb podruhyně Johanny 1781. Nejprve dohledat sňatek ovčáka v sousedních farnostech podle původu nevěsty, zvlášť v řadě pro Budiměřice, a dočíst pohřby Kovanice 01 sn. 121 dál. [Výsledky](../2026-12-03-kovanice-josef-hampel/README.md).
+
+Kovanice 01 Z dočteny, venkovské Nymburk 08 O 1767–1778 bez tohoto páru. Hledat dům 17 a původ Kateřiny, samostatně návaznost rodiny Karla a Johanny na č. 21. [Výsledky](../2026-12-03-hlavsovi-spachovsky-most/README.md).
+
+Kateřina roku 1778 uxor Josephi Hlausa Filii Opilionis. Další test pojmenovat Josefova otce a sledovat ovčáka Pavla s rozlišením jmenovců; VS Poděbrady inv. 5190–5198 a JK inv. 1123 kart. 461 pro domy 17 a 21. [Výsledky](../2026-12-03-herolt-a-ovcaci/README.md).
+
+### T1-28
+
+rozpracováno (č. 1115, 1127: všech 5 vídeňských/wienerwaldských farností na Matricula Online pod `G` NEGATIVNÍ; na SOA Litoměřice byl výpadek `Server Exception` – přesné permalinky připraveny, matriky zbývají) Česká Kamenice, oddavky L17/8 sn. 288–294 a index L17/B G sn. 26–27 kontrolovány. Chřibská L49/3 sn. 62–72 čitelná sonda mladšího Josefova okna, L49/6 sn. 16 vpravo–26 oddavky 1746–leden 1750. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).
+
+### T1-30
+
+nové (č. 1134–1135), čten originál Zedlera a katalog berlínského spisu; klášterní inventář 323 skenů dosud bez cílové strany. č. 1175–1177: inventář sn. 241–254 bez převodu. Ertl v listopadu 1749 na Horním a Dolním Krehlau, jihlavská stopa ÖStA 219.20. Hledat převod podle držitelů a názvů obou dílů, č. 960 při dostupnosti obsahu Wostrowsky na Horním Krehlau přímo v ročníku 1747, s. 61. Olešnický protějšek sporu v katalogu nezjištěn (č. 1181–1182). [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).
+
+Karel z Rache roku 1747 přímo v seznamu advokátů hlohovského vrchního úřadu. Zkusit spojení přes konkrétní plnou moc nebo soudní spis. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).
+
+### T1-31
+
+nové (č. 1132–1133); lístek přečten, obrazy vlastních oddavek v tomto kole neotevřeny. Č. 1652–1653: ve Stínavě doložen křest 1. 3. 1730, v Gumbinnenu doložena vdova 13. 2. 1785. Přednost má navazující soudní evidence k oznámení 23. 2. 1785. [Výsledek](../2026-12-04-nerlich-karolina-gumbinnen/README.md)
+
+Č. 1676–1683. Městský soud Gumbinnen z roku 1785 v prohlédnutých katalozích bez jednotky. Nově určen soupis domácností VFFOW SO 40. Přečten originál křtu syna Georga Carla Christiana v Marienwerderu 1788. Rodičovství Caroliny ověřit v Georgových oddavkách nebo osobním spisu. [Četba a další kroky](../2026-12-04-gumbinnen-marienwerder-schirmeister/README.md)
+
+č. 1705–1711. Oba díly Lissy potvrzeny jen pro středisko či partnerskou knihovnu. DGS 008019017 má oddavky 1715–1749 k vlastnímu sňatku Maximiliána, DGS 008019018 oddavky 1750–1766 s cílovou svatbou Caroliny. Obrazy nečteny. [Zpráva kola](../2026-12-04-stinava-johanna-kolowrat/README.md)
+
+### T1-32
+
+otevřeno (č. 1154–1155): přečteny inventáře, konkrétní akty dosud bez snímků Co chybělo v Poděbrady 18 sn. 38 a Ovčáry 02 sn. 41–46, dočteno. Přímý doklad o rodišti nebo předání dvora chybí (č. 1185–1186). [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).
+
+NAD 214 pod Kolínem a Poděbrady bez účetní položky 1786–1789. Zaměřit místní účty NAD 298 pom. 339. [Č. 1231](../2026-12-03-vojenska-stopa-bobnice/README.md).
+
+ÖStA NHK Dom Bücher 52–53, 57 protokoly a rezoluce pro 1787–1789, zatím jen katalog. [Č. 1250](../2026-12-03-hejtman-hyncice-podebrady/README.md).
+
+Nově ve stejném čp. 23 u dvou dcer týchž Dvořákových Anna Höferová 2/1786 a Anna Gillerová 3/1788. Pro první sondu po předání má přednost podzim 1787 až jaro 1788, pro úřední datum trvá širší okno. [Matriční průkaz](../2026-12-03-bilcice-weydinger-a-kreckov/README.md#josef-u-koho-hledat-předání-býchorské-fořtovny)
+
+Skica a otisk 1841 odlišují čp. 11 u návsi (st. 56) a Jägerhaus mimo náves (st. 63). U staršího čp. 11 zůstává prioritou přímá evidence 1787–1788 a vlastní josefský operát. [Mapové doklady](../2026-12-03-moravice-medlice-a-bychory/bychory.md)
+
+### T1-33
+
+nově D 1492 křest a dva pohřby, sonda Registratur 1741 (č. 1167–1169) [výsledek](../2026-12-02-stinava-razova-deti/README.md)
+
+Č. 1397–1398. Koudelův odkaz na pohřeb Kornteuera ve Vidnavě vede ke jménu Johann George, zatímco nevěstin švagr je Johann Baptist. Obě smlouvy přečteny v DGS 004945655: roku 1746 kupuje Johann Baptista, roku 1749 prodává Weydinger. Hledat mezilehlý převod, který jmenuje Kornteuerovu ženu nebo dědice. Oddavky Vidnava Vi VIII 11 od XI/1746 do 23. 1. 1750 obrazově bez páru v dochované řadě. [Zkouška Vidnavy](../2026-12-03-vidnava-kreckov-a-razova/README.md#johanna-a-rodina-kornteÿerů).
+
+Přípis C-27-10 fol. 98r dokládá stvrzenky a platbu k rukám faráře Adama Gottfrieda Weydingera z Łączniku. Farář potvrzen v Łączniku i vlastním oddacím zápisem z roku 1746. Oddavky Łącznik DGS 007993727 sn. 168r–185l od ledna 1744 do 20. 1. 1750 bez bezpečného hledaného páru. Křest DGS 008245470 sn. 68 z roku 1748 potvrzuje jiný pár Maximilián […tzinger], správce obilí v Chrzelicích, a Carolina. Kmotry jsou oba Weydingerové z vidnavského převodu. Zkusit Hlavní pozemkovou knihu I C-27-17 fol. 9v a jmennou stopu v potvrzeních o platbách. [Originál a další zdroje](../2026-12-03-bilcice-weydinger-a-kreckov/README.md#johanna-a-vidnavský-dům)
+
+V superrevizi Vidnavy 4.–9. 10. 1747 přímo vdova po Johannu Baptistovi u téhož domu, DGS 100262267 sn. 11r fol. 51r. Hledat její jméno a převod na Weydingera mezi revizí a první platbou 28. 4. 1749. [Originál a datace](../2026-12-03-moravice-medlice-a-bychory/README.md#johanna-vidnavský-dům-držela-po-baptistovi-jeho-vdova)
+
+Č. 1625–1627. Nalezeny oddavky rodičů 24. 10. 1713 ve Stínavě. Otcem Bernharda je Johann Georg Nerlich, nejstarší volovský radní. Doložen společný svědek Valentin Scholtz v okruhu Gillera a Bernharda. Prioritou je Johannin vlastní doklad po březnu 1744. [Výsledek](../2026-12-04-nerlich-stinava-oddavky/README.md)
+
+Č. 1654–1655: přečteny navazující oddavky Vidnava do 20. 11. 1752 a křty 1750, bez hledaných osob. [Výsledek](../2026-12-04-nerlich-karolina-gumbinnen/README.md)
+
+č. 1705–1711. Přednost má ověřit konání a místo oddavek povolených 18. 6. 1744 pro Johannu Nerlichovou s kapitánem Adamem von Koll… (?) a určit otce nevěsty. Lístek podle kontroly výřezu 5. 12. uvádí kapitána „in Tyrol der Vestung Kuffstein“ (pevnost Kufstein), ne Innsbruck: hledat oddavky od 18. 6. 1744 ve farnosti Kufstein (Matriken Tirol online) a posádkové doklady pevnosti Kufstein; příjmení číst i jako Kollwitz (?). Kartotéka Kollowrath/Kolowrat sn. 2086–2123 jmenně negativní. Innsbruck sv. Jakub a Wilten prověřeny s negativním výsledkem. Dolní řada křtů s. 5–16 přinesla přímé kmotrovství Johanna Christopha z Gilleru a oddělila mrtvou jmenovkyni. [Zpráva kola](../2026-12-04-stinava-johanna-kolowrat/README.md)
+
+Č. 1731–1734: nově sv. Jakub, Wilten a vybrané vojenské protokoly. Odkaz Kollowrath, licenz je Karlova únorová dovolená. Pro určení nevěsty navázat na dosavadní pohřby D 1492 po roce 1743 a dosud nečtené přípisy po lístku ze s. 215. [Zpráva s odkazy](../2026-12-04-tyrol-oddavky-nerlich/README.md)
+
+Č. 1735–1740: pohřby s. 157–167 a 169 už byly přečtené. Nově Z s. 168, 170–175, O s. 222–229 a N s. 264–271. Nalezen pohřeb Anny Terezie roku 1759 a dvě kmotrovství Terezie roku 1757. Stopa k synovi Alexandru z Rantzau narozenému 27. 6. 1743 a zemřelému v Gumbinnenu roku 1803. Nejprve ověřit oddavky Rantzau × Kleist z let 1777–1778 a jejich svědky, případně dochované oznámení 30. 3. 1803. Totožnost Johann zůstává otevřená. [Zpráva s odkazy](../2026-12-04-stinava-nerlich-1759/README.md)
+
+Č. 1795–1796: parte Alexandra a Labiau II jako další zkouška možného příbuzenstva. [Zpráva, přesné rozsahy a výřezy](../2026-12-05-maximilian-pred-borem/README.md)
+
+Č. 1806 a 1807–1813: křest z 28. 6. 1747 dokládá Carolinu a stínavského hrnčíře, zřejmě Bergmannova svědka. Tyrolsko šest nových přesných rozsahů bez hledaného páru. Nadále hledat slezský prvopis povolení a rozlišující údaj o nevěstě. [Rozsah a doklady](../2026-12-05-volov-a-tyrolsko/README.md)
+
+Křest z 5. 1. 1724, nově čtení kmotrů, spojuje obě kandidátky se stejným okruhem. Pro oddavky ověřit Bahl, AOFF 26, s. 129–175. Č. 1829–1833. [Prameny](../2026-12-05-ruffer-lubiaz-a-kolin/README.md)
+
+Bahlův svazek AOFF 26 má ČGHS Praha pod přír. 11446. Kontrola AGoFF neprokazuje plné jmenné pokrytí svazku. Č. 1855–1856. [Rozsah a doklady](../2026-12-05-powidzko-a-kolinska-sprava/README.md)
+
+Č. 1877–1878: kvůli možné pozůstalosti děda z matčiny strany hledat Offumpsky, Offumsky a Zumpski ve Stínavě. Srovnání svědka 1711 s otcem nevěsty 1713, fojt 1729 pracovní ztotožnění. [Zpráva](../2026-12-05-laube-a-offumpsky/README.md)
+
+Č. 1894: Kornteÿer jako svědek 1710 a možný Rüffer vedle Gillera 1724. Doložen pohřeb Barbary Elisabethy Hoffmannové 1725. Získat vlastní doklad o kandidátce po 1744. [Zpráva](../2026-12-05-pohreby-powidzko-a-trachenberg/README.md)
+
+### T1-34
+
+č. 1230, Bobnice 1748 v rustikále sn. 35–36 celé, bez Gillera, Stumpfa či Boru. Starší fase doložena jen citací. [Zpráva](../2026-12-03-vojenska-stopa-bobnice/README.md).
+
+Panský katastr v NAD 30 inv. 229 kart. 24, doplněn výtah 1755/56 inv. 1411 kart. 133. Obrazy inventáře s. 6 a 38. [Č. 1248](../2026-12-03-hejtman-hyncice-podebrady/README.md).
+
+Č. 1396. V tisku 1792 je doložené písemné svědectví o křečkovském lovu, datace 1746/1748 otevřená. Hledat odeslání svědectví či vyplacení 30 dukátů v dubnu–červnu 1792. Čtení výpovědí má cenu pro Maximiliána, pokud je přímo jmenován. [Křečkovský pramen](../2026-12-03-vidnava-kreckov-a-razova/README.md#křečkovský-lov-a-písemné-svědectví-z-roku-1792).
+
+Přesný vídeňský účetní cíl k odměně z roku 1792 je GDPFF ÄR 72-2 (leden–červen), paralelně 59-6 a komorní účet 59-4. Ceremoniální protokoly 20–21 mají online obrazové položky, cílové listy zatím nečtené. [Nové signatury](../2026-12-03-bilcice-weydinger-a-kreckov/README.md#maximilián-kde-lze-hledat-příkaz-k-vyplacení-odměny)
+
+V ANNO potvrzen zářijový císařský návrat z Holíče přes Marchegg 1746 a dva další lovy u Vídně. Pro jmenovitý výskyt před Borem zkusit Seemanovy návštěvy Poděbrad 26. 7. 1745 a 18. 9. 1747 a Paroubkův opis urbáře s dodatky do 1748. [Nové doklady](../2026-12-03-moravice-medlice-a-bychory/README.md#maximilián-novinový-itinerář-pro-známou-cestu-roku-1746)
+
+Č. 1800: hledat též přísahu, předání revíru a výplatu při přechodu do Hradištka 1753–1754 a vídeňské OJäA Akten 20 a 93–95. [Zpráva, přesné rozsahy a výřezy](../2026-12-05-maximilian-pred-borem/README.md)
+
+Č. 1814–1815: soupis Hradištka 1745 celý sn. 170–177 bez Gillera. Hledat Haasových 50 zregestovaných písemností Poděbrad a současnou signaturu. [Rozsah a doklady](../2026-12-05-volov-a-tyrolsko/README.md)
+
+Fridrich Kryštof Štampach doložen v Cerhovicích 23. 12. 1754. Kontrolní jména Hoffmann–Kager, včetně paralelních jednotek Vs Zbiroh inv. 1085, 1087 a 1371. Č. 1834–1836. [Prameny](../2026-12-05-ruffer-lubiaz-a-kolin/README.md)
+
+Dobový tisk s plánovaným lovem v Poděbradech a Brandýse 1754, potvrzené datum makovice 30. 6. 1753 a odlišená radniční schránka. Č. 1861–1863. [Rozsah a doklady](../2026-12-05-powidzko-a-kolinska-sprava/README.md)
+
+### T1-37
+
+č. 1793–1794. [Zpráva, přesné rozsahy a výřezy](../2026-12-05-maximilian-pred-borem/README.md)
+
+Č. 1803–1806: čteny volovské karmelitánské regesty s Nohou od roku 1738 a Nerlichem 1710. Najít oba držitele kolem 1744 přes Wrede V/21 a statistické zápisky. Četba Stínavy podporuje hledání Bergmanna přímo ve farním okruhu Starého Volova a u místních svědků. [Rozsah a doklady](../2026-12-05-volov-a-tyrolsko/README.md)
+
+Rüfferovi nově v Zellerově kronice, Salbuch 129 fol. 621v a GStA Nr. 3071. Přesný svazek mapy N 15060-5 a soupis daňový 82/316/0/6/87. Č. 1825–1828. [Prameny](../2026-12-05-ruffer-lubiaz-a-kolin/README.md)
+
+Diebitsch v Ledeburově položce od 1751, příslušnost jednotlivých vsí a držba před 1751 otevřené. GStA Nr. 1828 pro dolní díl. Č. 1857–1860. [Rozsah a doklady](../2026-12-05-powidzko-a-kolinska-sprava/README.md)
+
+Č. 1882–1883: Sinapius 1728 Aulock na obou dílech, Kirschbaum na horním. Gruttschreiber 1765 jmenuje na horním dílu přímo Johanna George Friedricha von Scheliha. Doklad převodu kolem 1744 otevřen. [Zpráva](../2026-12-05-laube-a-offumpsky/README.md)
+
+Č. 1896: dobový prodej v rettkauském dílu doložen poddanskou revizí 1725, odkaz Relationum s. 213 a 215, jména smluvních stran otevřená. [Zpráva](../2026-12-05-pohreby-powidzko-a-trachenberg/README.md)
+
+### T1-39
+
+Č. 1802. Na sn. 79–84 a 343–348 negativní v čitelných jménech, přístup k obrazu ověřen. [Rozsah](../2026-12-05-volov-a-tyrolsko/README.md)
+
+Čteny pravé sn. 85–95 a levé 350–358. Znovu datovat sn. 349 a ověřit tmavé formulace na filmu 008119418, středisko. Doložen správce Hatzfeldů, dohledány AP Wrocław 82/145/0/6/3889, 3890, 4154 a okolní účty. Č. 1851–1854. [Rozsah a doklady](../2026-12-05-powidzko-a-kolinska-sprava/README.md)
+
+Č. 1873–1876: sn. 349 bezpečně srpen 1746, oba Laubeové a spis AP Wrocław 82/145/0/6/6149. V čitelných částech pro přesné okno 3. 2. 1746–2. 2. 1747 bez shody. Sonda také do června 1747 a lokalizace pohřbů 1740 pro Laubeho. [Zpráva](../2026-12-05-laube-a-offumpsky/README.md)
+
+Č. 1891–1893: Powidzko Z 1740 bez pohřbu A. Laubeho, Trachenberg Z a N 1740 doložena domácnost Constantina Gillera s přímým kontaktem na místního lesmistra. [Zpráva](../2026-12-05-pohreby-powidzko-a-trachenberg/README.md)
+
+### T1-40
+
+Č. 1892–1893. Constantin doložen jako výběrčí akcízu v letech 1737 a 1740. Křest a pohřeb dítěte se jménem Maximilian. [Zpráva](../2026-12-05-pohreby-powidzko-a-trachenberg/README.md)
+
+Č. 1917–1922. D 1150 dokládá rytíře Constantina ve městě 1725, Marii Victorii Gillerovou a rodiče kmotry z roku 1740. Hledat Thaler × Giller před červnem 1722 a křty Joppů. Ověřit Constantina přes společné uvedení titulu a úřadu. Dokončit levá okna a pravé křty po říjnu 1740, které nejsou součástí sond. [Rozsahy a nové doklady](../2026-12-05-zmigrod-gillerove/README.md)
+
+Č. 1936–1941. Sňatek Constantin Leopold Giller × Anna Catharina Joppová 1721 a doklady 1723–1724. Pokračovat křty a pohřby obou domácností a využít známý sňatek Carla Ludwiga roku 1743 k ověření jmen zaměstnanců žmigrodské lesní správy. [Rozsah a profily](../2026-12-05-zmigrod-constantin-leopold/README.md)
+
+Č. 1942–1947. Pravé křty sn. 60–82. Doložen syn Ludwiga 30. 12. 1745 a kmotra Maria Victoria Gillerová. Pokračovat nečtenými listy po září 1747, souvislou četbou Korzeńska D 0511, DGS 008244722, roční kotva sn. 94, a oddavkami Radziądze od 1735. [Nález a rozsahy](../2026-12-05-zmigrod-potomek-carla-ludwiga/README.md)
+
+Č. 1948–1952. Korzeńsko D 0511 nově 95 pravých a levých snímků s cílovým rozsahem 1743–1750. Doložena Maria Victoria Thalerová rozená Gillerová s fořtem Laubem a Constantin jako hospodářský písař 1743 (pravděpodobně výběrčí z let 1737–1740). Pokračovat staršími křty směrem k 1737–1738, v Žmigrodě cílit na Schmiegrode a svědky a ověřit dostupnost nejstarších oddavek Radziądze. [Rozsahy a výřezy](../2026-12-05-korzensko-krty-1743-1750/README.md)
+
+Č. 1953–1957. Křty Korzeńska pro 1737–1738 ve dvou řadách a oddavky D 510b 1732–1742 bez hledaných Gillernů v čitelných jménech. Ověřen lesní písař Krumbholtz 1736, otec i kariéra Franze Antona Laubeho, konkrétní film oddavek Radziądze DGS 008021860 s přístupem ve středisku. Online pokračovat otevřenými listy D 1151 a hledat jmenné mosty u Laubeových, Krumbholtzových a Herschelových. [Rozsahy a výřezy](../2026-12-05-korzensko-1737-1738-a-oddavky/README.md)
+
+Č. 1958–1963. Levé křty Žmigródu pro 1746–1747 dočteny s uvedenými výhradami, doložena Marie Terezie a její rodiče Leopold Constantin a Catharina. Pohřeb Cathariny potvrzuje Constantina jako písaře téhož místa. Ověřit další oddavky jeho domácnosti a pravé i levé strany po 1748 podle deníku. Dohoda Hatzfeldů 1749 určuje nový český test Dlažkovice a Sutom. [Rozsahy a nové doklady](../2026-12-05-zmigrod-gullerovi-1747/README.md)
+
+### T2-4
+
+rozpracováno (č. 1109: Bílčice `7254148` ověřena/opravena, u `7253597`/Roudna/Medlic/Kerhartic jen sondy – souvislé čtení zbývá). č. 1172–1174: Roudno DGS 007253636 sn. 4–12, Christoph a Friedrich 1677, platba 1692, Jörg 1709. Karlovecké sn. 495–497 DGS 7253594 jsou čtené smlouvy podle č. 1015. Pro akt Englisch → Hampel zůstává roudenský rejstřík sn. 313–316 a odkazy na dva svazky. Č. 1179–1180: svobodný hospodář Zachariáš Leig(?) z Dolní Huti, jeho prodej Bartelu Hampelovi 1636, rychtář Englisch doložen 1643. Cíle jsou původní prodej z roku 1636, převod Englisch → Hampel a nabytí Friedrichova gruntu. [Kolo 3. 12.](../2026-12-03-roudno-hut-krehlau/README.md).
+
+W108–126: doloženi dva Michelové Hampelové na krčmě, Marina a správce Friedrich Wilhelm (č. 1309 a 1340–1341). Sledovat starší nabytí krčmy a sousedské vztahy před 1646. [Bílčice](../2026-12-03-hlavsova-hampel/bilcice.md)
+
+Urbáře 1652/1664 doložily Michela jako bílčického krčmáře při Moravici. Zjistit pozemkovou dávku u letopočtu 1626 v originále a ověřit hranice či privilegium shodné s krčmou 1602 nebo hospodářstvím 1624. [Výsledek](../2026-12-03-kovanice-josef-hampel/hampel.md).
+
+Koudelka lokalizuje starší krčmu u Špachovského mostu, výměnek 1675 dává horní louku a starou cestu. Originální soupis na sn. 134 jmenuje krčmáře a 80 měřic. Pro dobu před 1646 ověřit účast Heroltů na dědickém majetku kunčické rychty. [Výsledky](../2026-12-03-hlavsovi-spachovsky-most/README.md).
+
+Zjistil se původ Heroltova nároku 410 tolarů z koupě Tomečkovy pohledávky. Otevřen je samostatný závazek 420 zlatých 1617 a případná totožnost Kuntzova zetě Paula z roku 1649 s Christianovým předchůdcem ve Dvorcích. [Výsledky](../2026-12-03-herolt-a-ovcaci/README.md).
+
+W147–W158 jmenně, dva další skutečné typy zápisu věna pod sirotky a gruntovním účtem, bez Susanny. Ověřit Vs Šternberk inv. 48 (urbář nejpozději 1652) a inv. 170 (přiznání držeb) v oddílu Bílčice a Kunčice; ke změně vrchnosti Stuttgart G 99 Bü 1. [Nové zkoušky](../2026-12-03-bilcice-weydinger-a-kreckov/README.md#christoph-giller-jaké-písemnosti-skutečně-zachytily-věno-a-původ-ženicha)
+
+Medlice 1664 uvádějí svědka Simona Bartsche z Dvorců, Kerhartice 1623 a 1632 Petrův sirotčí účet a Urbanovu držbu. Pro Lorentzovo rodinné vypořádání zůstává rozhodný účet po roce 1664. Berounský opis známé koupě končí splátkou za 1662. [Čtené listy](../2026-12-03-moravice-medlice-a-bychory/medlice.md)
+
+Č. 1615–1617: Paul Glier manželem Agnety už v září 1636. V účtu po Simonu Hampelovi se splátkou Thomase Hampela. Vlastní účty Paula, Agnety a Simona jsou nová jmenná stopa k období před 1646. Sn. 92–102 byly opakovanou kontrolou č. 1572. [Nové čtení](../2026-12-04-christoph-puvod-glier-hampel/README.md#nový-rodinný-doklad-paul-glier-a-agneta-12-9-1636).
+
+### T2-5
+
+rozpracováno (č. 1117, 1129, 1139). Sn. 3 řadí 61 tolarů mezi dluhy dřívějšího majitele Mümlera. Sn. 4 rozlišuje jeho dědice a zvláštní nárok Kellera. Mückova osobní účast nedoložena. Dříve prověřené sn. 95–161 a 361–365 zůstávají evidované. Č. 1401. Explicitní Bürgerrechtsgeld a nejmenovaný poručík v účetním výkladu k rokům 1636–1638. Pucharův online výtah neobsahuje rozhodnou civilní rubriku. Podle úplného účtu a soudní knihy ověřit jméno, původ nebo manželku. [Dvorecká alternativa](../2026-12-03-vidnava-kreckov-a-razova/README.md#dvorecká-alternativa-má-přesný-test)
+
+### T2-11
+
+rozpracováno (č. 1110, 1117, 1121: sv. Petr a Pavel, sv. Jakub O 1634–1646, Líšeň 1660 i **HKR 1635–1640 `G`/`S`/`B` a Hoffinanz 1630–1646 `Gi`** uzavřeny; zbývají sv. Jakub N `16857`–`16858` souvisle a Kroměříž O/Z) Brněnský křestní index 16926, sn. 37, má pod G skok z 1589 na 1687. Pro Christianovo věkové okno přečteny sn. 165–193 prvopisu 16857 bez bezpečného křtu, č. 1198. Jiná období a místní stopy zůstávají otevřené. [Kolo 3. 12.](../2026-12-03-maximilian-a-christoph/README.md).
+
+### T2-24
+
+otevřeno (č. 1144–1147): Razová O 1635–16. 3. 1646 přečteny, N 1640–1643 čteny, červenec 1642 bez položky (č. 1171). Vítkov O 1635–1641 a N 1635–1642 ověřeny. Č. 1400. Razová N 1644–12. 3. 1646 dočteny, s. 203–213, včetně posledního prosincového křtu 1643. Kmotři Karlovec a Roudno, rodiče z Bílčic v tomto rozsahu nedoloženi. Č. 1684 doplněny N 1637–1639, sn. 173–183, bez nalezeného křtu Gillera. [Přesné snímky](../2026-12-03-vidnava-kreckov-a-razova/README.md#co-zachycuje-razovská-matrika)
+
+### T2-27
+
+č. 1200–1205, rukopis a katalogy ověřeny, původní diplomové a jmenné vojenské obrazy chybějí Č. 1224–1228: Vrbna v lednu 1620 zmocněnec, květnová opavská položka k pluku Speische. Pro 1637 HKR HR kart. 58 a FHKA GB 336, zatím bez obrazů. Mülverstedt s. 82 a tab. 69 čteny, bez povýšení 1654. [Zpráva](../2026-12-03-vojenska-stopa-bobnice/README.md).
+
+Č. 1239–1244: patent Salmovi, Asservate 277 a opisy Šliků. Historický intimační oddíl III F/G, v císařském repertáři AP Wrocław 82/28/0/1/177, sn. 32, 47 a 50 přímo povýšení 1700, 1726 a 1732. Další cíl úplné předlohy, pro říjnový intimát odděleně III F/G. [Zpráva](../2026-12-03-hejtman-hyncice-podebrady/README.md).
+
+Dočtené časové úseky slezských veřejných akt a přesná digitální poloha viz [zkouška šlechtických listin](../2026-12-03-bilcice-weydinger-a-kreckov/README.md#slezské-kopiáře-1700-a-1732).
+
+Č. 1613–1614: Acta publica 1700 sn. 433–440. Císařský reskript ze 12. 8. má vratislavský přípis 2. 10. Sledovat sn. 441–459 a další podzimní oddíly podle datace. [Výsledek](../2026-12-04-christoph-puvod-glier-hampel/README.md#šlechtický-list-z-roku-1700-nová-četba-ve-vratislavi).
+
+### T2-32
+
+rozpracováno č. 1897–1900, signatury z Guzyho, obrazy rukopisů v tomto kole nezískány. [Výsledek](../2026-12-05-tschammer-oldrisov/README.md)
+
+Č. 1913–1916: v rejstříku NA IV/2 s. 50 sn. 53 upřesněno O/173–174 sv. 6–7. Nejprve hledat Zuzanino podání z 1. 9. 1629, následně jmenovité nároky Bedřichových dědiců. Pomůcka 000022/00 zobrazuje v příloze seznam dvorské kanceláře. Oldřišov držel Bedřich podle Zukala až od 1614, pro případný sňatek prověřit dřívější pobyt. [Výsledek](../2026-12-05-oldrisov-konfiskacni-komise/README.md)
+
+Č. 1931–1935 prověřeny Głuchołazy a Mikulovice u Jeseníku. Raczek s. 81 upřesňuje Bedřichův případ z roku 1610 proti identifikovatelnému Nimptschovi, Scholz s. 118 dokládá místní Adelsbachy roku 1581. Otevřeny náhledy výpisků AP Opole 45/10/0/1/4 (1472–1620). Priorita čitelný obraz výpisků a zemská kniha, souběžně nároky 1629. [Výsledek](../2026-12-05-tschammer-glucholazy/README.md)
+
+### T3-2
+
+rozpracováno (č. 1214–1218 a 1261–1265). Fol. 391 jmenuje Kašparovu vdovu, Leopoldovy dědice a Augustina jako jejich zástupce. Fol. 168 Augustina mezi Leistnerovými spoludědici. [Výsledek](../2026-12-03-prusti-baroni-a-dvorce/README.md)
+
+Č. 1405–1408: fol. 391 odkazuje na dědické vypořádání a splátky 27 zl. Inv. 34 s. 69 jmenuje Franze Xavera, Augustina a šenkovní dům. Č. 1412–1413: dům č. 15 a sedm Augustinových dětí doloženy ve smlouvě z 12. 12. 1794. Hledat starší převod č. 15, pozůstalost a vznik pohledávky na č. 117. [Doplnění](../2026-12-03-dvorce-fundace-a-goldberg/README.md).
+
+Č. 1741–1743. Kupní smlouva z roku 1744 a Scholzerovy oddavky dávají pravděpodobnou totožnost Franze Ignatze s Franciscem Leopoldem. Větev pod Franzem Ignatzem s vyznačenou nejistotou. Další test je přiložený účet z roku 1770 a jmenné dělení po Leopoldovi. [Doklady](../2026-12-04-dvorce-scholzer-a-napojeni/README.md)
+
+Č. 1758. Křest 1746 poprvé výslovně jmenuje u Jana Kašpara Marii Elisabeth. Hledat její oddavky a ztotožnění dcery s nevěstou roku 1770. [Výsledek](../2026-12-04-lehnice-hoppe-a-dvorce/README.md#dvorce-a-rodina-jana-kašpara)
+
+### T3-4
+
+rozpracováno. Matrika určena, rukopis zatím za ověřovací stránkou. Na obraze Zukala (1898, s. 9, pozn. 3) Ezechiel označen za Matyášova otce. Folio 29 knihy VIII v edici přečteno. Benešův predikát je na fol. 29v–30r knihy VII (inv. č. 854), Ezechiel jako Benešův syn na fol. 7r knihy VIII (inv. č. 855). Pokračovat dědictvím Ezechiela a příbuzenským termínem v kupním vkladu 1656. Zukalův výtah nově ukazuje Ezechielův dvůr u komendy u jeho zetě Jeremiáše Kunsche roku 1619, s další držbou Jiřího Petrasche od 1622. Pro pozdější opisy převodů zkusit Archiv města Opava, inv. č. 750, kart. 46, a DOZA, Meistertum 146. Trhová registra 1654–1658 jsou v regestáři označena jako kniha č. 19 (jmenný rejstřík s. 70–76). [Dvůr a prameny](../2026-12-03-ezechiel-kunsch-opavsky-dvur/README.md).
+
+Pohřeb manžela Barbořiny sestry doložen 23. 12. 1657 v Břehu, nalezen katalog jeho pohřebního kázání, Houghton Ger 1920.117*. [Kázání a brzežské ohlášky](../2026-12-03-lilienfeld-lang-breh/README.md).
+
+Vratislavské tisky odlišují Zuzanu Hennemannovou, jejíž svatba byla ohlášena ve Vratislavi roku 1640. Dřívější manželku hledat v ohláškách před rokem 1628 a v břežských pohřbech před rokem 1640. [Dobové tisky](../2026-12-03-lilienfeld-lang-dve-manzelstvi/README.md). [Benešovi dědicové](../2026-12-03-matyas-dedici-benese/README.md). [Určení knihy a kupce](../2026-12-03-matyas-lilienfeld-schmied/README.md) [Zukal a Ezechiel](../2026-12-03-matyas-ezechiel-horni-namesti/README.md). [Rozbor a prameny](../2026-12-03-lilienfeld-kuncice-vazba/README.md) [Matyášův opavský původ a údaj o otci](../2026-12-03-matyas-lilienfeld-puvod/README.md)
+
+### T3-5
+
+rozpracováno (č. 1607–1612). Ověřeno NA inv. č. 122, kniha 287, fol. 324 a ÖStA HAA AR 287.47, český opis fol. 1–3. Oba katalogové detaily bez obrazů. [Erbovní list](../2026-12-04-lilienfeld-matous-benes/README.md).
+
+Nově (č. 1629–1635) identifikován dům a svazek Natherových výpisků 300–399, radní protokol 1550–1569 a soudní kniha 1554–1611, inv. č. 2038, sign. 190. Městské Vademecum vrátilo 503. [Převod a prameny](../2026-12-04-lilienfeld-olomoucky-prevod/README.md)
+
+Zukal 1896 (č. 1644–1651) udává podepsaný opavský výpis z 8. 4. 1567 k čp. 214. V sousedním čp. 215 je do roku 1595 doložen Václav Richter, v roce 1620 gillerovský pivovar. Ověřit originál fojtova výpisu a dohledat kup domu v letech 1595–1620. [Opavský výpis a Richterovi](../2026-12-04-lilienfeld-opavsky-fojt/README.md).
+
+Nově (č. 1669–1675) otevřen civilní protokol 1550–1620 na FamilySearch DGS 004972753 a potvrzeny skutečné kupy domů v souběžné řadě Registra iudicii, nejbližší doložený svazek 1564–1565 inv. č. 1686, sign. 1060. Hledané převody nepřečteny. Pro případný koncept erbovního listu je určena řada NA ČDK inv. č. 752. [Olomoucké filmy a další prameny](../2026-12-04-lilienfeld-olomoucke-filmy/README.md)
+
+### T3-6
+
+rozpracováno. Baumann č. 27–28 dokládá curyšské měšťanství části vyhnanců. Hans se v čtených pasážích nejmenuje. [Výsledek](../2026-12-05-waldshut-curych-a-vyhnanci/README.md)
+
+Č. 1867–1872. Bern povolil 24. 1. 1526 Waldshuťanům průchod (A II 92, RM 208, s. 88). Hledat opis otevřeného listu v A III 18, sv. P, a reakci Bruggu na rozhodnutí 17. 3. 1526. Kadelburské soupisy 229 Nr. 50253–50254 bez identifikované přílohy. [Četba a další kroky](../2026-12-05-waldshut-bernsky-pruchod/README.md)
+
+### T6-3
+
+otevřeno. Joseph Anton v akademii je ročník 1710. Otcovo jméno u zápisů rodiny Josepha a Franciscy 1750–1752 kolísá; ověřit oddavky a posloupnost držby Rettkau. [Výsledek](../2026-12-03-rettkau-lehnice-kladskych/README.md)
+
+Č. 1467–1470. Křty 1753 a 1754 dokládají další dva členy a jméno Franz Joseph v roce 1754. Dále najít sňatek s Osteschau, rozlišit Josepha Antona a projít Grębocice 1718–1736. [Výsledek](../2026-12-03-hochkirch-a-kladsky-okruh/README.md)
+
+Č. 1509–1510. Přepis Myslibořic bez hledaných oddavek. Kvitance podle č. 1504 omezuje svatbu na dobu do 6. 2. 1748. S tímto omezením dál projít moravskobudějovickou knihu i Hochkirch. [Výsledek](../2026-12-03-oddavky-vratislav-a-peiswitz/README.md)
+
+Č. 1550. V Grębocicích 89/113/0/-/11 byl ověřen oddací oddíl obou vyznání od sn. 121. Mezi snoubenci na sn. 122–147 do listopadu 1730 se Gillern bezpečně nenašel. [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md)
+
+Č. 1563–1565. Grębocice doloženy od 1723. Z oddavek a křtu známé domácnosti Michela, Georga a Hanse. Oddavky 1734 prokazují otce Hanse Georga, Adama. Dál určit jeho bydliště a vztah grębocických domácností k Rettkau. [Doklady](../2026-12-04-grebocice-giller-a-peiswitz/README.md)
+
+Č. 1770–1773. Hochkirch D 1422 s. 355–374 oddavky do 6. 2. 1748 bez shody. Spojení přes Locellovy může vysvětlit zmínku v závěti. Hledat původní prodej Nových Syrovic z 1. 11. 1783 v MZA F 179 a pohřby v DGS 008016285. [Doklady a rozsah](../2026-12-04-moritz-rettkau-radomsko/README.md)
+
+Č. 1777–1779. Budějovice 10658, sn. 95–107, léto 1742 až 6. 2. 1748 bez hledaného sňatku. K prodeji dohledán veřejný popis F 179, další cíl trhová kvaterna. Pohřeb Eleonory dohledán v indexu na s. 18, ověřit stav a místo v originálu. [Rozsah a odkazy](../2026-12-05-syrovice-goldberg-radomsko/README.md)
+
+Č. 1786–1787. Veřejný pohřební film Wischütz má přechod duben–červenec 1755 bez květnového zápisu. Dále cílit D 0530 a D 1245-1. Oddavky Carla Josepha 1785 s. 189–190 jsou v centru, dva indexy opakují věk 40 a otce Josepha Antona. [Výsledek a výřez](../2026-12-05-polum-a-rodice/README.md)
+
+Č. 1820–1821: místo a rok „Gorkau 1745“ patří v rejstříku do údajů o narození. Górka Wąsoska spadá pod již prohledaný katolický Herrnstadt. Gorkau pod Ślężou, DGS 008021203, v centru. [Výsledek](../2026-12-05-gorkau-ruda-lehnice/README.md)
+
+Č. 1884–1886. Křty a oznámení prodeje omezují převod Gandau a Jaszkotle na leden 1793 až září 1794. Prodávající je v tisku baron von Gillern, kupec baron von Danckelmann. Č. 1889. Soudní výzva z března 1786 dokládá nabytí dvou statků von Larischem a příslušnou vratislavskou Oberamtsregierung. Hledat převod od Larischa v letech 1786–1788 i prodej v letech 1793–1794. Prověřit dochování vrchních soudních spisů a návazné pozemkové knihy v 82/570/0. U kmotry roku 1792 navrženo čtení Lottel (?). [Výsledek](../2026-12-05-gandau-prodej-1794/README.md)
+
+Č. 1909–1910. K určení otce Carla ověřit originál oddavek 1785. Nezávisle zkusit pozůstalost v Głogówku od dubna 1824 v řadách AP Opole 45/1519/0/13.2 a 18.90 a ověřit soudní příslušnost. [Prameny a rozsah](../2026-12-05-tri-puvody-rybnik/README.md)
+
+Č. 1927–1928. Carlův oddací prvopis zůstává ve středisku. Komunikanti Groß Karlowitz 1766–1800 v DGS 008019927 mají zvláštní přístup. Katalog všech 79 spisů vyššího soudu Ratiboř 18/9/0/1 bez jmenné shody, dále místní řady Głogówek. [Prameny a rozsah](../2026-12-05-radomsko-predmesti-a-prameny/README.md)
+
+### T6-5
+
+rozpracováno (č. 1266–1271). Čteny dva poznaňské originály, dvě dobová oznámení a Gotha 1884. V Heroldsamtu dostupný veřejný katalog. [Výsledek](../2026-12-03-prusti-baroni-a-dvorce/README.md)
+
+Č. 1409–1411: evangelický DGS 008025306 a katolický DGS 008022096 jsou evidovány s přístupem v centru. Berlín I P Rep. 800 Nr. 208 je online. Prověřit také dvě domácnosti Hinke v tisku a městských pramenech. [Doplnění](../2026-12-03-dvorce-fundace-a-goldberg/README.md).
+
+Č. 1414–1416: křest 9. 10. 1828 potvrzuje rodiče a lehnické kmotry. Cílem je originál sňatku 1827 a jmenné ověření majora. [Doklady](../2026-12-03-goldberg-peiswitz/README.md)
+
+Č. 1475. Znovu ověřena Gotha a dosah státní řady. Rodiče Moritze hledat také v oddavkách a ve vazbách na oba lehnické kmotry. [Výsledek](../2026-12-03-hochkirch-a-kladsky-okruh/README.md)
+
+Č. 1511–1512, 1517. Majora Peiswitz ověřovat přes Rothbrünnig, Straupitz a pozemkové knihy. Ročenka 1819 jasně rozlišuje slezského podporučíka a magdeburského rytmistra. [Výsledek](../2026-12-03-oddavky-vratislav-a-peiswitz/README.md)
+
+Č. 1525–1526. Pozemkový směr pro Moritze v Goldbergu, hledat jmenovité převedení některého z číslovaných dvorů. [Výsledek](../2026-12-03-lehnice-a-marklowice/README.md)
+
+Č. 1528. Ověřen další údaj k lehnické domácnosti Gillern–Rochow a přibylo vysvětlení, kterou Sophii hledat. Napojení Moritze dál závisí na jeho oddavkách a identitě majora. [Výsledek](../2026-12-04-lehnice-a-marklowice/README.md)
+
+Č. 1539–1540 a 1544. Kapitán 43. pluku odešel jako major s penzí podle ročenky 1799. Manžel Mariany von Rochow je v Lehnici jako major ve výslužbě doložen 1817. Prověřit, zda žil v říjnu 1828. Přesný oddavkový film DGS 008022096 zůstává mimo centrum nepřístupný. [Doklady](../2026-12-04-lehnicky-kapitan-a-goldberg/README.md)
+
+Č. 1551. Ve strojovém textu 162 čísel z let 1817–1830 zatím bez nové jmenovité zprávy o lehnickém majorovi. U Carla pomohou k určení rodiny vratislavská narození a úmrtí manželky v Klinkenhausu. [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md)
+
+Č. 1567–1570. Katolické matriky Brenniku nedokládají sňatek roku 1835 ani Wilhelmův křest kolem 25. 2. 1836. V tisku potvrzen známý inzerát z dubna 1837. Nové prameny dosud nedávají rodiče Moritze ani spojení s majorem z Peiswitz. [Doklady](../2026-12-04-grebocice-giller-a-peiswitz/README.md)
+
+Č. 1618–1620, 1623. Oswaldův přípis uvádí rok jeho sňatku 1854. Katolický Goldberg byl celý ověřen bez páru, dobberphulský soupis v okrese Pyritz uvádí nulu. Určit, ke kterému Dobberphulu patří údaj v Gothě, a hledat evangelické oddavky a původ Marie Lutze. Moritzův sňatek roku 1827 zůstává samostatný cíl. [Výsledek](../2026-12-04-nezarazeni-oswald-a-kulmikau/README.md)
+
+Č. 1637–1638, 1639–1640. Ve Stettin 65/672/0/3/385 sn. 157–189 bez Marie Lutze. Dobberphul Cammin knihy ztracené, Greifenhagen–Neumark bez uvedených knih. U Oswaldova kmotra ověřit rytmistra u 1. kyrysnického pluku po povýšení 1832. [Výsledek](../2026-12-04-rettkau-stetin-a-vratislav/README.md)
+
+Č. 1666–1667. Štětín 1876 a 1897 v hlavních jmenných soupisech pod G bez nálezu. Berlín I P Rep. 800 Nr. 208, 1882 pod G bez Arthura. Určit další oddací obvody a matriku Marie podle posledního známého bydliště. [Výsledek](../2026-12-04-wetzlar-drazdany-a-berlin/README.md)
+
+Č. 1697–1698. V patnácti dalších berlínských obvodech hledaný sňatek nenalezen pod G. Poznaňská karta uvádí příjezd z Alfeldu. Ověřit březen 1882 v civilní matrice a evangelické knize 04-01023. [Výsledek](../2026-12-04-zarki-prusti-gillernove/README.md)
+
+Č. 1721. Podzimní čísla věstníku Liegnitz 43–50 (1827) a oba roční rejstříky jsou dostupné obrazem. Prohledaný OCR bez jmenné shody. Cílem zůstává přímo Goldberg O 1827 a titul k nabytí dvora. [Výsledek](../2026-12-04-godzianow-wiskitki-gillern/README.md)
+
+Č. 1729–1730. Místní týdeník Schlesische Fama GSL P 31572 IV, ročníky 1827–1828, a kniha práv 85/309/0/8/771 zjištěny katalogově. Jednotlivé obrazy zatím neotevřeny. [Výsledek](../2026-12-04-lowicz-jedrzejow-dispenz/README.md)
+
+Č. 1759–1761. Lehnické pohřby 85/21/0/1/122, sn. 56–136 sudé, od konce prosince 1827 do 9. 6. 1829 bez majora. Pokračovat od tohoto data. Doložena rodina lehnického měšťana Gottfrieda Gillera, vazba na barony otevřená. [Výsledek](../2026-12-04-lehnice-hoppe-a-dvorce/README.md)
+
+Č. 1768–1769. Katolické křty Goldberg sn. 52–86 po Oswaldovi do prosince 1833 bez dalšího dítěte. Lehnice pohřby 85/21/0/1/122, sn. 138–180 sudé do 24. 3. 1830 bez hledaného majora. Další cíl evangelické křty Goldberg a titul k nabytí dvora. [Doklady a rozsah](../2026-12-04-moritz-rettkau-radomsko/README.md)
+
+Č. 1780 a 1782. V OCR lehnického věstníku 1828–1830 žádná jmenná shoda. V Goldbergu obrazový doklad dvora Pfeiffera, v katalogu závěti 13760 a 13763 bez skenů. Odlišit návaznost na Moritzův dvůr podle číslování a převodů. [Rozsah a odkazy](../2026-12-05-syrovice-goldberg-radomsko/README.md)
+
+Č. 1790. Srovnání goldberské rubriky kmotrů, sn. 45–57. Major a Carl jsou oba pod č. 1. Možné zastoupení, zkratka nerozhodnuta. [Výsledek a výřez](../2026-12-05-polum-a-rodice/README.md)
+
+Č. 1824: evangelické pohřby sv. Petra a Pavla čteny do konce února 1832, bez hledaného majora. Další svazek od března 1832. [Výsledek](../2026-12-05-gorkau-ruda-lehnice/README.md)
+
+Č. 1887. Památník z aukčního katalogu Eppli, 1111726, má na s. 268 nejmenovaného bratrance von Gillern (1793). Obsah obrazu a vazba k lehnické rodině Gillern–Rochow otevřené. Nadále mají přednost Moritzovy oddavky z Goldbergu. [Výsledek](../2026-12-05-gandau-prodej-1794/README.md)
+
+Č. 1911–1912. Soupis 1902 eviduje v Goldbergu evangelické oddavky 1709–1900. Hledat dochování oddílu pro rok 1827. Domácnost Gillern–Rochow lze ověřovat v původních křtech GStA PK VIII. HA MKB 1818 a 1820, se zřetelem na známý křest Sophie 1797. [Prameny a rozsah](../2026-12-05-tri-puvody-rybnik/README.md)
+
+Č. 1929–1930. Ověřeno omezení oddavek 008022096 a přístup ke křtům 102469345. Obrazová únorová rubrika narozených synů 1796 bez Gillern–Rochow. Prioritou zůstává oddací prvopis 1827 nebo křest se jmény rodičů. [Prameny a rozsah](../2026-12-05-radomsko-predmesti-a-prameny/README.md)
+
+### T6-6
+
+rozpracováno č. 1450–1457. Pravděpodobný křest Johanna Christopha 1752 nalezen, stejně jako žák Carl z Hlohova ročník 1793. [Výsledek](../2026-12-03-rettkau-lehnice-kladskych/README.md)
+
+Č. 1471–1474. Hochkirch: starší Leopold pokřtěn 1754. Kladsko: Wihanová a nová domácnost Giller–Stehr. Berlín: přesný rejstřík 43. pluku. [Výsledek](../2026-12-03-hochkirch-a-kladsky-okruh/README.md)
+
+Č. 1507–1508, 1514–1517. Carlův sňatek hledat v posádkových oddavkách GStA PK VIII. HA MKB 1454, 1471 a 1472. U Leopolda ověřit jmenovitý přesun k magdeburskému pluku a údaje ve vyznamenání roku 1819. [Výsledek](../2026-12-03-oddavky-vratislav-a-peiswitz/README.md)
+
+Č. 1518–1521, 1527. Sophiiny oddavky 20. 1. 1818 v Lehnici potvrzeny z tisku. Jméno majora dál hledat ve vojenských oddavkách a u sv. Jana. Vratislavský katalog FS 235268 pro Carla. [Výsledek](../2026-12-03-lehnice-a-marklowice/README.md)
+
+Č. 1528–1532. Ohlášeno narození Sophie Amal. Fridr. 1798. Posádka 33. pěšího pluku v Lehnici doložena, v toruňských oddavkách 1818 a v ročence 1819 se von König nenašel. Určit osudy obou dívek v pramenech 1797–1818. [Výsledek](../2026-12-04-lehnice-a-marklowice/README.md)
+
+Č. 1537–1543. Ročenky doložily službu kapitána a odchod jako major s penzí. Mariana von Rochow zemřela v Lehnici 9. 3. 1817. Dva městské pohřební svazky prohlédnuty v cílených sondách, zápis zbývá dohledat. Ročenka 1795 otevírá hledání pluku v Jižním Prusku. [Doklady](../2026-12-04-lehnicky-kapitan-a-goldberg/README.md)
+
+Č. 1546–1549, 1552, 1555–1556, 1561. Doloženy děti obou párů Gillern–König v letech 1818–1821. Spolehlivě určeny datum a jména Adelgundy narozené v Lehnici; křest u Panny Marie zatím nenalezen. [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md)
+
+Č. 1566. Prvopis sv. Petra a Pavla v Lehnici, liché sn. 159–185, bez Adelgundy od 17. 10. 1821 do konce ledna 1822. Pro další ověření zbývá sv. Jan a posádkové matriky. [Doklady](../2026-12-04-grebocice-giller-a-peiswitz/README.md)
+
+Č. 1621. Svatba Augusty von Gillern s lékařem Haynem je oznámena k 28. 5. 1804 v Kulmikau. Prověřit obraz a místní oddací knihu. Srovnání s červnovým úmrtím držitele a pozůstalými roku 1809 silně spojuje Augustu a Leopolda s Johannem Christophem. [Výsledek](../2026-12-04-nezarazeni-oswald-a-kulmikau/README.md)
+
+Č. 1636, 1640–1642. Pět rettkauských křtů spojeno do jedné rodiny, Johann Christoph z Kulmikau pravděpodobný. U rodiny Dominik–Krüger ověřit leden 1829 v GStA VIII. HA MKB 1470 a 1460. U Woyciechowského křest dítěte 1820 na filmu 2103603 a pohřeb ve Vratislavi 1837. [Výsledek](../2026-12-04-rettkau-stetin-a-vratislav/README.md)
+
+Č. 1662–1665, 1668. Ročenky spojují velitele Wetzlaru a Vratislavi. Pro Wetzlar ověřit II/I 54 v letech 1847–1848. Eva připojena k Hugovi podle biografie. Pro Georga cílit GStA VIII. HA MKB 2412 s. 85–97 a 2413 s. 107–122. [Výsledek](../2026-12-04-wetzlar-drazdany-a-berlin/README.md)
+
+Č. 1689–1696, 1699. Oddavky v Żarkách a Wiskitkách spojují Jana a Joannu, Rudolpha s Otylií a Celestynu. Pro Rybnik vytipovány křty 50/390 a 50/375. Georg zůstává bez rodičů, vedle polních knih další posádková sign. MKB 1297. Pro Dominika hledat bydliště po odchodu s penzí. [Výsledek](../2026-12-04-zarki-prusti-gillernove/README.md)
+
+Č. 1712–1720. Deset Rudolfových dětí doloženo z prvopisů. Další krok je jeho křest kolem 1805–1806 s rodiči Janem a Joannou Soubert (?) a přílohy k prvnímu sňatku v Żarkách. Dále vlastní sňatek Sylwestra a Łowicz O 1904 č. 92. [Výsledek](../2026-12-04-godzianow-wiskitki-gillern/README.md)
+
+Č. 1722–1728. Ověřeny oddavky Łowicz 1904 č. 92 v Skanotece id 286, dispenz a tři přílohy. Doloženy děti Sylwestra a Michaliny i oba Sylwestrovy sňatky. Přímý doklad Rudolfova původu zbývá. [Výsledek](../2026-12-04-lowicz-jedrzejow-dispenz/README.md)
+
+Č. 1774–1776. U Rudolpha prohlédnuty cílené úmrtní rejstříky 1878–1883 a okraje knihy pobytu Radomsko č. 151. Dále prostřední úsek 027–131, úmrtí po 1883 a původ Jana v rybnických oddavkách 50/374. [Doklady a rozsah](../2026-12-04-moritz-rettkau-radomsko/README.md)
+
+Č. 1781. Radomsko 1884, DGS 005079533 sn. 345–346, v části úmrtního rejstříku bez Rudolpha. Dále úmrtí 1885–1888 a pobytové snímky č. 151/027–131. [Rozsah a odkazy](../2026-12-05-syrovice-goldberg-radomsko/README.md)
+
+Č. 1788–1789. Ve Wiskitkách 1861 č. 28 přečteno „Polum (?) v Prusku“. Połomia u Rybnika je kandidátem. Společný věkový interval 15. 10. 1805 až 18. 4. 1806. Hledaný křest v AAK 50/564 a sňatek rodičů v 50/558. [Výsledek a výřez](../2026-12-05-polum-a-rodice/README.md)
+
+Č. 1888. Jmenná sonda na osmi snímcích uvnitř pobytové knihy 151 bez Gillernů. Zbylé prostřední snímky zůstávají otevřené. Pro Rudolfův původ má přednost křest z let 1805–1806 a oddavky rodičů. [Výsledek](../2026-12-05-gandau-prodej-1794/README.md)
+
+Č. 1905–1908. S. 31 evangelických oddavek Rybnik dokládá oba tvary Polom a Polum v roce 1798. Sňatek Jana s Joannou v oddavkách 1791 až říjen 1806 bez shody. Katolické křty Połomia 50/564 a Rybnik 50/390, 50/375 mají přednost, pak oddavky 50/558 a 50/374. [Prameny a rozsah](../2026-12-05-tri-puvody-rybnik/README.md)
+
+Č. 1923–1926. Radomsko 151 sn. 027–131 přečteny bez Rudolfovy domácnosti. Na sn. 122 železniční úředník Knopf s předchozím bydlištěm Gmina Radomsk. Prověřit venkovský fond 48/121/0, přednostně 1.31/593 1866–1885, a městskou jednotku 152. Varšavský úmrtní index bez Rudolfa i Teresy. [Prameny a rozsah](../2026-12-05-radomsko-predmesti-a-prameny/README.md)
+
+### T6-7
+
+rozpracováno č. 1522–1524. Sňatek potvrzen z dobového tisku, Loslau evangelický duplikát 1825 bez shody. [Výsledek](../2026-12-03-lehnice-a-marklowice/README.md)
+
+Č. 1533–1536. Joseph jmenovitě v Knieho vydání z roku 1830. Opolský soupis 1819 ještě eviduje von Birkhahna, od 1843 doložen Stöckel. Pro křest Clothildy je vedle oddavek a pohřbu cílem katolický prvopis Loslau či jiný nezávislý záznam roku 1825. [Výsledek](../2026-12-04-lehnice-a-marklowice/README.md)
+
+Č. 1553, 1557. Narození dvou synů dokládají přítomnost domácnosti v Horních Marklowicích 1819 a 1823. Ověřit oba křty a nabytí statku nezávislou listinou. [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md)
+
+## Průběžné poznámky k pořadí z 3.–5. 12. 2026 (přesunuto z plánu 5. 12. 2026)
+
+Beze změny textu přesunuto z úvodu plánu při úklidu 5. 12. 2026 (deník č. 1970). Platné pořadí je v [README.md](README.md#aktuální-pořadí-práce-5-12-2026-po-kontrole-práce-pomocníků).
+
+## Pořadí práce na prvních dvou tématech od 3. 12. 2026
+
+**Původ Christopha, 4. 12. 2026.** První konkrétní majetkový cíl je původní nabytí svobodné usedlosti Drothütten pod Karlovcem, již Christoph prodal kupci z Roudna 22. 6. 1680. Hledat pod jménem kupce i názvem držby a porovnat staré odkazy k výsadám. Ve spojení se svědkem Friedrichem a roudenským účtem lze cílit na konkrétní domácnost a listiny. Současně hledat úplný list synů roku 1700 (Salbuch 105, fol. 333v) a věno Susanny Bartschové. V Medlicích pokračovat konkrétní kvitancí za část podílu Thomasových dědiců, s glierovským pravopisem jako samostatnou otázkou. Moravický Andreas je od medlického Andrese chronologicky odlišen. [Nález a pořadí dalších kroků](../2026-12-04-glier-giller-a-drotthutten/README.md) Novopláňská sonda č. 1660–1661 rozlišila Tätzlův nový domek a Christopha Seeligera. U domnělého svědka Maura z roku 1687 hledat potvrzení v roudenské držbě nebo v účtu za Drothütten. [Sonda v Nové Pláni](../2026-12-04-drothutten-nova-plan/README.md)
+
+**Po četbě vidnavských křtů a poslední setniny.** Vi VIII 4 sn. 237l a 238l mají Johannu nebo Marii Francisku, manželku advokáta Johanna Georga Kornteuera. U Baptistovy vdovy ověřit vlastní jméno a vztah ke Georgovi. Nově konkrétní služební původce je Zemská vláda Jánský Vrch, působící v cílových letech ve Vidnavě. Josefův test IR 21 doplněn sn. 588–618 na stejném filmu 007608147. Pro rodiště mají přednost ohlášky a personální spis. Všejany dočteny ve vymezených křtech a oddavkách, ve Vlkavě nový konkrétní protokol ze 17. 4. 1747, zatím známý z tisku. Pro Christopha hledat majetkový podíl Susanny v převodu či pozůstalosti. W146 potvrzuje typ svatebního závazku uvnitř kupní smlouvy. Pro šlechtický list nově doložen skutečný rozsah Doerrových opisů, včetně svazků 105, 154 a 163. [Prameny, výřezy a další kroky](../2026-12-04-vidnava-bilcice-a-josef/README.md)
+
+**Po kontrole věku a bílčických přípisů.** Anna Kochová má na stejném řádku jako Josef věk 26 místo 27 let, při úmrtí 61 místo 63. Přesná věková okna zůstávají pracovní a Josefovy vlastní ohlášky 1786 či nástupní spis 1789 mají přednost. Fragment registratury centrální dědické daně pro Kouřimsko nezačíná použitelnou položkou v roce 1799. Pozůstalost hledat dál zejména u Velkostatku Kolín. U Johanny bez Nerlicha v příchozím rejstříku Hoffinanz 1187 v N a slezských rubrikách 1741. Nejvyšší váhu má vlastní údaj o nevěstě, konkrétní jmenovitá domácnost nebo její sňatek. Ve Bílčicích se potvrdilo soudní povaha zasedání 18. 2. 1669 také v dalších dvou přípisech. Pro Bartschovy otevřené věno a dělení po Lorentzovi v sign. 5933 a souběžné písemnosti Vs Šternberk. Mladší dvorecký opis Christianovy držby opakuje údaj z roku 1678. Pro Christophův původ zůstává přednost úplný list roku 1700 a soudobý zápis o předchozí domácnosti. [Prameny, výřezy a další kroky](../2026-12-03-vek-a-pozustalosti/README.md)
+
+**Po dočtení Vlčic a nové kontrole Vídně.** Ve Vlčicích JV IX 2 sn. 94–97 a 121–126 souvisle obě věková okna, bez křtu Josefa jako syna Maximiliána. V Krehlau opakovaný styk Horního a Dolního Vorstu, Hammeru a Dolního Krehlau. Wernerova dobová mapa odlišuje pojmenovaný Hammer u Malého Krehlau. Pro správní příslušnost cílit na kapitulu AAWr III a. 13c⁸⁰ a 13c²³⁰/² (1745–1750), pro Josefovo rodiště ponechat nejvýše jeho vlastní ohlášky a přihlášku. U Johanny bez sňatku Alžběty Hoffmannové v oddílu Sokoleč 1756–1770, Stínava po s. 180 a Vidnava inv. 310 dále otevřené. Karel Josef pravděpodobně oddán u vídeňských alžbětinek, nově přesné závětní signatury a identifikace příbuzné rozené Osteschau ve výtahu z roku 1762, zřejmě z Rettkau. Kvitance MZA inv. 227 ji vede jako z Gillernu už 6. 2. 1748. Pro původ Christopha má dál přednost starší rodinné vypořádání Bartschových a úplné znění listu roku 1700. [Rozsahy a obrazy](../2026-12-03-vorst-a-videnske-oddani/README.md)
+
+**Oprava po četbě vlčických a krehlavských křtů.** Caßnerův křest v Krehlau 1746 nově přečten včetně kmotrů z Nider Vorstu a Hammeru. Místní krehlavská vazba má nyní přednost. Dolní Fořt u Javorníku zůstává samostatný stejnojmenný případ s přesnou venkovskou katastrální položkou č. 5. Ve Vlčicích celé starší okno a mladší část do 9. 1. 1747 přímo pročteny, zbývá 10. 1.–2. 2. U Johanny zůstává hledání vidnavského inv. 310 a stínavských s. 181 dál otevřené. K původu Christopha nově sledovat svatební smlouvy vnuka Karla Josefa ze 16. 2. 1722 podle zmínky MZA E 5 kart. 15 P 11. Vratislavské *Acta publica* 1726 přidávají přesný rozsah četby původních pramenů. [Obrazy a rozsah](../2026-12-03-forst-matriky-a-smlouva-1722/README.md)
+
+**Doplnění po srovnání Nider Vorstu a zemských evidencí.** Krehlavský křest 10. 8. 1736 uvádí vedle titulu rodičů kmotru přímo v Nider Vorstu. Současná mapa dokládá stejnojmenný Dolní Fořt u Javorníku. První test je držitel nebo správkyně kolem 1736 v katastru, lénu či matrice Vlčic. U Johanny zůstává jmenovitým cílem radní protokol Vidnavy inv. 310, leden–červen 1749. U Josefa mají přednost řádné ohlášky roku 1786, které měly uvádět rodiště, a vlastní úřední doklady. U Christopha doplnit zkoušku kvaternů 38–39 k diplomu 1700 a zemské evidence inkolátu vnuka z 5. 3. 1726. [Snímky, rozsah četby a další kroky](../2026-12-03-nider-vorst-a-inkolat/README.md)
+
+**Maximilián a Josef.** Největší oporu má slezská myslivecká průprava a nástup v Čechách po druhé slezské válce. Časnější přechod do habsburské služby zůstává samostatný test. Nástupní evidence má určit datum i předchozí revír. Začít v ČG-Cam H4/H6, kart. 25–26, a v Českém oddělení dvorské komory NAD 184 odd. V. Převzetí úředníků a sestavení inventářů dokládá rozkaz Netolickému z 8. 2. 1744. Josefovu vlastní fázi z roku 1789 hledat v NAD 638, inv. 260, kart. 37. § 6 patentu určuje filiální krajskou pokladnu jako další možnou cestu k souhrnnému výkazu (NAD 1048, pomůcka 1754). Pro vlastní záznamy obou cest chybějí veřejné snímky. Hlavsovy znovu prověřit při konkrétním dokladu k dítěti z roku 1746 nebo k Maximiliánovi. [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md).
+
+**Johanna.** Místo sňatku vybírat podle doložené domácnosti nevěsty, vlastního jmenovitého údaje o rodišti nebo nové lokality Maximiliánovy služby. Hořátev byla prověřena a Johana Hliněná rozlišena sňatkem z roku 1753. V Krehlau má přednost čitelnější nebo nezávislý exemplář známé mezery. Pozůstalost Maximiliána (NA, Zemský soud, NAD 875, V 157, kart. 856) by mohla rozlišit děti z jednotlivých manželství a uvést svatební smlouvu. Zatím známe její rejstříkový záznam. [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md).
+
+**Christoph.** V okruhu Bílčic začít u Lorentze Bartsche, Susannina doloženého otce. Cílem je věno nebo rodinné vypořádání se jménem manžela, starším bydlištěm či ženichovým příbuzným. Sňatkové smlouvy se v sign. 5933 vyskytují (W136r). Cílená četba W93–99 a W127–141 prozatím požadovaný údaj nepřinesla. Výslovný odkaz na původ může být také v úplném znění diplomu synů z 20. 8. 1700. Keller, Schwartz, Herolt a Lesy mají nižší přednost bez nového spojení přímo s Christophem nebo Susannou. [Revize scénářů a obrazové kontroly](../2026-12-03-revize-scenaru-gillern/README.md).
+
+**Posun v pramenech, 3. 12. 2026.** Předávací písemnosti nyní hledat v NAD 184 V pod konkrétními daty **30. 4. a 31. 7. 1744**, červencová zpráva odkazuje na přílohy. Josefův karton 37 má vedle inv. 260 tři další přesné cíle **261, 265 a 266** a jednací protokol III má přednost před podacím protokolem, jehož dochovaná řada začíná až 1793. U Bartschových jsou zkontrolovány souběžná kupní smlouva 1651 a medlické přípisy 1664–1665. Pro původ Christopha má větší váhu věno nebo rodinné rozdělení než další splátky stejného dluhu. [Výsledek se snímky](../2026-12-03-predavky-a-bartsch/README.md).
+
+**Závěr každé zprávy.** U každého cíle uvést posun v důkazu, přesný rozsah a co by změnil výsledek dalšího kroku. Před novou četbou zkontrolovat signaturu i čísla snímků v detailním protokolu.
+
+Cerroniho válečná stopa je otevřená v T2-27. Bílčice číst nejdřív v chronologicky příslušné staré vrstvě před rokem 1682. Pro Hynčice u Vražného je od roku 1650 znám rychtář Andreas Kuntschig, jehož nástupnictví lze zkontrolovat v urbáři Vs Odry inv. 9 (1683), pokud se zpřístupní. [Č. 1232](../2026-12-03-vojenska-stopa-bobnice/README.md). Karel Josef a jeho sourozenci mají samostatný klášterní směr T2-28. [Nové ověření](../2026-12-03-cerroni-bilcice-bor/README.md)
+
+## Doplnění po četbě Volova a Šternberka
+
+- **Téma 1, první práce v Čechách.** Bobnický křest z 8. 1. 1745 se po ověření v rejstříku týká Jiřího Krejcara. Rok 1750 zůstává prvním bezpečným českým bodem Maximiliána. Pro lokální účty je novým časovým cílem císařský příjezd do Poděbrad 7. 9. 1748 a pro výplatní řady zřetelně doložený Richter v Boru 19. 3. 1754.
+- **Téma 1, Johanna a Josef.** V D 1492 s. 211–212 opraveno příjmení ženicha sestry Johanny na Kornteÿer a ověřen svědek Ferdinand Ernst von Oberg, volovský zemský úředník ve stejném kolegiu s otcem Maximiliána. Prověřit volovskou domácnost sestry a fiskální agendu po Nerlichovi od února 1741. U Josefa má přednost jeho vlastní podání či personální dokument, Maternové slouží jen ke zkoušce obsahu lesních účtů.
+- **Téma 2, Christoph před 1646.** Dvorecké privilegium od 16. 6. 1635 dává konkrétní možnost nalézt rodné či propouštěcí listy. Svědectví faráře Schneidera v Bartschově majetkové věci a související Sternbergiana mají vlastní pramenné odkazy. Doplňková četba sv. Jakuba sn. 116–157 ukončena v zápisech z března 1642 bez hledané domácnosti. U smlouvy s Elisabeth Haanovou z roku 1708 sesouhlaseny splátky s převodem na Franze Ignatze z roku 1710. Údaj o ženichovi je v opisu v rozporu s převodní knihou.
+
+[Zpráva s přepisy, mezemi a dalšími zkouškami, deník č. 1383–1395](../2026-12-03-volov-a-sternberske-smlouvy/README.md)
+
+K 4. 12. 2026 má téma 1 [aktualizované pořadí podle důkazní hodnoty](../2026-12-04-maximilian-johanna-josef/README.md#pořadí-práce). Největší potenciál mají přímé doklady o nástupu, Josefovy ohlášky či přihláška a dochované manželské spisy pro Stínavu.

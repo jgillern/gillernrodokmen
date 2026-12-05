@@ -1,0 +1,37 @@
+# Moritz, Franz Joseph z Rettkau a Rudolph
+
+## Moritz Eduard Alexander a goldberské dvory
+
+V ročnících lehnického vládního věstníku 1828–1830 jsem použil jmenné hledání v OCR Mnichovské státní knihovny. Pod tvary Gillern, Giller, Hinke a Hincke se v těchto třech exemplářích žádná shoda neobjevila. U dotazů Goldberg a Vorwerk jsem prošel kontext výsledků se zřetelem na vlastníky, převody a dědictví. Jde o hledání ve strojovém textu, úplná četba všech čísel neproběhla. [1828](https://www.digitale-sammlungen.de/de/view/bsb10001564) · [1829](https://www.digitale-sammlungen.de/de/view/bsb10001565) · [1830](https://www.digitale-sammlungen.de/de/view/bsb10001566)
+
+**1828, č. 27, s. 194, sn. 246.** V odstavci o odkazech je po goldberském obchodníku Procade Vorbe zapsáno „und der Vorwerksbesitzer Pfeiffer daselbst für die evangelische Kirche den Betrag von 5 Rthlr.“
+
+**Překlad.** A tamní majitel poplužního dvora Pfeiffer odkázal evangelickému kostelu pět říšských tolarů. Ověřeno na obraze. [Obraz, s. 194](https://www.digitale-sammlungen.de/de/view/bsb10001564?page=246) · [Výřez](snimky/01_amtsblatt_1828_s194_pfeiffer.jpg)
+
+Goldberský soud eviduje závěť majitele dvora Johanna Gottlieba Pfeiffera pod **85/309/0/18/13760** (1822–1834) a samostatný spis manželů Pfeifferových pod **85/309/0/18/13763** (1834–1844). U obou položek je v katalogu 0 skenů. Zpráva v tisku uvádí příjmení bez křestních jmen. [Pfeifferova závěť](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30513438) · [Závěť manželů Pfeifferových](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/30513441)
+
+**[úsudek]** Pfeifferovy listiny mohou dát číslo či název konkrétního dvora a posloupnost držby. Dokud číslo neznáme, zůstává otevřené, zda měli každý jiný dvůr, nebo zda se jejich držba časově vystřídala. Pro Moritzovy rodiče má vyšší hodnotu jeho vlastní oddací zápis z 14. 11. 1827 nebo nabývací zápis se svědky a odkazy na předchozí převod. Jméno z věstníku nezakládá spojení s Gillerny.
+
+Při kontrole stejnojmenných majorů potvrzuje dolnosaský archiv Josepha Wilhelma von Gillern (15. 11. 1788 – 2. 11. 1857). Jeho životopis ho od prosince 1823 dokládá v Tasmánii jako britského penzionovaného kapitána s dříve získanou hodností majora. **[úsudek]** Pro lehnického kmotra z roku 1828 je slabým kandidátem. K ověření dál vedou Friedrich Wilhelm z Lehnice a Franz Leopold z Peiswitz. [Dolnosaský archiv, VI Hs 18, položka 332](https://www.arcinsys.niedersachsen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5536628&request_locale=de) · [Australian Dictionary of Biography](https://adb.anu.edu.au/biography/de-gillern-william-1972/text2385)
+
+## Franz Joseph z Rettkau
+
+**Moravské Budějovice, MZA, kn. 10658, oddaní.** V oddacích sloupcích souvisle prohlédnuty sn. **95–106** a na sn. **107** leden 1748, poslední oddavky před 6. 2. 1748. Rozsah začíná v létě 1742. Hledán ženich Giller/Gillern a nevěsta Františka z Ostašova včetně podob Francisca a Osteschau. Pár v tomto úseku nenalezen. Acta Publica u knihy mezi osmi lokalitami výslovně uvádí Nové Syrovice. Starší roky zůstávají otevřené. [Snímek 95, začátek rozsahu](https://www.mza.cz/actapublica/matrika/detail/7225?image=216000010-000253-003376-000000-010658-000000-00-B02648-00950.jp2) · [Snímek 107, rok 1748](https://www.mza.cz/actapublica/matrika/detail/7225?image=216000010-000253-003376-000000-010658-000000-00-B02648-01070.jp2)
+
+**Prodej 1. 11. 1783.** Ve veřejné badatelně MZA je fond **F 179 Velkostatek Nové Syrovice, NAD 418**, časový rozsah (1671) 1703–1945. Popis uvádí úřední knihy i signované a nesignované písemnosti. Volba „Najít související“ nevrátila podřízené položky. Ve veřejné kartě samotnou smlouvu ověřit nešlo. Podle soupisu zámeckých knihoven kupoval Jan Jindřich hrabě z Nimptsche (1723–1806). Současně má smysl hledat vklad kupní smlouvy v trhové kvaterně pro Znojemský kraj a související písemnosti pod plným jménem kupujícího. [MZA F 179](https://www.mza.cz/aron/apu/6ca3862d-9cb5-42d9-a3f5-b130a763214c) · [Wolny, III, s. 509](https://kramerius.vkol.cz/view/uuid:20f4099d-e4c1-4f7c-a456-73909f2181ca?page=uuid:97253718-e196-11e4-86c0-90b11c419e63) · [Zámecké knihovny jihozápadní Moravy, s. 17](https://www.provenio.cz/wp-content/uploads/2024/10/Zamecke_knihovn_jihozapadni_Moravy_monografie.pdf#page=17) · [Moravské desky zemské, MV ČR](https://mv.gov.cz/nkp-c-2---moravske-desky-zemske)
+
+**Eleonora Hedwigis.** Dosavadní datum pohřbu 16. 5. 1755 a věk 67 let ověřeny v samostatné indexové kartě, která nově pro další dohledání dává **s. 18**. Karta uvádí původní místo ve tvaru „Wischütz, Kreis Wohlau, Provinz Schlesien, Preußen, Deutschland“. Příslušný film **DGS 007769311**, mikrofilm **1899222, části 4–5**, zahrnuje v katalogu Krehlau pohřby 1736–1780. Ve výsledcích katalogu je jeden film přiřazen více farnostem. Označení místa je třeba ověřit podle záhlaví originálu. Index neuvádí manžela ani stav. Přímá karta vyžaduje pro obraz centrum nebo přidruženou knihovnu FamilySearch. [Index 6FY8-3249](https://www.familysearch.org/ark:/61903/1:1:6FY8-3249?lang=en) · [Katalog 732981, DGS 007769311](https://www.familysearch.org/en/search/catalog/koha:732981?filmNumber=007769311)
+
+**[úsudek]** U Eleonory má hodnotu samotná věta se stavem a jménem manžela. Zápis o tehdy žijícím manželovi Franzu Josefovi z Horního Krehlau by byl silným dokladem pro dva různé muže. Samotné datum pohřbu identitu nerozhoduje. Dále má přednost získání obrazu s. 18 a souvislé starší oddavky Hochkirch do poloviny května 1745. Známá vazba přes Locellovy vysvětluje styk s Koryčany a rodiče Franze Josepha zůstávají otevření.
+
+## Rudolph von Gillern
+
+Podařilo se otevřít další veřejně přístupný farní prvopis na FamilySearch **DGS 005079533, část 2, sn. 68–348, úmrtí 1877–1884**. Pro rok **1884** byly obrazově prověřeny začátek abecedního rejstříku na sn. **345** a příjmení pod Г na sn. **346**. Rudolph ani shoda s tvary Gillern/Giller, Гиллерн a Гиллер se v prohlédnutých řádcích neobjevili. Jednotlivé úmrtní akty ani jiná vyznání v roce 1884 nebyly plošně přečteny. [Snímek 345](https://www.familysearch.org/ark:/61903/3:1:33SQ-GTRX-XPF) · [Snímek 346](https://www.familysearch.org/ark:/61903/3:1:33SQ-GTRX-X5R)
+
+| Další online zdroj | Ověřený stav |
+| --- | --- |
+| [AP Piotrków Trybunalski, 48/298/0, č. 11–15](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/79083) | U knih z let 1884–1888 archiv katalogově uvádí skeny. Prohlížeč u jednotky 1885 vyžádal hCaptcha. Skeny 1885–1888 v tomto kole nebyly čteny. |
+| [FamilySearch, katalog 214973](https://www.familysearch.org/en/search/catalog/koha:214973?filmNumber=1713890) | Úmrtí 1882–1887 jsou též součástí DGS **008003894** a rok 1888 DGS **008028795**. Oba filmy katalog uvádí s přístupem v centru. |
+| [AP Piotrków Trybunalski, 48/103/0, č. 151](https://meldunkowe.genealodzy.pl/id1866-sy151-se2) | Prohlížeč v tomto kole zobrazil prázdnou stránku i po obnovení. Rozsah sn. 027–131 zůstává otevřený. |
+
+**[úsudek]** K úmrtnímu rejstříku z let 1878–1883 přibyl rok 1884 a další vhodný opis s konkrétními čísly filmů. Pro napojení Rudolfovy rodiny má větší váhu karta z pobytové knihy, protože má sloupce pro rodiče, rodné příjmení matky i rodiště. Zároveň dál hledat nezávislý záznam o jeho otci Janovi. Rybnické oddavky Jana a Joanny jsou vytipovány v knize **50/374**, 1790–1816, digitalizované k prezenčnímu studiu. [Rybnický inventář, s. 9](https://archiwum.archidiecezjakatowicka.pl/files/wkz2026-1.pdf#page=9)

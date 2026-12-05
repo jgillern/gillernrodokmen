@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Moritz, Rettkau a Radomsko (č. 1777–1782)
+
+- **Moritz.** Vládní věstník 1828, s. 194, jmenuje goldberského majitele dvora Pfeiffera. Katalog dává dva závětní spisy bez skenů. Prověřit, ke kterému dvoru se vztahují a zda byl jeho držitelem také Moritz.
+- **Rettkau.** Moravské Budějovice 10658 sn. 95–107 bez sňatku ve čteném období 1742–1748. Pro prodej zůstává F 179 a trhová kvaterna. Přesná indexová karta Eleonořina pohřbu dává s. 18. O manželovi rozhodne obraz.
+- **Rudolph.** Ve farním prvopise DGS 005079533 sn. 345–346 v úmrtním rejstříku roku 1884 bez shody. Pokračovat úmrtími 1885–1888 a ve střední části pobytové knihy. [Rozsah a odkazy](badani/2026-12-05-syrovice-goldberg-radomsko/README.md)
+
 ## ★ 4. 12. 2026 – Moritz, Rettkau a Rudolph (č. 1768–1776)
 
 - **Rettkau.** Gotha 1854 doložila vazbu přes Locellovy mezi Fellnerovými a Ostašovskými. To může vysvětlit příbuzenský termín ve výtahu z testamentu Marie Josefy vedeném k roku 1762. Na profily oba doklady připojeny. Rodiče Franze Josepha zůstávají otevření.

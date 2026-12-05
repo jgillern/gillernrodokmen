@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Hans a Christian Haickewälderovi v Mankovicích (č. 1901–1904)
+
+- **Posloupnost rychty.** Rolleder na tištěné s. 277 označuje Christiana za syna Hanse. Hans získal rychtu roku 1662 a Christian ji roku 1683 převzal od své matky.
+- **Vdova.** Katharina Elisabeth rozená Tyllin předala roku 1692 rychtu Paulu Schlösserovi. Jejím zesnulým manželem byl Christian. Marianniny oddavky jmenují otce Hanse.
+- **Gruntovnice.** Citace vede na Mankendorfer Grdb. I, fol. 50, 77, 83 a 84. Sonda A23-9 na č. 50 zachytila jinou usedlost a na sn. 145–147 skok z čísla 80 na číslo 85. [Zpráva a výřezy](badani/2026-12-05-haickewalderove-mankovice/README.md)
+
 ## ★ 5. 12. 2026 – Tschammerové a konfiskace Oldřišova (č. 1897–1900)
 
 - **Rodopis.** Gotha uvádí rodné příjmení von Tschammer bez křestního jména. Nejbližší zkoumanou rodinou jsou Čamrové z Lambinova, doložení na Oldřišově. Vdova po Bedřichovi byla rozená Adelsbachová.

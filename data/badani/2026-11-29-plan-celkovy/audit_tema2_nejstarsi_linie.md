@@ -748,3 +748,7 @@ Hofregistratur A odpovídá dnešnímu fondu Kaiserliche Kanzlei Wien v Tiroler 
 ### Doplněk 5. 12. 2026 (č. 1897–1900)
 
 Gotha 1884 s. 276 uvádí u údajné Christophovy matky rodné příjmení *von Tschammer* bez křestního jména. Ve srovnávaném Cerroniho hesle fol. 182r–v se nevyskytuje. Nově určen **HALV H 1052**, urbář Oldřišov a Služovice 1629, **NA IV kart. 174 sv. 7 fol. 604–607**, rejstřík komise s položkou Oders, a **rkp. č. 2**, opavský konfiskační protokol 1630. Čten Guzyho soupis a citace, rukopisné obrazy nepřečteny. Priorita nároky dědiců a testament Zuzany z roku 1635. Doklad příbuznosti s Gillerem chybí. [Výsledek](../2026-12-05-tschammer-oldrisov/README.md)
+
+### Doplněk 5. 12. 2026 (č. 1901–1904)
+
+Rolleder, tištěné s. 277–278, odděluje Hanse Haickewäldera, kupce z roku 1662, a jeho syna Christiana. Vdova po Christianovi Katharina Elisabeth, rozená Tyllin, předala rychtu roku 1692 Paulu Schlösserovi. Pro ztotožnění Marianny z oddavek roku 1692 s dcerou Mariny je rozhodující mateřský nebo sirotčí doklad k Hansově domácnosti. Citace „Mankendorfer Grdb. I, f. 50, 77, 83, 84“ v inv. 799 A23-9 zatím nepotvrzena. DGS 005441701 sn. 93–94 je u čísla 50 jiná usedlost, mezi sn. 145 a 147 skok z čísla 80 na číslo 85. [Zpráva a výřezy](../2026-12-05-haickewalderove-mankovice/README.md)

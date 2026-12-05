@@ -1114,7 +1114,7 @@
     "johann_joseph_constantin_giller_trachenberg": {
      "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
      "krest": "Johann Joseph Constantin",
-     "roky": "doložený 1737–1740",
+     "roky": "doložený 1737–1740, pravděpodobně také 1743",
      "stav": "doc",
      "vazba": "Doložený ve slezském Trachenbergu. Příbuzenský vztah k Maximiliánovi z Krehlau je otevřený.",
      "fakta": [
@@ -1123,7 +1123,8 @@
       "Johanna Eleonora, která při křtu v roce 1737 stála mezi kmotry s Constantinem, kmotrovala 5. 4. 1739 spolu s Marií Annou Elisabeth von Rohrscheidt. Jejich doložený společenský okruh zahrnoval lesmistrovu rodinu a vrchnostenského písaře Wenzela Herschela.",
       "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera hraběcího lesmistra rytíře Carla Friedricha von Rohrscheidt a Marie Apollonie rozené von Giller.",
       "2. 11. 1740 je v Trachenbergu pohřben jeho osm dní starý syn pod jménem Henricus Maximilianus. Shoda otce, místa, druhého jména a času podporuje totožnost s dítětem pokřtěným 26. 10. První křestní jméno se liší.",
-      "V letech 1738–1740 je v téže farnosti doložené příjmení Jopp, mimo jiné u hospodářského písaře Franze Joppa. Jeho případné příbuzenství s Evou Catharinou zůstává otevřené."
+      "V letech 1738–1740 je v téže farnosti doložené příjmení Jopp, mimo jiné u hospodářského písaře Franze Joppa. Jeho případné příbuzenství s Evou Catharinou zůstává otevřené.",
+      "24. 9. 1743 je v korzeńském křtu Constantin Güller hospodářským písařem hatzfeldského panství Trachenberg. Spolu s ním kmotrovala Johanna Eleonora Herschelová stejně jako roku 1737 s výběrčím Johannem Josephem Constantinem. Pravděpodobně jde o téhož muže. Zápis z roku 1743 používá pouze jméno Constantin a uvádí jinou funkci."
      ],
      "vztahy": [
       {
@@ -1138,7 +1139,8 @@
       "n_1739_trachenberg_jopp_anton_joseph",
       "n_1740_trachenberg_giller_franz_maximilian",
       "z_1740_trachenberg_giller_henricus_maximilian",
-      "n_1740_trachenberg_jopp_maria_anna_elisabeth"
+      "n_1740_trachenberg_jopp_maria_anna_elisabeth",
+      "n_1743_korzensko_kluge_maria_josepha_giller"
      ],
      "zdroje": [
       {
@@ -1184,6 +1186,8 @@
         "Kmotrou její dcery byla Johanna, dcera Franze Adama Joppa (?) v kanceláři Hatzfeldů. Plné jméno kancelisty potvrzují žmigrodské oddavky z roku 1721 a městský soupis z roku 1723.",
         "Joseph Thaler se 8. 4. 1723 vlastnoručně podepsal jako Joseph Thaller pod městským majetkovým přiznáním. V domovním soupisu má jako vlastní obydlí dvě světnice a světničku.",
         "29. 7. 1723 je Maria Victoria zapsána při křtu Marie Susanny jako kmotra a manželka místního radního Josepha Thalera. Kmotrou byla také komorná hraběnky Marie Anny von Hatzfeld.",
+        "25. 1. 1743 byla v korzeńském křtu kmotrou Marie Victorie Susanny jako Maria Victoria rozená Güllerová. Kmotrem byl i vrchní lovčí Hatzfeldů Franz Anton Laube z Lascowe.",
+        "V únoru 1745 ji korzeńská matrika výslovně jmenuje jako Marii Victorii Thalerovou rozenou Güllerovou. Franz Anton Laube s ní kmotruje jako vrchní fořt a stejná dvojice se objevuje u dalšího křtu v téže rodině 15. 12. 1746.",
         "30. 12. 1745 kmotrovala synu Ludwiga von Giller a Anny Eleonory rozené Eberlové (?). Matrika ji označuje za manželku tehdejšího purkmistra Josepha Thalera.",
         "Jako manželka purkmistra kmotrovala ještě 16. 6. 1747 při křtu Johanny Victorie Elisabeth."
       ],
@@ -1199,7 +1203,10 @@
         "j_1723_trachenberg_thaler_mestsky_dum",
         "n_1723_trachenberg_mauning_maria_susanna_thaler",
         "n_1745_trachenberg_giller_johann_franz_ludwig_amand",
-        "n_1747_trachenberg_rude_joanna_victoria_thaler"
+        "n_1747_trachenberg_rude_joanna_victoria_thaler",
+        "n_1743_korzensko_kaschnicka_maria_victoria_susanna",
+        "n_1745_korzensko_kaschnicka_carl_anton",
+        "n_1746_korzensko_kaschnicka_marianna_helena"
       ]
     },
     "constantin_leopold_giller_syndik": {
@@ -10887,8 +10894,8 @@
           {
             "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
             "stav": "doc",
-            "roky": "doložený 1737–1740",
-            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Pro místního rytíře Joannese Constantina z roku 1725 je další možností Constantin Leopold, doložený roku 1724 se stejným titulem.",
+            "roky": "doložený 1737–1740, pravděpodobně také 1743",
+            "pozn": "Měšťan a výběrčí akcízu, pravděpodobně hospodářský písař Hatzfeldů roku 1743. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Pro místního rytíře Joannese Constantina z roku 1725 je další možností Constantin Leopold, doložený roku 1724 se stejným titulem.",
             "profil": "johann_joseph_constantin_giller_trachenberg",
             "deti": [
               {

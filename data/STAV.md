@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Korzeńsko, obě řady křtů 1743–1750 (č. 1948–1952)
+
+- **Maria Victoria Gillerová.** Tři kmotrovství s lesníkem Franzem Antonem Laubem v letech 1743, 1745 a 1746. Prostřední zápis výslovně dokládá rodné i manželské jméno.
+- **Constantin Giller.** Dne 24. 9. 1743 hospodářský písař Hatzfeldů. Společná kmotra s výběrčím Johannem Josephem Constantinem z roku 1737 podporuje pravděpodobnou totožnost.
+- **Josef.** Jmenná kontrola pravých sn. 64–110 a levých 278–325 v čitelných pasážích bez hledané domácnosti. Starší křty 1737–1738 zůstávají cílem. [Zpráva, přepisy a výřezy](badani/2026-12-05-korzensko-krty-1743-1750/README.md)
+
 ## ★ 5. 12. 2026 – Syn Ludwiga von Giller v Žmigrodě (č. 1942–1947)
 
 - **Křest 30. 12. 1745.** Johann Franz Ludwig Amand, syn Ludwiga von Giller a Anny Eleonory rozené Eberlin (?), velmi pravděpodobně patří k páru oddanému 1743. Kmotrou je Maria Victoria Thalerová, rozená Gillerová. Profil i zápis jsou přidané, rodičovská vazba je označená jako pravděpodobná.

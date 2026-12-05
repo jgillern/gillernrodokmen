@@ -8231,6 +8231,20 @@
         }
       ]
     },
+    "benjamin_giller_scharffeneck": {
+      "jmeno": "Benjamin Giller (Scharffeneck, Kladsko)",
+      "krest": "Benjamin",
+      "roky": "doložen 1748",
+      "stav": "doc",
+      "vazba": "Zatím nezařazený pruský celní úředník v Kladsku. Příslušnost k rodu z Gillernů ani vztah k jiným Gillerům v Kladsku doložen není.",
+      "fakta": [
+        "Úřední adresář Slezska na rok 1748 (s. 304) ho uvádí u celního úřadu ve Wünschelburgu (Radków) jako „Filial-Einnehmer in Scharffeneck“, tedy výběrčího celní pobočky ve Scharffenecku (patrně dnešní Sarny u Radkowa – úsudek).",
+        "Ročníky 1747, 1752 a 1753 uvádějí na stejném místě jiné muže. Odkud přišel a kam odešel, zatím nevíme."
+      ],
+      "zaznamy": [
+        "j_1748_scharffeneck_giller_benjamin"
+      ]
+    },
     "friedr_gottliebe_sophie_carol_von_koenig": {
       "jmeno": "Friedr. Gottliebe Sophie Carol. von Gillern, rozená von König",
       "roky": "× 15. 10. 1817 Vratislav, pravděpodobně † 9. 7. 1830 Klinkenhaus",
@@ -11321,6 +11335,13 @@
             "profil": "ignaz_giller_idzikow",
             "manzel": "Barbara Gillerová rozená Stehr",
             "pozn": "Ignaz byl sedlák. Barbara je jako vdova uvedena u dimise 19. 10. 1788."
+          },
+          {
+            "jmeno": "Benjamin Giller",
+            "roky": "doložen 1748",
+            "stav": "doc",
+            "profil": "benjamin_giller_scharffeneck",
+            "pozn": "Výběrčí celní pobočky ve Scharffenecku u Wünschelburgu (Radków), úřední adresář 1748."
           }
         ],
         "mimo": true

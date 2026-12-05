@@ -141,3 +141,6 @@ Soubor má v repozitáři smíšené odsazení (začátek 2 mezery, novější �
 - **ANNO (anno.onb.ac.at)** ukončilo spojení (reset) už u první stránky.
 - **ÖStA Archivinformationssystem** jde číst ručně přes Playwright jako „Claude-User“, po jednom dotazu (pole `#ctl00_cphMainArea_txtMitAllenWoertern`, tlačítko `#ctl00_cphMainArea_cmdSuchen`). Návrh: přidat do `slusne.py` seznam „jen prohlížeč“ i pro Matriken Tirol, SLUB a BSB, aby se na ně skript nepokoušel.
 - Doplněk večer 5. 12.: eBadatelna vrátila 403 i po vypršení brzdy, hned na první stránku prohlížeče `/d/<id>/<snímek>` (2. odmítnutí za 24 h). Pro eBadatelnu by `slusne.py` měl rovnou hlásit „jen prohlížeč“, jako u MZA.
+
+## 5. 12. 2026 noc – SLUB: snímky jdou stáhnout přes OAI a METS
+Prohlížeč sachsen.digital má ochranu Anubis, ale rozhraní OAI (`https://sachsen.digital/oai?verb=GetRecord&metadataPrefix=mets&identifier=oai:de:slub-dresden:db:id-<id>`) a soubory `https://digital.slub-dresden.de/data/kitodo/<ppn>/<ppn>_tif/jpegs/<NNNNNNNN>.tif.original.jpg` odpověděly přes `slusne.py curl` bez výzvy (robots.txt pro `*`: povoleno, Crawl-delay 6). Stačilo to na jeden snímek pro výřez (č. 2003). Nadřazený METS řady (`…/SchlInodd_<id>/SchlInodd_<id>_mets.xml`) vypíše všechny ročníky. Návrh: do skillu přidat SLUB jako „OAI ano, prohlížeč ne“ s prodlevou 6–7 s; dřívější poznámku „SLUB nejde číst“ upřesnit.

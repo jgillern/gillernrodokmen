@@ -906,3 +906,10 @@ Sutom N, sn. 79, dne 27. 2. 1747 výslovně společná správa Dlažkovic, Podse
 - **Nymburk 07 (id 10406), oddavky venkova sn. 282–292 (I/1765 – I/1767):** ženich Hlavsa není. Oddavky venkova prošlé I/1765 – II/1778; Kovanice O 1757–1784 dříve (č. 1344, 1347).
 - **Soupisy poddaných:** Vs Poděbrady online jen 1711–1745 (inv. 541–544), Kovanice v nich nejsou; Vs Kovanice NAD 305 v prošlých katalozích nedigitalizován.
 - **Neprověřeno:** křest Josefa Hlavsy, syna ovčáka (Nymburk 07 N 1740–1759 souvisle po jménu Hlavsa), křest dítěte z 28. 12. 1785. [Zadání 3. kola](../../../zadani_lokalni_kovanice_josef_kolo3.md).
+
+### Doplněk 5. 12. 2026 noc (č. 1999–2003)
+- **Schlesische Instantien-Notiz, oddíl Trachenberg (Hatzfeld):** 1747 s. 277–279, 1748 s. 271–273, 1752 s. 281–282, 1753 s. 303–304 a rejstříky G (všechny čtyři ročníky), R (1747, 1748). Giller ani Maximilián v hatzfeldské vládě a magistrátu nejsou. Lesní úřad Trachenbergu adresáře vůbec neuvádějí, takže to nic nevylučuje [úsudek]. Nově jmenovec Benjamin Giller, celní pobočka Scharffeneck (Kladsko) 1748.
+- **Pražský kalendář úřadů 1750 (s. 11–19, 27–28, rejstřík) a 1751 (s. 14–19, rejstřík):** Karl Friedrich Hatzfeld je radou Reprezentace a komory; předsedá komisím pro stížnosti poddaných a pro správu měst, lesní agendu nemá. Lesní ani lovecký úřad v kalendáři není; komorní expedici vede sekretář Seher (1750), Damm (1751).
+- **Vídeňský kalendář 1750 (ÖNB ALEX):** český oddíl Reprezentace a komory nemá. Ročníky 1749 a 1751 v ALEX nejsou.
+- **AP Wrocław 82/145 (katalog):** korespondence Hatzfeld–Praha 1751–1752 (1/1082) a spisy trachenberského lesního úřadu 1664–1750 bez skenů.
+- **Neprověřeno:** pražský kalendář 1749 a 1752, slezské adresáře 1749–1751 (v SLUB nejsou), archiv Hatzfeld-Wildenburg. Spisy pražského úřadu 1745–1750 online nejsou (č. 1073). [Zadání 2. kola](../../../zadani_lokalni_hatzfeld_kalendare_kolo2.md).

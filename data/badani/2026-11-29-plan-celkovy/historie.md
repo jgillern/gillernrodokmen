@@ -923,3 +923,11 @@ Znění řádku T6-1 před přípravou zadání 1. kola pro kandidáty A, C, D, 
 Znění řádku T1-43 před zápisem výsledku 2. kola zadání (č. 1993–1998):
 
 | T1-43 | **Kovanický Josef z 10. 3. 1746 (nemanželský syn Johanny Hlavsové).** Najít jeho další doklady: kovanické pohřby po srpnu 1761 souvisle, soupisy poddaných statku Kovanice po roce 1745, biřmování, odchod z poddanství; ověřit, zda manžel Kateřiny (1778, „syn ovčáka“) není týž Josef. | 1 | otevřená | velký | eBadatelna SOA Praha | Opus | Rozpracováno (č. 1343–1366, 1973, 1982–1985). Pohřby Kovanice VIII/1761 – VIII/1786 a oddavky Nymburk venkov 2/1767 – 2/1778 bez Josefa; biřmování ani soupisy poddaných v eBadatelně nejsou. Josef Hlavsa, ovčácký pacholek, byl ženatý (děti asi 1778 a 1784). Dál: nejistý zápis 28. 12. 1785, Kovanice 15 sn. 3, Nymburk 07 O 1765–1767, katalog VS Poděbrady. [Zadání 2. kolo](../../../zadani_lokalni_kovanice_josef_kolo2.md) · [Výsledek 5. 12.](../2026-12-05-kovanice-josef-1746-kolo2/README.md) · [průběh](historie.md#t1-43-průběh-do-5-12-2026-večer) |
+
+## T1-42 průběh do 5. 12. 2026 noc
+
+Znění řádku T1-42 před zápisem výsledku 1. kola zadání (č. 1999–2003):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T1-42 | **Hatzfeldové mezi Žmigródem a Prahou (domněnka č. 1972).** Ověřit, zda Karl Friedrich Hatzfeld (syn pána Trachenbergu) v letech 1749–1750 rozhodoval o personálu českých komorních panství a zda je v jeho písemnostech Maximilián nebo Rohrscheidt. Katalog písemností Hatzfeld v HHStA (archivinformationsystem.at) 1749–1752, tištěné kalendáře úřadů 1750 (pražská Reprezentace a komora), korespondence ve fondu Hatzfeld AP Wrocław 82/145. | 1 | nová | velký | ÖStA (katalog), ANNO / Google Books, AP Wrocław | Sonnet | rozpracováno. Katalog ÖStA: jen jmenování tajným radou 1749 a dopisy Cobenzlovi 1749–1750, o komorních panstvích nic (č. 1974). Dál: oddíl Trachenberg v Schlesische Instantien-Notiz 1747, 1748, 1753; vídeňský kalendář 1749–1751 (Repräsentation und Cammer in Böheim); katalog AP Wrocław 82/145 1749–1752. [Zadání](../../../zadani_lokalni_hatzfeld_kalendare.md) · [Deník č. 1972](../../research_log.md) |

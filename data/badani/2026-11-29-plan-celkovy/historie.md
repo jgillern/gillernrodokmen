@@ -917,3 +917,9 @@ Znění řádků T2-1b a T2-27 před zápisem výsledku 1. kola zadání (č. 19
 Znění řádku T6-1 před přípravou zadání 1. kola pro kandidáty A, C, D, E, G a H:
 
 | T6-1 | **Zatím nezařazení – postupné pročišťování.** Skupina vzrostla z 5 osob (21. 11.) na 81 osob v 7 skupinách podle místa (č. 1976). Ověřit kandidáty na sloučení A–H a pravidla pro nové zápisy. | 6 | otevřená | střední | podle kandidáta | – | rozpracováno. Rozděleno do skupin, 9 skrytých profilů zařazeno, kandidáti A–H sepsáni, nic nesloučeno. Kandidát F je krok T6-7. [Úklid a kandidáti](../2026-12-05-nezarazeni-uklid/README.md) · [průběh](historie.md#t6-1-průběh-do-5-12-2026) |
+
+## T1-43 průběh do 5. 12. 2026 pozdě večer
+
+Znění řádku T1-43 před zápisem výsledku 2. kola zadání (č. 1993–1998):
+
+| T1-43 | **Kovanický Josef z 10. 3. 1746 (nemanželský syn Johanny Hlavsové).** Najít jeho další doklady: kovanické pohřby po srpnu 1761 souvisle, soupisy poddaných statku Kovanice po roce 1745, biřmování, odchod z poddanství; ověřit, zda manžel Kateřiny (1778, „syn ovčáka“) není týž Josef. | 1 | otevřená | velký | eBadatelna SOA Praha | Opus | Rozpracováno (č. 1343–1366, 1973, 1982–1985). Pohřby Kovanice VIII/1761 – VIII/1786 a oddavky Nymburk venkov 2/1767 – 2/1778 bez Josefa; biřmování ani soupisy poddaných v eBadatelně nejsou. Josef Hlavsa, ovčácký pacholek, byl ženatý (děti asi 1778 a 1784). Dál: nejistý zápis 28. 12. 1785, Kovanice 15 sn. 3, Nymburk 07 O 1765–1767, katalog VS Poděbrady. [Zadání 2. kolo](../../../zadani_lokalni_kovanice_josef_kolo2.md) · [Výsledek 5. 12.](../2026-12-05-kovanice-josef-1746-kolo2/README.md) · [průběh](historie.md#t1-43-průběh-do-5-12-2026-večer) |

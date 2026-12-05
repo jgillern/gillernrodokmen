@@ -900,3 +900,9 @@ Sutom N, sn. 79, dne 27. 2. 1747 výslovně společná správa Dlažkovic, Podse
 - **Nymburk 08 (id 10407), oddavky venkov sn. 158–182 (2/1767–2/1778):** ženich Hlavsa není.
 - **Katalog eBadatelny:** biřmování Nymburk/Kovanice není; soupisy poddaných pro lokalitu Kovanice nejsou (jen kronika 1926–1937).
 - **Neprověřeno:** Kovanice 15 sn. 3 (X–XII/1784), Nymburk 07 O 1765–II/1767, katalog VS Poděbrady ([zadání 2. kola](../../../zadani_lokalni_kovanice_josef_kolo2.md)).
+
+### Doplněk 5. 12. 2026 pozdě večer (č. 1993–1998)
+- **Kovanice 15 (id 13925):** sn. 3 celý (11. 10. 1784 – 16. 1. 1785) a sn. 5 (28. 12. 1785 = osmidenní dítě). Pohřby Kovanic jsou tím prošlé souvisle VIII/1761 – VIII/1786. **Oprava č. 1982:** 6. 12. 1784 zemřel syn Jana Hlavsy, ne Josefa.
+- **Nymburk 07 (id 10406), oddavky venkova sn. 282–292 (I/1765 – I/1767):** ženich Hlavsa není. Oddavky venkova prošlé I/1765 – II/1778; Kovanice O 1757–1784 dříve (č. 1344, 1347).
+- **Soupisy poddaných:** Vs Poděbrady online jen 1711–1745 (inv. 541–544), Kovanice v nich nejsou; Vs Kovanice NAD 305 v prošlých katalozích nedigitalizován.
+- **Neprověřeno:** křest Josefa Hlavsy, syna ovčáka (Nymburk 07 N 1740–1759 souvisle po jménu Hlavsa), křest dítěte z 28. 12. 1785. [Zadání 3. kola](../../../zadani_lokalni_kovanice_josef_kolo3.md).

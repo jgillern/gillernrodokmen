@@ -10,7 +10,7 @@ Pomocník v Janově prohlížeči (Opus, Chrome, eBadatelna SOA Praha, ručně, 
 - **Oddavky:** v nymburských oddavkách venkovských obcí (včetně Budiměřic) od 9. 2. 1767 do II/1778 **není** sňatek Josefa Hlavsy s Kateřinou ani jiného ženicha Hlavsy.
 - **Biřmování:** v katalogu eBadatelny pro Kovanice a Budiměřice biřmovací matrika **není**.
 - **Soupisy poddaných:** pro lokalitu Kovanice je v eBadatelně digitalizována jen obecní kronika 1926–1937. Soupisy poddaných by patřily do fondu Velkostatek Poděbrady, jeho inventář zatím nikdo neprověřil.
-- **Nově o Hlavsových:** v Kovanicích žilo současně několik domácností Hlavsů. Josef Hlavsa je ovčácký pacholek (dítě † asi 1778) a roku 1784 podruh v č. 43 s jedenáctiměsíčním synem. Byl tedy ženatý, a pokud by byl synem Johanny, Josefem z Gillernů (svobodný roku 1786) by být nemohl.
+- **Nově o Hlavsových:** v Kovanicích žilo současně několik domácností Hlavsů. Josef Hlavsa je ovčácký pacholek (dítě † 12. 7. 1778). **Oprava (č. 1994):** dítě zemřelé 6. 12. 1784 v č. 43 je Matěj, syn Jana Hlavsy, novochalupníka, 2 roky 11 měsíců, ne syn podruha Josefa – [dočtení](../2026-12-05-kovanice-josef-1746-docteni/README.md). Byl tedy ženatý, a pokud by byl synem Johanny, Josefem z Gillernů (svobodný roku 1786) by být nemohl.
 
 **Jak to pomáhá:** kandidát z roku 1746 není vyloučen ani potvrzen. V Kovanicích po roce 1761 nezemřel a do roku 1778 se v okolí neoženil. Pokud odešel (služba, vojsko), mohl jím být. Další doklad musí přijít z jiné strany: Josefovy vlastní doklady (ohlášky 1786, nástup do Býchor 1789) nebo soupis poddaných panství Poděbrady.
 
@@ -35,13 +35,13 @@ Pomocník v Janově prohlížeči (Opus, Chrome, eBadatelna SOA Praha, ručně, 
 | Kniha / sn. | Datum | Doslovně | Česky | Výřez |
 |---|---|---|---|---|
 | 7142 / 85 | asi 1778 (rok v záhlaví ověřit) | „Josephus filius Josephi Hlausa famuli Opilionis(?) Subditi Kovanicensis“ | Josef, syn Josefa Hlavsy, ovčáckého pacholka, kovanického poddaného; kojenec | [08](snimky/08_Kovanice02_7142_sn85_Josef_syn_Josefa_Hlavsy_ovcackeho_pacholka.png) |
-| 7142 / 95 | 6. 12. 1784 | „Mathes Sohn des Joseph Hlausa(?) Inwohn(er)“, č. 43 | Matěj, syn Josefa Hlavsy, podruha; 11 měsíců | [15](snimky/15_Kovanice02_7142_sn95_1784-12-06_Matej_syn_Josefa_Hlavsy.png) |
+| 7142 / 95 | 6. 12. 1784 | „Mathes Sohn des Joseph Hlausa(?) Inwohn(er)“, č. 43 – **opraveno (č. 1994): „des Johann(?) Hlawsa Emphit[eut]“** | Matěj, syn ~~Josefa~~ Jana Hlavsy, ~~podruha; 11 měsíců~~ novochalupníka; 2 roky 11 měsíců | [15](snimky/15_Kovanice02_7142_sn95_1784-12-06_Matej_syn_Josefa_Hlavsy.png) |
 | 7142 / 89 | I/1781 | „Johanna Hlausin Inquil. et Subdita Kovanicen.“ | Johanna Hlavsová, podruhyně, 54 let (už známo) | [10](snimky/10_Kovanice02_7142_sn89_1781-01_Johanna_Hlavsova_54.png) |
 | 7142 / 91 | X/1782 | „Carolus Hlausa rusticus(?) ex pago Kovanitz“, č. 21 | Karel Hlavsa, sedlák (?), 56 let | [11](snimky/11_Kovanice02_7142_sn91_1782-10_Karel_Hlavsa_sedlak_56.png) |
-| 13925 / 6 | 7. 1. 1786 | „Jan Hlawsa Nowo…(?)“, č. 43 | Jan Hlavsa, 42 let, ze stejného domu jako podruh Josef 1784 | [17](snimky/17_Kovanice15_13925_sn6_1786-01-07_Jan_Hlavsa_42.png) |
+| 13925 / 6 | 7. 1. 1786 | „Jan Hlawsa Nowo…(?)“, č. 43 | Jan Hlavsa, 42 let, týž dům jako jeho syn Matěj † 1784 (oprava č. 1994) | [17](snimky/17_Kovanice15_13925_sn6_1786-01-07_Jan_Hlavsa_42.png) |
 | 13925 / 5 | 28. 12. 1785 | viz níže | Josef, syn … | [16](snimky/16_Kovanice15_13925_sn5_1785-12-28_Josef_syn.png) |
 
-**Zápis 28. 12. 1785, č. 22 (Kovanice 15, sn. 5).** Pomocník četl „Josef Syn Šolcůw(?) Hlawsowy(?)“, a věk „8o“(?). Claude z výřezu čte druhý řádek spíš jako **„Alžbětiny“ (?)** než „Hlawsowy“, první slovo za „Syn“ začíná nejspíš **„Šolc-“ nebo „Holc-“ (?)**. Pak by šlo o Josefa, syna Alžběty Šolcové (?), ne o Hlavsu. Tomu odpovídá i rejstřík zemřelých 1785–1879 (Kovanice 12, sn. 30), kde v hesle Hlawsa Josef **není** (jen Jan, Ludmila, Kateřina, Matěj, Marie, Magdalena, Anna, Karel). Věk ve výřezu vidět není. **Obě čtení jsou nejistá, zápis je potřeba přečíst v plném rozlišení.**
+**Zápis 28. 12. 1785, č. 22 (Kovanice 15, sn. 5).** *Vyřešeno 2. kolem (č. 1993): zemřel osmidenní chlapec, matka „…iny Hlaw…owy“ (?); čtení „Alžbětiny“ níže bylo chybné.* Pomocník četl „Josef Syn Šolcůw(?) Hlawsowy(?)“, a věk „8o“(?). Claude z výřezu čte druhý řádek spíš jako **„Alžbětiny“ (?)** než „Hlawsowy“, první slovo za „Syn“ začíná nejspíš **„Šolc-“ nebo „Holc-“ (?)**. Pak by šlo o Josefa, syna Alžběty Šolcové (?), ne o Hlavsu. Tomu odpovídá i rejstřík zemřelých 1785–1879 (Kovanice 12, sn. 30), kde v hesle Hlawsa Josef **není** (jen Jan, Ludmila, Kateřina, Matěj, Marie, Magdalena, Anna, Karel). Věk ve výřezu vidět není. **Obě čtení jsou nejistá, zápis je potřeba přečíst v plném rozlišení.**
 
 ## Co zbývá a další online cesty
 

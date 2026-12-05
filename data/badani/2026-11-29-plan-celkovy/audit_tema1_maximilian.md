@@ -820,3 +820,14 @@ Marienwerder B 3030 s. 394, DGS 102390645 sn. 220, křest 15. 1. 1788 dokládá 
 - **Stínava, D 1492, pohřby.** Oprava navazujícího plánu. S. 157–167 a 169 dříve přečtené. Nově s. 168 (sn. 231) a s. 170–175 (sn. 232, 88, 233, 89, 234, 90). Na s. 168 pohřeb Anny Terezie rozené Nerlichové 29. 4. 1759, 39 let. Velmi pravděpodobně Bernhardova dcera a manželka hraběte z Rantzau.
 - **Stínava, D 1492, oddavky a křty.** O s. 222–229, sn. 114, 258, 115, 259, 116, 260, 117, 261, od 20. 1. 1760 do 24. 5. 1767. Žádný nový identifikující doklad k oběma Johannám. N s. 264–271, sn. 279, 135, 280, 136, 281, 137, 282, 138, 26. 11. 1756 až 11. 6. 1761. Terezie dvakrát kmotruje roku 1757.
 - **Rantzau a Gumbinnen.** Rodopis Kleistů III. 526, s. 236, uvádí rytmistra Alexandra Ludwiga z Rantzau narozeného 27. 6. 1743, den před křtem stejnojmenného syna ve Stínavě, a zemřelého v Gumbinnenu 19. 2. 1803. Pravděpodobný syn Anny Terezie, v jehož křtu je kmotrou její sestra Johanna. Rok svatby s Charlottou Amalií z Kleistu 1778, Geneanet uvádí 1777. Obrazy oddavek a hamburského oznámení z 30. 3. 1803 zatím nepřečteny. Stínavský fond soudu 82/579/0 má katalogově pozůstalostní jednotku jen 1739–1748. [Zpráva s odkazy](../2026-12-04-stinava-nerlich-1759/README.md)
+
+
+### Doplněk 5. 12. 2026 (č. 1791–1800)
+
+- **Kácov 06, sn. 107–109, s. 206–211**, běžné křty od 19. 2. 1747 do března 1748 v jmenné četbě bez hledané rodiny. Sadská sn. 568–570 pouze přehled a roční mezníky. Č. 543 pro Sadskou má pokrytí i mimo sn. 183–201, které jsou z let 1742–1743. Křinec 04 O 1747–1748 je již přečten č. 1120.
+- **Volov.** Heyne 1849 s. 369 a 382–383, 1856 č. 36 s. 1 PDF a č. 39 s. 473–476 obrazově. Uvádí zámeckou kostelní knihu a samostatný klášterní deník od 1767. K farnímu sporu dohledán GStA I. HA GR Rep. 46 B Nr. 2454, Winzig č. 3087, obojí katalogově. Šetřit mezeru 1722–1755 pomocí určení práv a uložených zápisů.
+- **Stínavský okruh.** Hamburgischer Correspondent 1803 č. 51, s. 6, obraz 7, přečteno parte Alexandra z Rantzau. Uvádí manželku, dva pluky a údaj o 25 letech společného života. Labiau II, DGS 007769296, oddavky od sn. 133, jmenná hesla veřejného soupisu, původní oddavky nečteny.
+- **Hlohov.** Farní účet 89/92/0/3.3/404, sn. 32–36, původně otevřený konec z části B1, dočten bez hledané jmenné shody. Na sn. 35–36 jsou součty. Vratislav č. 123–126 z října 1744 jen vymezená textová a obrazová sonda.
+- **Služba.** Gumtau I, s. 16–21, obrazová kontrola. Doplněna pruská personální jednotka I. HA Rep. 96 Nr. 95 Ll 6 a dochované jmenné soupisy jako budoucí test. U české linie při služebním přesunu testovat také povýšení mezi Borem a Hradištkem a paralelní platovou evidenci.
+
+[Zpráva, přesné rozsahy a výřezy](../2026-12-05-maximilian-pred-borem/README.md)

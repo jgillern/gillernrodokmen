@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Maximilián před Borem, Johanna a Josef (č. 1791–1800)
+
+- **Maximilián.** Pracovní přednost slezskému rodinnému a lesnickému okruhu. Pro Starý Volov určen GStA I. HA GR Rep. 46 B Nr. 2454 k farním pravomocem. Pro český nástup zkusit i povýšení do Hradištka, kde mohl vzniknout protokol o předání revíru či nový plat.
+- **Johanna.** Oznámení z roku 1803 dokládá Alexandrův život a dobu manželství, jeho tetu ani vlastní původ v něm nejmenují. Labiau II je nová konkrétní možnost hledání oddavek. Rodné jméno Maximiliánovy ženy zůstává otevřené.
+- **Josef.** Jako první hledat roky 1744–1749, zejména 1746–1747. V čtených běžných křtech Kácov 06, sn. 107–109, bez hledaného dítěte. Pokračovat přes vlastní ohlášky 1786 a nástupní doklad 1789. [Scénáře, pokrytí a prameny](badani/2026-12-05-maximilian-pred-borem/README.md)
+
 ## ★ 5. 12. 2026 – Rudolfovo rodiště v oddavkách (č. 1786–1790)
 
 - **Rudolph.** Ve Wiskitkách 1861 č. 28 je rodiště čteno „Polum (?)“ v Prusku. Pravděpodobným kandidátem je Połomia u Rybnika. Věky v obou oddavkách a zápisu 1853 dávají při přesných údajích interval 15. 10. 1805 až 18. 4. 1806. Křty má AAK pod 50/564, oddavky rodičů Jana a Joanny se mají hledat v 50/558.

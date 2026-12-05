@@ -8553,5 +8553,17 @@
   ],
   "status": "ok",
   "note": "Na pravé straně dva rodinné údaje."
+ },
+ "j_1803_gumbinnen_rantzau_umrtni_oznameni": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

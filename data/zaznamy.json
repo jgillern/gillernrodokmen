@@ -8508,5 +8508,60 @@
   "svazek": "instantien_notitz_1748",
   "odkaz": "https://sachsen.digital/werk/143359/324",
   "pozn": "Našel pomocník při hledání Gillerů v adresářích 1747–1753 (krok T1-42, deník č. 1999). Claude ověřil na originálním snímku SLUB. Na stejném místě celní pobočky stojí 1747 Anton Bohl (s. 288), 1752 Anton Ferdinand Rother (s. 314), 1753 Johann Werner (s. 338). Scharffeneck je patrně dnešní Sarny u Radkowa; ztotožnění místa je úsudek."
+ },
+ {
+  "svazek": "medlice_sirotci_7254241",
+  "druh": "J",
+  "datum": "1. 4. 1633",
+  "nazev": "Medlice: Merten Glier kupuje grunt, ručiteli jsou Thomas a Paul Glier",
+  "shrnuti": "1. dubna 1633 na šternberském hradě prodala Kateřina, vdova po Mertenu Drechslerovi, svůj grunt Mertenu Glierovi z Medlic za 56 tolarů (závdavek 21 tolarů, pak 5 tolarů ročně od sv. Michala 1633). Ručiteli byli Thomas Glier a Paul Glier. 28. 2. 1638 Merten Glier uvedl, že splátky zaplatil až do roku 1639. 30. 1. 1651 vykázal „Mertten Klier“ platby věřitelům „v přítomnosti Paula Kliera, přísežného, rychtáře (?) a celé obce v Medlicích“.",
+  "strana": "f. 50v–51r, snímek 48",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994K-6HJ4",
+  "pozn": "Kupující je 1633 psán „Gliern“ (?), 1638 „Glier“, 1651 a 1654 „Klier“. Ve spojení „Paull Kliers Geschwornen Richters“ není jisté, zda byl Paul rychtářem, nebo přísežným vedle rychtáře (srv. j_1650_medlice_paul_glier_prisezny). Na sousedním f. 51v–52r (sn. 49) podle čtení pomocníka dostal 26. 1. 1637 „der alte Klier zur Medlitz“ 5 tolarů a 19. 3. 1640 přijal Thomas Klier 4 tolary „auf seine Schuldt“. Vztah medlických Glierů ke kunčickému rychtáři Christophu Gillerovi doložen není. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-bilcice-medlice-leskovec), výřez ověřen v cloudu.",
+  "klic": "j_1633_medlice_glier_merten_koupe"
+ },
+ {
+  "svazek": "medlice_sirotci_7254241",
+  "druh": "J",
+  "datum": "26. 1. 1674",
+  "nazev": "Medlice: po zesnulém Mertenu Glierovi přebírá domek syn Andres, dcera Marina dostává podíl",
+  "shrnuti": "26. ledna 1674 u medlického soudu připadl podle závěti zesnulého Mertena Gliera jeho zahradnický domek synovi Andresovi Glierovi za 36 tolarů moravských. Andresovi z toho náleželo 18 tolarů, jeho sestře Marině 18 tolarů, splatných po 2 tolarech ročně od roku 1675. Ručiteli kupujícího byli Merten Richter a Hans Schneider. 19. 3. 1686 zaplatil Andres sestře Marině 9 tolarů.",
+  "strana": "f. 90, snímek 85",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-6H3Z",
+  "pozn": "Originál převodu, na který odkazuje gruntovnice (j_1691_medlice_andres_glier_vdova: „sirotčí kniha fol. 90r“). Merten Glier zemřel před 26. 1. 1674. Zda je totožný s kupcem gruntu z roku 1633 (j_1633_medlice_glier_merten_koupe), zápis neříká. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-bilcice-medlice-leskovec), výřez ověřen v cloudu.",
+  "klic": "j_1674_medlice_glier_merten_sirotci"
+ },
+ {
+  "svazek": "medlice_sirotci_7254241",
+  "druh": "J",
+  "datum": "29. 10. 1664 a 2. 11. 1690",
+  "nazev": "Medlice: Paul Glier věřitelem na gruntu Thomase Hampela, 1690 už vyplaceni jeho dědicové",
+  "shrnuti": "29. října 1664 na šternberském hradě prodali soudní a vdova selský grunt zesnulého Thomase Hampela z Medlic jeho synovi Heinrichu Hampelovi za 200 tolarů moravských. Mezi „starými dědici“, kterým se z gruntu ještě splácelo, je na prvním místě Paul Klier (?) s 3 tolary. 2. listopadu 1690 držitel gruntu prokázal, že „denen Paul Glierischen Erben“ – dědicům Paula Gliera – zcela vyplatil 3 tolary.",
+  "strana": "f. 86 a f. 86v–87r, snímky 81–82",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-6HS6",
+  "pozn": "Pokračování zápisu: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-6HKX (sn. 82). Paul Glier tedy zemřel před 2. 11. 1690. Další staří dědicové: Paul Hönig (?) z Kunčic 4, Georg Neumann 17 tolarů 21 gr, Georg Michtsing (?) z Bärsdorfu (?) 4 tolary 15 gr, Hans Kreyßel 4 tolary 21 gr, Michel Hampel 9, Georg Hampel 40 tolarů. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-bilcice-medlice-leskovec), výřez ověřen v cloudu.",
+  "klic": "j_1690_medlice_glier_paul_dedici"
+ },
+ {
+  "svazek": "medlice_sirotci_7254241",
+  "druh": "J",
+  "datum": "7. 1. 1665",
+  "nazev": "Medlice: Hans Raab vyplatil Lorentzi Bartschovi, starému rychtáři v Bílčicích, 50 tolarů",
+  "shrnuti": "7. ledna 1665 na šternberském hradě uvedl Hans Raab, dědičný rychtář v Medlicích, že Lorentzi Bartschovi, „starému rychtáři v Bílčicích“, kvůli Jahnovým (?) sirotkům, jejichž peníze pocházely ze selského gruntu Barthela Langa (?) v Herzogwaldu, podle výroku knížecího úřadu zcela vyplatil 50 tolarů. Těch 50 tolarů se mělo odečíst dědicům Andrease Hanslera z kupní ceny medlické rychty.",
+  "strana": "f. 70v, snímek 67",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-6H4N",
+  "pozn": "Lorentz Bartsch byl tedy 7. 1. 1665 živý. Jde o jiný dluh než 20 tolarů z 20. 2. 1665, které Lorentz postoupil zeti Christophu Gillerovi (j_1665_kuncice_giller_zet_bartsch) [úsudek]. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-bilcice-medlice-leskovec), výřez ověřen v cloudu.",
+  "klic": "j_1665_medlice_raab_bartsch_lorentz"
+ },
+ {
+  "svazek": "bilcice_sirotci_7253597",
+  "druh": "J",
+  "datum": "20. 10. 1635",
+  "nazev": "Bílčice: Lorentz Bartsch jako rychtář při prodeji gruntu Fitschových sirotků",
+  "shrnuti": "20. října 1635 při prodeji gruntu sirotků po zesnulém Jacobu Fitschovi (?) Marcusi Rößlerovi za 96 tolarů byli přítomni „Lorentz Bartsch Richter vndt Vallten Kroneß geschworner von Heiden Piltsch“ – Lorentz Bartsch, rychtář, a Valten Kroneß, přísežný z Bílčic.",
+  "strana": "f. 92r, snímek W86",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-F79R",
+  "pozn": "Podle čtení pomocníka je týž rychtář o den dřív česky „Lorenz Borž (?) rychtář“ (19. 10. 1635, f. 41r, sn. W39, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-FQGK) a roku 1642 „Lorencze Bartsche Rychtáře“ (f. 5r, sn. W3, https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-F74X). Výřez W86 ověřen v cloudu, W39 a W3 jen podle pomocníka. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-bilcice-medlice-leskovec).",
+  "klic": "j_1635_bilcice_bartsch_lorentz_rychtar"
  }
 ]

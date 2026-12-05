@@ -3,7 +3,7 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
-## ★ Stav k 5. 12. 2026 večer (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–2003)
+## ★ Stav k 5. 12. 2026 večer (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–2008)
 
 Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – deník č. 1102–1969, asi 110 složek `badani/2026-11-30-*` až `badani/2026-12-05-*`. **Jejich průběžné zprávy z jednotlivých kol jsou beze změny přesunuty do [stav_kola_2026-11-30_az_2026-12-05.md](badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md).** Platný plán: [celkový plán](badani/2026-11-29-plan-celkovy/README.md); soupisy prověřeného: [audit téma 1](badani/2026-11-29-plan-celkovy/audit_tema1_maximilian.md), [audit téma 2](badani/2026-11-29-plan-celkovy/audit_tema2_nejstarsi_linie.md). Chybějící řádky deníku č. 1579–1586 byly doplněny podle složky kola (č. 1970).
 
@@ -16,9 +16,9 @@ Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – den�
 - Josef u vojska: dosud bez nálezu v prošlých kmenových listech (IR 15, 21, 11, 18, KR 1 a další, viz T1-24, T1-25).
 
 **Téma 2 – Christoph Giller před rokem 1646**
-- **Leskovec:** Christoph Giller kmotrem 12. 7. 1642 (zápis ho už nazývá rychtářem v Kunčicích, mohl být zapsán později), 20. 3. 1646, 29. 3. 1647 a 1650, vedle Mariny Bartschové, manželky bílčického rychtáře.
+- **Leskovec:** Christoph Giller kmotrem 12. 7. 1642 (zápis ho už nazývá rychtářem v Kunčicích, mohl být zapsán později), 20. 3. 1646, 29. 3. 1647 a 1650, vedle Mariny Bartschové, manželky bílčického rychtáře. Oddavky XI/1653–1660 a pohřby 1653–1660 jsou bez Christopha; Lorentz Bartsch pohřbený 15. 4. 1659 je jiný muž, rychtář žil ještě 7. 1. 1665 (č. 2006, 2008).
 - **Drothütten pod Karlovcem:** Christoph prodal 22. 6. 1680 svou svobodnou usedlost Drothütten Michelu Maurerovi z Roudna (445 zl. 20 kr.). Dřívější držitel Michel Firle (1652, výpis urbáře 1664); Friedrich Giller „Freysaß aus der Dratthütte“ 10. 12. 1677.
-- **Medlice a Moravice:** Paul Glier medlickým přísežným 1636–1650; Christoph přítomen sňatkovému ujednání 2. 7. 1665. Ručitel Michel Hampel byl krčmářem u Moravice (rod z Razové, krčma doložena 1602). Gellertovi správci kostelního majetku v Moravici 1688–1706.
+- **Medlice a Moravice:** Glierové v Medlicích 1633–1690: Merten koupil 1633 grunt, ručili Thomas a Paul Glier; Paul medlickým přísežným 1636–1650, † před 2. 11. 1690; Merten † před 1674 (č. 2005, 2008). Domněnka: Paulova manželka Agneta byla dříve vdovou po Michaelu Hampelovi z Moravice (č. 2008); Christoph přítomen sňatkovému ujednání 2. 7. 1665. Ručitel Michel Hampel byl krčmářem u Moravice (rod z Razové, krčma doložena 1602). Gellertovi správci kostelního majetku v Moravici 1688–1706.
 - **Pohledávky ke kunčické rychtě:** Christoph vykoupil Kuntzovu pohledávku 1649 (50 tl.) a podíl Barthela Herolta 1661 (28 tl.). Dvorecké privilegium z 16. 6. 1635.
 - **Bílovecko:** Wentzel Giller (Radotín, † před 1637) a Jacob Giller (Velké Albrechtice, † před 1616) měli děti, jejichž jména v prošlých knihách nejsou; V ZA Opava (NAD 170) byly 30. 11. čteny vybrané snímky inv. 1025, 5, 1015 a 1032 (č. 1099), zbytek je krok T2-21.
 - Lilienfeldové (Opava, Olomouc), Hans Giller z Waldshutu (1525), Tschammerové: kroky T3-4, T3-5, T3-6, T2-32.

@@ -775,3 +775,11 @@ U Raczeka na obraze s. 81 ověřena spojitost Bedřicha z Lambsdorfu, dědičné
 - **Acta publica 1732 (82/28/0/1/161):** sn. 76–101 (X – poč. XII/1732) bez Gillerna; koncový rejstřík čten jen u června a října (č. 1286). Nečteno sn. 9–75 a rejstřík VII–IX.
 - **ZA Opava NAD 1:** intimáty vrchního úřadu nedigitalizovány (katalog). **Inv. 1005 sněmovní protokol 1726–1736:** čteny jen sn. 200–212 (sněmy 11. 12. 1732 a 7. 1. 1733), bez Gillera. Nečteno sn. 1–199 a 213–320, mezi nimi sněm 7. 9. 1734 s dopisem „barona Gillera“ (Kürschner). Kniha památní inv. 824 a soupis inkolátů inv. 143 neprověřeny.
 - **ÖStA RAA 143.33 a 143.35:** stav 5. 12. beze změny (č. 1990). Vše připraveno v [zadání 2. kola](../../../zadani_lokalni_list_1700_acta_publica_kolo2.md).
+
+### Doplněk 5. 12. 2026 noc (č. 2004–2008, Bílčice, Medlice, Leskovec, Vražné)
+- **Bílčice sign. 5933:** W1–W92 dočteny (do 1620 převážně v přehledu), takže jmenné pasáže jsou prošlé W1–W158. Christoph Giller ani věno Susanny v prošlém rozsahu nejsou. Nečteno W159–W207 (období možné pozůstalosti Lorentze Bartsche 1665–1669).
+- **Medlice inv. 26:** sn. 47–106 souvisle bez Christopha. Nečteno sn. 6–26, 34 a 107–153; sn. 35–46 jen jmenné pasáže.
+- **Glierové v Medlicích:** nové doklady 1633 (Merten kupuje grunt, ručitelé Thomas a Paul Glier), 1664/1690 (Paul věřitelem, † před 2. 11. 1690), 1674 (sirotci Mertena: Andres a Marina). Vztah ke Christophovi stále není doložen.
+- **Lorentz Bartsch:** rychtář 20. 10. 1635 (W86), živý 7. 1. 1665 (Medlice sn. 67). Leskovecký pohřeb Lorentze Bartsche 15. 4. 1659 se týká jiného muže.
+- **Domněnka [úsudek]:** Agneta, manželka Paula Gliera (Medlice sn. 38), a Agneta, vdova po Michaelu Hampelovi z Moravice (Bílčice W67), mohou být táž žena – obě rubriky mají přípis 17. 2. 1642. Ověří 2. kolo ([zadání](../../../zadani_lokalni_bilcice_medlice_kolo2.md)).
+- **Leskovec Br VI 2:** oddavky sn. 3–4 (od XI/1653; pag. 1–5 na filmu nejsou) a pohřby sn. 49P–54P (1653–1660) bez Christopha. **Vražné Od III 1:** oddavky 1641–1646 a 1648–1659 v knize nejsou zapsány, sňatky Mariny a Rosiny Bartschových tam proto být nemohly.

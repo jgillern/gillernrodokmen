@@ -760,3 +760,7 @@ V digitálním rejstříku Národního archivu NAD 184, pom. 000025/00, oddíl O
 ### Doplněk 5. 12. 2026 (č. 1931–1935)
 
 U Raczeka na obraze s. 81 ověřena spojitost Bedřicha z Lambsdorfu, dědičné rychty v Głuchołazech a narovnání s rodinou Friedricha Nimptsche po jeho usmrcení roku 1610. Scholz na s. 118 eviduje Hermanna Adelsbacha v sousedních Mikulovicích roku 1581. Sňatek Bedřicha se Zuzanou z Niklasdorfu uvádí Weltzel, farní historie Zubrzyc ji lokalizuje do Mikulovic. Jde o indicie pro zkoumání totožnosti nositelů jména Bedřich a rodinného prostředí před Oldřišovem. V AP Opole 45/10/0/1/4 prohlédnuty náhledy sn. 1–9, s částečným čtením výpisků. V AP Wrocław 82/6/0/4 v názvech 131 jednotek nenalezen výslovný spis Tschammer–Nimptsch, zůstává soubor 4/363 bez snímků a majetkové knihy. Údaj o Christophově matce zůstává hypotézou. [Výsledek](../2026-12-05-tschammer-glucholazy/README.md)
+
+### Doplněk 5. 12. 2026 – kontrola po pomocnících (č. 1970, 1973)
+- **Drothütten:** Firle držitelem 1652 a ve výpisu urbáře 1664, Friedrich Giller na Drothütten 1677, prodej Christophem 22. 6. 1680. Christoph tedy usedlost nabyl po Firlovi, po roce 1652 (pravděpodobně po 1664). Nabývací zápis zatím nenalezen.
+- **Jmenovci v okolí** (Glierovi v Medlicích 1636–1691, Gellertovi v Moravici 1688–1706, Christoph Gilgs ve Šternberku 1650) jsou nově vedeni jako boční záznam u Christopha; vztah k rychtáři není doložen.

@@ -1,5 +1,7 @@
 # Stínava nad Odrou · oddavkový lístek Johanny Nerlichové a vazby na Gillery
 
+> **Oprava čtení (5. 12. 2026, kontrola výřezu `vyrezy/j_1744_stinava_nerlich_johanna_oddavkovy_listek.jpg`):** konec zápisu nezní „der Zeit sich Aufhält (?)“, ale **„in Tyrol der Vestung (?) Kuffstein“** – kapitán byl v tyrolské pevnosti **Kufstein**. Příjmení ženicha obraz ukazuje spíš jako „Kollwi[t]z (?)“ než Kollowrat. Oddavky je proto třeba hledat ve farnosti Kufstein (Matriken Tirol online) a v posádkových dokladech pevnosti; Innsbruck sv. Jakub a Wilten byly jen nepřímá sonda.
+
 4. 12. 2026, deník č. 1705–1711.
 
 ## Výsledek k původu Maximiliánovy manželky

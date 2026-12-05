@@ -163,9 +163,11 @@ Doložený údaj měň jen na základě nového dokladu. Opravu udělej na míst
 - **Plán** (`data/badani/2026-11-29-plan-celkovy/README.md`) obsahuje **jen otevřené kroky**. Sloupce: `| # | Zadání | Téma | P | V | Archiv | Model | Stav |`.
   - **Hotový krok:** řádek z plánu odstraň a vlož do `historie.md` jako první řádek tabulky pod nadpisem „## Hotové kroky celkového plánu“. Do sloupce Stav napiš `hotovo (č. N): krátký výsledek ([výsledek](../složka/README.md))`.
   - **Nový krok:** přidej řádek s dalším volným číslem v tématu (např. T1-21).
+  - **Sloupec Stav je krátký (nejvýš asi 350 znaků):** co je přečteno a jaký je další konkrétní online krok. Průběh kola (co se v kole četlo a našlo) patří do deníku a do složky kola, ne do plánu. Starší text ve Stav nahraď, nepřipisuj za něj další odstavec. Nad tabulku plánu nepřidávej nové volné odstavce; pořadí kroků je dané tabulkou.
+  - Řádky drž seřazené podle čísla (T1-…, T2-…, T3-…) a každý řádek musí mít všech 8 sloupců.
   - **Žádný otevřený krok ani téma neuzavírej, neodkládej ani nemaž bez Janova výslovného pokynu.**
 - **Soupisy** (`audit_tema1_maximilian.md`, `audit_tema2_nejstarsi_linie.md`): na konec připiš oddíl `### Doplněk D. M. RRRR (č. N)`. Uveď, co se nově prověřilo, s rozsahem, a co z toho plyne.
-- **`data/STAV.md`:** po kole s podstatným výsledkem přidej pod úvod krátký oddíl `## ★ D. M. RRRR – téma` se 3–6 body. Starší oddíly neměň.
+- **`data/STAV.md`:** neobsahuje zprávy z jednotlivých kol (ty jsou v deníku a ve složkách kol). Po kole s podstatným výsledkem uprav nejvýš 1–2 body v oddílu „Stav k …“ nahoře (nový doklad, změna kandidáta, oprava čtení) a datum v jeho nadpisu. Nové oddíly „## ★ …“ za každé kolo nepřidávej. Zprávy kol 30. 11.–5. 12. jsou přesunuty do `data/badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md`.
 
 ## 8. Jak psát
 

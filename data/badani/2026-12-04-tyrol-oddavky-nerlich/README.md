@@ -1,6 +1,6 @@
 # Johanna Nerlichová. Ověření oddavek v Innsbrucku a vojenského povolení
 
-> **Oprava čtení (5. 12. 2026, kontrola výřezu `vyrezy/j_1744_stinava_nerlich_johanna_oddavkovy_listek.jpg`):** konec zápisu nezní „der Zeit sich Aufhält (?)“, ale **„in Tyrol der Vestung (?) Kuffstein“** – kapitán byl v tyrolské pevnosti **Kufstein**. Příjmení ženicha obraz ukazuje spíš jako „Kollwi[t]z (?)“ než Kollowrat. Oddavky je proto třeba hledat ve farnosti Kufstein (Matriken Tirol online) a v posádkových dokladech pevnosti; Innsbruck sv. Jakub a Wilten byly jen nepřímá sonda.
+> **Oprava čtení (5. 12. 2026, kontrola výřezu `vyrezy/j_1744_stinava_nerlich_johanna_oddavkovy_listek.jpg`):** konec zápisu nezní „der Zeit sich Aufhält (?)“, ale **„in Tyrol der Vestung (?) Kuffstein“** – kapitán byl v tyrolské pevnosti **Kufstein**. Příjmení ženicha obraz ukazuje spíš jako „Kollwi[t]z (?)“ než Kollowrat. Oddavky farnosti Kufstein od května 1744 do přelomu 1745 jsou už přečtené bez shody (č. 1807, [Volov a Tyrolsko](../2026-12-05-volov-a-tyrolsko/README.md)). Zbývá Kufstein od 1745 (oddavky, křty, pohřby), posádkové doklady pevnosti a rejstříky dvorské válečné rady. Innsbruck sv. Jakub a Wilten byly jen nepřímá sonda.
 
 4. 12. 2026
 

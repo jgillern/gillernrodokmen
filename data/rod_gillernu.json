@@ -8300,7 +8300,7 @@
         "Oddací matrika uvádí 14. 10. 1839. Ve svatebním oznámení z Żarek uvedli novomanželé 20. 10. 1839 a podoby příjmení von Gillern a Rasetzki.",
         "Dne 13. 6. 1853 jako 47letý přednosta stanice Płyćwia dodatečně ohlásil narození dcery Celestyny Marie. V září 1859 byl přednostou stanice v Rudě Guzowské a dcera žila u něj.",
         "V křtech je Rudolf mezi lety 1845 a 1856 doložen v Płyćwi, Bobrownikách a Rudě Guzowské při službě na Varšavsko-vídeňské dráze.",
-        "Po smrti Otylie se 18. 4. 1861 ve Wiskitkách oženil s Teresou Mühlbauerovou. Oddavky uvádějí věk 55 let, rodiště nejspíš „Polum“ v Prusku a Joannino rodné příjmení ve tvaru Soubert (?). [úsudek] Kandidátem na rodiště je Połomia (Polom/Pohlom) u Rybnika. Pokud jsou údaje o věku v obou oddavkách a v zápisu z roku 1853 přesné, narodil se od 15. 10. 1805 do 18. 4. 1806.",
+        "Po smrti Otylie se 18. 4. 1861 ve Wiskitkách oženil s Teresou Mühlbauerovou. Oddavky uvádějí věk 55 let, rodiště nejspíš „Polum“ v Prusku a Joannino rodné příjmení ve tvaru Soubert (?). [úsudek] Połomii u Rybnika jako kandidáta na rodiště posiluje rybnický evangelický zápis z 30. 9. 1798, který pro tuto farní obec používá podoby Polom a Polum (AP Katowice, 18/112/0/-/2, s. 31, sn. 0020). Pokud jsou údaje o věku v obou oddavkách a v zápisu z roku 1853 přesné, narodil se od 15. 10. 1805 do 18. 4. 1806.",
         "V říjnu 1878 žila dcera Olga u otce na předměstí Novoradomska, dnešního Radomska. Oddací akt ho uvádí jako přednostu stanice. Název stanice v tomto zápisu vyžaduje další ověření.",
         "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. V roce 1880 je jako zemřelá výslovně označena Otylie. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
         "Dcera Helena je v úmrtním aktu z roku 1926 vedena v knihách stálého obyvatelstva Radomska. Tehdy jsou v zápisu již oba rodiče označeni jako zemřelí.",
@@ -8393,6 +8393,12 @@
         {
           "vztah": "syn",
           "profil": "adam_seweryn_ksawery_gillern_1862"
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "Rybnik, evangelické oddavky, 18/112/0/-/2, s. 31, sn. 0020, dobové podoby Polom a Polum (1798)",
+          "odkaz": "https://www.dropbox.com/scl/fo/xybnum9cmjzjguwnt2328/AE2NDwLHaOxFcmnHierqFYc/18_112_0_0_2?rlkey=a5y4vpmixgxyn59n9oyfctmee&dl=0"
         }
       ]
     },

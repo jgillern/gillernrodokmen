@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Rudolfovo rodiště a doklady k původu Carla a Moritze (č. 1905–1912)
+
+- **Rudolf.** V rybnické knize 18/112/0/-/2 na s. 31 jsou roku 1798 současně Polom i Polum. Tím je posílena Połomia u Rybnika jako výklad druhých oddavek. Evangelické oddavky 1791 až říjen 1806 bez sňatku rodičů. Dále katolické křty Połomia 50/564 a Rybnik 50/390 a 50/375.
+- **Carl Joseph.** Rozpor mezi křtem 1751 a oddavkovým indexem 1785 trvá. Další nezávislou možností je pozůstalost od dubna 1824 v AP Opole 45/1519/0/13.2 a 18.90. Cílová jednotka nenalezena.
+- **Moritz.** Soupis 1902 uvádí v Goldbergu evangelickou oddací řadu souvisle pro období 1709–1900. Dohledat dochovaný úsek 1827. Vztah k domácnosti Gillern–Rochow ověřovat v křtech 43. pluku GStA PK VIII. HA MKB 1818 a 1820. [Zpráva, výřez a odkazy](badani/2026-12-05-tri-puvody-rybnik/README.md)
+
 ## ★ 5. 12. 2026 – Hans a Christian Haickewälderovi v Mankovicích (č. 1901–1904)
 
 - **Posloupnost rychty.** Rolleder na tištěné s. 277 označuje Christiana za syna Hanse. Hans získal rychtu roku 1662 a Christian ji roku 1683 převzal od své matky.

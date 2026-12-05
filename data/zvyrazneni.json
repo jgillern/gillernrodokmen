@@ -8811,5 +8811,113 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1907_gotha_giller_maria_apollonia_rohrscheidt": {
+  "boxes": [
+   [
+    0.028,
+    0.473,
+    0.939,
+    0.533
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1738_trachenberg_rohrscheidt_joannes_antonius": {
+  "boxes": [
+   [
+    0.07,
+    0.084,
+    0.93,
+    0.849
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1739_trachenberg_jopp_anton_joseph": {
+  "boxes": [
+   [
+    0.012,
+    0.03,
+    0.98,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1740_trachenberg_jopp_maria_anna_elisabeth": {
+  "boxes": [
+   [
+    0.016,
+    0.037,
+    0.981,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1740_trachenberg_werner_apollonia_catharina": {
+  "boxes": [
+   [
+    0.012,
+    0.075,
+    0.99,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1722_trachenberg_thaler_maria_victoria": {
+  "boxes": [
+   [
+    0.015,
+    0.06,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1722_trachenberg_rohrscheidt_maria_anna_elisabeth": {
+  "boxes": [
+   [
+    0.019,
+    0.01,
+    0.991,
+    0.845
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1725_trachenberg_giller_joannes_constantin_kmotr": {
+  "boxes": [
+   [
+    0.018,
+    0.09,
+    0.963,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1739_trachenberg_siebel_maria_elisabeth": {
+  "boxes": [
+   [
+    0.018,
+    0.07,
+    0.961,
+    0.942
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

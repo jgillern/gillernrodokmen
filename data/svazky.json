@@ -2909,5 +2909,26 @@
   "svazek": "Schlesische privilegirte Zeitung, 1786, ročník 45, č. 66",
   "popis": "Soudní výzva vratislavské Oberamtsregierung je nahoře na s. 634, sn. 6 v PDF.",
   "url": "https://bibliotekacyfrowa.pl/Content/77109/PDF/GSL_P_31292_IV_1786_066.pdf"
+ },
+ "gotha_briefadel_1907": {
+  "archiv": "Universitäts- und Landesbibliothek Düsseldorf, digitální fond",
+  "portal": "ULB Düsseldorf",
+  "svazek": "Gothaisches Genealogisches Taschenbuch der Briefadeligen Häuser, 1907",
+  "popis": "Heslo Rohrscheidt, s. 642–646, rodová tabule na s. 643.",
+  "url": "https://digital.ulb.hhu.de/periodical/zoom/1198924"
+ },
+ "trachenberg_d1150_8245735": {
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu (film 1935), katolická farnost Trachenberg (Żmigród)",
+  "portal": "FamilySearch",
+  "svazek": "D 1150, žmigrodská matrika, levá řada, DGS 008245735",
+  "popis": "Křty 1722–1736, pravé a levé strany na samostatných filmech.",
+  "url": "https://www.familysearch.org/en/search/catalog/koha:355366"
+ },
+ "trachenberg_d1150_8245734": {
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu (film 1935), katolická farnost Trachenberg (Żmigród)",
+  "portal": "FamilySearch",
+  "svazek": "D 1150, žmigrodská matrika, pravá řada, DGS 008245734",
+  "popis": "Křty 1722–1736, pravé a levé strany na samostatných filmech.",
+  "url": "https://www.familysearch.org/en/search/catalog/koha:355366"
  }
 }

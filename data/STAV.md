@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Žmigród a žmigrodští Gillernové (č. 1917–1922)
+
+- **Doložené rodiny.** Křty z roku 1722 jmenují Marii Viktorii Gillerovou, ženu radního Thalera, a Marii Apollonii von Giller, ženu lesního a stájového mistra Rohrscheidta. Jejich rodiče zůstávají otevření.
+- **Constantin.** Rytíř Joannes Constantin von Giller z roku 1725 může být pozdějším výběrčím akcízu. Při křtu jeho syna roku 1740 je kmotrou doložená dcera Marie Apollonie. Frantz Maximilian má profil u otcovy domácnosti.
+- **Další prameny.** Joppové jsou doloženi v kanceláři Hatzfeldů od roku 1707. Hledat oddavky Thaler–Giller před červnem 1722 a jmenné zprávy o výběrčím v souběžných pramenech. [Rozsahy a přepisy](badani/2026-12-05-zmigrod-gillerove/README.md)
+
 ## ★ 5. 12. 2026 – Rudolfovo rodiště a doklady k původu Carla a Moritze (č. 1905–1912)
 
 - **Rudolf.** V rybnické knize 18/112/0/-/2 na s. 31 jsou roku 1798 současně Polom i Polum. Tím je posílena Połomia u Rybnika jako výklad druhých oddavek. Evangelické oddavky 1791 až říjen 1806 bez sňatku rodičů. Dále katolické křty Połomia 50/564 a Rybnik 50/390 a 50/375.

@@ -1118,15 +1118,70 @@
      "stav": "doc",
      "vazba": "Doložený ve slezském Trachenbergu. Příbuzenský vztah k Maximiliánovi z Krehlau je otevřený.",
      "fakta": [
+      "6. 11. 1725 je v témže městě jako kmotr uveden rytíř Joannes Constantin von Giller, zastoupený měšťanem Christophem Alexanderem. Může jít o pozdějšího výběrčího akcízu. Oddělené zápisy se liší titulem a neuvádějí stejnou funkci ani rodinu.",
       "13. 10. 1737 kmotroval Hedwize Klingeové v Trachenbergu. Je uveden celým jménem a jako výběrčí akcízu (Accis Einnehmer).",
-      "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera panského a hraběcího lesmistra rytíře Carla Friedricha von Rochscheid (?).",
-      "2. 11. 1740 je v Trachenbergu pohřben jeho osm dní starý syn pod jménem Henricus Maximilianus. Shoda otce, místa, druhého jména a času podporuje totožnost s dítětem pokřtěným 26. 10. První křestní jméno se liší."
+      "Johanna Eleonora, která při křtu v roce 1737 stála mezi kmotry s Constantinem, kmotrovala 5. 4. 1739 spolu s Marií Annou Elisabeth von Rohrscheidt. Jejich doložený společenský okruh zahrnoval lesmistrovu rodinu a vrchnostenského písaře Wenzela Herschela.",
+      "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera hraběcího lesmistra rytíře Carla Friedricha von Rohrscheidt a Marie Apollonie rozené von Giller.",
+      "2. 11. 1740 je v Trachenbergu pohřben jeho osm dní starý syn pod jménem Henricus Maximilianus. Shoda otce, místa, druhého jména a času podporuje totožnost s dítětem pokřtěným 26. 10. První křestní jméno se liší.",
+      "V letech 1738–1740 je v téže farnosti doložené příjmení Jopp, mimo jiné u hospodářského písaře Franze Joppa. Jeho případné příbuzenství s Evou Catharinou zůstává otevřené."
+     ],
+     "vztahy": [
+      {
+       "vztah": "syn",
+       "profil": "franz_maximilian_giller_trachenberg"
+      }
+     ],
+     "zaznamy": [
+      "n_1725_trachenberg_giller_joannes_constantin_kmotr",
+      "n_1737_trachenberg_giller_constantin_kmotr",
+      "n_1739_trachenberg_siebel_maria_elisabeth",
+      "n_1739_trachenberg_jopp_anton_joseph",
+      "n_1740_trachenberg_giller_franz_maximilian",
+      "z_1740_trachenberg_giller_henricus_maximilian",
+      "n_1740_trachenberg_jopp_maria_anna_elisabeth"
      ],
      "zdroje": [
-      "n_1737_trachenberg_giller_constantin_kmotr",
-      "n_1740_trachenberg_giller_franz_maximilian",
-      "z_1740_trachenberg_giller_henricus_maximilian"
+      {
+       "nazev": "Další žmigrodská domácnost s rodným jménem Giller (příbuzenství otevřené)",
+       "odkaz": "/rod-gillernu/maria_victoria_giller_trachenberg/"
+      }
      ]
+    },
+    "franz_maximilian_giller_trachenberg": {
+      "jmeno": "Frantz Maximilian Giller",
+      "krest": "Frantz Maximilian",
+      "roky": "křest 26. 10. 1740, Żmigród",
+      "stav": "doc",
+      "vazba": "Syn Josepha Constantina Gillera a Evy Cathariny rozené Joppové (?). Napojení rodiny na hlavní strom zůstává otevřené.",
+      "fakta": [
+        "Pokřtěn 26. 10. 1740 v Trachenbergu (dnes Żmigród). Jeho kmotrou byla Maria Anna Elisabeth von Rohrscheidt, dcera místního lesmistra a Marie Apollonie rozené von Giller.",
+        "Zřejmě jde o osm dní starého syna Constantina Gillera, pohřbeného zde 2. 11. 1740. Pohřební zápis má první jméno Henricus, křestní zápis Frantz."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "johann_joseph_constantin_giller_trachenberg"
+        }
+      ],
+      "zaznamy": [
+        "n_1740_trachenberg_giller_franz_maximilian",
+        "z_1740_trachenberg_giller_henricus_maximilian",
+        "n_1722_trachenberg_rohrscheidt_maria_anna_elisabeth"
+      ]
+    },
+    "maria_victoria_giller_trachenberg": {
+      "jmeno": "Maria Victoria Thalerová, rozená Gillerová",
+      "krest": "Maria Victoria",
+      "roky": "doložena 29. 6. 1722, Żmigród",
+      "stav": "doc",
+      "vazba": "Rodiče a vztah k hlavnímu rodu zatím nejsou známi.",
+      "fakta": [
+        "29. 6. 1722 v Trachenbergu (Żmigród) pokřtili její stejnojmennou dceru. Matrika jmenuje matku jako rozenou Gillerin a otce jako radního Josepha Thalera.",
+        "Kmotrou její dcery byla Johanna, dcera Franze Adama Joppa (?) v kanceláři Hatzfeldů. Ztotožnění tohoto písaře s hospodářským písařem Franzem Joppem z roku 1740 zůstává otevřené."
+      ],
+      "zaznamy": [
+        "n_1722_trachenberg_thaler_maria_victoria"
+      ]
     },
     "oswald_goldberg": {
       "jmeno": "Oswald svobodný pán z Gillernů",
@@ -3384,7 +3439,14 @@
       "vazba": "Dcera Friedricha Wilhelma I. Gillera, správce a od roku 1694 hejtmana na Karlovci u Dvorců, a Anny Marie – sestřenice Carla Heinricha, otce našeho předka Maximiliána (* 1719).",
       "fakta": [
         "Pokřtěna 21. 8. 1691 ve farnosti Dvorce u Bruntálu jako dcera Friedricha Wilhelma Gillera, tehdy panského správce (Amtmann) na Karlovci, a Anny Marie.",
-        "Její další osud neznáme."
+        "Pravděpodobně je totožná s Marií Apollonií rozenou von Giller, manželkou žmigrodského lesního a stájového mistra Carla Friedricha von Rohrscheidt. Žmigrodské matriky dokládají křest jejich dcery Marie Anny Elisabeth 5. 7. 1722 a jejich syna Johanna Antona 31. 1. 1738. Rodiče Marie Apollonie tyto zápisy nejmenují.",
+        "Ročenka Gotha (1907, s. 643) uvádí 21. 11. 1708 a označení „von Giller auf Kayna“. Datum zatím stojí na ročence. V oddavkách Krehlau z roku 1708 se tento pár nenachází."
+      ],
+      "zaznamy": [
+        "j_1907_gotha_giller_maria_apollonia_rohrscheidt",
+        "n_1722_trachenberg_rohrscheidt_maria_anna_elisabeth",
+        "n_1738_trachenberg_rohrscheidt_joannes_antonius",
+        "n_1740_trachenberg_werner_apollonia_catharina"
       ],
       "vztahy": [
         {
@@ -10706,8 +10768,17 @@
             "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
             "stav": "doc",
             "roky": "doložený 1737–1740",
-            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera panského lesmistra.",
-            "profil": "johann_joseph_constantin_giller_trachenberg"
+            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Místní rytíř Joannes Constantin von Giller z roku 1725 může být tatáž osoba.",
+            "profil": "johann_joseph_constantin_giller_trachenberg",
+            "deti": [
+              {
+                "jmeno": "Frantz Maximilian Giller",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "křest 26. 10. 1740, Żmigród",
+                "profil": "franz_maximilian_giller_trachenberg"
+              }
+            ]
           },
           {
             "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",

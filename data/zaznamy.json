@@ -8158,7 +8158,7 @@
   "druh": "N",
   "datum": "13. 10. 1737",
   "nazev": "Johann Joseph Constantin Giller kmotrem Hedwig Klingeové v Trachenbergu",
-  "shrnuti": "Constantin Giller je výslovně výběrčím akcízu a jedním ze svědků křtu dcery Georga Klingeho. Shodné jméno a úřad potvrzuje křest jeho syna z roku 1740. Zápis neuvádí jeho rodiče.",
+  "shrnuti": "Kmotrem Hedwigy, dcery někdejšího panského sládka v Prusicích Georga Klingeho a Anny Eleonory, je Johann Joseph Constantin Giller, výběrčí akcízu. Kmotrou je Johanna Eleonora, manželka Wenzela Herschela.",
   "strana": "D 1151, sn. 312, levý sloupec, zápis 13. října",
   "svazek": "trachenberg_8245736",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SCTK?lang=en&i=311",
@@ -8169,7 +8169,7 @@
   "druh": "N",
   "datum": "26. 10. 1740",
   "nazev": "Křest Franze Maximiliana, syna Josepha Constantina Gillera v Trachenbergu",
-  "shrnuti": "Otcem byl Joseph Constantin Giller, měšťan a císařsko-královský výběrčí akcízu, matkou Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera rytíře Carla Friedricha, panského a hraběcího lesmistra. Příjmení lesmistra je nejisté.",
+  "shrnuti": "Frantz Maximilian, syn měšťana a císařsko-královského výběrčího akcízu Josepha Constantina Gillera a Evy Cathariny rozené Joppové (?). Kmotra Maria Anna Elisabeth je dcerou hraběcího lesního a stájového mistra Carla Friedricha von Rohrscheidta, a podle křtu z roku 1722 též Marie Apollonie rozené von Giller. Mezi kmotry patrně také vrchnostenský písař Wenzel Herschel.",
   "strana": "D 1151, sn. 29 v pravé řadě, poslední zápis, říjen pod záhlavím na sn. 28",
   "svazek": "trachenberg_8245736",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZC7?lang=en&i=28",
@@ -8185,5 +8185,103 @@
   "svazek": "trachenberg_8245736",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZM3?lang=en&i=191",
   "pozn": "Jméno dítěte je v křtu 26. 10. u téhož otce Frantz Maximilian. Krátký interval a shoda otce činí ztotožnění pravděpodobným. Pokřtěnému i pohřbenému ponecháváme znění podle jejich zápisů."
+ },
+ {
+  "klic": "j_1907_gotha_giller_maria_apollonia_rohrscheidt",
+  "druh": "J",
+  "datum": "1907",
+  "nazev": "Gotha uvádí sňatek lesmistra von Rohrscheidta s Marií Apollonií von Giller",
+  "shrnuti": "Rodová tabule uvádí trachenberského lesmistra Karla Friedricha a jeho sňatek 21. 11. 1708 s Marií Apollonií von Giller auf Kayna. Místo sňatku ani nevěstiny rodiče tabule nejmenuje.",
+  "strana": "s. 643, rodová tabule Rohrscheidt",
+  "svazek": "gotha_briefadel_1907",
+  "odkaz": "https://digital.ulb.hhu.de/periodical/zoom/1198924",
+  "pozn": "Sekundární pramen pro datum svatby. Původní oddavky a význam označení Kayna otevřené."
+ },
+ {
+  "klic": "n_1738_trachenberg_rohrscheidt_joannes_antonius",
+  "druh": "N",
+  "datum": "31. 1. 1738",
+  "nazev": "Křest Johanna Antona von Rohrscheidt, syna Marie Apollonie von Giller",
+  "shrnuti": "Joannes Antonius Joachim Petrus de Nolasco, syn hraběcího hatzfeldského lesního a stájového mistra Carla Friedricha von Rohrscheidt a Marie Apollonie rozené von Giller.",
+  "strana": "D 1151, pravá strana, sn. 7, pravý sloupec dole",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZCN?lang=en&i=6",
+  "pozn": "Leden plyne ze sledu zápisů u záhlaví Anno 1738. Jména kmotrů v tmavém okraji jen částečně čitelná."
+ },
+ {
+  "klic": "n_1739_trachenberg_jopp_anton_joseph",
+  "druh": "N",
+  "datum": "21. 6. 1739",
+  "nazev": "Křest Antona Josepha, syna Hanse Joppeho (?) a Rosiny",
+  "shrnuti": "Hanns Joppe (?), zahradník městského dvora, a manželka Rosina, v jejímž poškozeném rodném příjmení je možné číst Gille… (?). Kmotrem je purkmistr Joseph Thaler.",
+  "strana": "D 1151, s. 31 vpravo, sn. 18 dole",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZ8Q?lang=en&i=17",
+  "pozn": "Konec rodného příjmení matky leží pod skvrnou a škrtem. Ztotožnění s Gillerovou zůstává pracovní možností."
+ },
+ {
+  "klic": "n_1740_trachenberg_jopp_maria_anna_elisabeth",
+  "druh": "N",
+  "datum": "28. 1. 1740",
+  "nazev": "Křest Marie Anny Elisabeth, dcery hospodářského písaře Franze Joppa",
+  "shrnuti": "Trachenberská matrika potvrzuje příjmení Jopp v místním panském úřednickém okruhu. Franz Jopp byl hospodářský písař, manželka Maria Josepha byla rozená Mayová (?).",
+  "strana": "D 1151, s. 41 vpravo, sn. 23, druhý zápis",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZCP?lang=en&i=22",
+  "pozn": "Datováno před následujícím nadepsaným 9. únorem. Vztah k Evě Catharině rozené Joppové (?) není doložen."
+ },
+ {
+  "klic": "n_1740_trachenberg_werner_apollonia_catharina",
+  "druh": "N",
+  "datum": "29. 5. 1740",
+  "nazev": "Marie Apollonie rozená von Giller při křtu Apollonie Cathariny Wernerové",
+  "shrnuti": "Urozená kmotra je jmenována jako Maria Appolonia rozená von Giller, manželka rytíře a hraběcího lesního a stájového mistra Carla Friedricha von Rohrscheidt.",
+  "strana": "D 1151, s. 45 vpravo, sn. 25",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SZCV?lang=en&i=24"
+ },
+ {
+  "klic": "n_1722_trachenberg_thaler_maria_victoria",
+  "druh": "N",
+  "datum": "29. 6. 1722",
+  "nazev": "Křest Marie Victorie Thalerové, dcery Marie Victorie rozené Gillerové",
+  "shrnuti": "Maria Victoria, dcera radního Josepha Thalera a Marie Victorie rozené Gillerin. Kmotrou je Johanna, dcera kancelisty Franze Adama Joppa (?) v hraběcí službě Hatzfeldů.",
+  "strana": "D 1150, s. 18 vlevo, sn. 11 dole",
+  "svazek": "trachenberg_d1150_8245735",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-83DW-N?i=10&lang=en",
+  "pozn": "Otcovo příjmení čteno jako Thaler. Začátek příjmení u kmotřina otce zůstává nejistý. Příbuznost matky dítěte s Marií Apollonií ani s výběrčím Constantinem zápis nedokládá."
+ },
+ {
+  "klic": "n_1722_trachenberg_rohrscheidt_maria_anna_elisabeth",
+  "druh": "N",
+  "datum": "5. 7. 1722",
+  "nazev": "Křest Marie Anny Elisabeth von Rohrscheidt, dcery Marie Apollonie von Giller",
+  "shrnuti": "Maria Anna Elisabeth, dcera místního hatzfeldského lesního a stájového mistra Carla Friedricha von Rohrscheidta a Marie Apollonie rozené von Giller.",
+  "strana": "D 1150, s. 19 vpravo, sn. 13, druhý zápis",
+  "svazek": "trachenberg_d1150_8245734",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-DF7R?i=12&lang=en",
+  "pozn": "Shoda plného jména, otce, jeho funkce a místa ji spojuje s kmotrou Constantinova syna 26. 10. 1740. Zápis nejmenuje rodiče matky."
+ },
+ {
+  "klic": "n_1725_trachenberg_giller_joannes_constantin_kmotr",
+  "druh": "N",
+  "datum": "6. 11. 1725",
+  "nazev": "Rytíř Joannes Constantin von Giller jako kmotr v Žmigrodě",
+  "shrnuti": "Mezi kmotry Hanße Fridericha je výslovně Joannes Constantin von Giller Ritter. V jeho zastoupení byl přítomen měšťan Christoph Alexander.",
+  "strana": "D 1150, s. 145 vpravo, sn. 76",
+  "svazek": "trachenberg_d1150_8245734",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-DX1J?i=75&lang=en",
+  "pozn": "Rytířský titul stojí hned za jménem Gillera. Shoda dvou jmen a farnosti s výběrčím doloženým od roku 1737 podporuje možné ztotožnění. Úřad, manželku ani další identifikátor zápis z roku 1725 neuvádí."
+ },
+ {
+  "klic": "n_1739_trachenberg_siebel_maria_elisabeth",
+  "druh": "N",
+  "datum": "5. 4. 1739",
+  "nazev": "Společný křest se slečnou von Rohrscheidt a Johannou Eleonorou Herschelovou",
+  "shrnuti": "U křtu dcery zdejšího pekaře stojí vedle sebe Maria Anna Elisabeth, dcera lesního a stájového mistra, a Joanna Eleonora, manželka vrchnostenského písaře Wenzela Herschela.",
+  "strana": "D 1151, s. 26 vlevo, sn. 322",
+  "svazek": "trachenberg_8245736",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPJ-SCTV?lang=en&i=321",
+  "pozn": "Herschelova manželka stála u téhož křtu jako výběrčí Constantin Giller už 13. 10. 1737. V přepisu přesné místo Herschelovy služby otevřené."
  }
 ]

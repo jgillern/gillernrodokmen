@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Hans Giller a bernský průchod (č. 1867–1872)
+
+- **Bern.** Po příkazu k vykázání z 4. 1. 1526 rada 24. 1. přislíbila Waldshuťanům otevřený list a průchod. Klíčový zápis StAB A II 92, RM 208, s. 88. Opis listu hledat na konci A III 18, sv. P.
+- **Aarau a Brugg.** Sengerova stížnost líčí muže z Waldshutu s bernským listem. Pravděpodobným vysvětlením aaravské stopy je Jakob Groß. V příkazu pro Brugg z 17. 3. jméno chybí, předloha RM 209, s. 80. Hansův pobyt po roce 1525 zůstává otevřený.
+- **Kadelburg.** Prověřeny cílové úseky dvou digitalizovaných soupisů 229 Nr. 50253–50254. Jmennou přílohu z února 1527 dál hledat ve vrchnostenské korespondenci. [Prameny a výřezy](badani/2026-12-05-waldshut-bernsky-pruchod/README.md)
+
 ## ★ 5. 12. 2026 – Gandau, Kulmikau, Radomsko a lehnické pohřby (č. 1846–1850)
 
 - **Rettkau a Kulmikau.** Čtyři křty dětí Carla Josepha a Antonie z let 1788–1793 v Jaszkotli. Dvakrát je kmotrem Johann von Giller, držitel Kulmikau. Doložen kontakt domácností, stupeň příbuznosti otevřený.

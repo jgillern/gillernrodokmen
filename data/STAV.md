@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Rudolfovo předměstí Radomska a ověření pramenů (č. 1923–1930)
+
+- **Rudolf.** Přečteny jmenné sloupce na chybějících 105 snímcích městské pobytové knihy Radomsko 151. Rodina nenalezena. Na sn. 122 je doložen Rudolfův železniční kolega Knopf s dřívějším bydlištěm Gmina Radomsk. Nejpřesnější další pobytový pramen je venkovská kniha 48/121/0/1.31/593 z období 1866–1885. Výsledek stále ponechává oba katolické křestní okruhy otevřené.
+- **Carl Joseph.** Oddací prvopis 1785 nadále vyžaduje středisko FamilySearch. V názvech všech 79 procesních spisů vyššího soudu Ratiboř 18/9/0/1 žádná jmenná shoda.
+- **Moritz.** Potvrzena omezení obrazu oddavek Goldberg a křtů 43. pluku. Obrazově ověřena únorová rubrika narozených synů 1796 bez Gillernů. [Zpráva s výřezem](badani/2026-12-05-radomsko-predmesti-a-prameny/README.md)
+
 ## ★ 5. 12. 2026 – Žmigród a žmigrodští Gillernové (č. 1917–1922)
 
 - **Doložené rodiny.** Křty z roku 1722 jmenují Marii Viktorii Gillerovou, ženu radního Thalera, a Marii Apollonii von Giller, ženu lesního a stájového mistra Rohrscheidta. Jejich rodiče zůstávají otevření.

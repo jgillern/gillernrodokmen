@@ -3,6 +3,11 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Hans Giller a listina z dubna 1527 (č. 1783–1785)
+
+- **Waldshut.** Otevřen digitalizovaný opis Ferdinandova privilegia, Karlsruhe 21 Nr. 7714. V pasáži o závazcích a majetku jsou Gutjahr a další Hans s nejistým příjmením. Hans Giller zůstává po roce 1525 bez bezpečného dokladu.
+- **Majetek.** Samostatný revers z roku 1531 skutečně uvádí dřívějšího držitele domu. Čtená pasáž mluví o Rudolfovi. Pro Hanse má dál přednost jmenný soupis z ledna 1526, případně majetkový převod nebo curyšská občanská kniha A s rejstříkem. [Rozsah a výřezy](badani/2026-12-05-waldshut-privilegium-a-majetek/README.md)
+
 ## ★ 5. 12. 2026 – Moritz, Rettkau a Radomsko (č. 1777–1782)
 
 - **Moritz.** Vládní věstník 1828, s. 194, jmenuje goldberského majitele dvora Pfeiffera. Katalog dává dva závětní spisy bez skenů. Prověřit, ke kterému dvoru se vztahují a zda byl jeho držitelem také Moritz.

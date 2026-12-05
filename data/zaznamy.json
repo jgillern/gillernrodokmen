@@ -6242,7 +6242,7 @@
   "strana": "s. 563, Heiraten, Im Mai, PDF sn. 71",
   "svazek": "tisk_provinzialblaetter_1804_06",
   "odkaz": "https://sbc.org.pl/Content/11142/PDF/i4002-1804-06-0001.pdf#page=71",
-  "pozn": "Přečtena digitální textová vrstva a srovnán rejstříkový přepis s podobou Gillern. OCR čte otcovo příjmení jako Gülten. Obraz strany nebylo možné načíst, výřez a přímé ověření hláskování zatím chybějí."
+  "pozn": "Přečtena digitální textová vrstva a srovnán rejstříkový přepis s podobou Gillern. OCR čte otcovo příjmení jako Gülten. Výřez z obrazu strany doplněn 5. 12. 2026: tisk má „v. Gi[ll]ern“ s poškozeným „ll“, ne Gülten."
  },
  {
   "klic": "z_1804_liegnitz_giller_johann_christoph",
@@ -7038,7 +7038,7 @@
   "strana": "s. 62, PDF sn. 66, Im Militair",
   "svazek": "tisk_provinzialblaetter_1832_07",
   "odkaz": "https://sbc.org.pl/Content/22335/PDF/i4002-1832-07-0001.pdf#page=66",
-  "pozn": "Přečten strojový přepis a kontext. Obraz PDF se nepodařilo načíst. Výřez chybí. Datum označuje vydání čísla, den povýšení zpráva neuvádí."
+  "pozn": "Výřez z obrazu PDF doplněn 5. 12. 2026. Datum označuje vydání čísla, den povýšení zpráva neuvádí."
  },
  {
   "klic": "j_1826_breslau_gillern_strelci_pobocnik",
@@ -7049,18 +7049,18 @@
   "strana": "s. 107, PDF sn. 117, 1ste und 2te Schützen-Abtheilung",
   "svazek": "sbc_rang_preussen_1826",
   "odkaz": "https://sbc.org.pl/Content/368650/PDF/rl-1826-00-0001.pdf#page=117",
-  "pozn": "Přečten strojový přepis. Obraz PDF se nepodařilo načíst. Výřez chybí. Křestní jméno ročenka neuvádí."
+  "pozn": "Výřez z obrazu PDF doplněn 5. 12. 2026. Křestní jméno ročenka neuvádí."
  },
  {
   "klic": "z_1837_breslau_woyciechowski_kapitan",
   "druh": "Z",
   "datum": "17. 7. 1837",
-  "nazev": "Úmrtní oznámení kapitána ve výslužbě H. Woyciechowského ve Vratislavi",
-  "shrnuti": "Kapitán ve výslužbě H. Woyciechowski, nositel několika řádů, zemřel 17. července v 51 letech a 9 měsících. Oznámení z 18. července ve Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželka není jmenována.",
+  "nazev": "Úmrtní oznámení kapitána ve výslužbě J. Woyciechowského ve Vratislavi",
+  "shrnuti": "Kapitán ve výslužbě J. (nebo I.) Woyciechowski, nositel několika řádů, zemřel 17. července v 51 letech a 9 měsících. Oznámení z 18. července ve Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželka není jmenována.",
   "strana": "příloha č. 168, s. 1219, PDF sn. 5",
   "svazek": "tisk_breslauer_zeitung_1837_168",
   "odkaz": "https://sbc.org.pl/Content/712738/PDF/iv352191-1837-168-0001.pdf#page=5",
-  "pozn": "Přečten strojový přepis originálu. Přímý obraz PDF se nepodařilo načíst. Výřez chybí. Totožnost s kapitánem ohlášeným roku 1820 v Otmuchově je pracovní hypotéza."
+  "pozn": "Výřez z obrazu PDF doplněn 5. 12. 2026. Iniciála zesnulého je frakturové J/I (stejný tvar jako v „Jahren“ a „Juli“), dřívější čtení „H.“ podle OCR opraveno. Totožnost s kapitánem ohlášeným roku 1820 v Otmuchově je pracovní hypotéza."
  },
  {
   "klic": "n_1730_stinava_nerlich_carolina_constancia",
@@ -7126,7 +7126,7 @@
   "strana": "č. 51, s. 1, PDF sn. 1, Chronik / Personal-Chronik",
   "svazek": "goerlitzer_anzeiger_1847_51",
   "odkaz": "https://jbc.bj.uj.edu.pl/Content/699944/0048_NDIGCZAS041862_113339953.pdf#page=1",
-  "pozn": "Čtena textová vrstva, obraz PDF se při přímém načtení neotevřel a výřez chybí. Zprávu lze porovnat s Breslauer Zeitung č. 303. Křestní jméno chybí."
+  "pozn": "Výřez z obrazu PDF doplněn 5. 12. 2026. Zprávu lze porovnat s Breslauer Zeitung č. 303. Křestní jméno chybí."
  },
  {
   "klic": "n_1788_marienwerder_schirmeister_wilhelm_august_adolph",
@@ -7686,7 +7686,7 @@
   "nazev": "Narození Heleny Szymkowské v Gołonógu",
   "svazek": "golonog_n_1879",
   "strana": "Gołonóg, akt č. 201, dole vpravo",
-  "pozn": "Původní obraz byl přečten u poskytovatele. Vlastní výřez není zveřejněn, k dispozici je archivní odkaz.",
+  "pozn": "Původní obraz byl přečten u poskytovatele, výřez doplněn 5. 12. 2026.",
   "druh": "N",
   "shrnuti": "Helena se narodila 16./28. 8. 1879 v Gołonógu. Rodiči byli dvaačtyřicetiletý železniční úředník Władysław Szymkowski a třicetiletá Michalina rozená Gillernová. Władysław akt podepsal.",
   "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=1565&sy=1879&kt=1&plik=196-201.jpg"
@@ -7788,7 +7788,7 @@
   "strana": "AAWr D 1492, s. 168 vlevo, DGS 008241028 sn. 231, přibližně uprostřed strany pod rokem 1759.",
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H384-P?lang=en&i=230",
-  "pozn": "Měsíc a část číslice u data jsou přeškrtané nebo obtáhnuté. Čtení 29. dubna podporuje chronologie strany a shoda data v druhotném rodokmenu. Prvopis neuvádí manžela, otce ani samostatné datum úmrtí. Odkaz vede na původní snímek. K publikaci výřezu nemáme písemný souhlas archivu."
+  "pozn": "Měsíc a část číslice u data jsou přeškrtané nebo obtáhnuté. Čtení 29. dubna podporuje chronologie strany a shoda data v druhotném rodokmenu. Prvopis neuvádí manžela, otce ani samostatné datum úmrtí. Odkaz vede na původní snímek."
  },
  {
   "klic": "n_1757_stinava_mottner_carl_joseph_anton",
@@ -7799,7 +7799,7 @@
   "strana": "AAWr D 1492, s. 264 vlevo, DGS 008241028 sn. 279, první zápis roku 1757. Konec zápisu na s. 265 vpravo, sn. 135.",
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H387-J?lang=en&i=278",
-  "pozn": "Totožnost s Annou Terezií pohřbenou roku 1759 je otevřená. Odkaz vede na původní snímek. K publikaci výřezu nemáme písemný souhlas archivu."
+  "pozn": "Totožnost s Annou Terezií pohřbenou roku 1759 je otevřená. Odkaz vede na původní snímek."
  },
  {
   "klic": "n_1757_stinava_klein_francisca_juliana_theresia",
@@ -7810,7 +7810,7 @@
   "strana": "AAWr D 1492, s. 266 vlevo, DGS 008241028 sn. 280, poslední zápis.",
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38G-P?lang=en&i=279",
-  "pozn": "Číslice dne je čtena jako 15 (?). Odkaz vede na původní snímek. K publikaci výřezu nemáme písemný souhlas archivu."
+  "pozn": "Číslice dne je čtena jako 15 (?). Odkaz vede na původní snímek."
  },
  {
   "klic": "j_1744_dvorce_giller_scholzer_prodej",

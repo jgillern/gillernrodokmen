@@ -45,7 +45,7 @@ Adresář z roku 1835, Martin-Opitz-Bibliothek 0000870-1835, čteny dva konkrét
 
 ## Woyciechowsky, Otmuchov a Vratislav
 
-[Breslauer Zeitung, č. 168 z 21. 7. 1837, příloha s. 1219, PDF sn. 5](https://sbc.org.pl/Content/712738/PDF/iv352191-1837-168-0001.pdf#page=5) obsahuje oznámení o úmrtí H. Woyciechowského. Strojový přepis uvádí „der Königliche Hauptmann a. D. H. Woyciechowski, Ritter mehrer Orden“ a podpis „G. Woyciechowsky.“ Kapitán zemřel 17. července ve 4 hodiny ráno po krátké nemoci. Bylo mu 51 let a 9 měsíců. Oznámení je z Vratislavi z 18. července.
+[Breslauer Zeitung, č. 168 z 21. 7. 1837, příloha s. 1219, PDF sn. 5](https://sbc.org.pl/Content/712738/PDF/iv352191-1837-168-0001.pdf#page=5) obsahuje oznámení o úmrtí J. Woyciechowského (iniciála opravena 5. 12. 2026 podle obrazu, OCR četlo H.). Strojový přepis uvádí „der Königliche Hauptmann a. D. H. Woyciechowski, Ritter mehrer Orden“ a podpis „G. Woyciechowsky.“ Kapitán zemřel 17. července ve 4 hodiny ráno po krátké nemoci. Bylo mu 51 let a 9 měsíců. Oznámení je z Vratislavi z 18. července.
 
 [Úsudek] Neobvyklé příjmení, stejná hodnost ve výslužbě a věk odpovídají kandidátovi na manžela baronky Gillernové z oznámení roku 1820. Vratislavská zpráva neuvádí jméno jeho manželky ani jiné pojítko k Otmuchovu. Adresář roku 1835 nevrátil v OCR dotazech `Woyciechowski`, `Woyciechowsky` a `Woyciech*` shodu. Pro možný křest dítěte z 21. 3. 1820 připadá v úvahu katolický film **2103603** (křty 1783–1831) a rejstřík **2103602**, položka 2. Pro sňatek rodičů je kandidátem film **2118618**, položky 2–4 (oddavky 1811–1886). Čísla byla ověřena ve [soupisu filmů pro Otmuchov](https://www.oocities.org/luzblitz/uOttmachau.html), snímky nebyly v tomto kole přečteny. Profil baronky zatím zůstává mimo schéma.
 

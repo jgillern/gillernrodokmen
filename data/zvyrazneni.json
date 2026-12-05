@@ -8919,5 +8919,101 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1721_trachenberg_giller_constantin_leopold_jopp": {
+  "boxes": [
+   [
+    0.057,
+    0.153,
+    0.922,
+    0.942
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1723_trachenberg_bayer_joseph_anton_jopp_rohrscheidt": {
+  "boxes": [
+   [
+    0.012,
+    0.17,
+    0.977,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1723_trachenberg_haubge_maria_magdalena_giller": {
+  "boxes": [
+   [
+    0.008,
+    0.015,
+    0.956,
+    0.936
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1724_trachenberg_bonnert_gottlieb_frantz_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.054,
+    0.993,
+    0.962
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1723_trachenberg_rohrscheidt_madalena_hedwigis_agnete": {
+  "boxes": [
+   [
+    0.01,
+    0.025,
+    0.992,
+    0.956
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1723_trachenberg_thaler_podpis": {
+  "boxes": [
+   [
+    0.041,
+    0.745,
+    0.363,
+    0.828
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1723_trachenberg_thaler_mestsky_dum": {
+  "boxes": [
+   [
+    0.023,
+    0.287,
+    0.982,
+    0.358
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1723_trachenberg_mauning_maria_susanna_thaler": {
+  "boxes": [
+   [
+    0.105,
+    0.428,
+    0.994,
+    0.925
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -1118,7 +1118,7 @@
      "stav": "doc",
      "vazba": "Doložený ve slezském Trachenbergu. Příbuzenský vztah k Maximiliánovi z Krehlau je otevřený.",
      "fakta": [
-      "6. 11. 1725 je v témže městě jako kmotr uveden rytíř Joannes Constantin von Giller, zastoupený měšťanem Christophem Alexanderem. Může jít o pozdějšího výběrčího akcízu. Oddělené zápisy se liší titulem a neuvádějí stejnou funkci ani rodinu.",
+      "Rytíř Joannes Constantin von Giller je jako kmotr tady doložen 6. 11. 1725. Oddavky 1721 a křty 1723–1724 dokládají ve městě také rytíře Constantina Leopolda Gillera s manželkou Annou Catharinou rozenou Joppovou. Komu patří zmínka z roku 1725, zůstává otevřené.",
       "13. 10. 1737 kmotroval Hedwize Klingeové v Trachenbergu. Je uveden celým jménem a jako výběrčí akcízu (Accis Einnehmer).",
       "Johanna Eleonora, která při křtu v roce 1737 stála mezi kmotry s Constantinem, kmotrovala 5. 4. 1739 spolu s Marií Annou Elisabeth von Rohrscheidt. Jejich doložený společenský okruh zahrnoval lesmistrovu rodinu a vrchnostenského písaře Wenzela Herschela.",
       "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera hraběcího lesmistra rytíře Carla Friedricha von Rohrscheidt a Marie Apollonie rozené von Giller.",
@@ -1144,6 +1144,10 @@
       {
        "nazev": "Další žmigrodská domácnost s rodným jménem Giller (příbuzenství otevřené)",
        "odkaz": "/rod-gillernu/maria_victoria_giller_trachenberg/"
+      },
+      {
+       "nazev": "Constantin Leopold Giller doložený v Žmigrodě v letech 1721–1724",
+       "odkaz": "/rod-gillernu/constantin_leopold_giller_trachenberg/"
       }
      ]
     },
@@ -1172,15 +1176,64 @@
     "maria_victoria_giller_trachenberg": {
       "jmeno": "Maria Victoria Thalerová, rozená Gillerová",
       "krest": "Maria Victoria",
-      "roky": "doložena 29. 6. 1722, Żmigród",
+      "roky": "doložena 1722–1723, Żmigród",
       "stav": "doc",
       "vazba": "Rodiče a vztah k hlavnímu rodu zatím nejsou známi.",
       "fakta": [
         "29. 6. 1722 v Trachenbergu (Żmigród) pokřtili její stejnojmennou dceru. Matrika jmenuje matku jako rozenou Gillerin a otce jako radního Josepha Thalera.",
-        "Kmotrou její dcery byla Johanna, dcera Franze Adama Joppa (?) v kanceláři Hatzfeldů. Ztotožnění tohoto písaře s hospodářským písařem Franzem Joppem z roku 1740 zůstává otevřené."
+        "Kmotrou její dcery byla Johanna, dcera Franze Adama Joppa (?) v kanceláři Hatzfeldů. Plné jméno kancelisty potvrzují žmigrodské oddavky z roku 1721 a městský soupis z roku 1723.",
+        "Joseph Thaler se 8. 4. 1723 vlastnoručně podepsal jako Joseph Thaller pod městským majetkovým přiznáním. V domovním soupisu má jako vlastní obydlí dvě světnice a světničku.",
+        "29. 7. 1723 je Maria Victoria zapsána při křtu Marie Susanny jako kmotra a manželka místního radního Josepha Thalera. Kmotrou byla také komorná hraběnky Marie Anny von Hatzfeld."
       ],
       "zaznamy": [
-        "n_1722_trachenberg_thaler_maria_victoria"
+        "n_1722_trachenberg_thaler_maria_victoria",
+        "j_1723_trachenberg_thaler_podpis",
+        "j_1723_trachenberg_thaler_mestsky_dum",
+        "n_1723_trachenberg_mauning_maria_susanna_thaler"
+      ]
+    },
+    "constantin_leopold_giller_syndik": {
+      "jmeno": "Constantin Leopold Giller, vratislavský syndik",
+      "krest": "Constantin Leopold",
+      "roky": "† před 14. 10. 1721",
+      "stav": "doc",
+      "vazba": "Otec Constantina Leopolda Gillera, který se roku 1721 oženil v Žmigrodě. Napojení na hlavní rod zůstává otevřené.",
+      "fakta": [
+        "Oddavky jeho syna z 14. 10. 1721 ho jmenují jako již zemřelého bývalého syndika (městského právníka) Vratislavi. Jeho působiště a příbuzenský vztah k ženichovi jsou v zápisu výslovné."
+      ],
+      "vztahy": [
+        {
+          "vztah": "syn",
+          "profil": "constantin_leopold_giller_trachenberg"
+        }
+      ],
+      "zaznamy": [
+        "o_1721_trachenberg_giller_constantin_leopold_jopp"
+      ]
+    },
+    "constantin_leopold_giller_trachenberg": {
+      "jmeno": "Constantin Leopold Giller z Trachenbergu",
+      "krest": "Constantin Leopold",
+      "roky": "doložený 1721–1724",
+      "stav": "doc",
+      "vazba": "Syn stejnojmenného vratislavského syndika. Příbuzenská vazba k Johannovi Josephu Constantinovi Gillerovi a k Maximiliánovi z Krehlau je otevřená.",
+      "fakta": [
+        "Dne 14. 10. 1721 se v Žmigrodě oženil s Annou Catharinou Joppovou, dcerou Franze Adama Joppa, kancelisty v úřadě hrabat Hatzfeldů.",
+        "Dne 19. 7. 1723 je Anna Catharina při křtu zapsána jako manželka zdejšího Constantina Leopolda Gillera.",
+        "Dne 20. 2. 1724 je při křtu dvojčat Gottlieba a Frantze zapsána jako manželka zdejšího rytíře Constantina von Giller. Jako kmotr tam stojí také Franz Krumbholz, syn správce Friedricha, který páru roku 1721 svědčil při svatbě.",
+        "Dne 6. 11. 1725 je v Žmigrodě zapsán rytíř Joannes Constantin von Giller. Shoda titulu a místa podporuje ztotožnění s Constantinem Leopoldem, plná křestní jména se liší."
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "constantin_leopold_giller_syndik"
+        }
+      ],
+      "zaznamy": [
+        "o_1721_trachenberg_giller_constantin_leopold_jopp",
+        "n_1723_trachenberg_haubge_maria_magdalena_giller",
+        "n_1724_trachenberg_bonnert_gottlieb_frantz_giller",
+        "n_1725_trachenberg_giller_joannes_constantin_kmotr"
       ]
     },
     "oswald_goldberg": {
@@ -3445,6 +3498,8 @@
       "zaznamy": [
         "j_1907_gotha_giller_maria_apollonia_rohrscheidt",
         "n_1722_trachenberg_rohrscheidt_maria_anna_elisabeth",
+        "n_1723_trachenberg_bayer_joseph_anton_jopp_rohrscheidt",
+        "n_1723_trachenberg_rohrscheidt_madalena_hedwigis_agnete",
         "n_1738_trachenberg_rohrscheidt_joannes_antonius",
         "n_1740_trachenberg_werner_apollonia_catharina"
       ],
@@ -10765,10 +10820,26 @@
         "text": null,
         "uzly": [
           {
+            "jmeno": "Constantin Leopold Giller, vratislavský syndik",
+            "stav": "doc",
+            "roky": "† před 14. 10. 1721",
+            "profil": "constantin_leopold_giller_syndik",
+            "deti": [
+              {
+                "jmeno": "Constantin Leopold Giller z Trachenbergu",
+                "stav": "doc",
+                "vazba": "doc",
+                "roky": "doložený 1721–1724",
+                "manzel": "× 14. 10. 1721 Anna Catharina Joppová",
+                "profil": "constantin_leopold_giller_trachenberg"
+              }
+            ]
+          },
+          {
             "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
             "stav": "doc",
             "roky": "doložený 1737–1740",
-            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Místní rytíř Joannes Constantin von Giller z roku 1725 může být tatáž osoba.",
+            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera lesmistra a Marie Apollonie rozené von Giller. Pro místního rytíře Joannese Constantina z roku 1725 je další možností Constantin Leopold, doložený roku 1724 se stejným titulem.",
             "profil": "johann_joseph_constantin_giller_trachenberg",
             "deti": [
               {

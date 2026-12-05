@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Dva Constantinové Leopoldové a rodina Joppových (č. 1936–1941)
+
+- **Žmigród a Vratislav.** Oddavky 14. 10. 1721 jmenují otce a syna Constantina Leopolda a nevěstu Annu Catharinu Joppovou. Otec byl vratislavským městským syndikem, syn je roku 1724 doložen jako rytíř. Oba mají profily mezi nezařazenými. Vztah k výběrčímu z let 1737–1740 je otevřený.
+- **Johanna a Josef.** Dvě Johanny z kancelistovy rodiny byly už roku 1723 starší. Křty mladších dětí Joppových a pobyt Maximiliána po příbuzného sňatku v Žmigrodě roku 1743 zůstávají hlavními testy.
+- **Thalerovi.** Ověřeny podpis, obydlí roku 1723 a další křest s Marií Victorií. Sňatek otevřený po četbě dostupných pasáží v Žmigrodě, Prusicích a Bychowě. [Zpráva, přepisy a výřezy](badani/2026-12-05-zmigrod-constantin-leopold/README.md)
+
 ## ★ 5. 12. 2026 – Čamrové v Głuchołazech a Mikulovicích (č. 1931–1935)
 
 - **Před Oldřišovem.** Raczek s. 81 spojuje Bedřicha z Lambsdorfu s dědičnou rychtou v Głuchołazech a narovnáním po usmrcení Friedricha Nimptsche roku 1610. Adelsbachové jsou v sousedních Mikulovicích doloženi v literatuře pod rokem 1581. Totožnost s Bedřichem ze Žopov a Oldřišova se jeví možná a čeká na spojovací pramen.

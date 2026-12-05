@@ -3,7 +3,7 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
-## ★ Stav k 5. 12. 2026 večer (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–1985)
+## ★ Stav k 5. 12. 2026 večer (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–1991)
 
 Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – deník č. 1102–1969, asi 110 složek `badani/2026-11-30-*` až `badani/2026-12-05-*`. **Jejich průběžné zprávy z jednotlivých kol jsou beze změny přesunuty do [stav_kola_2026-11-30_az_2026-12-05.md](badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md).** Platný plán: [celkový plán](badani/2026-11-29-plan-celkovy/README.md); soupisy prověřeného: [audit téma 1](badani/2026-11-29-plan-celkovy/audit_tema1_maximilian.md), [audit téma 2](badani/2026-11-29-plan-celkovy/audit_tema2_nejstarsi_linie.md). Chybějící řádky deníku č. 1579–1586 byly doplněny podle složky kola (č. 1970).
 
@@ -29,7 +29,7 @@ Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – den�
 
 **Úklid 5. 12. 2026 (č. 1970):** výřezy a citace doplněny podle `tools/kontrola.py`; tabulka plánu zhuštěna, plné znění průběhu jednotlivých kroků přesunuto do [historie plánu](badani/2026-11-29-plan-celkovy/historie.md); oprava čtení lístku 1744 (Kufstein).
 
-**Večer 5. 12. 2026:** katalog ÖStA k Hatzfeldovi 1749–1750 bez zmínky o komorních panstvích (č. 1974). eBadatelna, Hungaricana, Matriken Tirol, SLUB, BSB a ANNO nejdou číst skriptem (č. 1975). Pro T1-33, T1-42, T1-43, T2-4, T2-31, T2-27, T2-1b a T6-7 připravena zadání – seznam v [plánu](badani/2026-11-29-plan-celkovy/README.md#aktuální-pořadí-práce-5-12-2026-večer-po-kontrole-práce-pomocníků).
+**Večer 5. 12. 2026:** katalog ÖStA k Hatzfeldovi 1749–1750 bez zmínky o komorních panstvích (č. 1974). eBadatelna, Hungaricana, Matriken Tirol, SLUB, BSB a ANNO nejdou číst skriptem (č. 1975). Pro T1-33, T1-42, T1-43, T2-4, T2-31, T2-27, T2-1b a T6-7 připravena zadání – seznam v [plánu](badani/2026-11-29-plan-celkovy/README.md#aktuální-pořadí-práce-5-12-2026-večer-po-kontrole-práce-pomocníků). **List 1700 (T2-27, T2-1b, č. 1986–1991):** v Acta publica 1700 (AP Wrocław, sn. 412–506) opis listu není; repertář 177 má jen regesty; intimáty v ZA Opava nejsou digitalizované, opavský sněmovní protokol (inv. 1005) prošel jen u sněmů 11. 12. 1732 a 7. 1. 1733, bez Gillera; ÖStA beze změny. Fond 82/28 = Akta miasta Wrocławia. Další cíl: sněm 7. 9. 1734 s dopisem barona Gillera – [výsledek a 2. kolo](badani/2026-12-05-list-1700-acta-publica/README.md).
 
 ## ★ 30. 11. 2026 – stav po dni s pomocníky (č. 1074–1100)
 Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán je v [celkovém plánu](badani/2026-11-29-plan-celkovy/README.md), doplňky jsou v obou soupisech (audit_tema1, audit_tema2).
@@ -66,7 +66,7 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - Velké Albrechtice – Jacob Giller († před 1616, 5 nejmenovaných dětí z 1. manželství), Georg († před 1637), Hans (purkmistr 1639–1664); urbář 1696: Bartel, Hanß, Matses, George Gillerové.
   - [Úsudek] Christoph by věkem mohl být nejmenovaným dítětem Wentzla nebo Jacoba – **doklad v dosud prošlých pramenech není**.
 - **Bílovecko – prošlé knihy:** obě radotínské knihy, dědické splátky Velkých Albrechtic, urbáře 1606 a 1696, městské knihy (rejstříky). Opravy čtení: „Simon Giller“ = Feillner, smlouva fol. 162 = Hallisch. FamilySearch „Velké Albrechtice, land records“ = Město Albrechtice.
-- **Šlechtický list 1700** (Saalbuch CV s. 333) a spisy 1726/1732 nejsou online (č. 1035). Neprověřeno: Manuscriptorium, eBadatelna NA, katalog ZA Opava.
+- **Šlechtický list 1700** (Saalbuch CV s. 333) a spisy 1726/1732 nejsou online (č. 1035). Manuscriptorium a katalog ZA Opava prověřeny (č. 1108, 1989); v Acta publica 1700 opis není (č. 1986). Otevřený je opavský sněmovní protokol 1726–1736 (inv. 1005).
 - **Otevřené kroky (online):** T2-17 (Moravský Beroun, Hans Gilgs), T2-4 (sirotčí knihy kolem Bílčic), T2-5 (Dvorce 1656–1665), T2-3, T2-21, T2-1b (Manuscriptorium, eBadatelna NA, katalog ZA Opava k listu 1700 a intimaci 1732). T2-11 (Brno) čeká na přístup (Acta Publica blokuje).
 
 **Pro ChatGPT a jiné pomocníky:** zápis do repozitáře se řídí souborem `pokyny_zapis_zjisteni.md` (odkaz i v `AGENTS.md`).

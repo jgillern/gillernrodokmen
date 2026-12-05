@@ -902,3 +902,12 @@ Znění řádku T6-7 před zápisem výsledku 1. kola zadání (č. 1978–1981)
 Znění řádku T1-43 před zápisem výsledku 1. kola zadání (č. 1982–1985):
 
 | T1-43 | **Kovanický Josef z 10. 3. 1746 (nemanželský syn Johanny Hlavsové).** Najít jeho další doklady: kovanické pohřby po srpnu 1761 souvisle, soupisy poddaných statku Kovanice po roce 1745, biřmování, odchod z poddanství; ověřit, zda manžel Kateřiny (1778, „syn ovčáka“) není týž Josef. | 1 | otevřená | velký | eBadatelna SOA Praha | Opus | Rozpracováno (č. 1343–1366, 1973). Křest 1746 a pohřeb Johanny 1781 přečteny, oddavky Kovanice 01–02 (1757–1784) bez Josefa. eBadatelna skriptu odmítá (č. 1975). [Zadání](../../../zadani_lokalni_kovanice_josef_1746.md) · [Kovanice](../2026-12-03-kovanice-josef-hampel/README.md) |
+
+## T2-27 a T2-1b průběh do 5. 12. 2026 večer
+
+Znění řádků T2-1b a T2-27 před zápisem výsledku 1. kola zadání (č. 1986–1991):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T2-1b | **Intimát vratislavského Oberamtu z 1. 10. 1732** (Karel Josef, „děd sloužil ve švédské válce“) – je fond intimátů (Faszikel I–XIII, ZA Opava) digitalizován? Jen katalog, ručně | 2, 3b | nízká | velký | ZA Opava (katalog – ručně) | Jan ručně / Sonnet | rozpracováno (Porta Fontium, Monasterium, Manuscriptorium negativní č. 1108; zbývá katalog ZA Opava) [Zadání](../../../zadani_lokalni_list_1700_acta_publica.md) |
+| T2-27 | **Cerroni a vojenská služba.** Ověřit konkrétní předlohy ÖStA RAA 143.33–35, opis 1700 a odůvodnění 1726/1764. Jmenovitě ověřit Wrbnu u Bruntálu a nezávisle hejtmana ze Špilberku 1637. | 2 | otevřená | velký | ÖStA, NA, ZA Opava, GStA | Sol | Ověřeny rukopis a katalogy, Mülverstedt s. 82 a tab. 69, repertář AP Wrocław 82/28/0/1/177 sn. 32, 47 a 50 (povýšení 1700, 1726, 1732), Acta publica 1700 sn. 433–440. Dál: sn. 441–459 a další podzimní oddíly podle datace, úplné předlohy, říjnový intimát odděleně v III F/G; pro 1637 HKR HR kart. 58 a FHKA GB 336 (zatím bez obrazů). [Zadání](../../../zadani_lokalni_list_1700_acta_publica.md) · [Výsledek](../2026-12-04-christoph-puvod-glier-hampel/README.md#šlechtický-list-z-roku-1700-nová-četba-ve-vratislavi) · [průběh](historie.md#průběh-otevřených-kroků-do-5-12-2026-přesunuto-z-tabulky-plánu-5-12-2026) |

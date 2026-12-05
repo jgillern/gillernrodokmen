@@ -768,3 +768,10 @@ U Raczeka na obraze s. 81 ověřena spojitost Bedřicha z Lambsdorfu, dědičné
 ### Doplněk 5. 12. 2026 večer (souhrn neprověřených rozsahů)
 - **Bílčice sign. 5933 (DGS 007253597):** jmenné pasáže dosud jen W62–63, W67, W74, W83 a W93–W158; W4–W92 jen nadpisy. **Medlice inv. 26 (DGS 007254241):** čteny sn. 3–5, 27–33, 35–46, 64, 92–106; sn. 47–91 kromě 64 nečteny. **Leskovec Br VI 2:** čteny jen křty sn. 12–15, oddavky a pohřby ne. Vše připraveno v [zadání](../../../zadani_lokalni_bilcice_medlice_leskovec.md).
 - **Acta publica AP Wrocław 82/28/0/1/130:** čteny sn. 412–440, dál sn. 441 a podzimní oddíly 1700; repertáře 1726 a 1732 neprověřeny. [Zadání](../../../zadani_lokalni_list_1700_acta_publica.md).
+
+### Doplněk 5. 12. 2026 večer (č. 1986–1991, list 1700 a odůvodnění 1726/1732)
+- **AP Wrocław 82/28/0/1/130 (Acta publica 1700):** dočteno sn. 412–506 do konce svazku, opis listu 1700 v prošlém rozsahu není. Nečteno sn. 1–411 (svazek není řazen přísně chronologicky). **Oprava:** fond 82/28 je Akta miasta Wrocławia, ne vrchní úřad (č. 1991); týká se i repertáře 82/28/0/1/177 výše.
+- **Repertář 82/28/0/1/177:** jen regesty bez folií; u 1726 měsíc nejistý (březen/květen), u 1732 dvě slova před jmény nepřečtena.
+- **Acta publica 1732 (82/28/0/1/161):** sn. 76–101 (X – poč. XII/1732) bez Gillerna; koncový rejstřík čten jen u června a října (č. 1286). Nečteno sn. 9–75 a rejstřík VII–IX.
+- **ZA Opava NAD 1:** intimáty vrchního úřadu nedigitalizovány (katalog). **Inv. 1005 sněmovní protokol 1726–1736:** čteny jen sn. 200–212 (sněmy 11. 12. 1732 a 7. 1. 1733), bez Gillera. Nečteno sn. 1–199 a 213–320, mezi nimi sněm 7. 9. 1734 s dopisem „barona Gillera“ (Kürschner). Kniha památní inv. 824 a soupis inkolátů inv. 143 neprověřeny.
+- **ÖStA RAA 143.33 a 143.35:** stav 5. 12. beze změny (č. 1990). Vše připraveno v [zadání 2. kola](../../../zadani_lokalni_list_1700_acta_publica_kolo2.md).

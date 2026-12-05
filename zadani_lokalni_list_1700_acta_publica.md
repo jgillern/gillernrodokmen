@@ -23,7 +23,7 @@ Pravidla:
 
 ## Úkoly (v tomto pořadí)
 1. **AP Wrocław, 82/28/0/1/130, sn. 441–459** a dále podle datace až do konce roku 1700: u každého aktu záhlaví, datum a jména. Hledej **Giller**, „Adelstand“, „Ritterstand“, „Christoph Heinrich“, „Friedrich Wilhelm“. Pokud opis najdeš, **přepiš celý text** (hlavně pasáže o předcích, službě a původu).
-2. **Szukaj w Archiwach, AP Wrocław, fond 82/28 (Oberamt):** vyhledej svazky Acta publica nebo kopiáře pro roky **1726** a **1732** a pro nich **repertáře**. Najdi zápis k Gillerům (Karl Joseph, Johann Karl Joseph) a přečti odůvodnění. Zapiš signaturu, snímek a přepis.
+2. **Szukaj w Archiwach, AP Wrocław, fond 82/28:** (oprava 5. 12.: fond 82/28 jsou Akta miasta Wrocławia, ne Oberamt) vyhledej svazky Acta publica nebo kopiáře pro roky **1726** a **1732** a pro nich **repertáře**. Najdi zápis k Gillerům (Karl Joseph, Johann Karl Joseph) a přečti odůvodnění. Zapiš signaturu, snímek a přepis.
 3. **ZA Opava – jen katalog** (pokud tam nikdo jiný nepracuje): zjisti, zda je fond **intimátů vratislavského vrchního úřadu** (Faszikel I–XIII, část III F/G) nebo zemský úřad s intimátem z **1. 10. 1732** digitalizován. Zapiš název fondu, inventář a odkaz.
 4. **ÖStA archivinformationssystem.at:** jen ověř, zda u **RAA 143.33** a **RAA 143.35** přibyla digitální kopie (ikona Digitalisat). Pokud ano, najdi stranu s opisem listu 1700.
 

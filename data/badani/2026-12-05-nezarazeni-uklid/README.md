@@ -45,7 +45,7 @@ Nic z toho zatím není provedeno. Každý bod potřebuje doklad, nebo Janovo ro
 | H | Sophie von König, rozená von Gillern (× 1818 Lehnice) = jedna z dcer Friedricha Wilhelma (1797 nebo 1798) | Dcera nejmenovaného majora von Gillern v Lehnici. | Obě kandidátky nesou jméno Sophie. | Oddací zápis 1818 se jmény rodičů. |
 | I | Paní von Woysciechowsky rozená von Gillern (Otmuchov 1820, Simsdorf u Zülz 1824) = dcera Carla Josepha a Antonie von Nerlich (Maria Ernestina * 1788 nebo Maria Henriette * 1791) | [úsudek] Titul, doba a místa: Antonie pocházela z Reisewitz u Otmuchova, rodiče žili v Ober-Glogau (otec † 1824, matka † 1830), nedaleko Zülz. Doplněno večer 5. 12. (č. 1980). | Přímý doklad chybí. | Sňatek s kapitánem Woysciechowským se jmény rodičů; úmrtní oznámení rodičů podepsaná dětmi. [Výsledek](../2026-12-05-rosnochau-joseph-1790/README.md) |
 
-**Kdo na kandidátech pracuje (5. 12. 2026 večer):** F a I – krok T6-7, [2. kolo](../../../zadani_lokalni_rosnochau_joseph_kolo2.md); B – čeká na Janovo rozhodnutí (přímý doklad je na FamilySearch jen ve středisku); A, C, D, E, G a H – [zadání 1. kola](../../../zadani_lokalni_nezarazeni_kolo1.md).
+**Kdo na kandidátech pracuje (5. 12. 2026 noc):** F a I – krok T6-7, 2. kolo hotovo (č. 2009–2013, [výsledek](../2026-12-05-rosnochau-joseph-kolo2/README.md): úmrtní oznámení Antonie 1830 podepsal syn, pobočník střelců, bez jmen sourozenců), [3. kolo](../../../zadani_lokalni_rosnochau_joseph_kolo3.md); B – čeká na Janovo rozhodnutí (přímý doklad je na FamilySearch jen ve středisku); A, C, D, E, G a H – [zadání 1. kola](../../../zadani_lokalni_nezarazeni_kolo1.md).
 
 ## Pravidla pro další zápisy
 

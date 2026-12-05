@@ -9363,5 +9363,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1830_ober_glogau_gillern_antonia_oznameni": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1825_simsdorf_woyciechowsky_syn_tisk": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1820_breslau_gillern_strelci_podporucik": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

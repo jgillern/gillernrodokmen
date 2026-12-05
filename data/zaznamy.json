@@ -8563,5 +8563,38 @@
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-F79R",
   "pozn": "Podle čtení pomocníka je týž rychtář o den dřív česky „Lorenz Borž (?) rychtář“ (19. 10. 1635, f. 41r, sn. W39, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94K-FQGK) a roku 1642 „Lorencze Bartsche Rychtáře“ (f. 5r, sn. W3, https://www.familysearch.org/ark:/61903/3:1:3QS7-894K-F74X). Výřez W86 ověřen v cloudu, W39 a W3 jen podle pomocníka. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-bilcice-medlice-leskovec).",
   "klic": "j_1635_bilcice_bartsch_lorentz_rychtar"
+ },
+ {
+  "svazek": "tisk_schlesische_zeitung_1830_252",
+  "druh": "Z",
+  "datum": "18. 10. 1830",
+  "nazev": "Úmrtní oznámení Antonie von Gillern rozené von Nerlich, podepsané jejím synem, pobočníkem 2. oddílu střelců",
+  "shrnuti": "Oznámení z Horního Hlohova (Ober-Glogau) z 20. 10. 1830: 18. října zemřela na stařeckou slabost a naprosté vyčerpání „naše vroucně milovaná matka“ Antonia svobodná paní von Gillern rozená von Nerlich, v 72. roce života. Oznamuje to „jménem svých sourozenců“ baron von Gillern, poručík a pobočník 2. oddílu střelců. Křestní jméno syna ani jména sourozenců oznámení neuvádí.",
+  "strana": "s. 3824, sken 12 z 16, rubrika Todes-Anzeigen",
+  "odkaz": "https://polona.pl/item-view/c6f044c0-4b8c-4bdc-81dd-7a8218d625e5?page=11",
+  "pozn": "Doklad, že Antonie měla syna důstojníka a další děti, které roku 1830 žily. [úsudek] Funkci pobočníka 2. oddílu střelců zastával podle ročenky 1826 baron von Gillern, v datech pravděpodobně Dominikus (j_1826_breslau_gillern_strelci_pobocnik). Joseph byl roku 1819 statkářem v Horních Marklovicích a Carl (* 1793) je pravděpodobně kyrysník Carl Friedrich Wilhelm; ani jeden ale vyloučen není. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-rosnochau-joseph-kolo2), výřez ověřen v cloudu.",
+  "klic": "z_1830_ober_glogau_gillern_antonia_oznameni"
+ },
+ {
+  "svazek": "tisk_provinzialblaetter_1825_02",
+  "druh": "Z",
+  "datum": "15. 2. 1825",
+  "nazev": "Úmrtí jediného syna kapitána von Woyciechowsky v Simsdorfu u Zülz",
+  "shrnuti": "V rubrice úmrtí za únor 1825: „D. 15. zu Simsdorf b. Zültz des Capit. v. d. A. v. Woyciechowsky einziger S., Zahnfieber u. Steckfluß, 3½ M.“ – 15. února v Simsdorfu u Zülz (dnes Biała) zemřel jediný syn kapitána ve výslužbě von Woyciechowsky, na horečku při prořezávání zubů a dušení, ve věku 3½ měsíce.",
+  "strana": "s. 189, PDF sn. 89; nadpis „Im Februar“ s. 186, PDF sn. 86",
+  "odkaz": "https://sbc.org.pl/Content/21677/PDF/i4002-1825-02-0001.pdf#page=89",
+  "pozn": "Věk odpovídá synovi narozenému 29. 10. 1824 v Simsdorfu (n_1824_simsdorf_woyciechowsky_gillern_syn_tisk). V této rubrice stojí den na začátku skupiny („D. 15. zu …“, další skupina „D. 16.“). Jméno dítěte ani matky tisk neuvádí. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-rosnochau-joseph-kolo2), Claude ověřil z PDF a pořídil výřez (nahoře nadpis měsíce ze s. 186).",
+  "klic": "z_1825_simsdorf_woyciechowsky_syn_tisk"
+ },
+ {
+  "svazek": "sbc_rang_preussen_1820",
+  "druh": "J",
+  "datum": "1820",
+  "nazev": "Baron von Gillern jako podporučík 1. slezského praporu střelců ve Vratislavi",
+  "shrnuti": "Ročenka pruské armády 1820 uvádí u 1. slezského praporu střelců (1stes Schützen-Bataillon (Schlesisch.), Vratislav, velitel major baron von Keller) mezi podporučíky „Bar. v. Gillern.“, bez řádu. V oddílu odchodů (Abgang) téhož praporu Gillern není.",
+  "strana": "s. 115, PDF sn. 179",
+  "odkaz": "https://www.sbc.org.pl/dlibra/publication/389487/edition/367109",
+  "pozn": "Křestní jméno ročenka neuvádí. [úsudek] Pravděpodobně týž důstojník jako podporučík u vratislavských střelců 1821, pobočník 2. oddílu střelců 1826 a pisatel úmrtního oznámení Antonie von Gillern 1830; v datech je kandidátem Dominikus. Našel pomocník 5. 12. 2026 (data/badani/2026-12-05-rosnochau-joseph-kolo2), výřez ověřen v cloudu.",
+  "klic": "j_1820_breslau_gillern_strelci_podporucik"
  }
 ]

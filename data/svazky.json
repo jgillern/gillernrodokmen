@@ -2958,5 +2958,26 @@
   "svazek": "Schlesische Provinzialblätter, 1824-11 (Bd. 80, 11. Stück)",
   "popis": "Rodinné zprávy, Geburten, Im October, Söhne: s. 499 (PDF sn. 93) a s. 500 (PDF sn. 94).",
   "url": "https://sbc.org.pl/Content/22232/PDF/i4002-1824-11-0001.pdf"
+ },
+ "tisk_schlesische_zeitung_1830_252": {
+  "archiv": "Biblioteka Jagiellońska, Privilegirte Schlesische Zeitung",
+  "portal": "Polona",
+  "svazek": "Privilegirte Schlesische Zeitung, 1830, č. 252 (27. 10. 1830) s přílohou",
+  "popis": "Rodinná oznámení na s. 3824, sken 12 z 16.",
+  "url": "https://polona.pl/item-view/c6f044c0-4b8c-4bdc-81dd-7a8218d625e5?page=11"
+ },
+ "tisk_provinzialblaetter_1825_02": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, sv. 81, 2. číslo, únor 1825",
+  "popis": "Úmrtí: rubrika Todesfälle od s. 182 (PDF sn. 82), oddíl „Im Februar“ s. 186 (PDF sn. 86), s. 189 (PDF sn. 89).",
+  "url": "https://sbc.org.pl/Content/21677/PDF/i4002-1825-02-0001.pdf"
+ },
+ "sbc_rang_preussen_1820": {
+  "archiv": "Śląska Biblioteka Cyfrowa, objekt 389487",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1820",
+  "popis": "Exemplář s rukopisnými poznámkami a proloženými listy. 4. pěší pluk s. 70 (PDF 100), 1. slezský prapor střelců s. 115 (PDF 179), 1. kyrysnický pluk s. 122 (PDF 190), 7. kyrysnický pluk s. 126 (PDF 196).",
+  "url": "https://www.sbc.org.pl/dlibra/publication/389487/edition/367109"
  }
 }

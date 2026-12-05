@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Korzeńsko 1737–1738 a oddavky do 1742 (č. 1953–1957)
+
+- **Josef.** Obě řady D 0511 pro roky 1737–1738 v čitelných jménech bez hledaného křtu. Červenec a srpen 1737 výslovně prázdné, další poškozené strany popsané.
+- **Sňatek Maximiliána a Johanny.** Otevřeny korzeńské oddavky a přečteny obě řady 1732–1742 bez páru v čitelných jménech. Radziądz má přesný film 008021860 s oddavkami od 1736, obrazy dostupné ve středisku či přidružené knihovně.
+- **Lesní správa.** Franz Krumbholtz přímo lesním písařem už v roce 1736. Oddavky prokázaly, že Franz Anton Laube byl synem vrchního fořta Andrease. Při svatbě 1739 i v červenci 1742 je Franz Anton lesním písařem. Příslušníkům lesnického okruhu přibyly dvě oddavky a dva pohřby. [Zpráva s přepisy a výřezy](badani/2026-12-05-korzensko-1737-1738-a-oddavky/README.md)
+
 ## ★ 5. 12. 2026 – Korzeńsko, obě řady křtů 1743–1750 (č. 1948–1952)
 
 - **Maria Victoria Gillerová.** Tři kmotrovství s lesníkem Franzem Antonem Laubem v letech 1743, 1745 a 1746. Prostřední zápis výslovně dokládá rodné i manželské jméno.

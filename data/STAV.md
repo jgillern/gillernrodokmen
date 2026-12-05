@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Rüfferovi, dvě Johanny a Kolín A VI (č. 1825–1839)
+
+- **Maximilián.** Zeller s. 104–105 dokládá bratra a sestru z rodu Rüfferů ve Volově a Stínavě. K Antonii z Rettkau je nově konkrétní Salbuch 129 fol. 621v a stopa z roku 1731. Držbu Starého Volova zkusit přes dohledaný Wredeho svazek a daňový soupis 82/316/0/6/87. Cerhovice 02 jmenuje roku 1754 císařského fořtmistra Fridricha Kryštofa Štampacha, s novými přesnými paralelami k lesní agendě roku 1753.
+- **Johanna.** V křtu dcery Johanna Georga z roku 1724 nově přečteni Scholtz, Petzoldová a Hausnerová. Stejný okruh je doložen u Bernhardových dětí i u tří Gillerů. Sňatek zůstává otevřený. Pro Lubiąż určen vydaný rejstřík katolických klášterních oddavek 1701–1815.
+- **Josef.** Kolín 07 potvrzena jako A VI, předloha neúplného opisu. Na nově čtené dvojstraně 1787 bez shody. Pro býchorskou stížnost 1783 katalogově ověřena digitální řada rejstříků Státní rady. [Prameny, výřezy a další kroky](badani/2026-12-05-ruffer-lubiaz-a-kolin/README.md)
+
 ## ★ 5. 12. 2026 – Gorkau, Ruda Guzowska a Lehnice (č. 1820–1824)
 
 - **Rettkau.** „Gorkau 1745“ je u Karla Josefa v části pro narození ženicha. Rozlišeny tři možnosti. Nejsilnější místní rodová shoda je Górka Wąsoska u Herrnstadtu, kde už byly katolické křty 1744–1749 čteny bez Gillera. U Gorkau pod Ślężou je přesný DGS 008021203 dostupný ve středisku.

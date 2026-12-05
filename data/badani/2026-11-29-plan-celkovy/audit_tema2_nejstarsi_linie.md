@@ -764,3 +764,7 @@ U Raczeka na obraze s. 81 ověřena spojitost Bedřicha z Lambsdorfu, dědičné
 ### Doplněk 5. 12. 2026 – kontrola po pomocnících (č. 1970, 1973)
 - **Drothütten:** Firle držitelem 1652 a ve výpisu urbáře 1664, Friedrich Giller na Drothütten 1677, prodej Christophem 22. 6. 1680. Christoph tedy usedlost nabyl po Firlovi, po roce 1652 (pravděpodobně po 1664). Nabývací zápis zatím nenalezen.
 - **Jmenovci v okolí** (Glierovi v Medlicích 1636–1691, Gellertovi v Moravici 1688–1706, Christoph Gilgs ve Šternberku 1650) jsou nově vedeni jako boční záznam u Christopha; vztah k rychtáři není doložen.
+
+### Doplněk 5. 12. 2026 večer (souhrn neprověřených rozsahů)
+- **Bílčice sign. 5933 (DGS 007253597):** jmenné pasáže dosud jen W62–63, W67, W74, W83 a W93–W158; W4–W92 jen nadpisy. **Medlice inv. 26 (DGS 007254241):** čteny sn. 3–5, 27–33, 35–46, 64, 92–106; sn. 47–91 kromě 64 nečteny. **Leskovec Br VI 2:** čteny jen křty sn. 12–15, oddavky a pohřby ne. Vše připraveno v [zadání](../../../zadani_lokalni_bilcice_medlice_leskovec.md).
+- **Acta publica AP Wrocław 82/28/0/1/130:** čteny sn. 412–440, dál sn. 441 a podzimní oddíly 1700; repertáře 1726 a 1732 neprověřeny. [Zadání](../../../zadani_lokalni_list_1700_acta_publica.md).

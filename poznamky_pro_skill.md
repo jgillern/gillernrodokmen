@@ -133,3 +133,10 @@ Pomocníci dostávají od actapublica.eu „Sorry, you have been blocked“ (Clo
 
 ## 5. 12. 2026 – `tools/ramecek.py` přeuloží celý `data/zvyrazneni.json`
 Soubor má v repozitáři smíšené odsazení (začátek 2 mezery, novější část 1 mezera – zřejmě ho přeuložil jiný nástroj). `ramecek.py` ukládá celý soubor znovu s `indent=1`, takže i jeden nový rámeček vyrobí diff přes 12 000 řádků. Při kontrole 5. 12. jsem nové rámečky připsal textově na konec souboru. Návrh: sjednotit odsazení v souboru jednou provždy a v nástroji ukládat stejně (nebo připisovat jen nové položky).
+
+## 5. 12. 2026 – které weby nejdou z cloudu číst skriptem (stav k večeru)
+- **eBadatelna SOA Praha** a **Hungaricana** vrátily `slusne.py` hned u prvního dotazu 403 (brzda zastavila na 30 min). Matriky a rejstříky HKR proto patří do zadání pro Janův prohlížeč.
+- **Matriken Tirol** (matriken.tirol.gv.at) má v robots.txt zákaz pro cestu `/view` (snímky). Katalog jde číst, snímky ne.
+- **SLUB (sachsen.digital, digital.slub-dresden.de)** a **BSB (digitale-sammlungen.de)** mají ochranu Anubis (výpočetní výzva v prohlížeči) a v robots.txt zákaz pro ClaudeBot. Neobcházet; tištěné adresáře číst přes pomocníka v prohlížeči.
+- **ANNO (anno.onb.ac.at)** ukončilo spojení (reset) už u první stránky.
+- **ÖStA Archivinformationssystem** jde číst ručně přes Playwright jako „Claude-User“, po jednom dotazu (pole `#ctl00_cphMainArea_txtMitAllenWoertern`, tlačítko `#ctl00_cphMainArea_cmdSuchen`). Návrh: přidat do `slusne.py` seznam „jen prohlížeč“ i pro Matriken Tirol, SLUB a BSB, aby se na ně skript nepokoušel.

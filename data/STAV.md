@@ -3,7 +3,7 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
-## ★ Stav k 5. 12. 2026 (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–1970)
+## ★ Stav k 5. 12. 2026 večer (po kontrole práce pomocníků 30. 11.–5. 12., deník č. 1102–1977)
 
 Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – deník č. 1102–1969, asi 110 složek `badani/2026-11-30-*` až `badani/2026-12-05-*`. **Jejich průběžné zprávy z jednotlivých kol jsou beze změny přesunuty do [stav_kola_2026-11-30_az_2026-12-05.md](badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md).** Platný plán: [celkový plán](badani/2026-11-29-plan-celkovy/README.md); soupisy prověřeného: [audit téma 1](badani/2026-11-29-plan-celkovy/audit_tema1_maximilian.md), [audit téma 2](badani/2026-11-29-plan-celkovy/audit_tema2_nejstarsi_linie.md). Chybějící řádky deníku č. 1579–1586 byly doplněny podle složky kola (č. 1970).
 
@@ -25,7 +25,11 @@ Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – den�
 
 **Boční linie (doplněno 1.–5. 12.):** Dvorce (fundace Franze Xavera 1772, Augustin Giller, Scholzerovi), pruští Gillernové (Rettkau, Kulmikau, Lehnice, Gandau, Wetzlar), Rudolf Gillern z Rybnika a polští potomci (Radomsko, Varšava).
 
+**Zatím nezařazení (č. 1976):** skupina vzrostla z 5 osob (21. 11.) na 81 osob. Na stránce rodu Gillernů je rozdělena do 7 skupin podle místa: Žmigród; Grębocice; Rettkau, Kulmikau a Horní Slezsko; Lehnice, Vratislav a Kladsko; Goldberg a Štětín; Rybnik, Poznaň a Království polské; Čechy, Morava, Uhry a Vídeň. Kandidáti na sloučení A–H a pravidla pro další zápisy: [úklid](badani/2026-12-05-nezarazeni-uklid/README.md). Nic nesloučeno. **[Úsudek]** Baron Joseph von Gillern z Rosnochau (× 1818) je pravděpodobně Josephus Antonius * 1790, syn Carla Josepha z hlavního stromu (č. 1977, krok T6-7).
+
 **Úklid 5. 12. 2026 (č. 1970):** výřezy a citace doplněny podle `tools/kontrola.py`; tabulka plánu zhuštěna, plné znění průběhu jednotlivých kroků přesunuto do [historie plánu](badani/2026-11-29-plan-celkovy/historie.md); oprava čtení lístku 1744 (Kufstein).
+
+**Večer 5. 12. 2026:** katalog ÖStA k Hatzfeldovi 1749–1750 bez zmínky o komorních panstvích (č. 1974). eBadatelna, Hungaricana, Matriken Tirol, SLUB, BSB a ANNO nejdou číst skriptem (č. 1975). Pro T1-33, T1-42, T1-43, T2-4, T2-31, T2-27, T2-1b a T6-7 připravena zadání – seznam v [plánu](badani/2026-11-29-plan-celkovy/README.md#aktuální-pořadí-práce-5-12-2026-večer-po-kontrole-práce-pomocníků).
 
 ## ★ 30. 11. 2026 – stav po dni s pomocníky (č. 1074–1100)
 Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán je v [celkovém plánu](badani/2026-11-29-plan-celkovy/README.md), doplňky jsou v obou soupisech (audit_tema1, audit_tema2).

@@ -1,0 +1,53 @@
+# Skupina „Zatím nezařazení“ – rozdělení a postup pročišťování (5. 12. 2026)
+
+Claude, kontrola po pomocnících (deník č. 1976–1977). Mění se jen způsob zobrazení na stránce rodu Gillernů. Nová tvrzení o příbuzenství se do stromu nepřidávají, s výjimkou domněnky v bodě F níže, která je označena [úsudek].
+
+## Jak skupina rostla
+
+| Datum (stav dat) | Uzlů nejvyšší úrovně | Osob celkem |
+|---|---|---|
+| 21. 11. 2026 | 5 | 5 |
+| 2. 12. 2026 | 5 | 9 |
+| 3. 12. 2026 večer | 16 | 26 |
+| 4. 12. 2026 večer | 22 | 66 |
+| 5. 12. 2026 (před úklidem) | 25 | 72 |
+| 5. 12. 2026 (po úklidu) | 32 v 7 skupinách | 81 |
+
+Růst 3.–5. 12. pochází hlavně ze slezských a polských nálezů pomocníků (Žmigród, Grębocice, Rettkau, Lehnice, Rybnik a potomci v Království polském). Devět osob mělo vlastní profil, ale ve stromu vidět nebyly: Maria Victoria Thalerová, Gottfried Giller, Sophie von König, Caroline Auguste Arnoldová s dcerou Clarou, paní von Woyciechowsky, Veit Giller, Ursula Gillerová a trnavští poštmistři. Nyní jsou zařazeny do příslušných skupin.
+
+## Nové členění (data: `data/rod_gillernu.json` → `rodokmen.casti`)
+
+| Skupina | Uzlů / osob | Co spojuje |
+|---|---|---|
+| Žmigród (Trachenberg), 1721–1747 | 4 / 7 | Vratislavský syndik a Gillerové ve službě Hatzfeldů. Otevřené je, zda jde o dva, nebo tři Constantiny. |
+| Grębocice u Hlohova, 1723–1734 | 4 / 7 | Selské domácnosti v jedné vsi. |
+| Rettkau, Kulmikau a Horní Slezsko, 1739–1825 | 5 / 13 | Svobodní páni z Rettkau a jejich pravděpodobní potomci. Překrývá se s větví Josepha Antona v hlavním stromu (viz A–F). |
+| Lehnice, Vratislav a Kladsko, 1715–1870 | 10 / 18 | Pruští důstojníci, úředníci a měšťané. Carl Friedrich Wilhelm je zobrazen jako pravděpodobný syn Friedricha Wilhelma, jak už uvádí jeho profil. Clara je zobrazena jako pravděpodobná dcera Caroline Auguste, jak uvádí její profil. |
+| Goldberg a Štětín, 1827–1944 | 1 / 6 | Oswaldova rodina. Gotha 1884 uvádí původ od Kristiána z Koryčan, dvě generace chybějí. |
+| Rybnik, Poznaň a Království polské, 1805–1921 | 2 / 24 | Rodina Jana Gillern a Rudolpha. Malíř Joseph Eduard. |
+| Čechy, Morava, Uhry a Vídeň, 1635–1971 | 6 / 6 | Jednotlivci a rodiny v habsburských zemích mimo naši linii. |
+
+Současně doplněn odkaz z uzlu rychtáře Christopha v hlavním stromu na jeho profil (`christoph_kuncice`). Dosud vedl jen z textů jiných profilů.
+
+## Kandidáti na sloučení nebo přesun do hlavního stromu
+
+Nic z toho zatím není provedeno. Každý bod potřebuje doklad, nebo Janovo rozhodnutí přesunout osobu do hlavního stromu s vazbou „pravděpodobně“.
+
+| | Kdo | Pro | Proti nebo chybí | Rozhodující doklad |
+|---|---|---|---|---|
+| A | Franz Joseph z rettkauských křtů 1750–1754 = Joseph Anton (* 1710, hlavní strom) | Jeden z pěti křtů jmenuje otce jen „Joseph“. Joseph Anton je na Rettkau doložen 1751 a 1752. Rejstřík sňatku 1785 jmenuje otce Carla Josepha „Joseph Anton“. | Tři křty píší „Franz Joseph“. Soupis statků uvádí Josephu Antonovi rok narození 1720. | Lenní nebo pozůstalostní spis Rettkau; oddavky s Osteschau (před 6. 2. 1748). |
+| B | Carl Joseph pokřtěný v Rettkau 21. 3. 1751 = Carl Joseph z hlavního stromu († 14. 4. 1824 Ober-Glogau, 73 let) | Věk při úmrtí odpovídá roku 1751. Baron Johann z Kulmikau (pokřtěn v Rettkau 1752) kmotroval jeho dětem v letech 1790 a 1793. | Indexové karty oddavek 1785 uvádějí 40 let a „Gorkau 1745“. | Obraz oddavek Groß Karlowitz 26. 4. 1785 (FamilySearch DGS 004124424, omezený přístup); úmrtní zápis 1824. |
+| C | Abatyše Dominika (* 1739 Rettkau), dcera „mladšího barona“ Josepha × Maria Antonia von Rüffer = dcera Josepha Antona | Obě rodiny drží Rettkau. „Mladší baron“ odlišuje syna od otce Johanna Christopha. | Přímý doklad chybí. | Oddavky Joseph × Rüffer (před srpnem 1737), lenní přechod Rettkau. |
+| D | Johanne Augustine (1790–1793) = dcera Johanna Christopha z Kulmikau | Úmrtní zpráva ji uvádí jako nejmladší dceru barona z Kulmikau. | Otcova jména zpráva neuvádí. | Pohřební zápis 1793 (Kulmikau, Stínava). |
+| E | Baron Johann Christoph v Kladsku 1778 (× Johanna Wihanin) = Johann Christoph z Kulmikau (* 1752) | Stejné jméno a titul. Lehnická akademie vede Johanna v letech 1766–1769 u Kleistova husarského pluku. Jméno Wihanová je i v kladské posádkové matrice. | Rejstřík bez obrazu (film katolické farnosti města Kladska). | Kladský křest 13.–15. 8. 1778 v originále; Johannovy oddavky. |
+| F | Baron Joseph von Gillern z Rosnochau (× 30. 6. 1818) = Josephus Antonius * 15. 8. 1790 Polnisch Gandau (hlavní strom, syn Carla Josepha) | [úsudek] Jméno, titul, věk 27 let (poručík). Otec Carl Joseph zemřel 1824 v Ober-Glogau, Rosnochau (Rozkochów) leží u Głogówku. | Přímý doklad chybí. Dosud nikdo obě osoby nesrovnal. | Oddací zápis 1818 se jmény rodičů; pruské armádní seznamy 1815–1818; pozůstalost Carla Josepha 1824 (AP Opole 45/1519/0/13.2). |
+| G | Constantin Leopold ml. (1721–1724) = Leopold Constantin Güller (1743, 1747) | Profil uvádí pravděpodobnou totožnost (shodná jména, manželka rozená Poppová či Joppová). | Doklad chybí. | Žmigródské pohřby a oddavky, účty akcízu 1736–1740 (AP Wrocław). |
+| H | Sophie von König, rozená von Gillern (× 1818 Lehnice) = jedna z dcer Friedricha Wilhelma (1797 nebo 1798) | Dcera nejmenovaného majora von Gillern v Lehnici. | Obě kandidátky nesou jméno Sophie. | Oddací zápis 1818 se jmény rodičů. |
+
+## Pravidla pro další zápisy
+
+1. Novou osobu z místa, pro které skupina existuje, zařaď do této skupiny. Novou skupinu zakládej jen pro nové místo nebo rodinu, nadpis drž ve tvaru „Zatím nezařazení – místo, roky“.
+2. Každá osoba ve stromu má mít profil s vyplněnou „vazbou“ (co víme o příbuzenství a co chybí). Profil bez uzlu ve stromu nenechávej.
+3. Pravděpodobný vztah zobrazuj vnořením s vazbou `prob` jen tehdy, když ho profil už výslovně uvádí.
+4. Přesun do hlavního stromu nebo sloučení dvou profilů až po dokladu (sloupec vpravo v tabulce) nebo na Janův pokyn. Druhý profil pak nemaž, ale napiš do něj, se kterým je totožný.
+5. Nic z této skupiny se neuzavírá ani neodkládá bez Janova pokynu.

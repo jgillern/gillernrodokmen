@@ -884,3 +884,9 @@ Cerroniho válečná stopa je otevřená v T2-27. Bílčice číst nejdřív v c
 [Zpráva s přepisy, mezemi a dalšími zkouškami, deník č. 1383–1395](../2026-12-03-volov-a-sternberske-smlouvy/README.md)
 
 K 4. 12. 2026 má téma 1 [aktualizované pořadí podle důkazní hodnoty](../2026-12-04-maximilian-johanna-josef/README.md#pořadí-práce). Největší potenciál mají přímé doklady o nástupu, Josefovy ohlášky či přihláška a dochované manželské spisy pro Stínavu.
+
+## T6-1 průběh do 5. 12. 2026
+
+Původní znění řádku T6-1 před přeformulováním na postupné pročišťování (5. 12. 2026 večer, č. 1976):
+
+| T6-1 | Zatím nezařazení – zbytek (nově doložen i *Veit Giller* 1635 Česká komora); trnavští poštmistři *Severin v. Gillern* (1740, 1745) a vdova *Anna Gertraud* (1748–1749) ověřeni z originálů Hoffinanz (č. 1118) | 6 | nízká | malý | – | – | trnavská část doložena (č. 1118), zbytek volitelné Č. 1554, 1558–1560. Nový okruh Arnold–Gillern ve Vratislavi a paní von Woyciechowsky rozená Gillern v Otmuchově. Vdova Eleonore Gillernová zůstává samostatný případ. [Doklady](../2026-12-04-lehnice-vratislav-marklowice/README.md) |

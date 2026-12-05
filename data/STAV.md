@@ -3,6 +3,12 @@
 Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený kontext) ho Claude čte jako první,
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
+## ★ 5. 12. 2026 – Rudolfovo rodiště v oddavkách (č. 1786–1790)
+
+- **Rudolph.** Ve Wiskitkách 1861 č. 28 je rodiště čteno „Polum (?)“ v Prusku. Pravděpodobným kandidátem je Połomia u Rybnika. Věky v obou oddavkách a zápisu 1853 dávají při přesných údajích interval 15. 10. 1805 až 18. 4. 1806. Křty má AAK pod 50/564, oddavky rodičů Jana a Joanny se mají hledat v 50/558.
+- **Rettkau.** Veřejné Wischütz D 1245 přechází z dubna do července 1755. Eleonořin pohřeb dál cílit na samostatnou řadu Krehlau nebo přesnou stranu indexu. U Carla Josepha vést srovnání ke skutečným oddavkám 1788 s. 189–190.
+- **Moritz.** Číslo 1 v Oswaldově křtu připojuje majora i poručíka Carla. V sousedních zápisech nebyla nalezena bezpečná paralela k použité zkratce. Zastoupení zůstává mezi možnými výklady. [Výsledek, výřez a rozsah](badani/2026-12-05-polum-a-rodice/README.md)
+
 ## ★ 5. 12. 2026 – Hans Giller a listina z dubna 1527 (č. 1783–1785)
 
 - **Waldshut.** Otevřen digitalizovaný opis Ferdinandova privilegia, Karlsruhe 21 Nr. 7714. V pasáži o závazcích a majetku jsou Gutjahr a další Hans s nejistým příjmením. Hans Giller zůstává po roce 1525 bez bezpečného dokladu.

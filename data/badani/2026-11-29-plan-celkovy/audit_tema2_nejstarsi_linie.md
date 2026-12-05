@@ -752,3 +752,7 @@ Gotha 1884 s. 276 uvádí u údajné Christophovy matky rodné příjmení *von 
 ### Doplněk 5. 12. 2026 (č. 1901–1904)
 
 Rolleder, tištěné s. 277–278, odděluje Hanse Haickewäldera, kupce z roku 1662, a jeho syna Christiana. Vdova po Christianovi Katharina Elisabeth, rozená Tyllin, předala rychtu roku 1692 Paulu Schlösserovi. Pro ztotožnění Marianny z oddavek roku 1692 s dcerou Mariny je rozhodující mateřský nebo sirotčí doklad k Hansově domácnosti. Citace „Mankendorfer Grdb. I, f. 50, 77, 83, 84“ v inv. 799 A23-9 zatím nepotvrzena. DGS 005441701 sn. 93–94 je u čísla 50 jiná usedlost, mezi sn. 145 a 147 skok z čísla 80 na číslo 85. [Zpráva a výřezy](../2026-12-05-haickewalderove-mankovice/README.md)
+
+### Doplněk 5. 12. 2026 (č. 1913–1916)
+
+V digitálním rejstříku Národního archivu NAD 184, pom. 000025/00, oddíl O, **s. 50 sn. 53**, ověřena „Opava – Krnov, finanční komise“ pod **O/173–174, sv. 6 + 7**. Zukalova s. 99 uvádí konkrétní Zuzanino podání z **1. 9. 1629** a Jiříka Vranínského jako dědice všeho jejího jmění. Jména dětí dosud neznáme. Tentýž tisk datuje Oldřišov od 1614. Pro Christophovo možné narození kolem 1606 je tedy třeba doložit starší pobyt Čamrů. Dříve určený protokol 1630 nelze ztotožnit s č. 2 na sn. 3 přílohy pomůcky 000022/00, kde je seznam dvorské kanceláře. Originály spisů zůstávají nečtené. [Výsledek](../2026-12-05-oldrisov-konfiskacni-komise/README.md)

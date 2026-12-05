@@ -8775,5 +8775,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1737_trachenberg_giller_constantin_kmotr": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1740_trachenberg_giller_franz_maximilian": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1740_trachenberg_giller_henricus_maximilian": {
+  "boxes": [
+   [
+    0.015,
+    0.035,
+    0.97,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

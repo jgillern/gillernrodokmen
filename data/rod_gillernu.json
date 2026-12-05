@@ -1111,6 +1111,23 @@
     }
   ],
   "profily": {
+    "johann_joseph_constantin_giller_trachenberg": {
+     "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
+     "krest": "Johann Joseph Constantin",
+     "roky": "doložený 1737–1740",
+     "stav": "doc",
+     "vazba": "Doložený ve slezském Trachenbergu. Příbuzenský vztah k Maximiliánovi z Krehlau je otevřený.",
+     "fakta": [
+      "13. 10. 1737 kmotroval Hedwize Klingeové v Trachenbergu. Je uveden celým jménem a jako výběrčí akcízu (Accis Einnehmer).",
+      "26. 10. 1740 byl v Trachenbergu pokřtěn jeho syn Frantz Maximilian. Otec je měšťan a císařsko-královský výběrčí akcízu, matka Eva Catharina rozená Joppová (?). Mezi kmotry je Maria Anna Elisabeth, dcera panského a hraběcího lesmistra rytíře Carla Friedricha von Rochscheid (?).",
+      "2. 11. 1740 je v Trachenbergu pohřben jeho osm dní starý syn pod jménem Henricus Maximilianus. Shoda otce, místa, druhého jména a času podporuje totožnost s dítětem pokřtěným 26. 10. První křestní jméno se liší."
+     ],
+     "zdroje": [
+      "n_1737_trachenberg_giller_constantin_kmotr",
+      "n_1740_trachenberg_giller_franz_maximilian",
+      "z_1740_trachenberg_giller_henricus_maximilian"
+     ]
+    },
     "oswald_goldberg": {
       "jmeno": "Oswald svobodný pán z Gillernů",
       "krest": "Friedrich Benno Alexander Wilhelm Oswald",
@@ -10679,6 +10696,13 @@
         "nadpis": "Zatím nezařazení",
         "text": null,
         "uzly": [
+          {
+            "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
+            "stav": "doc",
+            "roky": "doložený 1737–1740",
+            "pozn": "Měšťan a výběrčí akcízu. Při křtu jeho syna roku 1740 byla kmotrou dcera panského lesmistra.",
+            "profil": "johann_joseph_constantin_giller_trachenberg"
+          },
           {
             "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",
             "stav": "lit",

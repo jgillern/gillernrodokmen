@@ -10857,5 +10857,65 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1795_zimmermann_polnisch_gandau_gillern": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1787_zimmermann_culmikau_gillern_1785": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1839_zedlitz_supplement_gillern_rettkau_dominika": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1779_zimmermann_wuenschelburg_granatnici_gillern": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1787_zimmermann_gorkau_peiskern_gillern": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

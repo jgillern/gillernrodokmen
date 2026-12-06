@@ -9917,5 +9917,60 @@
   "svazek": "neue_berliner_musikzeitung_1871_11_29",
   "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/OOQD4AOIWL73RSHFR43S4XQ7ZGXOGR6H?query=Gillern&issuepage=2",
   "pozn": "Přečetl pomocník (T6-7, 9. kolo), výřez ověřil Claude. Den 20. 11. souhlasí s National-Zeitung 22. 11. („předevčírem“) a s rejstříkem berlínských knih zemřelých; životopisy uvádějí 19. 11."
+ },
+ {
+  "klic": "j_1795_zimmermann_polnisch_gandau_gillern",
+  "druh": "J",
+  "datum": "1795",
+  "nazev": "Polnisch Gandau: po rytmistrovi von Larisch baron von Gillern, nyní von Dankelmann (Zimmermann 1795)",
+  "shrnuti": "Zimmermannův místopis kraje Breslau (1795) uvádí: „Gandau, Polnisch- gehörte dem Rittmeister v. Larisch, nach ihm dem Baron v. Gillern und jezt dem Oberamtsrath v. Dankelmann“. K panství patří díl Jäschgüttel s katolickým kostelem a farou.",
+  "strana": "s. 176 (č. 46), sken 178",
+  "svazek": "zimmermann_beytraege_12",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10014535?page=178",
+  "pozn": "Přečetl pomocník (T6-1, 7. kolo), výřez ověřil Claude. Nezávisle potvrzuje pořadí majitelů Larisch – Gillern – Dankelmann známé z výzvy věřitelům 1786 a z oznámení o prodeji 1794."
+ },
+ {
+  "klic": "j_1787_zimmermann_culmikau_gillern_1785",
+  "druh": "J",
+  "datum": "1785",
+  "nazev": "Svobodný pán von Gillern koupil roku 1785 Kulmikau od zemského rady von Unruha (Zimmermann 1787)",
+  "shrnuti": "Zimmermannův místopis kraje Steinau (1787) uvádí u Culmikau: statek patřil dříve von Adelsdorfovi, pak baronovi von Peß a jeho dceři, ovdovělé plukovnici von Richardi, „aus deren Verlassenschaft es der Herr Landrath von Unruh erkaufte, von dem es der jezige Besitzer Freyherr v. Gillern 1785 an sich gebracht“.",
+  "strana": "s. 309 (č. 3), sken 313",
+  "svazek": "zimmermann_beytraege_7",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10014530?page=313",
+  "pozn": "Přečetl pomocník (T6-1, 7. kolo), výřez ověřil Claude. Křestní jméno kupce neuvedeno; [úsudek] jde o Johanna (Christopha), držitele Kulmikau do 1804. [domněnka] Prodávající rod Unruhů byl s Gillerny z Rettkau sešvagřen (sňatek Marie Anny Fridericy von Giller s Johannem Carlem von Unruh 1742)."
+ },
+ {
+  "klic": "j_1839_zedlitz_supplement_gillern_rettkau_dominika",
+  "druh": "J",
+  "datum": "1839",
+  "nazev": "Zedlitz-Neukirch, Supplement 1839: rodové statky Rettkau a díl Priedemost; Dominika svobodná paní von Gillern abatyší v Třebnici",
+  "shrnuti": "Doplňkový svazek šlechtického lexikonu (1839) k heslu Giller (Gillern) uvádí: „Alte Stammgüter des Hauses sind Rettkau und Antheil Priedemost. — Dominica Freiin v. G. war bis zu der im Jahre 1809/10 erfolgten Secularisation des fürstl. Stifts und Jungfrauen-Klosters des Cistercienser-Ordens zu Trebnitz in Schlesien Aebtissin und regierende Frau.“",
+  "strana": "s. 180",
+  "svazek": "zedlitz_adelslexicon_suppl_1839",
+  "odkaz": "https://books.google.com/books?id=GtkEAAAAIAAJ&pg=PA180",
+  "pozn": "Přečetl pomocník (T6-1, 7. kolo), výřez ověřil Claude. Tištěná příručka, ne prvopis; potvrzuje spojení Dominiky s rodem z Rettkau."
+ },
+ {
+  "klic": "j_1779_zimmermann_wuenschelburg_granatnici_gillern",
+  "druh": "J",
+  "datum": "X/1778 – 13. 1. 1779",
+  "nazev": "Granátnický prapor von Gillern v zimních ubikacích ve Wünschelburgu (Radków) 1778–1779",
+  "shrnuti": "Zimmermannův místopis hrabství Kladského (1789) uvádí v dějinách Wünschelburgu za války o bavorské dědictví, že 13. 1. 1779 do města vtáhla divize varaždínského pluku sv. Jiří, „nachdem das seit dem Monat October 1778 hier in Kantonirungsquartiren gestandene Grenadierbataillon v. Gillern einige Tage vorher abmarschirt war“.",
+  "strana": "s. 232, sken 236",
+  "svazek": "zimmermann_beytraege_9",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10014532?page=236",
+  "pozn": "Přečetl pomocník (T6-1, 7. kolo), výřez ověřil Claude. Navazuje na zářijovou zprávu 1778 o praporu mezi Reinerz a Lewinem. Velitelem granátnického praporu byl Ernst Heinrich, Maximiliánův mladší bratr."
+ },
+ {
+  "klic": "j_1787_zimmermann_gorkau_peiskern_gillern",
+  "druh": "J",
+  "datum": "1787",
+  "nazev": "Svobodný pán von Gillern držitelem Gorkau a Peiskern v kraji Wohlau (Zimmermann 1787)",
+  "shrnuti": "Zimmermannův místopis knížectví Wohlau (1787) uvádí u vsi Gorkau: „besaß der v. Wedell, nun hat es der Freyherr v. Gillern“ a u Peiskern: „Besitzer war 1570 ein gew. v. Cöln, 1602 Johann v. Cöln, nachher v. Niesemeuschel, jezt der Baron v. Gillern“. Křestní jméno majitele neuvádí.",
+  "strana": "s. 248 (Gorkau, č. 42) a s. 257 (Peiskern, č. 87); sken 252 a 261",
+  "svazek": "zimmermann_beytraege_7",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10014530?page=252",
+  "pozn": "Přečetl pomocník (T6-1, 7. kolo), výřez ověřil Claude. Výřez spojuje obě strany. [úsudek] Peiskern je místo, kde se Carlu Josephovi a Antonii rozené von Nerlich rodily děti od roku 1788, takže majitelem obou vsí byl nejspíš on. „Gorkau“ u jeho jména v rejstříku oddavek 1785 pak spíš označuje jeho statek než rodiště."
  }
 ]

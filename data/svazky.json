@@ -3518,5 +3518,33 @@
   "svazek": "Neue Berliner Musikzeitung, 29. 11. 1871",
   "popis": "Berlínská hudební kronika, s. 2.",
   "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/OOQD4AOIWL73RSHFR43S4XQ7ZGXOGR6H"
+ },
+ "zimmermann_beytraege_7": {
+  "archiv": "Bayerische Staatsbibliothek, Münchener DigitalisierungsZentrum",
+  "portal": "MDZ – Digitale Sammlungen",
+  "svazek": "F. A. Zimmermann, Beyträge zur Beschreibung von Schlesien, Bd. 7, Brieg 1787",
+  "popis": "Místopis knížectví Wohlau (Volov) a Steinau; hesla vsí s majiteli.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10014530"
+ },
+ "zimmermann_beytraege_9": {
+  "archiv": "Bayerische Staatsbibliothek, Münchener DigitalisierungsZentrum",
+  "portal": "MDZ – Digitale Sammlungen",
+  "svazek": "F. A. Zimmermann, Beyträge zur Beschreibung von Schlesien, Bd. 9, Brieg 1789",
+  "popis": "Místopis hrabství Kladského; dějiny města Wünschelburg (Radków).",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10014532"
+ },
+ "zimmermann_beytraege_12": {
+  "archiv": "Bayerische Staatsbibliothek, Münchener DigitalisierungsZentrum",
+  "portal": "MDZ – Digitale Sammlungen",
+  "svazek": "F. A. Zimmermann, Beyträge zur Beschreibung von Schlesien, Bd. 12, Brieg 1795",
+  "popis": "Místopis kraje Breslau (Vratislav); hesla vsí s majiteli.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10014535"
+ },
+ "zedlitz_adelslexicon_suppl_1839": {
+  "archiv": "Google Books",
+  "portal": "Google Books",
+  "svazek": "L. von Zedlitz-Neukirch, Neues preussisches Adels-Lexicon, Supplement-Band (Bd. V), Leipzig 1839",
+  "popis": "Doplňky k heslům šlechtických rodů; heslo Giller (Gillern) na s. 180.",
+  "url": "https://books.google.com/books?id=GtkEAAAAIAAJ"
  }
 }

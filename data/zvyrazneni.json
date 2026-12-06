@@ -10977,5 +10977,41 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "n_1756_sadska_hoffmann_barbara_johanna_kmotra_guller": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1761_sadska_hoffmann_josef_maximilian_kmotr_guller": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "z_1756_podebrady_hoffmann_jan_hartmann_pohreb": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

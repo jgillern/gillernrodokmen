@@ -10027,5 +10027,38 @@
   "svazek": "zao_krnov_kr_i_7",
   "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=267&myEntityUuid=be84bcca-f13c-102f-8255-0050568c0263",
   "pozn": "Rejstřík zemřelých (FamilySearch DGS 5398583, sn. 13): „b. Frobel Marianna“ 1757, fol. 85. Přečetl pomocník (T2-27, 6. kolo), výřez ověřil Claude."
+ },
+ {
+  "klic": "n_1756_sadska_hoffmann_barbara_johanna_kmotra_guller",
+  "druh": "N",
+  "datum": "V/1756",
+  "svazek": "sadska_05",
+  "nazev": "Křest Barbory Johany Hoffmannové, Třebestovice – kmotrou Johanna, manželka Maximiliána z Gillernů",
+  "shrnuti": "Květen 1756 (měsíc podle záhlaví na předchozí straně, den nečitelný), fara Sadská, Třebestovice, č. 23: pokřtěna Barbara Johanna, dcera pana Filipa Hoffmanna, myslivce, a Doroty, rodičů svobodných. Kmotra urozená paní Johanna, manželka urozeného pana Josefa Maximiliána Güllera, nadlesního („Oberforst“) v Hradištku; svědci paní Ludmila, manželka pana Václava Svobody, primase čelákovického, a ctihodný pan František Budil (?), farář v Počaplech (?); křtil P. Josef Khern, kaplan. Dítě dostalo jméno Johanna po kmotře.",
+  "strana": "str. 146, zápis č. 23 (sn. 147)",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11453/147",
+  "pozn": "Pomocník T1-44, výřez HJ-18, ověřeno Claudem. Rejstřík Sadská 33 sn. 8: „Hofmann Barbora 1756, s. 146“."
+ },
+ {
+  "klic": "n_1761_sadska_hoffmann_josef_maximilian_kmotr_guller",
+  "druh": "N",
+  "datum": "28. 10. 1761",
+  "svazek": "sadska_05",
+  "nazev": "Křest Josefa Maxmiliána Emanuela Hoffmanna, Třebestovice – kmotrem Maximilián z Gillernů",
+  "shrnuti": "* 26. 10., pokřtěn 28. 10. 1761 v sadském farním kostele (kaplan Antonín Kotari (?)): Josephus Maximilianus Emanuel, syn pana Filipa Hoffmanna, myslivce v Třebestovicích, a Doroty. Kmotr urozený pan Maximilianus Josephus Emanuel de Güller, „Hofjäger (?) Schelakowiz (?)“, tedy dvorní myslivec v Čelákovicích (?); svědci pan Václav Moravec, sládek z Přerova, a paní Barbora, manželka pana Václava Hartmanna, šenkýře v Kounicích. Dítě dostalo všechna tři kmotrova jména.",
+  "strana": "str. 218, pravá strana, 3. zápis (sn. 219)",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11453/219",
+  "pozn": "Pomocník T1-44, výřez HJ-39, ověřeno Claudem. Rejstřík Sadská 33 sn. 9: „Hofmann Joseph 1761, s. 218“."
+ },
+ {
+  "klic": "z_1756_podebrady_hoffmann_jan_hartmann_pohreb",
+  "druh": "Z",
+  "datum": "2. 4. 1756",
+  "svazek": "podebrady_07",
+  "nazev": "Pohřeb Jana Hartmanna Hoffmanna, císařského lesmistra, Poděbrady",
+  "shrnuti": "2. 4. 1756 Poděbrady: urozený pan Joannes Hartmannus Hoffman, císařský představený myslivosti („Caes. Venationum Praefectus“), zaopatřen 25. března P. Antonínem Schlingerem, pohřben u sv. Kříže; věk nevyplněn. Byl forštmistrem poděbradského panství 1753–1756, tedy nadřízeným Maximiliána z Gillernů; jeho dcera Alžběta byla kmotrou Maximiliánových dcer 1754 a 1756.",
+  "strana": "levá strana, duben 1756 (sn. 515)",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11837/515",
+  "pozn": "Pomocník T1-44, výřez HJ-35, ověřeno Claudem. Opravuje dřívější negativní zjištění (deník č. 1039)."
  }
 ]

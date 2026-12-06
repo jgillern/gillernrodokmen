@@ -3378,5 +3378,33 @@
   "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1871",
   "popis": "Abecední seznam obyvatel, s. 211.",
   "url": "https://digital.zlb.de/viewer/image/34111732_1871/269/"
+ },
+ "mwb_1819_07_03": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 3. 7. 1819",
+  "popis": "Personální změny, s. 1044 (2. strana čísla).",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSPT7CKNZCQJRFIB2ILUNNC5GQ66GFPC?query=Gillern&issuepage=2"
+ },
+ "sbc_rang_preussen_1822": {
+  "archiv": "Śląska Biblioteka Cyfrowa, publikace 391171",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1822",
+  "popis": "6.–8. kyrysnický pluk s. 102 (PDF 112).",
+  "url": "https://sbc.org.pl/dlibra/publication/391171"
+ },
+ "stammliste_preussen_1785": {
+  "archiv": "Śląska Biblioteka Cyfrowa, publikace 389395",
+  "portal": "ŚBC",
+  "svazek": "Kurzgefaßte Stamm- und Rangliste aller Regimenter der Königlich-Preußischen Armee … bis Ende 1785",
+  "popis": "Pořadí štábních důstojníků: plukovníci pěchoty s. 171–172 (PDF asi 174), majoři pěchoty s. 176–185, husarský pluk č. 1 s. 155–157, majoři husarů s. 208–209. Sloupce: jméno, datum patentu, útvar, rodná země, věk, léta služby, řád Pour le Mérite.",
+  "url": "https://sbc.org.pl/dlibra/publication/389395"
+ },
+ "stammliste_preussen_1786": {
+  "archiv": "Śląska Biblioteka Cyfrowa, publikace 389396",
+  "portal": "ŚBC",
+  "svazek": "Kurzgefaßte Stamm- und Rangliste aller Regimenter der Königlich-Preußischen Armee … bis Ende 1786",
+  "popis": "Plukovníci pěchoty s. 163 (PDF 167), majoři s. 170 (PDF 174).",
+  "url": "https://sbc.org.pl/dlibra/publication/389396"
  }
 }

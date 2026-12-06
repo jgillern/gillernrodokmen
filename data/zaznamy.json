@@ -9488,5 +9488,60 @@
   "svazek": "nymburk_07",
   "odkaz": "https://ebadatelna.soapraha.cz/d/10406/182",
   "pozn": "Přečteno pomocníkem (T1-43, 10. kolo), výřez ověřil Claude. Slovo za jménem je nejisté, začíná „Forst…“ – [úsudek] fořt, jak Josefa Gillera z Boru Bobnického nazývá zápis z 15. 9. 1752. Maximilián se v lednu 1750 psal „Maximilian Josef Emanuel“ a v letech 1752–1754 ho matriky vedou jako fořta Josefa Gillera; [úsudek] jde o něj. Místo původu dítěte („z Wysoké (?) Zhoře (?)“) je nejisté. Je to nejstarší doklad Maximiliána jako fořta."
+ },
+ {
+  "klic": "j_1785_stammliste_gillern_plukovnik_granatnici",
+  "druh": "J",
+  "datum": "1785",
+  "nazev": "Plukovník pěchoty von Gillern, velitel granátnického praporu, ve Stammliste 1785",
+  "shrnuti": "Pořadí plukovníků pěchoty uvádí pod č. 26 „v. Gillern“ s patentem z 27. 5. 1781, u granátnického praporu („ein Gren. Bat.“), rodem ze Slezska, 55 let, 37 let ve službě, bez řádu Pour le Mérite. Křestní jméno seznam neuvádí.",
+  "strana": "s. 172–173, č. 26 (oddíl „Obristen v. d. Infant.“ od s. 171)",
+  "svazek": "stammliste_preussen_1785",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/389395",
+  "pozn": "Přečetl pomocník (T6-1, 6. kolo), výřez ověřil Claude. Měsíc patentu je vyjádřen pomlčkou pod „26 May 81“ u č. 25. [úsudek] Věk (nar. asi 1730), služba od asi 1748, Slezsko a velení granátnickému praporu odpovídají Ernstu Heinrichovi (* 22. 1. 1730 Krehlau)."
+ },
+ {
+  "klic": "j_1786_stammliste_gillern_plukovnik_granatnici",
+  "druh": "J",
+  "datum": "1786",
+  "nazev": "Plukovník von Gillern a „Gren. Bat. v. Gillern“ ve Stammliste 1786",
+  "shrnuti": "Pořadí plukovníků pěchoty uvádí pod č. 14 „v. Gillern“, patent 27. (5. 1781), granátnický prapor, Slezsko, 57 let, 39 let služby. Mezi majory je pod č. 211 v. Diebitsch s patentem z 24. 11. 1786 u „Gren. Bat. v. Gillern“ – prapor tedy nese jméno svého velitele ještě koncem roku 1786.",
+  "strana": "s. 163, č. 14; s. 170, č. 211",
+  "svazek": "stammliste_preussen_1786",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/389396",
+  "pozn": "Přečetl pomocník (T6-1, 6. kolo), řádek č. 14 ověřil Claude. Věk 57 proti 55 v předchozím ročníku – ročníky zjevně nepočítají věk ke stejnému datu."
+ },
+ {
+  "klic": "j_1819_mwb_gillern_rytmistr_velitel_eskadrony",
+  "druh": "J",
+  "datum": "3. 7. 1819",
+  "nazev": "Rytmistr von Gillern 7. kyrysnického pluku jmenován velitelem eskadrony",
+  "shrnuti": "Vojenský týdeník ohlašuje u 7. kyrysnického pluku (1. magdeburského): „den Rittmstr. v. Gillern zum Eskadron-Chef“ – rytmistr von Gillern jmenován velitelem eskadrony. Křestní jméno chybí.",
+  "strana": "s. 1044, pravý sloupec",
+  "svazek": "mwb_1819_07_03",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSPT7CKNZCQJRFIB2ILUNNC5GQ66GFPC?query=Gillern&issuepage=2",
+  "pozn": "Přečetl pomocník (T6-1, 6. kolo), výřez ověřil Claude. Řádek „beim 7ten Küraß. Regt. (1sten Magdebg.)“ uvozuje skupinu změn u tohoto pluku."
+ },
+ {
+  "klic": "j_1819_mwb_gillern_schuetzen_podporucik",
+  "druh": "J",
+  "datum": "3. 7. 1819",
+  "nazev": "Praporčík v. Gillera (?) od 1. slezského praporu střelců povýšen na podporučíka",
+  "shrnuti": "Vojenský týdeník ohlašuje mezi personálními změnami: „den Port. Fähnrich v. Gillera (?) des 1sten Schützen-Batls. (Schlesischen) zum Sek. Lt.“ – praporčík 1. (slezského) praporu střelců povýšen na podporučíka. Křestní jméno chybí.",
+  "strana": "s. 1044, levý sloupec",
+  "svazek": "mwb_1819_07_03",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/QSPT7CKNZCQJRFIB2ILUNNC5GQ66GFPC?query=Gillern&issuepage=2",
+  "pozn": "Přečetl pomocník (T6-1, 6. kolo), výřez ověřil Claude. Jméno je sázeno proloženě a končí písmenem „a“; [úsudek] tisková chyba za „Gillern“. Fulltext tento zápis nenašel, adresu čísla dohledal Claude."
+ },
+ {
+  "klic": "j_1822_rangliste_gillern_rytmistr_7_kyrys",
+  "druh": "J",
+  "datum": "1822",
+  "nazev": "Rytmistr von Gillern u 7. kyrysnického pluku v ročence 1822",
+  "shrnuti": "Ročenka uvádí u 7. kyrysnického pluku (1. magdeburského, štáb a 2. a 4. eskadrona Halberstadt, 1. a 3. Quedlinburg) rytmistra „v. Gillern“ se Železným křížem 2. třídy a ruským řádem sv. Vladimíra 4. třídy. Křestní jméno chybí.",
+  "strana": "s. 102, PDF 112",
+  "svazek": "sbc_rang_preussen_1822",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/391171",
+  "pozn": "Přečetl pomocník (T6-1, 6. kolo), výřez ověřil Claude. Navazuje na rytmistra magdeburských kyrysníků v ročence 1819 (j_1819_halberstadt_gillern_rytmistr)."
  }
 ]

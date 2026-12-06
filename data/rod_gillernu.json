@@ -1143,7 +1143,7 @@
   "otazky": [
     "Kde byl Maximilián (* 1719 Krehlau ve Slezsku) mezi lety 1736 a 1749 – kde se oženil s Johannou a kde se narodil syn Josef? Proč přešel ze Slezska do Čech (rakouská služba po válce o Slezsko 1740–1742?)",
     "Kdy a kde se narodil Josef z Gillernů? Nezávislý údaj je jen věk 52 let při úmrtí 1799 (narození asi 1744–1749); věk 48 při sňatku 1786 samostatný údaj není. Jeho matkou byla nejspíš Maximiliánova manželka Johanna.",
-    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? V žádném známém zápisu nemá rodné jméno ani „nata“ a rodiče dětí jsou psáni jen jako svobodní lidé – nejspíš nebyla šlechtična. Stínavská Johanna Susanna Nerlichová (* 1724) dostala roku 1744 lístek k sňatku s kapitánem Kottwitzem a jeho vdova byla roku 1766 rozená Nerlichová; [úsudek] Maximiliánovou manželkou tedy nebyla.",
+    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? V žádném známém zápisu nemá rodné jméno ani „nata“ a rodiče dětí jsou psáni jen jako svobodní lidé – nejspíš nebyla šlechtična. Stínavská Johanna Susanna Nerlichová (* 1724) dostala roku 1744 lístek k sňatku s kapitánem Kottwitzem a jeho vdova byla roku 1766 rozená Nerlichová; [úsudek] Maximiliánovou manželkou tedy nebyla. Johanna Nerlichová je ve Stínavě kmotrou naposledy 18. 3. 1744 a po lístku už tam nevystupuje; ženich Adam Friedrich von Kottwitz byl roku 1742 svědkem sňatku její sestry.",
     "Kdo byla matka Johanna Adama Nerlicha a odkud pocházela jeho manželka Maria Eleonora, dcera Christopha Maximiliana Heysigera (?), správce („Ambtman“) v „Brig“ – Břeh, nebo spíš ves Brieg u Hlohova? (Že Catharina Barbara Eleonora byla dcerou Johanna Adama Nerlicha, dokládá hlohovský dóm 15. 6. 1702.)",
     "Byl „Franz von Gillern“ († 1817 Malejovice, * asi 1747) synem Maximiliána a bratrem Josefa – třeba František Ludvík Alexandr (* 1753)?",
     "Byla matkou Christopha Heinricha Susanna Bartschová (* asi 1618, † 1681/82)? Že byl rychtářovým synem, je doloženo (1706); jako starší syn se narodil asi 1640 (1638–1642), tedy před rychtářovým druhým sňatkem – přímý zápis o matce ale chybí.",
@@ -1276,7 +1276,8 @@
         "25. 1. 1743 byla v korzeńském křtu kmotrou Marie Victorie Susanny jako Maria Victoria rozená Güllerová. Kmotrem byl i vrchní lovčí Hatzfeldů Franz Anton Laube z Lascowe.",
         "V únoru 1745 ji korzeńská matrika výslovně jmenuje jako Marii Victorii Thalerovou rozenou Güllerovou. Franz Anton Laube s ní kmotruje jako vrchní fořt a stejná dvojice se objevuje u dalšího křtu v téže rodině 15. 12. 1746.",
         "30. 12. 1745 kmotrovala synu Ludwiga von Giller a Anny Eleonory rozené Eberlové (?). Matrika ji označuje za manželku tehdejšího purkmistra Josepha Thalera.",
-        "Jako manželka purkmistra kmotrovala ještě 16. 6. 1747 při křtu Johanny Victorie Elisabeth."
+        "Jako manželka purkmistra kmotrovala ještě 16. 6. 1747 při křtu Johanny Victorie Elisabeth.",
+        "Slezský úřední adresář na rok 1745 vede v čele trachenberského magistrátu „Herr Joseph Anton Thaler, Consul“ – [úsudek] jejího manžela, kterého matrika 1745 a 1747 nazývá purkmistrem."
       ],
       "vztahy": [
         {
@@ -1293,7 +1294,8 @@
         "n_1747_trachenberg_rude_joanna_victoria_thaler",
         "n_1743_korzensko_kaschnicka_maria_victoria_susanna",
         "n_1745_korzensko_kaschnicka_carl_anton",
-        "n_1746_korzensko_kaschnicka_marianna_helena"
+        "n_1746_korzensko_kaschnicka_marianna_helena",
+        "j_1745_instantien_notitz_trachenberg_thaler_consul"
       ]
     },
     "constantin_leopold_giller_syndik": {
@@ -5383,7 +5385,7 @@
       "Při křtu dcery Marie Johanny Marthy v září 1716 zastoupila Marii Marthu von Giller Ursula Barbara Petzoldová. Dívka byla pohřbena 23. 5. 1717 ve věku 35 týdnů. Je odlišná od Bernhardovy později doložené dcery Johanny Susanny.",
       "Dne 23. 3. 1718 byl při křtu dcery Marie Františky mezi kmotry Johann Christoph von Giller, hejtman v Preichau a Maximiliánův strýc. Bernhard 4. 4. 1718 kmotroval dceři Carla Hausnera, jehož syn měl téhož dne kmotry z rodu Giller.",
       "Charlota Juliana, pokřtěná 17. 9. 1722, je jako Juliana Charlotta pohřbena 12. 10. téhož roku ve věku 24 dnů.",
-      "Anna Terezie je při oddavkách s hrabětem von Ranzau ve Vratislavi 23. 9. 1742 výslovně Bernhardovou dcerou. Křest 28. 6. 1743 odkazuje na tyto oddavky, jmenuje křtěncovu matku Marii Terezii rozenou Nerlichovou a vedle ní jako kmotry Bernhardovu vdovu i dceru Johannu.",
+      "Anna Terezie je při oddavkách s hrabětem von Ranzau ve Vratislavi 23. 9. 1742 výslovně Bernhardovou dcerou. Křest 28. 6. 1743 odkazuje na tyto oddavky, jmenuje křtěncovu matku Marii Terezii rozenou Nerlichovou a vedle ní jako kmotry Bernhardovu vdovu i dceru Johannu. Svědky oddavek byli podle stínavského zápisu Hans Fabian von Kottwitz, generální pobočník, a Adam Friedrich von Kottwitz, poručík Kollowratova pluku – [úsudek] pozdější ženich Johanny.",
       "V pohřbech 29. 4. 1759 ve Stínavě je urozená Anna Terezie rozená Nerlichová ve věku 39 let. Velmi pravděpodobně jde o Bernhardovu dceru provdanou za hraběte z Rantzau. Prvopis manžela nejmenuje.",
       "Při křtech v lednu a listopadu 1757 je kmotrou Terezie Nerlichová. V lednu je uvedena jako dcera dřívějšího radního Nerlicha bez jeho křestního jména. Shoda s Bernhardovou dcerou doloženou při křtu roku 1754 je pravděpodobná. Totožnost s Annou Terezií pohřbenou roku 1759 zůstává otevřená.",
       "Rodopis Kleistů uvádí rytmistra Alexandra Ludwiga z Rantzau narozeného 27. 6. 1743 a zemřelého 19. 2. 1803 v Gumbinnenu. Narození den před stínavským křtem stejnojmenného syna Anny Terezie podporuje totožnost. Původ ženicha zatím není ověřen z vlastního oddacího zápisu.",
@@ -5393,8 +5395,8 @@
       "Při křtu dcery Charloty Juliany 17. 9. 1722 je uváděn jako radní a císařský výběrčí cla. Manželka je zapsána jako Johanna Susanna.",
       "Dne 15. 8. 1728 byla pokřtěna jeho dcera Josefa Rozálie. U matky Johanny Susanny je uvedeno rodné příjmení Schl[…]schin (?), jeho úplné čtení potřebuje další doklad.",
       "Josefa Rozálie byla pohřbena 18. 8. 1728 ve věku čtyř dnů. Otec byl pohřben ve Stínavě 5. 2. 1741 ve věku 59 let.",
-      "Dne 5. 1. 1724 byla pokřtěna jeho dcera Johanna Susanna; kmotry byli Ursula Barbara Petzoldová, Catharina Hausnerová a radní Valentin Scholtz, tíž jako u dcery Cathariny Constantie (pokřtěna 27. 6. 1725, pohřbena 23. 12. 1727 ve věku 2 let a 26 týdnů). Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Jiná Johanna Nerlichová ani radní Johann Georg Nerlich se ve stínavských křtech 1724–1736 a pohřbech 1727–1743 nevyskytují.",
-      "Dcera Maria Francisca byla ve Stínavě kmotrou v letech 1729–1736, roku 1729 jako „nejmilejší dcera“ radního a královského výběrčího cla; poslední doklad v prošlých křtech je z 15. 10. 1736. Dcera Anna Terezie kmotrovala v letech 1730–1736.",
+      "Dne 5. 1. 1724 byla pokřtěna jeho dcera Johanna Susanna; kmotry byli Ursula Barbara Petzoldová, Catharina Hausnerová a radní Valentin Scholtz, tíž jako u dcery Cathariny Constantie (pokřtěna 27. 6. 1725, pohřbena 23. 12. 1727 ve věku 2 let a 26 týdnů). Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Jiná Johanna Nerlichová ani radní Johann Georg Nerlich se ve stínavských křtech 1724–1736 a pohřbech 1727–1743 nevyskytují. Jako kmotra je v letech 1737–1739 psána „Johanna Susanna“, v letech 1741–3/1744 „Johanna“, vždy jako Bernhardova dcera; jiná Johanna v rodině doložena není. Po lístku k oddavkám s kapitánem Kottwitzem z 18. 6. 1744 ve stínavských křtech VII/1744 – VII/1750 už nevystupuje, zatímco matka (kmotrou 1746) a sestra Carolina (1747, 1749) ve Stínavě dál žily.",
+      "Dcera Maria Francisca byla ve Stínavě kmotrou v letech 1729–1738, roku 1729 jako „nejmilejší dcera“ radního a královského výběrčího cla. Dne 17. 11. 1739 se ve Stínavě provdala za Johanna Baptistu Kom(i)tzera (?), přísežného advokáta města Wohlau a syna tamního radního a notáře. Dcera Anna Terezie kmotrovala v letech 1730–1742.",
       "Dcera Carolina Clara Constantia byla pokřtěna 1. 3. 1730 ve Stínavě. Její kmotrou byla Barbara, manželka radního Valentina Scholtze. Dne 27. 1. 1750 dostala povolení k oddavkám s Georgem Ludwigem Schirmeisterem v Lisse. V Gumbinnenu zemřela 13. 2. 1785 jako vdova Schirmeisterová, rozená Nerlichová.",
       "Dne 28. 6. 1747 Carolina kmotrovala ve Stínavě Carlu Josephovi Künzelovi (?). Je uvedena jako svobodná nejmladší dcera zesnulého radního Nerlicha. Spolukmotry byli Barbara, vdova po radním Scholtzovi, a stínavský měšťan a hrnčíř Johann Georg Fillerman (?), patrně jeden ze svědků Bergmannova sňatku z roku 1744.",
       "Rodokmen GEDBAS uvádí jako Carolinina syna Georga Carla Christiana Schirmeistera. V křtu jeho vlastního prvorozeného syna 15. 1. 1788 je Georg samostatně doložen jako asistenční rada u zemského kolegia v Marienwerderu, s manželkou Annou Charlottou von Meyerovou. Jeho rodiče zápis nejmenuje."
@@ -5428,7 +5430,11 @@
       "n_1747_stinava_kunzel_carl_joseph",
       "j_1750_stinava_nerlich_carolina_oddavkovy_listek",
       "z_1785_gumbinnen_schirmeister_carolina_nerlich",
-      "n_1788_marienwerder_schirmeister_wilhelm_august_adolph"
+      "n_1788_marienwerder_schirmeister_wilhelm_august_adolph",
+      "n_1737_stinava_nerlich_johanna_susanna_kmotra",
+      "o_1739_stinava_komitzer_nerlich_maria_francisca",
+      "n_1744_stinava_nerlich_johanna_kmotra",
+      "n_1746_stinava_nerlich_vdova_kmotra"
      ],
      "zdroje": [
       {

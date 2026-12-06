@@ -7369,7 +7369,7 @@
   "strana": "D 1492, s. 213 vlevo, sn. 253, poslední zápis pod Anno 1742.",
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38Z-B?lang=en&i=252",
-  "pozn": "Ženichovo křestní jméno zápis v bezpečně čitelné části neuvádí. Propojení s Ludwigem von Ranzau plyne z navazujícího křtu 28. 6. 1743 s odkazem na tyto oddavky. Některé državy, hodnosti a příjmení svědků ruší průsvit."
+  "pozn": "Ženichovo křestní jméno zápis v bezpečně čitelné části neuvádí. Propojení s Ludwigem von Ranzau plyne z navazujícího křtu 28. 6. 1743 s odkazem na tyto oddavky. Svědky byli Hans Fabian von Kottwitz, generální pobočník generálmajora de la Motte, a Adam Friedrich von Kottwitz, poručík pluku Kollowrat (čteno pomocníkem 6. 12. 2026, výřez ověřil Claude) – [úsudek] týž Adam von Kottwitz, který roku 1744 dostal s Johannou Nerlichovou lístek k oddavkám. Den v datu Claude čte 23, pomocník 29 (?). Některé državy a hodnosti ruší průsvit."
  },
  {
   "klic": "n_1743_stinava_ranzau_alexander_ludwig_anton",
@@ -7402,7 +7402,7 @@
   "strana": "D 1492, s. 215 vlevo, sn. 254, první položka pod Anno 1744.",
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H388-W?lang=en&i=253",
-  "pozn": "Zápis zaznamenává vydání povolení, datum ani provedení obřadu tím doložené nejsou. Otcovství Johanna Bernharda nelze určit. Čtení Adam, Tyrol a Kuffstein je zřetelné; konec příjmení ruší průsvit, druhé a třetí písmeno se dá číst „tt“ i „ll“. Spisy dvorské válečné rady vedou v Kufsteinu 1744–1748 hejtmana, od prosince 1744 barona, Kottwize (v rejstříku 1744 „Kollwiz“), v dubnu 1744 povýšeného z poručíka Kollowratova pluku – [úsudek] téměř jistě tentýž muž. Po položce následuje nové záhlaví 1745."
+  "pozn": "Zápis zaznamenává vydání povolení („ein Licenz Zettul“), datum ani provedení obřadu tím doložené nejsou. Otcovství Johanna Bernharda zápis neuvádí; ve stínavských křtech 1737–3/1744 je ale jediná svobodná Johanna Nerlichová, výslovně jeho dcera (Johanna Susanna, * 1724). Čtení Adam, Tyrol a Kuffstein je zřetelné; konec příjmení ruší průsvit. Spisy dvorské válečné rady vedou v Kufsteinu 1744–1748 hejtmana, od prosince 1744 barona, Kottwize, v dubnu 1744 povýšeného z poručíka Kollowratova pluku; „Adam Friedrich von Kottwitz, Lieutenant von dem Regiment von Kollowrath“ byl 1742 svědkem sňatku Johanniny sestry Anny Theresie – [úsudek] tentýž muž. Po lístku Johanna ve stínavských křtech VII/1744 – VII/1750 už nevystupuje. Místo sňatku v Kufsteinu (VI/1744 – II/1748), Wiltenu (1744–1750) a v rejstříku Innsbruck sv. Jakub v prošlém rozsahu není. Po položce následuje nové záhlaví 1745."
  },
  {
   "klic": "n_1845_godzianow_gillern_anna",
@@ -9631,5 +9631,60 @@
   "svazek": "fs_index_berlin_gillern",
   "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QP2M-ZW81",
   "pozn": "Jen index, obraz nedostupný. Druhý záznam ark 1:1:QPVN-4N25. [úsudek] Je to vdova po podplukovníkovi („verw. Frau Oberst-Lieutenant v. Gillern“, noviny 1. 3. 1871; adresáře 1865–1871 „H., geb. Krüger“)."
+ },
+ {
+  "klic": "o_1739_stinava_komitzer_nerlich_maria_francisca",
+  "druh": "O",
+  "datum": "17. 11. 1739",
+  "nazev": "Oddavky Marie Franciscy Nerlichové s wohlauským advokátem Johannem Baptistou Kom(i)tzerem (?) ve Stínavě",
+  "shrnuti": "Po trojích ohláškách oddal stínavský kurát Maria Franciscu, manželskou dceru radního a královského výběrčího cla Johanna Bernharda Nerlicha, s Johannem Baptistou Kom(i)tzerem (?), přísežným advokátem královského města Wohlau, pozůstalým synem wohlauského radního, notáře a královského vládního advokáta Johanna Maximiliana Kom(i)tzera (?). Svědky byli Ferdinand Ernst von Oberg (?), zemský starší Volovska, a radní Valentin Franz Scholtz.",
+  "strana": "D 1492, s. 211 (sn. 252) a s. 212 (sn. 109), oddavky, Anno 1739",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZF-3",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Příjmení ženicha je nejisté (Komitzer, Kombtzer či Romitzer (?)). Začátek zápisu je na s. 211: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38H-7."
+ },
+ {
+  "klic": "n_1737_stinava_nerlich_johanna_susanna_kmotra",
+  "druh": "N",
+  "datum": "22. 12. 1737",
+  "nazev": "Stínava: panna Johanna Susanna Nerlichová kmotrou jako dcera radního Johanna Bernharda",
+  "shrnuti": "Při křtu Johanny Susanny, dcery měšťana Johanna Georga Reichelta (?), byla kmotrou „Jungfer Johan[na] Susanna Nerlichin“, manželská dcera pana Johanna Bernharda Nerlicha, člena zdejší rady. Dalšími kmotry byli Barbara Catharina, manželka radního Valentina Franze Scholtze, a měšťan Johann Peter (?).",
+  "strana": "D 1492, s. 101, sn. 53",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZR-V",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Spolu s křty 26. 3. 1738 a 27. a 29. 3. 1739 výslovně spojuje kmotru Johannu Susannu s otcem Johannem Bernhardem; v letech 1741–1744 je táž kmotra psána jen „Jungfer Johanna“."
+ },
+ {
+  "klic": "n_1744_stinava_nerlich_johanna_kmotra",
+  "druh": "N",
+  "datum": "18. 3. 1744",
+  "nazev": "Stínava: panna Johanna Nerlichová naposledy kmotrou (před lístkem k oddavkám)",
+  "shrnuti": "Při křtu Johanna Franze Josepha, syna poddůstojníka Johanna Franze Rüssela (?) ze setniny majora (?) u pluku Münchow (?), a Marie Eleonory byla první kmotrou „Jungf. Johanna“, pozůstalá manželská dcera urozeného Johanna Bernharda Nerlicha, člena zdejší rady. Dalšími kmotry byli výběrčí akcízu Franz Gläser (?) a hrnčířský mistr Johann George Pittermann (?).",
+  "strana": "D 1492, s. 239, sn. 122",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZN-J",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Je to poslední výskyt Johanny ve stínavských křtech; v křtech VII/1744 – VII/1750 už nevystupuje ani jako svobodná, ani jako paní Kottwitzová. O tři měsíce později (18. 6. 1744) dostala lístek k oddavkám mimo Stínavu s kapitánem Kottwitzem."
+ },
+ {
+  "klic": "n_1746_stinava_nerlich_vdova_kmotra",
+  "druh": "N",
+  "datum": "16. 3. 1746",
+  "nazev": "Stínava: vdova Johanna Susanna Nerlichová kmotrou",
+  "shrnuti": "Druhou kmotrou byla „Frau Joanna Susanna“, pozůstalá vdova po urozeném panu Johannu Bernhardu Nerlichovi, bývalém zdejším radním. Matka tedy po roce 1744 dál žila ve Stínavě, dcera Johanna ne.",
+  "strana": "D 1492, s. 241, sn. 123",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZG-4",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Dcera Carolina je ve Stínavě kmotrou 1747 a 1749 (s. 243, 244, 247)."
+ },
+ {
+  "klic": "j_1745_instantien_notitz_trachenberg_thaler_consul",
+  "druh": "J",
+  "datum": "1745",
+  "nazev": "Slezský úřední adresář 1745: Joseph Anton Thaler konšelem (purkmistrem) Trachenbergu",
+  "shrnuti": "Oddíl knížectví Trachenberg uvádí hatzfeldskou vládu (kníže Franz Adrian Hatzfeld, kancléř Johann Carl Neumann, rentmistr Johann Franz Beck) a městský magistrát v čele s „Herr Joseph Anton Thaler, Consul“. Mezi radními je Johann Hauff, „Rathmann und Wald-Inspector“. Lesní úřad knížectví ani Giller v oddílu nejsou.",
+  "strana": "s. 243 (Polona sken 247)",
+  "svazek": "instantien_notitz_1745",
+  "odkaz": "https://polona.pl/item-view/1ef5fde9-3b37-4e94-ad35-6291a5d345ee?page=246",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. [úsudek] Konšel Joseph Anton Thaler je purkmistr Joseph Thaler, manžel Marie Victorie rozené Gillerové, kterého trachenberská matrika 1745 a 1747 vede jako purkmistra."
  }
 ]

@@ -3075,7 +3075,7 @@
   "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, vol. 810",
   "portal": "FamilySearch",
   "svazek": "Krnov, křty 1721–1758, vol. 810, DGS 005398579",
-  "popis": "392 snímků, online po přihlášení, bez jmenného rejstříku a bez indexu. Sn. 157 = XI–XII/1732, 158 = I/1733, 168 = I/1734, 178 = I/1735, 188 = I/1736, 197 = XII/1736. Prošlé snímky do 6. 12. 2026: 157–197 (XI/1732 – I/1737). Souběžná řada křtů 1721–1788 je vol. 812 (DGS 005398581).",
+  "popis": "392 snímků, online po přihlášení, bez jmenného rejstříku a bez indexu. Sn. 157 = XI–XII/1732, 158 = I/1733, 168 = I/1734, 178 = I/1735, 188 = I/1736, 197 = XII/1736. Prošlé snímky do 6. 12. 2026: 110–260 (IX/1727 – VII/1744). Sn. 126 = VI/1729, 203 = IX/1737, 219 = VIII/1739, 224 = II/1740, 232 = XII/1740, 243 = V–VI/1742, 260 = VI–VII/1744. Souběžná řada křtů 1721–1788 je vol. 812 (DGS 005398581).",
   "url": "https://www.familysearch.org/search/catalog/2171619"
  },
  "hkr_931_1760": {
@@ -3287,5 +3287,26 @@
   "svazek": "Schlesische Provinzialblätter, červenec 1837",
   "popis": "Kronika, úmrtí ve Vratislavi, s. 100.",
   "url": "https://www.sbc.org.pl/dlibra/results?q=Schlesische+Provinzialbl%C3%A4tter+1837&action=SimpleSearchAction&type=-6&p=0"
+ },
+ "fs_krnov_rejstrik_1736_1783_814": {
+  "archiv": "Zemský archiv v Opavě, Sbírka matrik, ŘK farní úřad Krnov, vol. 814",
+  "portal": "FamilySearch",
+  "svazek": "Krnov, abecední rejstřík křtů, sňatků a pohřbů 1736/37–1783, vol. 814, DGS 005398583",
+  "popis": "Katalog FamilySearch ho vede jako „Baptisms, burials 1736–1784“, film (74 snímků) je ale jen rejstřík s písmenovými záložkami: sn. 3 = A/B, 8 = D, 13–14 = F, 15–17 = G, 45 = O. Sloupec „Gestorbene“ odkazuje na folia nedochované (online neznámé) knihy zemřelých 1737–1784.",
+  "url": "https://www.familysearch.org/search/catalog/2171619"
+ },
+ "tisk_provinzialblaetter_1785_05": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, květen 1785",
+  "popis": "Kronika: narození a sňatky (Heyraten) za duben a květen 1785, s. 463–464, PDF sn. 79–80.",
+  "url": "https://www.sbc.org.pl/dlibra/publication/1036/edition/932"
+ },
+ "fs_oberglogau_tote_1682_1825": {
+  "archiv": "Katolická farnost Ober-Glogau (Głogówek)",
+  "portal": "FamilySearch",
+  "svazek": "Ober Glogau, kath., Tote 1682–1825, film 2043910, DGS 007769350",
+  "popis": "Snímky zamčené (6. 12. 2026). Index FamilySearch odkazuje na s. 334, snímek 237.",
+  "url": "https://www.familysearch.org/search/catalog/737716"
  }
 }

@@ -3016,12 +3016,13 @@
         "Dobový tisk potvrzuje úmrtí ovdovělé Antonie rozené von Nerlich 18. 10. 1830 v Horním Hlohově v 72. roce života. To odpovídá přibližně roku narození 1759.",
         "Roku 1770 studoval v Lehnici devatenáctiletý Carl Joseph von Giller z Rettkau. Údaje velmi silně ukazují na syna Franze Josepha a Franzisky z Rettkau pokřtěného roku 1751. Ztotožnění s pozdějším manželem Antonie von Nerlich zůstává otevřené.",
         "Rejstřík sňatku z roku 1785 jmenuje jako otce ženicha Josepha Antona a ženichovi připisuje 40 let, tedy narození kolem roku 1745. Věk 73 let uváděný při úmrtí ukazuje na narození kolem roku 1751.",
-        "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Záhlaví na sn. 8 označuje sloupec ženicha jako „Geburtstag“ (den narození). Letopočty odpovídají věkům snoubenců v oddacím indexu a mohly z nich být vypočteny. O kterou obec Gorkau šlo a zda je rok správný, zůstává otevřené.",
+        "V rukopisném abecedním rejstříku oddavek Groß Karlowitz stojí u ženicha „Gorkau 1745“ a u Antonie von Nerlich 1761 a 26. 4. 1785. Záhlaví na sn. 8 označuje sloupec ženicha jako „Geburtstag“ (den narození). Rejstřík psala jedna ruka moderním písmem 20. století, je to tedy pozdější výtah z matriky; letopočty 1745 a 1761 jsou přesně rok 1785 minus věky z oddacího zápisu (40 a 24 let). Slovo „Gorkau“ je čitelné, první písmeno má tvar G jako jinde na stránce. O kterou obec Gorkau šlo, zůstává otevřené.",
         "26. 4. 1785 se v Groß Karlowitz u Nisy oženil s Antonií von Nerlich († 1830, v dosavadním profilu nar. 1759, podle věku u sňatku asi 1761), dcerou Franze Christopha von Nerlich, biskupského vládního rady a pána na Reisewitz u Otmuchova. Z rodu Nerlichů pocházela i Maximiliánova matka.",
         "Vratislavská Oberamtsregierung 21. 3. 1786 vypsala věřitelům výzvu po koupi Polnisch Gandau a Jaszkotle rytmistrem Johannem Leopoldem Constantinem von Larisch. Místní průvodce uvádí následnou koupi Gillernů od Larischa. Její prvopis a datum jsou otevřené.",
         "Křty dětí uvádějí rodinu v Polnisch Gandau již 4. 10. 1788. V letech 1790–1793 je Carl dědičným pánem a patronem na Polnisch Gandau a Jäschgüttelu.",
         "[úsudek] Dobové oznámení ze září 1794 uvádí, že baron von Gillern prodal Polnisch Gandau a Jaszkotle baronu von Danckelmannovi za 41 000 říšských tolarů. Z matrik stejných statků vychází jako pravděpodobný prodávající Carl Joseph. Tisk křestní jména neuvádí.",
         "Zemřel 14. 4. 1824 v Ober-Glogau (Głogówek) ve věku 73 let; manželka Antonie tamtéž 18. 10. 1830.",
+        "Katolická kniha zemřelých Ober-Glogau zapisuje k 14. 4. 1824 pohřeb Carla Gillerna ve věku 72 let (narozen tedy asi 1751/1752); otec je uveden jen příjmením.",
         "Jmenovec pokřtěný 21. 3. 1751 v Rettkau byl synem Franze Josepha a Franzisky rozené von Osteschau. Při sňatku v dubnu 1785 by mu bylo 34 let, při úmrtí v dubnu 1824 pak 73 let. Shoda s manželem Antonie von Nerlich zůstává otevřená.",
         "Při křtech jeho synů v letech 1790 a 1793 je kmotrem Johann von Giller, držitel Kulmikau, velmi pravděpodobně totožný s Johannem Christophem († 1804). Propojuje obě domácnosti a posiluje možnost, že manžel Antonie pocházel z Rettkau. Přesný stupeň příbuznosti zůstává otevřený.",
         "[úsudek] Paní von Woysciechowsky rozená svobodná paní von Gillern, doložená 1820 v Otmuchově a 1824 v Simsdorfu u Zülz, může být jeho dcera (Maria Ernestina * 1788 nebo Maria Henriette * 1791). Doklad chybí.",
@@ -3097,7 +3098,8 @@
         "j_1792_jaschguettel_gillern_kmotra",
         "j_1786_gandau_larisch_soudni_vyzva",
         "j_1794_gandau_gillern_prodej_danckelmann",
-        "n_1790_gandau_pbl_gillern_nerlich"
+        "n_1790_gandau_pbl_gillern_nerlich",
+        "z_1824_oberglogau_gillern_carl_fs_index"
       ]
     },
     "maria_ernestina_giller_1788": {
@@ -3743,7 +3745,7 @@
     },
     "carl_joseph_1696": {
       "jmeno": "Carl Joseph (Joseph Carl) von Giller",
-      "roky": "křest 25. 9. 1696 Karlovec; × duben 1723 Vídeň",
+      "roky": "křest 25. 9. 1696 Karlovec; × duben 1723 Vídeň; komorní purkrabí v Krnově 1734–1740",
       "stav": "doc",
       "vazba": "Syn Friedricha Wilhelma I. Gillera, hejtmana na Karlovci u Dvorců, a Anny Marie, mladší bratr podplukovníka Friedricha Wilhelma II. – bratranec Carla Heinricha, otce našeho předka Maximiliána (* 1719).",
       "fakta": [
@@ -3751,10 +3753,11 @@
         "Vstoupil do služeb knížat z Lichtenštejna. Roku 1723 byl jako „Joseph Carl von Giller“ sekretářem vládnoucího knížete z Lichtenštejna a bydlel ve Vídni v knížecím paláci v Herrengasse; slezský genealog Sinapius ho (1728) uvádí jako sekretáře knížete pro Opavsko a Krnovsko.",
         "V dubnu 1723 se ve vídeňské skotské farnosti (u Skotů) oženil s urozenou pannou Joannou Magdalenou von Mohr zu … und Mohrenberg, komornou kněžny z Lambergu, rodačkou z Bolzana v Tyrolsku, dcerou žijících rodičů Michaela a Christiny von Mohr. Oddával P. Henricus, třetí ohláška byla prominuta.",
         "Svědky na svatbě byli jeho starší příbuzný Carolus Josephus von Giller, císařský rada a knížecí lichtenštejnský dvorní rada (pozdější svobodný pán a pán Koryčan), a pan Jos. Bapt. (?) von …, rada dvorské komory.",
-        "Na sněmu knížectví opavského 22. (?) 4. 1734 je jmenován „pán Carolus Joseph z Giller jakožto knížecí lichtenštejnský komorní purkrabí“, snad v Krnově (?), při jednání o hranicích obou knížectví. Zápis ho nenazývá baronem. [úsudek] Lichtenštejnským sekretářem pro Opavsko a Krnovsko byl podle Sinapia (1728) on; jeho staršímu příbuznému Karlu Josefovi, od roku 1732 svobodnému pánovi a dvornímu komornímu radovi ve Vídni, by zápis spíše přiřkl titul barona. Totožnost doložena není.",
+        "Na sněmu knížectví opavského 22. (?) 4. 1734 je jmenován „pán Carolus Joseph z Giller jakožto knížecí lichtenštejnský komorní purkrabí“, snad v Krnově (?), při jednání o hranicích obou knížectví. Zápis ho nenazývá baronem. [úsudek] Lichtenštejnským sekretářem pro Opavsko a Krnovsko byl podle Sinapia (1728) on; jeho staršímu příbuznému Karlu Josefovi, od roku 1732 svobodnému pánovi a dvornímu komornímu radovi ve Vídni, by zápis spíše přiřkl titul barona. Totožnost podporuje krnovský křest z 2. 12. 1740, kde je purkrabová rozená von Mohr.",
         "Opavský sněm 18. 1. 1734 projednal stížnost svobodného pána Jindřicha Moravčického (?) z Rüdiger (?) na „pana Carla Josepha z Giller gakožto knížecího lichtenštejnského komorního burggrabího w Krnowě“: dal prý odehnat dobytek ze statku Bobolusky (?) jako příslušný k holasovickému (?) dvoru. Stavové věc odkázali k příslušnému soudu. Na dalším sněmu roku 1734 byli k témuž sporu o kusy na hranici obou knížectví jmenováni komisaři Mitrovský a Wipplar. Úřad v Krnově je v obou zápisech čten jistě, titul barona chybí.",
-        "V krnovské křestní matrice stál 8. 3. 1735 „der Wohl Edl Gebohrne Herr Carl Joseph von Giller, Hochfürstl: Camer Burggraff“ místo nepřítomného kmotra, svobodného pána von Hamberg (?), a 25. 9. 1736 byl sám kmotrem; v obou případech u syna císařského akcízního úředníka Johanna Leopolda von Schmeltzdorf (?). Zápisy ho nenazývají baronem (u Hamberga píší „Freyherr“) a manželku nejmenují. [úsudek] Karel Josef (* asi 1690) se psal svobodným pánem už v roce 1730, krnovský komorní purkrabí je tedy nejspíš tento Carl Joseph.",
-        "6. 3. 1735 byla v Krnově kmotrou „die Wohl Edl Gebohrne Freyle Maria Anna Genovefa v. Giller“, urozená svobodná slečna. Vztah ke Carlu Josephovi zápis neuvádí; [úsudek] mohla by být jeho dcerou nebo sestrou.",
+        "V krnovské křestní matrice stál 8. 3. 1735 „der Wohl Edl Gebohrne Herr Carl Joseph von Giller, Hochfürstl: Camer Burggraff“ místo nepřítomného kmotra, svobodného pána von Hamberg (?), a 25. 9. 1736 byl sám kmotrem; v obou případech u syna císařského akcízního úředníka Johanna Leopolda von Schmeltzdorf (?). Zápisy ho nenazývají baronem (u Hamberga píší „Freyherr“) a manželku nejmenují.",
+        "7. 8. 1739 byl v Krnově kmotrem jako „Carol Joseph von Giller, der Zeit Hochfürstl. Burggraf“ a 14. 2. 1740 jako „damahliger Burggraff“ spolu s „gnädige Frau Maria von Giller“. 2. 12. 1740 byla kmotrou „Frau Maria Magdalena von Giller gebohrne von Mohr (?), der Zeit Burggräfin allhier“ – manželka purkrabího. Rodné jméno von Mohr i jméno Magdalena odpovídají nevěstě z roku 1723 (Joanna Magdalena von Mohr). [úsudek] Krnovským komorním purkrabím byl tedy tento Carl Joseph, ne jeho stejnojmenný starší příbuzný, od roku 1730 svobodný pán.",
+        "Slečna Maria Anna Genovefa von Giller byla v Krnově kmotrou 6. 3. 1735, 27./28. 9. 1737, 1. 10. 1740 a naposledy v květnu nebo červnu 1742, vždy jako svobodná. Abecední rejstřík zemřelých uvádí „Güller (?) Maria Anna Genov.“ asi na konci roku 1742 a v roce 1741 „Giller (?) Anna“ (jen rejstřík). Vztah k Carlu Josephovi zápisy neuvádějí; [úsudek] protože byla kmotrou už roku 1735, je spíš jeho sestrou nebo jinou příbuznou než dcerou.",
         "Nejspíš on je „Carolus eques de Güller, Moravus, Karlsbergensis“, zapsaný na olomoucké univerzitě 13. a 15. 12. 1712 (Matrika olomoucké univerzity, edice 2023)."
       ],
       "zaznamy": [
@@ -3765,7 +3768,15 @@
         "j_1734_opava_snem_giller_moravcicky_komise",
         "n_1735_krnov_schmeltzdorf_giller_carl_joseph_kmotr",
         "n_1736_krnov_schmeltzdorf_giller_carl_joseph_kmotr",
-        "n_1735_krnov_zaynisch_genovefa_giller_kmotra"
+        "n_1735_krnov_zaynisch_genovefa_giller_kmotra",
+        "n_1737_krnov_zaynisch_genovefa_giller_kmotra",
+        "n_1739_krnov_fuks_giller_carl_joseph_kmotr",
+        "n_1740_krnov_martini_giller_kmotri",
+        "n_1740_krnov_zaynisch_genovefa_gillern_kmotra",
+        "n_1740_krnov_callista_giller_maria_magdalena_kmotra",
+        "n_1742_krnov_zaynisch_genovefa_guellern_kmotra",
+        "z_1741_krnov_rejstrik_giller_anna",
+        "z_1742_krnov_rejstrik_guller_maria_anna_genovefa"
       ],
       "vztahy": [
         {
@@ -3774,7 +3785,7 @@
         },
         {
           "vztah": "manžel(ka)",
-          "text": "duben 1723 Vídeň Joanna Magdalena von Mohr z Bolzana"
+          "text": "duben 1723 Vídeň Joanna Magdalena von Mohr z Bolzana; 1740 v Krnově „Maria Magdalena von Giller geb. von Mohr (?)“, purkrabová"
         }
       ],
       "zdroje": [
@@ -7192,6 +7203,7 @@
         "Tisk uvádí narození dětí baronky von Giller na Kulmikau: Johann Franz Leopold 6. 8. 1786 a Christian Ludwig Antonius 8. 4. 1792. [úsudek] Christian Ludwig roku 1803 už nežil, protože tehdy žily jen dvě děti.",
         "Roku 1810 převzala Kulmikau, který „držel zesnulý Johann baron von Gillern“, z otcovské pozůstalosti jeho dcera, paní doktorová Haynová v Lehnici, za 30 500 tolarů. Zpráva tak přímo dokládá, že Haynová byla dcerou barona Johanna z Kulmikau.",
         "V roce 1785 získal Kulmikau od zemského rady von Unruha svobodný pán von Gillern. Zimmermann neuvádí křestní jméno kupce.",
+        "12. 4. 1785 se podle kroniky Provinzialblätter oženil v Trachenbergu „Herr Baron v. Giller“ se „Fräulein v. Giller“. Jména zpráva neuvádí. [domněnka] Mohlo jít o sňatek Johanna (Christopha) s Catharinou rozenou von Gillern; první známé dítě páru se narodilo 6. 8. 1786.",
         "Johann Christoph byl v červnu 1804 podle dobového oznámení dědičným pánem na Kulmikau a zemřel v Lehnici ve věku 52 let a jednoho měsíce.",
         "Rejstřík v hrabství Kladsko uvádí roku 1778 stejnojmenného barona s Johannou Wihanin. Křest jejich dítěte je konkrétní stopa k možnému dřívějšímu působišti. Roku 1786 se manželka barona z Kulmikau jmenuje Catharina – jde tedy buď o dva různé muže, nebo o druhé manželství.",
         "Dne 8. 8. 1786 dal ve Stínavě „Freyherr Johann V: Giller als Herrschaft“ z Kulmikau pokřtít syna Johanna Franze Leopolda, narozeného 6. 8.; matkou byla jeho choť Catharina. Křestní jméno Johann je připsáno nad řádek, jméno Christoph v zápisu není. [úsudek] Titul, statek a doba (Kulmikau od roku 1785) ukazují na Johanna Christopha."
@@ -7222,7 +7234,8 @@
         "z_1803_kulmikau_gillern_catharina_pomnik",
         "j_1810_kulmikau_hayn_prevzeti",
         "n_1786_kulmikau_pbl_joh_franz_leopold",
-        "n_1792_kulmikau_gillern_christian_ludwig"
+        "n_1792_kulmikau_gillern_christian_ludwig",
+        "o_1785_trachenberg_pbl_baron_giller_fraulein_giller"
       ],
       "vztahy": [
         {

@@ -54,7 +54,7 @@ Táž rodina se tedy v jedné knize píše Klier, Glyr i Glír.
 - Mezi dlužníky je „Simon Neuman … wegen der Anna Stiefmutter“ 9½ Th.
 - Pořadí rubrik: Bartel, Dorothea (manžel Paul Jahn (?)), Andres, Anna/Alena (manžel Georg Mich (?)), Thomas, Maryna, Hanns, Michel („Die Ungarn haben ihn genommen (?)“), George („hat Ao 1662 geheuratet“). Podrobně v pracovni.md.
 
-**Medlice sn. 34, „In die Truhen“:**
+**Medlice sn. 34, „In die Truhen“** (**oprava 6. 12. 2026 podle 3. kola:** plátce je **Andreas Klein**, ne Klier; účet patří sirotkům po zemřelém Georgu Richterovi – [3. kolo](../2026-12-06-bilcice-medlice-kolo3/README.md)):
 - 12. 9. 1636 Andres Klier skládá roční splátku za 1627, 3 (?) K.
 - 26. 1. 1637 Heinz (?) a Andres Klier ohlašují, že zaplatili celý závdavek 250 Th věřitelům zesnulého Georga (?) Richtera.
 - [Výřez 1636](snimky/T3_Medlice_sn34_Andres_Klier_12IX1636.jpg), [1637](snimky/T3_Medlice_sn34_Andres_Klier_1636_1637.jpg).

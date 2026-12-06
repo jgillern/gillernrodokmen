@@ -3019,7 +3019,7 @@
   "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
   "portal": "Hungaricana",
   "svazek": "Hofkriegsrat protokol III–IV 1760, kniha 930 (rejstřík kniha 928a)",
-  "popis": "Protokol dvorské válečné rady 1760; fol. 585v–586r (č. 469–475) = pg 136. Rejstřík 928a str. K_20–K_21 (pg 272–273): „Kottwiz Obrister 10. 49. 267. 297. 379. 456. 542. 561. 585. 586 …“ a „Kottwiz Obristens Licenz 1048. 1123“.",
+  "popis": "Protokol dvorské válečné rady 1760; fol. 585v–586r (č. 469–475) = pg 136. Rejstřík 928a str. K_20–K_21 (pg 272–273): „Kottwiz Obrister 10. 49. 267. 297. 379. 456. 542. 561. 585. 586 … 1048 … 1123 …“ a „Kottwiz Obristens Gage 897. 978“ (dřívější čtení „Licenz“ opraveno 6. 12. 2026).",
   "url": "https://library.hungaricana.hu/en/view/KA_HKR_930_1760P/?pg=136"
  },
  "ddb_neue_breslauer_zeitung_1820_03_29": {
@@ -3077,5 +3077,33 @@
   "svazek": "Krnov, křty 1721–1758, vol. 810, DGS 005398579",
   "popis": "392 snímků, online po přihlášení, bez jmenného rejstříku a bez indexu. Sn. 157 = XI–XII/1732, 158 = I/1733, 168 = I/1734, 178 = I/1735, 188 = I/1736, 197 = XII/1736. Prošlé snímky do 6. 12. 2026: 157–197 (XI/1732 – I/1737). Souběžná řada křtů 1721–1788 je vol. 812 (DGS 005398581).",
   "url": "https://www.familysearch.org/search/catalog/2171619"
+ },
+ "hkr_931_1760": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat protokol V–VI 1760, kniha 931/1 (rejstřík kniha 928a)",
+  "popis": "Protokol dvorské válečné rady květen–červen 1760; f. 1048r (č. 399, 30. 6. 1760) a f. 1123r (č. 473) se týkají dovolené plukovníka Kottwize. Rejstřík 928a pg 272 (K_20).",
+  "url": "https://library.hungaricana.hu/en/collection/KA_HKR/"
+ },
+ "hkr_962_1764": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat protokol I–III 1764, kniha 962 (rejstřík kniha 961)",
+  "popis": "Protokol dvorské válečné rady leden–březen 1764; f. 440r–v (č. 516, 21. 3. 1764). Rejstřík 961 pg 309 (K_26): „Kottwitz Obrister 440. 512“; blok Ko pg 307–310 prošlý.",
+  "url": "https://library.hungaricana.hu/en/view/KA_HKR_962_1764P/"
+ },
+ "hkr_963_1764": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat protokol IV–VI 1764, kniha 963 (rejstřík kniha 961)",
+  "popis": "Protokol dvorské válečné rady duben–červen 1764; f. 512v (č. 185, 4. 4. 1764).",
+  "url": "https://library.hungaricana.hu/en/view/KA_HKR_963_1764P/"
+ },
+ "wrede_wehrmacht_2_1901": {
+  "archiv": "Tištěná literatura",
+  "portal": "Google Books (plný náhled; = HathiTrust uc1.b2869194)",
+  "svazek": "Alphons Frhr. von Wrede, Geschichte der k. und k. Wehrmacht, sv. 2 (Wien 1901)",
+  "popis": "S. 250–251: pěší pluk č. 46 (Tyroler Land- und Feld-Regiment), majitelé a velitelé pluku.",
+  "url": "https://books.google.cz/books?id=-58PAQAAIAAJ&pg=PA251"
  }
 }

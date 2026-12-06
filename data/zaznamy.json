@@ -10174,13 +10174,13 @@
  {
   "klic": "o_1848_oppeln_wense_luise_gillern_gotha",
   "druh": "O",
-  "datum": "1848",
+  "datum": "18. 1. 1848",
   "nazev": "Luise von Gillern (* 1796 Nieder-Kempendorf, † 1882 Opolí) třetí manželkou kapitána Friedricha Georga Ludwiga von der Wense",
-  "shrnuti": "Gotha 1900, heslo Wense: Friedrich Georg Ludwig von der Wense (* Celle 5. 5. 1779, † Opolí 19. 8. 1861), královský pruský kapitán ve výslužbě, se potřetí oženil „Oppeln …. 1848 mit Luise von Gillern, geb. Nieder-Kempendorf 12. Mai 1796, † Oppeln 5. Aug. 1882 (kath.)“.",
+  "shrnuti": "Gotha 1900, heslo Wense: Friedrich Georg Ludwig von der Wense (* Celle 5. 5. 1779, † Opolí 19. 8. 1861), královský pruský kapitán ve výslužbě, se potřetí oženil „Oppeln …. 1848 mit Luise von Gillern, geb. Nieder-Kempendorf 12. Mai 1796, † Oppeln 5. Aug. 1882 (kath.)“. Gotha 1904 (s. 881) uvádí úplné datum „Oppeln 18. Jan. 1848“ a úmrtí „† Oppeln 3. Febr. 1882“.",
   "strana": "s. 883",
   "svazek": "gotha_adelige_haeuser_1900",
   "odkaz": "https://archive.org/details/gothaischesgenea1900goth/page/883/mode/1up",
-  "pozn": "Rok sňatku čte Claude z obrazu 1848 (pomocník uvedl 1843). Gotha 1904 uvádí podle úryvku fulltextu úmrtí „3. Febr. 1882“. Rodiče neuvedeni. Našel pomocník (T6-1, 8. kolo), výřez ověřil Claude."
+  "pozn": "Rok sňatku 1848 potvrzuje i Gotha 1904 (pomocník v 8. kole četl chybně 1843). Den úmrtí 3. 2. 1882 potvrzuje civilní úmrtní zápis Opolí 1882 č. 42; údaj 5. 8. v Gotha 1900 je chybný. „Nieder-Kempendorf“ je tisková chyba za Nieder-Kunzendorf (kraj Münsterberg). Gotha rodiče neuvádí. Našel pomocník (T6-1, 8. a 9. kolo), výřezy ověřil Claude."
  },
  {
   "klic": "n_1838_bolkenhain_zehge_gillern_syn_pbl",
@@ -10346,5 +10346,181 @@
   "svazek": "warsawws_z_1883",
   "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=1020&sy=1883d&kt=1&plik=0568-0573.jpg",
   "pozn": "Pomocník T6-6 4. kolo, výřez RY4-01 (akt 572), ověřeno Claudem; datum podle nového kalendáře, věk dítěte čten nejistě."
+ },
+ {
+  "klic": "j_1779_kladsko_gillern_prapor_valka",
+  "druh": "J",
+  "datum": "únor 1779",
+  "nazev": "Prapor von Gillern v bojích u Wartha a Schwedeldorfu v Kladsku",
+  "shrnuti": "Válečná zpráva z Kladska popisuje, jak prapor v. Gillern přitáhl ke Kapellenbergu u Wartha a nepřítel ustoupil, a jak 19. února táhl generálporučík v. Wunsch s husary, dragouny a praporem von Gillern přes Ober-Schwedeldorf k Neuheide.",
+  "svazek": "tisk_schlesische_zeitung_1779_026",
+  "strana": "s. 202",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/46364/edition/46208",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo)."
+ },
+ {
+  "klic": "j_1779_neisse_gillern_granatnici_dezerteri",
+  "druh": "J",
+  "datum": "12. 7. 1779",
+  "nazev": "E. H. von Gillern, podplukovník a velitel granátnického praporu, Nisa",
+  "shrnuti": "Soud granátnického praporu von Gillern v Nise předvolává dezertéry z let 1777–1779. Podepsán „E. H. von Gillern, Obristlieutenant und Commandeur“ a auditor Ullrich.",
+  "svazek": "tisk_schlesische_zeitung_1779_099",
+  "strana": "s. 871",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/46437/edition/46281",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo). Iniciály E. H. odpovídají Ernstu Heinrichovi."
+ },
+ {
+  "klic": "j_1782_brieg_gillern_granatnici_sehm",
+  "druh": "J",
+  "datum": "11. 6. 1782",
+  "nazev": "E. H. v. Gillern, plukovník a šéf granátnického praporu, Břeh",
+  "shrnuti": "Soud granátnického praporu v. Gillern v Břehu předvolává uprchlého podporučíka Christiana Friedricha v. Sehm ze Zwickau. Podepsán „E. H. v. Gillern, … Obrister der Infanterie und Chef eines Grenadier-Bataillons“.",
+  "svazek": "tisk_schlesische_zeitung_1782_081",
+  "strana": "s. 753–754",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/64337/edition/64338",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo). Prapor tehdy ležel v Břehu (Brzeg)."
+ },
+ {
+  "klic": "j_1782_glogau_gillern_carl_joseph_gurkau",
+  "druh": "J",
+  "datum": "14. 8. 1782",
+  "nazev": "Carl Joseph svobodný pán von Gillern žádá předvolání věřitelů statku Gurkau",
+  "shrnuti": "Vrchní zemská vláda v Hlohově předvolává „ad instantiam des Carl Joseph Freyhrn. von Gillern“ všechny neznámé věřitele, kteří mají věcný nárok ke statku Gurkau v knížectví Wohlau, kraji Herrnstadt, k termínu 7. 12. 1782.",
+  "svazek": "tisk_schlesische_zeitung_1782_120",
+  "strana": "s. 1099",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/64376/edition/64377",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo), výřez ověřil Claude. Takové předvolání se vypisovalo obvykle po koupi statku. Jde o nejstarší dosud známý doklad Carla Josepha jako statkáře."
+ },
+ {
+  "klic": "j_1787_patschkau_gillern_granatnici_posadka",
+  "druh": "J",
+  "datum": "1. 6. 1787",
+  "nazev": "Granátnický prapor von Giller přichází do posádky Patschkau",
+  "shrnuti": "Kronika změn posádek: 1. 6. 1787 odtáhl z Patschkau (Paczków) nově utvořený prapor pluku v. Owen „und dagegen rückte das Grenadierbataillon von Giller ein“.",
+  "svazek": "tisk_provinzialblaetter_1787_06",
+  "strana": "s. 550–551",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/1165/edition/1031/content",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo)."
+ },
+ {
+  "klic": "j_1787_stammliste_gillern_fusilier_n2",
+  "druh": "J",
+  "datum": "1787",
+  "nazev": "Fysilírský prapor č. 2 von Gillern v Patschkau (Stammliste 1787)",
+  "shrnuti": "„N. 2. Bat. von Gillern. Patschkau.“ Prapor vznikl roku 1787 z granátnického praporu, který byl roku 1753 sestaven z posádkových pluků č. 6 a 8; „der dabey gestandene Ob. v. Gillern blieb Chef desselben“. Štáb: plukovník v. Gillern, major v. Diebitsch, kapitáni v. Taubenheim, v. Helden, v. Gruben, štábní kapitán Borel du Vernay.",
+  "svazek": "stammliste_preussen_1787_slub",
+  "strana": "s. 85 (obr. 91)",
+  "odkaz": "https://sachsen.digital/werk/78618/91",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo), výřez ověřil Claude. Opravuje dřívější údaj o praporu č. 9 (tam byl šéfem major v. Schurff)."
+ },
+ {
+  "klic": "j_1789_berlin_gillern_alt_romberg",
+  "druh": "J",
+  "datum": "17. 2. 1789",
+  "nazev": "Plukovník von Gillern dostává pluk Alt-Romberg",
+  "shrnuti": "Zpráva z Berlína 17. 2. 1789: král udělil „dem Obristen, Hrn. v. Gillern, das Alt-Rombergsche“ (pluk) spolu s dalšími pluky a prapory.",
+  "svazek": "tisk_schlesische_zeitung_1789_022",
+  "strana": "titulní strana (PDF 1)",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/78989/edition/77428",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo). Pluk Alt-Romberg je pěší pluk č. 16 v Královci."
+ },
+ {
+  "klic": "j_1789_trebnitz_dominica_gueller_abatyse",
+  "druh": "J",
+  "datum": "3. 12. 1789",
+  "nazev": "Dominica svobodná paní v. Güller jmenována abatyší v Trebnitz",
+  "shrnuti": "Král jmenoval ze tří konventuálek, které cisterciácký klášter v Trebnitz zvolil a předložil, „die Dominica Freyin v. Güller zur Aebtißin und Oberin dieses Stifts“. Nominace a konfirmace jsou datovány 3. prosince 1789.",
+  "svazek": "tisk_provinzialblaetter_1789_12",
+  "strana": "s. 561 (PDF 75); rejstřík PDF 106",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/2315/edition/2125/content",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo), výřez ověřil Claude. Rejstřík ročníku: „die Bar. v. Giller zu Trebniz. 561“."
+ },
+ {
+  "klic": "j_1790_gandau_gillern_pecet",
+  "druh": "J",
+  "datum": "19. 6. 1790",
+  "nazev": "Svobodný pán von Gillern z Polnisch Gandau varuje před zneužitím své pečeti",
+  "shrnuti": "„Freyherr v. Gillern“ oznamuje z Polnisch Gandau u Vratislavi, že někdo zneužil jeho svobodnopanskou pečeť; směnky a dlužní úpisy na jeho jméno jsou falešné a nic platit nebude.",
+  "svazek": "tisk_schlesische_zeitung_1790_080",
+  "strana": "s. [906]",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/79312/edition/77725",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo). Křestní jméno chybí; [úsudek] v Polnisch Gandau tehdy sídlil Carl Joseph."
+ },
+ {
+  "klic": "j_1790_pbl_vogt_prapor_rohr_gillern",
+  "druh": "J",
+  "datum": "srpen 1790",
+  "nazev": "Veterán Vogt: prapor „von Rohr, nachmals Gillern“",
+  "shrnuti": "Životopis veterána Vogta uvádí, že se stal seržantem „bey dem Bataillon von Rohr, nachmals Gillern“ a prodělal s ním všech sedm tažení sedmileté války a válku o bavorské dědictví; v listopadu 1788 přešel k invalidní rotě.",
+  "svazek": "tisk_provinzialblaetter_1790_08",
+  "strana": "s. 186 (PDF 90)",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/2535/edition/2336/content",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo). Prapor nesl jméno šéfa; před Gillernem jím byl v. Rohr."
+ },
+ {
+  "klic": "j_1791_breslau_gillern_marie_hedwig_zavet",
+  "druh": "J",
+  "datum": "23. 12. 1791",
+  "nazev": "Odkazy z testamentu Marie Hedwig rozené von Gillern dvěma příbuzným ve Vratislavi",
+  "shrnuti": "Marie Hedwig rozená von Gillern odkázala v testamentu, publikovaném 25. 9. 1791 u vrchní zemské vlády ve Vratislavi, po 25 zlatých dvěma příbuzným téhož rodného jména. Jedna měla být provdána za výrobce hedvábí, druhá za kamnáře (?) ve Vratislavi; jejich křestní ani provdaná jména neznala. Mají se prokázat křestními listy jako rozené von Gillern.",
+  "svazek": "tisk_schlesische_zeitung_1791_154",
+  "strana": "s. 1765",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/79775/edition/78103",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo), výřez ověřil Claude. Podpis vykonavatele nejistý (Draffert ?)."
+ },
+ {
+  "klic": "j_1802_kulmikau_catharina_gillern_podekovani",
+  "druh": "J",
+  "datum": "23. 11. 1802",
+  "nazev": "Poděkování Cathariny svobodné paní v. Gillern rozené v. Gillern po požáru v Cullmickau",
+  "shrnuti": "Catharina svobodná paní v. Gillern, rozená v. Gillern, děkuje z Cullmickau u Steinau nad Odrou dárcům za pomoc po požáru 5. 5. 1802, zvláště neznámému dobrodinci a hostům svatby pana von Olszewsky se slečnou svobodnou paní von Schweinitz v Jaworu.",
+  "svazek": "tisk_provinzialblaetter_1802_12",
+  "strana": "s. 472 (PDF 110)",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/13611/edition/12240/content",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo)."
+ },
+ {
+  "klic": "n_1793_glogau_gillern_carl_friedrich_wilhelm",
+  "druh": "N",
+  "datum": "30. 6. 1793",
+  "nazev": "Hlohov, křest Carla Friedricha Wilhelma von Gillern",
+  "shrnuti": "Vrchní kaplan Caspar Weinert (?) pokřtil Carla Friedricha Wilhelma, syna „Friedrich Wilhelm von Gillern“, královského pruského kapitána u pluku generálporučíka prince Anhalta, a jeho manželky „Anna Mariana v. Giller(n), gebohrne Rochow“. Narodil se 29. 6. 1793 v 11 hodin dopoledne. Kmotři: paní Barbara Margaretha … Diettrichin, Johann Philipp Puschmann a Frantz Zweigelt (?), měšťané v Hlohově.",
+  "svazek": "fs_glogau_n_1790_1795",
+  "strana": "DGS 007993896, sn. 438, strana D234",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-XPD5",
+  "pozn": "Přečetl pomocník (T6-7, 14. kolo), výřez ověřil Claude. Index FS 1:1:6ZMH-S7WF čte matčino příjmení chybně jako „Galler“. Tento Carl není Carl z Polnisch Gandau (* 7. 1. 1793), syn Carla Josepha."
+ },
+ {
+  "klic": "z_1791_gandau_giller_hedwig_teta",
+  "druh": "Z",
+  "datum": "3. 10. 1791",
+  "nazev": "Úmrtí tety Hedwig von Giller z rodu Krehlau v Polnisch Gandau",
+  "shrnuti": "Carl Joseph svobodný pán von Gillern oznamuje z Polnisch Gandau, že jeho „innigst geliebteste Fräule Tante Hedwige von Giller aus dem Hause Krehla herstammend“ zemřela ve věku 61 let na žlučovou horečku, když k němu přijela na návštěvu. Datum úmrtí oznámení neuvádí.",
+  "svazek": "tisk_schlesische_zeitung_1791_120",
+  "strana": "s. 1378",
+  "odkaz": "https://bibliotekacyfrowa.pl/dlibra/publication/79740/edition/78069",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo), výřez ověřil Claude. „Fräule“ = svobodná. Věk 61 let dává narození asi 1730. Testament Marie Hedwig rozené von Gillern byl publikován už 25. 9. 1791, takže pokud jde o tutéž ženu, zemřela před tímto dnem."
+ },
+ {
+  "klic": "z_1882_oppeln_wense_gillern_luise",
+  "druh": "Z",
+  "datum": "3. 2. 1882",
+  "nazev": "Úmrtí Louise von der Wense rozené von Gillern, Opolí",
+  "shrnuti": "Vnučka Helene Machinek ohlásila, že její babička Louise von der Wense rozená von Gillern, 85 let a 9 měsíců, katolička, bytem v Opolí, narozená v Nieder-Kunzendorfu v kraji Münsterberg, vdova po setníkovi ve výslužbě Friedrichu von der Wense, zemřela v Opolí 3. 2. 1882 dopoledne. Byla „Tochter des in Ober-Glogau verstorbenen Gutsbesitzers Baron von Gillern und dessen dort verstorbenen Ehefrau Antonie“ – dcera statkáře barona von Gillern, zemřelého v Ober-Glogau (Głogówek), a jeho manželky Antonie, zemřelé tamtéž.",
+  "svazek": "usc_opole_z_1882",
+  "strana": "Nr. 42, sken 45",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/4760928",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo), výřez ověřil Claude. Vedle jmen rodičů je drobný přípisek, že rodné příjmení matky oznamovatelka nezná (čtení nejisté). Věk odpovídá narození v květnu 1796. Rodiště „Nieder-Kempendorf“ v Gotha je tisková chyba za Nieder-Kunzendorf (dnes Kalinowice Dolne, gm. Ziębice)."
+ },
+ {
+  "klic": "j_1787_pbl_loewe_granatnici_gillern_1778",
+  "druh": "J",
+  "datum": "leden 1787",
+  "nazev": "Nekrolog poručíka von Löwe: přepadení granátnického praporu v. Gillern na Wulfsbergu 1778",
+  "shrnuti": "Při úmrtí poručíka von Löwe (12. 12. 1786 v Břehu) měsíčník líčí, jak byl granátnický prapor v. Gillern, u něhož Löwe sloužil, v noci z 1. na 2. září 1778 přepaden císařskými na Wulfsbergu nad Lewinem v Kladsku; Löwe se svou hlídkou dal praporu čas zformovat se a odrazit nepřítele.",
+  "svazek": "tisk_provinzialblaetter_1787_01",
+  "strana": "s. 87–88",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/1069/edition/951/content",
+  "pozn": "Přečetl pomocník (T6-1, 9. kolo)."
  }
 ]

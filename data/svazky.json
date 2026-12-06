@@ -3730,5 +3730,110 @@
   "svazek": "Varšava, Všech svatých, 1883, zemřelí",
   "popis": "Ověřený akt č. 572 (Leona Gillern). Rejstřík zemřelých 1880–1890 pod Г a Х přečten bez dalšího Gillerna.",
   "url": "https://metryki.genealodzy.pl/index.php?op=pg&id=1020&sy=1883d&kt=1"
+ },
+ "fs_glogau_n_1790_1795": {
+  "archiv": "Hlohov (Glogau), křty 1790–1795",
+  "portal": "FamilySearch",
+  "svazek": "Glogau, Taufen 1790–1795, DGS 007993896 (540 snímků)",
+  "popis": "Snímek 438 se zápisem z 30. 6. 1793 je volně čitelný (6. 12. 2026). Záhlaví strany „D234“. Kniha garnizonní (vrchní kaplan); vyznání knihy z katalogu neověřeno.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-XPD5"
+ },
+ "stammliste_preussen_1787_slub": {
+  "archiv": "SLUB Dresden, VD18 90157435",
+  "portal": "Sachsen.digital",
+  "svazek": "Kurzgefaßte Stamm- und Rangliste aller Regimenter der Königlich-Preußischen Armee … 1787 (vydáno 1788)",
+  "popis": "Fysilírské prapory s. 84–94; obrázek = strana + 6. Strany 83–94 chybějí v kopii ŚBC.",
+  "url": "http://digital.slub-dresden.de/id372150675-17870000"
+ },
+ "tisk_provinzialblaetter_1787_01": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 5 (1787), č. 1 (leden)",
+  "popis": "Úmrtí poručíka von Löwe s historkou o granátnickém praporu v. Gillern, s. 87–88.",
+  "url": "https://sbc.org.pl/dlibra/publication/1069/edition/951/content"
+ },
+ "tisk_provinzialblaetter_1787_06": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 5 (1787), č. 6 (červen)",
+  "popis": "Změny posádek, s. 550–551 (PDF 66–67).",
+  "url": "https://sbc.org.pl/dlibra/publication/1165/edition/1031/content"
+ },
+ "tisk_provinzialblaetter_1789_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 10 (1789), č. 12 (prosinec)",
+  "popis": "Projevy královské milosti, s. 561 (PDF 75); rejstřík PDF 106.",
+  "url": "https://sbc.org.pl/dlibra/publication/2315/edition/2125/content"
+ },
+ "tisk_provinzialblaetter_1802_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 36 (1802), č. 12 (prosinec), Anhang",
+  "popis": "Poděkování z Cullmickau, s. 472 (PDF 110).",
+  "url": "https://sbc.org.pl/dlibra/publication/13611/edition/12240/content"
+ },
+ "tisk_schlesische_zeitung_1779_026": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. 26, 1. 3. 1779",
+  "popis": "Válečná zpráva z Kladska, s. 202 (PDF 2).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/46364/edition/46208"
+ },
+ "tisk_schlesische_zeitung_1779_099": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. 99, 23. 8. 1779",
+  "popis": "Úřední předvolání dezertérů granátnického praporu v. Gillern, s. 871 (PDF 7).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/46437/edition/46281"
+ },
+ "tisk_schlesische_zeitung_1782_081": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. 81, 13. 7. 1782",
+  "popis": "Předvolání uprchlého podporučíka, s. 753–754 (PDF 9–10).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/64337/edition/64338"
+ },
+ "tisk_schlesische_zeitung_1782_120": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, Nachtrag k č. 120, 12. 10. 1782",
+  "popis": "Předvolání věřitelů statku Gurkau, s. 1099 (PDF 5).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/64376/edition/64377"
+ },
+ "tisk_schlesische_zeitung_1789_022": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. XXII, 21. 2. 1789",
+  "popis": "Zpráva z Berlína o udělení pluků, titulní strana (PDF 1).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/78989/edition/77428"
+ },
+ "tisk_schlesische_zeitung_1790_080": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. 80, 10. 7. 1790",
+  "popis": "Oznámení o zneužité pečeti, s. [906] (PDF 12).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/79312/edition/77725"
+ },
+ "tisk_schlesische_zeitung_1791_120": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, č. 120, 10. 10. 1791",
+  "popis": "Oznámení úmrtí tety Hedwig von Giller, s. 1378 (PDF 6).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/79740/edition/78069"
+ },
+ "tisk_schlesische_zeitung_1791_154": {
+  "archiv": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego, Schlesische privilegirte Zeitung",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische privilegirte Zeitung, Nachtrag k č. 154, 31. 12. 1791",
+  "popis": "Výzva neznámým odkazovníkům Marie Hedwig von Gillern, s. 1765 (PDF 9).",
+  "url": "https://bibliotekacyfrowa.pl/dlibra/publication/79775/edition/78103"
+ },
+ "usc_opole_z_1882": {
+  "archiv": "Archiwum Państwowe w Opolu, Urząd Stanu Cywilnego Opole, 45/1016/0/2.5/119",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "USC Opole, úmrtí 1882 (Nr. 1–404)",
+  "popis": "Civilní úmrtní registr Opole 1882, 411 skenů; číslo skenu = číslo zápisu + 3.",
+  "url": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/4760928"
  }
 }

@@ -9019,7 +9019,8 @@
         "Jeho vnuk Stanisław Rudolf se 23. 11. 1904 oženil se sestřenicí Otylií Marií Szymkowskou, dcerou Michaliny Amalie. Matrika a dispenz dokládají jejich pokrevní příbuzenství.",
         "V adresáři pro rok 1869 je v Dąbrowě přednosta zapsaný Rudolf Hillern a pokladník Ignacy Majewski. [úsudek] Pravděpodobně jde o stejného Rudolfa, protože ročenka 1870 jmenuje v Radomsku přednostu Rudolfa Gillerna a expedienta Ignacyho Majewského.",
         "Ročenka pro rok 1872 potvrzuje Rudolfa Gillerna jako přednostu stanice v Radomsku. U téže stanice je jeho zeť Wincenty Grytza traťovým dozorcem.",
-        "Varšavský Kurjer Warszawski z 1. 6. 1890 zval na mši „za dusze ś. p. Rudolfa i Otylji Gillern“ v kostele Všech svatých na Grzybowě. Rudolf tedy zemřel před 1. 6. 1890. Místo a přesné datum úmrtí nejsou známy."
+        "Varšavský Kurjer Warszawski z 1. 6. 1890 zval na mši „za dusze ś. p. Rudolfa i Otylji Gillern“ v kostele Všech svatých na Grzybowě. Rudolf tedy zemřel před 1. 6. 1890. Místo a přesné datum úmrtí nejsou známy.",
+        "Syn Bronisław Aleksander, obchodník, zemřel 31. 3. 1923 ve Varšavě; jeho úmrtní akt uvádí rodiče Rudolfa a Otylii rozenou Raseckou. Varšavské úmrtní knihy Všech svatých 1880–1890 a farností sv. Barbory, sv. Alexandra, P. Marie Loretánské, sv. Jana a sv. Kříže 1883–1890 Rudolfa nejmenují."
       ],
       "zaznamy": [
         "n_1841_zarki_gillern_celestyna_opis",
@@ -9087,6 +9088,10 @@
         {
           "vztah": "syn",
           "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "syn",
+          "profil": "bronislaw_aleksander_gillern_1849"
         },
         {
           "vztah": "dcera",
@@ -9170,6 +9175,10 @@
         {
           "vztah": "syn",
           "profil": "sylwester_ludwik_gillern_1850"
+        },
+        {
+          "vztah": "syn",
+          "profil": "bronislaw_aleksander_gillern_1849"
         },
         {
           "vztah": "dcera",
@@ -9311,6 +9320,56 @@
         {
           "vztah": "dcera",
           "profil": "otylia_maria_szymkowska_gillern"
+        }
+      ]
+    },
+    "bronislaw_aleksander_gillern_1849": {
+      "jmeno": "Bronisław Aleksander Gillern",
+      "krest": "Bronisław Aleksander",
+      "roky": "* asi 1849, † 31. 3. 1923 Varšava",
+      "stav": "doc",
+      "vazba": "Syn Rudolpha Gillern a Otylie rozené Rasecké podle vlastního úmrtního aktu. Obchodník ve Varšavě.",
+      "fakta": [
+        "Zemřel 31. 3. 1923 ve Varšavě v ulici Chmielna č. 77 jako ženatý obchodník ve věku 74 let. Úmrtní akt ho uvádí jako rodáka z Varšavy a syna Rudolfa a Otylie rozené Rasecké. Zanechal vdovu Ludwiku rozenou Kreczko.",
+        "[úsudek] Narodil se nejspíš roku 1849: sestra Michalina se narodila 2. 7. 1848 v Płyćwi a bratr Sylwester 28. 4. 1850 v Bobrownikách. Údaj „rodem z Varšavy“ může označovat i pozdější domovskou příslušnost.",
+        "Jde o jiného syna než Stanisława Bronisława (* 1846), který zemřel roku 1856 v Rudě Guzowské.",
+        "V červenci 1883 bydlel s manželkou Ludwikou v ulici Twarda ve Varšavě, kde zemřela jejich dcera Leona; úmrtí sám ohlásil jako soukromý úředník. [úsudek] Telegram pro „Gillern, Twarda 2“, nedoručený 2. 7. 1884 (Kurjer Warszawski 3. 7. 1884), byl nejspíš určen jemu."
+      ],
+      "zaznamy": [
+        "z_1923_warszawa_gillern_bronislaw_aleksander",
+        "z_1883_warszawa_gillern_leona"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "rudolph_gillern_rybnik"
+        },
+        {
+          "vztah": "matka",
+          "profil": "otylia_klementyna_gillern_zarki"
+        },
+        {
+          "vztah": "dcera",
+          "profil": "leona_gillern_1883"
+        }
+      ]
+    },
+    "leona_gillern_1883": {
+      "jmeno": "Leona Gillernová",
+      "krest": "Leona",
+      "roky": "* asi 1880 Varšava, † 12. 7. 1883 Varšava",
+      "stav": "doc",
+      "vazba": "Dcera Bronisława Gillerna a Ludwiky rozené Kreczko, vnučka Rudolpha Gillern.",
+      "fakta": [
+        "Zemřela ve Varšavě v ulici Twarda o půlnoci před 1. (13.) 7. 1883, ve věku asi tří let (?). Narodila se ve Varšavě. Úmrtí ohlásil otec Bronisław Gillern spolu s Henrykem Iwanickim, oba soukromí úředníci."
+      ],
+      "zaznamy": [
+        "z_1883_warszawa_gillern_leona"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "bronislaw_aleksander_gillern_1849"
         }
       ]
     },
@@ -12014,6 +12073,23 @@
                     ]
                   },
                   {
+                    "jmeno": "Bronisław Aleksander Gillern",
+                    "stav": "doc",
+                    "vazba": "doc",
+                    "roky": "* asi 1849, † 31. 3. 1923 Varšava",
+                    "profil": "bronislaw_aleksander_gillern_1849",
+                    "manzel": "Ludwika Kreczko",
+                    "deti": [
+                      {
+                        "jmeno": "Leona Gillernová",
+                        "stav": "doc",
+                        "vazba": "doc",
+                        "roky": "* asi 1880 Varšava, † 12. 7. 1883 Varšava",
+                        "profil": "leona_gillern_1883"
+                      }
+                    ]
+                  },
+                  {
                     "jmeno": "Sylwester Ludwik Gillern",
                     "stav": "doc",
                     "vazba": "doc",
@@ -12122,7 +12198,7 @@
                     "pozn": "Z druhého manželství s Teresou Mühlbauerovou."
                   }
                 ],
-                "pozn": "Devět doložených dětí s Otylií Raseckou, syn Adam s Teresou Mühlbauerovou."
+                "pozn": "Deset doložených dětí s Otylií Raseckou, syn Adam s Teresou Mühlbauerovou."
               }
             ]
           },

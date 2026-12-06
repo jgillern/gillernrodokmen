@@ -3716,5 +3716,19 @@
   "svazek": "Sadská 04, N 1725–1743, N nemanželské 1736–1743, O 1726–1743",
   "popis": "Kniha fary Sadská (Hradištko, Třebestovice, Kostelní Lhota …); křty VII/1725 od sn. 4, 1733 = sn. 57, 1738 = sn. 119, 1741 = sn. 159, konec křtů sn. 208; nemanželské sn. 210–219; oddaní 1726 od sn. 220, 1733 = sn. 239–240, konec sn. 299.",
   "url": "https://ebadatelna.soapraha.cz/d/11452"
+ },
+ "warsawws_z_1923": {
+  "archiv": "Archiwum Archidiecezjalne Warszawskie",
+  "portal": "Skanoteka, Polskie Towarzystwo Genealogiczne",
+  "svazek": "Varšava, Všech svatých, 1923, zemřelí",
+  "popis": "Ověřený akt č. 229 (Bronisław Aleksander Gillern). Ročník zpřístupněn obrazem na portálu PTG (duplikát ve farním archivu).",
+  "url": "https://metryki.genealodzy.pl/index.php?op=pg&id=1&sy=548&kt=1"
+ },
+ "warsawws_z_1883": {
+  "archiv": "Archiwum Państwowe w Warszawie, 1219d",
+  "portal": "Skanoteka, Polskie Towarzystwo Genealogiczne",
+  "svazek": "Varšava, Všech svatých, 1883, zemřelí",
+  "popis": "Ověřený akt č. 572 (Leona Gillern). Rejstřík zemřelých 1880–1890 pod Г a Х přečten bez dalšího Gillerna.",
+  "url": "https://metryki.genealodzy.pl/index.php?op=pg&id=1020&sy=1883d&kt=1"
  }
 }

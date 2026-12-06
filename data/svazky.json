@@ -3308,5 +3308,75 @@
   "svazek": "Ober Glogau, kath., Tote 1682–1825, film 2043910, DGS 007769350",
   "popis": "Snímky zamčené (6. 12. 2026). Index FamilySearch odkazuje na s. 334, snímek 237.",
   "url": "https://www.familysearch.org/search/catalog/737716"
+ },
+ "weber_1880_jb8": {
+  "archiv": "Google Books",
+  "portal": "Google Books",
+  "svazek": "Weber, Geschichte des Rheinischen Jäger-Bataillons Nr. 8 (1880)",
+  "popis": "Historie praporu myslivců č. 8 (Wetzlar) s kmenovým listem důstojníků; jen ukázkový režim.",
+  "url": "https://books.google.com/books?id=2bsM6utGOIAC"
+ },
+ "pflugradt_1881_jb2": {
+  "archiv": "Google Books",
+  "portal": "Google Books",
+  "svazek": "Pflugradt, Geschichte des Pommerschen Jäger-Bataillons Nr. 2 (1881)",
+  "popis": "Historie pomořanského praporu myslivců č. 2; jen ukázkový režim.",
+  "url": "https://books.google.com/books?id=iNcQAAAAYAAJ"
+ },
+ "alt_1869": {
+  "archiv": "Google Books",
+  "portal": "Google Books",
+  "svazek": "Alt, Das Königlich Preussische stehende Heer (1869)",
+  "popis": "Soupisy velitelů útvarů pruské armády, s. 368.",
+  "url": "https://books.google.com/books?id=D540AQAAMAAJ"
+ },
+ "wehrzeitung_1853": {
+  "archiv": "Google Books",
+  "portal": "Google Books",
+  "svazek": "Preußische Wehr-Zeitung 1853, sv. 5",
+  "popis": "Vojenské noviny, zpráva z Wetzlaru 20. 3. 1853, s. 268 (3087).",
+  "url": "https://books.google.com/books?id=F0iq5Itcl40C"
+ },
+ "neuwieder_intelligenzblatt_1847_12_06": {
+  "archiv": "Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Neuwieder Intelligenz- und Kreisblatt, 6. 12. 1847",
+  "popis": "Inzerce, s. 2.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/IHQGFUQGHNAX36PDFIKUN45ZWHPCA6ZY"
+ },
+ "adressbuch_berlin_1865": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1865",
+  "popis": "Abecední seznam obyvatel, s. 159.",
+  "url": "https://digital.zlb.de/viewer/image/34111732_1865/163/"
+ },
+ "adressbuch_berlin_1867": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1867",
+  "popis": "Abecední seznam obyvatel, s. 173.",
+  "url": "https://digital.zlb.de/viewer/image/34111732_1867/177/"
+ },
+ "adressbuch_berlin_1868": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1868",
+  "popis": "Abecední seznam obyvatel, s. 187.",
+  "url": "https://digital.zlb.de/viewer/image/34111732_1868/191/"
+ },
+ "adressbuch_berlin_1870": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1870",
+  "popis": "Abecední seznam obyvatel, s. 214.",
+  "url": "https://digital.zlb.de/viewer/image/34111732_1870/258/"
+ },
+ "adressbuch_berlin_1871": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1871",
+  "popis": "Abecední seznam obyvatel, s. 211.",
+  "url": "https://digital.zlb.de/viewer/image/34111732_1871/269/"
  }
 }

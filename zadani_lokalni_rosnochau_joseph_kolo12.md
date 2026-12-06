@@ -18,7 +18,7 @@ Pravidla:
 - **Rozliš index, katalog, fulltext a skutečně přečtený zápis.** Nejisté slovo zvětši a ulož výřez. Než výřez uložíš, odsuň kurzor myši z textu.
 
 **Proč – co víme:**
-- **Joseph svobodný pán von Gillern**, poručík, se **30. 6. 1818 v Rosnochau** (Rożnów u Głogówku) oženil s **Charlottou von Winkler**. Žil v Horních Marklowicích (synové * 4. 6. 1819 a 19. 5. 1823), roku 1847 byl celním výběrčím v Ostrosnitze. [úsudek] Pravděpodobně je to **Josephus Antonius**, * 15. 8. 1790 v Polnisch Gandau, syn **Carla Josepha svobodného pána z Gillernů** († 1824 Ober-Glogau) a **Antonie rozené von Nerlich** z Reisewitz u Otmuchova. Přímý doklad, který by to potvrdil, chybí.
+- **Joseph svobodný pán von Gillern**, poručík, se **30. 6. 1818 v Rosnochau** (Rożnów u Głogówku) oženil s **Charlottou von Winkler**. Žil v Horních Marklowicích (synové * 4. 6. 1819 a 19. 5. 1823), roku 1847 byl celním výběrčím v Ostrosnitze. [úsudek] Možná je to **Josephus Antonius** (odhad asi 75 %), * 15. 8. 1790 v Polnisch Gandau, syn **Carla Josepha svobodného pána z Gillernů** († 1824 Ober-Glogau) a **Antonie rozené von Nerlich** z Reisewitz u Otmuchova. Přímý doklad, který by to potvrdil, chybí.
 - Synové Josepha jsou pravděpodobně **Benno** (vojenský auditor, † po 1883) a **Herrmann** (1849 auskultátor v Ratiboři, 1852 referendář přeložený do obvodu berlínského komorního soudu).
 - **Nový nález:** *Schlesische Zeitung* č. 111 ze 7. 3. 1857, PDF s. 4 (https://www.sbc.org.pl/dlibra/publication/801422/edition/754227/content):
   > „Todes-Anzeige. Den heut nach langen, schweren Leiden erfolgten Tod unseres theuren Neffen, des Kammergerichts-Referendarius a. D., Herrmann Baron von Gillern, zeigen wir … Patschkau, den 3ten März 1857. Bürgermeister Bergmann und Frau.“

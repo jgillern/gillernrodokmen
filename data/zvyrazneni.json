@@ -10917,5 +10917,29 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1646_kuncice_giller_rychtar_platba_medlice": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1647_kerhartice_giller_svedek_michstein": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

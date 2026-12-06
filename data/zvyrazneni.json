@@ -11044,5 +11044,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1755_krnov_zd_frobel_giller_beystand": {
+  "boxes": [
+   [
+    0.0,
+    0.42,
+    0.75,
+    0.63
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1869_glatz_woyciechowsky_gillern_tisk": {
+  "boxes": [
+   [
+    0.0,
+    0.6,
+    1.0,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

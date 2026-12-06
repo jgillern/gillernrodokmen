@@ -3583,5 +3583,19 @@
   "svazek": "Schlesische Zeitung, č. 111, 7. 3. 1857",
   "popis": "Úmrtní oznámení je na PDF s. 4.",
   "url": "https://www.sbc.org.pl/dlibra/publication/801422/edition/754227/content"
+ },
+ "zao_zd_krnov_953": {
+  "archiv": "Zemský archiv v Opavě, NAD 1 Slezský stavovský archiv, inv. 953, sign. 9",
+  "portal": "Digitální badatelna ZA Opava (digi.archives.cz)",
+  "svazek": "Krnovské zemské desky 1739–1756 (72 snímků)",
+  "popis": "Vklady smluv knížectví krnovského; rejstřík ve svazku není. Pozůstalost Johanna Franze von Frobel na Loděnici a Táboře 1754–1756 na sn. 58–70.",
+  "url": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=68&myEntityUuid=F834C99883A611E187A40025649FEBC7"
+ },
+ "tisk_breslauer_zeitung_1869_06_04": {
+  "archiv": "Staatsbibliothek zu Berlin (Deutsches Zeitungsportal)",
+  "portal": "Deutsches Zeitungsportal (deutsche-digitale-bibliothek.de)",
+  "svazek": "Breslauer Zeitung, 4. 6. 1869",
+  "popis": "Rubrika „Familien-Nachrichten – Todesfälle“ na s. 6.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GL4MBBIS6E37KHSGGG6E37HUAXREYFI?issuepage=6"
  }
 }

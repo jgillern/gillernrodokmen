@@ -10082,5 +10082,27 @@
   "svazek": "tisk_schlesische_zeitung_1857_111",
   "odkaz": "https://www.sbc.org.pl/dlibra/publication/801422/edition/754227/content",
   "pozn": "Oznámení neuvádí věk ani rodiče. Rodné jméno paní Bergmannové a druh příbuzenství nejsou známy."
+ },
+ {
+  "klic": "j_1755_krnov_zd_frobel_giller_beystand",
+  "druh": "J",
+  "datum": "25. 4. 1755",
+  "nazev": "Krnovské zemské desky: Carl Joseph von Giller opatrovníkem (Beystand) vdovy Marie Anny von Frobel",
+  "shrnuti": "Transakci o pozůstalosti Johanna Franze von Frobel na Loděnici a Táboře (Loděnice 25. 4. 1755) podepsali poručník Johann Julius von Frobel (otec zemřelého), vdova „Maria Anna von Frobel gebohrne von Holdenhertz (?)“, „Carl Joseph von Giller als Erbettener Beystand“ (vyžádaný opatrovník vdovy), Joseph von Frobel (bratr zemřelého) a dva vyžádaní svědci. Ve stejném řízení je Carl Joseph na sn. 62 podepsán jako vyžádaný svědek a na sn. 64 spolu s krnovským purkmistrem Dittrichem jako vystavitel svědectví o 5000 zl (Krnov 11. 12. 1754).",
+  "strana": "sn. 68, fol. 64v–65 (též sn. 58–64)",
+  "svazek": "zao_zd_krnov_953",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=68&myEntityUuid=F834C99883A611E187A40025649FEBC7",
+  "pozn": "Rodné jméno vdovy je ve svazku čtyřikrát; pomocník čte „Feldenhertz (?)“, Claude z výřezů spíš „Holdenhertz (?)“. Jisté je „gebohrne von …hertz“, ne „von Giller“. Sirotci: Johann Julius ml. a Maria Magdalena († 1755). Přečetl pomocník (T2-27, 7. kolo), výřezy ověřil Claude."
+ },
+ {
+  "klic": "z_1869_glatz_woyciechowsky_gillern_tisk",
+  "druh": "Z",
+  "datum": "nejpozději 4. 6. 1869",
+  "nazev": "Úmrtí paní kapitánové von Woyciechowsky rozené svobodné paní von Gillern v Kladsku",
+  "shrnuti": "V přehledu úmrtí Breslauer Zeitung ze 4. 6. 1869: „Frau Hauptm. v. Woyciechowsky, geb. Freiin v. Gillern, in Glatz.“ – paní kapitánová von Woyciechowsky, rozená svobodná paní von Gillern, v Kladsku (Glatz, dnes Kłodzko).",
+  "strana": "s. 6",
+  "svazek": "tisk_breslauer_zeitung_1869_06_04",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GL4MBBIS6E37KHSGGG6E37HUAXREYFI?issuepage=6",
+  "pozn": "Jen jednořádkový přehled; křestní jméno, věk, přesné datum ani rodiče neuvádí. Totožnost s Charlottou (1820, 1824) je úsudek: jiná Woyciechowsky rozená von Gillern není známa. Našel pomocník (T6-7, 11. kolo), výřez ověřil Claude."
  }
 ]

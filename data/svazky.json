@@ -2008,11 +2008,11 @@
   "url": "https://www.familysearch.org/en/search/catalog/film?dgs=005398576&cat=olib:2171619&i=0"
  },
  "kr_i_2_808": {
-   "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, sign. Kr I 2, inv. č. 808",
-   "portal": "FamilySearch",
-   "svazek": "Krnov, oddaní 1658–1737 a zemřelí 1669–1737, vol. 808, DGS 005398577",
-   "popis": "383 snímků. V prohlížeči kolekce je oddací část označena jako „Baptisms“. Sn. 12 a 37 jsou oddavky a sn. 303 patří do části zemřelých. Oddavka roku 1682 je na sn. 77. Pohřby z let 1678 a 1692 jsou na sn. 312 a 327.",
-   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KL-R"
+  "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, sign. Kr I 2, inv. č. 808",
+  "portal": "FamilySearch",
+  "svazek": "Krnov, oddaní 1658–1737 a zemřelí 1669–1737, vol. 808, DGS 005398577",
+  "popis": "383 snímků. V prohlížeči kolekce je oddací část označena jako „Baptisms“. Sn. 12 a 37 jsou oddavky a sn. 303 patří do části zemřelých. Oddavka roku 1682 je na sn. 77. Pohřby z let 1678 a 1692 jsou na sn. 312 a 327. Pohřby X/1733 – 24. 5. 1737 jsou na sn. 380–383; mezi březnem a říjnem 1734 je mezera s poznámkou o pokračování jinde (sn. 380). Pohřby od 25. 5. 1737 jsou ve vol. 814 (DGS 005398583).",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9KL-R"
  },
  "ap_wroclaw_82_28_0_1_177": {
   "archiv": "Archiwum Państwowe we Wrocławiu, Akta miasta Wrocławia (zespół 82/28), řada 82/28/0/1 Śląsk – sprawy dotyczące całej dzielnicy (księgi lit. A), sign. 82/28/0/1/177, stará sign. A 46, 2",
@@ -2991,7 +2991,7 @@
   "archiv": "Zemský archiv v Opavě, NAD 1 Slezský stavovský archiv, inv. č. 1005",
   "portal": "Digitální badatelna ZA Opava",
   "svazek": "Protokoly zemského sněmu knížectví opavského 1726–1736 (320 snímků)",
-  "popis": "Protokol je česky, vede se po sněmech: záhlaví „Letha Páně … byl sjezd zemský“, seznam přítomných, číslované body a podpisy. Strana = číslo tužkou vpravo nahoře. Prošlé snímky do 5. 12. 2026: 2–31, 200–251, 260–263, 266, 269, 278–281.",
+  "popis": "Protokol je česky, vede se po sněmech: záhlaví „Letha Páně … byl sjezd zemský“, seznam přítomných, číslované body a podpisy. Strana = číslo tužkou vpravo nahoře. Prošlé snímky do 6. 12. 2026: 2–60, 168–170, 185–251, 252–320 (konec knihy, sn. 320 = zadní deska). Sněmy 1727 začínají na sn. 31, 33, 39, 43, 46, 50, 54, 57; sněmy 1732 na sn. 191 (14. 1.), 197 (27. 10. ?) a 200 (11. 12.).",
   "url": "https://digi.archives.cz/da/permalink?xid=F834C90483A611E187A40025649FEBC7"
  },
  "hkr_779_1744r": {
@@ -3063,5 +3063,19 @@
   "svazek": "Carl von Ledebur, Tonkünstler-Lexicon Berlin's von den ältesten Zeiten bis auf die Gegenwart, Berlin 1861",
   "popis": "Heslo Krüger (Hugo), s. 301.",
   "url": "https://www.google.cz/books/edition/_/WZnkAAAAMAAJ?gbpv=1&pg=PA301"
+ },
+ "za_opava_nad3_inv112_inkolat_1845": {
+  "archiv": "Zemský archiv v Opavě, NAD 3, inv. č. 112",
+  "portal": "Digitální badatelna ZA Opava",
+  "svazek": "Seznam šlechtických rodin s inkolátem ve Slezsku (1845), 21 snímků",
+  "popis": "Úřední seznam inkolátu schopných rodin, jejichž spisy jsou v zemských deskách těšínských, opavských a krnovských; zahrnuje jen rodiny, které nebyly v dřívějším seznamu z roku 1833. Sedm sloupců: datum udělení, jméno a stav, vlast, důvody, druh inkolátu, prameny, poznámka. Sken má nízké rozlišení. Prošlé snímky do 6. 12. 2026: 1, 7 (písmeno G).",
+  "url": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=7&myEntityUuid=2FC6F97795A911E19A5E001A9F6005B7"
+ },
+ "fs_krnov_krty_1721_1758_810": {
+  "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, vol. 810",
+  "portal": "FamilySearch",
+  "svazek": "Krnov, křty 1721–1758, vol. 810, DGS 005398579",
+  "popis": "392 snímků, online po přihlášení, bez jmenného rejstříku a bez indexu. Sn. 157 = XI–XII/1732, 158 = I/1733, 168 = I/1734, 178 = I/1735, 188 = I/1736, 197 = XII/1736. Prošlé snímky do 6. 12. 2026: 157–197 (XI/1732 – I/1737). Souběžná řada křtů 1721–1788 je vol. 812 (DGS 005398581).",
+  "url": "https://www.familysearch.org/search/catalog/2171619"
  }
 }

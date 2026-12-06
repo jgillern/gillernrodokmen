@@ -1994,6 +1994,7 @@
         "Vídeňské státní kalendáře ho uvádějí jako „Carl Joseph Freyherr von Gillern“: 1736–1746 rada dvorské komory, 1738–1741 rada univerzální bankality, 1746–1760 dvorský rada ministeriální bankovní deputace, od 1756 „skutečný dvorský rada“. Celou dobu bydlel v lichtenštejnském domě na Starém selském trhu (Bauernmarkt). Jiný Giller v těchto úřadech nebyl.",
         "Rakouský mírový vyjednavač za první slezské války: na podzim 1741 ho Marie Terezie jako „dvorského komorního a bankovního radu barona z Gillernů“ poslala do Opavy dojednat s Pruskem mír. Vybrala ho proto, že k němu prý pruský král dříve choval přízeň a že mohl kvůli „vrchnímu dohledu nad všemi lichtenštejnskými panstvími“ do Opavy odjet nenápadně. Jednal přes britského vyslance lorda Hyndforda; když Prusové vtáhli na Moravu, uchýlil se přes Melč do Olomouce a 29. 12. 1741 se vrátil do Vídně. Podílel se i na tereziánských reformách v Čechách.",
         "K jeho rytířskému stavu vede vídeňský archiv několik aktů z let 1724 a 1726. Akt z roku 1726 dokládá také dobový vratislavský repertář, v němž lze spolehlivě přečíst den a rok. Schimon píše u 5. 3. 1726 o službách předků ve švédských válkách a při uherských nepokojích. Modelhart (1917, s. 89) podle intimace vratislavského vrchního úřadu opavskému zemskému hejtmanství (Vídeň 5. 3. 1726, Vratislav 1. 10. 1732) píše: „Sein Großvater diente im schwedischen Krieg und in bayrischen Kriegen. Er selbst war ein kluger, gebildeter Mann.“ Dědem po otci byl kunčický rychtář Christoph Giller; jméno děda ani strana rodiny ve výtahu nejsou. K 4. 6. 1732 je společný český stav svobodných pánů s Johannem Christophem nově doložen vratislavským úředním repertářem; oba muže v něm podle nejistého čtení nazývá „Gebrüdern (?) Vettern (?)“, tedy bratranci. Datum odpovídá Doerrově citaci pražského salbuchu (Ledebur uvádí 24. 9.).",
+        "Opavský úřední soupis rodin s inkolátem ve Slezsku (1845) vede „Diplom 5 März 1726 – Giller(n ?) Karl Joseph von – Inkolat im Ritterstande“. Vlast ani důvody povýšení nevyplňuje a svobodnopanský stav z roku 1732 neuvádí.",
         "29. 12. 1742 koupil panství Koryčany na Moravě od Antona Emericha Horeckého z Horky za 164 000 zlatých. (zemské desky, d'Elvert 1874; podle knihy Hrad Cimburk 1940 17. 12. 1742)",
         "V Koryčanech v letech 1747–1750 kmotroval poddaným i úředníkům panství, roku 1750 spolu s manželkou Josefou; jeho sekretářem tam byl Adam Effenberger.",
         "Nad portálem koryčanského zámku je společný erb Karla Josefa a Marie Josefy Fellnerové, podle Karla Müllera z poloviny 18. století. Na Gillernově štítu je vidět štítek s hlavou v turbanu. Stejnou dvojici rodových znaků popisuje Müller nad vstupem do kostela v Jestřabicích a na panské lavici v Koryčanech.",
@@ -2111,6 +2112,7 @@
       ],
       "zaznamy": [
         "j_1726_vratislav_gillern_karel_josef_rytir_repertar",
+        "j_1845_opava_inkolat_soupis_giller_karl_joseph",
         "j_1732_vratislav_gillern_baroni_repertar",
         "j_1750_korycany_gillern_fellner_aliancni_erb",
         "j_1762_wien_gillern_fellner_osteschau_testament",
@@ -3746,12 +3748,20 @@
         "V dubnu 1723 se ve vídeňské skotské farnosti (u Skotů) oženil s urozenou pannou Joannou Magdalenou von Mohr zu … und Mohrenberg, komornou kněžny z Lambergu, rodačkou z Bolzana v Tyrolsku, dcerou žijících rodičů Michaela a Christiny von Mohr. Oddával P. Henricus, třetí ohláška byla prominuta.",
         "Svědky na svatbě byli jeho starší příbuzný Carolus Josephus von Giller, císařský rada a knížecí lichtenštejnský dvorní rada (pozdější svobodný pán a pán Koryčan), a pan Jos. Bapt. (?) von …, rada dvorské komory.",
         "Na sněmu knížectví opavského 22. (?) 4. 1734 je jmenován „pán Carolus Joseph z Giller jakožto knížecí lichtenštejnský komorní purkrabí“, snad v Krnově (?), při jednání o hranicích obou knížectví. Zápis ho nenazývá baronem. [úsudek] Lichtenštejnským sekretářem pro Opavsko a Krnovsko byl podle Sinapia (1728) on; jeho staršímu příbuznému Karlu Josefovi, od roku 1732 svobodnému pánovi a dvornímu komornímu radovi ve Vídni, by zápis spíše přiřkl titul barona. Totožnost doložena není.",
+        "Opavský sněm 18. 1. 1734 projednal stížnost svobodného pána Jindřicha Moravčického (?) z Rüdiger (?) na „pana Carla Josepha z Giller gakožto knížecího lichtenštejnského komorního burggrabího w Krnowě“: dal prý odehnat dobytek ze statku Bobolusky (?) jako příslušný k holasovickému (?) dvoru. Stavové věc odkázali k příslušnému soudu. Na dalším sněmu roku 1734 byli k témuž sporu o kusy na hranici obou knížectví jmenováni komisaři Mitrovský a Wipplar. Úřad v Krnově je v obou zápisech čten jistě, titul barona chybí.",
+        "V krnovské křestní matrice stál 8. 3. 1735 „der Wohl Edl Gebohrne Herr Carl Joseph von Giller, Hochfürstl: Camer Burggraff“ místo nepřítomného kmotra, svobodného pána von Hamberg (?), a 25. 9. 1736 byl sám kmotrem; v obou případech u syna císařského akcízního úředníka Johanna Leopolda von Schmeltzdorf (?). Zápisy ho nenazývají baronem (u Hamberga píší „Freyherr“) a manželku nejmenují. [úsudek] Karel Josef (* asi 1690) se psal svobodným pánem už v roce 1730, krnovský komorní purkrabí je tedy nejspíš tento Carl Joseph.",
+        "6. 3. 1735 byla v Krnově kmotrou „die Wohl Edl Gebohrne Freyle Maria Anna Genovefa v. Giller“, urozená svobodná slečna. Vztah ke Carlu Josephovi zápis neuvádí; [úsudek] mohla by být jeho dcerou nebo sestrou.",
         "Nejspíš on je „Carolus eques de Güller, Moravus, Karlsbergensis“, zapsaný na olomoucké univerzitě 13. a 15. 12. 1712 (Matrika olomoucké univerzity, edice 2023)."
       ],
       "zaznamy": [
         "n_1696_giller_carl_joseph",
         "o_1723_giller_mohr",
-        "j_1734_opava_snem_carl_joseph_giller_purkrabi"
+        "j_1734_opava_snem_carl_joseph_giller_purkrabi",
+        "j_1734_opava_snem_giller_moravcicky_stiznost",
+        "j_1734_opava_snem_giller_moravcicky_komise",
+        "n_1735_krnov_schmeltzdorf_giller_carl_joseph_kmotr",
+        "n_1736_krnov_schmeltzdorf_giller_carl_joseph_kmotr",
+        "n_1735_krnov_zaynisch_genovefa_giller_kmotra"
       ],
       "vztahy": [
         {

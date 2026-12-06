@@ -9597,5 +9597,77 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1845_opava_inkolat_soupis_giller_karl_joseph": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1734_opava_snem_giller_moravcicky_stiznost": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1734_opava_snem_giller_moravcicky_komise": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1735_krnov_zaynisch_genovefa_giller_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1735_krnov_schmeltzdorf_giller_carl_joseph_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1736_krnov_schmeltzdorf_giller_carl_joseph_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

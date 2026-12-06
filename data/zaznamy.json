@@ -9851,5 +9851,71 @@
   "svazek": "hf_1192_1742r",
   "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1192_1742R_prot/?pg=123&layout=s",
   "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Úřední doklad k jednání v Opavě na podzim 1741 (mírové vyjednávání s Pruskem); celkové náklady asi 1989 zlatých."
+ },
+ {
+  "klic": "j_1849_breslauer_herrmann_gillern_auskultator",
+  "druh": "J",
+  "datum": "16. 3. 1849",
+  "nazev": "Auskultátor Herrmann von Gillern přeložen od vrchního zemského soudu v Ratiboři do Vratislavi",
+  "shrnuti": "V obvodu vrchního zemského soudu v Ratiboři byl přeložen „der Auskultator Herrmann v. Gillern an das Ober-Landes-Gericht zu Breslau“.",
+  "strana": "s. 9",
+  "svazek": "breslauer_zeitung_1849_03_16",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/BC3G7T4B4OH5N4KMLJQGEVYGJVWOSAO6?query=Gillern&issuepage=9",
+  "pozn": "Přečetl pomocník (T6-7, 9. kolo), výřez ověřil Claude. Nejstarší dosud nalezený doklad Hermanna; roku 1852 je s Bennem referendářem u apelačního soudu v Ratiboři."
+ },
+ {
+  "klic": "j_1860_mwb_gillern_auditeur_torgau_rastatt",
+  "druh": "J",
+  "datum": "16. 2. 1860",
+  "nazev": "Posádkový auditor svobodný pán von Gillern z Torgau pověřen agendou u posádkového soudu v Rastattu",
+  "shrnuti": "Rozhodnutím generálního auditoriátu z 16. 2. 1860 byl „Frhr. v. Gillern, Garnison-Auditeur in Torgau“ pověřen výkonem agendy auditora u posádkového soudu pruské posádky spolkové pevnosti Rastatt.",
+  "strana": "s. 1",
+  "svazek": "mwb_1860_03_03",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/BQ4DGXMDRH44NRWR6EJ7WAC4EVBWSZ4C?query=Gillern&issuepage=1",
+  "pozn": "Přečetl pomocník (T6-7, 9. kolo), výřez ověřil Claude. Týž text Staats-Anzeiger 4. 3. 1860, s. 2. Křestní jméno chybí; [úsudek] posádkovým auditorem v Torgau byl Benno (oddací zápis 1855)."
+ },
+ {
+  "klic": "j_1861_arnsberg_gillern_divisionsauditeur_wesel",
+  "druh": "J",
+  "datum": "1. 3. 1861",
+  "nazev": "Divizní auditor von Gillern v Rastattu jmenován komisařem okresního soudu ve Weselu",
+  "shrnuti": "Apelační soud v Hammu oznámil 1. 3. 1861, že „der Divisions-Auditeur von Gillern zu Rastatt ist zum Commissar des Kreisgerichts zu Wesel ernannt“.",
+  "strana": "s. 12, č. 126",
+  "svazek": "amtsblatt_arnsberg_1861_03_09",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/SBNG4KQSFYW74QESTEBNOWAN54EGWWUL?query=Gillern&issuepage=12",
+  "pozn": "Přečetl pomocník (T6-7, 9. kolo), výřez ověřil Claude. Křestní jméno chybí; [úsudek] navazuje na posádkového auditora z Torgau pověřeného v únoru 1860 Rastattem, tedy Benna."
+ },
+ {
+  "klic": "o_1862_berlin_gillern_hugo_zimmermann_oznameni",
+  "druh": "O",
+  "datum": "18. 10. 1862",
+  "nazev": "Novinové oznámení sňatku Huga von Gillern a Magdaleny rozené Zimmermannové",
+  "shrnuti": "„Als ehelich Verbundene empfehlen sich statt besonderer Meldung Hugo v. Gillern, Magdalena v. Gillern, geb. Zimmermann. Berlin, den 18. October 1862.“",
+  "strana": "s. 6",
+  "svazek": "berlinische_nachrichten_1862_10_21",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBWJV5D65PVRBYCTY2MAG7EGRI6PB755?query=Gillern&issuepage=6",
+  "pozn": "Přečetl pomocník (T6-7, 9. kolo), výřez ověřil Claude. Datum souhlasí s indexem oddací knihy (o_1862_berlin_gillern_hugo_zimmermann_fs_index)."
+ },
+ {
+  "klic": "z_1846_gillern_major_7_kyrys_mwb",
+  "druh": "Z",
+  "datum": "15. 11. 1846",
+  "nazev": "Penzionovaný major von Gillern od 7. kyrysnického pluku v seznamu zemřelých důstojníků",
+  "shrnuti": "Seznam úmrtí propuštěných pruských důstojníků uvádí „v. Gillern, pens. Major vom 7. Kür. Regt.“, zemřelého 15. (listopadu 1846). Místo úmrtí ani křestní jméno neuvádí.",
+  "strana": "s. 3",
+  "svazek": "mwb_1847_09_25",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/TXIOLPSFAO4FGTNW6ETEPUCI2LC6G736?query=Gillern&issuepage=3",
+  "pozn": "Přečetl pomocník (T6-5, 1. kolo), výřez ověřil Claude. Měsíc je vyjádřen opakovacími znaménky pod „Novembr.“ o dva řádky výš, rok 1846 plyne z nadpisu sloupce. [úsudek] Jde o Leopolda (1786–1846) z rejstříku důstojníků 7. kyrysnického pluku."
+ },
+ {
+  "klic": "z_1871_berlin_hugo_gillern_musikzeitung",
+  "druh": "Z",
+  "datum": "20. 11. 1871",
+  "nazev": "Hudební noviny: 20. listopadu 1871 zemřel tenorista Krüger, vlastním jménem Hugo von Gillern",
+  "shrnuti": "„Am 20. verlor die Königl. Oper durch den Tod ein gegen 20 Jahre verdientes Mitglied, den Tenor Krüger oder wie sein eigentlicher Name war: Hugo von Gillern.“ Následuje ocenění jeho kariéry vedle tenoristy Mantia.",
+  "strana": "s. 2",
+  "svazek": "neue_berliner_musikzeitung_1871_11_29",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/OOQD4AOIWL73RSHFR43S4XQ7ZGXOGR6H?query=Gillern&issuepage=2",
+  "pozn": "Přečetl pomocník (T6-7, 9. kolo), výřez ověřil Claude. Den 20. 11. souhlasí s National-Zeitung 22. 11. („předevčírem“) a s rejstříkem berlínských knih zemřelých; životopisy uvádějí 19. 11."
  }
 ]

@@ -3476,5 +3476,47 @@
   "svazek": "Hoffinanz Registratur 1742, protokol kniha 1192 (rejstřík kniha 1193)",
   "popis": "Protokol dvorské komory 1742, řada Registratur; fol. 138v = pg=123 (podle pomocníka).",
   "url": "https://library.hungaricana.hu/en/view/FHKA_HF_1192_1742R_prot/"
+ },
+ "amtsblatt_arnsberg_1861_03_09": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Amtsblatt der Königlichen Regierung zu Arnsberg, 9. 3. 1861",
+  "popis": "Oznámení apelačního soudu v Hammu č. 126, s. 12.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/SBNG4KQSFYW74QESTEBNOWAN54EGWWUL"
+ },
+ "berlinische_nachrichten_1862_10_21": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Berlinische Nachrichten von Staats- und gelehrten Sachen, 21. 10. 1862",
+  "popis": "Rodinná oznámení, s. 6.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBWJV5D65PVRBYCTY2MAG7EGRI6PB755"
+ },
+ "breslauer_zeitung_1849_03_16": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Breslauer Zeitung, 16. 3. 1849",
+  "popis": "Personální zprávy z obvodu vrchního zemského soudu v Ratiboři, s. 9.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/BC3G7T4B4OH5N4KMLJQGEVYGJVWOSAO6"
+ },
+ "mwb_1847_09_25": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 25. 9. 1847",
+  "popis": "„Nachweisung der seit dem 15ten Januar 1847 […] Todesfälle von ausgeschiedenen und dimittirten Königlich Preußischen Offizieren“ (závěr), s. 3.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/TXIOLPSFAO4FGTNW6ETEPUCI2LC6G736"
+ },
+ "mwb_1860_03_03": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 3. 3. 1860",
+  "popis": "Rubrika „Militair-Justiz-Beamte“, s. 1. Týž text Staats-Anzeiger 4. 3. 1860, s. 2 (item LXF22IZ2EDZBJDDAHVP66Q27BYLHCKZR).",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/BQ4DGXMDRH44NRWR6EJ7WAC4EVBWSZ4C"
+ },
+ "neue_berliner_musikzeitung_1871_11_29": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Neue Berliner Musikzeitung, 29. 11. 1871",
+  "popis": "Berlínská hudební kronika, s. 2.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/OOQD4AOIWL73RSHFR43S4XQ7ZGXOGR6H"
  }
 }

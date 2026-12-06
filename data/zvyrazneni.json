@@ -9897,5 +9897,125 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1835_rangliste_gillern_premierporucik": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1836_rangliste_gillern_premierporucik": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1841_rangliste_gillern_premierporucik": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1842_rangliste_gillern_kapitan": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1846_rangliste_gillern_hejtman": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "z_1864_mwb_gillern_velitel_umrti": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1864_berlin_adresar_gillern_d": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1866_berlin_adresar_gillern_vdova": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1871_breslau_zeitung_kruger_hugo_puvod": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "z_1837_breslau_woyciechowski_pbl": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

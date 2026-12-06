@@ -8543,7 +8543,8 @@
         "n_1820_ottmachau_woyciechowsky_gillern_charlotte_noviny",
         "n_1824_simsdorf_woyciechowsky_gillern_syn_tisk",
         "z_1825_simsdorf_woyciechowsky_syn_tisk",
-        "z_1837_breslau_woyciechowski_kapitan"
+        "z_1837_breslau_woyciechowski_kapitan",
+        "z_1837_breslau_woyciechowski_pbl"
       ]
     },
     "eleonore_gillern_breslau_vdova": {
@@ -8608,7 +8609,7 @@
     "dominikus_gillern_breslau": {
       "jmeno": "Dominikus svobodný pán von Gillern",
       "krest": "Dominikus",
-      "roky": "Wetzlar a Vratislav, velitel praporů 1847–1854",
+      "roky": "* asi 1798/1799 – † 14. 8. 1864 Berlín; velitel praporů myslivců 1847–1854",
       "stav": "lit",
       "vazba": "Podle německé Wikipedie (bez uvedeného pramene) manžel Henrietty rozené Krügerové a otec pěvce Huga; dobové životopisy Huga jméno otce neuvádějí. Rodiče Dominika zatím nejsou doloženi; [úsudek] mohl být synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich.",
       "fakta": [
@@ -8621,7 +8622,10 @@
         "[úsudek] Souvislá řada ročenek ukazuje u vratislavských střelců téhož barona von Gillern: 1822 podporučík 1. oddílu, 1825, 1827, 1828 a 1829 podporučík a pobočník 2. oddílu, 1833 už bez funkce pobočníka. 18. 6. 1833 byl podporučík v. Gillern od 1. a 2. oddílu střelců povýšen na premiérporučíka. Už 6. 3. 1817 byl poddůstojník v. Gillern u 1. slezského praporu střelců povýšen na praporčíka; zda jde o téhož muže, není doloženo. Křestní jméno žádný z těchto dokladů neuvádí.",
         "Dobové životopisy Huga Krügera (Ledebur 1861, ADB 1883, Eisenberg 1903) uvádějí jen, že byl synem podplukovníka, pruského, případně vysokého pruského důstojníka. Jméno otce ani matky neuvádějí. Dominik podplukovníkem byl, jméno Dominik a matku Henriettu Krügerovou ale uvádí jen německá Wikipedie bez pramene.",
         "Vojenský týdeník doplňuje kariéru barona von Gillern: 5. 3. 1842 premiérporučík 1. oddílu střelců povýšen na nadpočetného kapitána; 11. 12. 1847 kapitán 6. oddílu jmenován velitelem 8. oddílu myslivců; 11. 11. 1854 propuštěn jako podplukovník a velitel 6. praporu myslivců s uniformou 8. praporu a s penzí. Křestní jméno ani jedna zpráva neuvádí.",
-        "[úsudek] 14. 8. 1864 zemřel v Berlíně (Friedrichstraße 35) podplukovník ve výslužbě svobodný pán von Gillern, rytíř několika řádů, v nedovršeném 66. roce věku. Zanechal manželku, děti, vnoučata a aspoň jednoho sourozence. Hodnost odpovídá veliteli propuštěnému roku 1854. Pokud jde o téhož muže, narodil se asi 1798/1799, tedy o pět let později než nejmladší známé dítě Carla Josepha a Antonie (Carl 1793). Na 1. 3. 1871 ohlásily berlínské noviny úmrtí ovdovělé paní podplukovníkové von Gillern.",
+        "14. 8. 1864 zemřel v Berlíně (Friedrichstraße 35) podplukovník ve výslužbě svobodný pán von Gillern, rytíř několika řádů, v nedovršeném 66. roce věku. Zanechal manželku, děti, vnoučata a aspoň jednoho sourozence. Vojenský týdeník 1865 ho v seznamu zemřelých důstojníků uvádí jako posledního velitele nynějšího 2. slezského praporu myslivců, tedy praporu, kterému Dominik velel v letech 1853–1854. Narodil se asi 1798/1799, o pět let později než nejmladší známé dítě Carla Josepha a Antonie (Carl 1793).",
+        "Berlínský adresář na rok 1864 ho vede jako „v. Gillern, D., Baron, Oberst-Lieut. a. D.“ na Friedrichstraße 35. Iniciála D. odpovídá jménu Dominik. Hned pod ním je zapsán královský dvorní operní pěvec H. von Gillern, zvaný Krüger.",
+        "Vdova je v berlínském adresáři 1866 zapsána jako „v. Gillern, vw. Oberst-Lt.“ v Jerusalemer Straße 60. Na 1. 3. 1871 ohlásily berlínské noviny úmrtí ovdovělé paní podplukovníkové von Gillern. Její křestní jméno prameny neuvádějí.",
+        "Ročenky pruské armády ho vedou u střelců a myslivců: 1835 a 1836 premiérporučík 2. oddílu střelců (Vratislav), 1841 premiérporučík a 1842 kapitán 1. oddílu (Zhořelec), 1846 hejtman u 5. a 6. oddílu myslivců. V oddílech střelců je v celé řadě vždy jen jeden baron von Gillern.",
         "[úsudek] Pokud byl poddůstojník povýšený 6. 3. 1817 na praporčíka týž muž, bylo mu tehdy asi 18 let, což odpovídá narození 1798/1799."
       ],
       "zdroje": [
@@ -8650,7 +8654,15 @@
         "j_1847_mwb_gillern_velitel_8_jager",
         "j_1854_mwb_gillern_odchod",
         "z_1864_berlin_gillern_podplukovnik",
-        "z_1871_berlin_gillern_vdova_podplukovnika"
+        "z_1871_berlin_gillern_vdova_podplukovnika",
+        "j_1835_rangliste_gillern_premierporucik",
+        "j_1836_rangliste_gillern_premierporucik",
+        "j_1841_rangliste_gillern_premierporucik",
+        "j_1842_rangliste_gillern_kapitan",
+        "j_1846_rangliste_gillern_hejtman",
+        "z_1864_mwb_gillern_velitel_umrti",
+        "j_1864_berlin_adresar_gillern_d",
+        "j_1866_berlin_adresar_gillern_vdova"
       ],
       "vztahy": [
         {
@@ -9631,7 +9643,8 @@
         "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Katalog drážďanských dvorních divadelních spisů z roku 1856 jej uvádí jako „Freiherr von Gillern, genannt Krüger, Sänger“, folia 107–112, 222a a 290–292.",
         "Roku 1862 se podle životopisu oženil s Annou von Zimmermann. Životopisy jmenují dceru Evu, provdanou za malíře Friedricha Wachenhusena.",
         "13. 3. 1859 oznámil berlínský majitel slévárny A. F. Lehmann zasnoubení své druhé dcery Clary s „Hugo Bar. von Gillern gen. Krüger“, v září 1859 zasnoubení zrušil. Rodiče ženicha oznámení nejmenuje.",
-        "Berlínská National-Zeitung 22. 11. 1871 ohlásila, že „předevčírem večer“ zemřel dvorní operní pěvec Krüger (svobodný pán Hugo von Gillern). Podle data vydání by to byl 20. 11., životopisy uvádějí 19. 11. 1871."
+        "Berlínská National-Zeitung 22. 11. 1871 ohlásila, že „předevčírem večer“ zemřel dvorní operní pěvec Krüger (svobodný pán Hugo von Gillern). Podle data vydání by to byl 20. 11., životopisy uvádějí 19. 11. 1871.",
+        "Berlínský adresář 1864 ho vede jako „H., gen. Krüger, Kgl. Hof-Opernsänger“ hned pod podplukovníkem ve výslužbě baronem D. von Gillern. Vratislavské noviny 25. 11. 1871 podle Vossische Zeitung uvádějí, že se narodil 1829 ve Vratislavi, nejdřív se věnoval stavitelství a poprvé vystoupil ve Vratislavi 27. 11. 1850. Otce nejmenují."
       ],
       "zdroje": [
         {
@@ -9647,7 +9660,9 @@
         "j_1861_ledebur_krueger_hugo",
         "j_1859_berlin_kruger_lehmann_zasnuby",
         "j_1859_berlin_kruger_lehmann_zruseni",
-        "z_1871_berlin_kruger_hugo_tisk"
+        "z_1871_berlin_kruger_hugo_tisk",
+        "j_1864_berlin_adresar_gillern_d",
+        "j_1871_breslau_zeitung_kruger_hugo_puvod"
       ],
       "vztahy": [
         {
@@ -11485,7 +11500,7 @@
           {
             "jmeno": "Dominikus svobodný pán von Gillern",
             "stav": "lit",
-            "roky": "Wetzlar a Vratislav, velitel praporů 1847–1854",
+            "roky": "* asi 1798/1799 – † 14. 8. 1864 Berlín; velitel praporů myslivců 1847–1854",
             "manzel": "Henriette Krügerová podle Wikipedie",
             "profil": "dominikus_gillern_breslau",
             "deti": [

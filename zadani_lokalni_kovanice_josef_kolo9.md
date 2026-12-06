@@ -51,7 +51,8 @@ Pravidla:
    Hledej Hlavsy. Rejstřík Kovanice 12 u hesla Jan Hlavsa odkazuje snad na s. 2, 4 a 5 (čtení „29 a 5“ je nejisté), u Matěje na s. 7 a u Marie na s. 30 (?). Zapiš, komu patří odkazy na s. 5, 7 a 30.
 
 ## Pravidla výstupu
-- Výsledky zapiš do repozitáře podle `pokyny_zapis_zjisteni.md` (vlastní složka kola v `data/badani/`, deník, plán T1-43). Pokud do repozitáře zapisovat nemůžeš, ulož výstup do nového souboru `Kovanice_Josef_kolo9.md` a výřezy do složky `Kovanice_Josef_kolo9_snimky` (ZIP, nejvýš 30 MB) a pošli je Janovi.
+- Výstup ulož do nového souboru `Kovanice_Josef_kolo9.md`.
+- **Všechny výřezy z celého kola** ulož do jedné složky `Kovanice_Josef_kolo9_snimky` a zabal ji do `Kovanice_Josef_kolo9_snimky.zip` (nejvýš 30 MB, jinak rozděl na části). Soubor i ZIP pošli Janovi.
 - U každého nálezu uveď:
   - knihu, id, snímek a stranu;
   - odkaz;

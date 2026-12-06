@@ -40,7 +40,8 @@ Pravidla:
 5. **Volov (Wohlau):** ve FamilySearch katalogu najdi katolické knihy Wohlau (Wołów) 1720–1750. Zapiš DGS a dostupnost. Pokud jsou online, hledej Johannu Nerlichovou (sňatek, kmotrovství) a Johanna Georga Nerlicha.
 
 ## Pravidla výstupu
-- Výsledky zapiš do repozitáře podle `pokyny_zapis_zjisteni.md` (vlastní složka kola v `data/badani/`, deník, plán T1-33). Pokud do repozitáře zapisovat nemůžeš, ulož výstup do nového souboru `Kufstein_kapitan_kolo5.md` a výřezy do složky `Kufstein_kapitan_kolo5_snimky` (ZIP, nejvýš 30 MB) a pošli je Janovi.
+- Výstup ulož do nového souboru `Kufstein_kapitan_kolo5.md`.
+- **Všechny výřezy z celého kola** ulož do jedné složky `Kufstein_kapitan_kolo5_snimky` a zabal ji do `Kufstein_kapitan_kolo5_snimky.zip` (nejvýš 30 MB, jinak rozděl na části). Soubor i ZIP pošli Janovi.
 - U každého nálezu uveď knihu (DGS), stranu, snímek, odkaz na snímek, **doslovný přepis** a český překlad. Nejisté čtení označ (?) přímo u slova.
 - Výřezy pojmenuj podle zdroje, data a strany (např. `K5-03_Steinau_D1492_s141_1733_Nerlich.jpg`).
 - Zapiš, které snímky a roky jsi souvisle prošel. Piš „v prošlém rozsahu není“, ne „neexistuje“.

@@ -147,3 +147,6 @@ Prohlížeč sachsen.digital má ochranu Anubis, ale rozhraní OAI (`https://sac
 
 ## 6. 12. 2026 – šablona zadání pro pomocníky: žádné „jen pokud zbude čas“
 Jan opakovaně: pomocníkům čas neomezujeme, takže formulace „jen pokud zbude čas“ / „když zbude čas“ nedává smysl. Návrh pro skill: v šabloně zadání tuto formulaci zakázat; Claude rozhodne, zda úkol zařadit jako běžný bod v pořadí, nebo ho vynechat.
+
+## 6. 12. 2026 – šablona zadání: pomocníci nepracují s repozitářem
+Pomocníci v Janově prohlížeči repozitář nemají. Věta „Výsledky zapiš do repozitáře podle pokyny_zapis_zjisteni.md … Pokud nemůžeš, …“ (v zadáních od 5. 12. večer) je mate: pomocník T6-7 kolo 5 uložil výstup do vlastní složky jako README.md, Janovi poslal jen shrnutí a část výřezů nechal v pracovní složce relace. Návrh pro skill: oddíl výstupu v šabloně psát vždy přímo – soubor `<Nazev>_koloN.md`, všechny výřezy kola ve složce `<Nazev>_koloN_snimky` zabalené do ZIP, adresa stránky u každého nálezu.

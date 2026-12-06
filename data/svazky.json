@@ -3217,5 +3217,75 @@
   "svazek": "Hofkriegsrat protokol VII–XII 1766, kniha 981 (rejstřík kniha 979)",
   "popis": "Protokol dvorské válečné rady červenec–prosinec 1766; f. 1012v, září, č. 582 (27. 9. 1766), pg 364.",
   "url": "https://library.hungaricana.hu/en/view/KA_HKR_981_1766P/?pg=364"
+ },
+ "sbc_rang_preussen_1835": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1835",
+  "popis": "1. a 2. oddíl střelců, s. 122.",
+  "url": "https://www.sbc.org.pl/dlibra/results?q=Rang-+und+Quartier-Liste+der+K%C3%B6niglich+Preu%C3%9Fischen+Armee&action=SimpleSearchAction&type=-6&p=0"
+ },
+ "sbc_rang_preussen_1836": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1836",
+  "popis": "1. a 2. oddíl střelců, s. 124.",
+  "url": "https://www.sbc.org.pl/dlibra/results?q=Rang-+und+Quartier-Liste+der+K%C3%B6niglich+Preu%C3%9Fischen+Armee&action=SimpleSearchAction&type=-6&p=0"
+ },
+ "sbc_rang_preussen_1841": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1841",
+  "popis": "1. a 2. oddíl střelců, s. 124.",
+  "url": "https://www.sbc.org.pl/dlibra/results?q=Rang-+und+Quartier-Liste+der+K%C3%B6niglich+Preu%C3%9Fischen+Armee&action=SimpleSearchAction&type=-6&p=0"
+ },
+ "sbc_rang_preussen_1842": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1842",
+  "popis": "1. a 2. oddíl střelců, s. 123.",
+  "url": "https://www.sbc.org.pl/dlibra/results?q=Rang-+und+Quartier-Liste+der+K%C3%B6niglich+Preu%C3%9Fischen+Armee&action=SimpleSearchAction&type=-6&p=0"
+ },
+ "sbc_rang_preussen_1846": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1846",
+  "popis": "5. a 6. oddíl myslivců, s. 133.",
+  "url": "https://www.sbc.org.pl/dlibra/results?q=Rang-+und+Quartier-Liste+der+K%C3%B6niglich+Preu%C3%9Fischen+Armee&action=SimpleSearchAction&type=-6&p=0"
+ },
+ "mwb_1865_02_18": {
+  "archiv": "Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 18. 2. 1865",
+  "popis": "Seznam důstojníků zemřelých roku 1864, s. 4.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/search/newspaper?query=Gillern"
+ },
+ "adressbuch_berlin_1864": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1864",
+  "popis": "Abecední seznam obyvatel, s. 160.",
+  "url": "https://digital.zlb.de/viewer/cms/155/"
+ },
+ "adressbuch_berlin_1866": {
+  "archiv": "Zentral- und Landesbibliothek Berlin",
+  "portal": "Zentral- und Landesbibliothek Berlin",
+  "svazek": "Allgemeiner Wohnungs-Anzeiger für Berlin … auf das Jahr 1866",
+  "popis": "Seznam domů podle ulic, Jerusalemer Straße 60, s. 79.",
+  "url": "https://digital.zlb.de/viewer/cms/155/"
+ },
+ "tisk_breslauer_zeitung_1871_553": {
+  "archiv": "Deutsches Zeitungsportal / ŚBC",
+  "portal": "Deutsches Zeitungsportal / ŚBC",
+  "svazek": "Breslauer Zeitung, č. 553 z 25. 11. 1871",
+  "popis": "Zpráva z Berlína o pěvci Krügerovi.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/search/newspaper?query=Gillern"
+ },
+ "tisk_provinzialblaetter_1837_07": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, červenec 1837",
+  "popis": "Kronika, úmrtí ve Vratislavi, s. 100.",
+  "url": "https://www.sbc.org.pl/dlibra/results?q=Schlesische+Provinzialbl%C3%A4tter+1837&action=SimpleSearchAction&type=-6&p=0"
  }
 }

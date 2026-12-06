@@ -1,5 +1,7 @@
 # Úkol: Rodiče Moritze Eduarda Alexandra svobodného pána von Gillern (× 1827 Goldberg) – evangelické knihy zemřelých v Goldbergu, úřední věstník Lehnice, úmrtí v Provinzialblätter, rodopis Rochowů (3. kolo) – krok T6-5
 
+> **POZASTAVENO 6. 12. 2026 večer – nespouštět.** Claude stopu po vyhodnocení pozastavil (nepřispívá k hlavním otázkám nebo nepřinesla nové vodítko). Stopa zůstává otevřená.
+
 **Model:** Sonnet (tištěné noviny a věstníky, fraktura, německé matriky 19. století).
 
 ## O co jde

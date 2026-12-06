@@ -1,4 +1,4 @@
-# Úkol: Odůvodnění povýšení Karla Josefa z Gillernů – moravský sněm 1728–1729 a opavské sněmy 1732–1733; purkrabí Carl Joseph po roce 1740 a sňatek Mariany z Froblů (7. kolo) – kroky T2-1b a T2-27
+# Úkol: Odůvodnění povýšení Karla Josefa z Gillernů – moravský sněm 1728–1729 a opavské sněmy 1732–1733 (7. kolo, zúžená verze ze 6. 12. 2026 večer) – kroky T2-1b a T2-27
 
 **Model:** Opus (česká a německá úřední písma 18. století, latinské matriky).
 
@@ -48,13 +48,7 @@ Pravidla:
 2. **Opavské sněmy 1732–1733 – předložení intimátu z 1. 10. 1732.**
    - ZA Opava NAD 1 inv. 1005: zjisti, kam sahá sn. 320 (datum sněmu). Pokračuj **od sn. 321** do konce roku 1733. Pokud kniha končí dřív, najdi navazující svazek sněmovních protokolů v NAD 1 a čti do konce 1733.
    - Hledej Giller / Gillern, „Incolat“, „Freyherrnstand“, „Intimation“, „Oberamt“. Přepiš celý zápis.
-3. **Krnovské zemské desky po roce 1740.**
-   - V NAD 1 najdi svazek krnovských zemských desek, který navazuje na inv. 952 (od 1740). Zapiš inv. číslo, roky a počet snímků.
-   - Nejdřív přečti rejstřík statků a osob. Pak hledej **Giller, Frobel / Frobl, Mohr, Loděnice (Lodnitz), Tábor, Holasovice** v letech **1740–1760** a přepiš nadpis, datum a podstatu každého zápisu (u Gillera celý zápis).
-4. **Sňatek Mariany s Froblem.**
-   - V Matrikách online ZA Opava najdi oddací knihy farností **města Opavy** (zvlášť farnost Nanebevzetí Panny Marie a sv. Ducha) pro **1745–1756** a jejich rejstříky.
-   - Hledej ženicha **Frobel / Frobl (Johann Franz, Jan František)** a nevěstu **Mariana / Maria Anna von Giller**. Přepiš celý zápis (rodiče nevěsty, svědci).
-5. **Zbytek rejstříků Neplachovic:** Op XI 5 sn. 20–22 a 26–48; Op XI 7 ostatní písmena. Hledej Frobel, Giller, Mohr.
+3. U všech svazků zapisuj každý výskyt jmen **Giller / Güller / Gillern**.
 
 ## Výstup
 - Výstup ulož do nového souboru `List_1700_kolo7.md`.
@@ -70,6 +64,4 @@ Pravidla:
 ## Shrnutí na konec
 - Je online zápis moravského sněmu o přijetí Karla Josefa (1728–1729)? Co říká o diplomu, předcích nebo válečné službě?
 - Je v opavských sněmech 1732–1733 předložen intimát z 1. 10. 1732? S jakým textem?
-- Co mají krnovské zemské desky 1740–1760 o Gillerech a Froblech?
-- Kde a kdy se Mariana provdala za Frobla a kdo byli její rodiče?
 - Co je online jen jako katalog nebo nešlo otevřít.

@@ -1,5 +1,7 @@
 # Úkol: Kovanický Josef (1746) – sňatek a úmrtí Josefa Hlavsy 1764–1800 v okolních farnostech; pozemkové knihy panství Poděbrady (16. kolo) – krok T1-43
 
+> **POZASTAVENO 6. 12. 2026 večer – nespouštět.** Claude stopu po vyhodnocení pozastavil (nepřispívá k hlavním otázkám nebo nepřinesla nové vodítko). Stopa zůstává otevřená.
+
 **Model:** Opus se středním úsilím (latinské a české matriky 18. století, rejstříky).
 
 ## O co jde

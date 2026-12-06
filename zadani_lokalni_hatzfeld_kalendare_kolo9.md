@@ -1,16 +1,11 @@
-# Úkol: Kdo přijal Maximiliána z Gillernů na české komorní panství (1749/1750)? – hesla „Jägerey“ a „Podiebrad“ v rejstřících dvorské komory 1744–1750, identita vicelovčího Leopolda Kinského, noviny 1749–1750 (9. kolo) – krok T1-42
+# Úkol: Kdo přijal Maximiliána z Gillernů na české komorní panství (1749/1750)? – hesla „Jägerey“, „Podiebrad“ a „Hoffmann“ v rejstřících dvorské komory 1744–1750 (9. kolo, zúžená verze ze 6. 12. 2026 večer) – krok T1-42
 
-**Model:** Sonnet (rejstříky protokolů, tištěné příručky a noviny, fraktura).
+**Model:** Sonnet s vysokým úsilím (rejstříky a protokoly dvorské komory).
 
 ## O co jde
 Pomáháš Janovi s rodokmenem rodu **Gillernů**. Výzkum vede jiný asistent v cloudu, který tvé výsledky zpracuje.
 
-Pracuješ v Janově prohlížeči (Chrome) na těchto webech:
-- **Hungaricana** (library.hungaricana.hu – protokoly a rejstříky „Hoffinanz“ dvorské komory);
-- **ANNO** (anno.onb.ac.at – Wienerisches Diarium) a **ÖNB ALEX** (alex.onb.ac.at – Hof- und Staats-Schematismus);
-- **Česká digitální knihovna / Kramerius NDK** (ceskadigitalniknihovna.cz, ndk.cz) – Jan je případně přihlášený;
-- **Wikisource** (de.wikisource.org) a **ÖNB ALO** – Wurzbachův biografický lexikon;
-- **Google Books** jen přes přímé odkazy (vyhledávání Google chce CAPTCHA).
+Pracuješ v Janově prohlížeči (Chrome) na webu **Hungaricana** (library.hungaricana.hu – protokoly a rejstříky „Hoffinanz“ dvorské komory).
 
 Pravidla:
 - Když web chce CAPTCHA, ověření „nejsi robot“ nebo přihlášení, požádej Jana. Nic neobcházej. Automatické ověření, které samo zmizí (např. Cloudflare na ANNO), jen zapiš.
@@ -40,20 +35,14 @@ Pravidla:
    - Totéž udělej v rejstříku **1744 (kniha 1202)** pro písmena **P, Z (Zbirow), Br (Brandeis), J (Jägerey)**.
    - Dočti protokoly **1209 fol. 62, 71, 86, 543** (1746) a **1213 fol. 420** (1747) a v rejstříku **1226** druhý list Ki (pg 230–231).
    - Hledej jména **Giller / Gillern / Güller**, **Hoffmann**, **Kinsky** a jmenování lesmistrů, revírníků, myslivců, jejich platy a deputáty.
-2. **Kdo byl hrabě Leopold Kinský (vicelovčí 1744).**
-   - Ve **Wurzbachově** *Biographisches Lexikon des Kaiserthums Oesterreich* (díl 11, heslo Kinsky – genealogie; Wikisource nebo ÖNB ALO) a v dalších online genealogických příručkách (Hübner, Gauhe) najdi Leopolda Kinského žijícího kolem roku 1744.
-   - Zapiš celé jméno, roky narození a smrti, linii, panství, manželku a úřady. Zvlášť si všímej **vazeb na Slezsko** a na rody **Hatzfeld, Gillern, Rohrscheidt**.
-3. **Noviny 1749–1750 o myslivosti na Poděbradsku.**
-   - ANNO fulltext **1748–1751**: „Jägermeister Kinsky“, „Kinsky Jäger“, „Brandeis Jagd“, „Podiebrad Jagd“, „Kammer-Herrschaften Böhmen“. Každý zásah otevři a přepiš celou zprávu.
-   - V Krameriu zjisti, zda jsou online **pražské noviny 1749–1750** (*Prager Post-Zeitung*, *Schreiben aus Prag*, *Pražské poštovské noviny*). Pokud ano, prohledej fulltextem „Jäger“, „Podiebrad“, „Kinsky“ a „Giller“.
-4. **Schematismus 1750 (ALEX) – zbytek oddílu dvora Františka Štěpána**: s. **364–373, 377–384, 386–402**. Hledej lovecké a lesní úředníky, správce soukromých panství císaře a jména Giller, Hoffmann, Kinsky.
+2. U všech rejstříků a protokolů zapisuj každý výskyt jmen **Giller / Gillern / Güller** a **Hoffmann**, i když se netýká Čech.
 
 ## Výstup
 - Výstup ulož do nového souboru `Hatzfeld_kalendare_kolo9.md`.
 - **Všechny výřezy z celého kola** ulož do jedné složky `Hatzfeld_kalendare_kolo9_snimky` a zabal ji do `Hatzfeld_kalendare_kolo9_snimky.zip` (nejvýš 30 MB, jinak rozděl na části). Soubor i ZIP pošli Janovi.
 - U každého nálezu uveď:
-  - pramen, knihu (číslo u Hungaricany), folio nebo stranu;
-  - **přesnou adresu stránky** (např. `https://library.hungaricana.hu/en/view/FHKA_HF_1222_1749R_ind/?pg=<číslo>&layout=s`, odkaz ANNO s datem a stranou, odkaz na stranu v Krameriu nebo Wikisource);
+  - knihu (číslo u Hungaricany), folio nebo stranu;
+  - **přesnou adresu stránky** (např. `https://library.hungaricana.hu/en/view/FHKA_HF_1222_1749R_ind/?pg=<číslo>&layout=s`);
   - **doslovný přepis** a český překlad.
 - Nejisté čtení označ (?) přímo u slova. Rozliš rejstřík, fulltext a přečtenou stránku.
 - Výřezy pojmenuj podle úkolu, pramenu a strany (např. `H9-01_HF1222_1749R_ind_pg150_Jaegerey_Boehmen.jpg`).
@@ -61,7 +50,4 @@ Pravidla:
 
 ## Shrnutí na konec
 - Co zaznamenala dvorská komora 1744–1750 pod hesly Jägerey, Podiebrad, Cameral-Herrschaften? Objevuje se Giller nebo Hoffmann?
-- Kdo byl hrabě Leopold Kinský (linie, roky, úřady) a měl vazby na Slezsko nebo na Gillerny?
-- Co píší noviny 1748–1751 o myslivosti na Poděbradsku a o Kinském?
-- Je ve zbytku schematismu 1750 lovecký nebo lesní personál?
 - Které prameny a stránky jsi prošel a co nešlo otevřít.

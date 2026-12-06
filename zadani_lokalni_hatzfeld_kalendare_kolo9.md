@@ -16,7 +16,7 @@ Pravidla:
 
 **Proč – co víme:**
 - Janův předek **Maximilián z Gillernů** (* 1719 Krehlau ve Slezsku) je v Čechách poprvé doložen **23. 1. 1750** jako myslivec v Boru Bobnickém na komorním panství **Poděbrady**. Kdo a kdy ho přijal, nevíme.
-- Dvorská komora (Hoffinanz) v srpnu 1744 svěřila pražské lovecké revíry a **ostatní honitby na komorních panstvích** „nyní jmenovanému vicelovčímu hraběti **Leopoldu Kinskému**“ (protokol 1201, fol. 443v). Byl zástupcem **nejvyššího zemského lovčího Štěpána Kinského** (plat od 12. 5. 1743). Leopold byl roku 1744 císařským komořím. Jeho linie a rok narození nejsou známé.
+- Dvorská komora (Hoffinanz) v srpnu 1744 svěřila pražské lovecké revíry a **ostatní honitby na komorních panstvích** „nyní jmenovanému vicelovčímu hraběti **Leopoldu Kinskému**“ (protokol 1201, fol. 443v). Byl zástupcem nejvyššího lovčího. (Oprava po 9. kole: nejvyšším lovčím byl Clary-Aldringen; Štěpán Kinský byl nejvyšší hofmistr.) Leopold byl roku 1744 císařským komořím. Jeho linie a rok narození nejsou známé.
 - Podle odborné studie o poděbradské myslivosti navrhoval Kinský roku 1756 panovníkovi obsazení místa po zesnulém lesmistrovi Hoffmannovi. Přijímání myslivců tedy nejspíš šlo přes lovecký úřad a císařův kabinet, ne přes dvorskou komoru.
 - Bratranec Maximiliánova otce **Karel Josef svobodný pán z Gillernů** byl 1741–1743 vlivným radou dvorské komory; v listopadu 1743 byl v komisi pro prohlídku českých komorních panství a královské myslivosti.
 - **Proč je to důležité:** zápis o přijetí nebo jmenování Maximiliána (nebo o personálu poděbradské myslivosti 1748–1750) by ukázal, odkud přišel, kdo ho doporučil a zda šlo o rodinnou protekci.

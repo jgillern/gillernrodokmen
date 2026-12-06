@@ -1,5722 +1,5722 @@
 {
-  "n_1893_svatkova_ludmila": {
-    "boxes": [
-      [
-        0.02,
-        0.68,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "Lidmila, 18. 10. 1893, Buková č. 5"
-  },
-  "o_1914_slunecek_svatkova": {
-    "boxes": [
-      [
-        0.08,
-        0.71,
-        0.93,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": "Sluneček × Svatková, 12. 9. 1914"
-  },
-  "o_1905_simanek_svatkova": {
-    "boxes": [
-      [
-        0.08,
-        0.335,
-        0.93,
-        0.535
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1922_kadoch_svatkova": {
-    "boxes": [
-      [
-        0.08,
-        0.635,
-        0.93,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1924_kuklik_svatkova": {
-    "boxes": [
-      [
-        0.08,
-        0.405,
-        0.93,
-        0.645
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1925_michalek_sluneckova": {
-    "boxes": [
-      [
-        0.08,
-        0.645,
-        0.93,
-        0.91
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "i_n_1915_slunecek_jaroslav": {
-    "boxes": [
-      [
-        0.48,
-        0.266,
-        0.85,
-        0.293
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "i_n_1927_sluneckova_zdenka": {
-    "boxes": [
-      [
-        0.12,
-        0.128,
-        0.49,
-        0.152
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1888_slunecek_frantisek": {
-    "boxes": [
-      [
-        0.02,
-        0.615,
-        0.99,
-        0.775
-      ]
-    ],
-    "status": "ok",
-    "note": "František, 27. 11. 1888, Tisek č. 17"
-  },
-  "n_1887_sluneckova_marie": {
-    "boxes": [
-      [
-        0.02,
-        0.165,
-        0.99,
-        0.315
-      ]
-    ],
-    "status": "ok",
-    "note": "Marie, 12. 8. 1887, Tisek č. 17"
-  },
-  "o_1887_slunecek_pisova": {
-    "boxes": [
-      [
-        0.08,
-        0.125,
-        0.93,
-        0.365
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1884_veselka_pisova": {
-    "boxes": [
-      [
-        0.08,
-        0.325,
-        0.93,
-        0.6
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1865_pisova_josefa": {
-    "boxes": [
-      [
-        0.01,
-        0.79,
-        0.99,
-        0.93
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1863_pisova_marie": {
-    "boxes": [
-      [
-        0.01,
-        0.625,
-        0.99,
-        0.72
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1867_pisa_ignac": {
-    "boxes": [
-      [
-        0.01,
-        0.335,
-        0.99,
-        0.53
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "i_n_1912_beranova_ludmila": {
-    "boxes": [
-      [
-        0.0,
-        0.363,
-        1.0,
-        0.387
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1853_pisa_mala": {
-    "boxes": [
-      [
-        0.13,
-        0.575,
-        0.9,
-        0.93
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1833_mala_barbora": {
-    "boxes": [
-      [
-        0.05,
-        0.165,
-        0.95,
-        0.335
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1819_mala_josefa": {
-    "boxes": [
-      [
-        0.04,
-        0.255,
-        0.97,
-        0.415
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1863_slunecek_alois": {
-    "boxes": [
-      [
-        0.03,
-        0.745,
-        0.99,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1853_sypes_musilova": {
-    "boxes": [
-      [
-        0.03,
-        0.52,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1823_slunecek_frantisek": {
-    "boxes": [
-      [
-        0.02,
-        0.15,
-        0.5,
-        0.285
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1826_musilova_anna": {
-    "boxes": [
-      [
-        0.02,
-        0.635,
-        0.5,
-        0.725
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1848_slunecek_musilova": {
-    "boxes": [
-      [
-        0.02,
-        0.13,
-        0.99,
-        0.285
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1869_musil_jan": {
-    "boxes": [
-      [
-        0.505,
-        0.175,
-        0.995,
-        0.31
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1817_musil_pesanova": {
-    "boxes": [
-      [
-        0.0,
-        0.5,
-        1.0,
-        0.66
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1794_musil_jan": {
-    "boxes": [
-      [
-        0.05,
-        0.81,
-        0.95,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1797_pesanova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.66,
-        1.0,
-        0.805
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1818_pesan_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.86,
-        1.0,
-        0.915
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1787_musil_kubalkova": {
-    "boxes": [
-      [
-        0.03,
-        0.19,
-        0.99,
-        0.37
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1764_musil_martin": {
-    "boxes": [
-      [
-        0.0,
-        0.255,
-        1.0,
-        0.505
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1857_bezkockova_marie": {
-    "boxes": [
-      [
-        0.04,
-        0.735,
-        0.99,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1831_pisa_jan": {
-    "boxes": [
-      [
-        0.06,
-        0.15,
-        0.95,
-        0.32
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1823_pisa_krusnarova": {
-    "boxes": [
-      [
-        0.06,
-        0.36,
-        0.83,
-        0.515
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1797_pisa_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.215,
-        1.0,
-        0.3
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1781_pisa_jahodova": {
-    "boxes": [
-      [
-        0.0,
-        0.105,
-        1.0,
-        0.27
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1759_pisa_matej": {
-    "boxes": [
-      [
-        0.0,
-        0.42,
-        1.0,
-        0.56
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1727_pisa_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.33,
-        1.0,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1750_pisa_hudkova": {
-    "boxes": [
-      [
-        0.0,
-        0.03,
-        1.0,
-        0.34
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1723_pisa_mudrova": {
-    "boxes": [
-      [
-        0.0,
-        0.38,
-        1.0,
-        0.66
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1875_svatek_bezkockova": {
-    "boxes": [
-      [
-        0.0,
-        0.85,
-        1.0,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1921_myslik_sustrova": {
-    "boxes": [
-      [
-        0.0,
-        0.6,
-        1.0,
-        0.985
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1891_myslik_ludvik": {
-    "boxes": [
-      [
-        0.0,
-        0.795,
-        1.0,
-        0.972
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1883_myslik_petrova": {
-    "boxes": [
-      [
-        0.0,
-        0.868,
-        1.0,
-        0.978
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1886_myslik_simkova": {
-    "boxes": [
-      [
-        0.0,
-        0.51,
-        1.0,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1892_sustr_volfova": {
-    "boxes": [
-      [
-        0.0,
-        0.472,
-        1.0,
-        0.738
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1858_myslik_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.49,
-        1.0,
-        0.635
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1862_simkova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.58,
-        1.0,
-        0.715
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1865_sustr_vankova": {
-    "boxes": [
-      [
-        0.0,
-        0.2,
-        1.0,
-        0.355
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1869_volf_sovova": {
-    "boxes": [
-      [
-        0.0,
-        0.745,
-        1.0,
-        0.94
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1849_myslik_tomas": {
-    "boxes": [
-      [
-        0.0,
-        0.355,
-        1.0,
-        0.505
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1862_hajek_simkova": {
-    "boxes": [
-      [
-        0.0,
-        0.245,
-        1.0,
-        0.43
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1847_volf_vaclav": {
-    "boxes": [
-      [
-        0.0,
-        0.765,
-        1.0,
-        0.965
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1848_sovova_frantiska": {
-    "boxes": [
-      [
-        0.0,
-        0.495,
-        1.0,
-        0.69
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1868_sustr_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.705,
-        1.0,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1812_sustr_tomas": {
-    "boxes": [
-      [
-        0.0,
-        0.115,
-        1.0,
-        0.255
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1807_sovova_katerina": {
-    "boxes": [
-      [
-        0.0,
-        0.719,
-        1.0,
-        0.843
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1809_sova_vaclav": {
-    "boxes": [
-      [
-        0.0,
-        0.393,
-        1.0,
-        0.508
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1818_myslik_vojtech": {
-    "boxes": [
-      [
-        0.0,
-        0.138,
-        1.0,
-        0.47
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1802_vanek_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.256,
-        1.0,
-        0.4
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1801_bartuskova_katerina": {
-    "boxes": [
-      [
-        0.0,
-        0.375,
-        1.0,
-        0.47
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1786_uhlirova_terezie": {
-    "boxes": [
-      [
-        0.0,
-        0.861,
-        1.0,
-        0.939
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1797_frantova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.711,
-        1.0,
-        0.811
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1807_frantova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.556,
-        1.0,
-        0.65
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1811_zelezna_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.128,
-        1.0,
-        0.235
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1832_benesova_marie_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.655,
-        1.0,
-        0.795
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1836_vankova_frantiska": {
-    "boxes": [
-      [
-        0.0,
-        0.337,
-        1.0,
-        0.51
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1829_simek_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.127,
-        1.0,
-        0.433
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1901_piglova_josefa": {
-    "boxes": [
-      [
-        0.0,
-        0.525,
-        1.0,
-        0.725
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1899_richtr_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.365,
-        1.0,
-        0.552
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1876_pigl_plocova": {
-    "boxes": [
-      [
-        0.0,
-        0.125,
-        1.0,
-        0.345
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1897_richtr_otradovcova": {
-    "boxes": [
-      [
-        0.0,
-        0.5,
-        1.0,
-        0.94
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1887_pigl_doubkova": {
-    "boxes": [
-      [
-        0.0,
-        0.17,
-        1.0,
-        0.49
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1863_doubkova_barbora": {
-    "boxes": [
-      [
-        0.0,
-        0.765,
-        1.0,
-        0.885
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1848_pigl_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.405,
-        1.0,
-        0.535
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1819_doubek_matej": {
-    "boxes": [
-      [
-        0.0,
-        0.545,
-        1.0,
-        0.65
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1820_pigl_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.83,
-        1.0,
-        0.985
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1821_melichova_katerina": {
-    "boxes": [
-      [
-        0.0,
-        0.86,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1844_pigl_sedinova": {
-    "boxes": [
-      [
-        0.0,
-        0.1,
-        1.0,
-        0.32
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1867_richtr_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.3,
-        1.0,
-        0.68
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1862_richtr_kyptova": {
-    "boxes": [
-      [
-        0.0,
-        0.51,
-        1.0,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1841_kyptova_frantiska": {
-    "boxes": [
-      [
-        0.0,
-        0.33,
-        1.0,
-        0.62
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1799_kypta_peligrova": {
-    "boxes": [
-      [
-        0.0,
-        0.4,
-        1.0,
-        0.55
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1839_richtr_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.66,
-        1.0,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1876_otradovcova_bozena": {
-    "boxes": [
-      [
-        0.0,
-        0.39,
-        1.0,
-        0.78
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1893_hridel_stetinova": {
-    "boxes": [
-      [
-        0.0,
-        0.465,
-        1.0,
-        0.735
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1897_hridelova_julie": {
-    "boxes": [
-      [
-        0.0,
-        0.335,
-        1.0,
-        0.48
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1848_hridel_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.77,
-        1.0,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1868_stetinova_josefa": {
-    "boxes": [
-      [
-        0.0,
-        0.735,
-        1.0,
-        0.81
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1842_hridel_hanzlikova": {
-    "boxes": [
-      [
-        0.0,
-        0.78,
-        1.0,
-        0.94
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1830_stetina_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.2,
-        1.0,
-        0.31
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1826_stetina_vdova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.2,
-        1.0,
-        0.38
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1828_hanzlik_hanzlikova": {
-    "boxes": [
-      [
-        0.0,
-        0.2,
-        1.0,
-        0.36
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1894_gillern_jan": {
-    "boxes": [
-      [
-        0.01,
-        0.08,
-        0.99,
-        0.42
-      ],
-      [
-        0.01,
-        0.56,
-        0.99,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1894_gillern_vincenc": {
-    "boxes": [
-      [
-        0.01,
-        0.46,
-        0.99,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1869_linkova_marie": {
-    "boxes": [
-      [
-        0.005,
-        0.47,
-        0.995,
-        0.91
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1853_linek_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.51,
-        1.0,
-        0.89
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1855_linek_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.66,
-        1.0,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1825_linek_karel": {
-    "boxes": [
-      [
-        0.0,
-        0.58,
-        1.0,
-        0.81
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1852_linek_lowova": {
-    "boxes": [
-      [
-        0.0,
-        0.245,
-        1.0,
-        0.4
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1847_linek_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.55,
-        1.0,
-        0.69
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1822_linkova_frantiska": {
-    "boxes": [
-      [
-        0.0,
-        0.82,
-        1.0,
-        0.92
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1821_linkova_barbora": {
-    "boxes": [
-      [
-        0.0,
-        0.82,
-        1.0,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1782_brauner_alzbeta": {
-    "boxes": [
-      [
-        0.0,
-        0.56,
-        1.0,
-        0.64
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1796_braunerova_johanna": {
-    "boxes": [
-      [
-        0.0,
-        0.39,
-        1.0,
-        0.5
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1833_low_kudrlickova": {
-    "boxes": [
-      [
-        0.0,
-        0.33,
-        1.0,
-        0.62
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1887_lowova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.725,
-        1.0,
-        0.835
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1822_kudrlickova_ludmila": {
-    "boxes": [
-      [
-        0.0,
-        0.585,
-        1.0,
-        0.635
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1803_low_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.05,
-        1.0,
-        0.22
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1784_linkova_barbora": {
-    "boxes": [
-      [
-        0.0,
-        0.52,
-        1.0,
-        0.66
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1756_linek_hubertova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        0.82
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1859_gillern_vejdovcova": {
-    "boxes": [
-      [
-        0.0,
-        0.33,
-        1.0,
-        0.94
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1822_gillern_vincenc": {
-    "boxes": [
-      [
-        0.0,
-        0.8,
-        1.0,
-        0.89
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1859_gillern_augustin": {
-    "boxes": [
-      [
-        0.0,
-        0.64,
-        1.0,
-        0.79
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1889_gillern_linkova": {
-    "boxes": [
-      [
-        0.07,
-        0.2,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1900_gillern_tekla": {
-    "boxes": [
-      [
-        0.0,
-        0.45,
-        1.0,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1904_gillern_josefina": {
-    "boxes": [
-      [
-        0.0,
-        0.52,
-        1.0,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1905_gillern_marie": {
-    "boxes": [
-      [
-        0.0,
-        0.55,
-        1.0,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1942_gillern_cenek": {
-    "boxes": [
-      [
-        0.0,
-        0.64,
-        1.0,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1827_vejdovcova_tekla": {
-    "boxes": [
-      [
-        0.0,
-        0.39,
-        1.0,
-        0.66
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1854_gillern_vincenc_cenek": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1821_vejdovec_kurova": {
-    "boxes": [
-      [
-        0.0,
-        0.67,
-        1.0,
-        0.92
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1940_gillern_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.37,
-        1.0,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1866_vejdovec_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.48,
-        1.0,
-        0.56
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1851_vejdovec_vincenc": {
-    "boxes": [
-      [
-        0.0,
-        0.6,
-        1.0,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1858_vejdovcova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.37,
-        1.0,
-        0.56
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1798_vejdovec_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.67,
-        1.0,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1790_vejdovec_cimatova": {
-    "boxes": [
-      [
-        0.0,
-        0.615,
-        1.0,
-        0.81
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1762_dedinova_dorota": {
-    "boxes": [
-      [
-        0.0,
-        0.44,
-        1.0,
-        0.79
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1786_kurova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.865,
-        1.0,
-        0.975
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1804_brhonka_kurova": {
-    "boxes": [
-      [
-        0.0,
-        0.37,
-        1.0,
-        0.76
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1796_maly_kurova": {
-    "boxes": [
-      [
-        0.0,
-        0.4,
-        1.0,
-        0.65
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1785_kura_jirovcova": {
-    "boxes": [
-      [
-        0.0,
-        0.39,
-        1.0,
-        0.6
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1753_jirovec_vojtech": {
-    "boxes": [
-      [
-        0.0,
-        0.33,
-        1.0,
-        0.73
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1748_jirovcova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.3,
-        1.0,
-        0.7
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1740_jirovec_terezie": {
-    "boxes": [
-      [
-        0.0,
-        0.17,
-        1.0,
-        0.73
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1708_belinek_humpova": {
-    "boxes": [
-      [
-        0.0,
-        0.27,
-        1.0,
-        0.7
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1713_jelinkova_terezie": {
-    "boxes": [
-      [
-        0.0,
-        0.66,
-        1.0,
-        0.9
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1680_jelinek_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.07,
-        1.0,
-        0.56
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1825_gillern_jan": {
-    "boxes": [
-      [
-        0.0,
-        0.32,
-        1.0,
-        0.66
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1821_gillern_pelvanova": {
-    "boxes": [
-      [
-        0.0,
-        0.37,
-        1.0,
-        0.69
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1827_gillern_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.42,
-        1.0,
-        0.66
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1799_solnarova_anna": {
-    "boxes": [
-      [
-        0.005,
-        0.37,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1795_solnarova_anna": {
-    "boxes": [
-      [
-        0.005,
-        0.38,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1817_gillern_franz": {
-    "boxes": [
-      [
-        0.005,
-        0.53,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1784_clanner_maximilian": {
-    "boxes": [
-      [
-        0.005,
-        0.52,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1829_solnar_jan": {
-    "boxes": [
-      [
-        0.005,
-        0.48,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1839_solnarova_anna": {
-    "boxes": [
-      [
-        0.005,
-        0.66,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1782_gillern_johanna": {
-    "boxes": [
-      [
-        0.005,
-        0.48,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1787_giller_anna_rozalie": {
-    "boxes": [
-      [
-        0.005,
-        0.57,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1785_giller_frantisek": {
-    "boxes": [
-      [
-        0.005,
-        0.6,
-        0.995,
-        0.93
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1786_giller_kochova": {
-    "boxes": [
-      [
-        0.005,
-        0.6,
-        0.995,
-        0.87
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1781_klanner_marie_anna": {
-    "boxes": [
-      [
-        0.005,
-        0.36,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1771_heg_breinerova": {
-    "boxes": [
-      [
-        0.005,
-        0.3,
-        0.995,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1836_gillern_augustin": {
-    "boxes": [
-      [
-        0.06,
-        0.21,
-        0.97,
-        0.31
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1838_gillern_karel": {
-    "boxes": [
-      [
-        0.06,
-        0.32,
-        0.97,
-        0.43
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1838_gillern_anna": {
-    "boxes": [
-      [
-        0.06,
-        0.48,
-        0.97,
-        0.6
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1840_gillern_frantisek": {
-    "boxes": [
-      [
-        0.06,
-        0.76,
-        0.97,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1838_gillern_karel": {
-    "boxes": [
-      [
-        0.1,
-        0.53,
-        0.98,
-        0.71
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1840_gillern_jindrich": {
-    "boxes": [
-      [
-        0.1,
-        0.19,
-        0.98,
-        0.34
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1839_gillern_holmanova": {
-    "boxes": [
-      [
-        0.1,
-        0.15,
-        0.98,
-        0.32
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1789_gillern_josef_emanuel": {
-    "boxes": [
-      [
-        0.005,
-        0.45,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1791_gillern_marie_anna": {
-    "boxes": [
-      [
-        0.005,
-        0.45,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1792_gillern_lambert": {
-    "boxes": [
-      [
-        0.005,
-        0.45,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1795_gillerova_barbora": {
-    "boxes": [
-      [
-        0.005,
-        0.45,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1797_gillern_eleonora_barbora": {
-    "boxes": [
-      [
-        0.005,
-        0.45,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1822_gillerova_anna": {
-    "boxes": [
-      [
-        0.005,
-        0.4,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1750_giller_anna_alexia": {
-    "boxes": [
-      [
-        0.17,
-        0.58,
-        0.95,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1751_giller_maria_johanna": {
-    "boxes": [
-      [
-        0.15,
-        0.48,
-        0.97,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1753_giller_frantisek_ludvik": {
-    "boxes": [
-      [
-        0.12,
-        0.4,
-        0.98,
-        0.84
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1756_giller_marie_terezie": {
-    "boxes": [
-      [
-        0.04,
-        0.42,
-        0.98,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1757_gillern_maria_eleonora": {
-    "boxes": [
-      [
-        0.08,
-        0.04,
-        0.88,
-        0.62
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1759_giller_maria_filipina": {
-    "boxes": [
-      [
-        0.03,
-        0.1,
-        0.98,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1761_gillern_jan_baptista": {
-    "boxes": [
-      [
-        0.1,
-        0.1,
-        0.98,
-        0.9
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1762_gillern_bedrich_rudolf": {
-    "boxes": [
-      [
-        0.01,
-        0.12,
-        0.99,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1762_gillern_terezie": {
-    "boxes": [
-      [
-        0.01,
-        0.12,
-        0.99,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1766_gillern_jan_bedrich": {
-    "boxes": [
-      [
-        0.01,
-        0.03,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1766_gillern_jan_bedrich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1765_gyller_bedrich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1806_clanner_jan": {
-    "boxes": [
-      [
-        0.01,
-        0.5,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1799_gillern_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.55,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1832_gillern_kristyna": {
-    "boxes": [
-      [
-        0.0,
-        0.48,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1759_kochova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.12,
-        1.0,
-        0.92
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1751_koch_vaclav": {
-    "boxes": [
-      [
-        0.0,
-        0.12,
-        1.0,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1754_koch_jiri": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1748_koch_johana": {
-    "boxes": [
-      [
-        0.0,
-        0.3,
-        1.0,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1782_koch_jakub": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1758_kochova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1934_gillern_augustin": {
-    "boxes": [
-      [
-        0.0,
-        0.55,
-        1.0,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1939_gillernova_marie": {
-    "boxes": [
-      [
-        0.0,
-        0.27,
-        1.0,
-        0.48
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1934_gillern_augustin_pisek": {
-    "boxes": [
-      [
-        0.0,
-        0.15,
-        1.0,
-        0.68
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1936_beran_sluneckova": {
-    "boxes": [
-      [
-        0.005,
-        0.005,
-        0.995,
-        0.995
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis č. 4 (levá a pravá polovina dvojstrany)"
-  },
-  "n_1719_giller_maximilian": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1724_giller_johann_friedrich": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1705_preichau_giller_kmotr": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "o_1723_giller_mohr": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1762_gillern_carl_joseph": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1766_gillern_theresia": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1767_gillern_maria_josepha": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1769_gillern_maria_antonia": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1783_gillern_karl_josef": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "j_1760_giller_hauptmann": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1688_giller_friedrich_wilhelm": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1690_giller_hans_carl": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1696_giller_carl_joseph": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "o_1705_sefftig_gillerova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1709_giller_frantz_philipp": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "o_1712_knapp_gillerova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1718_giller_maria_philippina": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1719_giller_johann_christoph_friedrich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1722_giller_maria_carolina": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1724_giller_maria_catharina": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1724_giller_friedrich_bernhard": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1736_krehlau_giller_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1897_gillern_oswald": {
-    "boxes": [
-      [
-        0.01,
-        0.01,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "o_1827_gillern_hinke": {
-    "boxes": [
-      [
-        0.01,
-        0.01,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1828_gillern_oswald": {
-    "boxes": [
-      [
-        0.01,
-        0.01,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "z_1810_gillern_dominika": {
-    "boxes": [
-      [
-        0.01,
-        0.01,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1766_gillern_maria_theresia": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1773_gillern_carolus": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1777_podebrady_eleonora_svedkyne": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1778_podebrady_eleonora_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1782_podebrady_johanna_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "o_1710_giller_nerlich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "o_1714_giller_klinge": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "o_1684_giller_hertzel": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "z_1683_giller_catharina_juliana": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "z_1691_hertzel_marcus": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1690_giller_anna_regina": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1683_giller_johann_christoph": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "o_1723_preichau_svedci_giller": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "j_1762_ir15_gillern_friedrich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "j_1750_ir43_giller_fw": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1750_lux_giller_fw": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "o_1783_giller_holaubsova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1784_stboleslav_gillern_svedek": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1785_stboleslav_johanna_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1787_stboleslav_terezie_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1789_stboleslav_maximilian_kmotr": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "z_1789_gillern_maximilian": {
-    "boxes": [
-      [
-        0.01,
-        0.13,
-        0.99,
-        0.82
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1790_stboleslav_terezie_vdova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1793_stboleslav_terezie_vdova": {
-    "boxes": [
-      [
-        0.01,
-        0.08,
-        0.99,
-        0.92
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "o_1747_krehlau_giller_maria_josepha": {
-    "boxes": [
-      [
-        0.01,
-        0.01,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "n_1747_krehlau_franz_joseph_kmotr": {
-    "boxes": [
-      [
-        0.01,
-        0.01,
-        0.99,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis"
-  },
-  "j_1745_ir15_giller_franz_anton": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "j_1756_ir15_gillern_friedrich": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "o_1743_trachenberg_giller_ebert": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1754_gillern_maria_elisabeth_juliana": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "z_1747_trachenberg_gyllar_johanna_charlotta": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "Pohřeb Johanny Charlotty, roz. von Gyllar (?), 15. 5. 1747"
-  },
-  "o_1789_stboleslav_gillernove_pritomni": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "Přítomni: slečna a Maxmilián z Gillernů"
-  },
-  "n_1761_celakovice_johanna_svedkyne": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "Svědkyně Johanna, manželka Maximiliána z Gillernů"
-  },
-  "n_1764_celakovice_anna_kmotra": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "Kmotra slečna Anna, dcera pana z Gillernů"
-  },
-  "n_1738_krehlau_ignatius_antonius_giller_kmotr": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "Kmotr Tit. Herr Ignatius Antonius Giller"
-  },
-  "z_1731_nisa_nerlich_anton": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "Pohřeb kancléře Antona von Nerlich"
-  },
-  "n_1727_krehlau_alexander_giller_kmotr": {
-    "boxes": [
-      [
-        0.38,
-        0.38,
-        0.92,
-        0.7
-      ]
-    ],
-    "status": "ok",
-    "note": "kmotři: mladý pán z Hammeru Alexander von Giller, Maria Carolina … von Gillerin"
-  },
-  "n_1728_giller_joannes_nepomucenus": {
-    "boxes": [
-      [
-        0.0,
-        0.6,
-        0.86,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": "křest 31. 8. 1728 – Herrn Carolo Henrico in Hammer, Joannes Nepomucenus, matka Catharina roz. N…"
-  },
-  "n_1729_krehlau_carl_wilhelm_vitus_kmotr": {
-    "boxes": [
-      [
-        0.05,
-        0.32,
-        1.0,
-        0.5
-      ]
-    ],
-    "status": "ok",
-    "note": "kmotr: der Junge Herr Carolus Wilhelmus Vitus de Giller"
-  },
-  "z_1736_krehlau_giller_catharina_barbara": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "pohřeb 10. 9. 1736 – Catharina Barbara V. Gillerin, 44 let"
-  },
-  "n_1736_krehlau_giller_clara_susanna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "křest 10. 8. 1736 – otec Carl Heinrich von Giller, matka Catharina Barbara geb. Nerlichin (?)"
-  },
-  "z_1736_krehlau_giller_clara_susanna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": "pohřeb 23. 9. 1736 – dítě pana V. Gillera, 6 týdnů"
-  },
-  "n_1736_krehlau_friedrich_ignatius_giller_kmotr": {
-    "boxes": [
-      [
-        0.0,
-        0.27,
-        1.0,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": "kmotr Herr Friedrich / Ignatius (?) Giller … gnädigen Herrn Carl Giller Herrn auf Hammer"
-  },
-  "n_1772_podebrady_zelinka_josephus_hiller": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ],
-      [
-        0.52,
-        0.18,
-        0.66,
-        0.75
-      ]
-    ],
-    "status": "ok",
-    "note": "celý řádek křtu; kmotr Perillustris D. Josephus Hiller"
-  },
-  "n_1772_podebrady_brixi_joanna_francisci": {
-    "boxes": [
-      [
-        0.12,
-        0.06,
-        0.53,
-        0.56
-      ]
-    ],
-    "status": "ok",
-    "note": "svědci: D. Franciscus Ett Syndicus et Virgo Joanna filia Perill. D. Francisci de Hiller"
-  },
-  "n_1773_podebrady_kulich_franciscus_hiller": {
-    "boxes": [
-      [
-        0.02,
-        0.3,
-        1.0,
-        1.0
-      ],
-      [
-        0.5,
-        0.36,
-        0.63,
-        0.7
-      ]
-    ],
-    "status": "ok",
-    "note": "řádek 26. 2. 1773; kmotr Franciscus de Hiller"
-  },
-  "o_1759_kladruby_kopecky_anna_svedkyne": {
-    "boxes": [
-      [
-        0.0,
-        0.37,
-        1.0,
-        0.48
-      ],
-      [
-        0.55,
-        0.82,
-        1.0,
-        0.89
-      ],
-      [
-        0.0,
-        0.88,
-        0.75,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": "Testes … Virgo Anna filia Perill. Dni Maximiliani de Güllern"
-  },
-  "n_1757_kladruby_pontner_maximilian_svedek": {
-    "boxes": [
-      [
-        0.18,
-        0.36,
-        0.88,
-        0.46
-      ],
-      [
-        0.0,
-        0.83,
-        0.62,
-        0.89
-      ]
-    ],
-    "status": "ok",
-    "note": "Testes … Perillustris Dnus Maximillianus de Güllern officialis Caesareus Venatorum"
-  },
-  "n_1758_kladruby_rotteisel_maximilian_kmotr": {
-    "boxes": [
-      [
-        0.05,
-        0.24,
-        1.0,
-        0.36
-      ],
-      [
-        0.05,
-        0.73,
-        1.0,
-        0.84
-      ]
-    ],
-    "status": "ok",
-    "note": "Levans: Perill. Dnus Maximilianus de Güllern officialis Silvarum"
-  },
-  "n_1767_wien_ir15_gillern_maria_carolina": {
-    "boxes": [
-      [
-        0.0,
-        0.06,
-        1.0,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": "celý zápis křtu 4. 11. 1767"
-  },
-  "z_1768_wien_ir15_gillern_maria_carolina": {
-    "boxes": [
-      [
-        0.0,
-        0.22,
-        1.0,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": "pohřeb 2. 4. 1768"
-  },
-  "j_1770_ir15_gillern_friedrich": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        0.3
-      ],
-      [
-        0.4,
-        0.55,
-        1.0,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": "nadpis setniny; řádek hejtmana"
-  },
-  "z_1771_korycany_gillern_antonia": {
-    "boxes": [
-      [
-        0.0,
-        0.12,
-        1.0,
-        0.5
-      ]
-    ],
-    "status": "ok",
-    "note": "4. 10. 1771 Antonia Junior Herula … B. de Gillern"
-  },
-  "z_1784_bychory_hofer_antonin": {
-    "boxes": [
-      [
-        0.024,
-        0.766,
-        0.907,
-        0.921
-      ]
-    ],
-    "status": "ok",
-    "note": "Úmrtí Antonína, syna myslivce Františka Höfera, Býchory č. 11"
-  },
-  "n_1786_bychory_lichy_hofer_kmotr": {
-    "boxes": [
-      [
-        0.015,
-        0.719,
-        0.946,
-        0.917
-      ]
-    ],
-    "status": "ok",
-    "note": "Fořt František Höfer kmotrem Jana Nepomuckého Lichého, Býchory"
-  },
-  "n_1787_bychory_katerina_hoferova_kmotra": {
-    "boxes": [
-      [
-        0.027,
-        0.102,
-        0.987,
-        0.36
-      ],
-      [
-        0.018,
-        0.683,
-        0.982,
-        0.967
-      ]
-    ],
-    "status": "ok",
-    "note": "Anna Höferová, myslivcová, kmotrou v Býchorech"
-  },
-  "n_1788_bychory_dvorakova_gullerova_kmotra": {
-    "boxes": [
-      [
-        0.026,
-        0.583,
-        0.951,
-        0.718
-      ],
-      [
-        0.03,
-        0.829,
-        0.94,
-        0.982
-      ]
-    ],
-    "status": "ok",
-    "note": "Anna Güllerová, myslivcová, kmotrou Barbory Dvořákové, Býchory"
-  },
-  "n_1789_bychory_dvorak_gillern_kmotr": {
-    "boxes": [
-      [
-        0.011,
-        0.509,
-        0.981,
-        0.638
-      ],
-      [
-        0.025,
-        0.882,
-        0.906,
-        0.973
-      ]
-    ],
-    "status": "ok",
-    "note": "Fořt Josef Emanuel z Gillernů kmotrem Maxmiliána Josefa Dvořáka, Býchory"
-  },
-  "z_1790_bychory_gillern_josef": {
-    "boxes": [
-      [
-        0.015,
-        0.614,
-        0.914,
-        0.786
-      ]
-    ],
-    "status": "ok",
-    "note": "Úmrtí Josefa, syna fořta Josefa z Gillernů, Býchory č. 11"
-  },
-  "z_1781_brandys_fanta_jakub": {
-    "boxes": [
-      [
-        0.032,
-        0.508,
-        0.966,
-        0.889
-      ]
-    ],
-    "status": "ok",
-    "note": "Úmrtí Jakuba Fanty, Brandýs nad Labem č. 120"
-  },
-  "z_1783_brandys_anna_dcera_jana": {
-    "boxes": [
-      [
-        0.012,
-        0.669,
-        0.949,
-        0.907
-      ]
-    ],
-    "status": "ok",
-    "note": "Úmrtí Anny, dcery brandýského měšťana Jana, č. 120"
-  },
-  "n_1797_brandys_platova_anna": {
-    "boxes": [
-      [
-        0.009,
-        0.645,
-        0.974,
-        0.921
-      ]
-    ],
-    "status": "ok",
-    "note": "Narození Anny, dcery služebné Marie Platové (?), Brandýs nad Labem č. 120"
-  },
-  "z_1797_brandys_platova_anna": {
-    "boxes": [
-      [
-        0.007,
-        0.291,
-        0.971,
-        0.43
-      ]
-    ],
-    "status": "ok",
-    "note": "Úmrtí Anny, dcery Marie Platové (?), Brandýs nad Labem č. 120"
-  },
-  "z_1798_brandys_barbora_120_pul": {
-    "boxes": [
-      [
-        0.006,
-        0.146,
-        0.931,
-        0.732
-      ]
-    ],
-    "status": "ok",
-    "note": "Úmrtí vdovy Barbory, Brandýs nad Labem č. 120 ½"
-  },
-  "j_1787_brandys_gillern_drzba": {
-    "boxes": [
-      [
-        0.023,
-        0.045,
-        0.553,
-        0.096
-      ]
-    ],
-    "status": "ok",
-    "note": "Maximilián z Gillernů a dům č. 14 zámeckého okresu v Brandýse podle Práška"
-  },
-  "j_1828_brandys_dum_120_14": {
-    "boxes": [
-      [
-        0.011,
-        0.129,
-        0.568,
-        0.177
-      ],
-      [
-        0.034,
-        0.645,
-        0.877,
-        0.713
-      ]
-    ],
-    "status": "ok",
-    "note": "Přečíslování brandýského domu č. 120 na č. 14 zámeckého okresu podle Práška"
-  },
-  "j_1681_schmettau_kunsch_giller": {
-    "boxes": [
-      [
-        0.0086,
-        0.0324,
-        0.9914,
-        0.1902
-      ],
-      [
-        0.0086,
-        0.2217,
-        0.9889,
-        0.4207
-      ],
-      [
-        0.0086,
-        0.4522,
-        0.9889,
-        0.5618
-      ],
-      [
-        0.0086,
-        0.5933,
-        0.9889,
-        0.7555
-      ],
-      [
-        0.0086,
-        0.787,
-        0.9769,
-        0.9921
-      ]
-    ],
-    "status": "ok",
-    "note": "Schmettau 1681, s. 60–62. Pět úseky pohřebního tisku v pořadí stran."
-  },
-  "j_1725_hal_gillern_podpis": {
-    "boxes": [
-      [
-        0.02,
-        0.676,
-        0.555,
-        0.815
-      ]
-    ],
-    "status": "ok",
-    "note": "S. 2 diplomatické edice. Sazba podpisu s manu propria."
-  },
-  "o_1722_wien_giller_fellner": {
-    "boxes": [
-      [
-        0.006,
-        0.005,
-        0.974,
-        0.598
-      ]
-    ],
-    "status": "ok",
-    "note": "Text ohlášky s rodištěm ženicha a samostatná marginálie o oddání vpravo nahoře."
-  },
-  "n_1739_hochkirch_maria_anna_giller": {
-    "boxes": [
-      [
-        0.015,
-        0.016,
-        0.99,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý spodní zápis z Rettkau od data a slov o křtu přes rodiče a jména dítěte až po poslední kmotru."
-  },
-  "n_1737_hochkirch_maria_josepha_giller": {
-    "boxes": [
-      [
-        0.014,
-        0.02,
-        0.915,
-        0.972
-      ]
-    ],
-    "status": "ok",
-    "note": "Zápis z Rettkau uprostřed listu, od data křtu po poslední řádek o kmotrech. Část písmene z předchozího a následujícího zápisu zasahuje do okraje."
-  },
-  "n_1750_rettkau_maria_barbara_giller": {
-    "boxes": [
-      [
-        0.013,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "Rettkau, spodní zápis na s. 586 vlevo. Datum, dcera, oba rodiče a kmotři včetně údaje o Vídni."
-  },
-  "n_1751_rettkau_carl_joseph_giller": {
-    "boxes": [
-      [
-        0.015,
-        0.012,
-        0.987,
-        0.956
-      ]
-    ],
-    "status": "ok",
-    "note": "Předposlední zápis listu, od data 21. tohoto měsíce po posledního kmotra jménem Carl Joseph baron von Giller."
-  },
-  "n_1752_chleby_josef_giller_ostrov": {
-    "boxes": [
-      [
-        0.082,
-        0.1,
-        0.94,
-        0.89
-      ]
-    ],
-    "status": "ok",
-    "note": "Křest Anny v Chlebích. Josef Giller z Ostrova v poslední řádce svědků."
-  },
-  "n_1752_bobnice_johana_gillerova": {
-    "boxes": [
-      [
-        0.083,
-        0.012,
-        0.925,
-        0.987
-      ]
-    ],
-    "status": "ok",
-    "note": "Křest Václava v Bobnicích. Johana a označení jejího manžela v dolní části."
-  },
-  "n_1752_chleby_johana_gillerova": {
-    "boxes": [
-      [
-        0.105,
-        0.04,
-        0.906,
-        0.895
-      ]
-    ],
-    "status": "ok",
-    "note": "Křest Jana v Chlebích. Johana, manžel Josef de Giller a Bor v řádcích svědků."
-  },
-  "n_1753_chleby_josef_de_giller_svedek": {
-    "boxes": [
-      [
-        0.045,
-        0.1,
-        0.955,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "Křest Marie Magdalény v Chlebích. Josef de Giller v poslední řádce svědků."
-  },
-  "n_1753_bobnice_johana_gillerova_kmotra": {
-    "boxes": [
-      [
-        0.045,
-        0.025,
-        0.95,
-        0.965
-      ]
-    ],
-    "status": "ok",
-    "note": "Křest Alžběty v Bobnicích. Johana z Boru je uvedena jako kmotra."
-  },
-  "j_1789_podebrady_clanner_pojezdny": {
-    "boxes": [
-      [
-        0.005,
-        0.404,
-        0.917,
-        0.487
-      ]
-    ],
-    "status": "ok",
-    "note": "Tištěný řádek Waldbereiter v poděbradské skupině, Johann Klanner v. Engelshofen."
-  },
-  "j_1798_podebrady_clanner_pojezdny": {
-    "boxes": [
-      [
-        0.065,
-        0.414,
-        0.958,
-        0.496
-      ]
-    ],
-    "status": "ok",
-    "note": "Tištěný řádek Waldbereiter v poděbradské skupině, Johann Klaer von Engelshofen."
-  },
-  "n_1739_rettkau_slecna_gullerova_kmotra": {
-    "boxes": [
-      [
-        0.015,
-        0.012,
-        0.974,
-        0.934
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý první zápis včetně data, rodičů a nejmenované kmotry."
-  },
-  "n_1740_rettkau_maria_gustava_guller": {
-    "boxes": [
-      [
-        0.015,
-        0.015,
-        0.95,
-        0.972
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý křest Marie Gustavy. Jména rodičů leží v horní a prostřední části."
-  },
-  "n_1740_rettkau_hedwig_hammer_kmotra": {
-    "boxes": [
-      [
-        0.018,
-        0.015,
-        0.95,
-        0.945
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý prostřední zápis. Friderica na Rettkau a Hedwig na Hammeru jsou uvedeny za jménem dítěte."
-  },
-  "o_1736_rettkau_maria_francisca_guller": {
-    "boxes": [
-      [
-        0.017,
-        0.017,
-        0.987,
-        0.89
-      ],
-      [
-        0.017,
-        0.895,
-        0.452,
-        0.983
-      ]
-    ],
-    "status": "ok",
-    "note": "Dvě po sobě jdoucí strany matriky. Nahoře sňatek, svědci a dispens, dole končí titulatura oddávajícího."
-  },
-  "o_1742_rettkau_friderica_giller_unruh": {
-    "boxes": [
-      [
-        0.017,
-        0.055,
-        0.987,
-        0.468
-      ],
-      [
-        0.017,
-        0.474,
-        0.987,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": "Dole na první straně datum a ženich, nahoře na další straně oba statky, nevěsta, otec a svědci."
-  },
-  "n_1718_preichau_maria_anna_friderica": {
-    "boxes": [
-      [
-        0.015,
-        0.5,
-        0.5,
-        0.967
-      ],
-      [
-        0.506,
-        0.017,
-        0.99,
-        0.985
-      ]
-    ],
-    "status": "ok",
-    "note": "Zápis č. 8 začíná vlevo dole. Seznam kmotrů pokračuje na protější straně."
-  },
-  "n_1721_preichau_maria_barbara_francisca": {
-    "boxes": [
-      [
-        0.024,
-        0.07,
-        0.988,
-        0.985
-      ]
-    ],
-    "status": "ok",
-    "note": "Zápis č. 24 včetně jména na okraji. Pokračování na snímku 410."
-  },
-  "n_1744_schabenau_unruh_johann_anton": {
-    "boxes": [
-      [
-        0.018,
-        0.04,
-        0.985,
-        0.438
-      ],
-      [
-        0.018,
-        0.455,
-        0.985,
-        0.89
-      ]
-    ],
-    "status": "ok",
-    "note": "Nahoře s. 124 se začátkem zápisu, dole s. 125 s rodiči a svědky."
-  },
-  "z_1820_pardubice_eleonora_clannerova": {
-    "boxes": [
-      [
-        0.009,
-        0.53,
-        0.992,
-        0.847
-      ]
-    ],
-    "status": "ok",
-    "note": "Zářijový řádek mezi úmrtím Františky a říjnovým nadpisem. Rubricí domu začíná 1. zamek."
-  },
-  "n_1730_opocno_clanner_jan": {
-    "boxes": [
-      [
-        0.005,
-        0.02,
-        0.989,
-        0.996
-      ]
-    ],
-    "status": "ok",
-    "note": "První srpnový zápis na s. 56, od názvu měsíce a data vlevo po rodiče a svědky dole."
-  },
-  "n_1843_kozak_frantisek": {
-    "boxes": [
-      [
-        0.005,
-        0.005,
-        0.997,
-        0.978
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý zkoumaný zápis včetně dostupných poznámek."
-  },
-  "n_1845_kaplova_barbora": {
-    "boxes": [
-      [
-        0.006,
-        0.054,
-        0.996,
-        0.923
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý zkoumaný zápis včetně dostupných poznámek."
-  },
-  "o_1867_kozak_kaplova": {
-    "boxes": [
-      [
-        0.004,
-        0.065,
-        0.995,
-        0.958
-      ]
-    ],
-    "status": "ok",
-    "note": "Celý zkoumaný zápis včetně dostupných poznámek."
-  },
-  "j_1920_beran_pijavky": {
-    "boxes": [
-      [
-        0.016,
-        0.1,
-        0.992,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": "Rok vlevo a věta o Josefu Beranovi v odstavci."
-  },
-  "z_1950_beran_josef_st": {
-    "boxes": [
-      [
-        0.05,
-        0.049,
-        0.74,
-        0.232
-      ],
-      [
-        0.485,
-        0.736,
-        0.985,
-        0.943
-      ]
-    ],
-    "status": "ok",
-    "note": "Nadpis s rokem a poslední řádek pravého sloupce. Levá část se jmény narozených je vypuštěna."
-  },
-  "z_1975_beran_josef_ml": {
-    "boxes": [
-      [
-        0.07,
-        0.098,
-        0.75,
-        0.254
-      ],
-      [
-        0.544,
-        0.762,
-        0.987,
-        0.926
-      ]
-    ],
-    "status": "ok",
-    "note": "Nadpis a řádek Josefa Berana vpravo. Levá část se jmény narozených je vypuštěna."
-  },
-  "j_1927_beran_vyrovnani": {
-    "boxes": [
-      [
-        0.014,
-        0.009,
-        0.989,
-        0.987
-      ]
-    ],
-    "status": "ok",
-    "note": "Celé oznámení od spisové značky po soud, datum a tiskovou značku."
-  },
-  "o_1896_kozak_vichova": {
-    "boxes": [
-      [
-        0.008,
-        0.012,
-        0.99,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": "Čitelný levý okraj se jmény obou snoubenců. Samostatný pravý okraj se svědky je v badatelské zprávě."
-  },
-  "n_1781_podebrady_vaclav_filipina": {
-    "boxes": [
-      [
-        0.575,
-        0.005,
-        0.724,
-        0.855
-      ]
-    ],
-    "status": "ok",
-    "note": "Svědkyně Filipína a výslovné označení otce v rubrice svědků."
-  },
-  "j_1777_hlohov_vyhlaska_rache": {
-    "boxes": [
-      [
-        0.009,
-        0.195,
-        0.99,
-        0.6
-      ]
-    ],
-    "status": "ok",
-    "note": "Jméno zesnulého, vymezení dědiců a otcovo jméno."
-  },
-  "j_1778_maximilian_dedictvi_rache": {
-    "boxes": [
-      [
-        0.344,
-        0.315,
-        0.997,
-        0.51
-      ]
-    ],
-    "status": "ok",
-    "note": "Archivní popis žádosti, vztah strýc a částka 2 400 zlatých."
-  },
-  "j_1783_maximilian_dedictvi_filipina": {
-    "boxes": [
-      [
-        0.344,
-        0.315,
-        0.997,
-        0.48
-      ]
-    ],
-    "status": "ok",
-    "note": "Archivní popis žádosti, vztah sestra a částka 1 000 rýnských tolarů."
-  },
-  "j_1777_hlohov_zavet_rache": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "j_1678_kuncice_christoff_giller_rychtar": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "o_1687_kuncice_mariana_giller": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "z_1704_kuncice_christof_killer": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "celý výřez"
-  },
-  "n_1854_beran_frantisek_vaclavuv_zebrak": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1879_beranova_anna_tumpachova_tocnik": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1745_braumsky_tomas_zelezna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1742_braumsky_vrbska_zelezna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1770_braumsky_prochazkova_horovice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1811_braumsky_tomas_tlustice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1814_braumska_rozalie_tlustice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1780_braumsky_vaclav_tlustice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1803_braumsky_novakova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1856_fronek_vintrova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1782_braumska_anna_tlustice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1810_fronkova_barbora_velka_viska": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1852_beranova_zofie_tocnik": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1807_fronek_bromska": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1848_pondelicek_matej": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1880_beran_hasmanova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1881_beran_frantisek_josef_levin": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1882_beran_josef_levin": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1883_beran_josef_1882": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1836_beranova_antonie_tocnik": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1846_beran_kajetan_tocnik": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1848_beranova_rozalie_tocnik": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1811_hasman_vaclav": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1800_hasman_vesela": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1850_fronek_jan_osek": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1841_pondelicek_josef_tlustice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1840_pondelicek_hlavata": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1820_hlavata_marie": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1804_pondelicek_stastna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1825_pondelickova_veronika": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1839_hasmanova_josefa_rozalie": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1845_beran_spotova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1883_beran_josef_st": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1913_beran_frantisek_kunovice": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1860_hasmanova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1886_gillern_bohdanecka": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1887_1894_gillern_liz_rejstrik": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1930_gillern_karlov": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1967_gillernova_julie": {
-    "boxes": [
-      [
-        0.0,
-        0.39,
-        1.0,
-        0.53
-      ]
-    ],
-    "status": "ok",
-    "note": "blahopřání paní Julii Gillernové"
-  },
-  "z_1772_krouzkova_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1745_krouzkova_rosalie": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1928_krouzkovi_gillern": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1854_beran_frantisek_josef": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1891_beranova_anna_hasmanova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1891_beran_fronkova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1920_slehofer_beranova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1898_beranova_bozena_marie": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "i_n_1916_sluneckova_ludmila": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1882_kozakova_emilie": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1745_wohlau_antonia_ruffer": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1746_wohlau_rosalia_schwarzenfeld": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1751_wohlau_caspar_schwarzenfeld": {
-    "boxes": [
-      [
-        0.0,
-        0.42,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1753_budimerice_kurka_johana_svedkyne": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1749_kochova_ludmila_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        0.72
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1757_kochova_anna_katerina": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1919_kozak_frantisek": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1795_daublova_marie_magdalena": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1797_daublova_barbora": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1817_slunecko_daublova": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1928_beran_ukonceni": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1790_daubl_matej": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1842_bozkov_cmuchalek_bielka": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1838_slunecka_jenikov_17": {
-    "boxes": [
-      [
-        0.0,
-        0.68,
-        0.5,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": "Nr. 17 Sluniczka Jos."
-  },
-  "j_1787_bozkov_jan_vaclav_auhrabka": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1799_auhrabka_vaclav": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1794_kozak_vaclav_libun": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "z_1794_kozak_vaclav_libun": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1617_bozkov_cmuchalek": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1829_bzova_svatek_franz": {
-    "boxes": [
-      [
-        0.15,
-        0.12,
-        0.7,
-        0.6
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "n_1805_auhrabkova_frantiska_anna": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1760_dolensky_cmuchalkova_bozkov": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1721_bozkov_mlyn_komarek": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1900_robousy_37_kozakovi": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1822_libun_32_kozak": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "j_1758_libun_dorota_matej_kozak": {
-    "boxes": [
-      [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
-  },
-  "o_1842_robousy_angl_kozakova": {
-    "boxes": [
-      [
-        0.005,
-        0.03,
-        0.99,
-        0.79
-      ]
-    ],
-    "status": "ok",
-    "note": "ženich vlevo, nevěsta a svědci vpravo"
-  },
-  "o_1840_robousy_angl_valkova": {
-    "boxes": [
-      [
-        0.01,
-        0.07,
-        0.99,
-        0.93
-      ]
-    ],
-    "status": "ok",
-    "note": "ženich vlevo, nevěsta a svědci vpravo"
-  },
-  "n_1815_popovice_kozakova_katerina": {
-    "boxes": [
-      [
-        0.01,
-        0.04,
-        0.99,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1805_popovice_kozak_cerna": {
-    "boxes": [
-      [
-        0.01,
-        0.09,
-        0.99,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1884_robousy_kaplova_katerina": {
-    "boxes": [
-      [
-        0.01,
-        0.04,
-        0.99,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1852_robousy_kapel_jan": {
-    "boxes": [
-      [
-        0.01,
-        0.04,
-        0.99,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1827_popovice_kozakova_katerina": {
-    "boxes": [
-      [
-        0.01,
-        0.04,
-        0.99,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1678_preichau_giller_anna_regina": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1681_kuncice_susanna_giller": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1701_kuncice_anna_justina_giller": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1696_medlice_franz_leopold_giller_kmotr": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1751_stinava_joseph_anton_giller_kmotr": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1792_vlasim_solnar_ruzkova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1775_vlasim_ruzkova_anna_terezie": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1743_podebrady_koch_stastna": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1714_podebrady_koch_dobiasova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1716_kluk_koch_jakub": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1718_kluk_koch_jakub": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1719_podebrady_lauzensky_prochazkova": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1740_horatev_lauzenska_anna": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1699_hlohov_rache_nerlich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1695_hlohov_langmittel_nerlich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1704_hlohov_mattuschka_nerlich": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1673_hlohov_nerlich_clara_teresia": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1675_hlohov_nerlich_maria_elisabeth": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1678_preichau_lyres_abraham": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1677_preichau_anna_regina_lyri_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1646_kuncice_koupe_rychty": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1665_kuncice_giller_zet_bartsch": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1688_kuncice_fw_giller_jmenem_otce": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1700_bilcice_fw_giller_za_matku": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1664_urbar_kuncice_rychtar": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1664_kuncice_gruntbuch_rychta": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1677_hlohov_nerlich_barbara_eleonora": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1651_bilcice_prodej_rychty_bartsch": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1680_bilcice_susanna_sestra_bartsch": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1669_hlohov_nerlich_heysiger": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1695_hlohov_catharina_eleonora_nerlich_kmotra": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1744_piskova_lhota_lauzecka_dvojcata": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1755_polabec_lauzensky_matej": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1749_nymburk_lautzensky_jan": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1752_chvalovice_loucensky_jan": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1763_hkr_giller_christian_quittierung": {
-    "boxes": [
-      [
-        0.03,
-        0.06,
-        0.98,
-        0.5
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1650_sternberk_christoph_gilgs_kolar": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1708_kuncice_marianna_theresia_giller": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1700_moravska_trebova_guller_lilienfeldt": {
-    "boxes": [
-      [
-        0.03,
-        0.47,
-        0.99,
-        0.87
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1784_brandys_kr1_joanna_gillin": {
-    "boxes": [
-      [
-        0.04,
-        0.77,
-        0.94,
-        0.855
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1679_moravska_trebova_guller_lilienfeldt": {
-    "boxes": [
-      [
-        0.07,
-        0.52,
-        0.94,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1715_moravska_trebova_gieller_feldtscherer": {
-    "boxes": [
-      [
-        0.05,
-        0.39,
-        0.96,
-        0.8
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1657_brno_sv_jakub_giller_ursula": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1748_hf_anna_gertraud_gillerin_trnava": {
-    "boxes": [
-      [
-        0.02,
-        0.61,
-        0.49,
-        0.95
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1743_hf_karel_josef_komise_ceska_myslivost": {
-    "boxes": [
-      [
-        0.5,
-        0.11,
-        0.95,
-        0.61
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1741_hf_karel_josef_hofkammerrat": {
-    "boxes": [
-      [
-        0.52,
-        0.42,
-        0.95,
-        0.68
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1740_hf_severin_gillern_postmeister": {
-    "boxes": [
-      [
-        0.51,
-        0.72,
-        0.96,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1745_hf_severin_giller_trnava": {
-    "boxes": [
-      [
-        0.51,
-        0.11,
-        0.96,
-        0.45
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1635_hf_matthias_gieller_lilienfeld_opava": {
-    "boxes": [
-      [
-        0.11,
-        0.54,
-        0.48,
-        0.76
-      ],
-      [
-        0.64,
-        0.12,
-        0.9,
-        0.37
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1635_hf_veit_giller_ceska_komora": {
-    "boxes": [
-      [
-        0.51,
-        0.32,
-        0.89,
-        0.7
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1810_podebrady_gillern_rozalie": {
-    "boxes": [
-      [
-        0.03,
-        0.39,
-        0.96,
-        0.94
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1808_podebrady_clanner_marie": {
-    "boxes": [
-      [
-        0.03,
-        0.61,
-        0.96,
-        0.99
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1744_hf_prevod_komornich_panstvi_lotrinsky": {
-    "boxes": [
-      [
-        0.02,
-        0.08,
-        0.98,
-        0.89
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1730_sternberk_fundace_karel_josef": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1730_sternberk_fundace_karel_josef_text": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1730_sternberk_fundace_karel_josef_rub": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1800_cerroni_giller_fol182r_a": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1800_cerroni_giller_fol182r_b": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "j_1800_cerroni_giller_fol182v": {
-    "boxes": [
-      [
-        0.01,
-        0.02,
-        0.99,
-        0.98
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
+ "n_1893_svatkova_ludmila": {
+  "boxes": [
+   [
+    0.02,
+    0.68,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Lidmila, 18. 10. 1893, Buková č. 5"
+ },
+ "o_1914_slunecek_svatkova": {
+  "boxes": [
+   [
+    0.08,
+    0.71,
+    0.93,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": "Sluneček × Svatková, 12. 9. 1914"
+ },
+ "o_1905_simanek_svatkova": {
+  "boxes": [
+   [
+    0.08,
+    0.335,
+    0.93,
+    0.535
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1922_kadoch_svatkova": {
+  "boxes": [
+   [
+    0.08,
+    0.635,
+    0.93,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1924_kuklik_svatkova": {
+  "boxes": [
+   [
+    0.08,
+    0.405,
+    0.93,
+    0.645
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1925_michalek_sluneckova": {
+  "boxes": [
+   [
+    0.08,
+    0.645,
+    0.93,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "i_n_1915_slunecek_jaroslav": {
+  "boxes": [
+   [
+    0.48,
+    0.266,
+    0.85,
+    0.293
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "i_n_1927_sluneckova_zdenka": {
+  "boxes": [
+   [
+    0.12,
+    0.128,
+    0.49,
+    0.152
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1888_slunecek_frantisek": {
+  "boxes": [
+   [
+    0.02,
+    0.615,
+    0.99,
+    0.775
+   ]
+  ],
+  "status": "ok",
+  "note": "František, 27. 11. 1888, Tisek č. 17"
+ },
+ "n_1887_sluneckova_marie": {
+  "boxes": [
+   [
+    0.02,
+    0.165,
+    0.99,
+    0.315
+   ]
+  ],
+  "status": "ok",
+  "note": "Marie, 12. 8. 1887, Tisek č. 17"
+ },
+ "o_1887_slunecek_pisova": {
+  "boxes": [
+   [
+    0.08,
+    0.125,
+    0.93,
+    0.365
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1884_veselka_pisova": {
+  "boxes": [
+   [
+    0.08,
+    0.325,
+    0.93,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1865_pisova_josefa": {
+  "boxes": [
+   [
+    0.01,
+    0.79,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1863_pisova_marie": {
+  "boxes": [
+   [
+    0.01,
+    0.625,
+    0.99,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1867_pisa_ignac": {
+  "boxes": [
+   [
+    0.01,
+    0.335,
+    0.99,
+    0.53
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "i_n_1912_beranova_ludmila": {
+  "boxes": [
+   [
+    0.0,
+    0.363,
+    1.0,
+    0.387
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1853_pisa_mala": {
+  "boxes": [
+   [
+    0.13,
+    0.575,
+    0.9,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1833_mala_barbora": {
+  "boxes": [
+   [
+    0.05,
+    0.165,
+    0.95,
+    0.335
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1819_mala_josefa": {
+  "boxes": [
+   [
+    0.04,
+    0.255,
+    0.97,
+    0.415
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1863_slunecek_alois": {
+  "boxes": [
+   [
+    0.03,
+    0.745,
+    0.99,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1853_sypes_musilova": {
+  "boxes": [
+   [
+    0.03,
+    0.52,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1823_slunecek_frantisek": {
+  "boxes": [
+   [
+    0.02,
+    0.15,
+    0.5,
+    0.285
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1826_musilova_anna": {
+  "boxes": [
+   [
+    0.02,
+    0.635,
+    0.5,
+    0.725
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1848_slunecek_musilova": {
+  "boxes": [
+   [
+    0.02,
+    0.13,
+    0.99,
+    0.285
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1869_musil_jan": {
+  "boxes": [
+   [
+    0.505,
+    0.175,
+    0.995,
+    0.31
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1817_musil_pesanova": {
+  "boxes": [
+   [
+    0.0,
+    0.5,
+    1.0,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1794_musil_jan": {
+  "boxes": [
+   [
+    0.05,
+    0.81,
+    0.95,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1797_pesanova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.66,
+    1.0,
+    0.805
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1818_pesan_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.86,
+    1.0,
+    0.915
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1787_musil_kubalkova": {
+  "boxes": [
+   [
+    0.03,
+    0.19,
+    0.99,
+    0.37
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1764_musil_martin": {
+  "boxes": [
+   [
+    0.0,
+    0.255,
+    1.0,
+    0.505
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1857_bezkockova_marie": {
+  "boxes": [
+   [
+    0.04,
+    0.735,
+    0.99,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1831_pisa_jan": {
+  "boxes": [
+   [
+    0.06,
+    0.15,
+    0.95,
+    0.32
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1823_pisa_krusnarova": {
+  "boxes": [
+   [
+    0.06,
+    0.36,
+    0.83,
+    0.515
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1797_pisa_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.215,
+    1.0,
+    0.3
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1781_pisa_jahodova": {
+  "boxes": [
+   [
+    0.0,
+    0.105,
+    1.0,
+    0.27
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1759_pisa_matej": {
+  "boxes": [
+   [
+    0.0,
+    0.42,
+    1.0,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1727_pisa_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.33,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1750_pisa_hudkova": {
+  "boxes": [
+   [
+    0.0,
+    0.03,
+    1.0,
+    0.34
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1723_pisa_mudrova": {
+  "boxes": [
+   [
+    0.0,
+    0.38,
+    1.0,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1875_svatek_bezkockova": {
+  "boxes": [
+   [
+    0.0,
+    0.85,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1921_myslik_sustrova": {
+  "boxes": [
+   [
+    0.0,
+    0.6,
+    1.0,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1891_myslik_ludvik": {
+  "boxes": [
+   [
+    0.0,
+    0.795,
+    1.0,
+    0.972
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1883_myslik_petrova": {
+  "boxes": [
+   [
+    0.0,
+    0.868,
+    1.0,
+    0.978
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1886_myslik_simkova": {
+  "boxes": [
+   [
+    0.0,
+    0.51,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1892_sustr_volfova": {
+  "boxes": [
+   [
+    0.0,
+    0.472,
+    1.0,
+    0.738
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1858_myslik_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.49,
+    1.0,
+    0.635
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1862_simkova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.58,
+    1.0,
+    0.715
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1865_sustr_vankova": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.355
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1869_volf_sovova": {
+  "boxes": [
+   [
+    0.0,
+    0.745,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1849_myslik_tomas": {
+  "boxes": [
+   [
+    0.0,
+    0.355,
+    1.0,
+    0.505
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1862_hajek_simkova": {
+  "boxes": [
+   [
+    0.0,
+    0.245,
+    1.0,
+    0.43
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1847_volf_vaclav": {
+  "boxes": [
+   [
+    0.0,
+    0.765,
+    1.0,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1848_sovova_frantiska": {
+  "boxes": [
+   [
+    0.0,
+    0.495,
+    1.0,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1868_sustr_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.705,
+    1.0,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1812_sustr_tomas": {
+  "boxes": [
+   [
+    0.0,
+    0.115,
+    1.0,
+    0.255
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1807_sovova_katerina": {
+  "boxes": [
+   [
+    0.0,
+    0.719,
+    1.0,
+    0.843
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1809_sova_vaclav": {
+  "boxes": [
+   [
+    0.0,
+    0.393,
+    1.0,
+    0.508
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1818_myslik_vojtech": {
+  "boxes": [
+   [
+    0.0,
+    0.138,
+    1.0,
+    0.47
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1802_vanek_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.256,
+    1.0,
+    0.4
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1801_bartuskova_katerina": {
+  "boxes": [
+   [
+    0.0,
+    0.375,
+    1.0,
+    0.47
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1786_uhlirova_terezie": {
+  "boxes": [
+   [
+    0.0,
+    0.861,
+    1.0,
+    0.939
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1797_frantova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.711,
+    1.0,
+    0.811
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1807_frantova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.556,
+    1.0,
+    0.65
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1811_zelezna_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.128,
+    1.0,
+    0.235
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1832_benesova_marie_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.655,
+    1.0,
+    0.795
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1836_vankova_frantiska": {
+  "boxes": [
+   [
+    0.0,
+    0.337,
+    1.0,
+    0.51
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1829_simek_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.127,
+    1.0,
+    0.433
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1901_piglova_josefa": {
+  "boxes": [
+   [
+    0.0,
+    0.525,
+    1.0,
+    0.725
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1899_richtr_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.365,
+    1.0,
+    0.552
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1876_pigl_plocova": {
+  "boxes": [
+   [
+    0.0,
+    0.125,
+    1.0,
+    0.345
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1897_richtr_otradovcova": {
+  "boxes": [
+   [
+    0.0,
+    0.5,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1887_pigl_doubkova": {
+  "boxes": [
+   [
+    0.0,
+    0.17,
+    1.0,
+    0.49
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1863_doubkova_barbora": {
+  "boxes": [
+   [
+    0.0,
+    0.765,
+    1.0,
+    0.885
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1848_pigl_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.405,
+    1.0,
+    0.535
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1819_doubek_matej": {
+  "boxes": [
+   [
+    0.0,
+    0.545,
+    1.0,
+    0.65
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1820_pigl_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.83,
+    1.0,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1821_melichova_katerina": {
+  "boxes": [
+   [
+    0.0,
+    0.86,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1844_pigl_sedinova": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    0.32
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1867_richtr_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.3,
+    1.0,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1862_richtr_kyptova": {
+  "boxes": [
+   [
+    0.0,
+    0.51,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1841_kyptova_frantiska": {
+  "boxes": [
+   [
+    0.0,
+    0.33,
+    1.0,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1799_kypta_peligrova": {
+  "boxes": [
+   [
+    0.0,
+    0.4,
+    1.0,
+    0.55
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1839_richtr_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.66,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1876_otradovcova_bozena": {
+  "boxes": [
+   [
+    0.0,
+    0.39,
+    1.0,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1893_hridel_stetinova": {
+  "boxes": [
+   [
+    0.0,
+    0.465,
+    1.0,
+    0.735
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1897_hridelova_julie": {
+  "boxes": [
+   [
+    0.0,
+    0.335,
+    1.0,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1848_hridel_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.77,
+    1.0,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1868_stetinova_josefa": {
+  "boxes": [
+   [
+    0.0,
+    0.735,
+    1.0,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1842_hridel_hanzlikova": {
+  "boxes": [
+   [
+    0.0,
+    0.78,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1830_stetina_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.31
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1826_stetina_vdova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.38
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1828_hanzlik_hanzlikova": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.36
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1894_gillern_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.42
+   ],
+   [
+    0.01,
+    0.56,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1894_gillern_vincenc": {
+  "boxes": [
+   [
+    0.01,
+    0.46,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1869_linkova_marie": {
+  "boxes": [
+   [
+    0.005,
+    0.47,
+    0.995,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1853_linek_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.51,
+    1.0,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1855_linek_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.66,
+    1.0,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1825_linek_karel": {
+  "boxes": [
+   [
+    0.0,
+    0.58,
+    1.0,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1852_linek_lowova": {
+  "boxes": [
+   [
+    0.0,
+    0.245,
+    1.0,
+    0.4
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1847_linek_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1822_linkova_frantiska": {
+  "boxes": [
+   [
+    0.0,
+    0.82,
+    1.0,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1821_linkova_barbora": {
+  "boxes": [
+   [
+    0.0,
+    0.82,
+    1.0,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1782_brauner_alzbeta": {
+  "boxes": [
+   [
+    0.0,
+    0.56,
+    1.0,
+    0.64
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1796_braunerova_johanna": {
+  "boxes": [
+   [
+    0.0,
+    0.39,
+    1.0,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1833_low_kudrlickova": {
+  "boxes": [
+   [
+    0.0,
+    0.33,
+    1.0,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1887_lowova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.725,
+    1.0,
+    0.835
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1822_kudrlickova_ludmila": {
+  "boxes": [
+   [
+    0.0,
+    0.585,
+    1.0,
+    0.635
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1803_low_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.05,
+    1.0,
+    0.22
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1784_linkova_barbora": {
+  "boxes": [
+   [
+    0.0,
+    0.52,
+    1.0,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1756_linek_hubertova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1859_gillern_vejdovcova": {
+  "boxes": [
+   [
+    0.0,
+    0.33,
+    1.0,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1822_gillern_vincenc": {
+  "boxes": [
+   [
+    0.0,
+    0.8,
+    1.0,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1859_gillern_augustin": {
+  "boxes": [
+   [
+    0.0,
+    0.64,
+    1.0,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1889_gillern_linkova": {
+  "boxes": [
+   [
+    0.07,
+    0.2,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1900_gillern_tekla": {
+  "boxes": [
+   [
+    0.0,
+    0.45,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1904_gillern_josefina": {
+  "boxes": [
+   [
+    0.0,
+    0.52,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1905_gillern_marie": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1942_gillern_cenek": {
+  "boxes": [
+   [
+    0.0,
+    0.64,
+    1.0,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1827_vejdovcova_tekla": {
+  "boxes": [
+   [
+    0.0,
+    0.39,
+    1.0,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1854_gillern_vincenc_cenek": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1821_vejdovec_kurova": {
+  "boxes": [
+   [
+    0.0,
+    0.67,
+    1.0,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1940_gillern_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.37,
+    1.0,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1866_vejdovec_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.48,
+    1.0,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1851_vejdovec_vincenc": {
+  "boxes": [
+   [
+    0.0,
+    0.6,
+    1.0,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1858_vejdovcova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.37,
+    1.0,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1798_vejdovec_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.67,
+    1.0,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1790_vejdovec_cimatova": {
+  "boxes": [
+   [
+    0.0,
+    0.615,
+    1.0,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1762_dedinova_dorota": {
+  "boxes": [
+   [
+    0.0,
+    0.44,
+    1.0,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1786_kurova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.865,
+    1.0,
+    0.975
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1804_brhonka_kurova": {
+  "boxes": [
+   [
+    0.0,
+    0.37,
+    1.0,
+    0.76
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1796_maly_kurova": {
+  "boxes": [
+   [
+    0.0,
+    0.4,
+    1.0,
+    0.65
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1785_kura_jirovcova": {
+  "boxes": [
+   [
+    0.0,
+    0.39,
+    1.0,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1753_jirovec_vojtech": {
+  "boxes": [
+   [
+    0.0,
+    0.33,
+    1.0,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1748_jirovcova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.3,
+    1.0,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1740_jirovec_terezie": {
+  "boxes": [
+   [
+    0.0,
+    0.17,
+    1.0,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1708_belinek_humpova": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    1.0,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1713_jelinkova_terezie": {
+  "boxes": [
+   [
+    0.0,
+    0.66,
+    1.0,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1680_jelinek_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.07,
+    1.0,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1825_gillern_jan": {
+  "boxes": [
+   [
+    0.0,
+    0.32,
+    1.0,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1821_gillern_pelvanova": {
+  "boxes": [
+   [
+    0.0,
+    0.37,
+    1.0,
+    0.69
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1827_gillern_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.42,
+    1.0,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1799_solnarova_anna": {
+  "boxes": [
+   [
+    0.005,
+    0.37,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1795_solnarova_anna": {
+  "boxes": [
+   [
+    0.005,
+    0.38,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1817_gillern_franz": {
+  "boxes": [
+   [
+    0.005,
+    0.53,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1784_clanner_maximilian": {
+  "boxes": [
+   [
+    0.005,
+    0.52,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1829_solnar_jan": {
+  "boxes": [
+   [
+    0.005,
+    0.48,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1839_solnarova_anna": {
+  "boxes": [
+   [
+    0.005,
+    0.66,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1782_gillern_johanna": {
+  "boxes": [
+   [
+    0.005,
+    0.48,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1787_giller_anna_rozalie": {
+  "boxes": [
+   [
+    0.005,
+    0.57,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1785_giller_frantisek": {
+  "boxes": [
+   [
+    0.005,
+    0.6,
+    0.995,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1786_giller_kochova": {
+  "boxes": [
+   [
+    0.005,
+    0.6,
+    0.995,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1781_klanner_marie_anna": {
+  "boxes": [
+   [
+    0.005,
+    0.36,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1771_heg_breinerova": {
+  "boxes": [
+   [
+    0.005,
+    0.3,
+    0.995,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1836_gillern_augustin": {
+  "boxes": [
+   [
+    0.06,
+    0.21,
+    0.97,
+    0.31
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1838_gillern_karel": {
+  "boxes": [
+   [
+    0.06,
+    0.32,
+    0.97,
+    0.43
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1838_gillern_anna": {
+  "boxes": [
+   [
+    0.06,
+    0.48,
+    0.97,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1840_gillern_frantisek": {
+  "boxes": [
+   [
+    0.06,
+    0.76,
+    0.97,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1838_gillern_karel": {
+  "boxes": [
+   [
+    0.1,
+    0.53,
+    0.98,
+    0.71
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1840_gillern_jindrich": {
+  "boxes": [
+   [
+    0.1,
+    0.19,
+    0.98,
+    0.34
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1839_gillern_holmanova": {
+  "boxes": [
+   [
+    0.1,
+    0.15,
+    0.98,
+    0.32
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1789_gillern_josef_emanuel": {
+  "boxes": [
+   [
+    0.005,
+    0.45,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1791_gillern_marie_anna": {
+  "boxes": [
+   [
+    0.005,
+    0.45,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1792_gillern_lambert": {
+  "boxes": [
+   [
+    0.005,
+    0.45,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1795_gillerova_barbora": {
+  "boxes": [
+   [
+    0.005,
+    0.45,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1797_gillern_eleonora_barbora": {
+  "boxes": [
+   [
+    0.005,
+    0.45,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1822_gillerova_anna": {
+  "boxes": [
+   [
+    0.005,
+    0.4,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1750_giller_anna_alexia": {
+  "boxes": [
+   [
+    0.17,
+    0.58,
+    0.95,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1751_giller_maria_johanna": {
+  "boxes": [
+   [
+    0.15,
+    0.48,
+    0.97,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1753_giller_frantisek_ludvik": {
+  "boxes": [
+   [
+    0.12,
+    0.4,
+    0.98,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1756_giller_marie_terezie": {
+  "boxes": [
+   [
+    0.04,
+    0.42,
+    0.98,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1757_gillern_maria_eleonora": {
+  "boxes": [
+   [
+    0.08,
+    0.04,
+    0.88,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1759_giller_maria_filipina": {
+  "boxes": [
+   [
+    0.03,
+    0.1,
+    0.98,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1761_gillern_jan_baptista": {
+  "boxes": [
+   [
+    0.1,
+    0.1,
+    0.98,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1762_gillern_bedrich_rudolf": {
+  "boxes": [
+   [
+    0.01,
+    0.12,
+    0.99,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1762_gillern_terezie": {
+  "boxes": [
+   [
+    0.01,
+    0.12,
+    0.99,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1766_gillern_jan_bedrich": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1766_gillern_jan_bedrich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1765_gyller_bedrich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1806_clanner_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.5,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1799_gillern_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1832_gillern_kristyna": {
+  "boxes": [
+   [
+    0.0,
+    0.48,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1759_kochova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.12,
+    1.0,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1751_koch_vaclav": {
+  "boxes": [
+   [
+    0.0,
+    0.12,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1754_koch_jiri": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1748_koch_johana": {
+  "boxes": [
+   [
+    0.0,
+    0.3,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1782_koch_jakub": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1758_kochova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1934_gillern_augustin": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1939_gillernova_marie": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    1.0,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1934_gillern_augustin_pisek": {
+  "boxes": [
+   [
+    0.0,
+    0.15,
+    1.0,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1936_beran_sluneckova": {
+  "boxes": [
+   [
+    0.005,
+    0.005,
+    0.995,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis č. 4 (levá a pravá polovina dvojstrany)"
+ },
+ "n_1719_giller_maximilian": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1724_giller_johann_friedrich": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1705_preichau_giller_kmotr": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "o_1723_giller_mohr": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1762_gillern_carl_joseph": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1766_gillern_theresia": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1767_gillern_maria_josepha": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1769_gillern_maria_antonia": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1783_gillern_karl_josef": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "j_1760_giller_hauptmann": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1688_giller_friedrich_wilhelm": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1690_giller_hans_carl": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1696_giller_carl_joseph": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "o_1705_sefftig_gillerova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1709_giller_frantz_philipp": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "o_1712_knapp_gillerova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1718_giller_maria_philippina": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1719_giller_johann_christoph_friedrich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1722_giller_maria_carolina": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1724_giller_maria_catharina": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1724_giller_friedrich_bernhard": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1736_krehlau_giller_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1897_gillern_oswald": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "o_1827_gillern_hinke": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1828_gillern_oswald": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "z_1810_gillern_dominika": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1766_gillern_maria_theresia": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1773_gillern_carolus": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1777_podebrady_eleonora_svedkyne": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1778_podebrady_eleonora_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1782_podebrady_johanna_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "o_1710_giller_nerlich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "o_1714_giller_klinge": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "o_1684_giller_hertzel": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "z_1683_giller_catharina_juliana": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "z_1691_hertzel_marcus": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1690_giller_anna_regina": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1683_giller_johann_christoph": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "o_1723_preichau_svedci_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "j_1762_ir15_gillern_friedrich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "j_1750_ir43_giller_fw": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1750_lux_giller_fw": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "o_1783_giller_holaubsova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1784_stboleslav_gillern_svedek": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1785_stboleslav_johanna_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1787_stboleslav_terezie_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1789_stboleslav_maximilian_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "z_1789_gillern_maximilian": {
+  "boxes": [
+   [
+    0.01,
+    0.13,
+    0.99,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1790_stboleslav_terezie_vdova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1793_stboleslav_terezie_vdova": {
+  "boxes": [
+   [
+    0.01,
+    0.08,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "o_1747_krehlau_giller_maria_josepha": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "n_1747_krehlau_franz_joseph_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis"
+ },
+ "j_1745_ir15_giller_franz_anton": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "j_1756_ir15_gillern_friedrich": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "o_1743_trachenberg_giller_ebert": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1754_gillern_maria_elisabeth_juliana": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "z_1747_trachenberg_gyllar_johanna_charlotta": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Pohřeb Johanny Charlotty, roz. von Gyllar (?), 15. 5. 1747"
+ },
+ "o_1789_stboleslav_gillernove_pritomni": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Přítomni: slečna a Maxmilián z Gillernů"
+ },
+ "n_1761_celakovice_johanna_svedkyne": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Svědkyně Johanna, manželka Maximiliána z Gillernů"
+ },
+ "n_1764_celakovice_anna_kmotra": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Kmotra slečna Anna, dcera pana z Gillernů"
+ },
+ "n_1738_krehlau_ignatius_antonius_giller_kmotr": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Kmotr Tit. Herr Ignatius Antonius Giller"
+ },
+ "z_1731_nisa_nerlich_anton": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Pohřeb kancléře Antona von Nerlich"
+ },
+ "n_1727_krehlau_alexander_giller_kmotr": {
+  "boxes": [
+   [
+    0.38,
+    0.38,
+    0.92,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": "kmotři: mladý pán z Hammeru Alexander von Giller, Maria Carolina … von Gillerin"
+ },
+ "n_1728_giller_joannes_nepomucenus": {
+  "boxes": [
+   [
+    0.0,
+    0.6,
+    0.86,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": "křest 31. 8. 1728 – Herrn Carolo Henrico in Hammer, Joannes Nepomucenus, matka Catharina roz. N…"
+ },
+ "n_1729_krehlau_carl_wilhelm_vitus_kmotr": {
+  "boxes": [
+   [
+    0.05,
+    0.32,
+    1.0,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": "kmotr: der Junge Herr Carolus Wilhelmus Vitus de Giller"
+ },
+ "z_1736_krehlau_giller_catharina_barbara": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "pohřeb 10. 9. 1736 – Catharina Barbara V. Gillerin, 44 let"
+ },
+ "n_1736_krehlau_giller_clara_susanna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "křest 10. 8. 1736 – otec Carl Heinrich von Giller, matka Catharina Barbara geb. Nerlichin (?)"
+ },
+ "z_1736_krehlau_giller_clara_susanna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": "pohřeb 23. 9. 1736 – dítě pana V. Gillera, 6 týdnů"
+ },
+ "n_1736_krehlau_friedrich_ignatius_giller_kmotr": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": "kmotr Herr Friedrich / Ignatius (?) Giller … gnädigen Herrn Carl Giller Herrn auf Hammer"
+ },
+ "n_1772_podebrady_zelinka_josephus_hiller": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   [
+    0.52,
+    0.18,
+    0.66,
+    0.75
+   ]
+  ],
+  "status": "ok",
+  "note": "celý řádek křtu; kmotr Perillustris D. Josephus Hiller"
+ },
+ "n_1772_podebrady_brixi_joanna_francisci": {
+  "boxes": [
+   [
+    0.12,
+    0.06,
+    0.53,
+    0.56
+   ]
+  ],
+  "status": "ok",
+  "note": "svědci: D. Franciscus Ett Syndicus et Virgo Joanna filia Perill. D. Francisci de Hiller"
+ },
+ "n_1773_podebrady_kulich_franciscus_hiller": {
+  "boxes": [
+   [
+    0.02,
+    0.3,
+    1.0,
+    1.0
+   ],
+   [
+    0.5,
+    0.36,
+    0.63,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": "řádek 26. 2. 1773; kmotr Franciscus de Hiller"
+ },
+ "o_1759_kladruby_kopecky_anna_svedkyne": {
+  "boxes": [
+   [
+    0.0,
+    0.37,
+    1.0,
+    0.48
+   ],
+   [
+    0.55,
+    0.82,
+    1.0,
+    0.89
+   ],
+   [
+    0.0,
+    0.88,
+    0.75,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Testes … Virgo Anna filia Perill. Dni Maximiliani de Güllern"
+ },
+ "n_1757_kladruby_pontner_maximilian_svedek": {
+  "boxes": [
+   [
+    0.18,
+    0.36,
+    0.88,
+    0.46
+   ],
+   [
+    0.0,
+    0.83,
+    0.62,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": "Testes … Perillustris Dnus Maximillianus de Güllern officialis Caesareus Venatorum"
+ },
+ "n_1758_kladruby_rotteisel_maximilian_kmotr": {
+  "boxes": [
+   [
+    0.05,
+    0.24,
+    1.0,
+    0.36
+   ],
+   [
+    0.05,
+    0.73,
+    1.0,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": "Levans: Perill. Dnus Maximilianus de Güllern officialis Silvarum"
+ },
+ "n_1767_wien_ir15_gillern_maria_carolina": {
+  "boxes": [
+   [
+    0.0,
+    0.06,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": "celý zápis křtu 4. 11. 1767"
+ },
+ "z_1768_wien_ir15_gillern_maria_carolina": {
+  "boxes": [
+   [
+    0.0,
+    0.22,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": "pohřeb 2. 4. 1768"
+ },
+ "j_1770_ir15_gillern_friedrich": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.3
+   ],
+   [
+    0.4,
+    0.55,
+    1.0,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": "nadpis setniny; řádek hejtmana"
+ },
+ "z_1771_korycany_gillern_antonia": {
+  "boxes": [
+   [
+    0.0,
+    0.12,
+    1.0,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": "4. 10. 1771 Antonia Junior Herula … B. de Gillern"
+ },
+ "z_1784_bychory_hofer_antonin": {
+  "boxes": [
+   [
+    0.024,
+    0.766,
+    0.907,
+    0.921
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí Antonína, syna myslivce Františka Höfera, Býchory č. 11"
+ },
+ "n_1786_bychory_lichy_hofer_kmotr": {
+  "boxes": [
+   [
+    0.015,
+    0.719,
+    0.946,
+    0.917
+   ]
+  ],
+  "status": "ok",
+  "note": "Fořt František Höfer kmotrem Jana Nepomuckého Lichého, Býchory"
+ },
+ "n_1787_bychory_katerina_hoferova_kmotra": {
+  "boxes": [
+   [
+    0.027,
+    0.102,
+    0.987,
+    0.36
+   ],
+   [
+    0.018,
+    0.683,
+    0.982,
+    0.967
+   ]
+  ],
+  "status": "ok",
+  "note": "Anna Höferová, myslivcová, kmotrou v Býchorech"
+ },
+ "n_1788_bychory_dvorakova_gullerova_kmotra": {
+  "boxes": [
+   [
+    0.026,
+    0.583,
+    0.951,
+    0.718
+   ],
+   [
+    0.03,
+    0.829,
+    0.94,
+    0.982
+   ]
+  ],
+  "status": "ok",
+  "note": "Anna Güllerová, myslivcová, kmotrou Barbory Dvořákové, Býchory"
+ },
+ "n_1789_bychory_dvorak_gillern_kmotr": {
+  "boxes": [
+   [
+    0.011,
+    0.509,
+    0.981,
+    0.638
+   ],
+   [
+    0.025,
+    0.882,
+    0.906,
+    0.973
+   ]
+  ],
+  "status": "ok",
+  "note": "Fořt Josef Emanuel z Gillernů kmotrem Maxmiliána Josefa Dvořáka, Býchory"
+ },
+ "z_1790_bychory_gillern_josef": {
+  "boxes": [
+   [
+    0.015,
+    0.614,
+    0.914,
+    0.786
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí Josefa, syna fořta Josefa z Gillernů, Býchory č. 11"
+ },
+ "z_1781_brandys_fanta_jakub": {
+  "boxes": [
+   [
+    0.032,
+    0.508,
+    0.966,
+    0.889
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí Jakuba Fanty, Brandýs nad Labem č. 120"
+ },
+ "z_1783_brandys_anna_dcera_jana": {
+  "boxes": [
+   [
+    0.012,
+    0.669,
+    0.949,
+    0.907
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí Anny, dcery brandýského měšťana Jana, č. 120"
+ },
+ "n_1797_brandys_platova_anna": {
+  "boxes": [
+   [
+    0.009,
+    0.645,
+    0.974,
+    0.921
+   ]
+  ],
+  "status": "ok",
+  "note": "Narození Anny, dcery služebné Marie Platové (?), Brandýs nad Labem č. 120"
+ },
+ "z_1797_brandys_platova_anna": {
+  "boxes": [
+   [
+    0.007,
+    0.291,
+    0.971,
+    0.43
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí Anny, dcery Marie Platové (?), Brandýs nad Labem č. 120"
+ },
+ "z_1798_brandys_barbora_120_pul": {
+  "boxes": [
+   [
+    0.006,
+    0.146,
+    0.931,
+    0.732
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí vdovy Barbory, Brandýs nad Labem č. 120 ½"
+ },
+ "j_1787_brandys_gillern_drzba": {
+  "boxes": [
+   [
+    0.023,
+    0.045,
+    0.553,
+    0.096
+   ]
+  ],
+  "status": "ok",
+  "note": "Maximilián z Gillernů a dům č. 14 zámeckého okresu v Brandýse podle Práška"
+ },
+ "j_1828_brandys_dum_120_14": {
+  "boxes": [
+   [
+    0.011,
+    0.129,
+    0.568,
+    0.177
+   ],
+   [
+    0.034,
+    0.645,
+    0.877,
+    0.713
+   ]
+  ],
+  "status": "ok",
+  "note": "Přečíslování brandýského domu č. 120 na č. 14 zámeckého okresu podle Práška"
+ },
+ "j_1681_schmettau_kunsch_giller": {
+  "boxes": [
+   [
+    0.0086,
+    0.0324,
+    0.9914,
+    0.1902
+   ],
+   [
+    0.0086,
+    0.2217,
+    0.9889,
+    0.4207
+   ],
+   [
+    0.0086,
+    0.4522,
+    0.9889,
+    0.5618
+   ],
+   [
+    0.0086,
+    0.5933,
+    0.9889,
+    0.7555
+   ],
+   [
+    0.0086,
+    0.787,
+    0.9769,
+    0.9921
+   ]
+  ],
+  "status": "ok",
+  "note": "Schmettau 1681, s. 60–62. Pět úseky pohřebního tisku v pořadí stran."
+ },
+ "j_1725_hal_gillern_podpis": {
+  "boxes": [
+   [
+    0.02,
+    0.676,
+    0.555,
+    0.815
+   ]
+  ],
+  "status": "ok",
+  "note": "S. 2 diplomatické edice. Sazba podpisu s manu propria."
+ },
+ "o_1722_wien_giller_fellner": {
+  "boxes": [
+   [
+    0.006,
+    0.005,
+    0.974,
+    0.598
+   ]
+  ],
+  "status": "ok",
+  "note": "Text ohlášky s rodištěm ženicha a samostatná marginálie o oddání vpravo nahoře."
+ },
+ "n_1739_hochkirch_maria_anna_giller": {
+  "boxes": [
+   [
+    0.015,
+    0.016,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý spodní zápis z Rettkau od data a slov o křtu přes rodiče a jména dítěte až po poslední kmotru."
+ },
+ "n_1737_hochkirch_maria_josepha_giller": {
+  "boxes": [
+   [
+    0.014,
+    0.02,
+    0.915,
+    0.972
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis z Rettkau uprostřed listu, od data křtu po poslední řádek o kmotrech. Část písmene z předchozího a následujícího zápisu zasahuje do okraje."
+ },
+ "n_1750_rettkau_maria_barbara_giller": {
+  "boxes": [
+   [
+    0.013,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Rettkau, spodní zápis na s. 586 vlevo. Datum, dcera, oba rodiče a kmotři včetně údaje o Vídni."
+ },
+ "n_1751_rettkau_carl_joseph_giller": {
+  "boxes": [
+   [
+    0.015,
+    0.012,
+    0.987,
+    0.956
+   ]
+  ],
+  "status": "ok",
+  "note": "Předposlední zápis listu, od data 21. tohoto měsíce po posledního kmotra jménem Carl Joseph baron von Giller."
+ },
+ "n_1752_chleby_josef_giller_ostrov": {
+  "boxes": [
+   [
+    0.082,
+    0.1,
+    0.94,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Anny v Chlebích. Josef Giller z Ostrova v poslední řádce svědků."
+ },
+ "n_1752_bobnice_johana_gillerova": {
+  "boxes": [
+   [
+    0.083,
+    0.012,
+    0.925,
+    0.987
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Václava v Bobnicích. Johana a označení jejího manžela v dolní části."
+ },
+ "n_1752_chleby_johana_gillerova": {
+  "boxes": [
+   [
+    0.105,
+    0.04,
+    0.906,
+    0.895
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Jana v Chlebích. Johana, manžel Josef de Giller a Bor v řádcích svědků."
+ },
+ "n_1753_chleby_josef_de_giller_svedek": {
+  "boxes": [
+   [
+    0.045,
+    0.1,
+    0.955,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Marie Magdalény v Chlebích. Josef de Giller v poslední řádce svědků."
+ },
+ "n_1753_bobnice_johana_gillerova_kmotra": {
+  "boxes": [
+   [
+    0.045,
+    0.025,
+    0.95,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Alžběty v Bobnicích. Johana z Boru je uvedena jako kmotra."
+ },
+ "j_1789_podebrady_clanner_pojezdny": {
+  "boxes": [
+   [
+    0.005,
+    0.404,
+    0.917,
+    0.487
+   ]
+  ],
+  "status": "ok",
+  "note": "Tištěný řádek Waldbereiter v poděbradské skupině, Johann Klanner v. Engelshofen."
+ },
+ "j_1798_podebrady_clanner_pojezdny": {
+  "boxes": [
+   [
+    0.065,
+    0.414,
+    0.958,
+    0.496
+   ]
+  ],
+  "status": "ok",
+  "note": "Tištěný řádek Waldbereiter v poděbradské skupině, Johann Klaer von Engelshofen."
+ },
+ "n_1739_rettkau_slecna_gullerova_kmotra": {
+  "boxes": [
+   [
+    0.015,
+    0.012,
+    0.974,
+    0.934
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý první zápis včetně data, rodičů a nejmenované kmotry."
+ },
+ "n_1740_rettkau_maria_gustava_guller": {
+  "boxes": [
+   [
+    0.015,
+    0.015,
+    0.95,
+    0.972
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý křest Marie Gustavy. Jména rodičů leží v horní a prostřední části."
+ },
+ "n_1740_rettkau_hedwig_hammer_kmotra": {
+  "boxes": [
+   [
+    0.018,
+    0.015,
+    0.95,
+    0.945
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý prostřední zápis. Friderica na Rettkau a Hedwig na Hammeru jsou uvedeny za jménem dítěte."
+ },
+ "o_1736_rettkau_maria_francisca_guller": {
+  "boxes": [
+   [
+    0.017,
+    0.017,
+    0.987,
+    0.89
+   ],
+   [
+    0.017,
+    0.895,
+    0.452,
+    0.983
+   ]
+  ],
+  "status": "ok",
+  "note": "Dvě po sobě jdoucí strany matriky. Nahoře sňatek, svědci a dispens, dole končí titulatura oddávajícího."
+ },
+ "o_1742_rettkau_friderica_giller_unruh": {
+  "boxes": [
+   [
+    0.017,
+    0.055,
+    0.987,
+    0.468
+   ],
+   [
+    0.017,
+    0.474,
+    0.987,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Dole na první straně datum a ženich, nahoře na další straně oba statky, nevěsta, otec a svědci."
+ },
+ "n_1718_preichau_maria_anna_friderica": {
+  "boxes": [
+   [
+    0.015,
+    0.5,
+    0.5,
+    0.967
+   ],
+   [
+    0.506,
+    0.017,
+    0.99,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 8 začíná vlevo dole. Seznam kmotrů pokračuje na protější straně."
+ },
+ "n_1721_preichau_maria_barbara_francisca": {
+  "boxes": [
+   [
+    0.024,
+    0.07,
+    0.988,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis č. 24 včetně jména na okraji. Pokračování na snímku 410."
+ },
+ "n_1744_schabenau_unruh_johann_anton": {
+  "boxes": [
+   [
+    0.018,
+    0.04,
+    0.985,
+    0.438
+   ],
+   [
+    0.018,
+    0.455,
+    0.985,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": "Nahoře s. 124 se začátkem zápisu, dole s. 125 s rodiči a svědky."
+ },
+ "z_1820_pardubice_eleonora_clannerova": {
+  "boxes": [
+   [
+    0.009,
+    0.53,
+    0.992,
+    0.847
+   ]
+  ],
+  "status": "ok",
+  "note": "Zářijový řádek mezi úmrtím Františky a říjnovým nadpisem. Rubricí domu začíná 1. zamek."
+ },
+ "n_1730_opocno_clanner_jan": {
+  "boxes": [
+   [
+    0.005,
+    0.02,
+    0.989,
+    0.996
+   ]
+  ],
+  "status": "ok",
+  "note": "První srpnový zápis na s. 56, od názvu měsíce a data vlevo po rodiče a svědky dole."
+ },
+ "n_1843_kozak_frantisek": {
+  "boxes": [
+   [
+    0.005,
+    0.005,
+    0.997,
+    0.978
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý zkoumaný zápis včetně dostupných poznámek."
+ },
+ "n_1845_kaplova_barbora": {
+  "boxes": [
+   [
+    0.006,
+    0.054,
+    0.996,
+    0.923
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý zkoumaný zápis včetně dostupných poznámek."
+ },
+ "o_1867_kozak_kaplova": {
+  "boxes": [
+   [
+    0.004,
+    0.065,
+    0.995,
+    0.958
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý zkoumaný zápis včetně dostupných poznámek."
+ },
+ "j_1920_beran_pijavky": {
+  "boxes": [
+   [
+    0.016,
+    0.1,
+    0.992,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": "Rok vlevo a věta o Josefu Beranovi v odstavci."
+ },
+ "z_1950_beran_josef_st": {
+  "boxes": [
+   [
+    0.05,
+    0.049,
+    0.74,
+    0.232
+   ],
+   [
+    0.485,
+    0.736,
+    0.985,
+    0.943
+   ]
+  ],
+  "status": "ok",
+  "note": "Nadpis s rokem a poslední řádek pravého sloupce. Levá část se jmény narozených je vypuštěna."
+ },
+ "z_1975_beran_josef_ml": {
+  "boxes": [
+   [
+    0.07,
+    0.098,
+    0.75,
+    0.254
+   ],
+   [
+    0.544,
+    0.762,
+    0.987,
+    0.926
+   ]
+  ],
+  "status": "ok",
+  "note": "Nadpis a řádek Josefa Berana vpravo. Levá část se jmény narozených je vypuštěna."
+ },
+ "j_1927_beran_vyrovnani": {
+  "boxes": [
+   [
+    0.014,
+    0.009,
+    0.989,
+    0.987
+   ]
+  ],
+  "status": "ok",
+  "note": "Celé oznámení od spisové značky po soud, datum a tiskovou značku."
+ },
+ "o_1896_kozak_vichova": {
+  "boxes": [
+   [
+    0.008,
+    0.012,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": "Čitelný levý okraj se jmény obou snoubenců. Samostatný pravý okraj se svědky je v badatelské zprávě."
+ },
+ "n_1781_podebrady_vaclav_filipina": {
+  "boxes": [
+   [
+    0.575,
+    0.005,
+    0.724,
+    0.855
+   ]
+  ],
+  "status": "ok",
+  "note": "Svědkyně Filipína a výslovné označení otce v rubrice svědků."
+ },
+ "j_1777_hlohov_vyhlaska_rache": {
+  "boxes": [
+   [
+    0.009,
+    0.195,
+    0.99,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": "Jméno zesnulého, vymezení dědiců a otcovo jméno."
+ },
+ "j_1778_maximilian_dedictvi_rache": {
+  "boxes": [
+   [
+    0.344,
+    0.315,
+    0.997,
+    0.51
+   ]
+  ],
+  "status": "ok",
+  "note": "Archivní popis žádosti, vztah strýc a částka 2 400 zlatých."
+ },
+ "j_1783_maximilian_dedictvi_filipina": {
+  "boxes": [
+   [
+    0.344,
+    0.315,
+    0.997,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": "Archivní popis žádosti, vztah sestra a částka 1 000 rýnských tolarů."
+ },
+ "j_1777_hlohov_zavet_rache": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "j_1678_kuncice_christoff_giller_rychtar": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "o_1687_kuncice_mariana_giller": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "z_1704_kuncice_christof_killer": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celý výřez"
+ },
+ "n_1854_beran_frantisek_vaclavuv_zebrak": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1879_beranova_anna_tumpachova_tocnik": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1745_braumsky_tomas_zelezna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1742_braumsky_vrbska_zelezna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1770_braumsky_prochazkova_horovice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1811_braumsky_tomas_tlustice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1814_braumska_rozalie_tlustice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1780_braumsky_vaclav_tlustice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1803_braumsky_novakova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1856_fronek_vintrova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1782_braumska_anna_tlustice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1810_fronkova_barbora_velka_viska": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1852_beranova_zofie_tocnik": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1807_fronek_bromska": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1848_pondelicek_matej": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1880_beran_hasmanova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1881_beran_frantisek_josef_levin": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1882_beran_josef_levin": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1883_beran_josef_1882": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1836_beranova_antonie_tocnik": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1846_beran_kajetan_tocnik": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1848_beranova_rozalie_tocnik": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1811_hasman_vaclav": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1800_hasman_vesela": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1850_fronek_jan_osek": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1841_pondelicek_josef_tlustice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1840_pondelicek_hlavata": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1820_hlavata_marie": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1804_pondelicek_stastna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1825_pondelickova_veronika": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1839_hasmanova_josefa_rozalie": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1845_beran_spotova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1883_beran_josef_st": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1913_beran_frantisek_kunovice": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1860_hasmanova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1886_gillern_bohdanecka": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1887_1894_gillern_liz_rejstrik": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1930_gillern_karlov": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1967_gillernova_julie": {
+  "boxes": [
+   [
+    0.0,
+    0.39,
+    1.0,
+    0.53
+   ]
+  ],
+  "status": "ok",
+  "note": "blahopřání paní Julii Gillernové"
+ },
+ "z_1772_krouzkova_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1745_krouzkova_rosalie": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1928_krouzkovi_gillern": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1854_beran_frantisek_josef": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1891_beranova_anna_hasmanova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1891_beran_fronkova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1920_slehofer_beranova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1898_beranova_bozena_marie": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "i_n_1916_sluneckova_ludmila": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1882_kozakova_emilie": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1745_wohlau_antonia_ruffer": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1746_wohlau_rosalia_schwarzenfeld": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1751_wohlau_caspar_schwarzenfeld": {
+  "boxes": [
+   [
+    0.0,
+    0.42,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1753_budimerice_kurka_johana_svedkyne": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1749_kochova_ludmila_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1757_kochova_anna_katerina": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1919_kozak_frantisek": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1795_daublova_marie_magdalena": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1797_daublova_barbora": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1817_slunecko_daublova": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1928_beran_ukonceni": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1790_daubl_matej": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1842_bozkov_cmuchalek_bielka": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1838_slunecka_jenikov_17": {
+  "boxes": [
+   [
+    0.0,
+    0.68,
+    0.5,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": "Nr. 17 Sluniczka Jos."
+ },
+ "j_1787_bozkov_jan_vaclav_auhrabka": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1799_auhrabka_vaclav": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1794_kozak_vaclav_libun": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "z_1794_kozak_vaclav_libun": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1617_bozkov_cmuchalek": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1829_bzova_svatek_franz": {
+  "boxes": [
+   [
+    0.15,
+    0.12,
+    0.7,
+    0.6
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "n_1805_auhrabkova_frantiska_anna": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1760_dolensky_cmuchalkova_bozkov": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1721_bozkov_mlyn_komarek": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1900_robousy_37_kozakovi": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1822_libun_32_kozak": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "j_1758_libun_dorota_matej_kozak": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "čtený zápis (doplněno při kontrole 28. 11. 2026)"
+ },
+ "o_1842_robousy_angl_kozakova": {
+  "boxes": [
+   [
+    0.005,
+    0.03,
+    0.99,
+    0.79
+   ]
+  ],
+  "status": "ok",
+  "note": "ženich vlevo, nevěsta a svědci vpravo"
+ },
+ "o_1840_robousy_angl_valkova": {
+  "boxes": [
+   [
+    0.01,
+    0.07,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": "ženich vlevo, nevěsta a svědci vpravo"
+ },
+ "n_1815_popovice_kozakova_katerina": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1805_popovice_kozak_cerna": {
+  "boxes": [
+   [
+    0.01,
+    0.09,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1884_robousy_kaplova_katerina": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1852_robousy_kapel_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1827_popovice_kozakova_katerina": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1678_preichau_giller_anna_regina": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1681_kuncice_susanna_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1701_kuncice_anna_justina_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1696_medlice_franz_leopold_giller_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1751_stinava_joseph_anton_giller_kmotr": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1792_vlasim_solnar_ruzkova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1775_vlasim_ruzkova_anna_terezie": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1743_podebrady_koch_stastna": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1714_podebrady_koch_dobiasova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1716_kluk_koch_jakub": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1718_kluk_koch_jakub": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1719_podebrady_lauzensky_prochazkova": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1740_horatev_lauzenska_anna": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1699_hlohov_rache_nerlich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1695_hlohov_langmittel_nerlich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1704_hlohov_mattuschka_nerlich": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1673_hlohov_nerlich_clara_teresia": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1675_hlohov_nerlich_maria_elisabeth": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1678_preichau_lyres_abraham": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1677_preichau_anna_regina_lyri_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1646_kuncice_koupe_rychty": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1665_kuncice_giller_zet_bartsch": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1688_kuncice_fw_giller_jmenem_otce": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1700_bilcice_fw_giller_za_matku": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1664_urbar_kuncice_rychtar": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1664_kuncice_gruntbuch_rychta": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1677_hlohov_nerlich_barbara_eleonora": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1651_bilcice_prodej_rychty_bartsch": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1680_bilcice_susanna_sestra_bartsch": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1669_hlohov_nerlich_heysiger": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1695_hlohov_catharina_eleonora_nerlich_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1744_piskova_lhota_lauzecka_dvojcata": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1755_polabec_lauzensky_matej": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1749_nymburk_lautzensky_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1752_chvalovice_loucensky_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1763_hkr_giller_christian_quittierung": {
+  "boxes": [
+   [
+    0.03,
+    0.06,
+    0.98,
+    0.5
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1650_sternberk_christoph_gilgs_kolar": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1708_kuncice_marianna_theresia_giller": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1700_moravska_trebova_guller_lilienfeldt": {
+  "boxes": [
+   [
+    0.03,
+    0.47,
+    0.99,
+    0.87
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1784_brandys_kr1_joanna_gillin": {
+  "boxes": [
+   [
+    0.04,
+    0.77,
+    0.94,
+    0.855
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1679_moravska_trebova_guller_lilienfeldt": {
+  "boxes": [
+   [
+    0.07,
+    0.52,
+    0.94,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1715_moravska_trebova_gieller_feldtscherer": {
+  "boxes": [
+   [
+    0.05,
+    0.39,
+    0.96,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1657_brno_sv_jakub_giller_ursula": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1748_hf_anna_gertraud_gillerin_trnava": {
+  "boxes": [
+   [
+    0.02,
+    0.61,
+    0.49,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1743_hf_karel_josef_komise_ceska_myslivost": {
+  "boxes": [
+   [
+    0.5,
+    0.11,
+    0.95,
+    0.61
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1741_hf_karel_josef_hofkammerrat": {
+  "boxes": [
+   [
+    0.52,
+    0.42,
+    0.95,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1740_hf_severin_gillern_postmeister": {
+  "boxes": [
+   [
+    0.51,
+    0.72,
+    0.96,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1745_hf_severin_giller_trnava": {
+  "boxes": [
+   [
+    0.51,
+    0.11,
+    0.96,
+    0.45
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1635_hf_matthias_gieller_lilienfeld_opava": {
+  "boxes": [
+   [
+    0.11,
+    0.54,
+    0.48,
+    0.76
+   ],
+   [
+    0.64,
+    0.12,
+    0.9,
+    0.37
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1635_hf_veit_giller_ceska_komora": {
+  "boxes": [
+   [
+    0.51,
+    0.32,
+    0.89,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1810_podebrady_gillern_rozalie": {
+  "boxes": [
+   [
+    0.03,
+    0.39,
+    0.96,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1808_podebrady_clanner_marie": {
+  "boxes": [
+   [
+    0.03,
+    0.61,
+    0.96,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1744_hf_prevod_komornich_panstvi_lotrinsky": {
+  "boxes": [
+   [
+    0.02,
+    0.08,
+    0.98,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1730_sternberk_fundace_karel_josef": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1730_sternberk_fundace_karel_josef_text": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1730_sternberk_fundace_karel_josef_rub": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1800_cerroni_giller_fol182r_a": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1800_cerroni_giller_fol182r_b": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1800_cerroni_giller_fol182v": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "z_1799_bychory_gillern_josef_farni": {
   "boxes": [
    [
@@ -5801,138 +5801,138 @@
   "status": "ok",
   "note": ""
  },
-  "o_1635_razova_heroldt_barbara": {
-    "boxes": [
-      [
-        0.015,
-        0.13,
-        0.96,
-        0.93
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1635_razova_heroldt_michael_rychtar": {
-    "boxes": [
-      [
-        0.04,
-        0.04,
-        0.96,
-        0.92
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1636_razova_hampel_sibilla": {
-    "boxes": [
-      [
-        0.01,
-        0.17,
-        0.965,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1638_razova_heroldt_dorothea": {
-    "boxes": [
-      [
-        0.02,
-        0.1,
-        0.96,
-        0.92
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1640_razova_heroldt_rosiana": {
-    "boxes": [
-      [
-        0.04,
-        0.15,
-        0.95,
-        0.86
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "o_1640_razova_hampel_dorothea": {
-    "boxes": [
-      [
-        0.02,
-        0.15,
-        0.95,
-        0.88
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1720_horice_clanner_sydonie_kmotra": {
-    "boxes": [
-      [
-        0.03,
-        0.15,
-        0.98,
-        0.93
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1721_horice_clanner_baltazar": {
-    "boxes": [
-      [
-        0.02,
-        0.04,
-        0.98,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1721_horice_clanner_sydonie_dcera": {
-    "boxes": [
-      [
-        0.02,
-        0.04,
-        0.98,
-        0.96
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "z_1780_cesky_brod_clanner_baltazar": {
-    "boxes": [
-      [
-        0.025,
-        0.81,
-        0.97,
-        0.97
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
-  "n_1640_razova_heroldt_michael_kmotr": {
-    "boxes": [
-      [
-        0.013,
-        0.08,
-        0.975,
-        0.91
-      ]
-    ],
-    "status": "ok",
-    "note": ""
-  },
+ "o_1635_razova_heroldt_barbara": {
+  "boxes": [
+   [
+    0.015,
+    0.13,
+    0.96,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1635_razova_heroldt_michael_rychtar": {
+  "boxes": [
+   [
+    0.04,
+    0.04,
+    0.96,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1636_razova_hampel_sibilla": {
+  "boxes": [
+   [
+    0.01,
+    0.17,
+    0.965,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1638_razova_heroldt_dorothea": {
+  "boxes": [
+   [
+    0.02,
+    0.1,
+    0.96,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1640_razova_heroldt_rosiana": {
+  "boxes": [
+   [
+    0.04,
+    0.15,
+    0.95,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1640_razova_hampel_dorothea": {
+  "boxes": [
+   [
+    0.02,
+    0.15,
+    0.95,
+    0.88
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1720_horice_clanner_sydonie_kmotra": {
+  "boxes": [
+   [
+    0.03,
+    0.15,
+    0.98,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1721_horice_clanner_baltazar": {
+  "boxes": [
+   [
+    0.02,
+    0.04,
+    0.98,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1721_horice_clanner_sydonie_dcera": {
+  "boxes": [
+   [
+    0.02,
+    0.04,
+    0.98,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1780_cesky_brod_clanner_baltazar": {
+  "boxes": [
+   [
+    0.025,
+    0.81,
+    0.97,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1640_razova_heroldt_michael_kmotr": {
+  "boxes": [
+   [
+    0.013,
+    0.08,
+    0.975,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
  "z_1741_stinava_nerlich_johann_bernhard": {
   "boxes": [
    [
@@ -6876,7 +6876,14 @@
   "note": ""
  },
  "j_1778_kladskych_gillern_granatnicky_prapor": {
-  "boxes": [[0.008, 0.05, 0.99, 0.94]],
+  "boxes": [
+   [
+    0.008,
+    0.05,
+    0.99,
+    0.94
+   ]
+  ],
   "status": "ok",
   "note": "Spodek prvního sloupce."
  },
@@ -7102,78 +7109,78 @@
   "status": "ok",
   "note": ""
  },
-  "n_1798_liegnitz_gillern_sophie_amalie_friederike": {
-    "boxes": [
-      [
-        0.033,
-        0.325,
-        0.985,
-        0.731
-      ]
-    ],
-    "status": "ok",
-    "note": "Narození Sophie je v prostředním odstavci. Záhlaví oddílu na předchozích stranách viz zpráva kola."
-  },
-  "j_1830_ober_marklowitz_gillern_joseph": {
-    "boxes": [
-      [
-        0.016,
-        0.548,
-        0.98,
-        0.937
-      ]
-    ],
-    "status": "ok",
-    "note": "Spodní heslo Marklowitz, Ober-. Předchozí řádky se vztahují k Dolním Marklowicím."
-  },
-  "j_1795_liegnitz_gillern_kapitan_43_pluk": {
-    "boxes": [
-      [
-        0.52,
-        0.382,
-        0.89,
-        0.457
-      ]
-    ],
-    "status": "ok",
-    "note": "Vyznačen zápis v dobovém tisku."
-  },
-  "j_1798_liegnitz_gillern_kapitan_43_pluk": {
-    "boxes": [
-      [
-        0.066,
-        0.705,
-        0.415,
-        0.796
-      ]
-    ],
-    "status": "ok",
-    "note": "Vyznačen zápis v dobovém tisku."
-  },
-  "j_1799_liegnitz_gillern_major_vysluzba": {
-    "boxes": [
-      [
-        0.018,
-        0.585,
-        0.98,
-        0.671
-      ]
-    ],
-    "status": "ok",
-    "note": "Vyznačen zápis v dobovém tisku."
-  },
-  "z_1817_liegnitz_gillern_mariane_rochow_tisk": {
-    "boxes": [
-      [
-        0.012,
-        0.4,
-        0.984,
-        0.68
-      ]
-    ],
-    "status": "ok",
-    "note": "Vyznačen zápis v dobovém tisku."
-  },
+ "n_1798_liegnitz_gillern_sophie_amalie_friederike": {
+  "boxes": [
+   [
+    0.033,
+    0.325,
+    0.985,
+    0.731
+   ]
+  ],
+  "status": "ok",
+  "note": "Narození Sophie je v prostředním odstavci. Záhlaví oddílu na předchozích stranách viz zpráva kola."
+ },
+ "j_1830_ober_marklowitz_gillern_joseph": {
+  "boxes": [
+   [
+    0.016,
+    0.548,
+    0.98,
+    0.937
+   ]
+  ],
+  "status": "ok",
+  "note": "Spodní heslo Marklowitz, Ober-. Předchozí řádky se vztahují k Dolním Marklowicím."
+ },
+ "j_1795_liegnitz_gillern_kapitan_43_pluk": {
+  "boxes": [
+   [
+    0.52,
+    0.382,
+    0.89,
+    0.457
+   ]
+  ],
+  "status": "ok",
+  "note": "Vyznačen zápis v dobovém tisku."
+ },
+ "j_1798_liegnitz_gillern_kapitan_43_pluk": {
+  "boxes": [
+   [
+    0.066,
+    0.705,
+    0.415,
+    0.796
+   ]
+  ],
+  "status": "ok",
+  "note": "Vyznačen zápis v dobovém tisku."
+ },
+ "j_1799_liegnitz_gillern_major_vysluzba": {
+  "boxes": [
+   [
+    0.018,
+    0.585,
+    0.98,
+    0.671
+   ]
+  ],
+  "status": "ok",
+  "note": "Vyznačen zápis v dobovém tisku."
+ },
+ "z_1817_liegnitz_gillern_mariane_rochow_tisk": {
+  "boxes": [
+   [
+    0.012,
+    0.4,
+    0.984,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": "Vyznačen zápis v dobovém tisku."
+ },
  "n_1818_breslau_gillern_august_friedrich_wilhelm_tisk": {
   "boxes": [
    [
@@ -8638,7 +8645,7 @@
     0.008,
     0.35,
     0.985,
-    0.70
+    0.7
    ]
   ],
   "status": "ok",
@@ -11013,5 +11020,17 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1890_kurjer_warszawski_gillern_rudolf_otylia_msza": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

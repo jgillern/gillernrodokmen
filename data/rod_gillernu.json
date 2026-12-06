@@ -8874,7 +8874,7 @@
     "rudolph_gillern_rybnik": {
       "jmeno": "Rudolph von Gillern",
       "krest": "Rudolph",
-      "roky": "* asi 1805–1806, Rybnik nebo Polum (?), doložen 1839–1878",
+      "roky": "* asi 1805–1806, Rybnik nebo Polum (?), † mezi VII/1880 a 1. 6. 1890",
       "stav": "doc",
       "vazba": "Syn Jana a Joanny Gillernových. Z obou jeho manželství je doloženo deset dětí. Vazba na hlavní strom zůstává otevřená.",
       "fakta": [
@@ -8884,11 +8884,12 @@
         "V křtech je Rudolf mezi lety 1845 a 1856 doložen v Płyćwi, Bobrownikách a Rudě Guzowské při službě na Varšavsko-vídeňské dráze.",
         "Po smrti Otylie se 18. 4. 1861 ve Wiskitkách oženil s Teresou Mühlbauerovou. Oddavky uvádějí věk 55 let, rodiště nejspíš „Polum“ v Prusku a Joannino rodné příjmení ve tvaru Soubert (?). [úsudek] Połomii u Rybnika jako kandidáta na rodiště posiluje rybnický evangelický zápis z 30. 9. 1798, který pro tuto farní obec používá podoby Polom a Polum (AP Katowice, 18/112/0/-/2, s. 31, sn. 0020). Pokud jsou údaje o věku v obou oddavkách a v zápisu z roku 1853 přesné, narodil se od 15. 10. 1805 do 18. 4. 1806.",
         "V říjnu 1878 žila dcera Olga u otce na předměstí Novoradomska, dnešního Radomska. Oddací akt ho uvádí jako přednostu stanice. Název stanice v tomto zápisu vyžaduje další ověření.",
-        "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. V roce 1880 je jako zemřelá výslovně označena Otylie. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
+        "Sylwester Ludwik byl synem Rudolpha a Otylie rozené Rasecké podle vlastních oddavek z let 1878 a 1880. V roce 1880 je jako zemřelá výslovně označena Otylie, kdežto Rudolf je uveden bez tohoto označení. [úsudek] V červenci 1880 tedy ještě žil. Dcera Michalina je s oběma rodiči jmenována v úmrtním aktu z roku 1935.",
         "Dcera Helena je v úmrtním aktu z roku 1926 vedena v knihách stálého obyvatelstva Radomska. Tehdy jsou v zápisu již oba rodiče označeni jako zemřelí.",
         "Jeho vnuk Stanisław Rudolf se 23. 11. 1904 oženil se sestřenicí Otylií Marií Szymkowskou, dcerou Michaliny Amalie. Matrika a dispenz dokládají jejich pokrevní příbuzenství.",
         "V adresáři pro rok 1869 je v Dąbrowě přednosta zapsaný Rudolf Hillern a pokladník Ignacy Majewski. [úsudek] Pravděpodobně jde o stejného Rudolfa, protože ročenka 1870 jmenuje v Radomsku přednostu Rudolfa Gillerna a expedienta Ignacyho Majewského.",
-        "Ročenka pro rok 1872 potvrzuje Rudolfa Gillerna jako přednostu stanice v Radomsku. U téže stanice je jeho zeť Wincenty Grytza traťovým dozorcem."
+        "Ročenka pro rok 1872 potvrzuje Rudolfa Gillerna jako přednostu stanice v Radomsku. U téže stanice je jeho zeť Wincenty Grytza traťovým dozorcem.",
+        "Varšavský Kurjer Warszawski z 1. 6. 1890 zval na mši „za dusze ś. p. Rudolfa i Otylji Gillern“ v kostele Všech svatých na Grzybowě. Rudolf tedy zemřel před 1. 6. 1890. Místo a přesné datum úmrtí nejsou známy."
       ],
       "zaznamy": [
         "n_1841_zarki_gillern_celestyna_opis",
@@ -8917,7 +8918,8 @@
         "z_1926_radomsko_tiszenko_helena_karolina",
         "j_1869_dabrowa_gillern_rudolf_draha",
         "j_1870_radomsko_gillern_rudolf_draha",
-        "j_1872_radomsko_gillern_rudolf_draha"
+        "j_1872_radomsko_gillern_rudolf_draha",
+        "j_1890_kurjer_warszawski_gillern_rudolf_otylia_msza"
       ],
       "vztahy": [
         {
@@ -11781,7 +11783,7 @@
                 "jmeno": "Rudolph von Gillern",
                 "stav": "doc",
                 "vazba": "doc",
-                "roky": "* asi 1805–1806, Rybnik nebo Polum (?), doložen 1839–1878",
+                "roky": "* asi 1805–1806, Rybnik nebo Polum (?), † mezi VII/1880 a 1. 6. 1890",
                 "manzel": "Otylia Klementyna Rasecká, poté Teresa Mühlbauerová",
                 "profil": "rudolph_gillern_rybnik",
                 "deti": [

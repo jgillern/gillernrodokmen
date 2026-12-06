@@ -11152,5 +11152,125 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1837_bolkenhain_zehge_sophie_gillern_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.78,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1838_bolkenhain_zehge_gillern_syn_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.3,
+    1.0,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1839_bunzlau_gillern_leopold_friedrich_wilhelm_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    1.0,
+    0.57
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1840_druessel_gillern_syn_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.66,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1842_druessel_gillern_syn_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.78,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1843_breslau_gillern_grambkow_dcera_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.66,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1844_breslau_hollinck_agnes_gillern_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.7,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1844_bolkenhain_koenig_alexander_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.44
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1846_michelsdorf_gillern_major_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.12,
+    1.0,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1866_breslau_gillern_rittmeister_sz": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

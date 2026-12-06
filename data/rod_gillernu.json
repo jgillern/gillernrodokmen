@@ -7361,7 +7361,7 @@
     "leopold_kulmikau": {
       "jmeno": "Leopold svobodný pán von Gillern",
       "krest": "Leopold",
-      "roky": "pravděpodobně * 6. 8. 1786 Kulmikau – † 15. 11. 1846 (?)",
+      "roky": "pravděpodobně * 6. 8. 1786 Kulmikau – † 15. 11. 1846 Michelsdorf u Landeshutu",
       "stav": "doc",
       "vazba": "Bratr Augusty von Gillern, provdané Haynové. Velmi pravděpodobně syn Johanna Christopha z Kulmikau. [úsudek] Velmi pravděpodobně totožný s Johannem Franzem Leopoldem, pokřtěným 8. 8. 1786 ve Stínavě jako syn barona Johanna z Kulmikau a Cathariny.",
       "fakta": [
@@ -7374,7 +7374,9 @@
         "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Seznamy tohoto pluku mají Gillernova rytmistra ve službě v letech 1828–1829 a se shodnou funkcí majora až v ročence 1830. [úsudek] Pokud je to Leopold, lehnický kmotr z října 1828 byl spíše jiným Gillernem. Totožnost s majorem z Peiswitz zůstává otevřená.",
         "Dne 8. 8. 1786 byl ve Stínavě pokřtěn Johann Franz Leopold, syn „Freyherrn Johann V: Giller“, vrchnosti v Kulmikau, a jeho choti Cathariny, narozený 6. 8. 1786. [úsudek] Rok narození odpovídá Leopoldovi (1786–1846) z rejstříku důstojníků 7. kyrysnického pluku i předčasnému zplnoletnění roku 1809. Plné jméno Franz Leopold nese major ve výslužbě von Gillern z Peiswitz, jehož závěť z roku 1835 je známa jen z katalogu (Státní archiv ve Vratislavi, pobočka Lehnice, 85/309/0/18/12705). Podle dobového tisku (čtení zatím nejisté) zemřel roku 1835 v Lehnici major ve výslužbě svobodný pán von Gillern ve věku 87 let. Pokud by šlo o pisatele závěti, byl by Franz Leopold z Peiswitz jiný, starší muž.",
         "Vojenský týdeník ohlásil 3. 7. 1819 jmenování rytmistra von Gillern 7. kyrysnického pluku velitelem eskadrony a ročenka 1822 ho u téhož pluku vede se Železným křížem 2. třídy a ruským řádem sv. Vladimíra 4. třídy. Lehnický major zemřelý 16. 11. 1835 byl naproti tomu podle úředního seznamu zemřelých důstojníků penzionovaným majorem pěšího pluku Strachwitz a ves Peiswitz leží nedaleko Lehnice. [úsudek] Pokud je závěť majora Franze Leopolda z Peiswitz téhož muže, Leopold z Kulmikau, kyrysník podle novinového fulltextu ještě roku 1832 v činné službě, jejím pisatelem spíše není.",
-        "Vojenský týdeník (25. 9. 1847) vede mezi zemřelými propuštěnými důstojníky „v. Gillern, pens. Major vom 7. Kür. Regt.“, zemřelého 15. 11. 1846. [úsudek] Jde o Leopolda (1786–1846) z rejstříku důstojníků pluku; zpráva neuvádí křestní jméno ani místo úmrtí."
+        "Vojenský týdeník (25. 9. 1847) vede mezi zemřelými propuštěnými důstojníky „v. Gillern, pens. Major vom 7. Kür. Regt.“, zemřelého 15. 11. 1846. [úsudek] Jde o Leopolda (1786–1846) z rejstříku důstojníků pluku; zpráva neuvádí křestní jméno ani místo úmrtí.",
+        "Slezský měsíčník uvádí k 15. 11. 1846 úmrtí majora ve výslužbě svobodného pána von Gillern ve věku 60 let v Michelsdorfu u Landeshutu (Ogorzelec u Kamienné Góry). [úsudek] Datum, věk i místo odpovídají Leopoldovi (* 1786), kterého rejstřík důstojníků 7. kyrysnického pluku vede jako majora z Michelsdorfu.",
+        "[úsudek] V letech 1839–1842 žil na statku Drüssel u Bunzlau (Bolesławiec) major ve výslužbě baron von Gillern. Jeho syn Leopold Friedrich Wilhelm zemřel 26. 7. 1839 v Bunzlau ve věku 2½ měsíce, další synové se narodili 13. 8. 1840 a 25. 4. 1842 (mladší zemřel po devíti dnech). Jména otce ani matky zprávy neuvádějí. Jiný žijící slezský major ve výslužbě tohoto jména v těch letech znám není a první syn nese jméno Leopold, proto jde nejspíš o Leopolda (odhad asi 75 %)."
       ],
       "zdroje": [
         {
@@ -7395,7 +7397,11 @@
         "j_1806_bn_gillern_kornet_gensdarmes",
         "j_1819_mwb_gillern_rytmistr_velitel_eskadrony",
         "j_1822_rangliste_gillern_rytmistr_7_kyrys",
-        "z_1846_gillern_major_7_kyrys_mwb"
+        "z_1846_gillern_major_7_kyrys_mwb",
+        "z_1846_michelsdorf_gillern_major_pbl",
+        "z_1839_bunzlau_gillern_leopold_friedrich_wilhelm_pbl",
+        "n_1840_druessel_gillern_syn_pbl",
+        "n_1842_druessel_gillern_syn_pbl"
       ],
       "vztahy": [
         {
@@ -7451,13 +7457,21 @@
         "Dne 20. 1. 1818 se v Lehnici oženil poručík von König se Sophií, dcerou majora von Gillern, podle dobového oznámení.",
         "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují.",
         "Dobový tisk vede Sophii Amal. Fridr. narozenou 21. 4. 1798 v Lehnici v rodině kapitána von Gillern a jeho ženy rozené von Rochow. Jde o druhou kandidátku vedle Sophie Ernestiny Friederiky z rejstříku roku 1797. Obě stopy čekají na ověření originálními zápisy.",
-        "Rejstřík lehnické posádkové matriky přiřazuje obě Sophie (1797 i 1798) Friedrichu Wilhelmovi von Gillern a Anně Marianě. [úsudek] Pokud starší dívka zemřela, byla nevěstou roku 1818 spíše Sophie Amalie (* 1798). Oddací zápis z roku 1818 zatím doložen není."
+        "Rejstřík lehnické posádkové matriky přiřazuje obě Sophie (1797 i 1798) Friedrichu Wilhelmovi von Gillern a Anně Marianě. [úsudek] Pokud starší dívka zemřela, byla nevěstou roku 1818 spíše Sophie Amalie (* 1798). Oddací zápis z roku 1818 zatím doložen není.",
+        "V Bolkenhainu (Bolków) zemřel 30. 7. (?) 1844 Alexander von König ve 24. roce, narozený tedy asi 1820. [domněnka] Mohl být synem Sophie a poručíka von König z roku 1818. V Bolkenhainu tehdy žila Sophie Zehgeová rozená svobodná paní von Gillern (sňatek 1837); mohla to být Sophiina sestra, nebo Sophie sama jako vdova po druhém sňatku."
       ],
       "zaznamy": [
         "n_1821_liegnitz_koenig_adelgunde_tisk",
         "o_1818_liegnitz_gillern_sophie_von_koenig",
         "n_1798_liegnitz_gillern_sophie_amalie_friederike",
-        "n_1798_liegnitz_gillern_sophie_amalie_rejstrik"
+        "n_1798_liegnitz_gillern_sophie_amalie_rejstrik",
+        "z_1844_bolkenhain_koenig_alexander_pbl"
+      ],
+      "vztahy": [
+        {
+          "vztah": "možná totožná nebo sestra (domněnka)",
+          "profil": "sophie_zehge_bolkenhain"
+        }
       ]
     },
     "sophie_amalie_liegnitz_1798": {
@@ -8689,6 +8703,52 @@
         "z_1793_schuetzendorf_hund_caroline_giller_tisk"
       ]
     },
+    "sophie_zehge_bolkenhain": {
+      "jmeno": "Sophie Zehgeová, rozená svobodná paní von Gillern",
+      "krest": "Sophie",
+      "roky": "× 26. 9. 1837 Bolkenhain",
+      "stav": "doc",
+      "vazba": "Manželka obchodníka C. G. Zehgeho v Bolkenhainu (Bolków). Rodiče nejsou doloženi.",
+      "fakta": [
+        "Dne 26. 9. 1837 se v Bolkenhainu oženil C. G. Zehge se Sophií svobodnou paní von Gillern.",
+        "Koncem prosince 1838 se paní obchodníka Zehgeho, rozené von Gillern, v Bolkenhainu narodil syn; jméno dítěte zpráva neuvádí.",
+        "[domněnka] Mohla pocházet z lehnické rodiny majora Friedricha Wilhelma von Gillern a Mariany rozené von Rochow, kde jsou doloženy dvě dcery jménem Sophie (1797, 1798). V Bolkenhainu zemřel roku 1844 Alexander von König ve 24. roce, pravděpodobně syn lehnické Sophie provdané roku 1818 za poručíka von König. Sophie Zehgeová tak mohla být jeho tetou, nebo matkou, pokud se ovdovělá Sophie von König znovu vdala. Oddací zápis s rodiči nevěsty dosud k dispozici není."
+      ],
+      "zaznamy": [
+        "o_1837_bolkenhain_zehge_sophie_gillern_pbl",
+        "n_1838_bolkenhain_zehge_gillern_syn_pbl",
+        "z_1844_bolkenhain_koenig_alexander_pbl"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "text": "C. G. Zehge, obchodník v Bolkenhainu"
+        },
+        {
+          "vztah": "možná totožná nebo sestra (domněnka)",
+          "profil": "sophie_liegnitz_von_koenig"
+        }
+      ]
+    },
+    "agnes_gillern_hollinck_1844": {
+      "jmeno": "Agnes svobodná paní von Gillern, provdaná von Hollinck (?)",
+      "krest": "Agnes",
+      "roky": "× 22. 8. 1844 Vratislav",
+      "stav": "doc",
+      "vazba": "Manželka poručíka a daňového úředníka von Hollinck (?) z Frankensteinu (Ząbkowice Śląskie). Rodiče nejsou doloženi.",
+      "fakta": [
+        "Dne 22. 8. 1844 se ve Vratislavi oženil poručík a daňový úředník von Hollinck (?) z Frankensteinu s Agnes svobodnou paní von Gillern. Příjmení ženicha je čteno s malou nejistotou."
+      ],
+      "zaznamy": [
+        "o_1844_breslau_hollinck_agnes_gillern_pbl"
+      ],
+      "vztahy": [
+        {
+          "vztah": "manžel",
+          "text": "von Hollinck (?), poručík a daňový úředník ve Frankensteinu"
+        }
+      ]
+    },
     "woyciechowsky_gillern_otmuchow": {
       "jmeno": "Charlotte von Woyciechowsky, rozená von Gillern",
       "krest": "Charlotte",
@@ -8703,7 +8763,8 @@
         "Dne 15. 2. 1825 zemřel v Simsdorfu jediný syn kapitána von Woyciechowsky ve věku 3½ měsíce. Věk odpovídá synovi narozenému v říjnu 1824.",
         "[úsudek] Možná jde o dceru Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich. Mezi dětmi známými z Polnisch Gandau (Maria Ernestina 1788, Josephus Antonius 1790, Maria Henriette 1791, Carl 1793) Charlotte není; mohla se narodit jinde nebo později. Antonie pocházela z Reisewitz u Otmuchova, rodiče žili v Ober-Glogau (otec † 1824, matka † 1830), nedaleko Zülz. Přímý doklad (sňatek se jmény rodičů) chybí. Odhad asi 40 %; rozhodující by byl oddací nebo úmrtní zápis se jmény rodičů.",
         "[úsudek] Kandidátem na manžela je kapitán ve výslužbě J. (nebo I.) Woyciechowski, zemřelý 17. 7. 1837. Oznámení z Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželku ani Otmuchov zpráva nejmenuje. Pokud index křtů čte otcovo jméno Carl správně, je to spíš jiný muž.",
-        "Breslauer Zeitung ze 4. 6. 1869 uvádí v přehledu úmrtí „Frau Hauptm. v. Woyciechowsky, geb. Freiin v. Gillern, in Glatz“. [úsudek] Jde nejspíš o Charlottu; jinou Woyciechowsky rozenou von Gillern prameny neznají. Zemřela tedy nejpozději 4. 6. 1869 v Kladsku (Glatz). Křestní jméno, věk ani přesné datum přehled neuvádí."
+        "Breslauer Zeitung ze 4. 6. 1869 uvádí v přehledu úmrtí „Frau Hauptm. v. Woyciechowsky, geb. Freiin v. Gillern, in Glatz“. [úsudek] Jde nejspíš o Charlottu; jinou Woyciechowsky rozenou von Gillern prameny neznají. Zemřela tedy nejpozději 4. 6. 1869 v Kladsku (Glatz). Křestní jméno, věk ani přesné datum přehled neuvádí.",
+        "Podle indexu oddavek se v Otmuchově roku 1813 oženil Carl Woyciechowsky s Marií Charlotte; příjmení nevěsty index neuvádí. [domněnka] Jde nejspíš o sňatek s Charlottou. Týž index zná v Otmuchově 14. 2. 1811 sňatek Carla Johanna Woyciechowského s Henriettou Gabrielou Kalbacherovou. [domněnka] Mohlo jít o první manželství téhož muže, což by podpořilo jeho totožnost s kapitánem Johannem Woyciechowskim, zemřelým 1837 ve věku 52 let. Obrazy těchto zápisů se jmény rodičů dosud k dispozici nejsou."
       ],
       "zaznamy": [
         "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk",
@@ -8742,7 +8803,8 @@
         "Dne 15. 10. 1817 se podle dobového tisku oženil ve Vratislavi se slečnou Friedr. Gottliebe Sophie Carol. von König. Byl podporučíkem slezského kyrysnického pluku prince Friedricha Pruského. Tisk neuvádí kostel ani rodiče.",
         "Podporučík baron von Gillern z 1. kyrysnického pluku je roku 1828 přidělen k olešnické zeměbraně. Ročenky 1829 a 1830 uvádějí u vratislavského pluku nadporučíka tohoto příjmení ve 3. eskadroně. [úsudek] Pluk a hodnost podporují totožnost s ženichem z roku 1817.",
         "Dne 9. 10. 1828 je u Oswaldova křtu v Goldbergu kmotrem poručík Carl Friedrich Wilhelm von Giller z Lehnice. [úsudek] Shoda všech křestních jmen s ženichem z Vratislavi podporuje společnou totožnost. Olešnice je služební přidělení podle ročenky, které samo nerozhoduje o bydlišti v době křtu.",
-        "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova. Křest a rodiče ještě čekají na vlastní obrazový doklad."
+        "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova. Křest a rodiče ještě čekají na vlastní obrazový doklad.",
+        "Ve Vratislavi se 24. 7. 1843 narodila dcera Anna Luise Josepha Charlotte manželce rytmistra ve výslužbě barona von Gillern, rozené von Grambkow. Dne 26. 6. 1866 zemřel ve Vratislavi náhle na mrtvici královský pruský rytmistr ve výslužbě svobodný pán von Gillern; oznámení podepsali jen „hluboce zarmoucení pozůstalí“. [domněnka] Carl byl od roku 1832 rytmistrem 1. kyrysnického pluku ve Vratislavi a jeho první manželka zemřela roku 1830. Mohl tedy být tímto rytmistrem ve výslužbě s druhou manželkou rozenou von Grambkow (odhad asi 55 %). Křestní jméno rytmistra žádná z obou zpráv neuvádí."
       ],
       "zaznamy": [
         "j_1832_breslau_gillern_povyseni_rytmistr",
@@ -8757,7 +8819,9 @@
         "j_1828_breslau_gillern_kyrysnik",
         "j_1828_oels_gillern_zemebrana",
         "j_1829_breslau_gillern_nadporucik",
-        "j_1809_liegnitz_giller_carl_akademie"
+        "j_1809_liegnitz_giller_carl_akademie",
+        "n_1843_breslau_gillern_grambkow_dcera_pbl",
+        "z_1866_breslau_gillern_rittmeister_sz"
       ],
       "vztahy": [
         {
@@ -11550,7 +11614,7 @@
                     "jmeno": "Leopold svobodný pán von Gillern",
                     "stav": "doc",
                     "vazba": "prob",
-                    "roky": "pravděpodobně * 6. 8. 1786; doložen 1809",
+                    "roky": "pravděpodobně * 6. 8. 1786 – † 15. 11. 1846 Michelsdorf",
                     "profil": "leopold_kulmikau"
                   },
                   {
@@ -11710,6 +11774,13 @@
             "profil": "sophie_liegnitz_von_koenig"
           },
           {
+            "jmeno": "Sophie Zehgeová, rozená von Gillern",
+            "stav": "doc",
+            "roky": "× 26. 9. 1837 Bolkenhain",
+            "pozn": "Manželka obchodníka C. G. Zehgeho. Rodiče neznámí; možná souvisí s lehnickou Sophií provdanou von König.",
+            "profil": "sophie_zehge_bolkenhain"
+          },
+          {
             "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
             "stav": "doc",
             "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
@@ -11736,6 +11807,13 @@
             "roky": "† 5. 11. (?) 1793 Schützendorf u Münsterbergu",
             "pozn": "Manželka Siegfrieda svobodného pána von Hund. Rodiče neznámí.",
             "profil": "caroline_hund_giller"
+          },
+          {
+            "jmeno": "Agnes von Hollinck (?), rozená von Gillern",
+            "stav": "doc",
+            "roky": "× 22. 8. 1844 Vratislav",
+            "pozn": "Manželka poručíka a daňového úředníka z Frankensteinu. Rodiče neznámí.",
+            "profil": "agnes_gillern_hollinck_1844"
           },
           {
             "jmeno": "Eleonore Gillernová",

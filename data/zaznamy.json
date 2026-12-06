@@ -10005,5 +10005,27 @@
   "svazek": "genealogischer_archivarius_1744",
   "odkaz": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=gaa&datum=1744&page=1202&size=100&query=text:Gillern",
   "pozn": "S. 243: https://anno.onb.ac.at/cgi-content/anno-plus?aid=gaa&datum=1744&page=907&size=100&query=text:Gillern ; rejstřík „Gillern, Obr. Lieut. 243. 538“ (scan 60). Výřez s. 538."
+ },
+ {
+  "klic": "j_1737_krnov_zd_badewitz_giller_svedek",
+  "druh": "J",
+  "datum": "15. 6. 1737",
+  "nazev": "Krnovské zemské desky: Carl Joseph von Giller svědkem kupní smlouvy na statek Bohdanovice (Badewitz)",
+  "shrnuti": "Kupní smlouvu na statek Badewitz, kterou Johann Gottlieb svobodný pán von Wittorf prodal své manželce Marii Anně roz. Burckhardtové von der Klee (Krnov 15. 6. 1737, vklad na sezení 6. (?) 10. 1737), podepsal mezi svědky „Carl Joseph v. Giller als Testis requisitus“ – bez titulu barona a bez úřadu.",
+  "strana": "sn. 189, fol. 186v",
+  "svazek": "zao_zd_krnov_952",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=189&myEntityUuid=F834C97683A611E187A40025649FEBC7",
+  "pozn": "Přečetl pomocník (T2-27, 6. kolo), výřez ověřil Claude. Smlouva běží od sn. 185 vpravo (fol. 183)."
+ },
+ {
+  "klic": "z_1757_krnov_frobel_mariana_pohreb",
+  "druh": "Z",
+  "datum": "duben 1757",
+  "nazev": "Krnov: pohřeb paní Mariany von Frobel, 28 let",
+  "shrnuti": "V dubnu 1757 (den nejistý) byla v Krnově večer s celou školou a 23 údery zvonu uložena do hrobky „die gnädige Frau Mariana von Frobel“, ve věku 28 let (narozena tedy asi 1729). Rodiče ani manžel zapsáni nejsou.",
+  "strana": "s. 85, sn. 267",
+  "svazek": "zao_krnov_kr_i_7",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=267&myEntityUuid=be84bcca-f13c-102f-8255-0050568c0263",
+  "pozn": "Rejstřík zemřelých (FamilySearch DGS 5398583, sn. 13): „b. Frobel Marianna“ 1757, fol. 85. Přečetl pomocník (T2-27, 6. kolo), výřez ověřil Claude."
  }
 ]

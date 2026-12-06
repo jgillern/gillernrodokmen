@@ -10953,5 +10953,29 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1737_krnov_zd_badewitz_giller_svedek": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "z_1757_krnov_frobel_mariana_pohreb": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

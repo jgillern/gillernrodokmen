@@ -10941,5 +10941,17 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1744_archivarius_gillern_platz": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

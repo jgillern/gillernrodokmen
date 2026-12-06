@@ -3560,8 +3560,8 @@
   "cs": "8. prapor myslivců, Wetzlar. … podporučík … svobodný pán v. Gillern, 1. rota."
  },
  "o_torgau_garnison_gillern_benno_walter": {
-  "orig": "7. von Gillern, Freiherr Benno, Garnison-Auditeur. 32 Jahr katholisch. | Jungfr. Mathilde Walter zu Neustadt in Ober-Schlesien. 22 Jahr katholisch. | Joseph Freiherr von Gillern, königl. Hauptmann a. D. [u.] Charlotte geb. von Winkler, beide †",
-  "cs": "7. Svobodný pán Benno von Gillern, posádkový auditor, 32 let, katolík. | Panna Mathilde Walterová z Neustadtu v Horním Slezsku, 22 let, katolička. | [Rodiče ženicha:] Joseph svobodný pán von Gillern, královský hejtman ve výslužbě, a Charlotte rozená von Winkler, oba zemřelí."
+  "orig": "7. von Gillern, Freiherr Benno, Garnison-Auditeur. 32 Jahr katholisch. | Jungfr. Mathilde Walter zu Neustadt in Ober-Schlesien. 22 Jahr katholisch. | Joseph Freiherr von Gillern, königl. Hauptmann a. D. [u.] Charlotte geb. von Winkler, beide † | Robert Walter, Rechtsanwalt zu Neustadt, Mathilde geb. Lippe (?) | 14ten November in der kathol. Pfarrkirche zu Neustadt durch den Erzpriester Poppe | Se. Maj. der König, die Eltern der Braut | 56.",
+  "cs": "7. Svobodný pán Benno von Gillern, posádkový auditor, 32 let, katolík. | Panna Mathilde Walterová z Neustadtu v Horním Slezsku, 22 let, katolička. | [Rodiče ženicha:] Joseph svobodný pán von Gillern, královský hejtman ve výslužbě, a Charlotte rozená von Winkler, oba zemřelí. | [Rodiče nevěsty:] Robert Walter, advokát v Neustadtu, a Mathilde rozená Lippe (?). | 14. listopadu v katolickém farním kostele v Neustadtu, oddával arcikněz Poppe. | [Svolení dali:] Jeho Veličenstvo král a rodiče nevěsty. | [Následuje oddělovač roku] 56."
  },
  "z_1864_berlin_garnison_dominicus_gillern_pohreb": {
   "orig": "Herr Dominicus, Baron von Gillern, … Oberstlieutenant a. D. … 65 [J.] 11 [M.]",
@@ -3598,5 +3598,37 @@
  "j_1745_instantien_notitz_trachenberg_thaler_consul": {
   "orig": "Fürstenthum Trachenberg. Trachenbergischen Fürstenthums Fürstlich-Hatzfeldische Regierung. Der Hochgebohrne Fürst und Herr, Herr Frantz Adrian, zu Trachenberg, und des H. R. Reichs Graf von Hatzfeld und Gleichen … Herr Johann Carl Neumann, Hochfürstl. und Hoch-Reichs-Gräfl. Hatzfeld- und Gleichischer Rath, und Cantzeley-Director. Herr Johann Frantz Beck, Regierungs-Beysitzer, und Hochfürstlicher Rentmeister. Anton Joseph Stablowsky, Protocollist und Cancellist. Johann Pappe, Landes-Cämmerer, und Pfänderer. … Stadt Trachenberg. Stadt-Magistrat. Herr Joseph Anton Thaler, Consul. Johann Hauff, Rathmann und Wald-Inspector. Christian Kalibabka, Rathm. Bau- u. Mühlen-Verw. Frantz Martin Haubner, Notarius. Joseph Lauffer, Rathmann und Brau-Inspector. Gottfried Wierschich, Supernumerarius. Accise-Amt. Herr Samuel Gröning, Einnehmer. Daniel Gottlieb Leuschner, Controlleur.",
   "cs": "Knížectví Trachenberg. Knížecí hatzfeldská vláda: kníže Franz Adrian, hrabě z Hatzfeldu a Gleichenu; Johann Carl Neumann, rada a ředitel kanceláře; Johann Franz Beck, přísedící vlády a knížecí rentmistr; Anton Joseph Stablowsky, protokolista a kancelista; Johann Pappe, zemský komoří a vymáhač. Město Trachenberg, městská rada: pan Joseph Anton Thaler, konšel (purkmistr); Johann Hauff, radní a lesní inspektor; Christian Kalibabka, radní, správce staveb a mlýnů; Franz Martin Haubner, notář; Joseph Lauffer, radní a pivovarský inspektor; Gottfried Wierschich, nadpočetný. Akcízní úřad: Samuel Gröning, výběrčí; Daniel Gottlieb Leuschner, kontrolor."
+ },
+ "j_1732_krnov_listina_giller_purkrabi_jeitner": {
+  "orig": "… der Zeit Rath und Verordneter Cammer Burggraff über Dero gesambte Cammer-Güter deß Fürstenthumbs Jägerndorff Ich Carl Joseph von Giller Uhrkunde und Bekenne Krafft dieses … | Zu mehrerer Beglaubigung hab ich diesen Geburths-brief unter dem mir anvertrauten hier anhangenden Hochfürstlichen Cantzley Sigill und gewöhnlicher Unterschrifft aus gestellet. So geschehen Jägerndorff den Dritten Tag Augusti … in den Ein Tausend Siebenhundert Zwey und Dreyßigsten Jahre.",
+  "cs": "… Já, Carl Joseph von Giller, toho času rada a zřízený komorní purkrabí nad veškerými komorními statky knížectví krnovského [knížete Josefa Jana Adama z Lichtenštejna], osvědčuji a vyznávám tímto … | K většímu ověření jsem tento rodný list vydal pod svěřenou, zde přivěšenou knížecí kancelářskou pečetí a obvyklým podpisem. Dáno v Krnově 3. srpna 1732."
+ },
+ "j_1734_opava_hejtmansky_urad_giller_holasovice_katalog": {
+  "orig": "Karel Josef z Gilleru, purkrabí krnovské komory proti Janu Jindřichovi Moravickému z Rudnic o kus pole v Holasovicích",
+  "cs": "(katalog je česky)"
+ },
+ "j_1757_opava_hejtmansky_urad_giller_frobel_katalog": {
+  "orig": "Karel Josef z Gillerů proti Janu Juliovi z Froblu, poručníku jeho vnuka, pro odkaz 3000 zl církvi zemřelou Marianou z Froblu | Karel Josef z Gillerů proti Janu Juliovi z Froblů jako poručníkovi jeho vnuka o stříbro z pozůstalosti Mariany z Froblů",
+  "cs": "(katalog je česky)"
+ },
+ "j_1759_opava_pozustalost_giller_katalog": {
+  "orig": "Pozůstalostní řízení po po Karlu Josefovi z Gillerů",
+  "cs": "(katalog je česky)"
+ },
+ "n_1751_krnov_wittorff_frobel_mohr_kmotri": {
+  "orig": "28. Der Hoch und Wohl gebohrene H. Johann Ignatz Freyherr von Wittorff (?), und die gnädige Frau Rosalia Freygebohrene v. Grin (?) Lassen tauffen Eine Josepha Monica Mariana. Comp: Der gnädige H. Baron von Frobel Josephus, und die gnädige Freyle von Mohr, Monica, Exc. D. Johann Anton Deybel Dechant alhier Baptizavit.",
+  "cs": "28. [10. 1751] Vysoce urozený pan Johann Ignaz svobodný pán von Wittorff (?) a milostivá paní Rosalia, rozená svobodná paní v. Grin (?), dávají pokřtít Josephu Monicu Marianu. Kmotři: milostivý pan baron Joseph von Frobel a milostivá slečna Monica von Mohr. Křtil zdejší děkan Johann Anton Deybel."
+ },
+ "n_1756_krnov_scholtz_burggraf_mohr_kmotri": {
+  "orig": "2. H. Carl Frantz Ober (?) Jäger (?) … alhier, und Maria Elisabeth Lassen tauffen Eine Marianna Monica. Comp: der gestrenge Herr Johann Adam Scholtz, der Zeit Burggraf, und die gnädige Freyle Monica geborne von Mohr, Exc. D. Joannes Antoni Deybel, Dechant, Baptizavit.",
+  "cs": "2. [7. 1756] Pan Carl Franz, … (úřad nejistý), zdejší, a Maria Elisabeth dávají pokřtít Mariannu Monicu. Kmotři: urozený pan Johann Adam Scholtz, toho času purkrabí, a milostivá slečna Monica rozená von Mohr. Křtil děkan Johann Anton Deybel."
+ },
+ "z_1741_krnov_gillerin_anna_pohreb": {
+  "orig": "6. Jungfrau Anna Gillerin mit ½ Schul – alt 52",
+  "cs": "6. [července] panna Anna Gillerová, s polovičním obřadem, 52 let."
+ },
+ "z_1742_krnov_giller_maria_anna_genovefa_pohreb": {
+  "orig": "den 18ten (?) Julii wird begraben Maria Anna Genovefa Freyle von Gillerin mit ganzer Schul, 23 (?) … in der Gruft (?)",
+  "cs": "18. (?) července pohřbena Marie Anna Genovefa, slečna von Giller, s plným obřadem, 23 (?) … v hrobce (?)."
  }
 }

@@ -3075,7 +3075,7 @@
   "archiv": "Zemský archiv v Opavě, Sbírka matrik Severomoravského kraje, Římskokatolický farní úřad Krnov, vol. 810",
   "portal": "FamilySearch",
   "svazek": "Krnov, křty 1721–1758, vol. 810, DGS 005398579",
-  "popis": "392 snímků, online po přihlášení, bez jmenného rejstříku a bez indexu. Sn. 157 = XI–XII/1732, 158 = I/1733, 168 = I/1734, 178 = I/1735, 188 = I/1736, 197 = XII/1736. Prošlé snímky do 6. 12. 2026: 110–260 (IX/1727 – VII/1744). Sn. 126 = VI/1729, 203 = IX/1737, 219 = VIII/1739, 224 = II/1740, 232 = XII/1740, 243 = V–VI/1742, 260 = VI–VII/1744. Souběžná řada křtů 1721–1788 je vol. 812 (DGS 005398581).",
+  "popis": "392 snímků, online po přihlášení, bez jmenného rejstříku a bez indexu. Sn. 157 = XI–XII/1732, 158 = I/1733, 168 = I/1734, 178 = I/1735, 188 = I/1736, 197 = XII/1736. Prošlé snímky do 6. 12. 2026: 110–392 (IX/1727 – 1758, konec filmu; sn. 392 poškozený list z jara 1758). Sn. 273 = I/1746, 303 = IV/1749, 320 = I/1751, 337 = I/1753, 359 = I/1755, 380 = I/1757. Sn. 126 = VI/1729, 203 = IX/1737, 219 = VIII/1739, 224 = II/1740, 232 = XII/1740, 243 = V–VI/1742, 260 = VI–VII/1744. Souběžná řada křtů 1721–1788 je vol. 812 (DGS 005398581).",
   "url": "https://www.familysearch.org/search/catalog/2171619"
  },
  "hkr_931_1760": {
@@ -3425,7 +3425,7 @@
   "archiv": "Evangelische Militärgemeinde Torgau, Taufen, Heiraten u. Tote 1843–1868",
   "portal": "FamilySearch",
   "svazek": "Torgau, evangelická posádková obec, křty, oddavky a úmrtí 1843–1868",
-  "popis": "Obraz 123 z 250: „Trau-Register der Garnison“, s. 14, č. 7. Index FamilySearch ark 1:1:QPXJ-MVFK.",
+  "popis": "250 obrazů. Oddací rejstřík: levá strana s. N = obraz 109+N, pravá strana s. N = obraz 89+N (oddavky asi obrazy 90–129), zemřelí od obrazu 130. Obraz 123 a 103: s. 14, č. 7 (Gillern × Walter, 14. 11. 1855). Index FamilySearch ark 1:1:QPXJ-MVFK. Prošlé do 6. 12. 2026: oddavky 1853–1855 (pravé strany), levé strany s. 11–17; křty po 1855 ani druhá část knihy (obrazy asi 180–250) zatím nečteny.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R8Z4"
  },
  "rangliste_preussen_1856": {
@@ -3441,5 +3441,26 @@
   "svazek": "Königlich Preußischer Staats-Anzeiger, 26. 5. 1852",
   "popis": "Personální změny, provincie Slezsko, s. 6.",
   "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XGP2BMXPN6N7LSGT564WUPZTB3QEBKLR?query=Gillern&issuepage=6"
+ },
+ "zao_nad153_listiny": {
+  "archiv": "Zemský archiv v Opavě, NAD 153 Sbírka pergamenových listin a diplomů",
+  "portal": "Digitální badatelna ZA Opava",
+  "svazek": "Sbírka pergamenových listin, inv. č. 85 (1732)",
+  "popis": "Listina 3. 8. 1732, 1 snímek, němčina.",
+  "url": "https://digi.archives.cz/da/vysledekDetail/775ee6cd2c51459fab67a0abb76e8e91"
+ },
+ "zao_krnov_kr_i_7": {
+  "archiv": "Zemský archiv v Opavě, NAD 165 Sbírka matrik Severomoravského kraje I, Římskokatolická fara Krnov, sign. Kr I 7, inv. č. 813",
+  "portal": "Matriky online ZA Opava (digi.archives.cz)",
+  "svazek": "Krnov, oddaní a zemřelí 1736–1784",
+  "popis": "411 snímků. Sn. 1 – asi 224 oddaní 1736–1784, od asi sn. 225 zemřelí se samostatným stránkováním (sn. 234 = s. 18–19/1741, sn. 238 = s. 26–27/1742, sn. 245 = s. 40–41/1745). Rejstřík Kr I 8 (inv. 814). Prošlé do 6. 12. 2026: s. 18 a 26 zemřelých.",
+  "url": "https://digi.archives.cz/da/vysledekDetail/be84bcca-f13c-102f-8255-0050568c0263"
+ },
+ "zao_nad96_katalog": {
+  "archiv": "Zemský archiv v Opavě, NAD 96 Hejtmanský úřad knížectví opavsko-krnovského",
+  "portal": "Digitální badatelna ZA Opava (jen katalog)",
+  "svazek": "Katalogové záznamy NAD 96 (spisy nedigitalizovány)",
+  "popis": "Inv. 386 (1734), 1976 (1758–1759), 1980 (1759–1760), 1981 (1757–1760); inv. 72 a 1519 (šlechtické věci) zatím nedohledány podle znění.",
+  "url": "https://digi.archives.cz/"
  }
 }

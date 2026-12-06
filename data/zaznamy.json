@@ -9591,13 +9591,13 @@
  {
   "klic": "o_torgau_garnison_gillern_benno_walter",
   "druh": "O",
-  "datum": "1843–1868 (rok na výřezu není)",
+  "datum": "14. 11. 1855",
   "nazev": "Sňatek Benna svobodného pána von Gillern, posádkového auditora, s Mathildou Walterovou; rodiče ženicha Joseph a Charlotte rozená von Winkler",
-  "shrnuti": "Oddací kniha posádky v Torgau zapisuje pod č. 7: „von Gillern, Freiherr Benno, Garnison-Auditeur, 32 Jahr, katholisch“ a „Jungfr. Mathilde Walter zu Neustadt in Ober-Schlesien, 22 Jahr, katholisch“. Rodiče ženicha: „Joseph Freiherr von Gillern, königl. Hauptmann a. D. [u.] Charlotte geb. von Winkler, beide †“.",
-  "strana": "s. 14, č. 7, obraz 123",
+  "shrnuti": "Oddací kniha posádky v Torgau zapisuje pod č. 7: „von Gillern, Freiherr Benno, Garnison-Auditeur, 32 Jahr, katholisch“ a „Jungfr. Mathilde Walter zu Neustadt in Ober-Schlesien, 22 Jahr, katholisch“. Rodiče ženicha: „Joseph Freiherr von Gillern, königl. Hauptmann a. D. [u.] Charlotte geb. von Winkler, beide †“. Rodiče nevěsty: „Robert Walter, Rechtsanwalt zu Neustadt, Mathilde geb. Lippe (?)“. Oddáni 14. listopadu v katolickém farním kostele v Neustadtu arciknězem Poppem; svolení dali král a rodiče nevěsty.",
+  "strana": "s. 14, č. 7, obraz 123 (levá strana) a 103 (pravá strana)",
   "svazek": "fs_torgau_garnison_1843_1868",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R8Z4",
-  "pozn": "Přečetl pomocník (T6-7, 7. kolo), výřez ověřil Claude. Rok sňatku na výřezu není; Benno je auditorem v Torgau podle ročenek 1856–1857. Rodiče byli v době sňatku po smrti. Index ark 1:1:QPXJ-MVFK."
+  "pozn": "Levou stranu přečetl pomocník v 7. kole, pravou v 8. kole; výřezy ověřil Claude. Rok 1855 plyne z uspořádání knihy: s. 12 začíná rok 1855 a hned za zápisem stojí oddělovač „56.“, po němž číslování začíná znovu od 1. Rodiče ženicha byli v době sňatku po smrti. Index ark 1:1:QPXJ-MVFK, pravá strana ark 3:1:3Q9M-CSDP-R8Z7."
  },
  {
   "klic": "z_1864_berlin_garnison_dominicus_gillern_pohreb",
@@ -9619,7 +9619,7 @@
   "strana": "Tote u. Heiraten 1870–1871, s. 109 (index)",
   "svazek": "fs_index_berlin_gillern",
   "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QPV9-MFTG",
-  "pozn": "Jen index, obraz nedostupný; místo je indexováno jako „Preußen-Tilsit, Military“. [úsudek] Měsíc a příjmení odpovídají hejtmanovi Georgovi padlému 2. 12. 1870 u Champigny."
+  "pozn": "Jen index, obraz nedostupný; místo je indexováno jako „Preußen-Tilsit, Military“. [úsudek] Měsíc a příjmení odpovídají hejtmanovi Georgovi padlému 2. 12. 1870 u Champigny. Karta indexu (výřez 8. kola T6-7): pohřeb 1870, „Tote u Heiraten 1870–1871“, s. 109, film 000068820, obraz 95; původní místo jen „Preußen, Military“, rejstřík ho přiřazuje k Tilsitu (Východní Prusko) – [úsudek] nejisté."
  },
  {
   "klic": "z_1871_berlin_gillern_marie_henriette_kruger_fs_index",
@@ -9686,5 +9686,93 @@
   "svazek": "instantien_notitz_1745",
   "odkaz": "https://polona.pl/item-view/1ef5fde9-3b37-4e94-ad35-6291a5d345ee?page=246",
   "pozn": "Přečteno pomocníkem, výřez ověřil Claude. [úsudek] Konšel Joseph Anton Thaler je purkmistr Joseph Thaler, manžel Marie Victorie rozené Gillerové, kterého trachenberská matrika 1745 a 1747 vede jako purkmistra."
+ },
+ {
+  "klic": "j_1732_krnov_listina_giller_purkrabi_jeitner",
+  "druh": "J",
+  "datum": "3. 8. 1732",
+  "nazev": "Krnov: rodný list vydaný Carlem Josephem von Giller, radou a komorním purkrabím knížete z Lichtenštejna",
+  "shrnuti": "Pergamenová listina (NAD 153 inv. 85): „Ich Carl Joseph von Giller“, „der Zeit Rath und Verordneter Cammer Burggraff über Dero gesambte Cammer-Güter deß Fürstenthumbs Jägerndorff“ knížete Josefa Jana Adama z Lichtenštejna, potvrzuje manželský původ poddaného Johanna Friedricha Jeitnera z Bliszczyc. Dáno v Krnově 3. 8. 1732 pod knížecí kancelářskou pečetí.",
+  "strana": "1 snímek; intitulace a koroborace",
+  "svazek": "zao_nad153_listiny",
+  "odkaz": "https://digi.archives.cz/da/vysledekDetail/775ee6cd2c51459fab67a0abb76e8e91",
+  "pozn": "Přečetl pomocník (T2-27/T2-1b, 5. kolo), výřezy ověřil Claude. Giller je zde „von Giller“ bez titulu barona i rytíře. Pečeť chybí, podpis není vidět (zřejmě pod plikou)."
+ },
+ {
+  "klic": "j_1734_opava_hejtmansky_urad_giller_holasovice_katalog",
+  "druh": "J",
+  "datum": "1734",
+  "nazev": "Spis hejtmanského úřadu: purkrabí Karel Josef z Gilleru proti Janu Jindřichovi Moravickému o pole v Holasovicích (jen katalog)",
+  "shrnuti": "Katalogový název: „Karel Josef z Gilleru, purkrabí krnovské komory proti Janu Jindřichovi Moravickému z Rudnic o kus pole v Holasovicích“ (NAD 96, inv. 386, sign. 259, kart. 75).",
+  "strana": "inv. 386",
+  "svazek": "zao_nad96_katalog",
+  "odkaz": "https://digi.archives.cz/",
+  "pozn": "Jen katalogový popis, spis nedigitalizován. Týž spor projednal opavský sněm 1734."
+ },
+ {
+  "klic": "j_1757_opava_hejtmansky_urad_giller_frobel_katalog",
+  "druh": "J",
+  "datum": "1757–1760",
+  "nazev": "Spory Karla Josefa z Gillerů s Janem Juliem z Froblu, poručníkem jeho vnuka, o pozůstalost Mariany z Froblů (jen katalog)",
+  "shrnuti": "Katalogové názvy: „Karel Josef z Gillerů proti Janu Juliovi z Froblu, poručníku jeho vnuka, pro odkaz 3000 zl církvi zemřelou Marianou z Froblu“ (inv. 1976, 1758–1759) a „Karel Josef z Gillerů proti Janu Juliovi z Froblů jako poručníkovi jeho vnuka o stříbro z pozůstalosti Mariany z Froblů“ (inv. 1981, 1757–1760).",
+  "strana": "inv. 1976 (sign. 202) a 1981 (sign. 207), kart. 332",
+  "svazek": "zao_nad96_katalog",
+  "odkaz": "https://digi.archives.cz/",
+  "pozn": "Jen katalogový popis, spisy nedigitalizovány. Příbuzenský vztah Mariany ke Gillerovi katalog neuvádí."
+ },
+ {
+  "klic": "j_1759_opava_pozustalost_giller_katalog",
+  "druh": "J",
+  "datum": "1759–1760",
+  "nazev": "Pozůstalostní řízení po Karlu Josefovi z Gillerů (jen katalog)",
+  "shrnuti": "Katalogový název: „Pozůstalostní řízení po po Karlu Josefovi z Gillerů“ (NAD 96, inv. 1980, sign. 206, kart. 332).",
+  "strana": "inv. 1980",
+  "svazek": "zao_nad96_katalog",
+  "odkaz": "https://digi.archives.cz/",
+  "pozn": "Jen katalogový popis, spis nedigitalizován. [úsudek] Patří krnovskému purkrabímu: starší Karel Josef zemřel až 1762 ve Vídni a vnuka neměl."
+ },
+ {
+  "klic": "n_1751_krnov_wittorff_frobel_mohr_kmotri",
+  "druh": "N",
+  "datum": "28. 10. 1751",
+  "nazev": "Krnov: kmotry baron Joseph von Frobel a slečna Monica von Mohr",
+  "shrnuti": "Křest Josephy Monicy Mariany, dcery Johanna Ignaze svobodného pána von Wittorff (?) a Rosalie rozené v. Grin (?): „Comp: Der gnädige H. Baron von Frobel Josephus, und die gnädige Freyle von Mohr, Monica“. Křtil děkan Johann Anton Deybel.",
+  "strana": "s. 583, sn. 327",
+  "svazek": "fs_krnov_krty_1721_1758_810",
+  "odkaz": "https://www.familysearch.org/search/film/005398579?i=326",
+  "pozn": "Přečetl pomocník (T2-27/T2-1b, 5. kolo), výřez ověřil Claude. Monica von Mohr je kmotrou v Krnově i 19. 11. 1751 a 2. 7. 1756."
+ },
+ {
+  "klic": "n_1756_krnov_scholtz_burggraf_mohr_kmotri",
+  "druh": "N",
+  "datum": "2. 7. 1756",
+  "nazev": "Krnov: kmotry purkrabí Johann Adam Scholtz a slečna Monica rozená von Mohr",
+  "shrnuti": "Křest Marianny Monicy: „Comp: der gestrenge Herr Johann Adam Scholtz, der Zeit Burggraf, und die gnädige Freyle Monica geborne von Mohr“. Křtil děkan Johann Anton Deybel.",
+  "strana": "s. 677, sn. 374",
+  "svazek": "fs_krnov_krty_1721_1758_810",
+  "odkaz": "https://www.familysearch.org/search/film/005398579?i=373",
+  "pozn": "Přečetl pomocník, výřez ověřil Claude. Scholtz je nástupcem Gillera v úřadu purkrabího (snad už VIII/1753, sn. 351)."
+ },
+ {
+  "klic": "z_1741_krnov_gillerin_anna_pohreb",
+  "druh": "Z",
+  "datum": "6. 7. 1741",
+  "nazev": "Krnov: pohřeb panny Anny Gillerové, 52 let",
+  "shrnuti": "Kniha zemřelých krnovské fary, s. 18: „6. Jungfrau Anna Gillerin mit ½ Schul – alt 52“.",
+  "strana": "s. 18, sn. 234",
+  "svazek": "zao_krnov_kr_i_7",
+  "odkaz": "https://digi.archives.cz/da/vysledekDetail/be84bcca-f13c-102f-8255-0050568c0263",
+  "pozn": "Přečetl pomocník, výřez ověřil Claude. [úsudek] Měšťanský zápis (bez „Freyle“ a „von“, poloviční obřad) – s rodinou purkrabího nesouvisí. Rejstříková položka: z_1741_krnov_rejstrik_giller_anna."
+ },
+ {
+  "klic": "z_1742_krnov_giller_maria_anna_genovefa_pohreb",
+  "druh": "Z",
+  "datum": "18. (?) 7. 1742",
+  "nazev": "Krnov: pohřeb slečny Marie Anny Genovefy von Giller",
+  "shrnuti": "Kniha zemřelých krnovské fary, s. 26: „den 18ten (?) Julii wird begraben Maria Anna Genovefa Freyle von Gillerin mit ganzer Schul, 23 (?) … in der Gruft (?)“. Pohřeb s plným obřadem, zřejmě v hrobce. Věk ani rodiče v přečtené části nejsou.",
+  "strana": "s. 26, sn. 238",
+  "svazek": "zao_krnov_kr_i_7",
+  "odkaz": "https://digi.archives.cz/da/vysledekDetail/be84bcca-f13c-102f-8255-0050568c0263",
+  "pozn": "Přečetl pomocník (T2-27/T2-1b, 5. kolo), výřez ověřil Claude. Číslo „23“ a slova za ním jsou nejistá; nejde-li o věk, věk na výřezu není. Rejstříková položka: z_1742_krnov_rejstrik_guller_maria_anna_genovefa."
  }
 ]

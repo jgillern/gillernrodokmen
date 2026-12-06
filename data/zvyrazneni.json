@@ -10701,5 +10701,65 @@
   ],
   "status": "ok",
   "note": "karta indexu (výřez pomocníka)"
+ },
+ "n_1746_kufstein_krafohrer_kottwitzova_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1747_kufstein_rouschin_nerlich_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1748_kufstein_weiss_nerlich_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1749_kufstein_fesch_nerlich_kmotra": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "n_1754_hradistko_kovalik_johanna_gillerova_svedkyne": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

@@ -9774,5 +9774,60 @@
   "svazek": "zao_krnov_kr_i_7",
   "odkaz": "https://digi.archives.cz/da/vysledekDetail/be84bcca-f13c-102f-8255-0050568c0263",
   "pozn": "Přečetl pomocník (T2-27/T2-1b, 5. kolo), výřez ověřil Claude. Číslo „23“ a slova za ním jsou nejistá; nejde-li o věk, věk na výřezu není. Rejstříková položka: z_1742_krnov_rejstrik_guller_maria_anna_genovefa."
+ },
+ {
+  "klic": "n_1746_kufstein_krafohrer_kottwitzova_kmotra",
+  "druh": "N",
+  "datum": "8. (?) 3. 1746",
+  "nazev": "Kufstein: Johanna Susanna, manželka barona Kottwitze, kmotrou (v zastoupení)",
+  "shrnuti": "Při křtu Josefa Adama, syna vojáka regulovaného zemského praporu Josefa Krafohrera (?) a Uršuly Walzerové (?), držela dítě panna Kateřina Emerenciána Sauinthaim (?) v zastoupení urozené paní Johanny Susanny, manželky urozeného svobodného pána z Kottwitz, setníka. Křtil P. Amadeus Haller, kaplan pevnosti.",
+  "strana": "s. 378",
+  "svazek": "matriken_tirol_kufstein_tb3",
+  "odkaz": "https://matriken.tirol.gv.at/view/346811",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Den 8 je nejistý. První doklad, že Kottwitzova manželka žila s ním v Kufsteinu."
+ },
+ {
+  "klic": "n_1747_kufstein_rouschin_nerlich_kmotra",
+  "druh": "N",
+  "datum": "11. 9. 1747",
+  "nazev": "Kufstein: „Joanna Susanna Nerlich“, manželka barona Kottwitze, kmotrou",
+  "shrnuti": "Při křtu Nepomuka Adama Josefa, syna poručíka tyrolského zemského pluku Jana Kryštofa Rouschina (?) a Marie Rozálie v. Schnuray (?), byla kmotrou urozená paní Joanna Susanna Nerlich, manželka urozeného svobodného pána z Kottwitz, setníka. Zápis spojuje rodné příjmení Nerlich s Kottwitzovou manželkou.",
+  "strana": "s. 385–386",
+  "svazek": "matriken_tirol_kufstein_tb3",
+  "odkaz": "https://matriken.tirol.gv.at/view/346815",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Zápis přechází ze s. 385 na s. 386 („de Kottwiz Centurionis“); výřez skládá obě části."
+ },
+ {
+  "klic": "n_1748_kufstein_weiss_nerlich_kmotra",
+  "druh": "N",
+  "datum": "3. (?) 6. 1748",
+  "nazev": "Kufstein: „Joanna Susanna de Nerlich“, manželka barona Kottwitze, kmotrou",
+  "shrnuti": "Johanna Susanna, dcera pana Josefa Weisse (?) a Marie Doroty, byla pro slabost pokřtěna porodní bábou a týž den ve 4 hodiny odpoledne pokřtěna podmínečně. Kmotrou byla urozená paní Joanna Susanna de Nerlich, manželka urozeného svobodného pána z Kottwitz, setníka; dítě dostalo kmotřino jméno.",
+  "strana": "s. 390",
+  "svazek": "matriken_tirol_kufstein_tb3",
+  "odkaz": "https://matriken.tirol.gv.at/view/346817",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Den 3, nebo 7; následující strana začíná 8. 6. Rodné jméno matky dítěte nejisté."
+ },
+ {
+  "klic": "n_1749_kufstein_fesch_nerlich_kmotra",
+  "druh": "N",
+  "datum": "14. 8. 1749",
+  "nazev": "Kufstein: „Joanna Susanna de Nerlich“, choť barona Kottwitze, kmotrou",
+  "shrnuti": "Josef Bartoloměj, syn praporečníka Josefa Bartoloměje Kryštofa Fesche (?) a Magdaleny Prandtnerové (?), narozen 12. 8. a pokřtěn 14. 8. 1749. Kmotrou byla urozená paní Joanna Susanna de Nerlich, choť urozeného svobodného pána z Kottwitz, setníka, v zastoupení urozeného pana hraběte Josefa … (?). Křtil polní kaplan P. Augustin Boresch (?) SJ.",
+  "strana": "s. 400",
+  "svazek": "matriken_tirol_kufstein_tb3",
+  "odkaz": "https://matriken.tirol.gv.at/view/346822",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Pomocník čte hraběte „Kolowrat (?)“, na výřezu je spíš „Boh…/Bolz…“ (?) – nejisté. Poslední doklad Kottwitzovy manželky v knize, která končí prosincem 1749."
+ },
+ {
+  "klic": "n_1754_hradistko_kovalik_johanna_gillerova_svedkyne",
+  "druh": "N",
+  "datum": "25. 5. 1754",
+  "nazev": "Hradištko: Johanna, manželka Josefa de Güller, svědkyní při křtu",
+  "shrnuti": "25. 5. 1754 (narozen 24.) pokřtěn v Hradištku (fara Sadská) Matěj, syn podruha Františka Kovalíka (?) a Kateřiny. Kmotr Matěj Dyma, hlídač panských luk ze Strželestovic (?); svědci Jan Kohl, rychtář z Hradištka, a urozená paní Johanna, manželka urozeného pana Josefa de Güller, myslivce, obecně „obr…“ (?) (nadlesního), z Hradištka. Křtil P. Antonín Wotari (?), kaplan.",
+  "strana": "fol. 117, levá strana, poslední zápis před červnem 1754 (snímek 118)",
+  "svazek": "sadska_05",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11453/118",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Rok plyne z navazujícího záhlaví „Junius 175(4)“ na téže straně a z křtu Marie Alžběty Juliány 23. 6. 1754 na pravé straně. Formule „Parent: Liberorum“ stojí i u této rodiny podruha."
  }
 ]

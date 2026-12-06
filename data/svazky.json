@@ -3462,5 +3462,12 @@
   "svazek": "Katalogové záznamy NAD 96 (spisy nedigitalizovány)",
   "popis": "Inv. 386 (1734), 1976 (1758–1759), 1980 (1759–1760), 1981 (1757–1760); inv. 72 a 1519 (šlechtické věci) zatím nedohledány podle znění.",
   "url": "https://digi.archives.cz/"
+ },
+ "matriken_tirol_kufstein_tb3": {
+  "archiv": "Tiroler Landesarchiv – mikrofilmy farních matrik",
+  "portal": "Matriken Tirol",
+  "svazek": "Kufstein St. Veit, kniha křtů TB 3 s rejstříkem, 1655–1749 (MF 1317-3)",
+  "popis": "309 snímků, snímek 1 = view/346850. Strany 369–405 (V/1744 – 28. 12. 1749, konec knihy) = view/346806–346825, přečteno souvisle (T1-33, 7. kolo). Posádka pevnosti (kaplan P. Amadeus Haller) křtí v městské knize.",
+  "url": "https://matriken.tirol.gv.at/view/346850"
  }
 }

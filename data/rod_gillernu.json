@@ -7418,9 +7418,9 @@
     "joseph_rosnochau_marklowice": {
       "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
       "krest": "Joseph",
-      "roky": "× 30. 6. 1818 Rosnochau",
+      "roky": "× 30. 6. 1818 Rosnochau – † před sňatkem syna Benna",
       "stav": "doc",
-      "vazba": "Slezský baron doložený v Rosnochau. Příbuznost s hlavním kmenem ani s Oswaldem dosud nebyla doložena.",
+      "vazba": "Slezský baron doložený v Rosnochau, manžel Charlotty von Winkler. Syn Benno, posádkový auditor (oddací zápis jmenuje oba rodiče), a [úsudek] pravděpodobně Hermann. Příbuznost s hlavním kmenem ani s Oswaldem dosud nebyla doložena.",
       "fakta": [
         "Dobový tisk uvádí rodinu poručíka barona von Gillern v Horních Marklowicích při narození dvou synů 4. 6. 1819 a 19. 5. 1823. Jména synů chybějí. Místo, titul, hodnost i návaznost na sňatek podporují, že jde o domácnost Josepha a Charlotty von Winkler.",
         "Dne 30. 6. 1818 se v Rosnochau oženil baron Joseph von Gillern, poručík a rytíř, s Charlottou von Winkler. Otec nevěsty byl úřední rada, okresní policejní komisař a dědičný pán na Rosnochau.",
@@ -7428,14 +7428,18 @@
         "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa.",
         "Knie uvádí pro Horní Marklowice katolický kostel v Dolních Marklowicích, který byl filiálkou farnosti Loslau. Katolický křestní prvopis od 1822 je evidován v Katovicích, veřejné duplikáty začínají roku 1842.",
         "[úsudek] Možná jde o Josephuse Antonia von Giller, narozeného 15. 8. 1790 v Polnisch Gandau, syna Carla Josepha a Antonie von Nerlich. Ten by měl při sňatku 27 let, což odpovídá hodnosti poručíka. Jeho otec Carl Joseph zemřel 14. 4. 1824 v Ober-Glogau (Głogówek), nedaleko Rosnochau. Přímý doklad (oddací zápis se jmény rodičů) chybí. Vdova Antonie žila v Ober-Glogau ještě roku 1830 a paní von Woysciechowsky rozená von Gillern roku 1824 v nedalekém Simsdorfu u Zülz.",
-        "[domněnka] Dne 2. 11. 1847 podepsal v pohraničním celním úřadu Ostrosnitza (skupina domů u Brinitz, okres Tarnowitz, u tehdejší ruské hranice) děkovné svědectví „Joseph von Gillern, Königl. Hauptmann a. D. und Grenz-Zoll-Einnehmer“ a zmínil rány z „válečných let“. Poručík a rytíř z roku 1818 mohl být roku 1847 hejtmanem ve výslužbě; Horní Marklowice měl Joseph v držení ještě 1830, roku 1837 už jiný majitel. Že jde o téhož muže, žádný pramen neuvádí."
+        "[úsudek] Dne 2. 11. 1847 podepsal v pohraničním celním úřadu Ostrosnitza (skupina domů u Brinitz, okres Tarnowitz, u tehdejší ruské hranice) děkovné svědectví „Joseph von Gillern, Königl. Hauptmann a. D. und Grenz-Zoll-Einnehmer“ a zmínil rány z „válečných let“. Poručík a rytíř z roku 1818 mohl být roku 1847 hejtmanem ve výslužbě; Horní Marklowice měl Joseph v držení ještě 1830, roku 1837 už jiný majitel. Oddací zápis syna Benna uvádí otce Josepha jako královského hejtmana ve výslužbě a matku Charlotte rozenou von Winkler; celník je proto pravděpodobně týž Joseph.",
+        "Oddací kniha posádky v Torgau zapisuje sňatek svobodného pána Benna von Gillern, posádkového auditora, 32 let, katolíka, s Mathildou Walterovou z Neustadtu v Horním Slezsku, 22 let. Rodiče ženicha: „Joseph Freiherr von Gillern, königl. Hauptmann a. D.“ a „Charlotte geb. von Winkler“, oba již zemřelí. Rok sňatku na zápisu chybí; Benno byl auditorem v Torgau podle ročenek 1856–1857.",
+        "26. 5. 1852 oznámil pruský státní věstník odchod referendářů Benna a Hermanna von Gillern od apelačního soudu v Ratiboři do obvodu berlínského komorního soudu. [úsudek] Hermann je pravděpodobně Bennův bratr; jeden z nich se mohl narodit v Horních Marklowicích roku 1819 nebo 1823."
       ],
       "zaznamy": [
         "n_1819_ober_marklowitz_gillern_syn_tisk",
         "n_1823_ober_marklowitz_gillern_syn_tisk",
         "o_1818_rosnochau_gillern_joseph_von_winkler",
         "j_1830_ober_marklowitz_gillern_joseph",
-        "j_1847_ostrosnitza_gillern_joseph_celnik"
+        "j_1847_ostrosnitza_gillern_joseph_celnik",
+        "o_torgau_garnison_gillern_benno_walter",
+        "j_1852_staatsanzeiger_gillern_benno_hermann_referendari"
       ],
       "zdroje": [
         {
@@ -8645,9 +8649,9 @@
     "dominikus_gillern_breslau": {
       "jmeno": "Dominikus svobodný pán von Gillern",
       "krest": "Dominikus",
-      "roky": "* asi 1798/1799 – † 14. 8. 1864 Berlín; velitel praporů myslivců 1847–1854",
+      "roky": "* asi září 1798 – † 14. 8. 1864 Berlín; velitel praporů myslivců 1847–1854",
       "stav": "lit",
-      "vazba": "Berlínské adresáře 1865–1871 vedou jeho vdovu jako „H., rozenou Krügerovou“; německá Wikipedie (bez pramene) ji jmenuje Henriette a Dominika označuje za otce pěvce Huga. [úsudek] Hugo, nesoucí jméno Krüger, je pravděpodobně jeho syn. Rodiče Dominika zatím nejsou doloženi; [úsudek] mohl být synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich.",
+      "vazba": "Manželka Marie Henriette, zvaná Krüger († 27. 2. 1871 Berlín, * asi 1806); berlínské adresáře 1865–1871 ji vedou jako vdovu „H., rozenou Krügerovou“. Syn pěvec Hugo: index jeho oddacího zápisu z roku 1862 jmenuje otce Dominicus (baron) von Gillern. [úsudek] Pravděpodobně i syn Georg († 1870), který do roku 1856 nesl jméno Krüger. Rodiče Dominika zatím nejsou doloženi; [úsudek] mohl být synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich.",
       "fakta": [
         "Dobový tisk v prosinci 1847 ohlásil jmenování kapitána barona von Gillern od 6. oddílu myslivců velitelem 8. oddílu. Výslovně připomněl, že dříve velel rotě u 5. oddílu.",
         "Pruská ročenka z roku 1852 uvádí majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru. Ročenka 1853 potvrzuje jeho přesun k 6. praporu ve Vratislavi. [úsudek] Křestní jméno do této řady doplňuje soupis velitelů 6. praporu u roku 1853.",
@@ -8664,7 +8668,9 @@
         "Historie rýnského praporu myslivců č. 8 (Weber 1880) a soupis velitelů (Alt 1869) doplňují: hejtman baron von Gillern byl povýšen na majora a jmenován velitelem praporu (vstup 1847, dříve hejtman 6. oddílu myslivců), velel mu i při mobilizaci 1849 a kabinetním rozkazem z 15. 3. 1853 byl přeložen jako podplukovník k 6. praporu myslivců. Ve Wetzlaru se s ním prapor rozloučil po 20. 3. 1853. Kmenový list praporu neuvádí křestní jméno, narození ani rodiče.",
         "[úsudek] Svobodný pán von Gillern, který do roku 1856 nesl jméno Krüger, sloužil od roku 1855 jako praporčík a premiérporučík v praporu myslivců č. 8 a roku 1865 přešel k pomořanskému praporu č. 2. Hejtman této roty Georg svobodný pán von Gillern padl 2. 12. 1870. Jméno Krüger po matce a služba v Dominikově bývalém praporu ukazují na dalšího pravděpodobného syna Dominika a jeho manželky rozené Krügerové. Přímý doklad chybí.",
         "Ročenky pruské armády ho vedou u střelců a myslivců: 1835 a 1836 premiérporučík 2. oddílu střelců (Vratislav), 1841 premiérporučík a 1842 kapitán 1. oddílu (Zhořelec), 1846 hejtman u 5. a 6. oddílu myslivců. V oddílech střelců je v celé řadě vždy jen jeden baron von Gillern.",
-        "[úsudek] Pokud byl poddůstojník povýšený 6. 3. 1817 na praporčíka týž muž, bylo mu tehdy asi 18 let, což odpovídá narození 1798/1799."
+        "[úsudek] Pokud byl poddůstojník povýšený 6. 3. 1817 na praporčíka týž muž, bylo mu tehdy asi 18 let, což odpovídá narození 1798/1799.",
+        "Kniha zemřelých berlínské evangelické posádkové obce zapisuje roku 1864 „Herr Dominicus, Baron von Gillern“, podplukovníka ve výslužbě, ve věku 65 let a 11 měsíců (narozen tedy asi v září 1798); pohřben byl 17. 8. 1864. Rodiče ani místo narození zápis neuvádí.",
+        "Podle rejstříku berlínských knih zemřelých zemřela Marie Henriette von Gillern, „alias Krüger“, 27. 2. 1871 v Berlíně a byla pohřbena 1. 3. 1871; jeden záznam udává narození 31. 5. 1806, druhý věk 64 let. Manžel je uveden jen jako „von Gillern“. Údaje odpovídají vdově po podplukovníkovi z novin a adresářů."
       ],
       "zdroje": [
         {
@@ -8713,15 +8719,18 @@
         "j_1867_berlin_adresar_gillern_vdova_kruger",
         "j_1868_berlin_adresar_gillern_vdova_kruger",
         "j_1870_berlin_adresar_gillern_vdova_kruger",
-        "j_1871_berlin_adresar_gillern_vdova_kruger"
+        "j_1871_berlin_adresar_gillern_vdova_kruger",
+        "z_1864_berlin_garnison_dominicus_gillern_pohreb",
+        "o_1862_berlin_gillern_hugo_zimmermann_fs_index",
+        "z_1871_berlin_gillern_marie_henriette_kruger_fs_index"
       ],
       "vztahy": [
         {
-          "vztah": "manželka, rozená Krügerová (berlínské adresáře 1865–1871, iniciála H.; jméno Henriette podle Wikipedie)",
-          "text": "Henriette Krügerová"
+          "vztah": "manželka, zvaná Krüger (index úmrtí 1871; berlínské adresáře 1865–1871)",
+          "text": "Marie Henriette, zvaná Krüger (* asi 1806 – † 27. 2. 1871 Berlín)"
         },
         {
-          "vztah": "syn, pravděpodobně (nesl jméno matky Krüger; Wikipedie)",
+          "vztah": "syn (index oddacího zápisu 1862 jmenuje otce Dominicus von Gillern)",
           "profil": "hugo_gillern_kruger"
         },
         {
@@ -8733,14 +8742,16 @@
     "georg_gillern_champigny": {
       "jmeno": "Georg svobodný pán von Gillern",
       "krest": "Georg",
-      "roky": "1855 prapor myslivců č. 8 – † 2. 12. 1870 Champigny",
+      "roky": "* 4. 4. 1835 (index) – † 2. 12. 1870 Champigny",
       "stav": "lit",
       "vazba": "Pruský hejtman uváděný z Vratislavi. [úsudek] Pravděpodobně syn podplukovníka Dominika a jeho manželky rozené Krügerové: do roku 1856 nesl jméno Krüger. Rodiče přímo doloženi nejsou.",
       "fakta": [
         "Pruská ročenka 1869 uvádí svobodného pána von Gillern jako hejtmana u 1. roty 2. pomořanského praporu myslivců s posádkou v Greifswaldu.",
         "Úřední ztrátová listina jmenuje plným jménem Georga svobodného pána von Gillern z Vratislavi u stejné roty a praporu. Dne 2. 12. 1870 padl v boji u Champigny.",
         "Kmenový list rýnského praporu myslivců č. 8 (Weber 1880, č. 120) uvádí svobodného pána von Gillern, premiérporučíka, který vstoupil 1855 jako praporčík, do roku 1856 nesl jméno Krüger a roku 1865 přešel k pomořanskému praporu myslivců č. 2. [úsudek] Útvar, hodnost a navazující data ho ztotožňují s pozdějším hejtmanem Georgem.",
-        "Historie pomořanského praporu myslivců č. 2 (Pflugradt 1881) jmenuje ve válečném složení 1870 hejtmana svobodného pána von Gillern jako velitele 1. roty. Při útoku na vesnici, z jejíchž domů a kostelní věže pálili Francouzi, padli hejtman von Gillern a premiérporučík von Schrötter."
+        "Historie pomořanského praporu myslivců č. 2 (Pflugradt 1881) jmenuje ve válečném složení 1870 hejtmana svobodného pána von Gillern jako velitele 1. roty. Při útoku na vesnici, z jejíchž domů a kostelní věže pálili Francouzi, padli hejtman von Gillern a premiérporučík von Schrötter.",
+        "Ročenka 1855 vede u 8. praporu myslivců ve Wetzlaru podporučíka Krügera u 1. roty, ročenka 1856 na témž místě podporučíka svobodného pána von Gillern. Změna jména tak připadá na přelom let 1855 a 1856.",
+        "Rejstřík vojenské matriky uvádí Georga Gillerna, narozeného 4. 4. 1835, zemřelého v prosinci 1870, se zápisem ve vojenské matrice. Rodiče neuvádí. [úsudek] Měsíc úmrtí odpovídá pádu u Champigny; v roce 1855 by mu bylo 20 let."
       ],
       "vztahy": [
         {
@@ -8753,7 +8764,10 @@
         "z_1870_champigny_gillern_georg",
         "j_1880_weber_jb8_kmenovy_list_gillern_kruger_120",
         "j_1870_pflugradt_jb2_gillern_hejtman",
-        "z_1870_pflugradt_jb2_gillern_padl"
+        "z_1870_pflugradt_jb2_gillern_padl",
+        "j_1855_rangliste_jb8_kruger",
+        "j_1856_rangliste_jb8_frhr_gillern",
+        "z_1870_gillern_georg_fs_index"
       ]
     },
     "jan_gillern_rybnik": {
@@ -9703,7 +9717,7 @@
       "krest": "Theodor Karl Hugo",
       "roky": "* 11. 1. 1829 Vratislav – † 19. 11. 1871 Berlín",
       "stav": "lit",
-      "vazba": "Podle dobových životopisů syn pruského podplukovníka, jehož jméno neuvádějí. Podle německé Wikipedie (bez pramene) syn Dominika svobodného pána von Gillern a Henrietty rozené Krügerové. [úsudek] Pravděpodobně ano: vdova po podplukovníkovi D. von Gillern byla rozená Krügerová a Hugo nesl právě toto jméno.",
+      "vazba": "Syn podplukovníka Dominika svobodného pána von Gillern: index jeho oddacího zápisu z roku 1862 uvádí otce Dominicus (baron) von Gillern, dobové životopisy jen „syna podplukovníka“. Matka [úsudek] Marie Henriette, zvaná Krüger († 1871), vdova po podplukovníkovi; Hugo vystupoval pod jejím jménem.",
       "fakta": [
         "Ledeburův slovník berlínských hudebníků (1861, s. 301): „Krüger (Hugo) (Freiherr v. Gillern), Tenorist bei der K. Oper zu Berlin. Geb. den 11. Januar 1829 zu Breslau, Sohn eines Oberst-Lieutenants“. Eisenberg (1903) píše, že otec, pruský důstojník, mu nedovolil vystupovat pod rodovým jménem; ADB (1883) jej označuje za syna vysokého pruského důstojníka.",
         "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Katalog drážďanských dvorních divadelních spisů z roku 1856 jej uvádí jako „Freiherr von Gillern, genannt Krüger, Sänger“, folia 107–112, 222a a 290–292.",
@@ -9711,7 +9725,9 @@
         "13. 3. 1859 oznámil berlínský majitel slévárny A. F. Lehmann zasnoubení své druhé dcery Clary s „Hugo Bar. von Gillern gen. Krüger“, v září 1859 zasnoubení zrušil. Rodiče ženicha oznámení nejmenuje.",
         "Berlínská National-Zeitung 22. 11. 1871 ohlásila, že „předevčírem večer“ zemřel dvorní operní pěvec Krüger (svobodný pán Hugo von Gillern). Podle data vydání by to byl 20. 11., životopisy uvádějí 19. 11. 1871.",
         "Berlínský adresář 1864 ho vede jako „H., gen. Krüger, Kgl. Hof-Opernsänger“ hned pod podplukovníkem ve výslužbě baronem D. von Gillern. Vratislavské noviny 25. 11. 1871 podle Vossische Zeitung uvádějí, že se narodil 1829 ve Vratislavi, nejdřív se věnoval stavitelství a poprvé vystoupil ve Vratislavi 27. 11. 1850. Otce nejmenují.",
-        "Berlínské adresáře 1865–1871 ho vedou jako „v. Gillern, H., gen. Krüger, Kgl. Hof-Opernsänger“ (1865 Leipziger Straße 49, 1867–1870 Potsdamer Straße 5, 1871 Königgrätzer Straße 124) a hned pod ním vdovu po podplukovníkovi „H., geb. Krüger“. [úsudek] Jméno Krüger, pod nímž vystupoval, je tedy rodné jméno manželky podplukovníka. Stejné jméno nesl do roku 1856 důstojník Georg svobodný pán von Gillern, [úsudek] pravděpodobně jeho bratr."
+        "Berlínské adresáře 1865–1871 ho vedou jako „v. Gillern, H., gen. Krüger, Kgl. Hof-Opernsänger“ (1865 Leipziger Straße 49, 1867–1870 Potsdamer Straße 5, 1871 Königgrätzer Straße 124) a hned pod ním vdovu po podplukovníkovi „H., geb. Krüger“. [úsudek] Jméno Krüger, pod nímž vystupoval, je tedy rodné jméno manželky podplukovníka. Stejné jméno nesl do roku 1856 důstojník Georg svobodný pán von Gillern, [úsudek] pravděpodobně jeho bratr.",
+        "Index berlínské oddací knihy uvádí sňatek Carla Theodora Huga von Gillern, narozeného 11. 1. 1829, s Annou Magdalenou Zimmermannovou, dcerou Carla Julia Zimmermanna, dne 18. 10. 1862. Jako otce ženicha jmenuje Dominicus (baron) von Gillern. Podle rejstříků berlínských matrik měl Hugo syny Hanse Huga (* 15. 8. 1863) a Julia Georga (* 8. 6. 1865) a dcery Liddy Else a Evu Claru Christine.",
+        "Berlínská National-Zeitung 23. 11. 1871 ohlásila úmrtí dvorního operního pěvce Huga von Gillern s pohřbem v pátek 24. listopadu z kaple hřbitova Nejsvětější Trojice. Rejstřík berlínských knih zemřelých uvádí úmrtí 20. 11. a pohřeb 24. 11. 1871."
       ],
       "zdroje": [
         {
@@ -9734,11 +9750,13 @@
         "j_1867_berlin_adresar_gillern_vdova_kruger",
         "j_1868_berlin_adresar_gillern_vdova_kruger",
         "j_1870_berlin_adresar_gillern_vdova_kruger",
-        "j_1871_berlin_adresar_gillern_vdova_kruger"
+        "j_1871_berlin_adresar_gillern_vdova_kruger",
+        "o_1862_berlin_gillern_hugo_zimmermann_fs_index",
+        "z_1871_berlin_gillern_marie_henriette_kruger_fs_index"
       ],
       "vztahy": [
         {
-          "vztah": "otec, pravděpodobně (adresáře 1864–1871, matka rozená Krügerová; Wikipedie)",
+          "vztah": "otec (index oddacího zápisu 1862; adresáře 1864–1871)",
           "profil": "dominikus_gillern_breslau"
         },
         {
@@ -11460,7 +11478,7 @@
           {
             "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
             "stav": "doc",
-            "roky": "× 30. 6. 1818 Rosnochau",
+            "roky": "× 30. 6. 1818 Rosnochau – † před sňatkem syna Benna",
             "manzel": "Charlotte von Winkler",
             "pozn": "Baron poručík. Domácnost v Horních Marklowicích je doložená v letech 1819 a 1823. Možná totožný s Josephem Antoniem, narozeným 15. 8. 1790 v Polnisch Gandau, synem Carla Josepha z hlavního stromu, který zemřel roku 1824 v nedalekém Ober-Glogau; doklad chybí.",
             "profil": "joseph_rosnochau_marklowice"
@@ -11572,7 +11590,7 @@
           {
             "jmeno": "Dominikus svobodný pán von Gillern",
             "stav": "lit",
-            "roky": "* asi 1798/1799 – † 14. 8. 1864 Berlín; velitel praporů myslivců 1847–1854",
+            "roky": "* asi září 1798 – † 14. 8. 1864 Berlín; velitel praporů myslivců 1847–1854",
             "manzel": "Henriette Krügerová podle Wikipedie",
             "profil": "dominikus_gillern_breslau",
             "deti": [
@@ -11599,7 +11617,7 @@
           {
             "jmeno": "Georg svobodný pán von Gillern",
             "stav": "lit",
-            "roky": "1855 prapor myslivců č. 8 – † 2. 12. 1870 Champigny",
+            "roky": "* 4. 4. 1835 (index) – † 2. 12. 1870 Champigny",
             "pozn": "Hejtman 1. roty 2. pomořanského praporu myslivců, v úřední ztrátové listině z Vratislavi. Do roku 1856 nesl jméno Krüger; [úsudek] pravděpodobně syn podplukovníka Dominika.",
             "profil": "georg_gillern_champigny"
           },

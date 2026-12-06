@@ -9543,5 +9543,93 @@
   "svazek": "sbc_rang_preussen_1822",
   "odkaz": "https://sbc.org.pl/dlibra/publication/391171",
   "pozn": "Přečetl pomocník (T6-1, 6. kolo), výřez ověřil Claude. Navazuje na rytmistra magdeburských kyrysníků v ročence 1819 (j_1819_halberstadt_gillern_rytmistr)."
+ },
+ {
+  "klic": "j_1852_staatsanzeiger_gillern_benno_hermann_referendari",
+  "druh": "J",
+  "datum": "26. 5. 1852",
+  "nazev": "Referendáři Benno a Hermann von Gillern odcházejí od apelačního soudu v Ratiboři",
+  "shrnuti": "Personální zprávy provincie Slezsko: „Ausgeschieden sind: Die Appellationsgerichts-Referendarien Benno v. Gillern und Herrmann v. Gillern aus dem Appellationsgericht zu Ratibor behufs ihres Uebertritts in das Departement des Kammergerichts zu Berlin.“",
+  "strana": "s. 6",
+  "svazek": "staatsanzeiger_1852_05_26",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XGP2BMXPN6N7LSGT564WUPZTB3QEBKLR?query=Gillern&issuepage=6",
+  "pozn": "Přečetl pomocník (T6-7, 7. kolo), výřez ověřil Claude. Otce zpráva neuvádí. [úsudek] Benno je pozdější posádkový auditor v Torgau, syn Josepha a Charlotty rozené von Winkler; Hermann je pravděpodobně jeho bratr."
+ },
+ {
+  "klic": "j_1855_rangliste_jb8_kruger",
+  "druh": "J",
+  "datum": "1855",
+  "nazev": "Podporučík Krüger u 8. praporu myslivců ve Wetzlaru (ročenka 1855)",
+  "shrnuti": "Ročenka 1855 uvádí u 8. praporu myslivců (Wetzlar) mezi podporučíky na posledním místě „Krüger“ s číslem roty 1. Křestní jméno chybí.",
+  "strana": "s. 140, obr. 146",
+  "svazek": "rangliste_preussen_1855",
+  "odkaz": "https://www.digitale-sammlungen.de/en/view/bsb10594892?page=146",
+  "pozn": "Přečetl pomocník (T6-7, 7. kolo), výřez ověřil Claude. Navazuje na ročenku 1856, kde na tomto místě stojí „Frhr. v. Gillern“ (j_1856_rangliste_jb8_frhr_gillern)."
+ },
+ {
+  "klic": "j_1856_rangliste_jb8_frhr_gillern",
+  "druh": "J",
+  "datum": "1856",
+  "nazev": "Podporučík svobodný pán von Gillern u 8. praporu myslivců ve Wetzlaru (ročenka 1856)",
+  "shrnuti": "Ročenka 1856 uvádí u 8. praporu myslivců (Wetzlar) podporučíka „Frhr. v. Gillern“ u 1. roty, tedy na místě, kde ročenka 1855 vedla podporučíka Krügera. Křestní jméno chybí.",
+  "strana": "s. 142, obr. 148",
+  "svazek": "rangliste_preussen_1856",
+  "odkaz": "https://www.digitale-sammlungen.de/en/view/bsb10594893?page=148",
+  "pozn": "Přečetl pomocník (T6-7, 7. kolo), výřez ověřil Claude. Změna jména mezi ročníky 1855 a 1856 odpovídá kmenovému listu praporu („führte bis 1856 den Namen Krüger“)."
+ },
+ {
+  "klic": "o_1862_berlin_gillern_hugo_zimmermann_fs_index",
+  "druh": "O",
+  "datum": "18. 10. 1862",
+  "nazev": "Sňatek Carla Theodora Huga von Gillern s Annou Magdalenou Zimmermannovou v Berlíně (index)",
+  "shrnuti": "Index berlínské oddací knihy (Heiraten 1848–1864, s. 85) uvádí sňatek Carla Theodora Huga von Gillern, narozeného 11. 1. 1829, s Annou Magdalenou Zimmermannovou, dcerou Carla Julia Zimmermanna. Jako otce ženicha uvádí Dominicus (baron) von Gillern.",
+  "strana": "Heiraten 1848–1864, s. 85 (index)",
+  "svazek": "fs_index_berlin_gillern",
+  "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QPVF-4F8S",
+  "pozn": "Jen index, obraz knihy pomocník neviděl. Podle pomocníka jeden ze tří indexových záznamů téže události uvádí otce „Bruno von Gillern“. Kostel index neuvádí."
+ },
+ {
+  "klic": "o_torgau_garnison_gillern_benno_walter",
+  "druh": "O",
+  "datum": "1843–1868 (rok na výřezu není)",
+  "nazev": "Sňatek Benna svobodného pána von Gillern, posádkového auditora, s Mathildou Walterovou; rodiče ženicha Joseph a Charlotte rozená von Winkler",
+  "shrnuti": "Oddací kniha posádky v Torgau zapisuje pod č. 7: „von Gillern, Freiherr Benno, Garnison-Auditeur, 32 Jahr, katholisch“ a „Jungfr. Mathilde Walter zu Neustadt in Ober-Schlesien, 22 Jahr, katholisch“. Rodiče ženicha: „Joseph Freiherr von Gillern, königl. Hauptmann a. D. [u.] Charlotte geb. von Winkler, beide †“.",
+  "strana": "s. 14, č. 7, obraz 123",
+  "svazek": "fs_torgau_garnison_1843_1868",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R8Z4",
+  "pozn": "Přečetl pomocník (T6-7, 7. kolo), výřez ověřil Claude. Rok sňatku na výřezu není; Benno je auditorem v Torgau podle ročenek 1856–1857. Rodiče byli v době sňatku po smrti. Index ark 1:1:QPXJ-MVFK."
+ },
+ {
+  "klic": "z_1864_berlin_garnison_dominicus_gillern_pohreb",
+  "druh": "Z",
+  "datum": "14. 8. 1864 (pohřeb 17. 8.)",
+  "nazev": "Pohřeb Dominika (Dominicus) barona von Gillern, podplukovníka ve výslužbě, v berlínské posádkové obci",
+  "shrnuti": "Kniha zemřelých berlínské evangelické posádkové obce zapisuje „Herr Dominicus, Baron von Gillern“, podplukovníka ve výslužbě, ve věku 65 let a 11 měsíců. Index uvádí úmrtí 14. 8. a pohřeb 17. 8. 1864. Rodiče ani místo narození zápis neuvádí.",
+  "strana": "obraz 415",
+  "svazek": "fs_berlin_garnison_tote_1864",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-ZLFN",
+  "pozn": "Přečetl pomocník (T6-7, 7. kolo), výřez ověřil Claude. Data úmrtí a pohřbu jsou z indexu (ark 1:1:QPF1-JZBZ, jméno indexováno „Dominic Bruno“). [úsudek] Věk 65 let 11 měsíců ukazuje na narození asi v září 1798."
+ },
+ {
+  "klic": "z_1870_gillern_georg_fs_index",
+  "druh": "Z",
+  "datum": "prosinec 1870",
+  "nazev": "Úmrtí Georga Gillerna, narozeného 4. 4. 1835, ve vojenské matrice (index)",
+  "shrnuti": "Index knihy zemřelých a oddaných 1870–1871 (s. 109) uvádí Georga Gillerna, narozeného 4. 4. 1835, zemřelého v prosinci 1870, se zápisem ve vojenské matrice („Military“). Rodiče neuvádí.",
+  "strana": "Tote u. Heiraten 1870–1871, s. 109 (index)",
+  "svazek": "fs_index_berlin_gillern",
+  "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QPV9-MFTG",
+  "pozn": "Jen index, obraz nedostupný; místo je indexováno jako „Preußen-Tilsit, Military“. [úsudek] Měsíc a příjmení odpovídají hejtmanovi Georgovi padlému 2. 12. 1870 u Champigny."
+ },
+ {
+  "klic": "z_1871_berlin_gillern_marie_henriette_kruger_fs_index",
+  "druh": "Z",
+  "datum": "27. 2. 1871 (pohřeb 1. 3.)",
+  "nazev": "Úmrtí Marie Henriette von Gillern, zvané Krüger, v Berlíně (index)",
+  "shrnuti": "Dva indexové záznamy berlínských knih zemřelých uvádějí Marii Henriette von Gillern, „alias Krüger“, zemřelou 27. 2. 1871 a pohřbenou 1. 3. 1871. Jeden udává narození 31. 5. 1806, druhý věk 64 let. Manžel je uveden jen jako „von Gillern“.",
+  "strana": "Tote 1843–1893, s. 122; Heiraten u. Tote 1871–1873, s. 16 (index)",
+  "svazek": "fs_index_berlin_gillern",
+  "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QP2M-ZW81",
+  "pozn": "Jen index, obraz nedostupný. Druhý záznam ark 1:1:QPVN-4N25. [úsudek] Je to vdova po podplukovníkovi („verw. Frau Oberst-Lieutenant v. Gillern“, noviny 1. 3. 1871; adresáře 1865–1871 „H., geb. Krüger“)."
  }
 ]

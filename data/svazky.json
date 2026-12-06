@@ -3406,5 +3406,40 @@
   "svazek": "Kurzgefaßte Stamm- und Rangliste aller Regimenter der Königlich-Preußischen Armee … bis Ende 1786",
   "popis": "Plukovníci pěchoty s. 163 (PDF 167), majoři s. 170 (PDF 174).",
   "url": "https://sbc.org.pl/dlibra/publication/389396"
+ },
+ "fs_berlin_garnison_tote_1864": {
+  "archiv": "Evangelische Garnisongemeinde Berlin, Tote 1864",
+  "portal": "FamilySearch",
+  "svazek": "Berlín, evangelická posádková obec, kniha zemřelých a pohřbených (1864)",
+  "popis": "Obraz 415: pohřby srpen 1864. Index FamilySearch ark 1:1:QPF1-JZBZ.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-ZLFN"
+ },
+ "fs_index_berlin_gillern": {
+  "archiv": "FamilySearch, indexy berlínských církevních knih (Germany, Prussia, Brandenburg and Posen, Church Book Duplicates / Deutschland, Heiraten und Tote)",
+  "portal": "FamilySearch",
+  "svazek": "Indexové záznamy Gillern, Berlín 1862–1871",
+  "popis": "Jen index; obraz knihy je dostupný jen přes partnerský web („Check Image Availability“).",
+  "url": "https://www.familysearch.org/search/record/results?q.surname=Gillern"
+ },
+ "fs_torgau_garnison_1843_1868": {
+  "archiv": "Evangelische Militärgemeinde Torgau, Taufen, Heiraten u. Tote 1843–1868",
+  "portal": "FamilySearch",
+  "svazek": "Torgau, evangelická posádková obec, křty, oddavky a úmrtí 1843–1868",
+  "popis": "Obraz 123 z 250: „Trau-Register der Garnison“, s. 14, č. 7. Index FamilySearch ark 1:1:QPXJ-MVFK.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R8Z4"
+ },
+ "rangliste_preussen_1856": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10594893",
+  "portal": "BSB Digitale Sammlungen",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1856",
+  "popis": "8. prapor myslivců (Wetzlar) s. 142, obr. 148; Torgau s. 216; 32. zemská domobrana s. 331; jmenný rejstřík s. 454.",
+  "url": "https://www.digitale-sammlungen.de/en/view/bsb10594893?page=148"
+ },
+ "staatsanzeiger_1852_05_26": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Königlich Preußischer Staats-Anzeiger, 26. 5. 1852",
+  "popis": "Personální změny, provincie Slezsko, s. 6.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XGP2BMXPN6N7LSGT564WUPZTB3QEBKLR?query=Gillern&issuepage=6"
  }
 }

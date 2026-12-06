@@ -11272,5 +11272,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1733_sadska_hoffmann_jan_nemeckova_katerina": {
+  "boxes": [
+   [
+    0.02,
+    0.0,
+    0.99,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1738_hradistko_hoffmann_alzbeta_barbora": {
+  "boxes": [
+   [
+    0.16,
+    0.08,
+    0.99,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1741_hradistko_hoffmann_josef_tadeas": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.99,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

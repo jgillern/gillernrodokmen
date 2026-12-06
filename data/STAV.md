@@ -56,6 +56,7 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - Vratislav Na Písku, sv. Vojtěch, sv. Doroteá, rejstřík sňatků Dómu;
   - evangelické a posádkové knihy Vratislavi.
 - **Otevřené kroky (online):**
+  - T1-44 (Johanna jako dcera lesmistra Jana Hartmanna Hoffmanna – jeho služba od 1729, první sňatek, děti, úmrtí 1756; zbytky slezských oddavek 1745–1749; [zadání 1. kola](../zadani_lokalni_hoffmann_johanna_kolo1.md), č. 2178);
   - T1-16 (matrika pluku Daun 1741–1750, „Friedrich v. Giller“ 1745 – možná Maximiliánův bratr);
   - T1-6 a T1-7 (Stínava, Nisa, Prausnitz, Krnov);
   - T1-23, T1-24, T1-3b, T1-9, T1-10.

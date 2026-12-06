@@ -997,3 +997,19 @@ Znění řádku T1-33 před zápisem výsledku 2. kola zadání Kufstein (č. 20
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 |---|---|---|---|---|---|---|---|
 | T1-33 | **Rodina kandidátky Johanny Susanny.** Další výskyt rodného příjmení matky, původ otce doloženého ve Volově a Johannin vlastní doklad po březnu 1744. U císařského výběrčího cla Johanna Bernharda hledat zajištění vdovy a dědiců po 5. 2. 1741, pokračovat v nečtené části Hoffinanz pod místem a agendou. | 1 | otevřená | střední | FamilySearch, Hungaricana, AP Wrocław | – | Čteny mj. Vidnava O XI/1746–XI/1752, Łącznik O 1744–1750, Stínava Z s. 157–175, O s. 222–229, N s. 264–271, Innsbruck, Wilten, kartotéka Kollowrath. Kufstein O V/1744 – II/1748, rejstřík N pod K 1740–1749 a Z 1744 – I/1753 bez shody (č. 1807, 2027). Kapitán z lístku je [úsudek] hejtman baron Kottwiz: IV/1744 povýšen z poručíka Kollowratova pluku u tyrolského zemského praporu, 1745–1748 v Kufsteinu, X/1745 a IV/1747 – XI/1748 prozatímní velitel pevnosti; sňatek, Heiratskonsens ani manželka v HKR 1744–1750 nejsou (č. 2028–2031). Dál: HKR 1749–1760 pod Ko- (penze vdovy), HKR 1740–1743 (křestní jméno), HKR pod N, rodopisy Kottwitzů, Innsbruck O 1745–1749; slezský prvopis povolení; Bahl AOFF 26 s. 129–175; vdova po J. Baptistovi a převod na Weydingera 1747–1749. Katalog ÖStA bez Kufsteinu a Kollwitz (č. 1974). [Zadání Kufstein 2. kolo](../../../zadani_lokalni_kufstein_kapitan_kolo2.md) · [Výsledek Kufstein](../2026-12-05-kufstein-kapitan/README.md) · [Zpráva](../2026-12-04-stinava-johanna-kolowrat/README.md) · [průběh](historie.md#t1-33-průběh-do-5-12-2026-noc) |
+
+## T2-4 a T2-31 2. kolo průběh do 6. 12. 2026
+
+Znění řádku T2-4 před zápisem výsledku 2. kola zadání Bílčice a Medlice (č. 2047–2053):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T2-4 | Rodinné vazby 1646: Roudno sirotčí sn. 7–130, Kerhartice sirotčí, Medlice sirotčí sn. 93–153, Bílčice sign. 5933, starší vrstva před 1682 (pozůstalost Lorentze Bartsche nebo věno) – Hampel hotov (č. 1040) | 2 | nízká | velký | FamilySearch | Opus | rozpracováno. 1. kolo (č. 2004–2008): Bílčice W1–W92 a Medlice sn. 47–91 bez Christopha a věna Susanny. Medličtí Glierové 1633–1690 (Merten, Thomas, Paul) zapsáni, Lorentz Bartsch žil 7. 1. 1665, domněnka o Agnetě. Dál 2. kolo: Agneta (Medlice sn. 36–39, Bílčice W62–W67), Medlice sn. 6–26, 34, 107–153, Bílčice W159–W207. [Zadání 2. kola](../../../zadani_lokalni_bilcice_medlice_kolo2.md) · [Výsledek 1. kola](../2026-12-05-bilcice-medlice-leskovec/README.md) · [průběh](#t2-4-a-t2-31-průběh-do-5-12-2026-noc) |
+
+## T6-1 3. kolo průběh do 6. 12. 2026
+
+Znění řádku T6-1 před zápisem výsledku 3. kola zadání nezařazení (č. 2054–2058):
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T6-1 | **Zatím nezařazení – postupné pročišťování.** Skupina vzrostla z 5 osob (21. 11.) na 81 osob v 7 skupinách podle místa (č. 1976). Ověřit kandidáty na sloučení A–I a pravidla pro nové zápisy. | 6 | otevřená | střední | podle kandidáta | – | rozpracováno. Rozděleno do 7 skupin, 9 skrytých profilů zařazeno, kandidáti A–I sepsáni, nic nesloučeno (č. 1976–1977). 1. a 2. kolo zadání (č. 2015–2021): D – přečten křest 8. 8. 1786 Johanna Franze Leopolda, syna barona Johanna V. Gillera, vrchnosti v Kulmikau, a Cathariny; E – Wihanová svobodnou kmotrou v kladské posádce asi 1776, husar ze Stínavy je Bittner (vyřazen); H – rejstřík křtu Sophie Amalie 1798 se stejnými rodiči jako Sophie 1797; G a A/C – bez nového dokladu, místo pohřbu 1745 opraveno na Altwohlau. Vše dál otevřené. F a I: krok T6-7. B: čeká na Janovo rozhodnutí. A, C, D, E, G, H: [zadání 3. kola](../../../zadani_lokalni_nezarazeni_kolo3.md). [Úklid a kandidáti](../2026-12-05-nezarazeni-uklid/README.md) · [Výsledek 1. a 2. kola](../2026-12-05-nezarazeni-kolo1/README.md) · [průběh](#t6-1-průběh-do-5-12-2026-noc) |

@@ -2404,8 +2404,8 @@
   "cs": "Z Rettkau dne 30. května. Zdejší důstojný pan Johann Pusch, arcikněz, pokřtil novorozeného synka vysoce urozeného pana Franze Josepha, barona von Giller. Dostal jména Leopoldus Antonius Josephus Maria Nicolaus Nepomuceni Franciscus de Paula Maximianus. Matkou byla vysoce urozená hraběnka von Ostischau. Kmotry byli Josepha (?) svobodná paní von Giller, svobodný pán Carl Joseph von Giller a hrabě Antonius Paul von Bechda (?)."
  },
  "j_1772_glatz_wihan_marie_johanne_kmotra": {
-  "orig": "d. 23 d[it]o 7br [geb.] d. 21 d[it]o — Johane Mariane Thecla Louisa. Vater Franz Elsner (?) Comp. Feldscher (?) v. Germar, Mutter Regine Scholzin. Pathen: 1. Jgfr. Mariane Adolphin, 2. Jgfr. Marie Johane Wihanin, 3. … (?) Carl Krumbholz.",
-  "cs": "23. září, narozena 21. září: Johanna Mariana Thekla Louisa. Otec Franz Elsner (?), felčar (?) setniny von Germar, matka Regina Scholzová. Kmotři: 1. panna Mariana Adolphová, 2. panna Marie Johanna Wihanová, 3. … (?) Carl Krumbholz."
+  "orig": "d. 23 d[it]o 7br [geb.] d. 21 ejusd. (?) — Johane Mariane Thecla Louisa. Vater Franz Elsner, Comp. Major v. Germar, Mutter Regine Scholzin. Pathen: 1. Jgfr. Mariane Adolphin, 2. Jgfr. Marie Johane Wihanin, 3. Hr. (?) Carl Krumbholz.",
+  "cs": "23. září [1774], narozena 21. téhož měsíce – Johanna Mariana Thecla Louisa. Otec Franz Elsner, setnina majora von Germar, matka Regina Scholzová. Kmotři: 1. panna Mariana Adolphová, 2. panna Marie Johanna Wihanová, 3. pan (?) Carl Krumbholz."
  },
  "j_1788_glatz_giller_stehr_dimise": {
   "orig": "54. | 19ten 8br: [dim.] | Ignaz Schaar, Mou: C. H. Ob. v. Klingsporn, t. Fr. Barbara Gillerin, geb. Stehrin, des weyl. Ignaz Giller, gews. bauers zu Kieslingswaldau [zkratka].",
@@ -3234,5 +3234,9 @@
  "j_1760_hkr_kottwiz_obrist_tyrol": {
   "orig": "473. Kottwiz Obrister vom Tyrollerischen Regmt. meldet nebst überreichung des Haubtmanns Grafens Kokorzova Resignations reversi (?), dan des von dem Regmts Chirurgo außgestellten Attestati von des Fourier Schützens Martin Geißele ohndienstfähigkeit, daß er seiner Zeit über vorerwehnt sich erledigende Haubtmanns Stelle den gewöhnlichen Vorschlag wie auch des … cedirenden Capitain Lieutenants Erklärung (?), und … einen andern zweiten Fourier Schützen einsenden würde. [okraj vlevo:] Rep. Kokorzova 16 – 473; Geißele; Tyrollerischen Regiments Compagnie. [okraj vpravo:] Acta 16/… (?) Kokorzova Haubtm.",
   "cs": "Č. 473. Plukovník Kottwiz od tyrolského pluku předkládá rezignační revers hejtmana hraběte Kokořovy a atest plukovního chirurga o tom, že furýrský střelec Martin Geißele není schopen služby. Oznamuje, že k uprázdněnému místu hejtmana v pravý čas pošle obvyklý návrh, prohlášení odstupujícího kapitána-poručíka (?) a dalšího, druhého furýrského střelce. [Okraj:] Kokořova; Geißele; kompanie tyrolského pluku."
+ },
+ "j_1603_medlice_klier_thomas_svatba": {
+  "orig": "Des Veitt Hanels Weysenn. Im Jahr als man zählet nach unsers Herrn und Seligmachers Jesu Christi Geburth 1603 den 4. Tag des Jenners, welches war der Sonnabendt nach dem H. Neujahrstag (?), ist eine Christliche und ehrliche Eheberedung geschehen zwischen dem arbeitsamen Jun[g]gesellen (?) Thomas Klier, Georg Kliers Bawerns zur Sch[…]de (?) Sohn, an einem und Barbara Veitt Hanels weilandt auch Wirts (?) zur Medlicz nachgelassenen Witib, Neyhan (?) Dreßlers zur Herzogwalde Tochter, am andern Theil […] Darbey ihme sein Vatter Georg Klier verheischung gethan, nach seinem Vermögen ihm zum Anfang seiner Nahrung zur Hülffe zuzugeben 6 (?) [M]. Allergeschehen zur Medlicz im Jahr und Tag wie obstehet.",
+  "cs": "Sirotci Veita Hanela. Léta Páně 1603, 4. ledna, to byla sobota po Novém roce (?), byla uzavřena křesťanská a počestná svatební smlouva mezi pracovitým mládencem (?) Thomasem Klierem, synem Georga Kliera, sedláka v Sch…de (?), na jedné straně a Barbarou, pozůstalou vdovou po Veitu Hanelovi, bývalém hospodáři (?) v Medlicích, dcerou Neyhana (?) Dresslera z Lesů (Herzogwalde), na straně druhé […] Přitom mu jeho otec Georg Klier slíbil, že mu podle svých možností přidá na začátek hospodaření na pomoc 6 (?) [marek]. Stalo se v Medlicích roku a dne jako výše."
  }
 }

@@ -9507,5 +9507,23 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1603_medlice_klier_thomas_svatba": {
+  "boxes": [
+   [
+    0.01,
+    0.245,
+    0.99,
+    0.42
+   ],
+   [
+    0.01,
+    0.56,
+    0.99,
+    0.75
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

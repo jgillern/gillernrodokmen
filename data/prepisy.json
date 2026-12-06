@@ -3000,8 +3000,8 @@
   "cs": "V části pro ženicha jsou sloupce den narození a den úmrtí. U Karla Josefa von Gillern je v prvním „Gorkau 1745“. Protilehlá strana uvádí Antonii von Nerlich, letopočet 1761 a sňatek 26. dubna 1785. Písmeno N odkazuje na skupinu nevěst podle příjmení."
  },
  "n_1724_stinava_nerlich_johanna": {
-  "orig": "Anno 1724. Den 5. Jan[uarij] ist getaufft worden Johanna [Rosalia?] eine Tochter […] Herrn Johann Georg Nerlich des Raths allhier und Johanna [Rosina?] deren frau Mutter […] H: Joseph […] getaufft (?). Patrini […] Frau Ursula Barbara Petzoldin, Herrn Benedict Petzolds burgermeisters allhier geliebte Ehefrau, Frau Catharina Haußnerin, H: Caroli Haußners Pachter der Stadt Gütter geliebte Ehefrau, und Herr Valentin Scholtz Rathsherr allhier.",
-  "cs": "Dne 5. ledna byla pokřtěna Johanna [Rosalie?], dcera pana Johanna Georga Nerlicha, zdejšího radního, a její matky Johanny [Rosiny?]. V pasáži před kmotry se zmiňuje pan Joseph s nejasným příjmením, zřejmě ve spojení se slovesem pokřtít. Kmotři byli paní Ursula Barbara Petzoldová, milovaná manželka zdejšího purkmistra Benedicta Petzolda, paní Catharina Hausnerová, milovaná manželka Carla Hausnera, nájemce městských statků, a pan Valentin Scholtz, zdejší radní."
+  "orig": "Anno 1724. Den 5. Jan[uarij] ist getaufft worden Johanna Susanna eine Tochter tit. Herrn Johann Bernard (?) Nerlich des Raths allhier und d[er] Johanna Susanna dessen Frau Mutter. Ihro Hochwürden H. Joseph Hillebrand hat getaufft. Patrini tit. Frau Ursula Barbara Petzoldin, Herrn Benedict Petzolds Burgermeisters allhier geliebte Ehefrau, Frau Catharina Haußnerin, H. Caroli Haußners Pachter der Stadt Gütter geliebte Ehefrau, und Herr Valentin Scholtz Rathsherr allhier.",
+  "cs": "Roku 1724, 5. ledna, byla pokřtěna Johanna Susanna, dcera pana Johanna Bernharda (?) Nerlicha, člena zdejší rady, a matky Johanny Susanny. Křtil důstojný pan Joseph Hillebrand. Kmotři: paní Ursula Barbara Petzoldová, milovaná manželka zdejšího purkmistra Benedikta Petzolda, paní Catharina Hausnerová, milovaná manželka pana Carla Hausnera, nájemce městských statků, a pan Valentin Scholtz, zdejší radní."
  },
  "n_1788_jaschguettel_maria_ernestina_giller_1788": {
   "orig": "„den 4. october 1788. Ist aus dem dorfe Poll. Gandau […] Herrn Carl Baron v. Giller […] Antonia von Nerlichen, am 4 october früh um 6 Uhr […] Maria Ernestina Francisca Seraphica […]“",
@@ -3442,5 +3442,25 @@
  "z_1824_oberglogau_gillern_carl_fs_index": {
   "orig": "Carl Gillern | Männlich | 72 years | Burial | 14 Apr 1824 | Ober Glogau, Neustadt, Schlesien | Page 334 | father: Gillern",
   "cs": "Carl Gillern, muž, 72 let, pohřeb 14. 4. 1824, Ober-Glogau, okres Neustadt, Slezsko, s. 334; otec: Gillern"
+ },
+ "n_1725_stinava_nerlich_catharina_constantia": {
+  "orig": "Den 27. Juny haben Ihro Wohlehrwürden Herr Joseph Hillebrandt getaufft Catharinam Constantiam eine Tochter tit. tit. Herrn Johann Bernard Nerlich Rathsherrn allhier und Johanna Susanna dessen Ehefrauen, eine gebohrne Schw…tzin (?). Patrini tit. Frau Ursula Barbara Petzoldin H. Benedict Petzolds Burgermeister allhier geliebte Ehefrau, Frau Catharina Haußnerin Herrn Carl Haußners Pachter der Stadt Gütter Ehefrau, und Herr Valentin Scholtz Rathsherr allhier.",
+  "cs": "27. června pokřtil důstojný pan Joseph Hillebrandt Catharinu Constantii, dceru pana Johanna Bernharda Nerlicha, zdejšího radního, a Johanny Susanny, jeho manželky, rozené Schw…tzové (?). Kmotři: paní Ursula Barbara Petzoldová, manželka zdejšího purkmistra Benedikta Petzolda, paní Catharina Hausnerová, manželka pana Carla Hausnera, nájemce městských statků, a pan Valentin Scholtz, zdejší radní."
+ },
+ "z_1727_stinava_nerlich_catharina_constantia": {
+  "orig": "Den 23. Xbris wurde begraben Catharina Constantia eine Tochter Herrn Johann Bernard Nerlichs Rathsherrn allhier 2 Jahr 26 Wochen alt.",
+  "cs": "23. prosince byla pohřbena Catharina Constantia, dcera pana Johanna Bernharda Nerlicha, zdejšího radního, stará 2 roky a 26 týdnů."
+ },
+ "n_1736_stinava_nerlich_maria_francisca_kmotra": {
+  "orig": "Den 15. Octobr. haben Ihro Hochwürden Herr Johann Heinrich Rastner (?) getaufft Theresiam Hedwigem Augustinam eine Tochter Maximiliani Ch… (?) Cantoris allhier, und Maria Magdalena seiner Ehefrauen eine gebohrne Lindainerin (?). Patrini Jungfrau Maria Francisca Nerlichin tit. tit. Herrn …",
+  "cs": "15. října pokřtil důstojný pan Johann Heinrich Rastner (?) Theresii Hedwigu Augustinu, dceru Maximiliana Ch… (?), zdejšího kantora, a Marie Magdaleny, jeho manželky, rozené Lindainerové (?). Kmotři: slečna Maria Francisca Nerlichová, [dcera] pana …"
+ },
+ "n_1727_stinava_carolina_gillern_kmotra": {
+  "orig": "… Patrini die Wohlgebohrne gnädige Fräule Carolina v: Gillerin, des Wohlgebohrnen Herrn Herrn Johann Christoph v: Giller Herrn auf Schweibedau (?), und Rettkau wie auch Haubtmann des Preich[ischen] (?) … Fräule Tochter, Frau Catharina Haußnerin …",
+  "cs": "… Kmotři: urozená milostivá slečna Carolina von Gillern, dcera urozeného pana Johanna Christopha von Giller, pána na Schwebedowě (?) a Rettkau, jakož i hejtmana preichovského (?) [panství], paní Catharina Hausnerová …"
+ },
+ "n_1730_stinava_martha_gillern_kmotra": {
+  "orig": "Den 20. 8bris haben Ihro Wohlehrwürden H. Leopold Funck Administrator getaufft Mariam Annam Barbaram eine Tochter H. David Adlers (?) … und Maria Christina seiner Ehefrau, einer gebohrnen …in. Patrini tit. tit. Ihro Gnaden Frau Martha v: Gillerin Haubtmannin in Preichau etc: Frau Anna Susanna Bößlerin (?) H. Leopold Johann Bößlers (?) Mühlschreibers (?) allhier Ehefrau und H. Valentin Scholtz Rathsherr allhier.",
+  "cs": "20. října pokřtil důstojný pan Leopold Funck, administrátor, Marii Annu Barbaru, dceru pana Davida Adlera (?) … a Marie Christiny, jeho manželky. Kmotři: Její Milost paní Martha von Gillern, hejtmanová v Preichau atd., paní Anna Susanna Bößlerová (?), manželka zdejšího mlynářského písaře (?) Leopolda Johanna Bößlera (?), a pan Valentin Scholtz, zdejší radní."
  }
 }

@@ -8034,15 +8034,15 @@
   "pozn": "Sloupec má na snímku 8 záhlaví „Geburtstag“ a rejstřík v něm zapisuje i názvy obcí. Rok 1745 přesně odpovídá uváděnému věku 40 let při oddavkách a jeho výpočet z věku zůstává možný. Konkrétní Gorkau, skutečný rok narození a rodiče vyžadují prvopisy. V tomto řádku otec uveden není."
  },
  {
+  "klic": "n_1724_stinava_nerlich_johanna",
   "druh": "N",
   "datum": "5. 1. 1724",
-  "nazev": "Stínava: křest Johanny Nerlichové, dcery radního Johanna Georga",
-  "shrnuti": "Pokřtěna Johanna, dcera radního Johanna Georga Nerlicha a jeho manželky Johanny. Mezi kmotry jsou Ursula Barbara Petzoldová, Catharina Hausnerová, manželka Carla Hausnera, nájemce městských statků, a místní radní Valentin Scholtz.",
+  "nazev": "Stínava: křest Johanny Susanny Nerlichové, dcery radního Johanna Bernharda",
+  "shrnuti": "Pokřtěna Johanna Susanna, dcera radního Johanna Bernharda (?) Nerlicha a jeho manželky Johanny Susanny. Kmotry byli Ursula Barbara Petzoldová, manželka purkmistra Benedikta Petzolda, Catharina Hausnerová, manželka Carla Hausnera, nájemce městských statků, a radní Valentin Scholtz – tíž kmotři jako u Bernhardovy dcery Cathariny Constantie roku 1725.",
   "strana": "D 1492, s. 32, sn. 163, první zápis po záhlaví nového ročníku",
   "svazek": "steinau_d1492_8241028",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38N-D?lang=en&i=162",
-  "pozn": "Druhá jména matky a dcery zakrývá průsvit. Před kmotry zřejmě stojí formule o křtícím knězi, příjmení Josepha potřebuje čitelnější obraz. Kmotři propojují domácnost se stejným stínavským okruhem jako rodina Johanna Bernharda. Vztah obou Nerlichů a totožnost s Maximiliánovou manželkou zůstávají otevřené.",
-  "klic": "n_1724_stinava_nerlich_johanna"
+  "pozn": "Oprava 6. 12. 2026 (5. kolo T1-33): dřívější čtení „Johann Georg“ a „Johanna [Rosalia?]“ se nepotvrdilo. Pomocník četl zápis při plném zvětšení; jméno otce je rozmazané, ale končí na „-ard“ jako „Johann Bernard“ v pohřbech 1727 a 1728 (výřez ověřil Claude, detail K5-03b). Kmotři jsou totožní s křtem Cathariny Constantie 1725. Johann Georg Nerlich se ve stínavských křtech 1724–1736 a pohřbech 1727–1743 nevyskytuje."
  },
  {
   "klic": "n_1788_jaschguettel_maria_ernestina_giller_1788",
@@ -9257,5 +9257,60 @@
   "svazek": "fs_oberglogau_tote_1682_1825",
   "odkaz": "https://www.familysearch.org/ark:/61903/1:1:6ZMW-YP36",
   "pozn": "Jen index, snímky originálu (DGS 007769350, sn. 237) jsou zamčené. Index chybně uvádí oblast „East Prussia“. Druh události (pohřeb, ne úmrtí) a věk 72 se liší od dosavadního údaje (úmrtí 14. 4. 1824, 73 let)."
+ },
+ {
+  "klic": "n_1725_stinava_nerlich_catharina_constantia",
+  "druh": "N",
+  "datum": "27. 6. 1725",
+  "nazev": "Stínava: křest Cathariny Constantie Nerlichové",
+  "shrnuti": "Pokřtěna Catharina Constantia, dcera radního Johanna Bernharda Nerlicha a Johanny Susanny, rozené Schw…tzin (?). Kmotry byli Ursula Barbara Petzoldová, Catharina Hausnerová a radní Valentin Scholtz.",
+  "strana": "D 1492, s. 46, sn. 170",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/search/film/008241028?i=169",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Rodné příjmení matky je rozdělené přes řádek a nejisté (pomocník: Schweinitz (?); v zápisu 1728 čteno Schl[…]schin)."
+ },
+ {
+  "klic": "z_1727_stinava_nerlich_catharina_constantia",
+  "druh": "Z",
+  "datum": "23. 12. 1727",
+  "nazev": "Stínava: pohřeb Cathariny Constantie Nerlichové, 2 roky",
+  "shrnuti": "Pohřbena Catharina Constantia, dcera radního Johanna Bernharda Nerlicha, ve věku 2 let a 26 týdnů.",
+  "strana": "D 1492, s. 135, sn. 70",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/search/film/008241028?i=69",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Rok plyne z věku a z umístění na s. 135."
+ },
+ {
+  "klic": "n_1736_stinava_nerlich_maria_francisca_kmotra",
+  "druh": "N",
+  "datum": "15. 10. 1736",
+  "nazev": "Stínava: slečna Maria Francisca Nerlichová kmotrou (poslední doklad do 1736)",
+  "shrnuti": "Při křtu Theresie Hedwigy Augustiny, dcery zdejšího kantora Maximiliana Ch… (?) a Marie Magdaleny rozené Lindainerové (?), byla kmotrou slečna Maria Francisca Nerlichová. Je to její poslední doklad v prošlých křtech 1724–1736.",
+  "strana": "D 1492, s. 99, sn. 52",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/search/film/008241028?i=51",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Pokračování zápisu na s. 100 není ve výřezu. Maria Francisca byla kmotrou od roku 1729 (s. 60: „Herrn Johann Bernard Nerlich Rathsherrns und Königl. Zolleinnehmers geliebteste Tochter“)."
+ },
+ {
+  "klic": "n_1727_stinava_carolina_gillern_kmotra",
+  "druh": "N",
+  "datum": "23. 1. 1727",
+  "nazev": "Stínava: slečna Carolina von Gillern, dcera Johanna Christopha, pána na Schwebedowě a Rettkau, kmotrou",
+  "shrnuti": "Při křtu Marie Josephy, dcery Georga …, kmotrovala urozená slečna Carolina von Gillern, dcera urozeného pana Johanna Christopha von Giller, pána na Schwebedowě (?) a Rettkau a hejtmana panství Preichau (?), spolu s Catharinou Hausnerovou.",
+  "strana": "D 1492, s. 49, sn. 27",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/search/film/008241028?i=26",
+  "pozn": "Přečteno pomocníkem, výřez přečetl Claude: „Herrn auf Schweibedau (?), und Rettkau“ – pomocník četl „Schweinitz (?)/Schreibersdorf (?)“. Je to dosud nejstarší doklad Johanna Christopha jako pána na Rettkau (dříve až 1742)."
+ },
+ {
+  "klic": "n_1730_stinava_martha_gillern_kmotra",
+  "druh": "N",
+  "datum": "20. 10. 1730",
+  "nazev": "Stínava: paní Martha von Gillern, hejtmanová v Preichau, kmotrou",
+  "shrnuti": "Při křtu Marie Anny Barbary, dcery Davida Adlera (?), byla kmotrou „Ihro Gnaden Frau Martha v: Gillerin Haubtmannin in Preichau“, dále Anna Susanna Bößler (?), manželka mlynářského písaře Leopolda Johanna Bößlera (?), a radní Valentin Scholtz.",
+  "strana": "D 1492, s. 65, sn. 35",
+  "svazek": "steinau_d1492_8241028",
+  "odkaz": "https://www.familysearch.org/search/film/008241028?i=34",
+  "pozn": "Přečteno pomocníkem, výřez přečetl Claude: „Haubtmannin in Preichau“ (pomocník: „Hauptmannin (?)“). Martha je manželka Johanna Christopha, hejtmana v Preichau."
  }
 ]

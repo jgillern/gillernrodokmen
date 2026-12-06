@@ -1143,7 +1143,7 @@
   "otazky": [
     "Kde byl Maximilián (* 1719 Krehlau ve Slezsku) mezi lety 1736 a 1749 – kde se oženil s Johannou a kde se narodil syn Josef? Proč přešel ze Slezska do Čech (rakouská služba po válce o Slezsko 1740–1742?)",
     "Kdy a kde se narodil Josef z Gillernů? Nezávislý údaj je jen věk 52 let při úmrtí 1799 (narození asi 1744–1749); věk 48 při sňatku 1786 samostatný údaj není. Jeho matkou byla nejspíš Maximiliánova manželka Johanna.",
-    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? V žádném známém zápisu nemá rodné jméno ani „nata“ a rodiče dětí jsou psáni jen jako svobodní lidé – nejspíš nebyla šlechtična. Kandidátka Johanna Susanna Nerlichová ze Stínavy stojí jen na shodě křestního jména.",
+    "Kdo byla Maximiliánova manželka Johanna (* asi 1723, † 1782)? V žádném známém zápisu nemá rodné jméno ani „nata“ a rodiče dětí jsou psáni jen jako svobodní lidé – nejspíš nebyla šlechtična. Stínavská Johanna Susanna Nerlichová (* 1724) dostala roku 1744 lístek k sňatku s kapitánem Kottwitzem a jeho vdova byla roku 1766 rozená Nerlichová; [úsudek] Maximiliánovou manželkou tedy nebyla.",
     "Kdo byla matka Johanna Adama Nerlicha a odkud pocházela jeho manželka Maria Eleonora, dcera Christopha Maximiliana Heysigera (?), správce („Ambtman“) v „Brig“ – Břeh, nebo spíš ves Brieg u Hlohova? (Že Catharina Barbara Eleonora byla dcerou Johanna Adama Nerlicha, dokládá hlohovský dóm 15. 6. 1702.)",
     "Byl „Franz von Gillern“ († 1817 Malejovice, * asi 1747) synem Maximiliána a bratrem Josefa – třeba František Ludvík Alexandr (* 1753)?",
     "Byla matkou Christopha Heinricha Susanna Bartschová (* asi 1618, † 1681/82)? Že byl rychtářovým synem, je doloženo (1706); jako starší syn se narodil asi 1640 (1638–1642), tedy před rychtářovým druhým sňatkem – přímý zápis o matce ale chybí.",
@@ -2855,7 +2855,8 @@
       "Syn Christopha Heinricha von Giller; bratři Carl Heinrich (náš předek) a Franz Joseph.",
       "Hejtman (správce) biskupského panství Preichau (dnes Przychowa u Stínavy) – v matrice roku 1710 „Administrator Capitaneatus Preichaviensis“, později „Hauptmann allhier in Preichau“; pán na Schwebedowě ve svobodném stavovském panství Milicz (v matrikách Preichau čteno „Schwibendorf / Schreibendorf“), na Rettkau a od roku 1730 na Priedemostu u Hlohova. Úřad v Preichau zastával asi do roku 1742.",
       "Manželka Maria Martha. Děti pokřtěné v Preichau: Joseph Anton Leopold (6. 9. 1710), Maria Anna Friederica (narozena 12., pokřtěna 13. 4. 1718) a Maria Barbara Francisca (křest pravděpodobně 8. 9. 1721); dalšími dcerami byly Maria Carolina a Maria Ludovica, které v letech 1722–1725 v Preichau kmotrovaly.",
-      "Dne 22. 5. 1742 je při sňatku své dcery Marie Anny Fridericy s Johannem Carlem von Unruh uveden jako dědičný pán na Rettkau. Dne 7. 5. 1744 je jako první kmotr stejně označen při křtu jejich syna ve farní knize Schabenau.",
+      "Ve stínavské křestní matrice je 23. 1. 1727 při kmotrovství dcery Caroliny nazván „Herrn auf Schweibedau (?), und Rettkau“ a hejtmanem v Preichau – nejstarší dosud známý doklad, že držel Rettkau. Jeho manželka byla 20. 10. 1730 ve Stínavě kmotrou jako „Ihro Gnaden Frau Martha v: Gillerin Haubtmannin in Preichau“.",
+        "Dne 22. 5. 1742 je při sňatku své dcery Marie Anny Fridericy s Johannem Carlem von Unruh uveden jako dědičný pán na Rettkau. Dne 7. 5. 1744 je jako první kmotr stejně označen při křtu jejich syna ve farní knize Schabenau.",
       "Roku 1714 byl v Krehlau kmotrem synovce Carla Wilhelma Vita.",
       "4. 6. 1732 získal spolu s bratrancem Karlem Josefem český stav svobodných pánů. Obě jména a datum uvádí dobový repertář císařských písemností vratislavského vrchního úřadu.",
       "Rettkau zůstalo „rodovým sídlem“ – ještě roku 1792 se jeho vnučka, kanovnice Maria Josepha svobodná paní von Giller, psala „z dědova rodového sídla Rettkau“.",
@@ -2947,7 +2948,9 @@
       "j_1800_cerroni_giller_fol182r_a",
       "j_1800_cerroni_giller_fol182r_b",
       "o_1715_stinava_giller_scholtz",
-      "o_1724_stinava_reissner_hoffmann"
+      "o_1724_stinava_reissner_hoffmann",
+      "n_1727_stinava_carolina_gillern_kmotra",
+      "n_1730_stinava_martha_gillern_kmotra"
      ]
     },
     "joseph_anton": {
@@ -5036,12 +5039,13 @@
     },
     "maria_carolina_1722_2": {
       "jmeno": "Maria Carolina von Giller(n)",
-      "roky": "kmotra 1722 a 1724 Preichau",
+      "roky": "kmotra 1722 a 1724 Preichau, 1727 Stínava",
       "stav": "doc",
       "vazba": "Dcera Johanna Christopha von Giller (pozdějšího svobodného pána z Gillernů), hejtmana panství Preichau, a Marie Marthy – sestřenice našeho předka Maximiliána (* 1719); Johann Christoph byl nevlastní bratr Maximiliánova otce Carla Heinricha.",
       "fakta": [
         "14. 10. 1722 byla v Preichau (dnes Przychowa u Stínavy, Dolní Slezsko) kmotrou synovi Christiana Schöna (?), panského písaře; zapsána jako „urozená slečna Maria Carolina von Gillern, dcera urozeného rytíře a pana Johanna Christopha von Giller, hejtmana“.",
-        "6. 12. 1724 byla v Preichau kmotrou dcerce Anny Marie Schön (?) – jako „urozená slečna Maria Carolina von Giller, dcera zdejšího pana hejtmana“."
+        "6. 12. 1724 byla v Preichau kmotrou dcerce Anny Marie Schön (?) – jako „urozená slečna Maria Carolina von Giller, dcera zdejšího pana hejtmana“.",
+        "23. 1. 1727 byla ve Stínavě kmotrou jako „die Wohlgebohrne gnädige Fräule Carolina v: Gillerin“, dcera Johanna Christopha von Giller, pána na Schwebedowě (?) a Rettkau a hejtmana v Preichau."
       ],
       "vztahy": [
         {
@@ -5058,6 +5062,9 @@
           "nazev": "Matrika Preichau (kat. fara, dnes Przychowa u Stínavy), křty 1678–1744, FamilySearch film 8218293, snímek 434",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSGD-RNPR"
         }
+      ],
+      "zaznamy": [
+        "n_1727_stinava_carolina_gillern_kmotra"
       ]
     },
     "maria_anna_1718": {
@@ -5364,7 +5371,7 @@
      "jmeno": "Johann Bernhard Nerlich ze Stínavy",
      "roky": "† pohřben 5. 2. 1741 ve věku 59 let",
      "stav": "doc",
-     "vazba": "Otec Johanny Susanny Nerlichové ze Stínavy. Její totožnost s Maximiliánovou manželkou je otevřená.",
+     "vazba": "Otec Johanny Susanny Nerlichové ze Stínavy (* 1724), nevěsty kapitána Kottwitze z lístku 1744. [úsudek] Maximiliánovou manželkou nebyla.",
      "fakta": [
       "Při křtu syna Johanna Josefa Bernharda 19. 6. 1715 je mezi kmotry Maria Martha von Giller. Syn je pohřben 26. 6. téhož roku ve věku devíti dnů.",
       "Při křtu dcery Marie Johanny Marthy v září 1716 zastoupila Marii Marthu von Giller Ursula Barbara Petzoldová. Dívka byla pohřbena 23. 5. 1717 ve věku 35 týdnů. Je odlišná od Bernhardovy později doložené dcery Johanny Susanny.",
@@ -5380,7 +5387,8 @@
       "Při křtu dcery Charloty Juliany 17. 9. 1722 je uváděn jako radní a císařský výběrčí cla. Manželka je zapsána jako Johanna Susanna.",
       "Dne 15. 8. 1728 byla pokřtěna jeho dcera Josefa Rozálie. U matky Johanny Susanny je uvedeno rodné příjmení Schl[…]schin (?), jeho úplné čtení potřebuje další doklad.",
       "Josefa Rozálie byla pohřbena 18. 8. 1728 ve věku čtyř dnů. Otec byl pohřben ve Stínavě 5. 2. 1741 ve věku 59 let.",
-      "Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Otcem Johanny Nerlichové pokřtěné 5. 1. 1724 byl radní Johann Georg. Při jejím křtu stáli Valentin Scholtz, Ursula Barbara Petzoldová a Catharina Hausnerová. S osobami z téhož okruhu je v dalších zápisech doložen i Bernhard, například u Hausnerova dítěte v dubnu 1718.",
+      "Dne 5. 1. 1724 byla pokřtěna jeho dcera Johanna Susanna; kmotry byli Ursula Barbara Petzoldová, Catharina Hausnerová a radní Valentin Scholtz, tíž jako u dcery Cathariny Constantie (pokřtěna 27. 6. 1725, pohřbena 23. 12. 1727 ve věku 2 let a 26 týdnů). Svobodná Johanna uvedená při křtu 18. 3. 1744 je zapsána jako jeho pozůstalá dcera. Jiná Johanna Nerlichová ani radní Johann Georg Nerlich se ve stínavských křtech 1724–1736 a pohřbech 1727–1743 nevyskytují.",
+      "Dcera Maria Francisca byla ve Stínavě kmotrou v letech 1729–1736, roku 1729 jako „nejmilejší dcera“ radního a královského výběrčího cla; poslední doklad v prošlých křtech je z 15. 10. 1736. Dcera Anna Terezie kmotrovala v letech 1730–1736.",
       "Dcera Carolina Clara Constantia byla pokřtěna 1. 3. 1730 ve Stínavě. Její kmotrou byla Barbara, manželka radního Valentina Scholtze. Dne 27. 1. 1750 dostala povolení k oddavkám s Georgem Ludwigem Schirmeisterem v Lisse. V Gumbinnenu zemřela 13. 2. 1785 jako vdova Schirmeisterová, rozená Nerlichová.",
       "Dne 28. 6. 1747 Carolina kmotrovala ve Stínavě Carlu Josephovi Künzelovi (?). Je uvedena jako svobodná nejmladší dcera zesnulého radního Nerlicha. Spolukmotry byli Barbara, vdova po radním Scholtzovi, a stínavský měšťan a hrnčíř Johann Georg Fillerman (?), patrně jeden ze svědků Bergmannova sňatku z roku 1744.",
       "Rodokmen GEDBAS uvádí jako Carolinina syna Georga Carla Christiana Schirmeistera. V křtu jeho vlastního prvorozeného syna 15. 1. 1788 je Georg samostatně doložen jako asistenční rada u zemského kolegia v Marienwerderu, s manželkou Annou Charlottou von Meyerovou. Jeho rodiče zápis nejmenuje."
@@ -5393,6 +5401,9 @@
       "n_1718_stinava_nerlich_maria_francisca",
       "n_1718_stinava_hausner_ursula_maria",
       "n_1724_stinava_nerlich_johanna",
+      "n_1725_stinava_nerlich_catharina_constantia",
+      "z_1727_stinava_nerlich_catharina_constantia",
+      "n_1736_stinava_nerlich_maria_francisca_kmotra",
       "z_1722_stinava_nerlich_charlotta_juliana",
       "o_1742_stinava_ranzau_nerlich_anna_theresia",
       "n_1743_stinava_ranzau_alexander_ludwig_anton",
@@ -5419,7 +5430,7 @@
        "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H3ZN-J"
       },
       {
-       "nazev": "Stínava D 1492, s. 32, 5. 1. 1724 – Johanna, dcera Johanna Georga Nerlicha",
+       "nazev": "Stínava D 1492, s. 32, 5. 1. 1724 – Johanna Susanna, dcera Johanna Bernharda Nerlicha",
        "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38N-D?lang=en&i=162"
       },
       {
@@ -5449,7 +5460,7 @@
      "krest": "Johann Georg",
      "roky": "doložen nejpozději roku 1713, pravděpodobně už 1710",
      "stav": "doc",
-     "vazba": "Otec Johanna Bernharda Nerlicha ze Stínavy a děd kandidátky Johanny Susanny. Jeho vztah k hlohovským Nerlichům zůstává otevřený.",
+     "vazba": "Otec Johanna Bernharda Nerlicha ze Stínavy a děd Johanny Susanny Nerlichové (* 1724). Jeho vztah k hlohovským Nerlichům zůstává otevřený.",
      "fakta": [
       "Dne 19. 7. 1710 je mezi signatáři Volova při dohodě s karmelitány uveden Johann George Nerlich. Velmi pravděpodobně jde o stejnojmenného člena městské rady doloženého roku 1713. Spolu s ním figuruje notář Johann Maximilian Korntheÿer (?).",
       "Dne 24. 10. 1713 je ve Stínavě při sňatku syna Johanna Bernharda jmenován jako nejstarší radní v královském městě Volově.",

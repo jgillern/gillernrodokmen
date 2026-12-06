@@ -54,6 +54,8 @@ Nic z toho zatím není provedeno. Každý bod potřebuje doklad, nebo Janovo ro
 - **H:** rejstřík uvádí i Sophii Amalii Friedericke (* 21. 4. 1798) se stejnými rodiči jako Sophie Ernestine (1797). Pohřby a oddavky jsou zamčené.
 - **A a C:** pohřeb 27. 2. 1745 neuvádí manžela ani věk a místo je Altwohlau, ne Rettkau. Hochkirch je na FamilySearch zamčený.
 
+**Stav 6. 12. 2026 (č. 2087–2096):** **D zařazena** jako pravděpodobná dcera Johanna Christopha z Kulmikau na Janův pokyn ([výsledek 4. kola](../2026-12-06-nezarazeni-kolo4/README.md)). B: Jan považuje pravděpodobnost zatím za nízkou, zpřesňuje se v [5. kole](../../../zadani_lokalni_nezarazeni_kolo5.md). E: nalezený důstojník je Ernst Heinrich, kandidát zůstává otevřený. A, C, G a H otevřené. F a I: [4. kolo T6-7](../2026-12-06-rosnochau-joseph-kolo4/README.md).
+
 ## Pravidla pro další zápisy
 
 1. Novou osobu z místa, pro které skupina existuje, zařaď do této skupiny. Novou skupinu zakládej jen pro nové místo nebo rodinu, nadpis drž ve tvaru „Zatím nezařazení – místo, roky“.

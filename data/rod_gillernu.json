@@ -3096,7 +3096,8 @@
         "n_1793_jaschguettel_carl_giller_gandau_1793",
         "j_1792_jaschguettel_gillern_kmotra",
         "j_1786_gandau_larisch_soudni_vyzva",
-        "j_1794_gandau_gillern_prodej_danckelmann"
+        "j_1794_gandau_gillern_prodej_danckelmann",
+        "n_1790_gandau_pbl_gillern_nerlich"
       ]
     },
     "maria_ernestina_giller_1788": {
@@ -3133,7 +3134,8 @@
         "[úsudek] Možná je totožný s baronem Josephem von Gillern, poručíkem a rytířem, který se 30. 6. 1818 oženil v Rosnochau (Rozkochów u Głogówku) s Charlottou von Winkler. Jméno, titul a věk souhlasí a jeho otec zemřel roku 1824 v nedalekém Ober-Glogau. Přímý doklad chybí."
       ],
       "zaznamy": [
-        "n_1790_jaschguettel_joseph_antonius_giller_1790"
+        "n_1790_jaschguettel_joseph_antonius_giller_1790",
+        "n_1790_gandau_pbl_gillern_nerlich"
       ],
       "vztahy": [
         {
@@ -3278,6 +3280,7 @@
         "Pokřtěn 22. 1. 1730 v Krehlau jako Ernestus Henricus Sebastianus, syn Carla Heinricha von Giller, pána na Hammeru, a Cathariny Barbary Eleonory roz. Nerlichové.",
         "Od roku 1748 sloužil v pruské armádě (podle životopisů z let 1780 a 1789 vstoupil roku 1749 k pěšímu pluku Tauentzien, praporčíkem byl od září 1752). V bitvě u Torgavy (1760) stál proti rotě svého bratrance z druhého kolena Kristiána, který bojoval na rakouské straně.",
         "1773–1787 velel posádkovému granátnickému praporu č. 6 v Nise, 1787 se stal šéfem fyzilírského praporu č. 9 a 1789 šéfem pěšího pluku č. 16 v Královci a generálmajorem; rytíř řádu Pour le Mérite.",
+        "Pruská Stammliste z roku 1796 vede von Gillerna jako šéfa granátnického praporu č. 6 už od roku 1764, roku 1787 jako plukovníka a šéfa fysilírského praporu a v letech 1789–1792 jako šéfa pěšího pluku č. 16. Rok 1764 se liší od roku 1773 v životopisech.",
         "Roku 1767 se oženil s Annou Dorotheou von Arndt; jediná dcera Amalie (1774–1792).",
         "Roku 1792 odešel na odpočinek a 13. 6. téhož roku zemřel v Královci.",
         "Závěť Karla z Rache, hlohovského advokáta, ze 4. 10. 1777 (vyhlášena 20. 10. 1777; Archiwum Państwowe w Zielonej Górze, fara sv. Mikuláše v Hlohově, spis 89/92/0/1.3/121, sn. 17–18) ho jmenuje mezi dětmi Cathariny Barbary roz. Nerlichové jako „den Königl. Preuß. Major und Chef eines Grenadier-Bataillons zu Neiße Herrn Ernst von Giller“."
@@ -3323,7 +3326,8 @@
       ],
       "zaznamy": [
         "j_1777_hlohov_zavet_rache",
-        "j_1778_kladskych_gillern_granatnicky_prapor"
+        "j_1778_kladskych_gillern_granatnicky_prapor",
+        "j_1796_stammliste_gillern_granatnici_ir16"
       ]
     },
     "jan_bedrich": {
@@ -7142,15 +7146,33 @@
       "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
       "roky": "asi červen 1790 – † 3. 11. 1793",
       "stav": "doc",
-      "vazba": "Nejmladší dcera barona von Gillern z Kulmikau. Pravděpodobným otcem je baron Johann (Christoph), roku 1786 vrchnost v Kulmikau s manželkou Catharinou. Přímý doklad o jejích rodičích chybí.",
+      "vazba": "Nejmladší dcera barona von Gillern z Kulmikau. Pravděpodobně dcera Johanna Christopha svobodného pána von Giller, držitele Kulmikau 1785–1804, a jeho manželky Cathariny rozené von Gillern. Přímý doklad o jejích rodičích chybí; zařazena jako pravděpodobná dcera na Janův pokyn (6. 12. 2026).",
       "fakta": [
         "Dobový tisk uvádí čtyři křestní jména a věk 3 roky a 5 měsíců. Jméno matky a místo narození v oznámení chybějí.",
         "Roku 1786 je vrchností v Kulmikau „Freyherr Johann V: Giller“ s manželkou Catharinou, rodiči Johanna Franze Leopolda (křest ve Stínavě 8. 8. 1786).",
+        "Kulmikau drželi Gillernové od roku 1785 do roku 1810. Roku 1810 převzala statek z pozůstalosti po otci „Johann Baron v. Gillern“ jeho dcera Haynová. Jiná rodina barona von Gillern na Kulmikau v této době doložena není [úsudek].",
+        "Catharina svobodná paní von Gillern rozená von Gillern na Kulmikau zemřela 15. 3. 1803 a zanechala manžela a dvě děti. [úsudek] Johanne Augustine zemřela už roku 1793, do počtu dětí roku 1803 tedy nepatří.",
         "Její křest (asi červen 1790) ani pohřeb (1793) zatím doloženy nejsou."
       ],
       "zaznamy": [
         "z_1793_kulmikau_gillern_johanne_augustine",
-        "n_1786_kulmikau_giller_johann_franz_leopold"
+        "n_1786_kulmikau_giller_johann_franz_leopold",
+        "j_1810_kulmikau_hayn_prevzeti",
+        "z_1803_kulmikau_gillern_catharina_pomnik"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný otec",
+          "profil": "johann_christoph_kulmikau"
+        },
+        {
+          "vztah": "pravděpodobná sestra",
+          "profil": "giller_hayn_lehnice"
+        },
+        {
+          "vztah": "pravděpodobný bratr",
+          "profil": "leopold_kulmikau"
+        }
       ]
     },
     "johann_christoph_kulmikau": {
@@ -7165,7 +7187,10 @@
         "Do téže domácnosti v Rettkau patří křty Marie Barbory roku 1750, Carla Josepha roku 1751, Ernsta Wilhelma roku 1753 a Leopolda Antonia roku 1754. Kmotrovství Karla Josefa a jeho manželky rozené Fellner je doložené roku 1753. Ve třech křtech je otec výslovně Franz Joseph.",
         "V Rettkau byl 5. 6. 1752 pokřtěn Johann Christoph Joseph Maria Ernestus Nepomucenus Nicolaus Bonifacius Antonius, syn barona Josepha von Giller a Franciscy rozené von Ostischau. Jméno, datum a rodové sídlo dobře odpovídají žákovi v Lehnici a věku držitele Kulmikau při úmrtí roku 1804. Ztotožnění je velmi pravděpodobné.",
         "Lehnická rytířská akademie eviduje v letech 1766–1769 čtrnáctiletého katolíka „Joh. Frh. v. Giller“ z „Gretgau“ v Hlohovském knížectví. Uvádí Kleistův husarský pluk č. 1. Pravděpodobně jde o Rettkau a křtěnce z roku 1752.",
-        "V listopadu 1793 zemřela nejmladší dcera barona von Gillern z Kulmikau, Johanne Augustine Barbara Caroline. Otcova křestní jména chybějí. Je možné, že byla dcerou Johanna Christopha.",
+        "V listopadu 1793 zemřela nejmladší dcera barona von Gillern z Kulmikau, Johanne Augustine Barbara Caroline. Otcova křestní jména chybějí. Pravděpodobně byla dcerou Johanna Christopha (zařazeno na Janův pokyn 6. 12. 2026).",
+        "Manželka: Catharina svobodná paní von Gillern rozená von Gillern na Kulmikau zemřela 15. 3. 1803 ve věku necelých 48½ let (narozena asi na podzim 1754). Pamětní text podepsala její sestra F. von Manstein rozená von Gillern a uvádí, že Catharina zanechala manžela, dvě děti a dva sourozence. [úsudek] Jde o Catharinu z křtu 1786, manželku barona Johanna. Z které větve Gillernů pocházela, zatím není známo.",
+        "Tisk uvádí narození dětí baronky von Giller na Kulmikau: Johann Franz Leopold 6. 8. 1786 a Christian Ludwig Antonius 8. 4. 1792. [úsudek] Christian Ludwig roku 1803 už nežil, protože tehdy žily jen dvě děti.",
+        "Roku 1810 převzala Kulmikau, který „držel zesnulý Johann baron von Gillern“, z otcovské pozůstalosti jeho dcera, paní doktorová Haynová v Lehnici, za 30 500 tolarů. Zpráva tak přímo dokládá, že Haynová byla dcerou barona Johanna z Kulmikau.",
         "V roce 1785 získal Kulmikau od zemského rady von Unruha svobodný pán von Gillern. Zimmermann neuvádí křestní jméno kupce.",
         "Johann Christoph byl v červnu 1804 podle dobového oznámení dědičným pánem na Kulmikau a zemřel v Lehnici ve věku 52 let a jednoho měsíce.",
         "Rejstřík v hrabství Kladsko uvádí roku 1778 stejnojmenného barona s Johannou Wihanin. Křest jejich dítěte je konkrétní stopa k možnému dřívějšímu působišti. Roku 1786 se manželka barona z Kulmikau jmenuje Catharina – jde tedy buď o dva různé muže, nebo o druhé manželství.",
@@ -7193,16 +7218,28 @@
         "n_1754_rettkau_giller_leopold_antonius",
         "n_1790_jaschguettel_joseph_antonius_giller_1790",
         "n_1793_jaschguettel_carl_giller_gandau_1793",
-        "n_1786_kulmikau_giller_johann_franz_leopold"
+        "n_1786_kulmikau_giller_johann_franz_leopold",
+        "z_1803_kulmikau_gillern_catharina_pomnik",
+        "j_1810_kulmikau_hayn_prevzeti",
+        "n_1786_kulmikau_pbl_joh_franz_leopold",
+        "n_1792_kulmikau_gillern_christian_ludwig"
       ],
       "vztahy": [
+        {
+          "vztah": "manželka",
+          "text": "Catharina rozená von Gillern († 15. 3. 1803)"
+        },
         {
           "vztah": "velmi pravděpodobný otec",
           "profil": "franz_joseph_rettkau_osteschau"
         },
         {
-          "vztah": "velmi pravděpodobná dcera",
+          "vztah": "dcera (zpráva 1810)",
           "profil": "giller_hayn_lehnice"
+        },
+        {
+          "vztah": "pravděpodobná dcera",
+          "profil": "johanne_augustine_kulmikau"
         },
         {
           "vztah": "velmi pravděpodobný syn",
@@ -7244,6 +7281,7 @@
         "Oznamuje se předčasné zplnoletnění Leopolda roku 1809. Starší Leopold z lehnické akademie měl 21 let už roku 1775 a představuje samostatnou osobu.",
         "Druhý tisk ročenky z roku 1806 uvádí barona von Gillern jako korneta kyrysníků Gensdarmes v Berlíně. Rukopis roku 1808 vede podporučíka Gillerna u braniborských kyrysníků a jmenuje jeho předchozí útvar Gensdarmes. [úsudek] V souvislosti se jmenovitým dokladem z roku 1809 jde velmi pravděpodobně o Leopolda z Kulmikau.",
         "V prosinci 1809 uveden jako poručík 1. braniborského kyrysnického pluku a jako pozůstalý po baronovi z Kulmikau.",
+        "Slezský měsíčník ohlásil v září 1786 narození syna Johanna Franze Leopolda paní baronce von Giller na Kulmikau 6. 8. 1786. Berlínské noviny 3. 5. 1806 uvádějí povýšení fahnenjunkera von Gillern na korneta u pluku Gensd’armes. [úsudek] Jde pravděpodobně o Leopolda; křestní jméno zpráva z roku 1806 neuvádí.",
         "Rejstřík důstojníků 7. kyrysnického pluku uvádí Leopolda (1786–1846), majora z Michelsdorfu. Seznamy tohoto pluku mají Gillernova rytmistra ve službě v letech 1828–1829 a se shodnou funkcí majora až v ročence 1830. [úsudek] Pokud je to Leopold, lehnický kmotr z října 1828 byl spíše jiným Gillernem. Totožnost s majorem z Peiswitz zůstává otevřená.",
         "Dne 8. 8. 1786 byl ve Stínavě pokřtěn Johann Franz Leopold, syn „Freyherrn Johann V: Giller“, vrchnosti v Kulmikau, a jeho choti Cathariny, narozený 6. 8. 1786. [úsudek] Rok narození odpovídá Leopoldovi (1786–1846) z rejstříku důstojníků 7. kyrysnického pluku i předčasnému zplnoletnění roku 1809. Plné jméno Franz Leopold nese major ve výslužbě von Gillern z Peiswitz, jehož závěť z roku 1835 je známa jen z katalogu (Státní archiv ve Vratislavi, pobočka Lehnice, 85/309/0/18/12705). Podle dobového tisku (čtení zatím nejisté) zemřel roku 1835 v Lehnici major ve výslužbě svobodný pán von Gillern ve věku 87 let. Pokud by šlo o pisatele závěti, byl by Franz Leopold z Peiswitz jiný, starší muž."
       ],
@@ -7261,7 +7299,9 @@
         "j_1806_berlin_gillern_kornet",
         "j_1808_brandenburg_gillern_kyrysnik",
         "j_1828_halberstadt_gillern_7_kyrysnicky_pluk",
-        "n_1786_kulmikau_giller_johann_franz_leopold"
+        "n_1786_kulmikau_giller_johann_franz_leopold",
+        "n_1786_kulmikau_pbl_joh_franz_leopold",
+        "j_1806_bn_gillern_kornet_gensdarmes"
       ],
       "vztahy": [
         {
@@ -7278,24 +7318,26 @@
       "jmeno": "Auguste von Gillern, provdaná Haynová",
       "roky": "× 28. 5. 1804 Kulmikau",
       "stav": "doc",
-      "vazba": "Sestra Leopolda von Gillern. Velmi pravděpodobně dcera Johanna Christopha, dědičného pána na Kulmikau.",
+      "vazba": "Sestra Leopolda von Gillern. Dcera barona Johanna von Gillern, držitele Kulmikau (zpráva 1810); ten je podle oznámení z roku 1804 Johann Christoph.",
       "fakta": [
         "Dne 28. 5. 1804 se v Kulmikau provdala za lékaře a veřejného porodníka Hayna z Lehnice. Oznámení ji uvádí jménem Auguste a označuje za dceru zdejšího barona. Otcovo křestní jméno chybí a podoba příjmení čeká na kontrolu obrazu.",
         "Podle úmrtního oznámení zemřel necelý měsíc po svatbě Johann Christoph von Gillern, dědičný pán na témže Kulmikau. Rok 1809 dokládá paní von Hayn v Lehnici jako Leopoldovu sestru a oba jako pozůstalé po zesnulém baronovi z Kulmikau.",
         "Dne 7. 11. 1805 se manželce lékaře Hayna, rozené von Gillern, v Lehnici narodila dcera Constantie Emma Cäsarea Augusta.",
-        "Dne 4. 12. 1823 zemřel v Lehnici lékař Hayn, 48 let. Jeho ztotožnění s Augustiným mužem podporuje město, příjmení a povolání. Křestní jméno ženicha dosud neznáme."
+        "Dne 4. 12. 1823 zemřel v Lehnici lékař Hayn, 48 let. Jeho ztotožnění s Augustiným mužem podporuje město, příjmení a povolání. Křestní jméno ženicha dosud neznáme.",
+        "Roku 1810 převzala jako „paní doktorová Haynová v Lehnici“ statek Kulmikau, který držel její zesnulý otec Johann baron von Gillern, z otcovské pozůstalosti za 30 500 tolarů."
       ],
       "zaznamy": [
         "o_1804_kulmikau_gillern_auguste_hayn",
         "z_1804_liegnitz_giller_johann_christoph",
         "n_1805_liegnitz_hayn_constancie_emma",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
-        "z_1823_liegnitz_hayn_lekar"
+        "z_1823_liegnitz_hayn_lekar",
+        "j_1810_kulmikau_hayn_prevzeti"
       ],
       "krest": "Auguste",
       "vztahy": [
         {
-          "vztah": "velmi pravděpodobný otec",
+          "vztah": "otec (zpráva 1810)",
           "profil": "johann_christoph_kulmikau"
         },
         {
@@ -8577,7 +8619,10 @@
         "[úsudek] Ročenka pruské armády 1821 (s. 96) uvádí podporučíka barona von Gillern u 1. a 2. oddílu střelců ve Vratislavi. Pravděpodobně jde o téhož důstojníka jako pobočník 2. oddílu střelců v ročence 1826. Už ročenka 1820 vede barona von Gillern jako podporučíka 1. slezského praporu střelců ve Vratislavi.",
         "[úsudek] Úmrtní oznámení Antonie von Gillern rozené von Nerlich (Horní Hlohov, 20. 10. 1830) podepsal její syn „Baron von Gillern, Lieut. und Adjutant der 2ten Schützen-Abtheilung“, tedy důstojník ve stejné funkci jako pobočník z roku 1826. Pokud jde o Dominika, byl synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich. Křestní jméno oznámení neuvádí.",
         "[úsudek] Souvislá řada ročenek ukazuje u vratislavských střelců téhož barona von Gillern: 1822 podporučík 1. oddílu, 1825, 1827, 1828 a 1829 podporučík a pobočník 2. oddílu, 1833 už bez funkce pobočníka. 18. 6. 1833 byl podporučík v. Gillern od 1. a 2. oddílu střelců povýšen na premiérporučíka. Už 6. 3. 1817 byl poddůstojník v. Gillern u 1. slezského praporu střelců povýšen na praporčíka; zda jde o téhož muže, není doloženo. Křestní jméno žádný z těchto dokladů neuvádí.",
-        "Dobové životopisy Huga Krügera (Ledebur 1861, ADB 1883, Eisenberg 1903) uvádějí jen, že byl synem podplukovníka, pruského, případně vysokého pruského důstojníka. Jméno otce ani matky neuvádějí. Dominik podplukovníkem byl, jméno Dominik a matku Henriettu Krügerovou ale uvádí jen německá Wikipedie bez pramene."
+        "Dobové životopisy Huga Krügera (Ledebur 1861, ADB 1883, Eisenberg 1903) uvádějí jen, že byl synem podplukovníka, pruského, případně vysokého pruského důstojníka. Jméno otce ani matky neuvádějí. Dominik podplukovníkem byl, jméno Dominik a matku Henriettu Krügerovou ale uvádí jen německá Wikipedie bez pramene.",
+        "Vojenský týdeník doplňuje kariéru barona von Gillern: 5. 3. 1842 premiérporučík 1. oddílu střelců povýšen na nadpočetného kapitána; 11. 12. 1847 kapitán 6. oddílu jmenován velitelem 8. oddílu myslivců; 11. 11. 1854 propuštěn jako podplukovník a velitel 6. praporu myslivců s uniformou 8. praporu a s penzí. Křestní jméno ani jedna zpráva neuvádí.",
+        "[úsudek] 14. 8. 1864 zemřel v Berlíně (Friedrichstraße 35) podplukovník ve výslužbě svobodný pán von Gillern, rytíř několika řádů, v nedovršeném 66. roce věku. Zanechal manželku, děti, vnoučata a aspoň jednoho sourozence. Hodnost odpovídá veliteli propuštěnému roku 1854. Pokud jde o téhož muže, narodil se asi 1798/1799, tedy o pět let později než nejmladší známé dítě Carla Josepha a Antonie (Carl 1793). Na 1. 3. 1871 ohlásily berlínské noviny úmrtí ovdovělé paní podplukovníkové von Gillern.",
+        "[úsudek] Pokud byl poddůstojník povýšený 6. 3. 1817 na praporčíka týž muž, bylo mu tehdy asi 18 let, což odpovídá narození 1798/1799."
       ],
       "zdroje": [
         {
@@ -8600,7 +8645,12 @@
         "j_1852_wetzlar_gillern_major",
         "j_1853_breslau_gillern_major",
         "j_1853_wetzlar_gillern_preveleni",
-        "j_1855_breslau_gillern_penze"
+        "j_1855_breslau_gillern_penze",
+        "j_1842_mwb_gillern_kapitan",
+        "j_1847_mwb_gillern_velitel_8_jager",
+        "j_1854_mwb_gillern_odchod",
+        "z_1864_berlin_gillern_podplukovnik",
+        "z_1871_berlin_gillern_vdova_podplukovnika"
       ],
       "vztahy": [
         {
@@ -9579,7 +9629,9 @@
       "fakta": [
         "Ledeburův slovník berlínských hudebníků (1861, s. 301): „Krüger (Hugo) (Freiherr v. Gillern), Tenorist bei der K. Oper zu Berlin. Geb. den 11. Januar 1829 zu Breslau, Sohn eines Oberst-Lieutenants“. Eisenberg (1903) píše, že otec, pruský důstojník, mu nedovolil vystupovat pod rodovým jménem; ADB (1883) jej označuje za syna vysokého pruského důstojníka.",
         "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Katalog drážďanských dvorních divadelních spisů z roku 1856 jej uvádí jako „Freiherr von Gillern, genannt Krüger, Sänger“, folia 107–112, 222a a 290–292.",
-        "Roku 1862 se podle životopisu oženil s Annou von Zimmermann. Životopisy jmenují dceru Evu, provdanou za malíře Friedricha Wachenhusena."
+        "Roku 1862 se podle životopisu oženil s Annou von Zimmermann. Životopisy jmenují dceru Evu, provdanou za malíře Friedricha Wachenhusena.",
+        "13. 3. 1859 oznámil berlínský majitel slévárny A. F. Lehmann zasnoubení své druhé dcery Clary s „Hugo Bar. von Gillern gen. Krüger“, v září 1859 zasnoubení zrušil. Rodiče ženicha oznámení nejmenuje.",
+        "Berlínská National-Zeitung 22. 11. 1871 ohlásila, že „předevčírem večer“ zemřel dvorní operní pěvec Krüger (svobodný pán Hugo von Gillern). Podle data vydání by to byl 20. 11., životopisy uvádějí 19. 11. 1871."
       ],
       "zdroje": [
         {
@@ -9592,7 +9644,10 @@
         }
       ],
       "zaznamy": [
-        "j_1861_ledebur_krueger_hugo"
+        "j_1861_ledebur_krueger_hugo",
+        "j_1859_berlin_kruger_lehmann_zasnuby",
+        "j_1859_berlin_kruger_lehmann_zruseni",
+        "z_1871_berlin_kruger_hugo_tisk"
       ],
       "vztahy": [
         {
@@ -11246,8 +11301,9 @@
                 "stav": "doc",
                 "vazba": "prob",
                 "roky": "křest pravděpodobně 5. 6. 1752 Hochkirch – † 26. 6. 1804 Lehnice",
-                "pozn": "Dědičný pán na Kulmikau, velmi pravděpodobně zdejší křtěnec z Rettkau. Jeho děti určují zprávy z let 1804 a 1809.",
+                "pozn": "Dědičný pán na Kulmikau, velmi pravděpodobně zdejší křtěnec z Rettkau. Jeho děti určují zprávy z let 1804, 1809 a 1810.",
                 "profil": "johann_christoph_kulmikau",
+                "manzel": "× Catharina rozená von Gillern († 15. 3. 1803)",
                 "deti": [
                   {
                     "jmeno": "Leopold svobodný pán von Gillern",
@@ -11259,10 +11315,18 @@
                   {
                     "jmeno": "Auguste von Gillern, provdaná Haynová",
                     "stav": "doc",
-                    "vazba": "prob",
+                    "vazba": "doc",
                     "roky": "× 28. 5. 1804 Kulmikau",
                     "profil": "giller_hayn_lehnice",
                     "manzel": "lékař Hayn z Lehnice"
+                  },
+                  {
+                    "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
+                    "roky": "asi červen 1790 – † 3. 11. 1793",
+                    "stav": "doc",
+                    "vazba": "prob",
+                    "profil": "johanne_augustine_kulmikau",
+                    "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Zařazena jako pravděpodobná dcera Johanna Christopha na Janův pokyn (6. 12. 2026)."
                   }
                 ]
               },
@@ -11288,13 +11352,6 @@
             "roky": "křest 29. 3. 1739 Rettkau – † 17. 8. 1810 Třebnice",
             "pozn": "Poslední abatyše cisterciaček v Třebnici. Dcera mladšího barona Josepha von Güller a Marie Antonie von Rüffer.",
             "profil": "dominika_rettkau"
-          },
-          {
-            "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
-            "roky": "asi červen 1790 – † 3. 11. 1793",
-            "stav": "doc",
-            "profil": "johanne_augustine_kulmikau",
-            "pozn": "Nejmladší dcera barona von Gillern z Kulmikau. Pravděpodobný otec je baron Johann (Christoph), roku 1786 vrchnost v Kulmikau s manželkou Catharinou."
           },
           {
             "jmeno": "Baron Johann Christoph Giller (hrabství Kladsko)",

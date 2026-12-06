@@ -144,3 +144,6 @@ Soubor má v repozitáři smíšené odsazení (začátek 2 mezery, novější �
 
 ## 5. 12. 2026 noc – SLUB: snímky jdou stáhnout přes OAI a METS
 Prohlížeč sachsen.digital má ochranu Anubis, ale rozhraní OAI (`https://sachsen.digital/oai?verb=GetRecord&metadataPrefix=mets&identifier=oai:de:slub-dresden:db:id-<id>`) a soubory `https://digital.slub-dresden.de/data/kitodo/<ppn>/<ppn>_tif/jpegs/<NNNNNNNN>.tif.original.jpg` odpověděly přes `slusne.py curl` bez výzvy (robots.txt pro `*`: povoleno, Crawl-delay 6). Stačilo to na jeden snímek pro výřez (č. 2003). Nadřazený METS řady (`…/SchlInodd_<id>/SchlInodd_<id>_mets.xml`) vypíše všechny ročníky. Návrh: do skillu přidat SLUB jako „OAI ano, prohlížeč ne“ s prodlevou 6–7 s; dřívější poznámku „SLUB nejde číst“ upřesnit.
+
+## 6. 12. 2026 – šablona zadání pro pomocníky: žádné „jen pokud zbude čas“
+Jan opakovaně: pomocníkům čas neomezujeme, takže formulace „jen pokud zbude čas“ / „když zbude čas“ nedává smysl. Návrh pro skill: v šabloně zadání tuto formulaci zakázat; Claude rozhodne, zda úkol zařadit jako běžný bod v pořadí, nebo ho vynechat.

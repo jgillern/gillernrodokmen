@@ -37,7 +37,7 @@ Pravidla:
    a. rejstříky **1744 R (kniha 777), 1745 E (786) a 1745 R (793)**, rubriky **Co** (Copulation, Consens) a **Li** (Licenz), heslo Kottwitz/Kollwiz;
    b. rejstřík **1764** pod **W** (Wittib, Witwen) a **P** (Pension) – vdova Kottwitzová.
    Každé heslo otevři v protokolu a přepiš.
-5. **Jen pokud zbude čas – Volov (Wohlau):** ve FamilySearch katalogu najdi katolické knihy Wohlau (Wołów) 1720–1750. Zapiš DGS a dostupnost. Pokud jsou online, hledej Johannu Nerlichovou (sňatek, kmotrovství) a Johanna Georga Nerlicha.
+5. **Volov (Wohlau):** ve FamilySearch katalogu najdi katolické knihy Wohlau (Wołów) 1720–1750. Zapiš DGS a dostupnost. Pokud jsou online, hledej Johannu Nerlichovou (sňatek, kmotrovství) a Johanna Georga Nerlicha.
 
 ## Pravidla výstupu
 - Výsledky zapiš do repozitáře podle `pokyny_zapis_zjisteni.md` (vlastní složka kola v `data/badani/`, deník, plán T1-33). Pokud do repozitáře zapisovat nemůžeš, ulož výstup do nového souboru `Kufstein_kapitan_kolo5.md` a výřezy do složky `Kufstein_kapitan_kolo5_snimky` (ZIP, nejvýš 30 MB) a pošli je Janovi.

@@ -19,7 +19,7 @@ Pozor: složka [6. kola](../2026-12-06-kufstein-kapitan-kolo6/README.md) obsahuj
 ## Jak to pomáhá
 
 - **Pro Maximiliánovu Johannu (téma 1):** Johanna Susanna Nerlichová ze Stínavy je v letech 1746–1749 přímo doložena jako manželka barona Kottwitze, žila s ním v Kufsteinu, a jeho vdova rozená Nerlichová žádala roku 1766 o penzi. Maximiliánova Johanna přitom rodila v Čechách od roku 1750. **Stínavská kandidátka je tím vyloučena doklady, ne už jen úsudkem.** Domněnka, že Maximiliánova manželka pocházela ze stínavských Nerlichů, příbuzných jeho matky (č. 1807), padá; původ Johanny je třeba hledat jinde – nejbližší stopou je okruh poděbradského lesmistra Hoffmanna (krok T1-44).
-- **Cíl kroku T1-33 je splněn.** Podle pravidel Claude krok neuzavírá; **uzavření čeká na Janův pokyn.** Další online cesty k samotnému sňatku Kottwitze (nepotřebné pro otázku Johanny) jsou níže.
+- **Původ Maximiliánovy Johanny tím zjištěn není** – vyloučena je jen jedna kandidátka a otázka zůstává otevřená. [úsudek] Další kola ke Kottwitzově svatbě Claude neplánuje, protože k původu Johanny nevedou (č. 2185); úsilí jde na krok T1-44 (lesmistr Hoffmann) a další stopy tématu 1.
 - **Oprava v datech:** u osoby 257 (Johanna) byl zastaralý text o „dvou Johannách Nerlichových“ (dřívější čtení „Johann Georg“, opravené v 5. kole). Text je přepsán podle dokladů.
 
 ## Nové doklady zapsané do dat
@@ -48,7 +48,7 @@ Svazek `matriken_tirol_kufstein_tb3`. Profil Johanna Bernharda Nerlicha: nový f
 
 ## Co zbývá a další online cesty
 
-Pro otázku Maximiliánovy Johanny už nic dalšího není potřeba. Pokud Jan krok neuzavře, zbývají tyto online cesty k samotnému sňatku a rodině Kottwitze:
+Pro otázku Maximiliánovy Johanny už nic dalšího není potřeba. Pro úplnost – online cesty k samotnému sňatku a rodině Kottwitze (pro Johannu nepotřebné, zatím neplánované):
 1. Kufstein oddavky TR 2 po III/1748 a kufsteinské pohřby 1744–1752 (úmrtí dětí, služebnictva).
 2. Innsbruck sv. Jakub TR 9 po II/1745; Wilten a Hall po I/1746.
 3. Slezsko a rakouské země 1744: Wohlau (Volov, kde žila rodina Nerlichů), Vratislav (dóm, sv. Matěj), Velký Hlohov; FamilySearch katalog.

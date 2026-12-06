@@ -56,6 +56,8 @@ Nic z toho zatím není provedeno. Každý bod potřebuje doklad, nebo Janovo ro
 
 **Stav 6. 12. 2026 (č. 2087–2096):** **D zařazena** jako pravděpodobná dcera Johanna Christopha z Kulmikau na Janův pokyn ([výsledek 4. kola](../2026-12-06-nezarazeni-kolo4/README.md)). B: Jan považuje pravděpodobnost zatím za nízkou, zpřesňuje se v [5. kole](../../../zadani_lokalni_nezarazeni_kolo5.md). E: nalezený důstojník je Ernst Heinrich, kandidát zůstává otevřený. A, C, G a H otevřené. F a I: [4. kolo T6-7](../2026-12-06-rosnochau-joseph-kolo4/README.md).
 
+**Stav 6. 12. 2026 večer (č. 2271–2272):** **F zařazen** [úsudek] – Joseph z Rosnochau (× 1818) je ve stromu veden jako pravděpodobně týž muž jako Josephus Antonius (* 15. 8. 1790 Polnisch Gandau), syn Carla Josepha. Rozhodující zápisy (oddavky Neustadt 1855, Rosnochau 1818 s rodiči, pozůstalost 1824) jsou zamčené nebo offline. Pro totožnost svědčí jméno, titul, věk (27 let, poručík), blízkost Rosnochau a Ober-Glogau a to, že jiný katolický baron Joseph tohoto věku ve Slezsku znám není. Proti nesvědčí nic. Mimo hlavní strom zbývá 81 z dosavadních 82 osob. **I** otevřená (Charlotte mezi známými dětmi Carla Josepha není) – 11. kolo T6-7. Postup úklidu: u každého kandidáta jedno cílené kolo na rozhodující online doklad; když doklad online není a dosavadní doklady stačí, rozhodne Claude sám (zařadit jako „pravděpodobně“ s [úsudek]), jinak osoba zůstane ve skupině s uvedeným rozhodujícím dokladem.
+
 ## Pravidla pro další zápisy
 
 1. Novou osobu z místa, pro které skupina existuje, zařaď do této skupiny. Novou skupinu zakládej jen pro nové místo nebo rodinu, nadpis drž ve tvaru „Zatím nezařazení – místo, roky“.

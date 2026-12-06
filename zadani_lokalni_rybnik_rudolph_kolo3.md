@@ -1,7 +1,5 @@
 # Úkol: Kdy a kde zemřel Rudolph von Gillern (* asi 1805/06 Rybnik)? – Szczakowa 1883, doklady dětí po roce 1878, varšavské adresáře a Polona v cyrilici (3. kolo) – krok T6-6
 
-> **POZASTAVENO 6. 12. 2026 večer – nespouštět.** Claude stopu po vyhodnocení pozastavil (nepřispívá k hlavním otázkám nebo nepřinesla nové vodítko). Stopa zůstává otevřená.
-
 **Model:** Opus (polské a ruské matriky 19. století, polský a ruský tisk).
 
 ## O co jde

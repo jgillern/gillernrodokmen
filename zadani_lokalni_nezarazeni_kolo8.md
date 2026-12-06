@@ -1,7 +1,5 @@
 # Úkol: Pročištění skupiny „Zatím nezařazení“ – dědicové majora Franze Leopolda z Peiswitz (Amtsblatt Liegnitz 1835–1836), pozůstalost Carla Josepha 1824, koupě Gorkau a Peiskern, fysilírské prapory 1787 a paní von Manstein (8. kolo) – krok T6-1
 
-> **POZASTAVENO 6. 12. 2026 večer – nespouštět.** Claude stopu po vyhodnocení pozastavil (nepřispívá k hlavním otázkám nebo nepřinesla nové vodítko). Stopa zůstává otevřená.
-
 **Model:** Opus (německé tisky 18.–19. století, fraktura).
 
 ## O co jde

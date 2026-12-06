@@ -3151,7 +3151,7 @@
       "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
       "fakta": [
         "Syn se narodil 15. 8. 1790 v Polnisch Gandau a byl pokřtěn 17. 8. 1790. Carl von Giller je dědičný pán a patron kostela. Mezi kmotry je Johann von Giller, držitel Kulmikau, a Theresia von Stillfried.",
-        "[úsudek] Možná je totožný s baronem Josephem von Gillern, poručíkem a rytířem, který se 30. 6. 1818 oženil v Rosnochau (Rozkochów u Głogówku) s Charlottou von Winkler. Jméno, titul a věk souhlasí a jeho otec zemřel roku 1824 v nedalekém Ober-Glogau. Přímý doklad chybí."
+        "[úsudek] Pravděpodobně je totožný s baronem Josephem von Gillern, poručíkem a rytířem, který se 30. 6. 1818 oženil v Rosnochau (Rozkochów u Głogówku) s Charlottou von Winkler. Jméno, titul a věk souhlasí, jeho otec zemřel roku 1824 v nedalekém Ober-Glogau a jiný katolický baron Joseph von Gillern tohoto věku ve Slezsku znám není. Přímý doklad (oddací zápis se jmény rodičů) chybí."
       ],
       "zaznamy": [
         "n_1790_jaschguettel_joseph_antonius_giller_1790",
@@ -3169,6 +3169,10 @@
         {
           "vztah": "kmotr z Kulmikau, velmi pravděpodobná totožnost",
           "profil": "johann_christoph_kulmikau"
+        },
+        {
+          "vztah": "pravděpodobně týž muž",
+          "profil": "joseph_rosnochau_marklowice"
         }
       ]
     },
@@ -7466,14 +7470,20 @@
       "krest": "Joseph",
       "roky": "× 30. 6. 1818 Rosnochau – † mezi XI/1847 a XI/1855",
       "stav": "doc",
-      "vazba": "Slezský baron doložený v Rosnochau, manžel Charlotty von Winkler. Syn Benno, posádkový auditor (oddací zápis jmenuje oba rodiče), a [úsudek] pravděpodobně Hermann. Příbuznost s hlavním kmenem ani s Oswaldem dosud nebyla doložena.",
+      "vazba": "Slezský baron doložený v Rosnochau, manžel Charlotty von Winkler. Syn Benno, posádkový auditor (oddací zápis jmenuje oba rodiče), a [úsudek] pravděpodobně Hermann. [úsudek] Pravděpodobně týž muž jako Josephus Antonius (* 15. 8. 1790 Polnisch Gandau), syn Carla Josepha z hlavního stromu; oddací zápis se jmény rodičů chybí. Příbuznost s Oswaldem doložena není.",
+      "vztahy": [
+        {
+          "vztah": "pravděpodobně týž muž",
+          "profil": "joseph_antonius_giller_1790"
+        }
+      ],
       "fakta": [
         "Dobový tisk uvádí rodinu poručíka barona von Gillern v Horních Marklowicích při narození dvou synů 4. 6. 1819 a 19. 5. 1823. Jména synů chybějí. Místo, titul, hodnost i návaznost na sňatek podporují, že jde o domácnost Josepha a Charlotty von Winkler.",
         "Dne 30. 6. 1818 se v Rosnochau oženil baron Joseph von Gillern, poručík a rytíř, s Charlottou von Winkler. Otec nevěsty byl úřední rada, okresní policejní komisař a dědičný pán na Rosnochau.",
         "Knieho soupis vydaný roku 1830 jmenuje Josepha jako držitele Horních Marklowic. Soud za panství spravoval justiciár Ranoschek v Loslau. Soupis vydaný v Opolí roku 1819 ještě jmenuje zemského radu von Birkhahna. Novodobý přehled klade převod na Josepha do roku 1818 a roku 1837 uvádí Theodora von Garnier. Knieho vydání 1845 uvádí nabytí statku podplukovníkem Stöckelem roku 1843. Převody mezi jednotlivými držiteli čekají na listiny.",
         "Rodopisný příspěvek uvádí dceru Clothildu, narozenou 25. 6. 1825 v Horních Marklowicích. Ve veřejném evangelickém duplikátu z Loslau za rok 1825 se ji nepodařilo najít. Údaj o dceři je zatím stopa.",
         "Knie uvádí pro Horní Marklowice katolický kostel v Dolních Marklowicích, který byl filiálkou farnosti Loslau. Katolický křestní prvopis od 1822 je evidován v Katovicích, veřejné duplikáty začínají roku 1842.",
-        "[úsudek] Možná jde o Josephuse Antonia von Giller, narozeného 15. 8. 1790 v Polnisch Gandau, syna Carla Josepha a Antonie von Nerlich. Ten by měl při sňatku 27 let, což odpovídá hodnosti poručíka. Jeho otec Carl Joseph zemřel 14. 4. 1824 v Ober-Glogau (Głogówek), nedaleko Rosnochau. Přímý doklad (oddací zápis se jmény rodičů) chybí. Vdova Antonie žila v Ober-Glogau ještě roku 1830 a paní von Woysciechowsky rozená von Gillern roku 1824 v nedalekém Simsdorfu u Zülz.",
+        "[úsudek] Pravděpodobně jde o Josephuse Antonia von Giller, narozeného 15. 8. 1790 v Polnisch Gandau, syna Carla Josepha a Antonie von Nerlich. Ten by měl při sňatku 27 let, což odpovídá hodnosti poručíka. Jeho otec Carl Joseph zemřel 14. 4. 1824 v Ober-Glogau (Głogówek), nedaleko Rosnochau. Přímý doklad (oddací zápis se jmény rodičů) chybí. Vdova Antonie žila v Ober-Glogau ještě roku 1830 a paní von Woysciechowsky rozená von Gillern roku 1824 v nedalekém Simsdorfu u Zülz.",
         "[úsudek] Dne 2. 11. 1847 podepsal v pohraničním celním úřadu Ostrosnitza (skupina domů u Brinitz, okres Tarnowitz, u tehdejší ruské hranice) děkovné svědectví „Joseph von Gillern, Königl. Hauptmann a. D. und Grenz-Zoll-Einnehmer“ a zmínil rány z „válečných let“. Poručík a rytíř z roku 1818 mohl být roku 1847 hejtmanem ve výslužbě; Horní Marklowice měl Joseph v držení ještě 1830, roku 1837 už jiný majitel. Oddací zápis syna Benna uvádí otce Josepha jako královského hejtmana ve výslužbě a matku Charlotte rozenou von Winkler; celník je proto pravděpodobně týž Joseph.",
         "Dne 14. 11. 1855 se v katolickém farním kostele v Neustadtu v Horním Slezsku (Prudnik) oženil svobodný pán Benno von Gillern, posádkový auditor v Torgau, 32 let, katolík, s Mathildou Walterovou, 22 let, dcerou advokáta Roberta Waltera z Neustadtu; oddával arcikněz Poppe, svolení dal král. Oddací kniha posádky v Torgau uvádí rodiče ženicha: „Joseph Freiherr von Gillern, königl. Hauptmann a. D.“ a „Charlotte geb. von Winkler“, oba již zemřelí. Joseph tedy zemřel mezi listopadem 1847 a listopadem 1855. Rok 1855 vyplývá z uspořádání knihy.",
         "26. 5. 1852 oznámil pruský státní věstník odchod referendářů Benna a Hermanna von Gillern od apelačního soudu v Ratiboři do obvodu berlínského komorního soudu. [úsudek] Hermann je pravděpodobně Bennův bratr; jeden z nich se mohl narodit v Horních Marklowicích roku 1819 nebo 1823.",
@@ -10458,10 +10468,12 @@
                                     "profil": "maria_ernestina_giller_1788"
                                   },
                                   {
-                                    "jmeno": "Josephus Antonius von Giller",
-                                    "roky": "* 15. 8. 1790 Polnisch Gandau",
+                                    "jmeno": "Josephus Antonius (Joseph) von Giller",
+                                    "roky": "* 15. 8. 1790 Polnisch Gandau – † mezi XI/1847 a XI/1855",
                                     "stav": "doc",
                                     "vazba": "doc",
+                                    "manzel": "× 30. 6. 1818 Rosnochau Charlotte von Winkler",
+                                    "pozn": "[úsudek] Pravděpodobně týž muž jako baron Joseph von Gillern z Rosnochau a Marklowic: poručík a rytíř (1818), držitel Horních Marklowic (do 1830), 1847 hejtman ve výslužbě a celník v Ostrosnitze; syn Benno, posádkový auditor. Jméno, titul, věk a místo souhlasí, oddací zápis se jmény rodičů chybí.",
                                     "profil": "joseph_antonius_giller_1790"
                                   },
                                   {
@@ -11532,14 +11544,6 @@
                 "profil": "johannes_carolus_giller_kladskych"
               }
             ]
-          },
-          {
-            "jmeno": "Joseph svobodný pán von Gillern z Rosnochau a Marklowic",
-            "stav": "doc",
-            "roky": "× 30. 6. 1818 Rosnochau – † mezi XI/1847 a XI/1855",
-            "manzel": "Charlotte von Winkler",
-            "pozn": "Baron poručík. Domácnost v Horních Marklowicích je doložená v letech 1819 a 1823. Možná totožný s Josephem Antoniem, narozeným 15. 8. 1790 v Polnisch Gandau, synem Carla Josepha z hlavního stromu, který zemřel roku 1824 v nedalekém Ober-Glogau; doklad chybí.",
-            "profil": "joseph_rosnochau_marklowice"
           }
         ],
         "mimo": true

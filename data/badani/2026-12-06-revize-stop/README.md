@@ -1,5 +1,7 @@
 # Revize běžících stop – co pokračuje a co se pozastavuje (6. 12. 2026 večer)
 
+> **Oprava téhož večera (č. 2272):** pozastavení kroků T6 bylo chybné. Úklid „Zatím nezařazených“ je cíl, který Jan stanovil. Claude cíle neruší podle toho, zda mu připadají důležité; rozhoduje jen o nejúčinnějších krocích k nim. T6-1, T6-5, T6-6 a T6-7 pokračují; kandidát F zařazen podle dosavadních dokladů (č. 2271), pro kandidátku I zadáno 11. kolo T6-7. Níže je původní znění s opraveným řádkem pro T6.
+
 **Podnět (Jan, 6. 12. 2026):** výzkumný plán je odpovědností Clauda. Po každém kole má Claude sám prostudovat data a zodpovědně rozhodnout o dalším postupu. Nemá jet „na autopilota“ a čekat, že ho Jan zastaví. Deník č. 2270.
 
 ## Co bylo špatně
@@ -12,6 +14,7 @@ Claude po každém kole automaticky připravoval další kolo téže stopy, mís
 
 1. **Téma 1:** odkud byla Johanna, kde a kdy se narodil Josef, kde byl Maximilián před lednem 1750.
 2. **Téma 2:** odkud přišel rychtář Christoph Giller před rokem 1646.
+3. **Úklid „Zatím nezařazených“** (Jan 29. 11. a 6. 12.): každou osobu zařadit do stromu, sloučit s duplikátem, nebo ponechat ve skupině s uvedeným rozhodujícím dokladem.
 
 ## Pravidlo pro každé další kolo (od 6. 12. 2026)
 
@@ -31,13 +34,13 @@ Další kolo se zadává jen při „ano“ u otázky 1 a zároveň u otázky 2 
 | **T2-27 / T2-1b** odůvodnění povýšení 1726/1732 („děd sloužil ve švédské válce“) | téma 2 – úplný text může jmenovat děda nebo místo | 6 | Revers k moravskému sněmu 1729; opavské sněmy jen zčásti | **Pokračovat zúženě – priorita 3.** 7. kolo jen moravský sněm 1728–1729 a opavské sněmy 1732–1733; úkoly o krnovském purkrabím a Marianě z Froblů vypuštěny (boční). |
 | **T1-42** kdo přijal Maximiliána do české služby | téma 1 – nástupní zápis by uvedl předchozí místo | 8 | Jen souvislosti (Kinský, Hatzfeld), Maximilián nikde | **Jedno poslední zúžené kolo:** rejstříky dvorské komory 1744 a 1748–1750 (Jägerey, Podiebrad, Hoffmann, Forst). Identita Leopolda Kinského, noviny a schematismus vypuštěny. Bez nálezu se krok pozastaví. |
 | **T1-43** kovanický Josef 1746 | téma 1 | 15 | Nic | **Pozastaveno.** 16. kolo se nespouští. Matka Johanna Hlavsová žila dál v Kovanicích jako podruhyně a zemřela 1781, tedy jiná žena než Maximiliánova Johanna († 1782 Poděbrady). Vazba na Gillerny nikde. Obnovit jen při dokladu, který spojí kovanické dítě s Maximiliánem. |
-| **T6-7** Joseph z Rosnochau | boční větev 19. století | 10 | Úmrtí 1847–1856 v Groß Zyglin ani v Tarnowitz není | **Pozastaveno.** K hlavním otázkám nepřispívá. |
-| **T6-1** úklid „Zatím nezařazených“ | boční | 7 | Dílčí zařazení (D) | **Pozastaveno.** 8. kolo se nespouští. |
-| **T6-5** Oswaldova pruská rodina (Goldberg) | boční | 2 | Rodiče Moritze v prošlých pramenech nejsou | **Pozastaveno.** 3. kolo se nespouští. |
-| **T6-6** Rudolph z Rybniku a polští potomci | boční | 2 | Vyloučen kandidát křtu; zásah Szczakowa 1883 | **Pozastaveno.** 3. kolo se nespouští. |
+| **T6-7** Joseph z Rosnochau | cíl 3 – kandidáti F a I | 10 | Úmrtí 1847–1856 v Groß Zyglin ani v Tarnowitz není | **Opraveno:** F zařazen jako pravděpodobný podle dosavadních dokladů (rozhodující zápisy jsou zamčené nebo offline, další plošné hledání úmrtí nemá smysl). Pro I 11. kolo: oznámení Woyciechowských a skeny Otmuchova. |
+| **T6-1** úklid „Zatím nezařazených“ | cíl 3 | 7 | Dílčí zařazení (D) | **Opraveno: pokračuje** 8. kolem (dědicové 1835 pro H, koupě a pozůstalost pro B). |
+| **T6-5** Oswaldova pruská rodina (Goldberg) | cíl 3 | 2 | Rodiče Moritze v prošlých pramenech nejsou | **Opraveno: pokračuje** 3. kolem (otevřené evangelické zemřelé Goldberg, rodopis Rochowů). |
+| **T6-6** Rudolph z Rybniku a polští potomci | cíl 3 | 2 | Vyloučen kandidát křtu; zásah Szczakowa 1883 | **Opraveno: pokračuje** 3. kolem (Rudolphův úmrtní akt nebo akty dětí). |
 | T1-33 Kottwitz a Nerlichová | téma 1 | 7 | Kandidátka vyloučena doklady | Už od 6. 12. bez dalších kol (beze změny). |
 
-Boční větve (T6) jsou pro rodokmen zajímavé a výsledky zůstávají v datech. Další úsilí ale půjde jen do obou hlavních otázek, dokud Jan neřekne jinak.
+~~Boční větve (T6) jsou pro rodokmen zajímavé a výsledky zůstávají v datech. Další úsilí ale půjde jen do obou hlavních otázek, dokud Jan neřekne jinak.~~ (chybně – viz oprava nahoře)
 
 ## Proč takové pořadí
 

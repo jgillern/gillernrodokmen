@@ -7395,7 +7395,8 @@
         "Evangelický rejstřík 43. pěšího pluku Lehnice uvádí křest Sophie Ernestine Friederike dne 7. 3. 1797 a rodiče Friedricha Wilhelma a „Ama. Marianu“ Gillernovy.",
         "Starší rešerše uvádí rok 1793 a Hlohov u Carla Friedricha Wilhelma. Místo události z roku 1796 vyžaduje ověření proti konkrétní knize.",
         "Dobové oznámení z dubna 1798 potvrzuje v Lehnici von Gillernovu manželku rozenou von Rochow a jejich dceru Sophie Amal. Fridr. Otec byl kapitánem pluku hraběte Wartenslebena. Jeho ztotožnění s Friedrichem Wilhelmem je pravděpodobné podle shody jména rodiny, místa a pluku.",
-        "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad."
+        "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad.",
+        "16. 11. 1835 zemřel v Lehnici major ve výslužbě svobodný pán von Gillern na sešlost věkem, 87 let a 6½ měsíce (narozen tedy asi v květnu 1748). Seznam zemřelých důstojníků ho vede jako penzionovaného majora rozpuštěného pěšího pluku Strachwitz. Křestní jméno ani jeden zápis neuvádí. [úsudek] Lehnice, hodnost i penze odpovídají majorovi z let 1799 a 1817. Závěť majora ve výslužbě z roku 1835 v lehnickém archivu je ale vedena na jméno Franz Leopold von Gillern z Peiswitz."
       ],
       "zaznamy": [
         "j_1795_liegnitz_gillern_kapitan_43_pluk",
@@ -7406,7 +7407,9 @@
         "n_1798_liegnitz_gillern_sophie_amalie_friederike",
         "n_1828_goldberg_giller_oswald",
         "j_1809_liegnitz_giller_carl_akademie",
-        "o_1817_breslau_gillern_carl_von_koenig"
+        "o_1817_breslau_gillern_carl_von_koenig",
+        "z_1835_liegnitz_gillern_major_tisk",
+        "z_1835_gillern_major_strachwitz_mwb"
       ]
     },
     "mariane_rochow_liegnitz": {
@@ -8470,19 +8473,22 @@
       ]
     },
     "woyciechowsky_gillern_otmuchow": {
-      "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
+      "jmeno": "Charlotte von Woyciechowsky, rozená von Gillern",
+      "krest": "Charlotte",
       "roky": "doložena 21. 3. 1820 v Otmuchově a 29. 10. 1824 v Simsdorfu u Zülz",
       "stav": "doc",
-      "vazba": "Manželka kapitána ve výslužbě. Křestní jména manželů a jejich dětí neznámá. Rodiče nejsou doloženi.",
+      "vazba": "Manželka kapitána ve výslužbě von Woyciechowsky. Křestní jméno manžela a dětí neznámé. Rodiče nejsou doloženi.",
       "fakta": [
         "Paní von Woyciechowsky rozené svobodné paní von Gillern se v Otmuchově narodila dcera. Manžel je uveden jako kapitán ve výslužbě.",
+        "Otcovo oznámení v Neue Breslauer Zeitung z 29. 3. 1820 uvádí matku jménem: „seiner Frau, geborne Freyin Charlotte von Gillern“. Dcera se narodila 21. tohoto měsíce o půl osmé večer; datace „Ottmachau den 22sten Mai“ je zřejmě tisková chyba za březen.",
         "Dne 29. 10. 1824 se jí v Simsdorfu u Zülz (dnes Biała) narodil syn. Manžel je opět uveden jako kapitán ve výslužbě. Jméno dítěte tisk neuvádí.",
         "Dne 15. 2. 1825 zemřel v Simsdorfu jediný syn kapitána von Woyciechowsky ve věku 3½ měsíce. Věk odpovídá synovi narozenému v říjnu 1824.",
-        "[úsudek] Možná jde o dceru Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich – Marii Ernestinu (* 1788) nebo Marii Henriettu (* 1791). Antonie pocházela z Reisewitz u Otmuchova, rodiče žili v Ober-Glogau (otec † 1824, matka † 1830), nedaleko Zülz. Přímý doklad (sňatek se jmény rodičů) chybí.",
+        "[úsudek] Možná jde o dceru Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich. Mezi dětmi známými z Polnisch Gandau (Maria Ernestina 1788, Josephus Antonius 1790, Maria Henriette 1791, Carl 1793) Charlotte není; mohla se narodit jinde nebo později. Antonie pocházela z Reisewitz u Otmuchova, rodiče žili v Ober-Glogau (otec † 1824, matka † 1830), nedaleko Zülz. Přímý doklad (sňatek se jmény rodičů) chybí.",
         "[úsudek] Kandidátem na manžela je kapitán ve výslužbě J. (nebo I.) Woyciechowski, zemřelý 17. 7. 1837. Oznámení z Vratislavi podepsal jeho potomek G. Woyciechowsky. Manželku ani Otmuchov zpráva nejmenuje."
       ],
       "zaznamy": [
         "n_1820_ottmachau_woyciechowsky_gillern_dcera_tisk",
+        "n_1820_ottmachau_woyciechowsky_gillern_charlotte_noviny",
         "n_1824_simsdorf_woyciechowsky_gillern_syn_tisk",
         "z_1825_simsdorf_woyciechowsky_syn_tisk",
         "z_1837_breslau_woyciechowski_kapitan"
@@ -8552,14 +8558,16 @@
       "krest": "Dominikus",
       "roky": "Wetzlar a Vratislav, velitel praporů 1847–1854",
       "stav": "lit",
-      "vazba": "Podle životopisu jeho syna manžel Henrietty rozené Krügerové a otec pěvce Huga. Rodiče Dominika zatím nejsou doloženi; [úsudek] mohl být synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich.",
+      "vazba": "Podle německé Wikipedie (bez uvedeného pramene) manžel Henrietty rozené Krügerové a otec pěvce Huga; dobové životopisy Huga jméno otce neuvádějí. Rodiče Dominika zatím nejsou doloženi; [úsudek] mohl být synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich.",
       "fakta": [
         "Dobový tisk v prosinci 1847 ohlásil jmenování kapitána barona von Gillern od 6. oddílu myslivců velitelem 8. oddílu. Výslovně připomněl, že dříve velel rotě u 5. oddílu.",
         "Pruská ročenka z roku 1852 uvádí majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru. Ročenka 1853 potvrzuje jeho přesun k 6. praporu ve Vratislavi. [úsudek] Křestní jméno do této řady doplňuje soupis velitelů 6. praporu u roku 1853.",
         "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854. Ročenka 1855 uvádí odchod dosavadního velitele s penzí a s uniformou 8. praporu.",
         "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí.",
         "[úsudek] Ročenka pruské armády 1821 (s. 96) uvádí podporučíka barona von Gillern u 1. a 2. oddílu střelců ve Vratislavi. Pravděpodobně jde o téhož důstojníka jako pobočník 2. oddílu střelců v ročence 1826. Už ročenka 1820 vede barona von Gillern jako podporučíka 1. slezského praporu střelců ve Vratislavi.",
-        "[úsudek] Úmrtní oznámení Antonie von Gillern rozené von Nerlich (Horní Hlohov, 20. 10. 1830) podepsal její syn „Baron von Gillern, Lieut. und Adjutant der 2ten Schützen-Abtheilung“, tedy důstojník ve stejné funkci jako pobočník z roku 1826. Pokud jde o Dominika, byl synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich. Křestní jméno oznámení neuvádí."
+        "[úsudek] Úmrtní oznámení Antonie von Gillern rozené von Nerlich (Horní Hlohov, 20. 10. 1830) podepsal její syn „Baron von Gillern, Lieut. und Adjutant der 2ten Schützen-Abtheilung“, tedy důstojník ve stejné funkci jako pobočník z roku 1826. Pokud jde o Dominika, byl synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich. Křestní jméno oznámení neuvádí.",
+        "[úsudek] Souvislá řada ročenek ukazuje u vratislavských střelců téhož barona von Gillern: 1822 podporučík 1. oddílu, 1825, 1827, 1828 a 1829 podporučík a pobočník 2. oddílu, 1833 už bez funkce pobočníka. 18. 6. 1833 byl podporučík v. Gillern od 1. a 2. oddílu střelců povýšen na premiérporučíka. Už 6. 3. 1817 byl poddůstojník v. Gillern u 1. slezského praporu střelců povýšen na praporčíka; zda jde o téhož muže, není doloženo. Křestní jméno žádný z těchto dokladů neuvádí.",
+        "Dobové životopisy Huga Krügera (Ledebur 1861, ADB 1883, Eisenberg 1903) uvádějí jen, že byl synem podplukovníka, pruského, případně vysokého pruského důstojníka. Jméno otce ani matky neuvádějí. Dominik podplukovníkem byl, jméno Dominik a matku Henriettu Krügerovou ale uvádí jen německá Wikipedie bez pramene."
       ],
       "zdroje": [
         {
@@ -8575,7 +8583,9 @@
         "j_1835_breslau_gillern_adresar_nadporucik",
         "j_1820_breslau_gillern_strelci_podporucik",
         "j_1826_breslau_gillern_strelci_pobocnik",
+        "j_1829_breslau_gillern_strelci_pobocnik",
         "z_1830_ober_glogau_gillern_antonia_oznameni",
+        "j_1833_gillern_strelci_premierporucik_mwb",
         "j_1847_wetzlar_gillern_velitel",
         "j_1852_wetzlar_gillern_major",
         "j_1853_breslau_gillern_major",
@@ -8584,11 +8594,11 @@
       ],
       "vztahy": [
         {
-          "vztah": "manželka podle životopisu syna",
+          "vztah": "manželka podle Wikipedie",
           "text": "Henriette Krügerová"
         },
         {
-          "vztah": "syn podle životopisu",
+          "vztah": "syn podle Wikipedie",
           "profil": "hugo_gillern_kruger"
         }
       ]
@@ -9555,8 +9565,9 @@
       "krest": "Theodor Karl Hugo",
       "roky": "* 11. 1. 1829 Vratislav – † 19. 11. 1871 Berlín",
       "stav": "lit",
-      "vazba": "Podle životopisu syn pruského důstojníka Dominika svobodného pána von Gillern a Henrietty rozené Krügerové.",
+      "vazba": "Podle dobových životopisů syn pruského podplukovníka, jehož jméno neuvádějí. Podle německé Wikipedie (bez pramene) syn Dominika svobodného pána von Gillern a Henrietty rozené Krügerové.",
       "fakta": [
+        "Ledeburův slovník berlínských hudebníků (1861, s. 301): „Krüger (Hugo) (Freiherr v. Gillern), Tenorist bei der K. Oper zu Berlin. Geb. den 11. Januar 1829 zu Breslau, Sohn eines Oberst-Lieutenants“. Eisenberg (1903) píše, že otec, pruský důstojník, mu nedovolil vystupovat pod rodovým jménem; ADB (1883) jej označuje za syna vysokého pruského důstojníka.",
         "Tenorista berlínské dvorní opery vystupoval jako Hugo Krüger. Katalog drážďanských dvorních divadelních spisů z roku 1856 jej uvádí jako „Freiherr von Gillern, genannt Krüger, Sänger“, folia 107–112, 222a a 290–292.",
         "Roku 1862 se podle životopisu oženil s Annou von Zimmermann. Životopisy jmenují dceru Evu, provdanou za malíře Friedricha Wachenhusena."
       ],
@@ -9570,9 +9581,12 @@
           "odkaz": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=09253112-32ac-4c88-8217-6ee74627c613"
         }
       ],
+      "zaznamy": [
+        "j_1861_ledebur_krueger_hugo"
+      ],
       "vztahy": [
         {
-          "vztah": "otec podle životopisu",
+          "vztah": "otec podle Wikipedie",
           "profil": "dominikus_gillern_breslau"
         },
         {
@@ -11389,7 +11403,7 @@
             ]
           },
           {
-            "jmeno": "Paní von Woyciechowsky, rozená von Gillern",
+            "jmeno": "Charlotte von Woyciechowsky, rozená von Gillern",
             "stav": "doc",
             "roky": "doložena 1820 v Otmuchově a 1824 v Simsdorfu u Zülz",
             "profil": "woyciechowsky_gillern_otmuchow"
@@ -11405,7 +11419,7 @@
             "jmeno": "Dominikus svobodný pán von Gillern",
             "stav": "lit",
             "roky": "Wetzlar a Vratislav, velitel praporů 1847–1854",
-            "manzel": "Henriette Krügerová podle životopisu syna",
+            "manzel": "Henriette Krügerová podle Wikipedie",
             "profil": "dominikus_gillern_breslau",
             "deti": [
               {

@@ -3021,5 +3021,47 @@
   "svazek": "Hofkriegsrat protokol III–IV 1760, kniha 930 (rejstřík kniha 928a)",
   "popis": "Protokol dvorské válečné rady 1760; fol. 585v–586r (č. 469–475) = pg 136. Rejstřík 928a str. K_20–K_21 (pg 272–273): „Kottwiz Obrister 10. 49. 267. 297. 379. 456. 542. 561. 585. 586 …“ a „Kottwiz Obristens Licenz 1048. 1123“.",
   "url": "https://library.hungaricana.hu/en/view/KA_HKR_930_1760P/?pg=136"
+ },
+ "ddb_neue_breslauer_zeitung_1820_03_29": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Neue Breslauer Zeitung, 29. 3. 1820",
+  "popis": "Rubrika Entbindungs-Anzeigen na s. 10 ze 14.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/CINUCKWIE72L5JHCZ54UTYUUDDU6I4QM"
+ },
+ "tisk_provinzialblaetter_1835_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, sv. 102, 12. číslo, prosinec 1835",
+  "popis": "Úmrtí: oddíl „Im November“, s. 587 (PDF sn. 95).",
+  "url": "https://www.sbc.org.pl/dlibra/publication/788387/edition/737345"
+ },
+ "mwb_1836_03_26": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 26. 3. 1836",
+  "popis": "„Nachweisung der seit dem 1. July 1835 bis 26. Januar 1836 […] Todesfälle von ausgeschiedenen und dimittirten Königlich Preußischen Officieren“, s. 52 (4. strana čísla).",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHVEZQUOSINIYB23BOD7V4XZKABPFMSR"
+ },
+ "sbc_rang_preussen_1829": {
+  "archiv": "Śląska Biblioteka Cyfrowa, objekt 368654",
+  "portal": "ŚBC",
+  "svazek": "Rang- und Quartier-Liste der Königlich Preußischen Armee für das Jahr 1829",
+  "popis": "Vratislavské oddíly střelců na s. 117, PDF sn. 125; 4. pěší pluk s. 66, PDF sn. 74.",
+  "url": "https://www.sbc.org.pl/dlibra/publication/391177/edition/368654"
+ },
+ "mwb_1833_889": {
+  "archiv": "HathiTrust (University of Michigan)",
+  "portal": "HathiTrust",
+  "svazek": "Militair-Wochenblatt, sv. 18 (1833), č. 889 (6. 7. 1833)",
+  "popis": "Personální změny „Den 18. Juni“, s. 4961–4962 (seq 117–118).",
+  "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015062315216&seq=118"
+ },
+ "ledebur_tonkuenstler_1861": {
+  "archiv": "Google Books",
+  "portal": "Google Books",
+  "svazek": "Carl von Ledebur, Tonkünstler-Lexicon Berlin's von den ältesten Zeiten bis auf die Gegenwart, Berlin 1861",
+  "popis": "Heslo Krüger (Hugo), s. 301.",
+  "url": "https://www.google.cz/books/edition/_/WZnkAAAAMAAJ?gbpv=1&pg=PA301"
  }
 }

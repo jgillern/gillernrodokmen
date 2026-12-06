@@ -3203,5 +3203,19 @@
   "svazek": "Schlesische Provinzialblätter 37 (1803), č. 5 (květen), Anhang",
   "popis": "Příloha s pamětními texty; „Denkmal“ Cathariny von Gillern na s. 211–212.",
   "url": "https://sbc.org.pl/dlibra/publication/12857"
+ },
+ "hkr_979_1766": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat rejstřík 1766, kniha 979",
+  "popis": "Rejstřík osob 1766; oddíl Ko pg 320–322. Pg 322: „Kottwitzin Wittib 1012“.",
+  "url": "https://library.hungaricana.hu/en/view/KA_HKR_979_1766I/?pg=322"
+ },
+ "hkr_981_1766": {
+  "archiv": "Österreichisches Staatsarchiv, Kriegsarchiv – Hofkriegsrat, Geschäftsbücher",
+  "portal": "Hungaricana",
+  "svazek": "Hofkriegsrat protokol VII–XII 1766, kniha 981 (rejstřík kniha 979)",
+  "popis": "Protokol dvorské válečné rady červenec–prosinec 1766; f. 1012v, září, č. 582 (27. 9. 1766), pg 364.",
+  "url": "https://library.hungaricana.hu/en/view/KA_HKR_981_1766P/?pg=364"
  }
 }

@@ -10761,5 +10761,29 @@
   ],
   "status": "ok",
   "note": "výřez pomocníka"
+ },
+ "j_1741_hf_karel_josef_direktorium_viden": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
+ },
+ "j_1742_hf_karel_josef_tajna_mise_slezsko": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "výřez pomocníka"
  }
 }

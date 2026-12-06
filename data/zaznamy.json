@@ -5105,15 +5105,15 @@
     "pozn": "Zmíněno už v č. 1065 (29. 11. 2026); 1. 12. 2026 ověřeno přímo ze skenu (opraveno ChatGPT čtení „Hofmeisterin“ na „Postmeisterin“)."
   },
   {
-    "klic": "j_1743_hf_karel_josef_komise_ceska_myslivost",
-    "druh": "J",
-    "datum": "19. 11. 1743",
-    "nazev": "Hoffinanz 1743: Baron v. Giller (Karel Josef) v komisi pro česká komorní panství a královskou myslivost",
-    "svazek": "hf_1196_1743r",
-    "strana": "kniha 1196, fol. 631r, sn. 536 (pg=535); rejstřík 1198 str. 45",
-    "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1196_1743R_prot/?pg=535&layout=s",
-    "shrnuti": "19. listopadu 1743 jmenovala dvorská komora čtyřčlennou vídeňskou komisi — „Herrn B[aron] v. Giller“ (= Karel Josef svob. pán z Gillernů, rada dvorské komory), Maxe Emanuela v. Brandau, Joh. Antona v. Püchler a v. Sumerau — k přezkoumání 7 zpráv královské komise o vizitaci českých komorních panství a „o zařízení královské myslivosti“ („wie auch über die Einrichtung der Königl. Jägerey“). Přímo navazují královské dekrety z 25. 12. 1743 (fol. 712v–713v) pro Zbiroh, Brandýs, Poděbrady, Pardubice, komorní statek Hodkov a novou organizaci královské myslivosti, jakož i přechod panství pod Františka Štěpána Lotrinského k 1. 1. 1744.",
-    "pozn": "Klíčový přímý doklad spojující Maximiliánova bratrance Karla Josefa (syna poštmistra ze Dvorců) přímo s personální reorganizací českých komorních panství a královské myslivosti v Čechách v předvečer Maximiliánova nástupu do poděbradského revíru."
+   "klic": "j_1743_hf_karel_josef_komise_ceska_myslivost",
+   "druh": "J",
+   "datum": "19. 11. 1743",
+   "nazev": "Hoffinanz 1743: Baron v. Giller (Karel Josef) v komisi pro česká komorní panství a královskou myslivost",
+   "svazek": "hf_1196_1743r",
+   "strana": "kniha 1196, fol. 631r, sn. 536 (pg=535); rejstřík 1198 str. 45",
+   "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1196_1743R_prot/?pg=535&layout=s",
+   "shrnuti": "19. listopadu 1743 jmenovala dvorská komora čtyřčlennou vídeňskou komisi — „Herrn B[aron] v. Giller“ (= Karel Josef svob. pán z Gillernů, rada dvorské komory), Maxe Emanuela v. Brandau, Joh. Antona v. Püchler a v. Sumerau — k přezkoumání 7 zpráv královské komise o vizitaci českých komorních panství a „o zařízení královské myslivosti“ („wie auch über die Einrichtung der Königl. Jägerey“). Přímo navazují královské dekrety z 25. 12. 1743 (fol. 712v–713v) pro Zbiroh, Brandýs, Poděbrady, Pardubice, komorní statek Hodkov a novou organizaci královské myslivosti, jakož i přechod panství pod Františka Štěpána Lotrinského k 1. 1. 1744.",
+   "pozn": "Klíčový přímý doklad spojující Karla Josefa, bratrance Maximiliánova otce Carla Heinricha (syna poštmistra ze Dvorců), s reorganizací českých komorních panství a královské myslivosti v Čechách v předvečer Maximiliánova nástupu do poděbradského revíru. Maximilián sám v zápisu není."
   },
   {
     "klic": "j_1741_hf_karel_josef_hofkammerrat",
@@ -9829,5 +9829,27 @@
   "svazek": "sadska_05",
   "odkaz": "https://ebadatelna.soapraha.cz/d/11453/118",
   "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Rok plyne z navazujícího záhlaví „Junius 175(4)“ na téže straně a z křtu Marie Alžběty Juliány 23. 6. 1754 na pravé straně. Formule „Parent: Liberorum“ stojí i u této rodiny podruha."
+ },
+ {
+  "klic": "j_1741_hf_karel_josef_direktorium_viden",
+  "druh": "J",
+  "datum": "27. 9. 1741",
+  "nazev": "Hoffinanz 1741: baronu z Gillerů svěřeno vedení komorních a bankálních záležitostí ve Vídni",
+  "shrnuti": "Dekret dvorské komory „Herrn B. v. Giller“: protože je královna nepřítomna a komorní rada (Consilium Camerale) zůstává u její osoby, svěřuje se mu po tu dobu řízení komorních i bankálních záležitostí, které připadnou na obě vídeňská místa („directorium Camerale als auch Bancalitatis“). Karel Josef tak na podzim 1741 zastupoval vedení dvorské komory a bankality ve Vídni.",
+  "strana": "kniha 1188, fol. 537v–538r (pg=468 podle pomocníka); marginálie „Giller“",
+  "svazek": "hf_1188_1741r",
+  "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1188_1741R_prot/?pg=468&layout=s",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Zkratku „Caale“ čte Claude jako Camerale (pomocník: Cassae). Královna pobývala v září 1741 v Prešpurku (Bratislavě) na uherském sněmu [úsudek]."
+ },
+ {
+  "klic": "j_1742_hf_karel_josef_tajna_mise_slezsko",
+  "druh": "J",
+  "datum": "30. 3. 1742",
+  "nazev": "Hoffinanz 1742: doplatek nákladů barona z Gillernů za tajné poslání do Slezska",
+  "shrnuti": "Dvorská komora nařizuje královské bankalitě vyplatit radovi dvorské komory a bankality „Herrn B. v. Gillern“ za tajné poslání ve Slezsku („bey der in Schlesien obgehabten geheimen Verrichtung“) poštovné, štafety, cestovní a stravní náklady a diety pro něho i pro jeho sekretáře a kancelistu – po odečtení už přijatých 1200 zlatých ještě 789 zlatých 18 krejcarů.",
+  "strana": "kniha 1192, fol. 138v (pg=123 podle pomocníka), č. 30; rejstřík 1193 str. 165",
+  "svazek": "hf_1192_1742r",
+  "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1192_1742R_prot/?pg=123&layout=s",
+  "pozn": "Přečteno pomocníkem, výřez ověřil Claude. Úřední doklad k jednání v Opavě na podzim 1741 (mírové vyjednávání s Pruskem); celkové náklady asi 1989 zlatých."
  }
 ]

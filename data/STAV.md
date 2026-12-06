@@ -59,6 +59,7 @@ Podrobnosti jsou v deníku a ve složkách `badani/2026-11-30-*`. Platný plán 
   - T1-43 (kovanický Josef 1746 – [zadání 13. kola](../zadani_lokalni_kovanice_josef_kolo13.md), č. 2181);
   - T1-33 (Kottwitz – kandidátka Nerlichová vyloučena doklady, č. 2184–2185; další kola ke Kottwitzově svatbě neplánována, pro Johannu nepotřebná);
   - T1-44 (Johanna jako dcera lesmistra Jana Hartmanna Hoffmanna – jeho služba od 1729, první sňatek, děti, úmrtí 1756; zbytky slezských oddavek 1745–1749; [zadání 1. kola](../zadani_lokalni_hoffmann_johanna_kolo1.md), č. 2178);
+  - T1-42 (jak se Maximilián dostal do české služby – 6. kolo č. 2186–2189: dvorská komora 1740–1745 bez Maximiliána, Karel Josef 1741–1743 vlivný rada dvorské komory; [domněnka] zprostředkoval službu; [zadání 7. kola](../zadani_lokalni_hatzfeld_kalendare_kolo7.md): správa císařových soukromých statků);
   - T1-16 (matrika pluku Daun 1741–1750, „Friedrich v. Giller“ 1745 – možná Maximiliánův bratr);
   - T1-6 a T1-7 (Stínava, Nisa, Prausnitz, Krnov);
   - T1-23, T1-24, T1-3b, T1-9, T1-10.

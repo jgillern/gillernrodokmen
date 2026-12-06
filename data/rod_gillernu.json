@@ -3042,7 +3042,8 @@
         "Při křtech jeho synů v letech 1790 a 1793 je kmotrem Johann von Giller, držitel Kulmikau, velmi pravděpodobně totožný s Johannem Christophem († 1804). Propojuje obě domácnosti a posiluje možnost, že manžel Antonie pocházel z Rettkau. Přesný stupeň příbuznosti zůstává otevřený.",
         "[úsudek] Paní von Woysciechowsky rozená svobodná paní von Gillern, doložená 1820 v Otmuchově a 1824 v Simsdorfu u Zülz, může být jeho dcera (Maria Ernestina * 1788 nebo Maria Henriette * 1791). Doklad chybí.",
         "Úmrtní oznámení Antonie z 20. 10. 1830 podepsal „jménem svých sourozenců“ jejich syn baron von Gillern, poručík a pobočník 2. oddílu střelců. Křestní jména dětí oznámení neuvádí. [úsudek] Stejnou funkci měl roku 1826 baron von Gillern, pravděpodobně Dominikus.",
-        "Zimmermannův místopis knížectví Wohlau (1787) uvádí svobodného pána (barona) von Gillern jako nynějšího majitele vsí Gorkau (dříve von Wedell) a Peiskern; místopis kraje Breslau (1795) ho řadí mezi rytmistra von Larisch a von Dankelmanna jako majitele Polnisch Gandau. [úsudek] Protože se Carlu Josephovi rodily děti v Peiskern a pak v Polnisch Gandau, majitelem Gorkau a Peiskern byl nejspíš on. „Gorkau 1745“ u jeho jména v rejstříku oddavek 1785 tak spíš označuje jeho statek než rodiště; rok narození z rejstříku tím ztrácí oporu."
+        "Zimmermannův místopis knížectví Wohlau (1787) uvádí svobodného pána (barona) von Gillern jako nynějšího majitele vsí Gorkau (dříve von Wedell) a Peiskern; místopis kraje Breslau (1795) ho řadí mezi rytmistra von Larisch a von Dankelmanna jako majitele Polnisch Gandau. [úsudek] Protože se Carlu Josephovi rodily děti v Peiskern a pak v Polnisch Gandau, majitelem Gorkau a Peiskern byl nejspíš on. „Gorkau 1745“ u jeho jména v rejstříku oddavek 1785 tak spíš označuje jeho statek než rodiště; rok narození z rejstříku tím ztrácí oporu.",
+        "V říjnu 1785 koupil podle slezského měsíčníku „baron von Gillern“ statek Peisker od vdovy von Bojanowsky za 17 600 tolarů a v květnu 1788 „baron von Gillern“ prodal statky Peiskern a Tscheltsch na Winzigsku Johannu Christophu Täufflingovi za 19 000 tolarů. [úsudek] Šlo nejspíš o Carla Josepha: prodej předchází jeho usazení v Polnisch Gandau na podzim 1788. V Peiskern se 21. 8. 1787 narodila dcera paní baronce von Giller, Maria Amalia (asi 85 %, že jeho)."
       ],
       "vztahy": [
         {
@@ -3072,6 +3073,10 @@
         {
           "vztah": "syn",
           "profil": "carl_giller_gandau_1793"
+        },
+        {
+          "vztah": "pravděpodobná dcera (asi 85 %)",
+          "profil": "maria_amalia_peiskern_1787"
         }
       ],
       "zdroje": [
@@ -3117,7 +3122,9 @@
         "n_1790_gandau_pbl_gillern_nerlich",
         "z_1824_oberglogau_gillern_carl_fs_index",
         "j_1787_zimmermann_gorkau_peiskern_gillern",
-        "j_1795_zimmermann_polnisch_gandau_gillern"
+        "j_1795_zimmermann_polnisch_gandau_gillern",
+        "j_1785_pbl_peisker_gillern_koupe",
+        "j_1788_pbl_peiskern_tscheltsch_gillern_prodej"
       ]
     },
     "maria_ernestina_giller_1788": {
@@ -3309,7 +3316,8 @@
         "Roku 1767 se oženil s Annou Dorotheou von Arndt; jediná dcera Amalie (1774–1792).",
         "Roku 1792 odešel na odpočinek a 13. 6. téhož roku zemřel v Královci.",
         "Závěť Karla z Rache, hlohovského advokáta, ze 4. 10. 1777 (vyhlášena 20. 10. 1777; Archiwum Państwowe w Zielonej Górze, fara sv. Mikuláše v Hlohově, spis 89/92/0/1.3/121, sn. 17–18) ho jmenuje mezi dětmi Cathariny Barbary roz. Nerlichové jako „den Königl. Preuß. Major und Chef eines Grenadier-Bataillons zu Neiße Herrn Ernst von Giller“.",
-        "Granátnický prapor von Gillern ležel za války o bavorské dědictví od října 1778 v zimních ubikacích ve Wünschelburgu (Radków) v Kladsku a odtáhl několik dní před 13. 1. 1779 (Zimmermann 1789)."
+        "Granátnický prapor von Gillern ležel za války o bavorské dědictví od října 1778 v zimních ubikacích ve Wünschelburgu (Radków) v Kladsku a odtáhl několik dní před 13. 1. 1779 (Zimmermann 1789).",
+        "V říjnu 1788 slezský měsíčník uvádí přeložení kapitánů od „lehkého fysilírského praporu Gillern“ a k němu. [úsudek] Prapor nesl jméno svého šéfa, tedy Ernsta Heinricha."
       ],
       "vztahy": [
         {
@@ -3356,7 +3364,8 @@
         "j_1796_stammliste_gillern_granatnici_ir16",
         "j_1785_stammliste_gillern_plukovnik_granatnici",
         "j_1786_stammliste_gillern_plukovnik_granatnici",
-        "j_1779_zimmermann_wuenschelburg_granatnici_gillern"
+        "j_1779_zimmermann_wuenschelburg_granatnici_gillern",
+        "j_1788_pbl_fusilier_bataillon_gillern"
       ]
     },
     "jan_bedrich": {
@@ -7554,7 +7563,8 @@
         "Dobové oznámení z dubna 1798 potvrzuje v Lehnici von Gillernovu manželku rozenou von Rochow a jejich dceru Sophie Amal. Fridr. Otec byl kapitánem pluku hraběte Wartenslebena. Jeho ztotožnění s Friedrichem Wilhelmem je pravděpodobné podle shody jména rodiny, místa a pluku.",
         "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad.",
         "16. 11. 1835 zemřel v Lehnici major ve výslužbě svobodný pán von Gillern na sešlost věkem, 87 let a 6½ měsíce (narozen tedy asi v květnu 1748). Seznam zemřelých důstojníků ho vede jako penzionovaného majora rozpuštěného pěšího pluku Strachwitz. Křestní jméno ani jeden zápis neuvádí. [úsudek] Lehnice, hodnost i penze odpovídají majorovi z let 1799 a 1817. Závěť majora ve výslužbě z roku 1835 v lehnickém archivu je ale vedena na jméno Franz Leopold von Gillern z Peiswitz.",
-        "Peiswitz, sídlo majora ve výslužbě Franze Leopolda von Gillern podle katalogu jeho závěti z roku 1835, je podle místopisného slovníku Meyers ves v kraji Goldberg-Haynau ve vládním obvodu Lehnice (katolická fara Rothbrünnig, evangelická Straupitz). Katalogové ztotožnění s Pyskowicemi (Peiskretscham) je chybné. [úsudek] Závěť tak patří muži usedlému u Lehnice, kde zemřel penzionovaný major pluku Strachwitz (č. 43); od tohoto pluku odešel roku 1799 jako major i kapitán von Gillern. Křestní jména Friedrich Wilhelm (křest dcery 1797) a Franz Leopold (katalog závěti) se ale liší, zda jde o jednoho, nebo dva muže, zůstává otevřené."
+        "Peiswitz, sídlo majora ve výslužbě Franze Leopolda von Gillern podle katalogu jeho závěti z roku 1835, je podle místopisného slovníku Meyers ves v kraji Goldberg-Haynau ve vládním obvodu Lehnice (katolická fara Rothbrünnig, evangelická Straupitz). Katalogové ztotožnění s Pyskowicemi (Peiskretscham) je chybné. [úsudek] Závěť tak patří muži usedlému u Lehnice, kde zemřel penzionovaný major pluku Strachwitz (č. 43); od tohoto pluku odešel roku 1799 jako major i kapitán von Gillern. Křestní jména Friedrich Wilhelm (křest dcery 1797) a Franz Leopold (katalog závěti) se ale liší, zda jde o jednoho, nebo dva muže, zůstává otevřené.",
+        "Dne 25. 11. 1788 se v Eisemostu (Żelazny Most) na Hlohovsku oženil poručík Friedrich Wilhelm von Giller se slečnou Marií Theresií von Klobuczinsky. [domněnka] Mohl to být týž Friedrich Wilhelm v prvním manželství; jeho manželka zemřelá 1817 se jmenovala Mariana rozená von Rochow. Doklad chybí."
       ],
       "zaznamy": [
         "j_1795_liegnitz_gillern_kapitan_43_pluk",
@@ -7567,7 +7577,8 @@
         "j_1809_liegnitz_giller_carl_akademie",
         "o_1817_breslau_gillern_carl_von_koenig",
         "z_1835_liegnitz_gillern_major_tisk",
-        "z_1835_gillern_major_strachwitz_mwb"
+        "z_1835_gillern_major_strachwitz_mwb",
+        "o_1788_eisemost_giller_friedrich_wilhelm_klobuczinsky"
       ]
     },
     "mariane_rochow_liegnitz": {
@@ -8628,6 +8639,54 @@
           "vztah": "pravděpodobná matka",
           "profil": "caroline_auguste_gillern_arnold"
         }
+      ]
+    },
+    "maria_amalia_peiskern_1787": {
+      "jmeno": "Maria Amalia von Giller z Peiskern",
+      "krest": "Maria Amalia Josepha Francisca Adolphina Antonia",
+      "roky": "* 21. 8. 1787 Peiskern u Winzigu",
+      "stav": "doc",
+      "vazba": "Dcera „paní baronky von Giller“ v Peiskern. [úsudek] Asi 85 %, že rodiči byli Carl Joseph svobodný pán z Gillernů a Antonie rozená von Nerlich; zůstává mezi nezařazenými, dokud se nenajde zápis se jmény rodičů.",
+      "fakta": [
+        "Slezský měsíčník ohlásil, že 21. 8. 1787 se paní baronce von Giller v Peiskern u Winzigu narodila dcera Maria Amalia Josepha Francisca Adolphina Antonia. Jména rodičů zpráva neuvádí.",
+        "[úsudek] Peiskern koupil v říjnu 1785 baron von Gillern od vdovy von Bojanowsky a v květnu 1788 ho baron von Gillern prodal. Místopis z roku 1787 uvádí barona von Gillern jako majitele Gorkau a Peiskern. Carl Joseph se oženil v dubnu 1785 a od podzimu 1788 se mu rodily děti v Polnisch Gandau; poslední z jejích křestních jmen, Antonia, odpovídá jménu jeho manželky. Druhý baron téže doby, Johann Christoph, sídlil v Kulmikau, kde se mu v srpnu 1786 narodil syn."
+      ],
+      "zaznamy": [
+        "n_1787_peiskern_giller_maria_amalia_tisk"
+      ],
+      "vztahy": [
+        {
+          "vztah": "pravděpodobný otec (asi 85 %)",
+          "profil": "carl_joseph"
+        }
+      ]
+    },
+    "luise_gillern_wense": {
+      "jmeno": "Luise von der Wense, rozená von Gillern",
+      "krest": "Luise",
+      "roky": "* 12. 5. 1796 Nieder-Kempendorf – † 5. 8. 1882 Opolí",
+      "stav": "doc",
+      "vazba": "Třetí manželka (od 1848) královského pruského kapitána ve výslužbě Friedricha Georga Ludwiga von der Wense († 1861 Opolí). Rodiče nejsou doloženi.",
+      "fakta": [
+        "Podle šlechtické ročenky (Gotha 1900) se narodila 12. 5. 1796 v Nieder-Kempendorfu, roku 1848 se v Opolí provdala za kapitána ve výslužbě Friedricha Georga Ludwiga von der Wense (* 1779 Celle, † 19. 8. 1861 Opolí) jako jeho třetí manželka a zemřela 5. 8. 1882 v Opolí jako katolička. Pozdější ročník (1904) uvádí datum úmrtí 3. 2. 1882.",
+        "[domněnka] Mohla patřit k hornoslezské katolické rodině Carla Josepha svobodného pána z Gillernů († 1824 Ober-Glogau), jehož děti se rodily v letech 1787–1793; odhad asi 40 %. Rozhodující by byl křest 1796 se jmény rodičů."
+      ],
+      "zaznamy": [
+        "o_1848_oppeln_wense_luise_gillern_gotha"
+      ]
+    },
+    "caroline_hund_giller": {
+      "jmeno": "Caroline von Hund, rozená von Giller",
+      "krest": "Caroline",
+      "roky": "† 5. 11. (?) 1793 Schützendorf u Münsterbergu",
+      "stav": "doc",
+      "vazba": "Manželka Siegfrieda svobodného pána von Hund na Schützendorfu u Münsterbergu (Ziębice). Rodiče nejsou doloženi.",
+      "fakta": [
+        "Zemřela 5. dne měsíce (podle sešitu nejspíš listopadu) 1793 na Schützendorfu u Münsterbergu na zhoubnou žlučovou a hnilobnou horečku. Kronika ji uvádí jako „Caroline, geb. Freyin v. Giller“, choť Siegfrieda svobodného pána von Hund.",
+        "Přehled statků rodu ve Slezsku uvádí Schützendorf (1793); zřejmě právě podle tohoto sňatku."
+      ],
+      "zaznamy": [
+        "z_1793_schuetzendorf_hund_caroline_giller_tisk"
       ]
     },
     "woyciechowsky_gillern_otmuchow": {
@@ -11559,6 +11618,20 @@
             "manzel": "Charlotte von Winkler",
             "pozn": "Baron poručík. Domácnost v Horních Marklowicích je doložená v letech 1819 a 1823. Možná totožný s Josephem Antoniem, narozeným 15. 8. 1790 v Polnisch Gandau, synem Carla Josepha z hlavního stromu, který zemřel roku 1824 v nedalekém Ober-Glogau; doklad chybí.",
             "profil": "joseph_rosnochau_marklowice"
+          },
+          {
+            "jmeno": "Maria Amalia von Giller z Peiskern",
+            "stav": "doc",
+            "roky": "* 21. 8. 1787 Peiskern u Winzigu",
+            "pozn": "Dcera baronky von Giller v Peiskern. [úsudek] Asi 85 %, že byla dcerou Carla Josepha z hlavního stromu a Antonie von Nerlich; doklad se jmény rodičů chybí.",
+            "profil": "maria_amalia_peiskern_1787"
+          },
+          {
+            "jmeno": "Luise von der Wense, rozená von Gillern",
+            "stav": "doc",
+            "roky": "* 12. 5. 1796 Nieder-Kempendorf – † 5. 8. 1882 Opolí",
+            "pozn": "Katolička, od 1848 manželka kapitána Friedricha Georga Ludwiga von der Wense v Opolí. Rodiče neznámí.",
+            "profil": "luise_gillern_wense"
           }
         ],
         "mimo": true
@@ -11656,6 +11729,13 @@
             "stav": "doc",
             "roky": "doložena 1820 Otmuchov, 1824 Simsdorf; † nejpozději 4. 6. 1869 Kladsko [úsudek]",
             "profil": "woyciechowsky_gillern_otmuchow"
+          },
+          {
+            "jmeno": "Caroline von Hund, rozená von Giller",
+            "stav": "doc",
+            "roky": "† 5. 11. (?) 1793 Schützendorf u Münsterbergu",
+            "pozn": "Manželka Siegfrieda svobodného pána von Hund. Rodiče neznámí.",
+            "profil": "caroline_hund_giller"
           },
           {
             "jmeno": "Eleonore Gillernová",

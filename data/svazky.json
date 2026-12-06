@@ -3597,5 +3597,54 @@
   "svazek": "Breslauer Zeitung, 4. 6. 1869",
   "popis": "Rubrika „Familien-Nachrichten – Todesfälle“ na s. 6.",
   "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4GL4MBBIS6E37KHSGGG6E37HUAXREYFI?issuepage=6"
+ },
+ "tisk_provinzialblaetter_1785_10": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, říjen 1785 (sv. 2, sešit 10)",
+  "popis": "Kronika: koupě statků na s. 372 (PDF 76).",
+  "url": "https://sbc.org.pl/dlibra/publication/1117/edition/984"
+ },
+ "tisk_provinzialblaetter_1788_05": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, květen 1788 (sv. 7, sešit 5)",
+  "popis": "Kronika: změny držby statků na s. 492 (PDF 92).",
+  "url": "https://sbc.org.pl/dlibra/publication/2204/edition/2018"
+ },
+ "tisk_provinzialblaetter_1787_6": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 1787, sv. 6, sešity 7–12",
+  "popis": "Kronika: narození za srpen 1787 na s. 280–281 (PDF 286–287).",
+  "url": "https://sbc.org.pl/dlibra/publication/1178559/edition/1081211"
+ },
+ "tisk_provinzialblaetter_1788_8": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter 1788, sv. 8, sešity 7–12",
+  "popis": "Kronika: změny ve službě (říjen 1788) na s. 386 (PDF asi 393).",
+  "url": "https://sbc.org.pl/dlibra/publication/1178561/edition/1079955"
+ },
+ "tisk_provinzialblaetter_1789_01": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, leden 1789 (sv. 9, sešit 1)",
+  "popis": "Kronika: sňatky za listopad 1788 na s. 78 (PDF 80).",
+  "url": "https://sbc.org.pl/dlibra/publication/2226/edition/2038"
+ },
+ "tisk_provinzialblaetter_1793_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, prosinec 1793 (sv. 18, sešit 12)",
+  "popis": "Kronika: úmrtí na s. 562 (PDF 90).",
+  "url": "https://sbc.org.pl/dlibra/publication/3561/edition/3302"
+ },
+ "gotha_adelige_haeuser_1900": {
+  "archiv": "Internet Archive",
+  "portal": "archive.org",
+  "svazek": "Gothaisches genealogisches Taschenbuch der adeligen Häuser, Teil A, 1900",
+  "popis": "Heslo Wense, I. linie, 1. větev, 1. odnož na s. 883.",
+  "url": "https://archive.org/details/gothaischesgenea1900goth/page/883/mode/1up"
  }
 }

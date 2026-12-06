@@ -11068,5 +11068,89 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1785_pbl_peisker_gillern_koupe": {
+  "boxes": [
+   [
+    0.0,
+    0.8,
+    1.0,
+    0.915
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1788_pbl_peiskern_tscheltsch_gillern_prodej": {
+  "boxes": [
+   [
+    0.0,
+    0.625,
+    1.0,
+    0.735
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1787_peiskern_giller_maria_amalia_tisk": {
+  "boxes": [
+   [
+    0.0,
+    0.8,
+    1.0,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1788_pbl_fusilier_bataillon_gillern": {
+  "boxes": [
+   [
+    0.0,
+    0.7,
+    1.0,
+    0.84
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1788_eisemost_giller_friedrich_wilhelm_klobuczinsky": {
+  "boxes": [
+   [
+    0.0,
+    0.735,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1793_schuetzendorf_hund_caroline_giller_tisk": {
+  "boxes": [
+   [
+    0.0,
+    0.5,
+    1.0,
+    0.64
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1848_oppeln_wense_luise_gillern_gotha": {
+  "boxes": [
+   [
+    0.0,
+    0.57,
+    1.0,
+    0.775
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

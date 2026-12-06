@@ -28,7 +28,6 @@ Pravidla:
   - Moravské zemské desky (koupě Koryčan 1742) jsou jen na mikrofilmu v badatelně MZA.
   - Katalog MZA má **revers k zemi „Josef Karel z Gillernu“, Vídeň 8. 1. 1729** (Reversy k zemi, inv. 122) a složku **„Z Gillern“** v aktech šlechtických (sign. 4, karton 20). Obojí je nedigitalizované. Revers znamená, že ho roku 1728/1729 přijal mezi své stavy **moravský zemský sněm**. Sněmovní usnesení a pamětní knihy mohou mít opis diplomu nebo jeho shrnutí.
   - Krnovské zemské desky 1733–1740 (inv. 952) mají jen purkrabího Carla Josepha jako svědka 15. 6. 1737.
-- **Krnovský komorní purkrabí Carl Joseph** (* 1696, manželka Maria Magdalena rozená von Mohr) je doložen do roku 1740; 1756 je purkrabím jiný. V letech 1757–1760 se soudil s Janem Juliem z Froblu o pozůstalost **Mariany z Froblů**, pohřbené v Krnově v dubnu 1757 ve věku 28 let (bez rodičů a manžela). [domněnka] Byla jeho dcerou a manželkou Jana Františka z Froblů na Loděnici († před 1756). Sňatek se v Krnově ani v Neplachovicích dosud nenašel.
 
 **Už prošlé (neopakuj):**
 - ZA Opava:

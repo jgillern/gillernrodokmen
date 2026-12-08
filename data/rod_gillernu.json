@@ -8026,7 +8026,8 @@
         "Přehled roudenských plateb z 5. 2. 1692 uvádí 36 tolarů Christophovi za pohledávku koupenou od Rosiny. Pod stejným součtem 42 tolarů se uvádí také částka 6 tolarů pro dceru Lorentze Bartela (?). Na dalším listu je další platba Rosině Englischové.",
         "Roudenský účet z roku 1709 dokládá Michalova bratra Jörga Hampela. Jméno, místo i rok odpovídají roudenskému rychtáři Georgovi Hampelovi, který v kunčických splátkách téhož roku přebíral podíl za Elisabeth Gillerovou. Ztotožnění je pravděpodobné.",
         "Originál šternberského urbáře z 6. 10. 1664 i jeho ověřený opis z 9. 9. 1694 vedou u Drothütten stále Michela Fürrleho (Firleho), který z ní platí 10 grošů každý termín. Pozdější přípisky na okraji jmenují Michela Mauera, v opisu snad Josepha (?) Maurera. Christoph ani Friedrich Giller v nich jmenováni nejsou a datum převodu u položky chybí. [úsudek] Christoph tedy Drothütten nabyl po 6. 10. 1664 a nejpozději 22. 6. 1680, pravděpodobně do 10. 12. 1677.",
-        "Záhlaví vsi Karlovec v urbáři z roku 1664 počítá usedlé „i s rychtářem a Drothütten“; pozdější doplněk uvádí jednoho dědičného rychtáře (?), jednoho svobodníka, 10 zahradníků a 25 domkářů. [úsudek] Tím svobodníkem byl nejspíš držitel Drothütten, což odpovídá svobodné usedlosti, kterou Christoph roku 1680 prodal."
+        "Záhlaví vsi Karlovec v urbáři z roku 1664 počítá usedlé „i s rychtářem a Drothütten“; pozdější doplněk uvádí jednoho dědičného rychtáře (?), jednoho svobodníka, 10 zahradníků a 25 domkářů. [úsudek] Tím svobodníkem byl nejspíš držitel Drothütten, což odpovídá svobodné usedlosti, kterou Christoph roku 1680 prodal.",
+        "Gruntovní kniha Karlovce 1672–1802 má oddíl svobodného statku Drothütten až od 2. 1. 1714 (?), kdy Michl Maurer prodal „privilegovaný svobodný statek“ synovi Friedrichovi za 400 zlatých; roku 1744 ho vdova Mariana Maurerová předala synovi. Christophův prodej z roku 1680 ani jeho nabytí statku kniha nezapisuje. [úsudek] Maurerové drželi Drothütten po Christophovi nejméně do roku 1779, což podporuje, že kupcem z roku 1680 byl Michel Maurer."
       ],
       "zaznamy": [
         "j_1649_kuncice_giller_odkup_kuntz",
@@ -8060,7 +8061,8 @@
         "j_1709_roudno_hampel_bratr",
         "j_1664_karlovec_zahlavi_drothutten_freysass",
         "j_1664_karlovec_firle_drothutten_original",
-        "j_1694_karlovec_firle_drathutten_opis"
+        "j_1694_karlovec_firle_drathutten_opis",
+        "j_1714_karlovec_drothutten_maurer_prodej"
       ],
       "vztahy": [
         {
@@ -8778,7 +8780,9 @@
         "Koncem prosince 1838 se paní obchodníka Zehgeho, rozené von Gillern, v Bolkenhainu narodil syn; jméno dítěte zpráva neuvádí.",
         "[domněnka] Mohla pocházet z lehnické rodiny majora Friedricha Wilhelma von Gillern a Mariany rozené von Rochow, kde jsou doloženy dvě dcery jménem Sophie (1797, 1798). V Bolkenhainu zemřel roku 1844 Alexander von König ve 24. roce, pravděpodobně syn lehnické Sophie provdané roku 1818 za poručíka von König. Sophie Zehgeová tak mohla být jeho tetou, nebo matkou, pokud se ovdovělá Sophie von König znovu vdala. Oddací zápis s rodiči nevěsty dosud k dispozici není.",
         "Dne 29. 10. 1840 se v Bolkenhainu narodil syn paní obchodníka se suknem Zehgeho; rodné jméno matky ani jméno dítěte zpráva neuvádí.",
-        "Obchodník C. G. Zehge v Bolkenhainu byl roku 1846 potvrzen jako agent Berlínské požární pojišťovny."
+        "Obchodník C. G. Zehge v Bolkenhainu byl roku 1846 potvrzen jako agent Berlínské požární pojišťovny.",
+        "Evangelická pohřební kniha Bolkenhainu 1848–1859 její úmrtí neuvádí. Zapisuje 17. 11. 1850 smrt vdovy Johanne Friederike Zehge rozené Gelhold (?), 73 let, [domněnka] nejspíš matky nebo tchyně obchodníka Zehgeho, a roku 1850 dítě obchodníka Schlaweho a Eveline (?) rozené von König.",
+        "Obchodník Zehge byl v Bolkenhainu ještě v září 1853, kdy složil agenturu Pruské národní pojišťovny. Podle rejstříku polských matrik byl roku 1834 v Bolkenhainu pokřtěn syn Christiana Gottlieba Zehgeho a Johanny Christiany Eleonory rozené Geschwendt. [úsudek] Pokud jde o téhož C. G. Zehgeho, byla Sophie jeho druhou manželkou."
       ],
       "zaznamy": [
         "o_1837_bolkenhain_zehge_sophie_gillern_pbl",
@@ -8801,18 +8805,20 @@
     "agnes_gillern_hollinck_1844": {
       "jmeno": "Agnes svobodná paní von Gillern, provdaná von Hollink",
       "krest": "Agnes",
-      "roky": "× 22. 8. 1844 Vratislav, pravděpodobně † 4. 11. 1847 Frankenstein",
+      "roky": "* asi 1820/21 – × 22. 8. 1844 Vratislav – † 4. 11. 1847 Frankenstein",
       "stav": "doc",
       "vazba": "Manželka poručíka, později nadporučíka, a daňového úředníka von Hollinka z Frankensteinu (Ząbkowice Śląskie). Rodiče nejsou doloženi.",
       "fakta": [
         "Dne 22. 8. 1844 se ve Vratislavi oženil poručík a daňový úředník von Hollinck z Frankensteinu s Agnes svobodnou paní von Gillern. Dobový tisk píše příjmení ženicha jako Hollinck i Hollink.",
         "Dne 5. 6. 1845 se ve Frankensteinu narodila dcera manželce poručíka a daňového úředníka von Hollinka, rozené svobodné paní von Gillern; jméno dítěte zpráva neuvádí.",
-        "Dne 4. 11. 1847 zemřela ve Frankensteinu manželka nadporučíka a daňového úředníka von Hollinka ve 27. roce věku; jméno zprávu neuvádí. [úsudek] Jde pravděpodobně o Agnes, narozenou tedy asi 1820/21 (odhad asi 80 %); druhý sňatek pana von Hollinka mezi 1844 a 1847 doložen není."
+        "Dne 4. 11. 1847 zemřela ve Frankensteinu manželka nadporučíka a daňového úředníka von Hollinka ve 27. roce věku; jméno zprávu neuvádí. Lipská Deutsche Allgemeine Zeitung z 15. 11. 1847 uvádí mezi zemřelými „paní premiérporučíkovou Agnes von Hollink ve Frankensteinu“, takže zemřelou je Agnes. Narodila se mezi 5. 11. 1820 a 4. 11. 1821.",
+        "[domněnka] Do tohoto rozmezí spadá narození dcery Frd. Wilh. Ottilie (21. 12. 1820) v domácnosti Carla Friedricha Wilhelma von Gillern a Friederike rozené von König ve Vratislavi, kde se Agnes roku 1844 vdávala. Jméno Agnes ale v oznámení není; že by šlo o tutéž dívku nebo o její sestru, odhaduje Claude jen asi na 20 %."
       ],
       "zaznamy": [
         "o_1844_breslau_hollinck_agnes_gillern_pbl",
         "n_1845_frankenstein_hollink_gillern_dcera",
-        "z_1847_frankenstein_hollink_manzelka"
+        "z_1847_frankenstein_hollink_manzelka",
+        "z_1847_daz_hollink_agnes"
       ],
       "vztahy": [
         {
@@ -8867,7 +8873,7 @@
     "carl_friedrich_wilhelm_lehnice": {
       "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
       "krest": "Carl Friedrich Wilhelm",
-      "roky": "× 15. 10. 1817 Vratislav, doložen v Lehnici jako kmotr 1828",
+      "roky": "* 29. 6. 1793 Hlohov (?) – † 26. 6. 1866 Vratislav; rytmistr 1. kyrysnického pluku",
       "stav": "doc",
       "vazba": "Oswaldův pravděpodobný stejnojmenný kmotr. Příbuzenský vztah k jeho otci Moritzovi zůstává otevřený.",
       "fakta": [
@@ -8883,7 +8889,9 @@
         "Ve Vratislavi se 24. 7. 1843 narodila dcera Anna Luise Josepha Charlotte manželce rytmistra ve výslužbě barona von Gillern, rozené von Grambkow. Dne 26. 6. 1866 zemřel ve Vratislavi náhle na mrtvici královský pruský rytmistr ve výslužbě svobodný pán von Gillern; oznámení podepsali jen „hluboce zarmoucení pozůstalí“. Vojenský týdeník z 9. 3. 1867 jej uvádí jako rytmistra ve výslužbě, naposledy u nynějšího Leib-kyrysnického pluku č. 1, tedy u bývalého 1. (slezského) kyrysnického pluku. [úsudek] Carl sloužil u tohoto pluku od roku 1817, roku 1832 se stal rytmistrem a 16. 11. 1833 odešel s penzí; jeho první manželka zemřela roku 1830. Rytmistr ve výslužbě s druhou manželkou rozenou von Grambkow a zemřelý z roku 1866 je tedy pravděpodobně on (odhad asi 85 %). Křestní jméno rytmistra žádná z těchto zpráv neuvádí.",
         "V Hlohově byl 30. 6. 1793 pokřtěn Carl Friedrich Wilhelm, narozený 29. 6. 1793, syn Friedricha Wilhelma von Gillern, kapitána pluku prince Anhalta, a Anny Mariany rozené Rochow. [úsudek] Stejná tři křestní jména, rok narození a Hlohov jako u studenta lehnické akademie dávají asi 85 %, že jde o pozdějšího ženicha z roku 1817. Vyznání hlohovské knihy (akademie uvádí katolíka) zůstává k ověření.",
         "Dne 16. 11. 1833 dostal rytmistr baron von Gillern od 1. kyrysnického pluku propuštění s plukovní uniformou, vyhlídkou na civilní zaopatření a penzí. [úsudek] Pluk i hodnost navazují na Carlovo povýšení na rytmistra v roce 1832.",
-        "Dne 14. 9. 1835 byl ve vratislavském posádkovém kostele pokřtěn syn penzionovaného rytmistra von Gillern; jméno dítěte zpráva neuvádí. Koncem listopadu 1846 byla paní rytmistrová baronka von Gillern zvolena představenou vratislavské elementární školy č. VI. [úsudek] Obě zprávy patří nejspíš do domácnosti rytmistra ve výslužbě s manželkou rozenou von Grambkow."
+        "Dne 14. 9. 1835 byl ve vratislavském posádkovém kostele pokřtěn syn penzionovaného rytmistra von Gillern; jméno dítěte zpráva neuvádí. Koncem listopadu 1846 byla paní rytmistrová baronka von Gillern zvolena představenou vratislavské elementární školy č. VI. [úsudek] Obě zprávy patří nejspíš do domácnosti rytmistra ve výslužbě s manželkou rozenou von Grambkow.",
+        "Křestní kniha vratislavské evangelické posádkové obce zapisuje pod č. 41/1835 syna Ernsta Heinricha Adolpha (* 19. 8. 1835, pokřtěn doma 14. 9. 1835). Otcem je výslovně „Carl Friedrich Wilhelm Baron von Gillern, Rittmeister a. D.“, matkou Emilie Juliane Auguste rozená von Grumbkow. Mezi nepřítomnými kmotry jsou paní plukovníková von König, paní von Grumbkow a major von Gillern. Tím je přímo doloženo, že penzionovaný rytmistr s manželkou rozenou von Grumbkow (v tisku též Grambkow) se jmenoval Carl Friedrich Wilhelm. [úsudek] Rytmistr ve výslužbě, který zemřel 26. 6. 1866 ve Vratislavi jako bývalý důstojník téhož pluku, je proto Carl Friedrich Wilhelm, asi 95 % (dříve 85 %).",
+        "[domněnka] Nepřítomným kmotrem „majorem von Gillern“ mohl být jeho otec, major ve výslužbě v Lehnici († 16. 11. 1835), nebo major von Gillern zemřelý 1846 v Michelsdorfu; zápis křestní jméno neuvádí."
       ],
       "zaznamy": [
         "j_1832_breslau_gillern_povyseni_rytmistr",
@@ -8905,7 +8913,8 @@
         "j_1833_breslau_gillern_rytmistr_propusteni",
         "n_1835_breslau_gillern_syn_posadkovy_kostel",
         "j_1846_breslau_gillern_baronka_predstavena_skoly",
-        "z_1866_gillern_rytmistr_leib_kyrysnici_mwb"
+        "z_1866_gillern_rytmistr_leib_kyrysnici_mwb",
+        "n_1835_breslau_garnison_gillern_ernst_heinrich_adolph"
       ],
       "vztahy": [
         {
@@ -8948,7 +8957,8 @@
         "Kniha zemřelých berlínské evangelické posádkové obce zapisuje roku 1864 „Herr Dominicus, Baron von Gillern“, podplukovníka ve výslužbě, ve věku 65 let a 11 měsíců (narozen tedy asi v září 1798); pohřben byl 17. 8. 1864. Rodiče ani místo narození zápis neuvádí.",
         "Podle rejstříku berlínských knih zemřelých zemřela Marie Henriette von Gillern, „alias Krüger“, 27. 2. 1871 v Berlíně a byla pohřbena 1. 3. 1871; jeden záznam udává narození 31. 5. 1806, druhý věk 64 let. Manžel je uveden jen jako „von Gillern“. Údaje odpovídají vdově po podplukovníkovi z novin a adresářů.",
         "[úsudek] Podle gothajské ročenky 1872 potvrdil pruský heroldský úřad 3. 11. 1855 otci Georga (* 3. 4. 1835), podplukovníkovi ve výslužbě, oprávněnost titulu svobodného pána – tedy Dominikovi. Datum odpovídá začátku rodového spisu heroldského úřadu (od 1855) a změně Georgova příjmení z Krüger na von Gillern v letech 1855–1856. Berlínský adresář 1862 ho vede jako „v. Gillern, Oberst-Lieutenant a. D.“ na Friedrichstraße 35.",
-        "[úsudek] 28. 9. 1797 se svobodné paní von Gillern na Nieder-Kunzendorfu u Münsterbergu, statku Carla Josepha, narodil syn bez uvedeného jména. Dominikus se podle pohřebního zápisu (65 let a 11 měsíců při úmrtí 14. 8. 1864) narodil asi v září 1798: měsíc souhlasí, rok se liší o jeden. [domněnka] Mohlo jít o Dominika s věkem v pohřebním zápisu o rok nižším. Spolu s úmrtním oznámením Antonie z roku 1830, které podepsal syn ve funkci pobočníka 2. oddílu střelců, odhaduje Claude, že Dominikus byl synem Carla Josepha a Antonie, asi na 80 % – pod Janovou hranicí 90 % pro zařazení do stromu."
+        "[úsudek] 28. 9. 1797 se svobodné paní von Gillern na Nieder-Kunzendorfu u Münsterbergu, statku Carla Josepha, narodil syn bez uvedeného jména. Dominikus se podle pohřebního zápisu (65 let a 11 měsíců při úmrtí 14. 8. 1864) narodil asi v září 1798: měsíc souhlasí, rok se liší o jeden. [domněnka] Mohlo jít o Dominika s věkem v pohřebním zápisu o rok nižším. Spolu s úmrtním oznámením Antonie z roku 1830, které podepsal syn ve funkci pobočníka 2. oddílu střelců, odhaduje Claude, že Dominikus byl synem Carla Josepha a Antonie, asi na 80 % – pod Janovou hranicí 90 % pro zařazení do stromu.",
+        "Podle rejstříku polských matrik se roku 1854 ve Vratislavi oženil Dominicus von Gillern s Marií Henriettou Krueger. [úsudek] Sňatek vysvětluje, proč syn Georg (* 1835) nesl do roku 1856 jméno Krüger a poté von Gillern. Obraz zápisu zatím přečten není."
       ],
       "zdroje": [
         {

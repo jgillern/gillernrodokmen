@@ -8010,7 +8010,9 @@
         "22. 6. 1680 prodal na šternberském hradě svou svobodnou usedlost Drotthütten pod Karlovcem za 445 rýnských zlatých a 20 krejcarů. Kupcem byl podle soupisu z roku 1678 a shodného urbářového přípisu velmi pravděpodobně Michel Maurer (též Mauer) z Roudna.",
         "Urbář z roku 1652 jmenuje u Drathütten Michela Firleho. Při prodeji domku Georgu Tätzlerovi roku 1658 si Firle vyhradil práva pro sebe i budoucího držitele svého statku. Firle je roku 1667 mezi karloveckými svědky. V urbáři z roku 1664 má jako pozdější jméno u své položky Michela Mauera. Datum a způsob Christophova nabytí svobodné usedlosti zůstávají otevřené.",
         "Přehled roudenských plateb z 5. 2. 1692 uvádí 36 tolarů Christophovi za pohledávku koupenou od Rosiny. Pod stejným součtem 42 tolarů se uvádí také částka 6 tolarů pro dceru Lorentze Bartela (?). Na dalším listu je další platba Rosině Englischové.",
-        "Roudenský účet z roku 1709 dokládá Michalova bratra Jörga Hampela. Jméno, místo i rok odpovídají roudenskému rychtáři Georgovi Hampelovi, který v kunčických splátkách téhož roku přebíral podíl za Elisabeth Gillerovou. Ztotožnění je pravděpodobné."
+        "Roudenský účet z roku 1709 dokládá Michalova bratra Jörga Hampela. Jméno, místo i rok odpovídají roudenskému rychtáři Georgovi Hampelovi, který v kunčických splátkách téhož roku přebíral podíl za Elisabeth Gillerovou. Ztotožnění je pravděpodobné.",
+        "Originál šternberského urbáře z 6. 10. 1664 i jeho ověřený opis z 9. 9. 1694 vedou u Drothütten stále Michela Fürrleho (Firleho), který z ní platí 10 grošů každý termín. Pozdější přípisky na okraji jmenují Michela Mauera, v opisu snad Josepha (?) Maurera. Christoph ani Friedrich Giller v nich jmenováni nejsou a datum převodu u položky chybí. [úsudek] Christoph tedy Drothütten nabyl po 6. 10. 1664 a nejpozději 22. 6. 1680, pravděpodobně do 10. 12. 1677.",
+        "Záhlaví vsi Karlovec v urbáři z roku 1664 počítá usedlé „i s rychtářem a Drothütten“; pozdější doplněk uvádí jednoho dědičného rychtáře (?), jednoho svobodníka, 10 zahradníků a 25 domkářů. [úsudek] Tím svobodníkem byl nejspíš držitel Drothütten, což odpovídá svobodné usedlosti, kterou Christoph roku 1680 prodal."
       ],
       "zaznamy": [
         "j_1649_kuncice_giller_odkup_kuntz",
@@ -8041,7 +8043,10 @@
         "j_1678_roudno_maurer_soupis",
         "j_1680_karlovec_giller_prodej_drotthutten",
         "j_1692_roudno_giller_splatka",
-        "j_1709_roudno_hampel_bratr"
+        "j_1709_roudno_hampel_bratr",
+        "j_1664_karlovec_zahlavi_drothutten_freysass",
+        "j_1664_karlovec_firle_drothutten_original",
+        "j_1694_karlovec_firle_drathutten_opis"
       ],
       "vztahy": [
         {
@@ -8757,12 +8762,16 @@
       "fakta": [
         "Dne 26. 9. 1837 se v Bolkenhainu oženil C. G. Zehge se Sophií svobodnou paní von Gillern.",
         "Koncem prosince 1838 se paní obchodníka Zehgeho, rozené von Gillern, v Bolkenhainu narodil syn; jméno dítěte zpráva neuvádí.",
-        "[domněnka] Mohla pocházet z lehnické rodiny majora Friedricha Wilhelma von Gillern a Mariany rozené von Rochow, kde jsou doloženy dvě dcery jménem Sophie (1797, 1798). V Bolkenhainu zemřel roku 1844 Alexander von König ve 24. roce, pravděpodobně syn lehnické Sophie provdané roku 1818 za poručíka von König. Sophie Zehgeová tak mohla být jeho tetou, nebo matkou, pokud se ovdovělá Sophie von König znovu vdala. Oddací zápis s rodiči nevěsty dosud k dispozici není."
+        "[domněnka] Mohla pocházet z lehnické rodiny majora Friedricha Wilhelma von Gillern a Mariany rozené von Rochow, kde jsou doloženy dvě dcery jménem Sophie (1797, 1798). V Bolkenhainu zemřel roku 1844 Alexander von König ve 24. roce, pravděpodobně syn lehnické Sophie provdané roku 1818 za poručíka von König. Sophie Zehgeová tak mohla být jeho tetou, nebo matkou, pokud se ovdovělá Sophie von König znovu vdala. Oddací zápis s rodiči nevěsty dosud k dispozici není.",
+        "Dne 29. 10. 1840 se v Bolkenhainu narodil syn paní obchodníka se suknem Zehgeho; rodné jméno matky ani jméno dítěte zpráva neuvádí.",
+        "Obchodník C. G. Zehge v Bolkenhainu byl roku 1846 potvrzen jako agent Berlínské požární pojišťovny."
       ],
       "zaznamy": [
         "o_1837_bolkenhain_zehge_sophie_gillern_pbl",
         "n_1838_bolkenhain_zehge_gillern_syn_pbl",
-        "z_1844_bolkenhain_koenig_alexander_pbl"
+        "z_1844_bolkenhain_koenig_alexander_pbl",
+        "n_1840_bolkenhain_zehge_syn_pbl",
+        "j_1846_bolkenhain_zehge_agent_pbl"
       ],
       "vztahy": [
         {
@@ -8776,21 +8785,25 @@
       ]
     },
     "agnes_gillern_hollinck_1844": {
-      "jmeno": "Agnes svobodná paní von Gillern, provdaná von Hollinck (?)",
+      "jmeno": "Agnes svobodná paní von Gillern, provdaná von Hollink",
       "krest": "Agnes",
-      "roky": "× 22. 8. 1844 Vratislav",
+      "roky": "× 22. 8. 1844 Vratislav, pravděpodobně † 4. 11. 1847 Frankenstein",
       "stav": "doc",
-      "vazba": "Manželka poručíka a daňového úředníka von Hollinck (?) z Frankensteinu (Ząbkowice Śląskie). Rodiče nejsou doloženi.",
+      "vazba": "Manželka poručíka, později nadporučíka, a daňového úředníka von Hollinka z Frankensteinu (Ząbkowice Śląskie). Rodiče nejsou doloženi.",
       "fakta": [
-        "Dne 22. 8. 1844 se ve Vratislavi oženil poručík a daňový úředník von Hollinck (?) z Frankensteinu s Agnes svobodnou paní von Gillern. Příjmení ženicha je čteno s malou nejistotou."
+        "Dne 22. 8. 1844 se ve Vratislavi oženil poručík a daňový úředník von Hollinck z Frankensteinu s Agnes svobodnou paní von Gillern. Dobový tisk píše příjmení ženicha jako Hollinck i Hollink.",
+        "Dne 5. 6. 1845 se ve Frankensteinu narodila dcera manželce poručíka a daňového úředníka von Hollinka, rozené svobodné paní von Gillern; jméno dítěte zpráva neuvádí.",
+        "Dne 4. 11. 1847 zemřela ve Frankensteinu manželka nadporučíka a daňového úředníka von Hollinka ve 27. roce věku; jméno zprávu neuvádí. [úsudek] Jde pravděpodobně o Agnes, narozenou tedy asi 1820/21 (odhad asi 80 %); druhý sňatek pana von Hollinka mezi 1844 a 1847 doložen není."
       ],
       "zaznamy": [
-        "o_1844_breslau_hollinck_agnes_gillern_pbl"
+        "o_1844_breslau_hollinck_agnes_gillern_pbl",
+        "n_1845_frankenstein_hollink_gillern_dcera",
+        "z_1847_frankenstein_hollink_manzelka"
       ],
       "vztahy": [
         {
           "vztah": "manžel",
-          "text": "von Hollinck (?), poručík a daňový úředník ve Frankensteinu"
+          "text": "von Hollink (Hollinck), poručík, od 1847 nadporučík, a daňový úředník ve Frankensteinu"
         }
       ]
     },
@@ -8849,8 +8862,10 @@
         "Podporučík baron von Gillern z 1. kyrysnického pluku je roku 1828 přidělen k olešnické zeměbraně. Ročenky 1829 a 1830 uvádějí u vratislavského pluku nadporučíka tohoto příjmení ve 3. eskadroně. [úsudek] Pluk a hodnost podporují totožnost s ženichem z roku 1817.",
         "Dne 9. 10. 1828 je u Oswaldova křtu v Goldbergu kmotrem poručík Carl Friedrich Wilhelm von Giller z Lehnice. [úsudek] Shoda všech křestních jmen s ženichem z Vratislavi podporuje společnou totožnost. Olešnice je služební přidělení podle ročenky, které samo nerozhoduje o bydlišti v době křtu.",
         "Možný starší doklad pochází z lehnické akademie, kde v letech 1809–1812 studoval katolík Carl von Giller, ročník 1793, z Hlohova.",
-        "Ve Vratislavi se 24. 7. 1843 narodila dcera Anna Luise Josepha Charlotte manželce rytmistra ve výslužbě barona von Gillern, rozené von Grambkow. Dne 26. 6. 1866 zemřel ve Vratislavi náhle na mrtvici královský pruský rytmistr ve výslužbě svobodný pán von Gillern; oznámení podepsali jen „hluboce zarmoucení pozůstalí“. [domněnka] Carl byl od roku 1832 rytmistrem 1. kyrysnického pluku ve Vratislavi a jeho první manželka zemřela roku 1830. Mohl tedy být tímto rytmistrem ve výslužbě s druhou manželkou rozenou von Grambkow (odhad asi 55 %). Křestní jméno rytmistra žádná z obou zpráv neuvádí.",
-        "V Hlohově byl 30. 6. 1793 pokřtěn Carl Friedrich Wilhelm, narozený 29. 6. 1793, syn Friedricha Wilhelma von Gillern, kapitána pluku prince Anhalta, a Anny Mariany rozené Rochow. [úsudek] Stejná tři křestní jména, rok narození a Hlohov jako u studenta lehnické akademie dávají asi 85 %, že jde o pozdějšího ženicha z roku 1817. Vyznání hlohovské knihy (akademie uvádí katolíka) zůstává k ověření."
+        "Ve Vratislavi se 24. 7. 1843 narodila dcera Anna Luise Josepha Charlotte manželce rytmistra ve výslužbě barona von Gillern, rozené von Grambkow. Dne 26. 6. 1866 zemřel ve Vratislavi náhle na mrtvici královský pruský rytmistr ve výslužbě svobodný pán von Gillern; oznámení podepsali jen „hluboce zarmoucení pozůstalí“. Vojenský týdeník z 9. 3. 1867 jej uvádí jako rytmistra ve výslužbě, naposledy u nynějšího Leib-kyrysnického pluku č. 1, tedy u bývalého 1. (slezského) kyrysnického pluku. [úsudek] Carl sloužil u tohoto pluku od roku 1817, roku 1832 se stal rytmistrem a 16. 11. 1833 odešel s penzí; jeho první manželka zemřela roku 1830. Rytmistr ve výslužbě s druhou manželkou rozenou von Grambkow a zemřelý z roku 1866 je tedy pravděpodobně on (odhad asi 85 %). Křestní jméno rytmistra žádná z těchto zpráv neuvádí.",
+        "V Hlohově byl 30. 6. 1793 pokřtěn Carl Friedrich Wilhelm, narozený 29. 6. 1793, syn Friedricha Wilhelma von Gillern, kapitána pluku prince Anhalta, a Anny Mariany rozené Rochow. [úsudek] Stejná tři křestní jména, rok narození a Hlohov jako u studenta lehnické akademie dávají asi 85 %, že jde o pozdějšího ženicha z roku 1817. Vyznání hlohovské knihy (akademie uvádí katolíka) zůstává k ověření.",
+        "Dne 16. 11. 1833 dostal rytmistr baron von Gillern od 1. kyrysnického pluku propuštění s plukovní uniformou, vyhlídkou na civilní zaopatření a penzí. [úsudek] Pluk i hodnost navazují na Carlovo povýšení na rytmistra v roce 1832.",
+        "Dne 14. 9. 1835 byl ve vratislavském posádkovém kostele pokřtěn syn penzionovaného rytmistra von Gillern; jméno dítěte zpráva neuvádí. Koncem listopadu 1846 byla paní rytmistrová baronka von Gillern zvolena představenou vratislavské elementární školy č. VI. [úsudek] Obě zprávy patří nejspíš do domácnosti rytmistra ve výslužbě s manželkou rozenou von Grambkow."
       ],
       "zaznamy": [
         "j_1832_breslau_gillern_povyseni_rytmistr",
@@ -8868,7 +8883,11 @@
         "j_1809_liegnitz_giller_carl_akademie",
         "n_1843_breslau_gillern_grambkow_dcera_pbl",
         "z_1866_breslau_gillern_rittmeister_sz",
-        "n_1793_glogau_gillern_carl_friedrich_wilhelm"
+        "n_1793_glogau_gillern_carl_friedrich_wilhelm",
+        "j_1833_breslau_gillern_rytmistr_propusteni",
+        "n_1835_breslau_gillern_syn_posadkovy_kostel",
+        "j_1846_breslau_gillern_baronka_predstavena_skoly",
+        "z_1866_gillern_rytmistr_leib_kyrysnici_mwb"
       ],
       "vztahy": [
         {
@@ -11916,10 +11935,10 @@
             "profil": "caroline_hund_giller"
           },
           {
-            "jmeno": "Agnes von Hollinck (?), rozená von Gillern",
+            "jmeno": "Agnes von Hollink, rozená von Gillern",
             "stav": "doc",
-            "roky": "× 22. 8. 1844 Vratislav",
-            "pozn": "Manželka poručíka a daňového úředníka z Frankensteinu. Rodiče neznámí.",
+            "roky": "× 22. 8. 1844 Vratislav, pravděpodobně † 4. 11. 1847 Frankenstein",
+            "pozn": "Manželka poručíka a daňového úředníka z Frankensteinu, dcera * 5. 6. 1845. Rodiče neznámí.",
             "profil": "agnes_gillern_hollinck_1844"
           },
           {

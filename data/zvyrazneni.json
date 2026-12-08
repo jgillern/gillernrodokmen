@@ -11524,5 +11524,137 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1664_karlovec_firle_drothutten_original": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1664_karlovec_zahlavi_drothutten_freysass": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1694_karlovec_firle_drathutten_opis": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1833_breslau_gillern_rytmistr_propusteni": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1846_bolkenhain_zehge_agent_pbl": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1846_breslau_gillern_baronka_predstavena_skoly": {
+  "boxes": [
+   [
+    0.0,
+    0.63,
+    1.0,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1835_breslau_gillern_syn_posadkovy_kostel": {
+  "boxes": [
+   [
+    0.0,
+    0.86,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1840_bolkenhain_zehge_syn_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.703,
+    1.0,
+    0.735
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1845_frankenstein_hollink_gillern_dcera": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1847_frankenstein_hollink_manzelka": {
+  "boxes": [
+   [
+    0.0,
+    0.735,
+    1.0,
+    0.835
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1866_gillern_rytmistr_leib_kyrysnici_mwb": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

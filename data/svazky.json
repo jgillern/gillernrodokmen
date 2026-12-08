@@ -3835,5 +3835,75 @@
   "svazek": "USC Opole, úmrtí 1882 (Nr. 1–404)",
   "popis": "Civilní úmrtní registr Opole 1882, 411 skenů; číslo skenu = číslo zápisu + 3.",
   "url": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/4760928"
+ },
+ "breslauer_zeitung_1846_12_02": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Breslauer Zeitung, 2. 12. 1846",
+  "popis": "Rubrika „Breslauer Communal-Angelegenheiten“, s. 4.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRF2TYWDP2BL2VKZWRB57VNTUE2YNIN4?issuepage=4"
+ },
+ "ddb_breslauer_erzaehler_1835_09_16": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Breslauer Erzähler, 16. 9. 1835",
+  "popis": "Seznam křtů, oddavek a úmrtí ve Vratislavi, s. 4.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/COEHC4TVJUE7UADWTUTO7PBCZRST76IL?issuepage=4"
+ },
+ "mwb_1833_11_30": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 30. 11. 1833",
+  "popis": "Oddíl „3. Abschiedsbewilligungen“, s. 2 čísla.",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5FTWFGYM7BXP2NHM3GG75NH7UHPU2Y6?issuepage=2"
+ },
+ "mwb_1867_03_09": {
+  "archiv": "Deutsche Digitale Bibliothek, Deutsches Zeitungsportal",
+  "portal": "Deutsches Zeitungsportal",
+  "svazek": "Militair-Wochenblatt, 9. 3. 1867",
+  "popis": "Seznam úmrtí penzionovaných a propuštěných důstojníků za říjen–prosinec 1866, s. 112 (6. strana čísla).",
+  "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/RWKLQIMIT33BCXGWBFNBLOLEQX2ESB36?issuepage=6"
+ },
+ "sternberk_urbar_50": {
+  "archiv": "Zemský archiv v Opavě, pobočka Olomouc, Velkostatek Šternberk (NAD 1547), inv. 50",
+  "portal": "Digitální badatelna ZA Opava",
+  "svazek": "Ověřený opis urbáře panství Šternberk z roku 1664, pořízený 9. 9. 1694 (213 snímků)",
+  "popis": "Dobový rejstřík na sn. 2; Karlsberg fol. 173, Karlsberg Dorf fol. 177 (snímek = folio − 4). Drothütten na sn. 176 (fol. 179v), poznámka 1682 na sn. 182 (fol. 186r).",
+  "url": "https://digi.archives.cz/da/vysledekDetail/c8c1620c54644fcc96b634f6efc862b3"
+ },
+ "tisk_provinzialblaetter_1840_11": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, listopad 1840 (sv. 112, Stück XI)",
+  "popis": "Kronika: narození za říjen 1840 na s. 494–495 (PDF 90–91).",
+  "url": "https://sbc.org.pl/dlibra/publication/788171/edition/737180/content"
+ },
+ "tisk_provinzialblaetter_1845_06": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, červen 1845 (sv. 121, Stück VI)",
+  "popis": "Kronika: narození za červen 1845 na s. 689 (PDF 111).",
+  "url": "https://sbc.org.pl/dlibra/publication/788333/edition/737299/content"
+ },
+ "tisk_provinzialblaetter_1845_08": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, srpen 1845 (sv. 122, Stück VIII)",
+  "popis": "Kronika: narození za červen 1845 na s. 229 (PDF 121).",
+  "url": "https://sbc.org.pl/dlibra/publication/788336/edition/737301/content"
+ },
+ "tisk_provinzialblaetter_1846_04": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, duben 1846 (sv. 123, Stück IV)",
+  "popis": "Kronika: potvrzení agentů pojišťoven na s. 436 (PDF 72–73).",
+  "url": "https://sbc.org.pl/dlibra/publication/788348/edition/737312/content"
+ },
+ "tisk_provinzialblaetter_1847_11": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, listopad 1847 (sv. 126, Stück XI)",
+  "popis": "Kronika: úmrtí za listopad 1847 na s. 477–478 (PDF 93–94).",
+  "url": "https://sbc.org.pl/dlibra/publication/788386/edition/737344/content"
  }
 }

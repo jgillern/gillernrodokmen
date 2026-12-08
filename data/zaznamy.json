@@ -10522,5 +10522,126 @@
   "strana": "s. 87–88",
   "odkaz": "https://sbc.org.pl/dlibra/publication/1069/edition/951/content",
   "pozn": "Přečetl pomocník (T6-1, 9. kolo)."
+ },
+ {
+  "klic": "j_1664_karlovec_firle_drothutten_original",
+  "druh": "J",
+  "datum": "6. 10. 1664 a pozdější přípis",
+  "nazev": "Karlovec – Michl Fürrle platí z Drothütten, na okraji Michel Mauer (originál urbáře)",
+  "shrnuti": "Originální list urbáře z roku 1664: Michl Fürrle platí každý termín 10 grošů z Drothütten, 4½ (?) groše z kousku pole, 1 zlatý robotních peněz, 4 denáry „Anfahl“ a 2 denáry vánoční pocty. Na levém okraji je jinou rukou připsán pozdější držitel „Michel Mauer“. Letopočet, dekret, odkaz na kupní knihu ani jméno Giller u položky nejsou.",
+  "svazek": "sternberk_urbar_49",
+  "strana": "sn. 524 (fol. 527r dole) a sn. 525 (fol. 527v nahoře)",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=524&myEntityUuid=211d551a5ad94da08f0422d8eb9b114b",
+  "pozn": "Potvrzuje Novotného výpis (záznam j_1664_karlovec_firle_mauer_urbar). Konec příjmení na okraji lze číst i „Maner“. Revizní poznámka „N. 1682 Drothütt[e]“ na sn. 530 (fol. 532v) stanoví jen dávky, držitele nejmenuje. Na fol. 533r drží Michl Fürrle i zahradu v Nové Pláni (Neu Rohda), na okraji později Georg Beyer (?)."
+ },
+ {
+  "klic": "j_1664_karlovec_zahlavi_drothutten_freysass",
+  "druh": "J",
+  "datum": "6. 10. 1664 a pozdější doplněk",
+  "nazev": "Karlovec – záhlaví vsi v urbáři 1664 uvádí Drothütten zvlášť vedle rychtáře",
+  "shrnuti": "Originál urbáře uvádí u vsi Karlovec 32 usedlých „i s rychtářem a Drothütten“. Pozdější doplněk týmž nebo podobným písmem dodává „nyní 37 (?)“ a rozpis: 1 dědičný rychtář (?), 1 svobodník (Freysaß), 10 zahradníků a 25 domkářů. Opis z roku 1694 má jen původní číslo 31 bez doplňku.",
+  "svazek": "sternberk_urbar_49",
+  "strana": "sn. 522, fol. 525r; opis inv. 50 sn. 173, fol. 177r",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=522&myEntityUuid=211d551a5ad94da08f0422d8eb9b114b",
+  "pozn": "[úsudek] Jediný svobodník ve vsi vedle dědičného rychtáře je nejspíš držitel Drothütten. Číslo 37 je čteno s nejistotou."
+ },
+ {
+  "klic": "j_1694_karlovec_firle_drathutten_opis",
+  "druh": "J",
+  "datum": "9. 9. 1694 (opis stavu 1664)",
+  "nazev": "Karlovec – ověřený opis urbáře 1694 stále vede Michela Fürleho z Drathütten",
+  "shrnuti": "Opis z roku 1694 doslova opakuje stav z roku 1664: „Michel Fürle gibt iedes Zinß von der Drathütten 10 gl“ s týmiž dalšími dávkami. Na okraji je velmi vybledlý pozdější přípisek, čtený „Joseph (?) Maurer (?)“. Christoph ani Friedrich Giller ani převod v opisu nejsou.",
+  "svazek": "sternberk_urbar_50",
+  "strana": "sn. 176, fol. 179v",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=176&myEntityUuid=c8c1620c54644fcc96b634f6efc862b3",
+  "pozn": "Okrajové jméno je téměř nečitelné; první slovo může být i „Jacob“. Opis poznámky 1682 „Drothütt“ je na sn. 182 (fol. 186r)."
+ },
+ {
+  "klic": "j_1833_breslau_gillern_rytmistr_propusteni",
+  "druh": "J",
+  "datum": "16. 11. 1833",
+  "nazev": "Rytmistr baron von Gillern od 1. kyrysnického pluku propuštěn s penzí",
+  "shrnuti": "Vojenský týdeník v oddílu propuštění k 16. listopadu 1833: „Bar. v. Gillern, Rittm. vom 1. Cuir. Rgt., mit der Rgts. Unif. ohne act. Dienstz., Aussicht auf Civilvers. und mit Pension.“ – baron von Gillern, rytmistr 1. kyrysnického pluku, propuštěn s plukovní uniformou bez odznaků aktivní služby, s vyhlídkou na civilní zaopatření a s penzí.",
+  "svazek": "mwb_1833_11_30",
+  "strana": "s. 2 čísla",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5FTWFGYM7BXP2NHM3GG75NH7UHPU2Y6?issuepage=2",
+  "pozn": "Křestní jméno neuvedeno."
+ },
+ {
+  "klic": "j_1846_bolkenhain_zehge_agent_pbl",
+  "druh": "J",
+  "datum": "duben 1846",
+  "nazev": "Obchodník C. G. Zehge v Bolkenhainu potvrzen jako agent Berlínské požární pojišťovny",
+  "shrnuti": "V kronice: „Bolkenhain: Kaufm. C. G. Zehge als Agent der Berl. Feuer-Vers.-Ges.“ – obchodník C. G. Zehge v Bolkenhainu jako agent Berlínské požární pojišťovací společnosti.",
+  "svazek": "tisk_provinzialblaetter_1846_04",
+  "strana": "s. 436 (PDF 72–73)",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/788348/edition/737312/content",
+  "pozn": "Datum označuje vydání sešitu."
+ },
+ {
+  "klic": "j_1846_breslau_gillern_baronka_predstavena_skoly",
+  "druh": "J",
+  "datum": "30. 11. 1846",
+  "nazev": "Paní rytmistrová baronka von Gillern představenou vratislavské elementární školy č. VI",
+  "shrnuti": "Ve zprávě o vratislavských obecních věcech jsou mezi zvolenými představenými elementárních škol „die Frau Rittmeister Baronin v. Gillern und Frau Bauinspektor Fiebig für die Schule VI“ – paní rytmistrová baronka von Gillern a paní stavební inspektorová Fiebigová pro školu VI.",
+  "svazek": "breslauer_zeitung_1846_12_02",
+  "strana": "s. 4",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/SRF2TYWDP2BL2VKZWRB57VNTUE2YNIN4?issuepage=4",
+  "pozn": "Křestní jméno ani rodné jméno neuvedeno."
+ },
+ {
+  "klic": "n_1835_breslau_gillern_syn_posadkovy_kostel",
+  "druh": "N",
+  "datum": "14. 9. 1835 (křest)",
+  "nazev": "Křest syna penzionovaného rytmistra von Gillern ve vratislavském posádkovém kostele",
+  "shrnuti": "Seznam křtů ve Vratislavi: „In der Garnisonkirche, den 13. September: d. Hauptmann Schmidt S. — Den 14.: d. pens. Rittmeister von Gillern S.“ – v posádkovém kostele byl 14. září 1835 pokřtěn syn penzionovaného rytmistra von Gillern.",
+  "svazek": "ddb_breslauer_erzaehler_1835_09_16",
+  "strana": "s. 4",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/COEHC4TVJUE7UADWTUTO7PBCZRST76IL?issuepage=4",
+  "pozn": "Jméno dítěte ani otce zpráva neuvádí."
+ },
+ {
+  "klic": "n_1840_bolkenhain_zehge_syn_pbl",
+  "druh": "N",
+  "datum": "29. 10. 1840",
+  "nazev": "Narození syna paní obchodníka se suknem Zehgeho v Bolkenhainu",
+  "shrnuti": "V kronice narození za říjen 1840, synové: „Tuchkfm. Zehge zu Bolkenhain d. 29.“ – manželce obchodníka se suknem Zehgeho v Bolkenhainu (Bolków) se 29. října narodil syn.",
+  "svazek": "tisk_provinzialblaetter_1840_11",
+  "strana": "s. 495 (PDF 91), nadpis „Im October“ na s. 494",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/788171/edition/737180/content",
+  "pozn": "Rodné jméno matky ani jméno dítěte neuvedeno."
+ },
+ {
+  "klic": "n_1845_frankenstein_hollink_gillern_dcera",
+  "druh": "N",
+  "datum": "5. 6. 1845",
+  "nazev": "Narození dcery paní von Hollink rozené svobodné paní von Gillern ve Frankensteinu",
+  "shrnuti": "V kronice narození za červen 1845, dcery: „Lieut. und Steuer-Beamt. v. Hollink geb. Freiin v. Gillern zu Frankenstein d. 5.“ – manželce poručíka a daňového úředníka von Hollinka, rozené svobodné paní von Gillern, se ve Frankensteinu (Ząbkowice Śląskie) 5. června narodila dcera.",
+  "svazek": "tisk_provinzialblaetter_1845_06",
+  "strana": "s. 689 (PDF 111)",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/788333/edition/737299/content",
+  "pozn": "Jméno dítěte neuvedeno. Táž zpráva bez rodného jména matky a s podobou „Hollinck“ je v sešitu VIII/1845 na s. 229 (PDF 121)."
+ },
+ {
+  "klic": "z_1847_frankenstein_hollink_manzelka",
+  "druh": "Z",
+  "datum": "4. 11. 1847",
+  "nazev": "Úmrtí manželky nadporučíka a daňového úředníka von Hollinka ve Frankensteinu ve 27. roce",
+  "shrnuti": "V kronice úmrtí za listopad 1847: „D. 4. … zu Frankenstein des Prem.-Lt. u. Steuerbeamten v. Hollink Gattin im 27. J.“ – 4. listopadu zemřela ve Frankensteinu manželka nadporučíka a daňového úředníka von Hollinka ve 27. roce věku.",
+  "svazek": "tisk_provinzialblaetter_1847_11",
+  "strana": "s. 478 (PDF 94), nadpis „Im November“ na s. 477",
+  "odkaz": "https://sbc.org.pl/dlibra/publication/788386/edition/737344/content",
+  "pozn": "Jméno zemřelé neuvedeno. Narozena tedy asi 1820/21."
+ },
+ {
+  "klic": "z_1866_gillern_rytmistr_leib_kyrysnici_mwb",
+  "druh": "Z",
+  "datum": "26. 6. 1866 (v seznamu jen „26.“)",
+  "nazev": "Úmrtí rytmistra ve výslužbě von Gillern, naposledy u Leib-kyrysnického pluku č. 1, ve vojenském týdeníku",
+  "shrnuti": "Seznam úmrtí penzionovaných a propuštěných důstojníků, ohlášených od října do prosince 1866: „v. Gillern, Rittmstr. a. D. zuletzt im jetzigen Leib-Kür. Regt. (Schles.) Nr. 1 … 26.“ – von Gillern, rytmistr ve výslužbě, naposledy u nynějšího Leib-kyrysnického (slezského) pluku č. 1, zemřel 26.",
+  "svazek": "mwb_1867_03_09",
+  "strana": "s. 112 (6. strana čísla)",
+  "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/RWKLQIMIT33BCXGWBFNBLOLEQX2ESB36?issuepage=6",
+  "pozn": "Měsíc u dne chybí; seznam není přísně chronologický. Rodinné oznámení uvádí 26. 6. 1866 (záznam z_1866_breslau_gillern_rittmeister_sz). Leib-kyrysnický pluk č. 1 je pozdější název 1. (slezského) kyrysnického pluku."
  }
 ]

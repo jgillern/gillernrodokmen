@@ -11740,5 +11740,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1806_rangliste_woyciechowski_ploetz": {
+  "boxes": [
+   [
+    0.0,
+    0.69,
+    0.55,
+    0.765
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1807_cosel_woyciechowsky_zraneni_invalidovna": {
+  "boxes": [
+   [
+    0.0,
+    0.588,
+    1.0,
+    0.645
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1849_warszawa_gillern_bronislaw_aleksander": {
+  "boxes": [
+   [
+    0.0,
+    0.62,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

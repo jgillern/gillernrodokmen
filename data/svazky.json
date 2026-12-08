@@ -3926,5 +3926,26 @@
   "svazek": "Sadská 47, rejstřík zemřelých 1671–1886",
   "popis": "Oddíl H od sn. 59 (1671); sn. 60–69 = 1698–1784; u každého jména obec, den a stránka knihy.",
   "url": "https://ebadatelna.soapraha.cz/d/11511"
+ },
+ "rangliste_1806_sbc": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Rangliste der Königlich Preußischen Armee für das Jahr 1806, 2. vydání (stav k 10. 8. 1806)",
+  "popis": "Pluk Plötz č. 42 na s. 62 (PDF 70); rejstřík šéfů PDF 207.",
+  "url": "https://sbc.org.pl/dlibra/publication/389484/edition/367107/content"
+ },
+ "warszawa_krzyz_u_1850": {
+  "archiv": "Archiwum Państwowe w Warszawie, zespół 0158d (parafia rzymskokatolicka św. Krzyża w Warszawie)",
+  "portal": "Metryki (genealodzy.pl)",
+  "svazek": "Warszawa, sv. Kříž, Urodzenia 1850 (UMZ-1850)",
+  "popis": "Akt 584 na souboru 0583-586.jpg, levá strana dole.",
+  "url": "https://metryki.genealodzy.pl/index.php?op=pg&id=679&sy=1850&kt=1&plik=0583-586.jpg"
+ },
+ "zvgs_48_1914": {
+  "archiv": "Śląska Biblioteka Cyfrowa",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Zeitschrift des Vereins für Geschichte Schlesiens, sv. 48 (Breslau 1914) – článek „Die Ehrentafel der Schlesier 1806/7“",
+  "popis": "Oddíl XI. Reserve-Bataillon v. Hahn in Cosel, s. 400 (PDF 398).",
+  "url": "https://sbc.org.pl/dlibra/publication/20611/edition/18045/content"
  }
 }

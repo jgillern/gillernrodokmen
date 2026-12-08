@@ -11656,5 +11656,89 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1705_neustadt_main_hoffmann_hartmann": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1705_neustadt_main_hoffmann_johann_georg": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1706_neustadt_main_heythaler_hoffmann_rosina": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1758_sadska_hoffmann_antonin": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1759_sadska_hoffmann_alzbeta": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1772_sadska_hoffmann_katerina": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1763_trebestovice_hoffmann_josef_maximilian_index": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

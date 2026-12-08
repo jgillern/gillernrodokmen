@@ -3905,5 +3905,26 @@
   "svazek": "Schlesische Provinzialblätter, listopad 1847 (sv. 126, Stück XI)",
   "popis": "Kronika: úmrtí za listopad 1847 na s. 477–478 (PDF 93–94).",
   "url": "https://sbc.org.pl/dlibra/publication/788386/edition/737344/content"
+ },
+ "matricula_neustadt_main_03382": {
+  "archiv": "Diözesanarchiv Würzburg, katolická farnost Neustadt am Main (benediktinský klášter)",
+  "portal": "Matricula",
+  "svazek": "Neustadt am Main 03382: křty, biřmování, oddaní, zemřelí 1654–1734 (+ soupis duší 1744)",
+  "popis": "Křty asi pg 37–112 (1705 = pg 51), oddaní asi pg 145–194 (1706 = pg 171), zemřelí od asi pg 236 (1705 = pg 260). Další knihy: 03383 (1735–1761), 03385 (soupis duší 1680–1751).",
+  "url": "https://data.matricula-online.eu/de/deutschland/wuerzburg/neustadt-am-main/03382/"
+ },
+ "sadska_25": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Sadská 25, Z 1767–1784",
+  "popis": "Úmrtí podle měsíců v tabulce; prosinec 1772 = sn. 60.",
+  "url": "https://ebadatelna.soapraha.cz/d/11489"
+ },
+ "sadska_47": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Sadská 47, rejstřík zemřelých 1671–1886",
+  "popis": "Oddíl H od sn. 59 (1671); sn. 60–69 = 1698–1784; u každého jména obec, den a stránka knihy.",
+  "url": "https://ebadatelna.soapraha.cz/d/11511"
  }
 }

@@ -10643,5 +10643,82 @@
   "strana": "s. 112 (6. strana čísla)",
   "odkaz": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/RWKLQIMIT33BCXGWBFNBLOLEQX2ESB36?issuepage=6",
   "pozn": "Měsíc u dne chybí; seznam není přísně chronologický. Rodinné oznámení uvádí 26. 6. 1866 (záznam z_1866_breslau_gillern_rittmeister_sz). Leib-kyrysnický pluk č. 1 je pozdější název 1. (slezského) kyrysnického pluku."
+ },
+ {
+  "klic": "n_1705_neustadt_main_hoffmann_hartmann",
+  "druh": "N",
+  "datum": "21. (?) 4. 1705",
+  "nazev": "Křest Hartmanna Hoffmanna, syna klášterního myslivce Johanna Georga Hoffmanna, v Neustadt am Main",
+  "shrnuti": "Ve farnosti benediktinského kláštera Neustadt am Main (Franky, diecéze Würzburg) byl pokřtěn Hartmann, manželský syn Johanna Georga Hoffmanna, myslivce kláštera, a jeho manželky Rosiny. Kmotrem byl Hartmann Weyer, šafář v Lindenfurtu (?).",
+  "svazek": "matricula_neustadt_main_03382",
+  "strana": "pg 51 vpravo",
+  "odkaz": "https://data.matricula-online.eu/de/deutschland/wuerzburg/neustadt-am-main/03382/?pg=51",
+  "pozn": "Číslice dne je nejistá (2[1?]). [úsudek] Jméno Hartmann, otec Jan (Johann Georg, † 1705) a myslivecké prostředí odpovídají Janu Hartmannu Hoffmannovi, který se 1733 v Sadské oženil jako „pozůstalý syn po nebožtíkovi panu Janovi Hoffmanovi z Nového Města w Říšském Frankowském Kraji“ (asi 75 %)."
+ },
+ {
+  "klic": "o_1706_neustadt_main_heythaler_hoffmann_rosina",
+  "druh": "O",
+  "datum": "20. 4. 1706",
+  "nazev": "Sňatek klášterního myslivce Laurentia Heythalera s Rosinou, vdovou po Johannu Georgu Hoffmannovi, v Neustadt am Main",
+  "shrnuti": "Laurentius Heythaler, myslivec kláštera, syn Petra Heythalera, myslivce u Rotenfelsu (ad rubram petram), a Ursuly, se oženil s Rosinou Hoffmannovou, vdovou po zemřelém myslivci Johannu Georgu Hoffmannovi. Svědky byli pan Johann Becker z Lohrangu (?) a Peter Heythaler, myslivec u Rotenfelsu.",
+  "svazek": "matricula_neustadt_main_03382",
+  "strana": "pg 171 vpravo",
+  "odkaz": "https://data.matricula-online.eu/de/deutschland/wuerzburg/neustadt-am-main/03382/?pg=171",
+  "pozn": "Den 20 čten z okraje. Další dítě Laurentia a Rosiny: Joannes Paulus Heythaler, pokřtěn 17. 2. 1709 (pg 58). [úsudek] Případní mladší sourozenci Hartmanna z tohoto manželství by se jmenovali Heythaler."
+ },
+ {
+  "klic": "z_1705_neustadt_main_hoffmann_johann_georg",
+  "druh": "Z",
+  "datum": "3. 10. 1705",
+  "nazev": "Úmrtí Johanna Georga Hoffmanna, klášterního myslivce v Neustadt am Main",
+  "shrnuti": "Johann Georg Hoffmann, myslivec kláštera v Neustadt am Main, zemřel 3. října 1705 na úplavici, zaopatřen svátostmi, ve věku 26 (?) let. Zanechal vdovu Rosinu a syna Hartmanna, pokřtěného v dubnu téhož roku.",
+  "svazek": "matricula_neustadt_main_03382",
+  "strana": "pg 260 vlevo",
+  "odkaz": "https://data.matricula-online.eu/de/deutschland/wuerzburg/neustadt-am-main/03382/?pg=260",
+  "pozn": "Číslo 26 stojí samostatně na začátku dalšího řádku; jako věk je čteno s nejistotou. [úsudek] Pravděpodobně otec Jana Hartmanna Hoffmanna; jeho děti by se tedy narodily nejpozději v létě 1706."
+ },
+ {
+  "klic": "z_1758_sadska_hoffmann_antonin",
+  "druh": "Z",
+  "datum": "20. 1. 1758",
+  "nazev": "Úmrtí Antonína Hoffmanna, syna bývalého poděbradského forštmistra Jana Hoffmanna, v Sadské",
+  "shrnuti": "Zemřel urozený pan Antonín, syn urozeného pana Jana Hoffmanna, bývalého vrchního myslivce (forštmistra) na císařském panství Poděbrady, zaopatřen svátostmi; pohřben 1. února, ve věku 23 let.",
+  "svazek": "sadska_05",
+  "strana": "sn. 483 vpravo",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11453/483",
+  "pozn": "Datum úmrtí 20. 1. 1758 podle rejstříku Sadská 47 (s. 112). [úsudek] Jde nejspíš o Jana Antonína, pokřtěného v Hradištku roku 1736."
+ },
+ {
+  "klic": "z_1759_sadska_hoffmann_alzbeta",
+  "druh": "Z",
+  "datum": "12. 8. 1759",
+  "nazev": "Úmrtí urozené panny Alžběty, dcery poděbradského forštmistra Jana Hoffmanna, v Sadské",
+  "shrnuti": "Zemřela urozená panna Alžběta, dcera zemřelého (?) urozeného pana Jana Hoffmanna, císařského vrchního myslivce poděbradského, zaopatřena svátostmi; pohřbena 14. srpna v Sadské.",
+  "svazek": "sadska_05",
+  "strana": "sn. 495 vlevo",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11453/495",
+  "pozn": "Věk je čten 20 (?) nebo 26 (?). [úsudek] Alžběta Barbora, pokřtěná v Hradištku X/1738, kmotra Gillernových dcer 1754 a 1756; zemřela svobodná."
+ },
+ {
+  "klic": "z_1763_trebestovice_hoffmann_josef_maximilian_index",
+  "druh": "Z",
+  "datum": "11. 4. 1763",
+  "nazev": "Úmrtí Josefa Maximiliána Hoffmanna z Třebestovic (rejstřík)",
+  "shrnuti": "Rejstřík zemřelých fary Sadská uvádí: „Hoffmann Josef Maximil., Trebestowitz, 11. April“, s odkazem na s. 151 úmrtní knihy. Rejstřík u Třebestovic dále uvádí Hoffmannovou Dorotu (11. 12. 1760, s. 132), Annu Ludmilu (15. 4. 1763, s. 151) a Josefa (13. 12. 1764, s. 162).",
+  "svazek": "sadska_47",
+  "strana": "sn. 60–69, oddíl H",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11511",
+  "pozn": "Jen rejstřík; vlastní zápis v knize Sadská 05 (s. 151) dosud nečten. [úsudek] Jde nejspíš o Josefa Maxmiliána Emanuela, syna myslivce Filipa Hoffmanna, jehož kmotrem byl 28. 10. 1761 Maximilián z Gillernů."
+ },
+ {
+  "klic": "z_1772_sadska_hoffmann_katerina",
+  "druh": "Z",
+  "datum": "12./13. 12. 1772",
+  "nazev": "Úmrtí Kateřiny, vdovy po poděbradském forštmistru Janu Hofmanovi, v Sadské",
+  "shrnuti": "V prosinci 1772 zemřela v Sadské Kateřina, manželka urozeného pana Jana Hofmana, kdysi vrchního myslivce komorního panství Poděbrady; katolička, z Sadské, věk 61 (?) či 64 (?).",
+  "svazek": "sadska_25",
+  "strana": "sn. 60 vpravo",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11489/60",
+  "pozn": "Rejstřík Sadská 47 uvádí 12. 12., v knize stojí u řádku číslo 13. Věk je čten nejistě. [úsudek] Kateřina rozená Němečková, oddaná s Janem Hoffmannem 11. 1. 1733; narozena asi 1708–1711."
  }
 ]

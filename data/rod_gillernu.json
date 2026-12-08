@@ -3049,7 +3049,11 @@
         "Dne 14. 8. 1782 vypsala hlohovská vrchní zemská vláda na žádost Carla Josepha svobodného pána von Gillern předvolání věřitelů statku Gurkau v knížectví Wohlau, kraji Herrnstadt. Je to nejstarší známý doklad Carla Josepha jako statkáře. [úsudek] Podporuje to výklad, že „Gorkau“ u jeho jména v rejstříku oddavek 1785 označuje statek, ne rodiště.",
         "Dne 19. 6. 1790 svobodný pán von Gillern z Polnisch Gandau u Vratislavi veřejně varoval, že kdosi zneužil jeho svobodnopanskou pečeť, a odmítl platit směnky vystavené na jeho jméno.",
         "Dne 3. 10. 1791 oznámil z Polnisch Gandau smrt své „nejmilejší tety, slečny Hedwig von Giller z rodu Krehlau“, která u něj zemřela na návštěvě ve věku 61 let (narozena tedy asi 1730). [domněnka] Kandidátkami jsou Maria Hedwig, dcera Franze Josepha z Horního Krehlau (pokřtěná 1725, věk by byl 66 let, asi 40 %), a Maria Catharina Hedwig, dcera Carla Heinricha (pokřtěná 1731, asi 15 % – v závěti Karla z Rache 1777 mezi žijícími dětmi Cathariny Barbary Nerlichové není); zbytek připadá na neznámou dceru z Krehlau. Výraz „teta“ se tehdy užíval i pro vzdálenější starší příbuznou. Testament Marie Hedwig rozené von Gillern, publikovaný ve Vratislavi 25. 9. 1791, odkazoval po 25 zlatých dvěma vratislavským měšťankám téhož rodného jména; jde-li o tutéž ženu, zemřela před 25. 9. 1791.",
-        "Jeho dcera Luise, provdaná von der Wense, se narodila 12. 5. 1796 v Nieder-Kunzendorfu v kraji Münsterberg; její úmrtní zápis z Opolí (1882) jmenuje jako rodiče barona von Gillern, statkáře zemřelého v Ober-Glogau, a Antonii, zemřelou tamtéž."
+        "Jeho dcera Luise, provdaná von der Wense, se narodila 12. 5. 1796 v Nieder-Kunzendorfu v kraji Münsterberg; její úmrtní zápis z Opolí (1882) jmenuje jako rodiče barona von Gillern, statkáře zemřelého v Ober-Glogau, a Antonii, zemřelou tamtéž.",
+        "V červnu 1796 ohlásil slezský měsíčník, že justiční komisní rada a münsterberský městský ředitel Carl Heinrich Fischer prodal statky Nieder-Kunzendorf a Löwenguth v kraji Münsterberg „panu Carlu Josephovi baronu von Gillern“ za 45 000 tolarů. Je to první doklad o majetku, kde je Carl Joseph jmenován plným jménem v tisku; dcera Luise se tam narodila už 12. 5. 1796.",
+        "28. 9. 1797 se „svobodné paní von Gillern na Nieder-Kunzendorfu u Münsterbergu“ narodil syn; jméno dítěte ani otce oznámení neuvádí. [úsudek] Šlo o dítě Carla Josepha a Antonie (statek mu tehdy patřil).",
+        "V květnu 1801 prodal „Joseph svobodný pán von Gillern“ statek Nieder-Kunzendorf královskému urbariálnímu komisaři Johannu Gläserovi za 37 000 tolarů a 1 000 tolarů klíčného. [úsudek] Jde o Carla Josepha, který statek koupil roku 1796.",
+        "Měsíční seznam zemřelých za říjen 1791 uvádí bez dne „slečnu Hedwig von Giller z rodu Krehlau“, 61 let, zemřelou v Polnisch Gandau na žlučovou horečku. Rodiče neuvádí. Syn Maria Carl Anton zemřel v Polnisch Gandau 17. 10. 1793 ve věku 9 měsíců."
       ],
       "vztahy": [
         {
@@ -3139,7 +3143,11 @@
         "j_1790_gandau_gillern_pecet",
         "z_1791_gandau_giller_hedwig_teta",
         "j_1791_breslau_gillern_marie_hedwig_zavet",
-        "z_1882_oppeln_wense_gillern_luise"
+        "z_1882_oppeln_wense_gillern_luise",
+        "j_1796_pbl_nieder_kunzendorf_gillern_koupe",
+        "n_1797_nieder_kunzendorf_pbl_gillern_syn",
+        "j_1801_pbl_nieder_kunzendorf_gillern_prodej",
+        "z_1791_gandau_giller_hedwig_pbl"
       ]
     },
     "maria_ernestina_giller_1788": {
@@ -3205,10 +3213,12 @@
       "stav": "doc",
       "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
       "fakta": [
-        "Dcera Carla Josepha von Giller a Antonie von Nerlich se narodila 19. 10. 1791 v Polnisch Gandau a byla pokřtěna 21. 10. Kmotrami byly Theresia von Stillfried a Antonia von Nerlich, dědičná paní na Reisewitz."
+        "Dcera Carla Josepha von Giller a Antonie von Nerlich se narodila 19. 10. 1791 v Polnisch Gandau a byla pokřtěna 21. 10. Kmotrami byly Theresia von Stillfried a Antonia von Nerlich, dědičná paní na Reisewitz.",
+        "Dobový seznam narozených ohlásil její narození u „paní baronky von Gillern v Polnisch Gandau“ k 18. 10. 1791, o den dříve než křestní matrika; jména dítěte se shodují. Otec v oznámení jmenován není."
       ],
       "zaznamy": [
-        "n_1791_jaschguettel_maria_henriette_giller_1791"
+        "n_1791_jaschguettel_maria_henriette_giller_1791",
+        "n_1791_gandau_pbl_gillern_maria_henriette"
       ],
       "vztahy": [
         {
@@ -3224,14 +3234,16 @@
     "carl_giller_gandau_1793": {
       "jmeno": "Maria Carl Baromeo Anton Fidelis Casper Julianus von Giller",
       "krest": "Carl",
-      "roky": "* 7. 1. 1793 Polnisch Gandau, křest 10. 1. 1793 Jäschgüttel",
+      "roky": "* 7. 1. 1793 Polnisch Gandau, křest 10. 1. 1793 Jäschgüttel – † 17. 10. 1793 Polnisch Gandau",
       "stav": "doc",
       "vazba": "Dítě barona Carla Josepha von Giller a Antonie von Nerlich, doložené křestní matrikou farnosti Jäschgüttel.",
       "fakta": [
-        "Syn rodiny z Polnisch Gandau se narodil 7. 1. 1793 a byl pokřtěn 10. 1. 1793. Prvním kmotrem je baron Johann von Giller, dědičný pán na Kulmikau. Dále jsou jmenovány Theresia von Stillfried a Antonia von Nerlich z Reisewitz."
+        "Syn rodiny z Polnisch Gandau se narodil 7. 1. 1793 a byl pokřtěn 10. 1. 1793. Prvním kmotrem je baron Johann von Giller, dědičný pán na Kulmikau. Dále jsou jmenovány Theresia von Stillfried a Antonia von Nerlich z Reisewitz.",
+        "Zemřel 17. 10. 1793 v Polnisch Gandau na úbytě ve věku 9 měsíců. Měsíční seznam zemřelých ho uvádí jako syna pana barona von Gillern na Polnisch Gandau se stejnými křestními jmény jako křestní zápis."
       ],
       "zaznamy": [
-        "n_1793_jaschguettel_carl_giller_gandau_1793"
+        "n_1793_jaschguettel_carl_giller_gandau_1793",
+        "z_1793_gandau_pbl_gillern_carl_syn"
       ],
       "vztahy": [
         {
@@ -7613,7 +7625,8 @@
         "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad.",
         "16. 11. 1835 zemřel v Lehnici major ve výslužbě svobodný pán von Gillern na sešlost věkem, 87 let a 6½ měsíce (narozen tedy asi v květnu 1748). Seznam zemřelých důstojníků ho vede jako penzionovaného majora rozpuštěného pěšího pluku Strachwitz. Křestní jméno ani jeden zápis neuvádí. [úsudek] Lehnice, hodnost i penze odpovídají majorovi z let 1799 a 1817. Závěť majora ve výslužbě z roku 1835 v lehnickém archivu je ale vedena na jméno Franz Leopold von Gillern z Peiswitz.",
         "Peiswitz, sídlo majora ve výslužbě Franze Leopolda von Gillern podle katalogu jeho závěti z roku 1835, je podle místopisného slovníku Meyers ves v kraji Goldberg-Haynau ve vládním obvodu Lehnice (katolická fara Rothbrünnig, evangelická Straupitz). Katalogové ztotožnění s Pyskowicemi (Peiskretscham) je chybné. [úsudek] Závěť tak patří muži usedlému u Lehnice, kde zemřel penzionovaný major pluku Strachwitz (č. 43); od tohoto pluku odešel roku 1799 jako major i kapitán von Gillern. Křestní jména Friedrich Wilhelm (křest dcery 1797) a Franz Leopold (katalog závěti) se ale liší, zda jde o jednoho, nebo dva muže, zůstává otevřené.",
-        "Dne 25. 11. 1788 se v Eisemostu (Żelazny Most) na Hlohovsku oženil poručík Friedrich Wilhelm von Giller se slečnou Marií Theresií von Klobuczinsky. [domněnka] Mohl to být týž Friedrich Wilhelm v prvním manželství; jeho manželka zemřelá 1817 se jmenovala Mariana rozená von Rochow. Doklad chybí."
+        "Dne 25. 11. 1788 se v Eisemostu (Żelazny Most) na Hlohovsku oženil poručík Friedrich Wilhelm von Giller se slečnou Marií Theresií von Klobuczinsky. [domněnka] Mohl to být týž Friedrich Wilhelm v prvním manželství; jeho manželka zemřelá 1817 se jmenovala Mariana rozená von Rochow. Doklad chybí.",
+        "[úsudek] 21. 7. 1794 se ve Velkém Hlohově „paní hejtmanové von Giller od pluku hraběte Anhalta“ narodila dcera Henriette Amalie Aloisie Magdalena, která zemřela 27. 7. 1794. Hlohov i pluk odpovídají kapitánovi Friedrichu Wilhelmovi, jehož syn Carl Friedrich Wilhelm byl v Hlohově pokřtěn 30. 6. 1793 („pluk generálporučíka prince Anhalta“). Jméno otce oznámení neuvádí."
       ],
       "zaznamy": [
         "j_1795_liegnitz_gillern_kapitan_43_pluk",
@@ -7628,7 +7641,8 @@
         "z_1835_liegnitz_gillern_major_tisk",
         "z_1835_gillern_major_strachwitz_mwb",
         "o_1788_eisemost_giller_friedrich_wilhelm_klobuczinsky",
-        "n_1793_glogau_gillern_carl_friedrich_wilhelm"
+        "n_1793_glogau_gillern_carl_friedrich_wilhelm",
+        "n_1794_glogau_pbl_giller_hauptmann_anhalt_dcera"
       ]
     },
     "mariane_rochow_liegnitz": {
@@ -8933,7 +8947,8 @@
         "[úsudek] Pokud byl poddůstojník povýšený 6. 3. 1817 na praporčíka týž muž, bylo mu tehdy asi 18 let, což odpovídá narození 1798/1799.",
         "Kniha zemřelých berlínské evangelické posádkové obce zapisuje roku 1864 „Herr Dominicus, Baron von Gillern“, podplukovníka ve výslužbě, ve věku 65 let a 11 měsíců (narozen tedy asi v září 1798); pohřben byl 17. 8. 1864. Rodiče ani místo narození zápis neuvádí.",
         "Podle rejstříku berlínských knih zemřelých zemřela Marie Henriette von Gillern, „alias Krüger“, 27. 2. 1871 v Berlíně a byla pohřbena 1. 3. 1871; jeden záznam udává narození 31. 5. 1806, druhý věk 64 let. Manžel je uveden jen jako „von Gillern“. Údaje odpovídají vdově po podplukovníkovi z novin a adresářů.",
-        "[úsudek] Podle gothajské ročenky 1872 potvrdil pruský heroldský úřad 3. 11. 1855 otci Georga (* 3. 4. 1835), podplukovníkovi ve výslužbě, oprávněnost titulu svobodného pána – tedy Dominikovi. Datum odpovídá začátku rodového spisu heroldského úřadu (od 1855) a změně Georgova příjmení z Krüger na von Gillern v letech 1855–1856. Berlínský adresář 1862 ho vede jako „v. Gillern, Oberst-Lieutenant a. D.“ na Friedrichstraße 35."
+        "[úsudek] Podle gothajské ročenky 1872 potvrdil pruský heroldský úřad 3. 11. 1855 otci Georga (* 3. 4. 1835), podplukovníkovi ve výslužbě, oprávněnost titulu svobodného pána – tedy Dominikovi. Datum odpovídá začátku rodového spisu heroldského úřadu (od 1855) a změně Georgova příjmení z Krüger na von Gillern v letech 1855–1856. Berlínský adresář 1862 ho vede jako „v. Gillern, Oberst-Lieutenant a. D.“ na Friedrichstraße 35.",
+        "[úsudek] 28. 9. 1797 se svobodné paní von Gillern na Nieder-Kunzendorfu u Münsterbergu, statku Carla Josepha, narodil syn bez uvedeného jména. Dominikus se podle pohřebního zápisu (65 let a 11 měsíců při úmrtí 14. 8. 1864) narodil asi v září 1798: měsíc souhlasí, rok se liší o jeden. [domněnka] Mohlo jít o Dominika s věkem v pohřebním zápisu o rok nižším. Spolu s úmrtním oznámením Antonie z roku 1830, které podepsal syn ve funkci pobočníka 2. oddílu střelců, odhaduje Claude, že Dominikus byl synem Carla Josepha a Antonie, asi na 80 % – pod Janovou hranicí 90 % pro zařazení do stromu."
       ],
       "zdroje": [
         {
@@ -8985,7 +9000,8 @@
         "j_1871_berlin_adresar_gillern_vdova_kruger",
         "z_1864_berlin_garnison_dominicus_gillern_pohreb",
         "o_1862_berlin_gillern_hugo_zimmermann_fs_index",
-        "z_1871_berlin_gillern_marie_henriette_kruger_fs_index"
+        "z_1871_berlin_gillern_marie_henriette_kruger_fs_index",
+        "n_1797_nieder_kunzendorf_pbl_gillern_syn"
       ],
       "vztahy": [
         {

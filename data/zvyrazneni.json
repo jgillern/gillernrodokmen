@@ -11776,5 +11776,89 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1794_glogau_pbl_giller_hauptmann_anhalt_dcera": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.25
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1793_gandau_pbl_gillern_carl_syn": {
+  "boxes": [
+   [
+    0.0,
+    0.895,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1796_pbl_nieder_kunzendorf_gillern_koupe": {
+  "boxes": [
+   [
+    0.0,
+    0.665,
+    1.0,
+    0.855
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1791_gandau_pbl_gillern_maria_henriette": {
+  "boxes": [
+   [
+    0.0,
+    0.672,
+    1.0,
+    0.785
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1801_pbl_nieder_kunzendorf_gillern_prodej": {
+  "boxes": [
+   [
+    0.0,
+    0.745,
+    1.0,
+    0.875
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1791_gandau_giller_hedwig_pbl": {
+  "boxes": [
+   [
+    0.0,
+    0.8,
+    1.0,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1797_nieder_kunzendorf_pbl_gillern_syn": {
+  "boxes": [
+   [
+    0.0,
+    0.68,
+    1.0,
+    0.765
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

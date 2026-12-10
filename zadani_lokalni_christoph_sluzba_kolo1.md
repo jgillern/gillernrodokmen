@@ -38,10 +38,12 @@ Pravidla:
 - Novotného výpisy MZA inv. 501, kart. 11, s. 61 (povolení 1659) a urbář Šternberka 1664 (MZA inv. 49, f. 489).
 - Katalogový záznam Stuttgart **G 99 Bü 1** (zápis panství Šternberk do zemských desk 1653–1654, oznámení o smrti Karla Fridricha 1647). Jen katalog, obsah nečten.
 - GStA PK, I. HA Rep. 97 A, Abt. VIIa Schlesien **Nr. 23 (1748)**, vévoda Carl Christian Erdmann contra dědicové von Giller. Jen katalog, spis není online.
-- Sinapius, *Des Schlesischen Adels anderer Theil* (1728) s. 641 a Gotha 1884. **Neplete si to s jeho Olsnographií**, ta čtena nebyla.
+- Sinapius, *Des Schlesischen Adels anderer Theil* (1728) s. 641 a Gotha 1884. Olsnographii už prošel Claude (č. 2441), viz úkol 1.
 
 ## Úkoly (v tomto pořadí)
-1. **Sinapius, *Olsnographia* (1706–1707, dva díly)** – podrobné dějiny Olešnického knížectví se seznamy knížecích úředníků.
+1. **PŘESKOČ – úkol převzal krok T2-34** (`zadani_lokalni_olesnice_sluzba_kolo1.md`). Olsnographii prošel Claude 10. 12. 2026 (deník č. 2441): ve strojovém textu Giller není, klíčové strany přečteny na obraze, zbytek seznamů úředníků čte T2-34. Původní znění úkolu ponechávám jen pro přehled:
+
+   ~~Sinapius, *Olsnographia* (1706–1707, dva díly) – podrobné dějiny Olešnického knížectví se seznamy knížecích úředníků.~~
    - Najdi digitalizovaný výtisk (MDZ, Google Books, SBC, SLUB).
    - Pokud má fulltext, hledej: **Giller, Gyller, Güller, Killer, Kiler, Gieler, Sternberg, Kunzendorf, Karlsberg, Carlsberg, Deschna**.
    - Projdi také oddíly se **seznamy rad, hejtmanů, úředníků a dvořanů** knížat **Karla Fridricha (do 1647)** a **Silvia Nimroda (1647–1664)**.

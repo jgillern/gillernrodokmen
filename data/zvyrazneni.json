@@ -11980,5 +11980,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1850_rocznik_gillern_rudolf_syn_fryderyka": {
+  "boxes": [
+   [
+    0.0,
+    0.665,
+    0.48,
+    0.71
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1825_oppeln_pohlom_gillern_kurator": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1828_oppeln_pohlom_freiherr_gillern_kurator": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1836_oppeln_ober_marklowitz_carl_joseph_gillern_veritel": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

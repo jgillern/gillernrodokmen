@@ -10940,5 +10940,49 @@
   "strana": "snímek 93, levá strana",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8H-4T89",
   "pozn": "Úřad otce nevěsty čte pomocník „Ober=Steuerrath (?)“, Claude spíš „Ober=Einnehmer (?)“. Vratislavská posádková obec zapsala tentýž sňatek pod rokem 1833 (otec nevěsty „Louis“)."
+ },
+ {
+  "klic": "j_1825_oppeln_pohlom_gillern_kurator",
+  "druh": "J",
+  "datum": "26. 6. 1825",
+  "nazev": "Kurátor „von Gillern“ z Horních Marklowic vyhlašuje pronájem sekvestrovaného statku Pohlom (Połomia)",
+  "shrnuti": "Úřední věstník Opolské regenty otiskl vyhlášku o novém pronájmu arendy, honitby a zahrady na statku Pohlom v Rybnickém kraji, který byl pod zemskou sekvestrací; termín 16. 7. 1825 v Pohlomi. Podepsáno: „Ober Marklowitz, den 26. Juni 1825. von Gillern, Curator Bonorum.“ Křestní jméno kurátora vyhláška neuvádí.",
+  "svazek": "tisk_amtsblatt_oppeln_1825",
+  "strana": "s. 241 (sken 869)",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10001380?page=869",
+  "pozn": "Obdobné vyhlášky podepsal „v. Gillern, Curator bonorum“ v Horních Marklowicích 7. (?) 8. 1827 (s. 299–300) a „Freiherr von Gillern, Curator bonorum“ přímo v Pohlomi 20. 7. 1828 (s. 279). Roku 1817 vlastnil Pohlom distriktní komisař von Minnigerode; 1829 byl statek v dražbě; 1831 už podepisoval jiný kurátor."
+ },
+ {
+  "klic": "j_1828_oppeln_pohlom_freiherr_gillern_kurator",
+  "druh": "J",
+  "datum": "20. 7. 1828",
+  "nazev": "Svobodný pán von Gillern jako kurátor statku Pohlom (Połomia) vyhlašuje pronájem",
+  "shrnuti": "Oznámení o pronájmu arendy, hovězího dobytka a lesní a polní honitby na statku Pohlom v Rybnickém kraji, který byl pod zemskou sekvestrací; termín 4. 8. 1828 ve zdejším zámku. Podepsáno: „Pohlom, den 20. Juli 1828. Freiherr von Gillern, Curator bonorum.“",
+  "svazek": "tisk_amtsblatt_oppeln_1828",
+  "strana": "s. 279 (sken 537)",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10001383?page=537",
+  "pozn": "Kurátor je zde poprvé titulován svobodným pánem a podepisuje se přímo v Pohlomi."
+ },
+ {
+  "klic": "j_1836_oppeln_ober_marklowitz_carl_joseph_gillern_veritel",
+  "druh": "J",
+  "datum": "8. 8. 1836",
+  "nazev": "Carl Joseph von Gillern předvolán jako věřitel při dražbě Horních Marklowic",
+  "shrnuti": "Vrchní zemský soud Horního Slezska v Ratiboři vyhlásil dražbu rytířského statku Horní Marklowice (dříve Pštinský, nyní Rybnický kraj; odhad 17 289 tolarů 1 groš 8 feniků) na 20. 3. 1837. Mezi věřiteli zapsanými v pozemkové knize, jejichž pobyt je neznámý, předvolává landrátovou von Birkhahn, vdovu Schostok provdanou Skupin a „der Carl Joseph von Gillern“.",
+  "svazek": "tisk_amtsblatt_oppeln_1836",
+  "strana": "s. 486 (sken 716)",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10001391?page=716",
+  "pozn": "Vyhláška se opakuje v témže ročníku (skeny 806, 906, 988) a v roce 1837 (bsb10001392, skeny 62 a 146). Držitelem Horních Marklowic byl kolem 1818–1830 Joseph baron von Gillern."
+ },
+ {
+  "klic": "j_1850_rocznik_gillern_rudolf_syn_fryderyka",
+  "druh": "J",
+  "datum": "1850",
+  "nazev": "Rudolf Gillern, syn Fryderyka, traťovým dozorcem Varšavsko-vídeňské dráhy",
+  "shrnuti": "Úřední ročenka Království polského na rok 1850 uvádí ve výboru Varšavsko-vídeňské dráhy mezi traťovými dozorci (Dozorcy Drogowi) „Gillern Rudolf s. Fryd.“, v ruském sloupci „Рудольфъ Фр. Гиллернъ“ – tedy syn Fryderyka.",
+  "svazek": "tisk_rocznik_urzedowy_1850",
+  "strana": "s. 555 (polsky), s. 554 (rusky); sken 574 a 573",
+  "odkaz": "https://polona.pl/item-view/ea4cf562-7e90-4ef8-af41-c5e80eb0b02d?page=574",
+  "pozn": "Oddavky 1839 i 1861 uvádějí otce Jana. Ročenky 1851 a 1852 otcovské jméno neuvádějí. O tři řádky výš stojí „Olex Fryderyk s. Fryd.“."
  }
 ]

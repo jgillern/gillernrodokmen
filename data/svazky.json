@@ -4045,5 +4045,33 @@
   "svazek": "Drážďany, Kirchliche Wochenzettel (týdenní hlášení kostelů: pokřtění, oddaní, pohřbení), XI/1833 – X/1834",
   "popis": "Film 2018984 = DGS 7954498, 709 snímků; snímek 68 titul „Anno 1834“; snímek 93 list kostela v Drážďanech-Neustadtu za týden 4.–10. 1. 1834.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8H-4T89"
+ },
+ "tisk_amtsblatt_oppeln_1825": {
+  "archiv": "Bayerische Staatsbibliothek, Amtsblatt der Königlichen Regierung zu Oppeln",
+  "portal": "Münchener DigitalisierungsZentrum (MDZ)",
+  "svazek": "Amtsblatt der Königlichen Regierung zu Oppeln, ročník 1825",
+  "popis": "Úřední věstník Opolské regenty s veřejnými oznámeními (pronájmy, dražby, předvolání věřitelů); MDZ bsb10001380, plný text.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10001380"
+ },
+ "tisk_amtsblatt_oppeln_1828": {
+  "archiv": "Bayerische Staatsbibliothek, Amtsblatt der Königlichen Regierung zu Oppeln",
+  "portal": "Münchener DigitalisierungsZentrum (MDZ)",
+  "svazek": "Amtsblatt der Königlichen Regierung zu Oppeln, ročník 1828",
+  "popis": "Úřední věstník Opolské regenty s veřejnými oznámeními (pronájmy, dražby, předvolání věřitelů); MDZ bsb10001383, plný text.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10001383"
+ },
+ "tisk_amtsblatt_oppeln_1836": {
+  "archiv": "Bayerische Staatsbibliothek, Amtsblatt der Königlichen Regierung zu Oppeln",
+  "portal": "Münchener DigitalisierungsZentrum (MDZ)",
+  "svazek": "Amtsblatt der Königlichen Regierung zu Oppeln, ročník 1836",
+  "popis": "Úřední věstník Opolské regenty s veřejnými oznámeními (pronájmy, dražby, předvolání věřitelů); MDZ bsb10001391, plný text.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10001391"
+ },
+ "tisk_rocznik_urzedowy_1850": {
+  "archiv": "Biblioteka Narodowa, Rocznik Urzędowy Królestwa Polskiego",
+  "portal": "Polona",
+  "svazek": "Rocznik Urzędowy Królestwa Polskiego na rok 1850",
+  "popis": "Úřední ročenka Království polského, polsky a rusky; oddíl Komitet Drogi Żelaznej Warszawsko-Wiedeńskiej s. 551–555 (sken 570–574).",
+  "url": "https://polona.pl/item-view/ea4cf562-7e90-4ef8-af41-c5e80eb0b02d?page=574"
  }
 }

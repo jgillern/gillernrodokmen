@@ -12112,5 +12112,29 @@
   ],
   "status": "ok",
   "note": "akt č. 373 (výřez pomocníka)"
+ },
+ "z_1851_breslau_hofkirche_kruger_anna_maria_clara_fs_index": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "karta indexu (výřez pomocníka)"
+ },
+ "z_1848_breslau_hofkirche_krieger_paul_fs_index": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "karta indexu (výřez pomocníka)"
  }
 }

@@ -12172,5 +12172,41 @@
   ],
   "status": "ok",
   "note": "Bartel a jeho bratr Michel, 13. 11. 1617"
+ },
+ "z_1881_klobuck_kowalska_stanislawa": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Akt 229/1881, matka Marie Aniela z Gillernů"
+ },
+ "z_1891_klobuck_kowalska_wladyslawa": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Akt 287/1891, matka Marie roz. Gilernová"
+ },
+ "j_1752_priesdorff_gillern_carl_heinrich": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Priesdorff, s. 287: otec Karl Heinrich † 26. 10. 1752"
  }
 }

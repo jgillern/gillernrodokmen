@@ -4129,5 +4129,26 @@
   "svazek": "Moravský Beroun – městská trhová kniha (Kaufbuch) řazená po domech, zápisy 1582–1671 (DGS 5121121, 244 snímků)",
   "popis": "Rejstřík na konci sn. 222–228 (Bartel a Michel Bilgen pod písmenem B). Přečteno celé (kola 1 a 2 kroku T2-17).",
   "url": "https://www.familysearch.org/search/film/005121121"
+ },
+ "fs_klobuck_zgony_1878_1884": {
+  "archiv": "Archiwum Państwowe w Częstochowie (kopie knih), mikrofilm FamilySearch",
+  "portal": "FamilySearch",
+  "svazek": "Kłobuck, římskokatolická farnost, úmrtí 1878–1884 (DGS 004758222)",
+  "popis": "Katalog FamilySearch olib:1918526. Ruské zápisy s polskými jmény; akt 229/1881 na sn. 281.",
+  "url": "https://www.familysearch.org/search/film/004758222"
+ },
+ "fs_klobuck_zgony_1885_1891": {
+  "archiv": "Archiwum Państwowe w Częstochowie (kopie knih), mikrofilm FamilySearch",
+  "portal": "FamilySearch",
+  "svazek": "Kłobuck, římskokatolická farnost, úmrtí 1885–1891 (DGS 004758223)",
+  "popis": "Katalog FamilySearch olib:1918526. Akt 287/1891 na sn. 585–586.",
+  "url": "https://www.familysearch.org/search/film/004758223"
+ },
+ "priesdorff_1937_bd2": {
+  "archiv": "tisk (Hamburg: Hanseatische Verlagsanstalt 1937)",
+  "portal": "Google Books (bez náhledu, úryvky)",
+  "svazek": "Kurt von Priesdorff, Soldatisches Führertum, Bd. 2",
+  "popis": "Životopisy pruských generálů; č. 778 Ernst Heinrich von Gillern na s. 287–288. Čteny jen úryvky zobrazené vyhledáváním, ne celé strany. Sekundární dílo.",
+  "url": "https://www.google.cz/books/edition/Soldatisches_F%C3%BChrertum/G-oAAAAAMAAJ?hl=cs&gbpv=1&bsq=Siebischau"
  }
 }

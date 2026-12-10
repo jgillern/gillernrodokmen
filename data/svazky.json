@@ -4022,7 +4022,7 @@
   "archiv": "Evangelische Garnisongemeinde Breslau (posádková obec), kniha A. 157 – křty, oddavky a pohřby 1743–1851",
   "portal": "FamilySearch, kolekce Germany, Lutheran Baptisms, Marriages, and Burials (cc 3015626), DGS 102461811",
   "svazek": "Vratislav, evangelická posádková obec – oddací rejstřík (Trauungs-Register), kniha A. 157",
-  "popis": "Film otevřený. Oddací rejstřík: item 4 sn. 256 = sn. filmu 559 (ročník 1833, s. 489, oddavky 5. 1. 1834), item 4 sn. 266 (ročník 1843/1844, s. 508–509). Prošlé snímky filmu: 497 (1799), 526 (1815), 529 (1816), 532–534 (1817/1818), 543 (1828/1829).",
+  "popis": "Film otevřený. Oddací rejstřík: item 4 sn. 256 = sn. filmu 559 (ročník 1833, s. 489, oddavky 5. 1. 1834), item 4 sn. 266 (ročník 1843/1844, s. 508–509). Prošlé snímky filmu: 497 (1799), 526 (1815), 529 (1816), 532–534 (1817/1818), 543 (1828/1829). Sňatky 1844–1851 souvisle sn. 569–576 (s. 508–523); oddíl sňatků končí rokem 1851 (s. 522).",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSC1-MS78"
  },
  "tisk_provinzialblaetter_1798_10": {
@@ -4087,5 +4087,19 @@
   "svazek": "Hlohov, posádka pěšího pluku č. 37 – Tauf-Register 1792–1806 (A.183)",
   "popis": "DGS 105444230 (film 1343603, 143 snímků); titul img 6; strana p. N ≈ img N+6. Zapisuje i katolické křty dětí příslušníků pluku.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-ZWXT"
+ },
+ "fs_breslau_hofkirche_tote_7997891": {
+  "archiv": "Evangelisch-reformierte Hofkirche Breslau (Dvorní církev, dnes kostel Boží Prozřetelnosti), duplikát knihy zemřelých",
+  "portal": "FamilySearch, DGS 7997891 (katalog koha:323105)",
+  "svazek": "Vratislav, Hofkirche – zemřelí 1791–1827, 1834–1854",
+  "popis": "Jen index; obraz knihy je na portálu nepřístupný. Oddavky 1841–1870 téže církve jsou na DGS 8025068, rovněž nepřístupné; křty 1791–1843 DGS 8025066, 1840–1854 DGS 8025067.",
+  "url": "https://www.familysearch.org/search/catalog/323105"
+ },
+ "fs_breslau_garnison_d646_8245446": {
+  "archiv": "Evangelische Garnisongemeinde Breslau (posádková obec), kniha D646 „Breslau Allgemeines Trauregister“ od 1854, s abecedním rejstříkem",
+  "portal": "FamilySearch, film Leipzig ZfG, DGS 8245446 (katalog koha:358592)",
+  "svazek": "Vratislav, evangelická posádková obec – obecný oddací rejstřík od 1854 (D646)",
+  "popis": "Film otevřený. Rejstřík sn. 155–169; levé (sudé) strany knihy sn. 171 (s. 6, 1855), 172 (s. 10, 1857/58), 175 (s. 32, 1870), 190–192 (s. 62–66, 1874–1876); liché strany na tomto filmu nejsou. Za sn. 193 začíná kniha D647.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-8YZT"
  }
 }

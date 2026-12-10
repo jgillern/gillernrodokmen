@@ -9911,14 +9911,16 @@
     "zofia_maria_gillern_1883": {
       "jmeno": "Zofia Maria Gillernová",
       "krest": "Zofia Maria",
-      "roky": "křest 1883 Łódź",
+      "roky": "křest 1883 Łódź – † 1885 Kielce [úsudek]",
       "stav": "doc",
       "vazba": "Dcera Sylwestra Ludwika Gillern a Władysławy rozené Wacowské.",
       "fakta": [
-        "Zofia Maria byla pokřtěna a zapsána roku 1883 v Łódźi jako dcera železničáře Sylwestra Gillern a Władysławy rozené Wacowské. Kmotrou byla Maria Wacowská."
+        "Zofia Maria byla pokřtěna a zapsána roku 1883 v Łódźi jako dcera železničáře Sylwestra Gillern a Władysławy rozené Wacowské. Kmotrou byla Maria Wacowská.",
+        "Úmrtní akt kielecké katedrální farnosti č. 759, sepsaný 16./28. listopadu (?) 1885, zapisuje úmrtí malé Zofie Gillern v Kielcích, dcery Sylwestra a Władysławy rozené Wacowské; její věk je čitelný jen nejistě (dva či tři roky). [úsudek] Jméno i oba rodiče odpovídají Zofii Marii pokřtěné roku 1883 v Łódźi; jde o tutéž dívku asi na 95 %."
       ],
       "zaznamy": [
-        "n_1883_lodz_gillern_zofia_maria"
+        "n_1883_lodz_gillern_zofia_maria",
+        "z_1885_kielce_gillern_zofia"
       ],
       "vztahy": [
         {

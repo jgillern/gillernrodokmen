@@ -11956,5 +11956,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1885_kielce_gillern_zofia": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

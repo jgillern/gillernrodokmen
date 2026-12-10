@@ -11968,5 +11968,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1834_dresden_neustadt_gillern_grumbkow": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

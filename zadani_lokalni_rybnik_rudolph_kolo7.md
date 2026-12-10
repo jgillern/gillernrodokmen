@@ -33,6 +33,7 @@ Pravidla:
 - Evangelické knihy Rybnik: sňatky 1791–1810, křty od 1836.
 - Loslau: křty 1805, pohřby 1804–1849, sňatky 1791–1793 a 1806–1809.
 - Zeitungsportal „Gillern Rybnik“ a „Gillern Loslau“ 1795–1840.
+- Amtsblatt Oppeln (hledán Carl Joseph, ne Jan): 1824 a 1825 jen fulltext (OCR); Anzeiger IV–VIII/1824 celý; Oeffentlicher Anzeiger 1830 č. 44–52. Tyto části neopakuj, jen je zkontroluj v ročních rejstřících.
 - Varšava, rejstříky zemřelých z obrazu:
   - 1880–1890: Všech svatých, sv. Ondřej, Nejsvětější Trojice, Nowe Miasto (bez 1883 a 1887), Proměnění Páně, sv. Antonín, Leszno, Wola (bez 1880 a 1885), evangelická obec (bez 1881, 1886 a 1887);
   - 1880–1890: sv. Barbora, sv. Jan;

@@ -17,7 +17,7 @@ Pomocník (Opus) v Janově prohlížeči (Chrome; FamilySearch, Geneteka, Metryk
 ## Jak to pomáhá hlavním otázkám
 
 - **Téma 1 a Téma 2:** nepomáhá.
-- **Úklid nezařazených – Dominikus:** [úsudek] **katolické vyznání** odpovídá katolické rodině Carla Josepha (katolík, × Antonie von Nerlich) a odlišuje Dominika od evangelické lehnické větve Friedricha Wilhelma. Odhad „Dominikus = syn Carla Josepha“ stoupá z 85 % na **asi 87 %** – stále pod hranicí 90 %, zůstává nezařazen. Rozhodl by katolický křest ve Weigelsdorfu 1797, který je nasnímaný, ale online zamčený.
+- **Úklid nezařazených – Dominikus:** [úsudek] **katolické vyznání** odpovídá katolické rodině Carla Josepha (katolík, × Antonie von Nerlich). **Oprava 10. 12. 2026 (č. 2418, [T6-5 9. kolo](../2026-12-10-goldberg-moritz-kolo9/README.md)):** původně jsem tu psal, že vyznání odlišuje Dominika od „evangelické“ lehnické větve, a zvedl odhad na 87 %. Lehnická rodina Friedricha Wilhelma byla ale také katolická, takže vyznání nerozhoduje. Friedrich Wilhelm otcem být nemohl z jiného důvodu (děti 3/1797 a 4/1798). Odhad „Dominikus = syn Carla Josepha“ zůstává **asi 85 %** – pod hranicí 90 %, zůstává nezařazen. Rozhodl by katolický křest ve Weigelsdorfu 1797, který je nasnímaný, ale online zamčený.
 - **Hedwig (teta z Krehlau):** Schlesische Zeitung 1791 je teď prošlá kolem úmrtí celá; nic nového.
 - Nezařazených zůstává **88**.
 

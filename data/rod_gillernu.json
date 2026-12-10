@@ -7619,7 +7619,7 @@
     "friedrich_wilhelm_liegnitz": {
       "jmeno": "Friedrich Wilhelm von Gillern",
       "krest": "Friedrich Wilhelm",
-      "roky": "jménem doložen 1793 Hlohov a 1797 Lehnice, pravděpodobně doklady z let 1788–1835",
+      "roky": "jménem doložen 1792 (sňatek, rejstřík), 1793 a 1794 Hlohov, 1797 Lehnice; [úsudek] * asi 5/1748 – † 16. 11. 1835 Lehnice",
       "stav": "prob",
       "vazba": "Lehnická domácnost s Annou Marianou. Carl Friedrich Wilhelm z Oswaldova křtu je kandidát na stejnojmenného syna.",
       "fakta": [
@@ -7634,9 +7634,11 @@
         "16. 11. 1835 zemřel v Lehnici major ve výslužbě svobodný pán von Gillern na sešlost věkem, 87 let a 6½ měsíce (narozen tedy asi v květnu 1748). Seznam zemřelých důstojníků ho vede jako penzionovaného majora rozpuštěného pěšího pluku Strachwitz. Křestní jméno ani jeden zápis neuvádí. [úsudek] Lehnice, hodnost i penze odpovídají majorovi z let 1799 a 1817. Závěť majora ve výslužbě z roku 1835 v lehnickém archivu je ale vedena na jméno Franz Leopold von Gillern z Peiswitz.",
         "Peiswitz, sídlo majora ve výslužbě Franze Leopolda von Gillern podle katalogu jeho závěti z roku 1835, je podle místopisného slovníku Meyers ves v kraji Goldberg-Haynau ve vládním obvodu Lehnice (katolická fara Rothbrünnig, evangelická Straupitz). Katalogové ztotožnění s Pyskowicemi (Peiskretscham) je chybné. [úsudek] Závěť tak patří muži usedlému u Lehnice, kde zemřel penzionovaný major pluku Strachwitz (č. 43); od tohoto pluku odešel roku 1799 jako major i kapitán von Gillern. Křestní jména Friedrich Wilhelm (křest dcery 1797) a Franz Leopold (katalog závěti) se ale liší, zda jde o jednoho, nebo dva muže, zůstává otevřené.",
         "Dne 25. 11. 1788 se v Eisemostu (Żelazny Most) na Hlohovsku oženil poručík Friedrich Wilhelm von Giller se slečnou Marií Theresií von Klobuczinsky. [domněnka] Mohl to být týž Friedrich Wilhelm v prvním manželství; jeho manželka zemřelá 1817 se jmenovala Mariana rozená von Rochow. Doklad chybí.",
-        "[úsudek] 21. 7. 1794 se ve Velkém Hlohově „paní hejtmanové von Giller od pluku hraběte Anhalta“ narodila dcera Henriette Amalie Aloisie Magdalena, která zemřela 27. 7. 1794. Hlohov i pluk odpovídají kapitánovi Friedrichu Wilhelmovi, jehož syn Carl Friedrich Wilhelm byl v Hlohově pokřtěn 30. 6. 1793 („pluk generálporučíka prince Anhalta“). Jméno otce oznámení neuvádí.",
+        "21. 7. 1794 se v Hlohově narodila jeho dcera Henriette Amalia Aloisia Magdalena. Plukovní křestní rejstřík (22. 7. 1794, vyznání „cathol.“) jmenuje otce Friedricha Wilhelma von Giller, královského kapitána pluku prince Anhalta, a matku Marianu rozenou von Rochow. Podle katolické knihy zemřelých městské farnosti zemřela 30. 7. 1794 odpoledne na psotník, stará devět dní, a 2. 8. byla pohřbena na hřbitově sv. Barbory; otec je tu kapitánem pluku generálporučíka hraběte (?) von Anhalt. Slezský měsíčník uvádí úmrtí k 27. 7.",
         "Jmenný rejstřík oddavek uvádí u sňatku Carla Friedricha Wilhelma von Gillern s Friederike von Koenig (Vratislav 15. 10. 1817) otce ženicha Friedricha Wilhelma von Gillern; oddací zápis z roku 1833/1834 dává ženichovi rodiště Hlohov a věk 40 let. [úsudek] Carl Friedrich Wilhelm je tím jeho synem asi na 95 %; vnučkou je pak Agnes von Hollink (* 1820).",
-        "V říjnu 1798 uvádí slezský měsíčník v oddílu změn ve vojenském stavu, že „kapitán pan von Gillern od pluku hraběte Wartenslebena“ byl dán do penze se 300 tolary ročně. [úsudek] Jde o lehnického kapitána, manžela Mariany rozené von Rochow (pluk Wartensleben 1798), kterého ročenka 1799 vede jako penzionovaného majora."
+        "V říjnu 1798 uvádí slezský měsíčník v oddílu změn ve vojenském stavu, že „kapitán pan von Gillern od pluku hraběte Wartenslebena“ byl dán do penze se 300 tolary ročně. [úsudek] Jde o lehnického kapitána, manžela Mariany rozené von Rochow (pluk Wartensleben 1798), kterého ročenka 1799 vede jako penzionovaného majora.",
+        "Jmenný rejstřík lehnické posádkové matriky uvádí 13. 5. 1792 sňatek Friedricha Wilhelma Gillera s nevěstou von Rochow (křestní jméno zkráceno „Willhelm.“), jejímž otcem byl Ernst Ludwig Rochow. [úsudek] Jde o sňatek s Marianou rozenou von Rochow, matkou dětí z let 1793–1798; první dítě se narodilo v červnu 1793.",
+        "[úsudek] Rodina dávala děti křtít katolicky: dcera Henriette 1794 je v plukovním rejstříku označena „cathol.“ a pohřbena katolickou městskou farností v Hlohově, syn Carl je ve školní matrice katolík. Katolické vyznání tak lehnickou rodinu od katolického Carla Josepha neodlišuje."
       ],
       "zaznamy": [
         "j_1795_liegnitz_gillern_kapitan_43_pluk",
@@ -7654,7 +7656,9 @@
         "n_1793_glogau_gillern_carl_friedrich_wilhelm",
         "n_1794_glogau_pbl_giller_hauptmann_anhalt_dcera",
         "o_1834_breslau_garnison_gillern_grumbkow",
-        "j_1798_pbl_gillern_kapitan_wartensleben_penze"
+        "j_1798_pbl_gillern_kapitan_wartensleben_penze",
+        "n_1794_glogau_ir37_giller_henriette_krest",
+        "z_1794_glogau_giller_henrietta_pohreb"
       ]
     },
     "mariane_rochow_liegnitz": {
@@ -8999,7 +9003,7 @@
         "Podle rejstříku polských matrik se roku 1854 ve Vratislavi oženil Dominicus von Gillern s Marií Henriettou Krueger. [úsudek] Sňatek vysvětluje, proč syn Georg (* 1835) nesl do roku 1856 jméno Krüger a poté von Gillern. Obraz zápisu zatím přečten není.",
         "Podle rejstříku polských matrik (Geneteka) byl sňatek Dominicus von Gillern × Maria Henriette Krueger zapsán roku 1854 ve vratislavské evangelicko-reformované Dvorní církvi (Hofkirche, dnes kostel Boží Prozřetelnosti) pod č. 27a; u nevěsty rejstřík uvádí i jiné příjmení Baetz. Věk ani rodiče rejstřík neuvádí; obraz zápisu zatím k dispozici není.",
         "[úsudek] Slezský měsíčník ohlašuje mezi říjnem 1797 a prosincem 1798 z rodiny von Gillern jen narození lehnické dcery (květen 1798) a žádné úmrtí dítěte. Syn narozený 28. 9. 1797 na statku Carla Josepha tedy rok 1798 přežil a je jediným známým synem rodiny narozeným v té době. Claude proto odhaduje, že Dominikus byl synem Carla Josepha, asi na 85 %; doklad se jménem dítěte zatím chybí.",
-        "Pohřební zápis berlínské posádkové obce 1864, přečtený z obrazu, uvádí „Herr Dominico, Baron von Gillern, kath. Gl.“, podplukovníka ve výslužbě, 65 let a 11 měsíců; zemřel 14. srpna v 10 hodin večer na ochrnutí plic v bytě Friedrichstraße 36, zanechal manželku a dva (?) zletilé (?) syny a byl pohřben 17. 8. 1864 na Invalidenfriedhofu. [úsudek] Katolické vyznání odpovídá katolické rodině Carla Josepha a odlišuje Dominika od evangelické lehnické větve; odhad, že byl synem Carla Josepha, stoupá na asi 87 %."
+        "Pohřební zápis berlínské posádkové obce 1864, přečtený z obrazu, uvádí „Herr Dominico, Baron von Gillern, kath. Gl.“, podplukovníka ve výslužbě, 65 let a 11 měsíců; zemřel 14. srpna v 10 hodin večer na ochrnutí plic v bytě Friedrichstraße 36, zanechal manželku a dva (?) zletilé (?) syny a byl pohřben 17. 8. 1864 na Invalidenfriedhofu. [úsudek] Katolické vyznání odpovídá rodině Carla Josepha, katolicky ale křtila děti i lehnická rodina Friedricha Wilhelma, takže samo nerozhoduje. Friedrichu Wilhelmovi a Marianě se děti narodily v březnu 1797 a v dubnu 1798; syn narozený v září 1797 nebo 1798 tedy jejich být nemohl. Odhad, že Dominikus byl synem Carla Josepha, zůstává asi 85 %."
       ],
       "zdroje": [
         {

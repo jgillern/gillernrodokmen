@@ -12100,5 +12100,17 @@
   ],
   "status": "ok",
   "note": "karta indexu (výřez pomocníka)"
+ },
+ "z_1885_radomsko_gillern_rudolf": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "akt č. 373 (výřez pomocníka)"
  }
 }

@@ -58,7 +58,8 @@ V auditu téma 2 (`audit_tema2_nejstarsi_linie.md`, ř. 373) stojí poznámka, k
 - Úvaha je zapsána. Jako další napíšu dvě nová zadání pro pomocníky:
   - **T1-45** spojí M3 a M4 (domácnost a kmotři Maximiliána 1750–1782);
   - **T2-33** spojí C2 a C1 (olešnicko-šternberská správa a vojenské rejstříky 1630–1660).
-- M1 (spor 1748) a C2 začnu sám katalogovým ověřením, co je online. Nic neobjednávám.
+- M1 (spor 1748): katalog GStA byl přečten už dříve (č. 740, Rep. 97 A Abt. VIIa Schlesien Nr. 23); spis online není. Hledání protějšku v AP Wrocław a olešnických fondů jsem proto vložil do zadání T2-33 (úkol 3), protože tyto katalogy jdou číst jen v prohlížeči. Nic neobjednávám.
+- Zadání: [T1-45](../../../zadani_lokalni_maximilian_domacnost_kolo1.md) (č. 2433), [T2-33](../../../zadani_lokalni_christoph_sluzba_kolo1.md) (č. 2434). Rejstříky válečné rady 1630–1643 už byly čteny (č. 1049, „hejtman Giller“ 1637) – T2-33 navazuje léty 1644–1650 a platbou z Hoffinanz 1636–1638.
 - Žádný dosavadní krok se tím neuzavírá ani neodkládá. Nové cesty běží vedle nich.
 
 ## Jak to pomáhá hlavním otázkám

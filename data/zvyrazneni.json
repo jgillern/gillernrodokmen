@@ -11896,5 +11896,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1680_roudno_maurer_michael_prodej": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1834_breslau_garnison_gillern_grumbkow": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1844_breslau_garnison_hollinck_gillern_agnes": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

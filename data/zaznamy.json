@@ -5023,6 +5023,7 @@
     "datum": "2. 9. 1650",
     "nazev": "Šternberk: sňatek koláře Christopha, syna zemřelého Hanse Gilgse (?) „von Bähren“ (?), s Annou, vdovou po koláři Heinrichu Schultzovi (?)",
     "shrnuti": "2. 9. 1650 byl ve Šternberku oddán Christoph, kolářský tovaryš, manželský syn zemřelého Hanse Gilgse (?) „von Bähren“ (?) – nejspíš Moravský Beroun (Bärn), čtení místa nejisté – s Annou, pozůstalou vdovou po Heinrichu Schultzovi (?), měšťanu a koláři ve Šternberku. Svědci Georg Nössel (?) a Balthasar Mitschke (?). Svatební smlouva v knize smluv je z 10. 9. 1650 („Christoph gillges … deß Hans gillges zu Bähren (?) nachgelassenen Sohnes“). Kolář je jiný muž než kunčický rychtář Christoph Giller (ten byl tehdy ženatý se Susannou Bartsch a dožil se roku 1704); 21. 9. 1651 je kmotrem jako „Christoph Gilly“.",
+    "pozn": "Otec Hans je pravděpodobně „Hansel Gilgens (?)“ / „Hans Gilge“, usedlík v Moravském Berouně 1618–1639 (j_1618_beroun_gilge_hans_koupe, j_1635_beroun_gilge_hans_splatky); to podporuje čtení „von Bähren“ = Beroun. Doplněno 10. 12. 2026 (data/badani/2026-12-10-beroun-gilg-kolo2).",
     "strana": "Št I 1, sňatky, str. 465, sn. 237",
     "svazek": "st_i_1_7538",
     "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263"
@@ -11083,5 +11084,38 @@
   "strana": "akt č. 373, třetí shora, sn. 77 z 548; v duplikátu rejstřík 1885 č. 110 (sken 268)",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTW5-78?i=76&cat=olib%3A1930309",
   "pozn": "Akt je rusky. Místo narození je rozděleno mezi řádky „а во По-“ / „ломѣ(?) въ Пруссіи“; čtení Połom(ia) je pravděpodobné, ne jisté. Rodné příjmení matky „изъ Собертовъ“ podporuje dřívější nejisté čtení Soubert z oddavek 1861. Příjmení zemřelého je v úvodu psáno s kličkou, dále jasně Гиллерновъ a Гиллерна; rejstřík duplikátu píše Гилерцъ (?). Věk 79 let odpovídá narození v letech 1805–1806. Duplikát aktu (sken 246) zatím přečten není."
+ },
+ {
+  "svazek": "beroun_mesto_kaufbuch_5121122",
+  "druh": "J",
+  "datum": "19. 11. 1618",
+  "nazev": "Moravský Beroun: Hansel Gilge (?) kupuje dům a hospodářství „am Hausberge“",
+  "shrnuti": "19. listopadu 1618 byla před berounskou radou uzavřena a do městské knihy zapsána koupě: Hansel Gilgens (?) kupuje od Mertena Kocha dům a hospodářství (Güttlein) „am Hausberge“ (?) mezi Ulrichem (?) Brandtem (?) a ševcem Matthesem Hergottem (?) za 300 moravských tolarů. Závdavek 114 tolarů, další splátky o sv. Jiří a sv. Michalu 1619. Svědky byli dědičný fojt Hans Kräntzl a konšelé Jacob Berle, Lorentz Benauer, Gregor Bäuchel (?), Paul Gaudel (?), Balthasar Fischer a Thomas Schmid. K zápisu je připojena poznámka o dědickém nápadu z 1. 10. 1635.",
+  "strana": "fol. 291, snímek 263 (razítko filmu 301)",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YZS-9K58?i=262&groupId=1918632&lang=en",
+  "pozn": "Počáteční písmeno příjmení je v této ruce stejné jako jisté G v „S. Georgi“ na téže straně, které se ovšem podobá i B; čtení Gilgens (?) je proto pravděpodobné, Bilgens nelze zcela vyloučit. Pravděpodobně týž muž jako „Hans Gilgs (?) von Bähren“, jehož syn, kolář Christoph, se 1650 oženil ve Šternberku (o_1650_sternberk_christoph_gilgs_kolar). Našel pomocník 10. 12. 2026 (data/badani/2026-12-10-beroun-gilg-kolo2, výřez BG2-56), výřez ověřen v cloudu.",
+  "klic": "j_1618_beroun_gilge_hans_koupe"
+ },
+ {
+  "svazek": "beroun_mesto_kaufbuch_5121122",
+  "druh": "J",
+  "datum": "1. 10. 1635 – 5. 12. 1639",
+  "nazev": "Moravský Beroun: usedlík Hans Gilge vyrovnává dědický díl a splácí dům (1635–1639)",
+  "shrnuti": "Na pokračování zápisu o koupi z roku 1618 se vyúčtovává, co „Grundtsaß Hans Gilge“ (usedlík Hans Gilge) dosud zaplatil. 1. 10. 1635 byl vydán výrok o vyrovnání (Freyspruch) dílu Hanse Flegentregera (?), „jeho bratra (?)“, z povinného dílu. Pak Hans Gilge skládá roční splátky: 13. 10. 1637 8 tolarů za dva roky, 28. 10. 1638 4 tolary (přijímají dědicové Paula Polzera), 5. 12. 1639 4 tolary (dostávají Hans Polzer a Hans Mader). Purkmistrem byl Bartl Brösel. Po roce 1639 se Hans v berounských městských knihách už nevyskytuje.",
+  "strana": "fol. 291v–292, snímek 264 (razítko filmu 302)",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YZS-9KPN?i=263&groupId=1918632&lang=en",
+  "pozn": "Na fol. 292 (1638–1639) má počáteční písmeno tvar G jako v „Termino Georgi“ o řádek výš, ne B jako v „Bartl Bröseln“ – čtu Gilge. V ruce z roku 1637 se písmeno podobá i B. Vztah „seines Bruders (?)“ k Hansi Flegentregerovi (?) je čten nejistě. Výřez spojuje dvě části téže strany (BG2-59 a BG2-61). Našel pomocník 10. 12. 2026 (data/badani/2026-12-10-beroun-gilg-kolo2), výřezy ověřeny v cloudu.",
+  "klic": "j_1635_beroun_gilge_hans_splatky"
+ },
+ {
+  "svazek": "beroun_mesto_kaufbuch_5121121",
+  "druh": "J",
+  "datum": "13. 11. 1617",
+  "nazev": "Moravský Beroun: pekař Bartel Bilge (?) si půjčuje od bratra Michela z „?übendorfu“",
+  "shrnuti": "13. listopadu 1617 se před berounským soudem dostavil Bartel Bilge (?), pekař a přísežný konšel. Jeho rodný bratr Michel Bilger (?) „von ?übendorff“ (?) mu půjčil 82 moravských tolarů na zaplacení dluhů. Bartel slibuje, že kdyby musel svůj domek prodat, dostane Michel těchto 82 tolarů přednostně před ostatními věřiteli. Svědky byli dědičný fojt Hans Frantzel (?) a purkmistři Michel Schneider a Veit Jahn (?).",
+  "strana": "fol. 58v, snímek 61",
+  "odkaz": "https://www.familysearch.org/search/film/005121121",
+  "pozn": "Rejstřík knihy (sn. 223) řadí oba bratry pod písmeno B („Barthel Bilgen“, „Michel Bilgenn“), proto čtení Bilge. Jiní písaři (1601, 1635–1641) píšou rodinu s G (Gilge). Michelovo bydliště je nejisté (Tübendorf, Dübendorf, Brüdersdorf?); Kunzendorf to podle tvaru písmen není. Rodina: Bartel starší, konšel 1589–1590, † před 14. 5. 1601 (vdova Catharina, sirotci Balzer a Paul); Bartel pekař, konšel 1614–1620, koupil dům Jacoba Kürschnera 23. 5. 1622. Zda k ní patří Hans Gilge (j_1618_beroun_gilge_hans_koupe), zápisy neříkají. Našel pomocník 10. 12. 2026 (data/badani/2026-12-10-beroun-gilg-kolo2, výřez BG2-20), výřez ověřen v cloudu.",
+  "klic": "j_1617_beroun_bilge_bartel_michel_pujcka"
  }
 ]

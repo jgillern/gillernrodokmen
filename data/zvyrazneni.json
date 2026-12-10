@@ -12136,5 +12136,41 @@
   ],
   "status": "ok",
   "note": "karta indexu (výřez pomocníka)"
+ },
+ "j_1618_beroun_gilge_hans_koupe": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Záhlaví koupě 1618: Hansel Gilgens (?)"
+ },
+ "j_1635_beroun_gilge_hans_splatky": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Grundtsaß Hans Gilge 1635 (nahoře) a splátky 1638–1639 (dole)"
+ },
+ "j_1617_beroun_bilge_bartel_michel_pujcka": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Bartel a jeho bratr Michel, 13. 11. 1617"
  }
 }

@@ -38,6 +38,6 @@ Pomocník (Opus) v Janově prohlížeči (Chrome; FamilySearch, ručně, snímek
 
 Rozhodnutí [úsudek] podle pravidla 14: **T2-30 se pozastavuje (neuzavírá).** Kolo nepřineslo nové vodítko k Christophovu původu. Zbývající online prameny k Drothütten (Roudno sn. 324–636 – převážně grunty 18. století; gruntovní knihy dalších vsí s počátkem po roce 1646) se týkají doby, kdy byl Christoph už dávno v Kunčicích, a šanci na zápis o původu nemají. Stopa se obnoví, když se objeví nový doklad (např. Michel Firle nebo „Friedrich Giller von Dratthüt (?)“ jinde).
 
-**Téma 2 pokračuje krokem T2-17 Moravský Beroun** ([zadání 2. kola](../../../zadani_lokalni_beroun_gilg_kolo2.md), Opus): městské knihy Moravského Berouna z let před 1650 jsou online a zčásti nečtené. Zapisují Hanse Gilgse „von Bähren“ (otec šternberského koláře Christopha Gillgera, 1650) a Georga Gilgena (1640–1652) – nejbližší nečtený pramen z doby před Christophovým příchodem do Kunčic.
+**Téma 2 pokračuje krokem T2-17 Moravský Beroun** ([zadání 2. kola](../../../zadani_lokalni_beroun_gilyove_kolo2.md), Opus): městské knihy Moravského Berouna z let před 1650 jsou online a zčásti nečtené. Zapisují Hanse Gilgse „von Bähren“ (otec šternberského koláře Christopha Gillgera, 1650) a Georga Gilgena (1640–1652) – nejbližší nečtený pramen z doby před Christophovým příchodem do Kunčic.
 
 Offline (jen pro úplnost, nic se neobjednává): originál knihy smluv inv. 19 (skok fol. 645–648) a sirotčí knihy Roudno inv. 30 (fol. 176–260) v ZA Opava.

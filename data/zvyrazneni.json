@@ -12052,5 +12052,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1813_gross_karlowitz_gillern_woyciechowsky_fs_index": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "karta indexu (výřez pomocníka)"
+ },
+ "o_1811_ottmachau_woyciechowsky_kalbacher_fs_index": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "karta indexu (výřez pomocníka)"
+ },
+ "n_1815_ottmachau_woyciechowsky_gillern_carolina_fs_index": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "karta indexu (výřez pomocníka)"
+ },
+ "z_1837_breslau_garnison_woyciechowski_fs_index": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "karta indexu (výřez pomocníka)"
  }
 }

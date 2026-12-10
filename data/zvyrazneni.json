@@ -11932,5 +11932,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1763_sadska_hoffmann_josef_maximilian": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1798_pbl_gillern_kapitan_wartensleben_penze": {
+  "boxes": [
+   [
+    0.0,
+    0.25,
+    1.0,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

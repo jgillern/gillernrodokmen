@@ -4,6 +4,12 @@
 
 
 
+## T6-5, úmrtní akty Thekly a Emilie 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-5 | Ověřit rodinu Thekly ve vratislavských civilních matrikách a dohledat kandidáta k Olze Zehgeové | 6 | – | velký | AP Wrocław, Martin-Opitz-Bibliothek, SuUB Bremen | ChatGPT | Hotovo (č. 2589–2597). Přečteny oba úmrtní akty a adresář. Stopa Kattau otevřená. Hlavní úkol k rodičům Moritze dál v plánu. [Výsledek](../2026-12-11-thekla-emilie-vratislav/README.md) |
+
 ## T6-1 a T6-5, Haynová a dědicové Thekly 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

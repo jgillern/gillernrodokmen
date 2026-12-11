@@ -12772,5 +12772,41 @@
   ],
   "status": "ok",
   "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
+ },
+ "z_1911_breslau_gillern_thekla": {
+  "boxes": [
+   [
+    0.035,
+    0.015,
+    0.98,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": "Akt č. 462 včetně podpisů."
+ },
+ "z_1889_breslau_gillern_emilie": {
+  "boxes": [
+   [
+    0.015,
+    0.015,
+    0.98,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "Akt č. 3869 a podpis Thekly."
+ },
+ "j_1887_breslau_gillern_emilie_adresar": {
+  "boxes": [
+   [
+    0.472,
+    0.607,
+    0.862,
+    0.633
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek v pravém sloupci."
  }
 }

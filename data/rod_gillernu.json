@@ -9016,7 +9016,8 @@
       "vazba": "Syn lehnického majora Friedricha Wilhelma a Mariany rozené von Rochow. Rytmistr 1. kyrysnického pluku a pravděpodobný Oswaldův kmotr.",
       "fakta": [
         "Ve Vratislavi se 23. 6. 1840 narodila dcera Thekla Wilhelmine Emilie jeho druhé manželce Emilii Julianě Augustě rozené von Grumbkow. Tisk uvádí jméno dítěte „Tekul. Wilh. Emilie“.",
-        "Vratislavská soudní výzva k pozůstalosti dcery Thekly (1913) ho jmenuje plnými jmény a udává úmrtí 27. 6. 1868. Jeho druhá manželka podle výzvy zemřela 16. 10. 1889 tamtéž. Ztotožnění s rytmistrem téhož pluku zemřelým 26. 6. 1866 vyžaduje kontrolu původního pohřebního zápisu. Otcem rytmistra je podle výzvy lehnický premiérkapitán Carl Friedrich von Gillern († 1835), manžel Mariany rozené von Rochow.",
+        "Vratislavská soudní výzva k pozůstalosti dcery Thekly (1913) ho jmenuje plnými jmény a udává úmrtí 27. 6. 1868. Ztotožnění s rytmistrem téhož pluku zemřelým 26. 6. 1866 vyžaduje kontrolu původního pohřebního zápisu. Otcem rytmistra je podle výzvy lehnický premiérkapitán Carl Friedrich von Gillern († 1835), manžel Mariany rozené von Rochow.",
+        "Úmrtní akty manželky Emilie z roku 1889 a dcery Thekly z roku 1911 ho označují jako rytmistra Wilhelma von Gillern, již zemřelého ve Vratislavi. Emilie se narodila ve Zwickau a zemřela 16. 10. 1889 v bytě na Palmstraße 11. Jejími rodiči byli Nicolaus von Grumbkow, saský vrchní daňový revizor, a Henriette rozená Petersenová, oba zemřelí v Drážďanech.",
         "V červenci 1832 dobový tisk uvádí povýšení nadporučíka barona von Gillern od 1. kyrysnického pluku na rytmistra a velitele eskadrony. [úsudek] Navažuje na hodnost a útvar v ročenkách 1829 a 1830. Může tedy jít o rytmistra von Gillern na Kurzegasse 14a ve vratislavském adresáři 1835.",
         "V témže adresáři je na Weidenstraße 14 nadporučík baron von Gillern u střelců. [úsudek] Od rytmistra u kyrysníků jej odlišují hodnost a zbraň. Pravděpodobným kandidátem je Dominikus von Gillern, pozdější velitel praporu slezských myslivců.",
         "Ve Vratislavi se 3. 8. 1818 narodil Aug. Friedr. Wilh. baronce von Gillern, manželce poručíka 1. kyrysnického pluku. Dne 21. 12. 1820 se důstojnické manželce rozené von König téhož pluku ve Vratislavi narodila Frd. Wilh. Ottilie. [úsudek] Oba záznamy odpovídají Carlově domácnosti.",
@@ -9064,7 +9065,10 @@
         "o_1844_breslau_garnison_hollinck_gillern_agnes",
         "o_1834_dresden_neustadt_gillern_grumbkow",
         "n_1840_breslau_gillern_thekla",
-        "j_1913_breslau_gillern_thekla_dedici"
+        "j_1913_breslau_gillern_thekla_dedici",
+        "z_1889_breslau_gillern_emilie",
+        "z_1911_breslau_gillern_thekla",
+        "j_1887_breslau_gillern_emilie_adresar"
       ],
       "vztahy": [
         {
@@ -9081,7 +9085,7 @@
         },
         {
           "vztah": "druhá manželka (× 5. 1. 1834 Drážďany)",
-          "text": "Emilie Juliane Auguste von Grumbkow (* asi 1811 Zwickau (?)), dcera Ludwiga Heinricha Nicolause von Grumbkow z Drážďan"
+          "text": "Emilie Juliane Auguste von Grumbkow (* Zwickau, podle úmrtního věku kolem konce roku 1812, † 16. 10. 1889 Vratislav), dcera Ludwiga Heinricha Nicolause von Grumbkow a Henrietty rozené Petersenové"
         },
         {
           "vztah": "dcera z prvního manželství",
@@ -9096,15 +9100,20 @@
     "thekla_gillern_breslau": {
       "jmeno": "Thekla Wilhelmine Emilie svobodná paní von Gillern",
       "roky": "* 23. 6. 1840 – † 25. 2. 1911 Vratislav",
-      "stav": "lit",
+      "stav": "doc",
       "vazba": "Dcera rytmistra Carla Friedricha Wilhelma a Emilie Juliany Augusty rozené von Grumbkow. Vnučka lehnického kapitána von Gillern.",
       "fakta": [
         "Narodila se 23. 6. 1840 ve Vratislavi. Dobové oznámení uvádí jména „Tekul. Wilh. Emilie“ a matku rozenou von Grumbkow, manželku rytmistra ve výslužbě.",
-        "Zemřela neprovdaná 25. 2. 1911 ve Vratislavi. Vratislavský soud jmenuje její rodiče, prarodiče z obou stran a 43 zjištěných dědiců. Mezi nimi byli Arthur von Gillern a Olga Ackermannová rozená von Gillern, August Friedrich Georg von König a čtyři osoby z rodiny Zehgeových."
+        "Dne 16. 10. 1889 osobně ohlásila a podepsala úmrtní akt matky Emilie. Obě tehdy bydlely ve Vratislavi na Palmstraße 11, kde adresář už roku 1887 eviduje E. von Gillern, vdovu po rytmistrovi.",
+        "Zemřela neprovdaná 25. 2. 1911 ve Vratislavi na Palmstraße 11. Civilní akt ji uvádí jako sedmdesátiletou evangeličku, dceru rytmistra Wilhelma svobodného pána von Gillern a Emilie rozené von Grumbkow.",
+        "Vratislavský soud roku 1913 jmenoval její rodiče, prarodiče z obou stran a 43 zjištěných dědiců. Mezi nimi byli Arthur von Gillern a Olga Ackermannová rozená von Gillern, August Friedrich Georg von König a čtyři osoby z rodiny Zehgeových."
       ],
       "zaznamy": [
         "n_1840_breslau_gillern_thekla",
-        "j_1913_breslau_gillern_thekla_dedici"
+        "j_1913_breslau_gillern_thekla_dedici",
+        "j_1887_breslau_gillern_emilie_adresar",
+        "z_1889_breslau_gillern_emilie",
+        "z_1911_breslau_gillern_thekla"
       ],
       "vztahy": [
         {
@@ -9113,7 +9122,7 @@
         },
         {
           "vztah": "matka",
-          "text": "Emilie Juliane Auguste von Grumbkow († 16. 10. 1889 Vratislav podle soudní výzvy)"
+          "text": "Emilie Juliane Auguste von Grumbkow (* Zwickau, † 16. 10. 1889 Vratislav, úmrtí ohlásila Thekla)"
         },
         {
           "vztah": "dědeček z otcovy strany",
@@ -12177,7 +12186,7 @@
                   },
                   {
                     "jmeno": "Thekla Wilhelmine Emilie von Gillern",
-                    "stav": "lit",
+                    "stav": "doc",
                     "vazba": "doc",
                     "roky": "* 23. 6. 1840 – † 25. 2. 1911 Vratislav",
                     "profil": "thekla_gillern_breslau"

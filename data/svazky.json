@@ -4332,5 +4332,26 @@
   "svazek": "Bělčice 11, oddaní 1847–1896, inv. č. 95",
   "popis": "Oddíl Koupě, sňatky roku 1860 na snímku 127.",
   "url": "https://digi.ceskearchivy.cz/2098"
+ },
+ "swa_breslau_ii_1911_z_246": {
+  "archiv": "Archiwum Państwowe we Wrocławiu, Urząd Stanu Cywilnego we Wrocławiu II, 82/1426/0/3/246",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Sterbe-Haupt-Register Breslau II 1911, Band 2",
+  "popis": "Hlavní registr úmrtí, druhý svazek, 402 skenů. Akt č. 462 na snímku 66.",
+  "url": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/28372998"
+ },
+ "swa_breslau_ii_1889_z_108": {
+  "archiv": "Archiwum Państwowe we Wrocławiu, Urząd Stanu Cywilnego we Wrocławiu II, 82/1426/0/3/108",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Sterbe-Haupt-Register Breslau II 1889, Band 10",
+  "popis": "Hlavní registr úmrtí, desátý svazek, 402 skenů. Akt č. 3869 na snímku 271.",
+  "url": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/28372860"
+ },
+ "mob_breslau_adressbuch_1887": {
+  "archiv": "Martin-Opitz-Bibliothek Herne, 0015029-18-1887",
+  "portal": "Digitale Bibliothek der Martin-Opitz-Bibliothek",
+  "svazek": "Adreß- und Geschäftshandbuch der Königlichen Haupt- und Residenzstadt Breslau, 18. svazek, 1887",
+  "popis": "První část, soupis obyvatel podle jmen. S. 120, digitální snímek 134, pravý sloupec.",
+  "url": "https://digital.martin-opitz-bibliothek.de/resolver/0015029-18-1887"
  }
 }

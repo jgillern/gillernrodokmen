@@ -522,11 +522,11 @@
     "url": "https://ebadatelna.soapraha.cz/d/12590"
   },
   "strezimir_11": {
-    "archiv": "SOA Praha – Sbírka matrik",
-    "portal": "eBadatelna SOA Praha",
-    "svazek": "Střezimíř 11 – Kniha oddaných 1839–1875",
-    "popis": "Kniha oddaných fary Střezimíř, chronologicky, foliována; 1844 = fol. 17, 1846–1848 = fol. 22–24. Adresu knihy doplnit.",
-    "url": "https://ebadatelna.soapraha.cz"
+   "archiv": "SOA Praha – Sbírka matrik",
+   "portal": "eBadatelna SOA Praha",
+   "svazek": "Střezimíř 11 – Kniha oddaných 1839–1875",
+   "popis": "Kniha oddaných fary Střezimíř, foliována. Dolní Dobřejov 1840 (s. 6, sn. 8); 1844 (fol. 17), 1846–1848 (fol. 22–24).",
+   "url": "https://ebadatelna.soapraha.cz/d/12585"
   },
   "prcice_10": {
     "archiv": "SOA Praha – Sbírka matrik",
@@ -4297,5 +4297,40 @@
   "svazek": "Schlesische Zeitung, 29. března 1913, č. 217, Sechster Bogen",
   "popis": "Snímek PDF 19, první sloupec, vratislavská soudní výzva ze 17. března 1913.",
   "url": "https://bibliotekacyfrowa.pl/Content/138925/GSL_P_31292_IV_1913_26511_217.pdf?handler=pdf#page=19"
+ },
+ "chrastice_03": {
+  "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Chraštice 03, narození 1785–1814",
+  "popis": "Oddíl Chraštičky, s. 63 na snímku 62.",
+  "url": "https://ebadatelna.soapraha.cz/d/6022"
+ },
+ "chrastice_06": {
+  "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Chraštice 06, oddaní 1785–1819",
+  "popis": "Oddíl Chraštičky, s. 39 na snímku 30.",
+  "url": "https://ebadatelna.soapraha.cz/d/6025"
+ },
+ "strezimir_05_n": {
+  "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Střezimíř 05, narození 1796–1815",
+  "popis": "Oddíl Dobřejov, s. 31 na snímku 35.",
+  "url": "https://ebadatelna.soapraha.cz/d/12591"
+ },
+ "belcice_06": {
+  "archiv": "Státní oblastní archiv v Třeboni, Sbírka matrik jihočeských far",
+  "portal": "Digitální badatelna SOA Třeboň",
+  "svazek": "Bělčice 6, narození 1825–1857, inv. č. 90",
+  "popis": "Oddíl Koupě, s. 296 na snímku 231.",
+  "url": "https://digi.ceskearchivy.cz/2093"
+ },
+ "belcice_11": {
+  "archiv": "Státní oblastní archiv v Třeboni, Sbírka matrik jihočeských far",
+  "portal": "Digitální badatelna SOA Třeboň",
+  "svazek": "Bělčice 11, oddaní 1847–1896, inv. č. 95",
+  "popis": "Oddíl Koupě, sňatky roku 1860 na snímku 127.",
+  "url": "https://digi.ceskearchivy.cz/2098"
  }
 }

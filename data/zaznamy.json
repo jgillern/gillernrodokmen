@@ -998,14 +998,14 @@
     "odkaz": "https://digi.ceskearchivy.cz/8775/36"
   },
   {
-    "klic": "n_1818_myslik_vojtech",
-    "druh": "N",
-    "datum": "19. 4. 1818",
-    "nazev": "Narození Vojtěcha Myslíka, Branišov (fara Zdíkovec)",
-    "shrnuti": "duben 1818 (podle rejstříku 19. 4. 1818), Branišov č. 14: Vojtěch Myslík, syn Vavřince Myslíka, domkáře z Branišova, a Kateřiny, dcery … Harvaníka (?), sedláka z Branišova, a matky Magdaleny … (?) z Malého Zdíkova (Zdíkovce) č. 11 (?). Kmotři Alois (?) … a Dorota, sedlák z Branišova a jeho manželka. Stránka je silně vybledlá a poškozená vodou – čtení z velké části nejisté.",
-    "svazek": "zdikovec_3",
-    "strana": "13 (Branišov)",
-    "odkaz": "https://digi.ceskearchivy.cz/8775/2"
+   "klic": "n_1818_myslik_vojtech",
+   "druh": "N",
+   "datum": "19. 4. 1818",
+   "nazev": "Narození Vojtěcha Myslíka, Branišov (fara Zdíkovec)",
+   "shrnuti": "Podle rejstříku 19. 4. 1818, Branišov č. 14. Vojtěch Myslík, syn domkáře Vavřince Myslíka z Branišova a Kateřiny, dcery Jiřího Harvaníka (v matrice Harvažík), sedláka z Branišova, a Magdaleny z Malého Zdíkova č. 11 (?). Matčino rodné příjmení je vybledlé.",
+   "svazek": "zdikovec_3",
+   "strana": "13 (Branišov)",
+   "odkaz": "https://digi.ceskearchivy.cz/8775/2"
   },
   {
     "klic": "n_1802_vanek_frantisek",
@@ -1188,14 +1188,15 @@
     "odkaz": "https://ebadatelna.soapraha.cz/d/12590/79"
   },
   {
-    "klic": "n_1821_melichova_katerina",
-    "druh": "N",
-    "datum": "20. 10. 1821",
-    "nazev": "Narození Kateřiny Melichové, Mezno č. 35 (fara Střezimíř)",
-    "shrnuti": "20. 10. 1821, Mezno č. 35 (křtil Joannes Polz, kaplan; bába Marie … z Mezna): Kateřina Melichová, dcera Jana Melicha, sedláka v Mezně, poddaného k Jistebnici, a Barbory, dcery Tomáše (?) Švece (?), sedláka z Bolu (?), a matky Anny roz. Šimbatové (?). Kmotři Anna Pozitlová (?) a Josef Mika, sedlák z Mezna.",
-    "svazek": "strezimir_n1816",
-    "strana": "65 (Mezno)",
-    "odkaz": "https://ebadatelna.soapraha.cz/d/12590/62"
+   "klic": "n_1821_melichova_katerina",
+   "druh": "N",
+   "datum": "20. 10. 1821",
+   "nazev": "Narození Kateřiny Melichové, Mezno č. 35 (fara Střezimíř)",
+   "shrnuti": "20. 10. 1821, Mezno č. 35. Kateřina Melichová, dcera Jana Melicha z Mezna, poddaného k Jistebnici, a Barbory, dcery Tomáše Švece (?) a Anny. Křest bratra Martina z roku 1820 opakuje údaje o rodičích a prarodičích z matčiny strany.",
+   "svazek": "strezimir_n1816",
+   "strana": "65 (Mezno)",
+   "odkaz": "https://ebadatelna.soapraha.cz/d/12590/62",
+   "pozn": "Snímek znovu přečten společně s křtem Martina. Obec děda, rodné příjmení babičky a některá jména kmotrů nejistá."
   },
   {
     "klic": "o_1844_pigl_sedinova",
@@ -1298,14 +1299,15 @@
     "odkaz": "https://digi.ceskearchivy.cz/5610/58"
   },
   {
-    "klic": "n_1868_stetinova_josefa",
-    "druh": "N",
-    "datum": "12. 4. 1868",
-    "nazev": "Narození Josefy Štětinové, Horosedly č. 8 (fara Mirovice)",
-    "shrnuti": "12. 4. (?) 1868 narozena, 13. pokřtěna (Jan N. Šimek, kaplan), Horosedly č. 8: Josefa Štětinová, dcera Jana Štětiny, sedláka z Horosedel č. 8, syna † Vojtěcha Štětiny, sedláka tamtéž č. 8, a matky Anny roz. Ptáčkové (?) z Plíškovic – a Marie, dcery Václava Tesky, sedláka z Koupě (okres Březnice), a matky Marie roz. Koudelnové (?) z Pročevil (okres Březnice). Kmotři Josefa Švirdunová (?), selka z Chraštic (?), a … Čermák, sedlák ze … (?); bába Kateřina Šimsová z Mirovic.",
-    "svazek": "mirovice_8",
-    "strana": "49 (Horosedly 1868)",
-    "odkaz": "https://digi.ceskearchivy.cz/5611/52"
+   "klic": "n_1868_stetinova_josefa",
+   "druh": "N",
+   "datum": "12. 4. 1868",
+   "nazev": "Narození Josefy Štětinové, Horosedly č. 8 (fara Mirovice)",
+   "shrnuti": "12. 4. (?) 1868 narozena, 13. pokřtěna (Jan N. Šimek, kaplan), Horosedly č. 8: Josefa Štětinová, dcera Jana Štětiny, sedláka z Horosedel č. 8, syna † Vojtěcha Štětiny, sedláka tamtéž č. 8, a matky Anny roz. Ptáčkové (?) z Plíškovic – a Marie, dcery Václava Tesky, sedláka z Koupě (okres Březnice), a matky Marie roz. Koudelnové (?) z Pročevil (okres Březnice). Kmotři Josefa Švirdunová (?), selka z Chraštic (?), a … Čermák, sedlák ze … (?); bába Kateřina Šimsová z Mirovic.",
+   "svazek": "mirovice_8",
+   "strana": "49 (Horosedly 1868)",
+   "odkaz": "https://digi.ceskearchivy.cz/5611/52",
+   "pozn": "Křest Marie Teskové z roku 1838 a její oddavky z roku 1860 shodně uvádějí její matku Annu Oudranovou z Pročevil. Oddavky jmenují Janovu matku Annu Kodalovou z Plíškovic č. 8."
   },
   {
     "klic": "o_1842_hridel_hanzlikova",
@@ -1318,24 +1320,26 @@
     "odkaz": "https://digi.ceskearchivy.cz/5615/13"
   },
   {
-    "klic": "n_1830_stetina_jan",
-    "druh": "N",
-    "datum": "5. 6. (?) 1830",
-    "nazev": "Narození Jana Štětiny, Horosedly č. 2 (fara Mirovice)",
-    "shrnuti": "1830 (5. června ?), Horosedly č. 2: Jan Štětina, syn Vojtěcha Štětiny, sedláka v Horosedlech, syna Tomáše Štětiny, sedláka v Chraštičkách (?) č. 17, a matky Alžběty roz. Turkové (?) z Chraštiček (?) č. 17 – a Anny, dcery Vojtěcha Ptáka (?), sedláka v Plíškovicích č. 8, a matky Rozyny roz. Pilátové (?) z Plíškovic č. 8. Kmotři Josef Ptáček (?), sedlák výminkář z Plíškovic, a Rozyna, … manželka; křtil P. Pavel …, kaplan; bába Anna Zemanová (?) z Horosedel. Na okraji „d. 18. Julii 1860“ (asi vydání křestního listu ke sňatku).",
-    "svazek": "mirovice_7",
-    "strana": "26 (Horosedly 1830–1831)",
-    "odkaz": "https://digi.ceskearchivy.cz/5610/29"
+   "klic": "n_1830_stetina_jan",
+   "druh": "N",
+   "datum": "5. 6. (?) 1830",
+   "nazev": "Narození Jana Štětiny, Horosedly č. 2 (fara Mirovice)",
+   "shrnuti": "1830, Horosedly č. 2. Jan, syn sedláka Vojtěcha Štětiny a Anny z Plíškovic č. 8. Otcovi rodiče jsou Tomáš Štětina a Alžběta Turková z Chraštiček, matčini rodiče Vojtěch z Plíškovic č. 8 a Rozina. Matčino rodné příjmení Kodalová uvádějí Janovy oddavky z roku 1860.",
+   "svazek": "mirovice_7",
+   "strana": "26 (Horosedly 1830–1831)",
+   "odkaz": "https://digi.ceskearchivy.cz/5610/29",
+   "pozn": "Rodné příjmení Roziny a den narození zůstávají nejisté. Na okraji „d. 18. Julii 1860“, pravděpodobně vydání dokladu pro oddavky."
   },
   {
-    "klic": "o_1826_stetina_vdova_anna",
-    "druh": "O",
-    "datum": "31. 1. 1826",
-    "nazev": "Sňatek Vojtěcha Štětiny a vdovy Anny, Mirovice (Horosedly č. 2)",
-    "shrnuti": "31. 1. 1826, do Horosedel č. 2: Vojtěch Štětina z Chraštiček (?) č. 17, syn Tomáše Štětiny, sedláka tamtéž č. 17, a Alžběty roz. Turkové (?) z Chraštiček (?) č. 17, 22 let, svobodný – a Anna, vdova po † Vojtěchu Konopkovi (?), sedláku v Horosedlech č. 2, dcera † Vojtěcha Sodata (?), sedláka z Plíškovic č. 8, a Rozyny roz. Klukové (?) z Plíškovic č. 8, 26 let. Svolení otce ženicha Tomáše Štětiny. Vojtěch se přiženil na Annin statek č. 2.",
-    "svazek": "mirovice_11",
-    "strana": "50 (Horosedly 1826–1827)",
-    "odkaz": "https://digi.ceskearchivy.cz/5614/43"
+   "klic": "o_1826_stetina_vdova_anna",
+   "druh": "O",
+   "datum": "31. 1. 1826",
+   "nazev": "Sňatek Vojtěcha Štětiny a vdovy Anny, Mirovice (Horosedly č. 2)",
+   "shrnuti": "31. 1. 1826, do Horosedel č. 2: Vojtěch Štětina z Chraštiček (?) č. 17, syn Tomáše Štětiny, sedláka tamtéž č. 17, a Alžběty roz. Turkové (?) z Chraštiček (?) č. 17, 22 let, svobodný – a Anna, vdova po † Vojtěchu Konopkovi (?), sedláku v Horosedlech č. 2, dcera † Vojtěcha Sodata (?), sedláka z Plíškovic č. 8, a Rozyny roz. Klukové (?) z Plíškovic č. 8, 26 let. Svolení otce ženicha Tomáše Štětiny. Vojtěch se přiženil na Annin statek č. 2.",
+   "svazek": "mirovice_11",
+   "strana": "50 (Horosedly 1826–1827)",
+   "odkaz": "https://digi.ceskearchivy.cz/5614/43",
+   "pozn": "Příjmení nevěstina otce je zde nejasné. Janovy oddavky z 21. 7. 1860 jmenují matku Annu Kodalovou z téhož domu v Plíškovicích. Křest ženicha z roku 1804 potvrzuje Tomáše Štětinu a Alžbětu Turkovou z Chraštiček."
   },
   {
     "klic": "o_1828_hanzlik_hanzlikova",
@@ -11612,5 +11616,82 @@
   "svazek": "tisk_sz_1913_217",
   "odkaz": "https://bibliotekacyfrowa.pl/Content/138925/GSL_P_31292_IV_1913_26511_217.pdf?handler=pdf#page=19",
   "pozn": "Přečten veřejný tisk, spis Amtsgericht Breslau 43. VI. 47/11. Tisk udává smrt Theklina otce 27. 6. 1868, starší prameny uvádějí u rytmistra téhož pluku 26. 6. 1866 bez křestních jmen. Přesná cesta dědické příbuznosti Arthura a Olgy v oznámení rozepsána není. Část levého okraje mikrofilmu je zastíněná."
+ },
+ {
+  "klic": "o_1789_chrasticky_stetina_turkova",
+  "druh": "O",
+  "datum": "únor 1789",
+  "nazev": "Oddavky Tomáše Štětiny a Alžběty Turkové, Chraštičky",
+  "shrnuti": "Tomáš Štětina, 21 let, syn Jakuba z Chraštiček, a Alžběta, 17 let, dcera sedláka Matěje Turka. Oba snoubenci svobodní a katoličtí. V křtu syna Vojtěcha v roce 1804 jsou znovu uvedeni Tomáš, Alžběta i Matěj.",
+  "strana": "s. 39, sn. 30, třetí zápis",
+  "svazek": "chrastice_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6025/30",
+  "pozn": "Den v únoru není čitelný. Příbytky snoubenců zapsány zřejmě jako č. 9 a 10."
+ },
+ {
+  "klic": "n_1804_chrasticky_stetina_vojtech",
+  "druh": "N",
+  "datum": "11. 2. 1804",
+  "nazev": "Křest Vojtěcha Štětiny, Chraštičky",
+  "shrnuti": "Vojtěch je synem Tomáše Štětiny, sedláka, a Alžběty, dcery Matěje Turka, sedláka z Chraštiček. Věk a rodiče souhlasí s Vojtěchovými oddavkami roku 1826 v Mirovicích.",
+  "strana": "s. 63, sn. 62",
+  "svazek": "chrastice_03",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/6022/62",
+  "pozn": "Číslo domu u křtu je nejasné. Chraštičky č. 17 je doložené bydliště při oddavkách roku 1826."
+ },
+ {
+  "klic": "o_1840_dolni_dobrejov_ded_kremenova",
+  "druh": "O",
+  "datum": "16. 11. 1840",
+  "nazev": "Oddavky Jakuba Děda a Františky Křemenové, Dolní Dobřejov č. 1",
+  "shrnuti": "Jakub Děd, 29 let, sedlák z Dolního Dobřejova č. 1, syn sedláka Vojtěcha Děda a Anny Kudlové (?), si vzal Františku, 29 let, dceru zesnulého svobodníka Josefa Křemena z Červeného Újezda a Doroty. Zápis křtu Boženy roku 1876 potvrzuje vazbu na Karolinu Dědovou.",
+  "strana": "s. 6, sn. 8, poslední zápis",
+  "svazek": "strezimir_11",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12585/8",
+  "pozn": "Rodná příjmení obou matek a obec původu Anny jsou nejistá. O jednu řádku výš jsou oddavky Jakubovy sestry Marie ve stejný den."
+ },
+ {
+  "klic": "n_1810_dolni_dobrejov_ded_jakub",
+  "druh": "N",
+  "datum": "17. 7. 1810",
+  "nazev": "Křest Jakuba Děda, Dolní Dobřejov č. 1",
+  "shrnuti": "Jakub, syn Vojtěcha Děda, sedláka poddaného k Jistebnici, a Anny, dcery Jana Kudly (?). Číslo domu a rodiče souhlasí s oddavkami roku 1840. Věk v oddavkách je o rok nižší.",
+  "strana": "s. 31, sn. 35, poslední zápis",
+  "svazek": "strezimir_05_n",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12591/35",
+  "pozn": "Přesné znění příjmení děda, obec č. 3 a jména kmotrů jsou nejistá."
+ },
+ {
+  "klic": "n_1820_mezno_melich_martin",
+  "druh": "N",
+  "datum": "24. 10. 1820",
+  "nazev": "Křest Martina Melicha, Mezno č. 35",
+  "shrnuti": "Martin, syn domkáře Jana Melicha z Mezna a Barbory, dcery Tomáše Švece (?) a Anny. Křest Martinovy sestry Kateřiny v roce 1821 uvádí stejnou adresu a stejné rodiče i prarodiče z matčiny strany.",
+  "strana": "s. 62, sn. 59",
+  "svazek": "strezimir_n1816",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12590/59",
+  "pozn": "Zápis zaznamenán při starším hledání č. 245. Čtení jména děda, jeho obce a rodného příjmení babičky zůstávají nejistá."
+ },
+ {
+  "klic": "n_1838_koupe_teskova_marie",
+  "druh": "N",
+  "datum": "6. 7. 1838",
+  "nazev": "Křest Marie Teskové, Koupě č. 1",
+  "shrnuti": "Marie je dcerou Václava Tesky a Anny Oudranové. Prarodiče z otcovy strany jsou Jan Teska a Anna Hájková (?) z Koupě, z matčiny strany Matěj Oudran z Pročevil a jeho manželka Marie. Sňatek v roce 1860 opakuje jména Mariiných rodičů.",
+  "strana": "s. 296, sn. 231, poslední zápis",
+  "svazek": "belcice_06",
+  "odkaz": "https://digi.ceskearchivy.cz/2093/231",
+  "pozn": "Rodná příjmení babiček jsou čtena nejistě. Zveřejňování obrazových dat badatelnou není povoleno. K dispozici je odkaz na originální snímek."
+ },
+ {
+  "klic": "o_1860_belcice_stetina_teskova",
+  "druh": "O",
+  "datum": "21. 7. 1860",
+  "nazev": "Oddavky Jana Štětiny a Marie Teskové, Bělčice, oddíl Koupě",
+  "shrnuti": "Jan Štětina, 30letý sedlák z Horosedel č. 8, byl synem Vojtěcha Štětiny a Anny rozené Kodalové z Plíškovic č. 8. Nevěsta Marie, 22 let, byla dcerou Václava Tesky z Koupě č. 1 a Anny rozené Oudranové z Pročevil.",
+  "strana": "s. 126, sn. 127, poslední zápis",
+  "svazek": "belcice_11",
+  "odkaz": "https://digi.ceskearchivy.cz/2098/127",
+  "pozn": "Okrajová poznámka 18. 7. 1860 při Janově křtu zřejmě souvisí s vydáním dokladu. Zveřejňování obrazových dat badatelnou není povoleno. K dispozici je odkaz na originální snímek."
  }
 ]

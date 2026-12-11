@@ -926,14 +926,14 @@
  "n_1821_melichova_katerina": {
   "boxes": [
    [
-    0.0,
-    0.86,
-    1.0,
-    1.0
+    0.0061,
+    0.7149,
+    0.9939,
+    0.8749
    ]
   ],
   "status": "ok",
-  "note": ""
+  "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
  },
  "o_1844_pigl_sedinova": {
   "boxes": [
@@ -12712,5 +12712,65 @@
   ],
   "status": "ok",
   "note": "Celý první sloupec s dědickou výzvou, nahoře je číslo vydání."
+ },
+ "o_1840_dolni_dobrejov_ded_kremenova": {
+  "boxes": [
+   [
+    0.005,
+    0.7913,
+    0.9893,
+    0.9852
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
+ },
+ "n_1810_dolni_dobrejov_ded_jakub": {
+  "boxes": [
+   [
+    0.0034,
+    0.8545,
+    0.9871,
+    0.9861
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
+ },
+ "n_1804_chrasticky_stetina_vojtech": {
+  "boxes": [
+   [
+    0.0086,
+    0.434,
+    0.9866,
+    0.4826
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
+ },
+ "o_1789_chrasticky_stetina_turkova": {
+  "boxes": [
+   [
+    0.0083,
+    0.2909,
+    0.9898,
+    0.3577
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
+ },
+ "n_1820_mezno_melich_martin": {
+  "boxes": [
+   [
+    0.0055,
+    0.6425,
+    0.9945,
+    0.7543
+   ]
+  ],
+  "status": "ok",
+  "note": "Rámeček označuje hledaný zápis. Výřez zahrnuje záhlaví matriční strany."
  }
 }

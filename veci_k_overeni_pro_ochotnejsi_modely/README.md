@@ -63,13 +63,15 @@ Postup, jak se přes ověření dostat, tu záměrně není. Je tu jen, **co a p
 - **Web:** digi.archives.cz (ZA Opava); v listopadu 2026 se zastavilo na kontrole Radware. Pozdější pomocníci tento web v Chromu běžně četli, úkol tedy možná půjde i přes běžné zadání.
 - **Co hledat:** krnovský vklad o Žopovech, obě strany fol. 24.
 - **Podklad:** [data/badani/2026-12-05-oldrisov-konfiskacni-komise/README.md](../data/badani/2026-12-05-oldrisov-konfiskacni-komise/README.md)
-- **Stav 11. 12. 2026 – částečně hotovo** ([výsledek](../data/badani/2026-12-11-zopovy-krnovske-desky/README.md)): fol. 24r (sn. 31) přečten – Čamr prodává Žopovy Cetrysovi za 20 000 zl. (zapsáno jako `j_1618_krnov_desky_zopovy_camr_cetrys`). **Zbývá:** fol. 24v (sn. 32) s dalším převodem a datum (záhlaví na předchozích foliích).
+- **Stav 11. 12. 2026 – hotovo v zadaném rozsahu** ([přepis a výřezy](../data/badani/2026-12-11-zopovy-krnovske-desky/README.md)): přečteny fol. 23r–24v, sn. 30–32. Dva vklady Žopov roku 1619: Lichnovský → Čamr a Zuzana Adelsbachová → Cetrys, každý za 20 000 zl. Rub fol. 24 obsahuje vklad Poruby. Datace stávajícího záznamu opravena.
 
 ### Ú8 – Rodinná kniha Kamnig: výřez a celé heslo Marie Antonie von Nerlich (úklid: Antonie, manželka Carla Josepha)
 - **Web:** online-ofb.de; Claudovi 11. 12. 2026 stránku nezobrazila ochrana Anubis.
-- **Proč:** zápis `n_1759_schuetzendorf_nerlich_maria_antonia` nemá výřez; je to jediný doklad, kdo byla Antonie, manželka Carla Josepha z Gillernů.
+- **Proč:** zápis `n_1759_schuetzendorf_nerlich_maria_antonia` nemá výřez; záznam ukazuje na kandidátku pro Antonii, manželku Carla Josepha z Gillernů.
 - **Co hledat:** stránky [osoby X312329](https://www.online-ofb.de/famreport.php?ofb=kamnig&ID=X312329&lang=de) a [otce X312328](https://www.online-ofb.de/famreport.php?ofb=kamnig&ID=X312328&lang=de): ulož výřez obou stránek a opiš celé heslo (kmotři, sourozenci, sňatek rodičů, úmrtí, poznámky, titul a sídlo otce). Projdi i heslo matky (von Kohler) a všechny Nerlichy v seznamu N.
 - **Podklad:** [výsledek 11. 12.](../data/badani/2026-12-11-overeni-archivnich-pramenu/README.md), oddíl Ú5.
+
+- **Stav 11. 12. 2026 – hotovo** ([výřezy a údaje](../data/badani/2026-12-11-kamnig-hesla-nerlich/README.md)): všechna tři hesla uložena. Připsán křest v Kamnigu, titul dědičného pána a poznámka autora o nejistém čtení otcova příjmení.
 
 ## Jak doplňovat
 Když Claude nebo pomocník narazí na ověření proti robotům, Claude sem přidá nový úkol (Ú8, Ú9, …) se stejnými body: web, proč, co hledat, podklad.

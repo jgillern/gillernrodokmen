@@ -11507,22 +11507,22 @@
   "klic": "n_1759_schuetzendorf_nerlich_maria_antonia",
   "druh": "N",
   "datum": "13. 12. 1759",
-  "nazev": "Narození Marie Antonie von Nerlich v Schützendorfu (kraj Grottkau)",
-  "shrnuti": "Maria Antonia Anna Sabina Ottilia von Nerlich se narodila 13. 12. 1759 v Schützendorfu (farnost Kamnig, kraj Grottkau). Otec Franz von Nerlich, matka Maria Antonia rozená von Kohler. Pramen: katolický křest Kamnig č. 28/1759.",
+  "nazev": "Narození a křest Marie Antonie von Nerlich v rodinné knize Kamnig",
+  "shrnuti": "Podle rodinné knihy Kamnig se Maria Antonia Anna Sabina Ottilia von Nerlich narodila 13. 12. 1759 ve Schützendorfu (kraj Grottkau) a týž den byla katolicky pokřtěna v Kamnigu. Otec Franz von Nerlich je v knize označen jako dědičný pán na Schützendorfu. Matka Maria Antonia rozená von Kohler. Podkladem je křest Kamnig č. 28/1759.",
   "svazek": "ofb_kamnig",
-  "strana": "osoba X312329, otec X312328 (podle zápisu „Kamnig, kath. Taufe 28/1759“)",
+  "strana": "osoby X312329, X312328 a X312322 (podle křtu Kamnig č. 28/1759)",
   "odkaz": "https://www.online-ofb.de/famreport.php?ofb=kamnig&ID=X312329&lang=de",
-  "pozn": "Jen výtah v online rodinné knize [R], ne snímek matriky; přečteno 11. 12. 2026 při ověření v Chromu (Ú5). Claudovi stránku nezobrazila ochrana proti robotům. [úsudek] Velmi pravděpodobně jde o Antonii von Nerlich, manželku Carla Josepha z Gillernů (× 26. 4. 1785 Groß Karlowitz): otec Franz (Christoph) von Nerlich a matka Antonia jsou doloženi v Nise 1774 a na Reisewitz, Antonie † 18. 10. 1830 v 72. roce (* 1758/59). Originál křtu: FamilySearch DGS 008023402, jen ve FamilySearch Center."
+  "pozn": "Výtah v online rodinné knize [R]. Autor výtahu upozorňuje, že příjmení otce mohl přečíst jako Nerlich jen nejistě. [úsudek] Kandidátka na Antonii von Nerlich, manželku Carla Josepha z Gillernů. Vyžaduje srovnání s originálem oddavek z roku 1785 a křtem DGS 008023402, přístupným v centru FamilySearch. Kniha neuvádí kmotry ani sňatek či úmrtí dcery."
  },
  {
   "klic": "j_1618_krnov_desky_zopovy_camr_cetrys",
   "druh": "J",
-  "datum": "neděle Invocavit, 1618 nebo 1619 (?)",
-  "nazev": "Krnovské zemské desky: Bedřich Čamr z Lambinova prodává Žopovy Bedřichu Cetrysovi z Kynšperka",
-  "shrnuti": "V neděli Invocavit předstoupil před krnovský zemský úřad Bedřich Čamr z Lambinova, který jednal i za svou manželku Zuzanu Adelsbachovou, a prodal statek Žopovy (tvrz a ves v Krnovském knížectví) s podacím právem a příslušenstvím Bedřichu Cetrysovi z Kynšperka a jeho potomkům k dědičnému držení za 20 000 zlatých opavského počtu.",
+  "datum": "1619, středa po neděli Invocavit",
+  "nazev": "Krnovské zemské desky: dva vklady Žopov z roku 1619",
+  "shrnuti": "Jiří Bedřich Lichnovský z Voštic na Neplachovicích vkládá Žopovy Bedřichu Čamrovi z Lambinova a jeho manželce Zuzaně Adelsbachové. Následuje vklad od Bedřicha a Zuzany Bedřichu Cetrysovi z Kynšperka. Oba zápisy uvádějí 20 000 zlatých a rok 1619. Na fol. 24v je samostatný porubský vklad.",
   "svazek": "za_opava_krnov_desky_947",
-  "strana": "fol. 24r, sn. 31",
-  "odkaz": "https://digi.archives.cz/da/entityDetail/F834CB6A83A611E187A40025649FEBC7",
-  "pozn": "Přečteno 11. 12. 2026 při ověření v Chromu (Ú7), výřez ověřil Claude. Rok na této straně není (odkaz „Stalo se leta a dne zhury psaneho“); Zukal klade další převod na Fragsteina k 10. 2. 1618, Weltzel oba převody do roku 1619. Rub fol. 24v s následujícím převodem dosud přečten není. Děti Čamrových ani Giller na straně nejsou; vztah k Tschammerové, první manželce Heinricha Christofa Gillera, není doložen."
+  "strana": "fol. 23r–24r, sn. 30–31",
+  "odkaz": "https://digi.archives.cz/da/showZoomifySeparate?imageNumberSeparate=31&myEntityUuid=F834CB6A83A611E187A40025649FEBC7&myImageUuid=f7bf191beec34d5c912c24ae70cb5530",
+  "pozn": "První vklad je na fol. 23r–v. Datace druhého vkladu začíná dole na fol. 23v a pokračuje na fol. 24r. Starší klíč obsahuje rok 1618, ověřený rok soudního zasedání je 1619. Data vlastních smluv a pozdější přechod Žopov zůstávají otevřené. Vklady jsou vodítkem k čamrovskému okruhu. Christoph Giller ani příbuzenský vztah k němu uvedeni nejsou."
  }
 ]

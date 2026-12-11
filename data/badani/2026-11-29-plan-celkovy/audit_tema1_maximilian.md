@@ -913,3 +913,7 @@ Sutom N, sn. 79, dne 27. 2. 1747 výslovně společná správa Dlažkovic, Podse
 - **Vídeňský kalendář 1750 (ÖNB ALEX):** český oddíl Reprezentace a komory nemá. Ročníky 1749 a 1751 v ALEX nejsou.
 - **AP Wrocław 82/145 (katalog):** korespondence Hatzfeld–Praha 1751–1752 (1/1082) a spisy trachenberského lesního úřadu 1664–1750 bez skenů.
 - **Neprověřeno:** pražský kalendář 1749 a 1752, slezské adresáře 1749–1751 (v SLUB nejsou), archiv Hatzfeld-Wildenburg. Spisy pražského úřadu 1745–1750 online nejsou (č. 1073). [Zadání 2. kola](../../../zadani_lokalni_hatzfeld_kalendare_kolo2.md).
+
+### Doplněk 11. 12. 2026 (č. 2526, 2528)
+
+Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva Gillerové na s. 225 už známi. Rodinná kniha Kamnig má matriční podklady od 1751. Tři hesla rodiny k roku 1759, včetně údaje o křtu a titulu dědičného pána. Autor výtahu uvedl pochybnost o čtení Nerlich. Obraz křtu DGS 008023402 je přístupný v centru FamilySearch. [Výsledek](../2026-12-11-kamnig-hesla-nerlich/README.md)

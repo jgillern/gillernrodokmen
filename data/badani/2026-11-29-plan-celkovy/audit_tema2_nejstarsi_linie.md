@@ -783,3 +783,7 @@ U Raczeka na obraze s. 81 ověřena spojitost Bedřicha z Lambsdorfu, dědičné
 - **Lorentz Bartsch:** rychtář 20. 10. 1635 (W86), živý 7. 1. 1665 (Medlice sn. 67). Leskovecký pohřeb Lorentze Bartsche 15. 4. 1659 se týká jiného muže.
 - **Domněnka [úsudek]:** Agneta, manželka Paula Gliera (Medlice sn. 38), a Agneta, vdova po Michaelu Hampelovi z Moravice (Bílčice W67), mohou být táž žena – obě rubriky mají přípis 17. 2. 1642. Ověří 2. kolo ([zadání](../../../zadani_lokalni_bilcice_medlice_kolo2.md)).
 - **Leskovec Br VI 2:** oddavky sn. 3–4 (od XI/1653; pag. 1–5 na filmu nejsou) a pohřby sn. 49P–54P (1653–1660) bez Christopha. **Vražné Od III 1:** oddavky 1641–1646 a 1648–1659 v knize nejsou zapsány, sňatky Mariny a Rosiny Bartschových tam proto být nemohly.
+
+### Doplněk 11. 12. 2026 (č. 2526–2527)
+
+Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečného Gillera. Staré Město u Uherského Hradiště, sign. 12051 sn. 30–35 (konec 1630–únor 1632) a 42 bez bezpečné shody. ZA Opava inv. 947 sn. 30–32, dva vklady Žopov v roce 1619. Lichnovský → Bedřich Čamr a Zuzana Adelsbachová → Bedřich Cetrys. Na fol. 24v už vklad Poruby. Příbuzenství s Christophem zůstává otevřené. [Výsledek](../2026-12-11-zopovy-krnovske-desky/README.md)

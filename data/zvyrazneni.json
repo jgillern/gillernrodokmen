@@ -12604,5 +12604,17 @@
   ],
   "status": "ok",
   "note": "převod Žopov z Bedřicha Čamra na Bedřicha Cetryse, fol. 24r"
+ },
+ "n_1759_schuetzendorf_nerlich_maria_antonia": {
+  "boxes": [
+   [
+    0.002,
+    0.12,
+    0.92,
+    0.985
+   ]
+  ],
+  "status": "ok",
+  "note": "Heslo OFB, jméno, rodiče, data narození a křtu a označení pramene."
  }
 }

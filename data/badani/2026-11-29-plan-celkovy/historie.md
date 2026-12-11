@@ -1,5 +1,17 @@
 
 
+## T1-41 2. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-41 | **České panství Hatzfeldů před lednem 1750.** Dočíst Dlažkovice O před listopadem 1743 a N 1737–1738. Dále hledat kancelář hejtmana a rentovní kancelář a jmennou vazbu na slezské zaměstnance. | 1 | dle stopy | střední | SOA Litoměřice, SOA Plzeň, AP Wrocław | ChatGPT | Č. 1964–1969. Hotové Dlažkovice O 1744–1749, N 1746–1747 a Sutom N 1737–1738 a 1746–1747. V Sutomě O cílený rozsah i s individuálními výhradami. Doloženi rentovní písař na Skalce a hejtman na třech českých statcích. Jako první doplnit listy Dlažkovic do sn. 768, prověřit K 13 pro Lauby a konkrétní jména v korespondenci po 1738. [Zpráva](../2026-12-05-dlazkovice-sutom/README.md) |
+
+## T1-47 2. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-47 | **„Giller (?) Franz“ – ženich v Krnově 1775 (rejstřík ženichů DGS 5398583 sn. 16, s. 382).** Přečíst oddací zápis (ZA Opava, Krnov), zjistit rodiště, věk a rodiče ženicha, podle toho hledat jeho křest asi 1745–1749 (syn Maximiliána a Johanny?) a jeho děti a službu v Krnově 1775–1790; srovnat s Franzem von Gillern († 1817 Malejovice, * asi 1747). | 1 | otevřená | střední | ZA Opava, FamilySearch | Opus | nové 11. 12. 2026 (č. 2511) jako druhá linka tématu 1 místo pozastaveného T1-46; vychází z T1-7, 1. kola (výřez NS1-12). [Zadání 1. kola](../../../zadani_lokalni_franz_krnov_1775_kolo1.md) |
+
 ## T2-33 6. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

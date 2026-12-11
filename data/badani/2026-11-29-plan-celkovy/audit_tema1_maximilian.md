@@ -943,3 +943,11 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **Hatzfeld a Litoměřice (č. 2604–2607).** AP Wrocław 82/145/0/7/6490 a 6492 jsou Taborův chronologický soupis spisů a rejstřík osob i statků. Seitzův personální a věcný repertář je 82/145/0/7/6493. Bez snímků. Friedhoff vymezuje trachenberské místní spisy Dlažkovic na léta 1727–1735. Bouchalova dlažkovická pamětnice má jako kandidátní úložiště Sbírku pamětnic. Ve složkách Archivu far I se zachovaly staré písemnosti jiných farností. U NAD 872 ověřeny typy knih, pro roky 1733 a 1738 konkrétní kniha nedohledána. Originály obou dopisů otevřené, Kloftův jmenný rejstřík při pokusu nedostupný.
 
 [Výsledek](../2026-12-11-domske-krty-a-hatzfeldovy-rejstriky/README.md)
+
+### Doplněk 11. 12. 2026 (č. 2620–2629)
+
+- **Sadków, FamilySearch DGS 8245706 (č. 2620–2625).** D 1074 A s. 79–85, sn. 83–89 (1737–1738) a s. 116–123, sn. 121–128 (1746–1747), D 1074 B s. 20–31 sn. 179–190 (oddavky 1735–1750). Bez shody s hledanou rodinou, slabší čitelnost je vymezená ve zprávě. Dva křty z 20.–21. 8. 1747 doplňují D 413 s. 282 L/P. Vlastní řada roku 1747 začíná až 10. 4. Dne 5. 5. 1746 doložen křest syna krejčího Schillinga v herrmannsdorfské modlitebně. Christoph Wilhelm jmenovitě panským myslivcem roku 1738, vdovec a ženich Evy Eleonory Thielové 15. 5. 1746, v úřadu znovu 1747. Přímá vazba na Maximiliána nedoložena.
+- **Držitel Sadkówa a Dlažkovice (č. 2626–2627).** Hiob Heinrich von Rothkirch koupil Sadków 1714, zemřel 1748. Předávací a personální písemnosti jsou cílem navazujícího hledání. Přímý soupis zatím nedohledán. Luksch s. 125–126 zmiňuje dlažkovickou pamětnici začínající 1670 a smlouvu o kostele z 1672. Tato kombinace pomůže určit svazek. Signatura i konfirmace 30. 6. 1733 zůstávají otevřené.
+- **Josefovy služební písemnosti (č. 2628–2629).** NAD 638, inv. č. 260, kart. 37, 1789 I, veřejně jen inventární popis sedmi aktů. Velkostatek Kolín NAD 298, pom. 339 II 187, šest podacích protokolů 1782–1889. Filtr v ARONu nedal digitalizáty. Žádná Josefova žádost ani jmenování se v této sondě nečetly.
+
+[Výsledek](../2026-12-11-sadkow-krty-oddavky/README.md)

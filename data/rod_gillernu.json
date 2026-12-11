@@ -1237,6 +1237,82 @@
       "n_1620_neumarkt_geller_christoph"
      ]
     },
+    "christoph_giller_neumarkt_1631": {
+     "jmeno": "Christoph Giller ze Středy Slezské (1631)",
+     "krest": "Christoph",
+     "roky": "křest 10. 10. 1631",
+     "stav": "doc",
+     "vazba": "Při koupi kunčické rychty v březnu 1646 by mu bylo čtrnáct let. Jde o jmenovce rychtáře.",
+     "fakta": [
+      "Otec je v křtu ve Středě Slezské zapsán jako Melchior Giller. Povolání se jeví jako pekař (becker?).",
+      "Christoph pokřtěný v téže farnosti roku 1620 měl otce Christofa Gellera. Příbuzenství dvou doložených rodin zůstává otevřené."
+     ],
+     "zdroje": [{"nazev": "FamilySearch, Neumarkt, AS 1983, sn. 86, č. 87", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RKN"}],
+     "zaznamy": ["n_1631_neumarkt_giller_christoph"]
+    },
+    "martin_gueller_vielguth": {
+     "jmeno": "Martin Güller a Eva z Vielguthu",
+     "krest": "Martin",
+     "roky": "ve Vielguthu doloženi v letech 1635–1640",
+     "stav": "doc",
+     "vazba": "Zahradník z Olešnicka. Příbuzenský vztah k rychtáři Christophovi z Kunčic zůstává otevřený.",
+     "fakta": [
+      "Při sňatku 27. 2. 1635 byl Martin zapsán jako syn zesnulého Matthese Güllera z Malého Kranstu (čtení jména místa nejisté). Vzal si Evu, vdovu po zdejším zahradníkovi.",
+      "Křest syna Christopha dne 23. 10. 1635 dokládá oba rodiče. V křtu Alžběty dne 18. 9. 1639 je otec psán Merten Hüller a matka Eva. Mezi kmotry je Anna označená jménem Christopha Damiche (?).",
+      "Dne 5. 6. 1640 je Eva označená jménem Mertena Hüllera kmotrou Marie, dcery Georga Kirsteho a Anny. V sousedním zápisu je zřejmě táž Anna Damichen (?)."
+     ],
+     "zdroje": [
+      {"nazev": "FamilySearch, Vielguth, AS 779, sn. 220, sňatek 1635", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THC9"},
+      {"nazev": "FamilySearch, Vielguth, AS 779, sn. 286 a 302", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THZY"}
+     ],
+     "zaznamy": ["o_1635_vielguth_gueller_martin_eva", "n_1635_vielguth_gueller_christoph", "n_1639_vielguth_gueller_elisabeth", "j_1640_vielguth_gueller_eva_kmotra"]
+    },
+    "paulus_goeller_peterwitz": {
+     "jmeno": "Paulus Göllerus z Peterwitzu",
+     "krest": "Paulus",
+     "roky": "doklad kolem 1632",
+     "stav": "prob",
+     "vazba": "Duchovní z okolí Olešnice. Příbuznost s Güllery ve Vielguthu není známá.",
+     "fakta": [
+      "Vielguthská matrika uvádí v seznamu duchovních Pavla Göllera jako faráře v Peterwitzu.",
+      "Pro Peterwitz u Trzebnice uvádí AGoFF od 1618 faráře Adama Göllera. Rozdíl křestních jmen zůstává nevyřešený."
+     ],
+     "zdroje": [
+      {"nazev": "Vielguth, AS 779, sn. 46, seznam duchovních", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-TH5V"},
+      {"nazev": "AGoFF, evangelická farnost Peterwitz u Trzebnice", "odkaz": "https://agoff.de/?p=11074"}
+     ],
+     "zaznamy": ["j_1632_vielguth_goeller_paulus"]
+    },
+    "christoff_geller_torun_1625": {
+     "jmeno": "Christoff Geller v Toruni",
+     "krest": "Christoff",
+     "roky": "doložen 1625",
+     "stav": "doc",
+     "vazba": "Pekařský tovaryš neznámého původu. Totožnost s některým slezským Christophem Gillerem zůstává otevřená.",
+     "fakta": ["Jméno je v seznamu toruňského bratrstva pekařských tovaryšů pod nedělí před masopustem 1625. V řádku není uvedeno místo původu."],
+     "zdroje": [{"nazev": "Max Prowe (ed.), toruňští pekařští tovaryši, 1932, s. 217", "odkaz": "https://sbc.org.pl/Content/446886/PDF/Gg40-1932-07-0001.pdf#page=9"}],
+     "zaznamy": ["j_1625_torun_geller_christoff"]
+    },
+    "andres_giller_torun_1652": {
+     "jmeno": "Andres Giller z Toruně",
+     "krest": "Andres",
+     "roky": "doložen 1652",
+     "stav": "doc",
+     "vazba": "Vztah k Christoffovi Gellerovi a přímé linii zůstává otevřený.",
+     "fakta": ["Švec, uveden roku 1652 v seznamu místních měšťanů v Toruni."],
+     "zdroje": [{"nazev": "Arthur Semrau, toruňští měšťané I, 1919, s. 70", "odkaz": "https://kpbc.umk.pl/Content/39932/PDF/Pomorze_039_04.pdf#page=85"}],
+     "zaznamy": ["j_1652_torun_giller_andres"]
+    },
+    "george_giller_torun_1658": {
+     "jmeno": "George Giller v Toruni",
+     "krest": "George",
+     "roky": "doložen 1658",
+     "stav": "doc",
+     "vazba": "Vztah k Christoffovi Gellerovi a přímé linii zůstává otevřený.",
+     "fakta": ["Koželuh, uveden roku 1658 v seznamu přistěhovalých měšťanů v Toruni. Původ není v řádku uveden."],
+     "zdroje": [{"nazev": "Arthur Semrau, toruňští měšťané II, 1920, s. 49", "odkaz": "https://kpbc.umk.pl/Content/39933/PDF/Pomorze_039_05.pdf#page=55"}],
+     "zaznamy": ["j_1658_torun_giller_george"]
+    },
     "johann_joseph_constantin_giller_trachenberg": {
      "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
      "krest": "Johann Joseph Constantin",

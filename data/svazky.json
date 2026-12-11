@@ -4274,7 +4274,7 @@
   "archiv": "FamilySearch, kopie katolické matriky Neumarkt (Środa Śląska), mikrofilm 1194220",
   "portal": "FamilySearch",
   "svazek": "Neumarkt, Taufen 1612–1642, DGS 007993584",
-  "popis": "Katalog č. 319117. Film obsahuje 283 snímků. Na sn. 194 je štítek AS 1983; vpravo zápis č. 71 ze 14. 8. 1620.",
+  "popis": "Katalog č. 319117. Film obsahuje 283 snímků, archivní štítek AS 1983. Sn. 194 vpravo zápis č. 71 (14. 8. 1620), sn. 170 s. 113 vpravo č. 23 (13. 2. 1623), sn. 86 s. 196 vpravo č. 87 (10. 10. 1631). Index prověřen pod G*ller, G*l*r a K*ller. Normalizované místo může chybně ukazovat do Východního Pruska.",
   "url": "https://www.familysearch.org/pl/search/catalog/319117"
  },
  "tisk_provinzialblaetter_1815_12": {
@@ -4388,5 +4388,26 @@
   "svazek": "Schlesische Provinzialblätter, březen 1786 (sv. 3, sešit 3)",
   "popis": "Kronika, změny v držbě statků na s. 293 (PDF 93).",
   "url": "https://sbc.org.pl/Content/991/PDF/i4002-1786-03-0001.pdf"
+ },
+ "tisk_prowe_torun_pekarsti_tovarysi_1932": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Gg 40, roč. 9, č. 7, červenec 1932",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Max Prowe, Die Mitglieder der Thorner Bäckergesellen-Brüderschaft 1616–1675",
+  "popis": "Vydání soupisu pekařských tovaryšů. Úvod s. 214–215. Čteny vybrané řádky s. 216–217. Rukopis protokolů 1544–1752 eviduje AP Toruń ve fondu 69/884/0, j. 3.",
+  "url": "https://sbc.org.pl/Content/446886/PDF/Gg40-1932-07-0001.pdf"
+ },
+ "tisk_semrau_torun_mestane_1919": {
+  "archiv": "Kujawsko-Pomorska Biblioteka Cyfrowa, Mitteilungen des Coppernicus-Vereins, sešit 27, 1919",
+  "portal": "Kujawsko-Pomorska Biblioteka Cyfrowa",
+  "svazek": "Arthur Semrau, Die Bürgerlisten der Stadt Thorn aus dem 17. Jahrhunderte I",
+  "popis": "Die einheimischen Bürger, s. 66–82, včetně jmenného rejstříku.",
+  "url": "https://kpbc.umk.pl/Content/39932/PDF/Pomorze_039_04.pdf"
+ },
+ "tisk_semrau_torun_mestane_1920": {
+  "archiv": "Kujawsko-Pomorska Biblioteka Cyfrowa, Mitteilungen des Coppernicus-Vereins, sešit 28, 1920",
+  "portal": "Kujawsko-Pomorska Biblioteka Cyfrowa",
+  "svazek": "Arthur Semrau, Die Bürgerlisten der Stadt Thorn aus dem 17. Jahrhunderte II",
+  "popis": "Die ausländischen Bürger, s. 40–70, včetně jmenného rejstříku.",
+  "url": "https://kpbc.umk.pl/Content/39933/PDF/Pomorze_039_05.pdf"
  }
 }

@@ -794,3 +794,10 @@ Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečné
 - **Neumarkt (T2-37).** [S] DGS 007993584 sn. 194, č. 71, Christoph Geller 14. 8. 1620 s otcem Christofem. Veřejný film 1612–1642 je jiný než zamčené filmy z T2-33. Neztotožněno s rychtářem.
 - **Laskowitz (T2-36).** Ehrhardt 1782, s. 216–217, pozn. (g), rok 1587 patří knize epištol a evangelií. Wackwitz 1919, s. 3, 61 a 94, farní knihy od 1646 a účty 1646–1648. S. 30–31 dokládají typ povolení k odchodu z poddanství. Katalogy dnešních fondů a cechovní možnosti Brzegu jsou evidované ve výstupu.
 - [Výsledek](../2026-12-11-puvod-christopha-brzeg-neumarkt/README.md)
+
+### Doplněk 11. 12. 2026 (č. 2637–2649)
+
+- **Neumarkt (T2-37).** FS DGS 007993584, filtry `G*ller` (4 s roky 1618–1626, 6 v celém filmu), `G*l*r` (68) a `K*ller` (22). Kontrola sn. 86 (1631, Melchiorův syn příliš mladý), sn. 170 (1623, Christoph Geißler) a orientačně sn. 38–39 (1639). Křty 1597 a 1620 zůstávají otevřené. Inventář 82/167/0/1/130, sn. 73–76, bez Gillera nebo Gellera v přečtených regestech.
+- **Vielguth (T2-33).** AS 779 sn. 34, 46, 220, 286 a 302, kopie s. 121 sn. 108. V cílených řádcích bez dospělého Christopha Gillera. Anna Christoff Damichen (?) při dvou křtech 1639 a 1640. Farář Göllerus v Peterwitzu, křestní jméno Pavel na snímku, Adam v kompilaci AGoFF.
+- **Toruň (T2-38).** Prowe, 1932, s. 214–217, Christoff Geller 1625 bez rodiště. Semrau I–II prohledán v textu a rejstříku. Pozdější Andres a George Giller na snímcích s. 70 a 49. AP Toruń eviduje originální protokoly 69/884/0, j. 3 a cechovní soupisy 69/44/0, j. 4–6 bez skenů. AGoFF, index Bahl k Wentscherovi 1928, s. 61–63, v oddílu G bez hledaných příjmení. PDF tisku se nenačetlo. Katalog III 69/897/0 za 1605–1658 prohledán v názvech na dvou stranách (126 jednotek) bez Gillerů. Katalog II 69/1/0/2 má další typy listů a knihu IX-60 z let 1625–1630 bez skenů.
+- [Výsledek](../2026-12-11-christoph-neumarkt-vielguth-torun/README.md)

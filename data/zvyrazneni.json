@@ -12844,5 +12844,89 @@
   ],
   "status": "ok",
   "note": "Oznámení o předání léna synovi Hansovi."
+ },
+ "n_1631_neumarkt_giller_christoph": {
+  "boxes": [
+   [
+    0.02,
+    0.04,
+    0.98,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1632_vielguth_goeller_paulus": {
+  "boxes": [
+   [
+    0.02,
+    0.25,
+    0.9,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1639_vielguth_gueller_elisabeth": {
+  "boxes": [
+   [
+    0.04,
+    0.04,
+    0.87,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1640_vielguth_gueller_eva_kmotra": {
+  "boxes": [
+   [
+    0.02,
+    0.57,
+    0.93,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1625_torun_geller_christoff": {
+  "boxes": [
+   [
+    0.02,
+    0.76,
+    0.4,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1652_torun_giller_andres": {
+  "boxes": [
+   [
+    0.02,
+    0.881,
+    0.61,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1658_torun_giller_george": {
+  "boxes": [
+   [
+    0.03,
+    0.643,
+    0.68,
+    0.794
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

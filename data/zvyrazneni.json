@@ -12496,5 +12496,41 @@
   ],
   "status": "ok",
   "note": "Maria Anna Franziska – żona N. bar. von Giller"
+ },
+ "o_1670_vielguth_gueller_martin_dorothea": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": "Martin Güller (?), vdovec a konšel, × Dorothea"
+ },
+ "o_1677_vielguth_giller_hans_maria": {
+  "boxes": [
+   [
+    0.08,
+    0.12,
+    1.0,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Hanß Giller, syn Martina Gillera"
+ },
+ "n_1676_vielguth_gueller_george": {
+  "boxes": [
+   [
+    0.03,
+    0.03,
+    1.0,
+    0.4
+   ]
+  ],
+  "status": "ok",
+  "note": "George, syn Martina Güllera, zahradníka"
  }
 }

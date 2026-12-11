@@ -11318,13 +11318,13 @@
  },
  {
   "druh": "Z",
-  "datum": "4. (?) 2. 1670",
+  "datum": "4. 2. 1670",
   "nazev": "Vielguth u Olešnice: pohřeb Evy, manželky Martina Güllera (?), zdejšího soudního přísežného (?), 58 let",
-  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 4. (?) února 1670 pohřbena Eva (?), manželka Martina Güllera (?) / Gillera (?), zdejšího „Gerichtsmann“ (soudního přísežného, konšela), ve věku 58 let a 26 týdnů (narozena asi 1611).",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 4. února 1670 pohřbena Eva, manželka Martina Güllera (?) / Gillera (?), zdejšího „Gerichtsmann“ (soudního přísežného, konšela), ve věku 58 let a 24 (?) až 26 týdnů (narozena asi 1611).",
   "svazek": "fs_vielguth_ev_1629_1676",
   "strana": "s. 354, sn. 440",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THS7",
-  "pozn": "Přečetl pomocník (T2-33, 3. kolo, výřez CS3-16), výřez ověřil Claude: příjmení čtu „Güller (?)“, slovo „Gerichtsmanns“ je čitelné. [úsudek] Nejspíš manželka zahradníka Martina Gillera (křest syna 1652). Martin Giller, který zemřel 25. 11. 1692 v sousední Stroni ve věku 91 let (* asi 1601), by věkem mohl být její manžel; doloženo to není.",
+  "pozn": "Přečetl pomocník (T2-33, 3. kolo, výřez CS3-16; znovu 5. kolo, CS5-05), výřez ověřil Claude: příjmení čtu „Güller (?)“, slovo „Gerichtsmanns“ je čitelné; 5. kolo čte věk „58 Jahr 24 (?) Wochen“. Manželka staršího Martina Güllera (× 1635); Martin se jako vdovec a konšel znovu oženil 25. 11. 1670 (záznam o_1670_vielguth_gueller_martin_dorothea). Martin Giller, který zemřel 25. 11. 1692 v sousední Stroni (do 1675 tatáž farnost) ve věku 91 let (* asi 1601), by věkem mohl být její manžel; doloženo to není.",
   "klic": "z_1670_vielguth_giller_eva"
  },
  {
@@ -11414,5 +11414,38 @@
   "strana": "s. 126 (PDF s. 130)",
   "odkaz": "https://obc.opole.pl/Content/15908/PDF/16776sV.pdf",
   "pozn": "Přečetl pomocník (T1-46, 5. kolo, výřez S5-01), výřez ověřil Claude. Údaj o manželství je v herbáři obráceně: oddací matrika Hochkirch 25. 6. 1736 (záznam o_1736_rettkau_maria_francisca_guller) zapisuje nevěstu Marii Franciscu jako baronku von Gillern z domu Rettkau a ženicha Ernsta Franze von Mentzelberg; Blažek uvádí Marii Annu Franzisku von Mentzelsberg rozenou von Gillern. Šlo tedy o Gillernovou provdanou Mentzelovou, ne o Mentzelovou provdanou za Gillera [úsudek]. Nové je, že Siebischau patřilo před Carlem Heinrichem von Giller (od 1750) Mentzelům – rodině, do níž se roku 1736 přivdala Gillernová z Rettkau."
+ },
+ {
+  "klic": "o_1670_vielguth_gueller_martin_dorothea",
+  "druh": "O",
+  "datum": "25. 11. 1670",
+  "nazev": "Vielguth u Olešnice: druhý sňatek Martina Güllera (?), vdovce a konšele, s Dorotheou, dcerou zahradníka Michela Jäschkeho (?)",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 25. listopadu 1670 oddán Martin Güller (?), vdovec a zdejší konšel („Gerichtsmann“), s Dorotheou, pozůstalou dcerou zdejšího zahradníka Michela Jäschkeho (?).",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "s. 353, sn. 439 (oddavky 1670, 6. pár)",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THP2",
+  "pozn": "Přečetl pomocník (T2-33, 5. kolo, výřez CS5-04), výřez ověřil Claude: „Martin Güller (?) ein Wittwer und Gerichtsmann alhier“; počáteční písmeno příjmení je nejisté (G nebo D), funkce konšela a vdovství po Evě (pohřbena 4. 2. 1670) ale odpovídají Martinu Güllerovi oddanému 1635 [úsudek]."
+ },
+ {
+  "klic": "o_1677_vielguth_giller_hans_maria",
+  "druh": "O",
+  "datum": "10. 1. 1677",
+  "nazev": "Vielguth u Olešnice: sňatek Hanße Gillera, syna Martina Gillera, zahradníka, kostelníka a soudního staršího, s Marií, dcerou zahradníka Martina Kirsche (?)",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 10. ledna 1677 oddán Hanß Giller („Biller“), manželský syn Martina Gillera, zdejšího zahradníka, kostelníka a soudního staršího, s Marií, manželskou dcerou zdejšího zahradníka Martina Kirsche (?). Oddáni potichu, protože zhřešili proti šestému přikázání; po sňatku vykonali církevní pokání. Syn George pokřtěn 3. 2. 1677.",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "s. 406, sn. 489",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THGX",
+  "pozn": "Přečetl pomocník (T2-33, 5. kolo, výřez CS5-20), výřez ověřil Claude: písař let 1677–1683 píše G a B stejným smyčkovým tvarem, rejstřík FS proto čte „Biller“. Za Gillera to beru, protože otec je zahradník, kostelník a soudní starší – tutéž funkci (konšel) má 1670 zřetelně psaný Martin Güller [úsudek]. Hanß je tedy syn staršího Martina Güllera (× 1635 Eva), nejspíš narozený v letech 1641–1649, které v knize chybějí. Starší Martin ještě 10. 1. 1677 žil."
+ },
+ {
+  "klic": "n_1676_vielguth_gueller_george",
+  "druh": "N",
+  "datum": "2. 1. 1676",
+  "nazev": "Vielguth u Olešnice: křest George, syna zahradníka Martina Güllera a Anny",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 2. ledna 1676 pokřtěn George, synáček Martina Güllera, zdejšího zahradníka; matka Anna. Kmotři George Dittar (?), sedlák, Heinrich Biel, svobodný zahradník v Neuschmollen, a Catharina, manželka fojta Paula Jurniga (Jarniga).",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "s. 388, sn. 474",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-TH55",
+  "pozn": "Přečetl pomocník (T2-33, 5. kolo, výřez CS5-17), výřez ověřil Claude: „Martin güllers“ s minuskulním g stejným jako v „gärtners“ na témže řádku; rejstřík FS („Hüllers“) čte chybně. Tentýž pár (mladší Martin, zahradník, × Anna) má ve Vielguthu děti Annu (7. 3. 1673), Johanna (17. 3. 1680) a Christopha (14. 11. 1683); písař let 1680–1683 píše „Biller“. Mladší Martin je nejspíš syn staršího Martina (× 1635 Eva) [úsudek]; jeho sňatek v prošlých letech 1670–1672 není."
  }
 ]

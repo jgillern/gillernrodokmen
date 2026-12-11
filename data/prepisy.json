@@ -2676,8 +2676,8 @@
   "cs": "Dne 12. července 1642 dal Heinrich Schultz s manželkou Annou pokřtít dceru Marinu. Kmotři byli Lorentz Herdel (?) z Reittenbercku (?), Christoph Giller, dědičný rychtář v Kunčicích, a Marina Bartschová, manželka dědičného rychtáře v Bílčicích."
  },
  "n_1646_leskovec_giller_kmotr": {
-  "orig": "Anno 1646 den 20 Marty hatt Lasen taufen / Andreas Eysser(?) Uxor Dorothea, Filius, Lau(?) / Compaters, Herr Giller Von Contzydorff, der / Breüer(?) … Andreas genandt, Jacob Erle(?) / Von … Undt Marina Bräuerin(?) Von der …",
-  "cs": "Dne 20. března 1646 dal Andreas Eysser (?) s manželkou Dorotheou pokřtít syna jménem Andreas. Kmotři byli pan Giller z Kunčic, Jacob Erle (?) z … a Marina Bräuerová (?) z … Spojení textu o sládkovi je nejisté."
+  "orig": "Anno 1646 den 20 Marty hatt Laßen tauffen / Andreaß Eÿser (?) Uxor Dorothea, Filius, Lau… / Compatres, Herr Giller Von Contzydorff der / Breüer Von E… Andreass genandt, Jacob Erle (?) / Von … Undt Marina Bräuerin (?) Von der …",
+  "cs": "Dne 20. března 1646 dal Andreas Eyser (?) s manželkou Dorotheou pokřtít syna. Jeho jméno začíná pravděpodobně na Lau. Mezi kmotry je pan Giller z Kunčic, zřejmě další kmotr, sládek jménem Andreas z místa začínajícího E…, dále Jakub Erle (?) a Marina Bräuerová (?)."
  },
  "n_1647_leskovec_giller_christoph_kmotr": {
   "orig": "Den 29 Marty Anno 1647 ist getauffett worden / Heinrich Schültz(?) Uxor Anna, Filius Paulus, / Compatres, Christoff Giller Undt Marina Richterin / Zum Piltsch(?).",
@@ -4418,5 +4418,9 @@
  "j_1658_torun_giller_george": {
   "orig": "Anno 1658 … George Giller, Gerber",
   "cs": "Léta 1658 … Jiří Giller, koželuh."
+ },
+ "n_1639_neumarkt_galler_ferdinandus": {
+  "orig": "27 Marty. / Pr. Michael galler Capiten (?) Leÿten[ant] (?) / Inf. Ferdinandus. / T. H. Ferdinand … Hauptm[ann] (?) / H. Fridrich Krauße (?) Senator / Fr. Martha Fÿschin (?).",
+  "cs": "Dne 27. března. Otec Michael Galler, snad kapitán-poručík. Dítě Ferdinand. Kmotři pan Ferdinand s nejistě čitelným příjmením, zřejmě hejtman, pan Bedřich Krause (?), radní, a paní Marta Fischová (?)."
  }
 }

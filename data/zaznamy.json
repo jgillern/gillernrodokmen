@@ -7166,12 +7166,12 @@
   "klic": "n_1646_leskovec_giller_kmotr",
   "druh": "N",
   "datum": "20. 3. 1646",
-  "nazev": "Pan Giller z Kunčic kmotrem Andrease",
-  "shrnuti": "Křest Andrease uvádí mezi kmotry „Herr Giller Von Contzydorff“. Velmi pravděpodobně jde o výše a na protější straně jmenovaného kunčického rychtáře Christopha, který doloženě koupil tamní rychtu čtyři dny před křtem.",
+  "nazev": "Leskovec · Giller z Kunčic kmotrem u Eyserových",
+  "shrnuti": "Křest syna Andrease Eysera (?) a Dorothey uvádí mezi kmotry „Herr Giller Von Contzydorff“. Velmi pravděpodobně jde o kunčického rychtáře Christopha, který doloženě koupil tamní rychtu čtyři dny před křtem.",
   "strana": "Leskovec, Br VI 2, s. 26 dole, sn. 12 vlevo",
   "svazek": "leskovec_br_vi_2_548",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9MM-C?lang=en&i=11&groupId=1804263",
-  "pozn": "Křestní jméno kmotra chybí. Spojení slov za jménem o sládkovi je nejisté."
+  "pozn": "Křestní jméno Gillera v zápisu chybí. Spojení „der Breüer … Andreass genandt“ podle členění nejspíš označuje dalšího kmotra, sládka Andrease. Andreas Eyser (?) je na řádku rodičů. Jméno syna začíná pravděpodobně Lau… ."
  },
  {
   "klic": "n_1647_leskovec_giller_christoph_kmotr",
@@ -11951,5 +11951,16 @@
   "svazek": "tisk_semrau_torun_mestane_1920",
   "odkaz": "https://kpbc.umk.pl/Content/39933/PDF/Pomorze_039_05.pdf#page=55",
   "pozn": "Jmenný řádek a rok ověřeny na obraze edice."
+ },
+ {
+  "klic": "n_1639_neumarkt_galler_ferdinandus",
+  "druh": "N",
+  "datum": "27. 3. 1639",
+  "nazev": "Středa Slezská · Křest Ferdinanda Gallera",
+  "shrnuti": "Ferdinandus, syn Michaela Gallera, byl pokřtěn ve Středě Slezské. Titul otce zní nejspíš „Capiten (?) Leÿten[ant] (?)“, kapitán-poručík. Mezi kmotry jsou Ferdinand s nejistě čitelným příjmením, radní Fridrich Krauße (?) a Martha Fÿschin (?).",
+  "strana": "AS 1983, DGS 007993584, sn. 39/283, s. 243 vpravo, č. 20",
+  "svazek": "fs_neumarkt_kat_n_1612_1642",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RTH",
+  "pozn": "Příjmení Galler je v obraze čitelné. Čtení hodnosti, jména prvního kmotra a dvou dalších příjmení má výhradu. Zápis neuvádí pluk ani příbuzenskou vazbu ke kunčickému Christophovi. Výřez je pořízen ze zvětšeného veřejně přístupného snímku."
  }
 ]

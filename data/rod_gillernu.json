@@ -1250,6 +1250,19 @@
      "zdroje": [{"nazev": "FamilySearch, Neumarkt, AS 1983, sn. 86, č. 87", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RKN"}],
      "zaznamy": ["n_1631_neumarkt_giller_christoph"]
     },
+    "michael_galler_neumarkt_1639": {
+     "jmeno": "Michael Galler ze Středy Slezské",
+     "krest": "Michael",
+     "roky": "doložen 27. 3. 1639",
+     "stav": "doc",
+     "vazba": "Otec Ferdinanda Gallera. Příbuzenství s kunčickými Gillery zůstává otevřené.",
+     "fakta": [
+      "Dne 27. 3. 1639 je zapsán jako otec Ferdinanda pokřtěného ve Středě Slezské (Neumarkt).",
+      "Označení za jeho jménem nejspíš znamená kapitán-poručík. Mezi kmotry jsou Ferdinand s nejistě čitelným příjmením, radní Fridrich Krause (?) a Martha Fischová (?)."
+     ],
+     "zdroje": [{"nazev": "FamilySearch, Neumarkt, AS 1983, sn. 39, s. 243, č. 20", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RTH"}],
+     "zaznamy": ["n_1639_neumarkt_galler_ferdinandus"]
+    },
     "martin_gueller_vielguth": {
      "jmeno": "Martin Güller a Eva z Vielguthu",
      "krest": "Martin",

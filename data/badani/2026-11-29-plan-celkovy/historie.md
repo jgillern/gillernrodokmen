@@ -4,6 +4,14 @@
 
 
 
+## Původ Christopha 11. 12. 2026 · Středa Slezská, Jihlava a Leskovec
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-31 | Ověřit březnový křest z roku 1646 a domácnosti na dalším listu | 2 | otevřená | velký | ZA Opava, FamilySearch | ChatGPT | Hotovo č. 2658–2659. Sládek Andreas je zřejmě samostatný kmotr a na dalším listu jsou Eyserovi s Bartschovými. Dřívější rozsahy oddavek a pohřbů eviduje [zpráva Bílčice, Medlice, Leskovec](../2026-12-05-bilcice-medlice-leskovec/README.md). [Nové výřezy](../2026-12-11-christoph-borri-leskovec/README.md) |
+| T2-35 | Dohledat konkrétní jednotku a vyzkoušet první jmenný pramen na Moravě | 2 | otevřená | velký | ÖStA, Hungaricana, MZA | ChatGPT | Hotovo č. 2653–2657. Nově okruh Harrach–Borri, de Moreno, Středa a Jihlava. Navazuje cílená práce na důstojnících. Rozsah dřívější obecné sondy je v [prvním kole](../2026-12-11-svedska-valka-kolo1/README.md). [Doklady](../2026-12-11-christoph-borri-leskovec/README.md) |
+| T2-37 | Určit jména v křtech ze Středy a dostupnost staršího snímku | 2 | otevřená | střední | FamilySearch, BUWr | ChatGPT | Hotovo č. 2650–2652. Ověřen Galler 1639, u Gilmera 1621 nejspíš Bilmer (?). Křest Christopha 1597 zůstává jen rejstříkový. [Doklady](../2026-12-11-christoph-borri-leskovec/README.md) |
+
 ## T6-3, Caroline a rettkauská křtěnka 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

@@ -12928,5 +12928,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1639_neumarkt_galler_ferdinandus": {
+  "boxes": [
+   [
+    0.073,
+    0.095,
+    0.91,
+    0.955
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -3728,15 +3728,15 @@
     "pozn": "Baronský titul zapsal písař u Fridericy. Obě ženy označil za slečny. Dohromady tvoří dobový doklad osobního okruhu mezi místy Rettkau a Hammer. Ztotožnění obce s Młoty opíráme o starší krehlauské zápisy. Zápis nepodává místo pobytu Maximiliána ani jeho syna Josefa. U Fridericy dává silnou konkrétní shodu Maria Anna Friederica, dcera Johanna Christopha pokřtěná v Preichau 1718 a uvedená při svatbě s Johannem Carlem von Unruh v hochkirchské matrice roku 1742 jako dcera pána na Rettkau. U Hedwig trvá volba mezi dvěma kandidátkami."
   },
   {
-    "klic": "o_1736_rettkau_maria_francisca_guller",
-    "svazek": "hochkirch_d1422_8246294",
-    "druh": "O",
-    "datum": "25. 6. 1736",
-    "nazev": "Sňatek Marie Franciscy baronky von Gillern z domu Rettkau s vratislavským sekretářem Ernstem Franzem von Mentzelberg",
-    "shrnuti": "Matrika jmenuje nevěstu z domu Rettkau a ženicha, sekretáře vrchního úřadu ve Vratislavi. Po prominutí ohlášek oddával kanovník a městský farář v Hlohově Carl Ferdinand Schneider. Rodiče nevěsty se neuvádějí.",
-    "strana": "D 1422, s. 276 vlevo, sn. 370, dokončení na s. 277 vpravo, sn. 144.",
-    "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-53Q8-5",
-    "pozn": "Celý zápis na dvou stranách. Druhá strana: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-537Z-D . Zápis obsahuje částečně nejistá příjmení svědků. Blažek 1890 uvádí Marii Annu Franzisku von Mentzelsberg, rozenou von Gillern, zemřelou 23. 6. 1744 ve Vratislavi. Vysoká shoda obou příjmení a jmen vyžaduje pro přesné úmrtí ještě současný doklad."
+   "klic": "o_1736_rettkau_maria_francisca_guller",
+   "svazek": "hochkirch_d1422_8246294",
+   "druh": "O",
+   "datum": "25. 6. 1736",
+   "nazev": "Sňatek Marie Franciscy baronky von Gillern z domu Rettkau s vratislavským sekretářem Ernstem Franzem von Mentzelberg",
+   "shrnuti": "Matrika jmenuje nevěstu z domu Rettkau a ženicha, sekretáře vrchního úřadu ve Vratislavi. Po prominutí ohlášek oddával kanovník a městský farář v Hlohově Carl Ferdinand Schneider. Rodiče nevěsty se neuvádějí.",
+   "strana": "D 1422, s. 276 vlevo, sn. 370, dokončení na s. 277 vpravo, sn. 144.",
+   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-53Q8-5",
+   "pozn": "Celý zápis na dvou stranách. Druhá strana: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPL-537Z-D . Zápis obsahuje částečně nejistá příjmení svědků. Blažek 1890 uvádí Marii Annu Franzisku von Mentzelsberg, rozenou von Gillern, zemřelou 23. 6. 1744 ve Vratislavi. Vysoká shoda obou příjmení a jmen vyžaduje pro přesné úmrtí ještě současný doklad. Sękowského herbář (heslo Mentzel, s. 126; záznam j_herbarz_v_mentzel_siebischau) řadí tutéž ženu obráceně mezi děti Mentzelů jako „Maria Anna Franciszka (zm. 25.06.1744) – żona N. bar. von Giller“; uvádí i hrobku Mentzelů u sv. Doroty ve Vratislavi. Datum úmrtí se tak v literatuře liší (23. nebo 25. 6. 1744)."
   },
   {
     "klic": "o_1742_rettkau_friderica_giller_unruh",
@@ -11403,5 +11403,16 @@
   "odkaz": "https://sbc.org.pl/dlibra/publication/22045/edition/19355",
   "pozn": "Přečetl pomocník (T6-1, 18. kolo, výřezy T18-17a a T18-17b), výřez s podpisy ověřil Claude. Nejstarší doklad Caroline Auguste: v létě 1816 už vdaná za Friedricha Wilhelma Ludwiga Arnolda. Rodiče nevěsty zpráva neuvádí.",
   "klic": "j_1816_pbl_arnold_nekrolog_auguste_gillern"
+ },
+ {
+  "klic": "j_herbarz_v_mentzel_siebischau",
+  "druh": "J",
+  "datum": "1702–1758 (literatura)",
+  "nazev": "Sękowského herbář, heslo Mentzel von Mentzelsberg: Ernst Wilhelm Mentzel († 1746) majitelem Siebischau; „Maria Anna Franziska († 25. 6. 1744) – manželka N. bar. von Giller“",
+  "shrnuti": "Herbář slezské šlechty (polsky): Ernst Wilhelm Mentzel, sekretář vrchního úřadu ve Vratislavi, povýšen 29. 11. 1702 do českého rytířského stavu „von Mentzelsberg“; jako sekretář a rada slezského vrchního úřadu a majitel Zybiszowa (Siebischau) zemřel 27. 9. 1746, manželka Anna Barbara roz. von Reissmüller † 24. 5. 1749. Mezi dětmi rodu uvádí „Maria Anna Franciszka (zm. 25.06.1744 r.) – żona N. bar. von Giller“, dále dvě augustiniánky u sv. Jakuba ve Vratislavi a cisterciáka v Grüssau. Rod měl hrobku u sv. Doroty ve Vratislavi. Prameny hesla: Sinapius II s. 806, Blažek II s. 81, Doerr s. 185, 196.",
+  "svazek": "lit_sekowski_herbarz_v",
+  "strana": "s. 126 (PDF s. 130)",
+  "odkaz": "https://obc.opole.pl/Content/15908/PDF/16776sV.pdf",
+  "pozn": "Přečetl pomocník (T1-46, 5. kolo, výřez S5-01), výřez ověřil Claude. Údaj o manželství je v herbáři obráceně: oddací matrika Hochkirch 25. 6. 1736 (záznam o_1736_rettkau_maria_francisca_guller) zapisuje nevěstu Marii Franciscu jako baronku von Gillern z domu Rettkau a ženicha Ernsta Franze von Mentzelberg; Blažek uvádí Marii Annu Franzisku von Mentzelsberg rozenou von Gillern. Šlo tedy o Gillernovou provdanou Mentzelovou, ne o Mentzelovou provdanou za Gillera [úsudek]. Nové je, že Siebischau patřilo před Carlem Heinrichem von Giller (od 1750) Mentzelům – rodině, do níž se roku 1736 přivdala Gillernová z Rettkau."
  }
 ]

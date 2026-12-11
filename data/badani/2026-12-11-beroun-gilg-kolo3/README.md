@@ -39,3 +39,5 @@ Viz [pracovni.md](pracovni.md) (oddíly 1–5 a „Co nebylo prošlo“): Št I 
 
 ## Co zbývá (rozhodnutí podle pravidla 14)
 **T2-17 pokračuje 4. kolem** [úsudek]: kolo přineslo novou konkrétní stopu (Hans jako šternberský měšťan „Giller“ 1641) a online jsou nepřečtené prameny se skutečnou šancí – ostatní oddíly rejstříku gruntovní knihy (Hans, Ursula), další městské knihy Šternberka (měšťanské právo, sirotčí kniha) a křty kolářových dětí po roce 1651 s kmotry. Zadání: [zadani_lokalni_beroun_gilyove_kolo4.md](../../../zadani_lokalni_beroun_gilyove_kolo4.md) (Opus).
+
+**Oprava 11. 12. 2026 (4. kolo, č. 2489–2490):** gruntovní kniha DGS 5082800 vede v šternberském předměstí 1634–1656 Hanse **Schillera** (fol. 142, 417). Zápisy „Hans Giller“ z roku 1641 mohou patřit jemu; úsudek výše, že se sem přestěhoval Hans Gilge, je oslaben. Viz [4. kolo](../2026-12-11-beroun-gilg-kolo4/README.md).

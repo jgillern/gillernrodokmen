@@ -1,5 +1,23 @@
 
 
+## T1-45 4. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-45 | **Johannina rodina v domácnosti a kmotrovská síť (úvaha č. 2432).** Přečíst všechny pohřby v místech pobytu Maximiliána 1749–1782 (Bor/Nymburk, Hradištko/Sadská, Kladruby, Čelákovice, Poděbrady) a hledat tchyni, tchána, švagry či služebnictvo v myslivně; úplný soupis kmotrů a svědků Kladruby 1757–1761 a Čelákovice 1761–1766, původ nemístních kmotrů (Schültz, Puckowsky, Jablonský, Lambotte, Pailloux) a popis Jana Bedřicha de Gillern 1766. | 1 | otevřená | velký | eBadatelna SOA Praha, ARON SOA Zámrsk | Opus | rozpracováno. 1. kolo (č. 2459–2460): pohřby v domácnosti 1749–1782 bez Johanniných příbuzných; slabá stopa Schültz. **2. kolo hotovo 11. 12. (č. 2483–2484, [výsledek](../2026-12-11-maximilian-domacnost-kolo2/README.md)):** Josef Schultz, syn † Martina, se oženil až 29. 5. 1731 (× dcera † Gottfrieda Bergmana, Eva) → Johanna (* asi 1723) nemůže být jeho dcerou; poděbradské křty IV/1718–V/1719 a I/1722–II/1738 bez Martinových a Josefových dětí; Karel Schültz v Semíně jen kolem 1757 (1761 Heidler); domněnka Schültz asi 5 %. **Pokračuje 3. kolem** [zadani_lokalni_maximilian_domacnost_kolo3.md](../../../zadani_lokalni_maximilian_domacnost_kolo3.md) (Opus) – Poděbrady VI/1719–XII/1721, knihy před 1712 (Martin Schultz, Josef, Karel, Johanna), pohřeb Josefa; když nic, pozastavit. [Úvaha](../2026-12-10-strategie-maximilian-christoph/README.md) · [Historie](historie.md#t1-45-3-kolo-průběh-do-11-12-2026) |
+
+## T2-17 5. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-17 | **Moravský Beroun a Šternberk – rodina Gilge / Bilge:** berounské městské knihy 5121120–5121122 přečteny celé (2. kolo); 3. kolo: kam odešel Hans Gilge (Beroun 1618–1639) – šternberské purkrechtní knihy 5082793, 5082795, svatební smlouvy 5123114, gruntovní 5082800, matrika Št I 1 (všechny tvary Gilg / Gily / Bilge); Michel Bilgen „von ?übendorff“ 1617/1618 | 2 | nízká | střední | FamilySearch, ZA Opava (katalog) | Opus | rozpracováno. 2. kolo č. 2457–2458 ([výsledek](../2026-12-10-beroun-gilg-kolo2/README.md)): Hans Gilge usedlík v Berouně 1618–1639, pak mizí; rodina Bilge / Gilge v Berouně od 1587. **3. kolo hotovo 11. 12. (č. 2481–2482, [výsledek](../2026-12-11-beroun-gilg-kolo3/README.md)):** ve Šternberku 9. 3. 1641 kmotra „Vrsula Hanß gillerß“ a 17. 11. 1641 sňatek Elisabeth, dcery „Hans Gillers (?)“, spoluměšťana (?), s Georgem Weberem; kolář Christoph (syn Hanse „von Bähren“) přebírá 1650 dům a 1652 kupuje roli, psán Gillges / Gillg / Gilly; smlouva 1650 bez matky a sourozenců; „?übendorff“ nepřečteno. **Pokračuje 4. kolem** [zadani_lokalni_beroun_gilyove_kolo4.md](../../../zadani_lokalni_beroun_gilyove_kolo4.md) (Opus) – gruntovní kniha oddíly H, U/V, E, G, C; měšťanské a sirotčí knihy Šternberka; křty kolářových dětí 1651–1665 s kmotry, pohřby 1657–1680. [Výsledek 1. kola (T2-15)](../2026-11-30-beroun-gilyove/README.md) · [Historie](historie.md#t2-17-4-kolo-průběh-do-11-12-2026) |
+
+## T1-7 1. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-7 | Zbylé slezské mezery: Nisa křty 1744–1749 (zbytek), Prusice O 1746–1749, mezery čitelnosti, Krnov rejstřík O 1740–1749, Thiergarten D359 a Heinzendorf D360 1755–1761 pod Giller (DGS 7993698 sn. 588–671); **Herrnstadt (Wąsosz) N 1744–1749 (`DGS 007993881`) už uzavřen negativně (č. 1128)** | 1 | nízká | velký | FamilySearch, ZA Opava | Opus | Hlohovská četba doložena (č. 1166); aktualizováno (č. 1116, 1128: Herrnstadt N 1744–1749 `007993881` sn. 75–84 a 235–244 kompletně přečteny – NEGATIVNÍ; zbývají Nisa N, Hlohov vložky, Prausnitz, Krnov, Thiergarten/Heinzendorf) Prusice O 1746–1749 čteny v obou řadách DGS 008245413 (č. 1278). Jen pro nejisté pasáže zkusit druhou reprodukci DGS 008021854. Sn. 425 = 1744 podle č. 1277. [Oprava](../2026-12-05-volov-a-tyrolsko/README.md) |
+
 ## T6-1 18. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

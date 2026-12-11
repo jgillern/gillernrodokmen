@@ -11270,7 +11270,7 @@
   "svazek": "st_i_1_7538",
   "strana": "str. 18–19, sn. 11",
   "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263",
-  "pozn": "Přečetl pomocník (T2-17, 3. kolo), výřez ověřil Claude: příjmení čtu „gillerß“ s malým g, tatáž ruka píše 25. 2. 1641 kmotra „Andreß gily“. [úsudek] Hans je nejspíš Hans Gilge, usedlík v Moravském Berouně 1618–1639, otec šternberského koláře Christopha (1650)."
+  "pozn": "Přečetl pomocník (T2-17, 3. kolo), výřez ověřil Claude: příjmení čtu „gillerß“ s malým g, tatáž ruka píše 25. 2. 1641 kmotra „Andreß gily“. [úsudek, oslabeno 11. 12.] Hans byl považován za Hanse Gilge, usedlík v Moravském Berouně 1618–1639, otec šternberského koláře Christopha (1650). Oprava po T2-17, 4. kole: ve šternberském předměstí držel 1634–1656 domek Hans Schiller (gruntovní kniha DGS 5082800 fol. 142 a 417 píše zřetelně „Sch“) a jiný Hans s podobným jménem v knihách města není. [úsudek] Zápis proto může patřit Schillerovým; ztotožnění s Hansem Gilgem z Berouna je oslabené."
  },
  {
   "klic": "o_1641_sternberk_weber_giller_elisabeth",
@@ -11281,7 +11281,7 @@
   "svazek": "st_i_1_7538",
   "strana": "str. 456, sn. 233",
   "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263",
-  "pozn": "Přečetl pomocník (T2-17, 3. kolo), výřez ověřil Claude. Počáteční písmeno příjmení je nejisté: G, nebo Z (čtení „Zeillers“ nelze vyloučit); slovo „mitburgers“ (?) je také nejisté. [úsudek] Pokud jde o Gillera, je to nejspíš rodina Hanse a Uršuly z křtu 9. 3. 1641."
+  "pozn": "Přečetl pomocník (T2-17, 3. kolo), výřez ověřil Claude. Počáteční písmeno příjmení je nejisté: G, nebo Z (čtení „Zeillers“ nelze vyloučit); slovo „mitburgers“ (?) je také nejisté. [úsudek] Pokud jde o Gillera, je to nejspíš rodina Hanse a Uršuly z křtu 9. 3. 1641. Oprava po T2-17, 4. kole: ve šternberském předměstí držel 1634–1656 domek Hans Schiller (gruntovní kniha DGS 5082800 fol. 142 a 417 píše zřetelně „Sch“) a jiný Hans s podobným jménem v knihách města není. [úsudek] Zápis proto může patřit Schillerovým; ztotožnění s Hansem Gilgem z Berouna je oslabené."
  },
  {
   "klic": "o_1840_simsdorf_czarnetzky_woyciechowska_bz",
@@ -11293,5 +11293,16 @@
   "strana": "s. 4, sl. 1",
   "odkaz": "https://www.sbc.org.pl/dlibra/applet/publication/672060/edition/632414?handler=pdf&format_id=2",
   "pozn": "Našel pomocník (T6-7, 20. kolo), výřez ověřil Claude. Charlottu ani nikoho „v. Gillern“ oznámení nejmenuje."
+ },
+ {
+  "druh": "J",
+  "datum": "25. 11. 1664 (?)",
+  "nazev": "Šternberk: kolář Christoph Gillgen kupuje pole za cihelnou od Johanna Salomona Raschky",
+  "shrnuti": "Gruntovní kniha Šternberka 1653–1743, fol. 338: „Christoph Gillger (?) / Gillgen Acker Kauff von titul Herrn Johan Salomon Raschken“. Roku 1664 (?) dne 25. listopadu prodal pan Johann Salomon Raschka se svolením své tchyně Dorothey zděděné pole za cihelnou mezi poli Andrease Kürtzera a Georga Heintze, prosté úroků, za 107 moravských tolarů; kupec zaplatil hned v hotovosti. Purkmistrem byl Martin Tünckel (?).",
+  "svazek": "fs_sternberk_grundbuch_1653",
+  "strana": "fol. 338 (sn. 688); rejstřík C sn. 8",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GT15-HF8",
+  "pozn": "Přečetl pomocník (T2-17, 4. kolo, výřezy BG4-09 až BG4-11), výřez BG4-10 ověřil Claude: nadpis čtu „Christoph Gillger (?)“, rejstřík má „Gillges“ a „Gillgen“. Poslední číslice roku je nejistá (1664, možná 1661 nebo 1666). Je to šternberský kolář, ženatý od 1650 s Annou, vdovou po Heinrichu Schultzovi – jiný muž než kunčický rychtář Christoph Giller.",
+  "klic": "j_1664_sternberk_gillgen_pole"
  }
 ]

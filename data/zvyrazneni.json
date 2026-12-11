@@ -12364,5 +12364,17 @@
   ],
   "status": "ok",
   "note": "celé oznámení"
+ },
+ "j_1664_sternberk_gillgen_pole": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": "Nadpis a začátek zápisu: Christoph Gillger (?) kupuje pole od J. S. Raschky, 25. 11. 1664 (?)"
  }
 }

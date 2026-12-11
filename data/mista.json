@@ -709,5 +709,12 @@
   "lat": 49.515095,
   "lon": 14.020315,
   "osm": "Plíškovice, Mirovice, okres Písek, Jihočeský kraj, Česko"
+ },
+ "Rakovice": {
+  "re": "\\bRakovic(e|ích)?\\b",
+  "dotaz": "Rakovice, okres Písek",
+  "lat": 49.471216,
+  "lon": 14.054555,
+  "pozn": "Obec západně od Čimelic. Souřadnice: https://www.mistopisy.cz/pruvodce/obec/5941/rakovice/"
  }
 }

@@ -7,7 +7,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## ★ Stav k 11. 12. 2026 (výchozí kontrola 30. 11.–5. 12., deník č. 1102–2013)
 
-- **Nejkratší přímé linie:** 23 doložených rodičovských vazeb, z toho 20 v sedmé generaci a tři v osmé. Kontrola upřesnila dvě data, čtení příjmení Šventala (?) a údaje ve zdrojích. Dál Lety č. 3, Červený Újezd a Plíškovice č. 8. [Doklady a rozsah hledání](badani/2026-12-11-nejkratsi-prime-linie/README.md) · [Kontrola a opravy](badani/2026-12-11-kontrola-nejkratsich-linii/README.md)
+- **Nejkratší přímé linie:** Dohledány křty Václava Hřídela, Barbory Hanzlíkové a Františky Křemenové. Přibylo pět přímých předků z Horních Nerestec, Rakovic a Červeného Újezda. V sedmé generaci je známo 95 ze 128 míst. [Výsledky z matrik](badani/2026-12-11-lety-nerestce-cerveny-ujezd/README.md) · [Předchozích 23 vazeb](badani/2026-12-11-nejkratsi-prime-linie/README.md) · [Kontrola a opravy](badani/2026-12-11-kontrola-nejkratsich-linii/README.md)
 
 Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – deník č. 1102–1969, asi 110 složek `badani/2026-11-30-*` až `badani/2026-12-05-*`. **Jejich průběžné zprávy z jednotlivých kol jsou beze změny přesunuty do [stav_kola_2026-11-30_az_2026-12-05.md](badani/2026-11-29-plan-celkovy/stav_kola_2026-11-30_az_2026-12-05.md).** Platný plán: [celkový plán](badani/2026-11-29-plan-celkovy/README.md); soupisy prověřeného: [audit téma 1](badani/2026-11-29-plan-celkovy/audit_tema1_maximilian.md), [audit téma 2](badani/2026-11-29-plan-celkovy/audit_tema2_nejstarsi_linie.md). Chybějící řádky deníku č. 1579–1586 byly doplněny podle složky kola (č. 1970).
 
@@ -417,7 +417,7 @@ Na mapě jsou jen obce, které jdou určit spolehlivě. 21. 11. 2026 prověřeny
 
 | Osoba | Jak stojí v zápisu | Proč nejisté | Kandidáti / co zkusit |
 |---|---|---|---|
-| 75 Marie Pazdlová (1828, 1842) | „z Čakovic (?) č. 1“ (první písmeno Č/Ť/Ž) | Čakovice u Týnce n. S. 56 km – nepravděpodobné | **Kakovice** (část Mirovic, 2 km od Horosedel), Žďákov (Orlík); ověřit v knize Mirovice N, oddíl Kakovice, Pazdel č. 1 |
+| 75 Marie Pádlová (?) | Oddavky dcery se dříve četly „z Čakovic (?) č. 1“. Křty dětí uvádějí „Padli/Padle … z Rakowic“. | Rakovice doloženy dvěma křty. Číslo domu u Marie čeká na ověření. | Čimelice 13, oddíl Rakovice, hledat první Mariiny oddavky. [Výsledky z matrik](badani/2026-12-11-lety-nerestce-cerveny-ujezd/README.md) |
 | 84 František Otradovec (1876) | „chalupník v Nových Dvořích č. 6 (?), okres Sedlčanský“ | několik Nových Dvorů | **Nové Dvory u Sedlce-Prčice** (10 km od Vísky, v býv. okr. Sedlčany); ověřit v knihách fary Sedlec |
 | 85 Františka Pětivlasová (1876) | „dcera Vojtěcha Pětivlasa, rolníka v Zhoře (?), okres Táborský“ | čtení obce nejisté; v okr. Tábor jsou dvě Zhoře | **Zhoř u Mladé Vožice** (asi 8 km od Mutic) spíš než Zhoř u Tábora (25 km); ověřit Pětivlase v knihách fary Zhoř |
 | 91 Marianna (matka Marie Šedinové) | „ze Stašova (?)“ (1848) / „z Rašovic (?)“ (1844) | dva zápisy se neshodují, žádná obec toho jména v okolí Mezna | přečíst znovu oba výřezy; okolní obce fary Střezimíř a Jistebnice |

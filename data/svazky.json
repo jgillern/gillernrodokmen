@@ -550,11 +550,11 @@
     "url": "https://ebadatelna.soapraha.cz/d/3732"
   },
   "cervenyujezd_04": {
-    "archiv": "SOA Praha – Sbírka matrik",
-    "portal": "eBadatelna SOA Praha",
-    "svazek": "Červený Újezd 04 – Kniha oddaných 1784–1832 (oddíly po vesnicích)",
-    "popis": "Kniha oddaných fary Červený Újezd, po vesnicích; Dvorce = list 7 (snímky 9–10). Rejstřík: Červený Újezd 08 (index O 1784–1884).",
-    "url": "https://ebadatelna.soapraha.cz/d/3733"
+   "archiv": "SOA Praha – Sbírka matrik",
+   "portal": "eBadatelna SOA Praha",
+   "svazek": "Červený Újezd 04 – Kniha oddaných 1784–1832 (oddíly po vesnicích)",
+   "popis": "Kniha oddaných fary Červený Újezd po obcích. Červený Újezd: list 1 = sn. 3, Dvorce: list 7 = snímky 9–10. Jmenný rejstřík: Červený Újezd 08 (1784–1884).",
+   "url": "https://ebadatelna.soapraha.cz/d/3733/1"
   },
   "sedlec_13": {
     "archiv": "SOA Praha – Sbírka matrik",
@@ -606,11 +606,11 @@
     "url": "https://digi.ceskearchivy.cz/5615"
   },
   "mirovice_11": {
-    "archiv": "SOA Třeboň – Sbírka matrik Jihočeského kraje",
-    "portal": "Digitální archiv SOA v Třeboni",
-    "svazek": "Mirovice, kniha 11, O 1784–1835 (oddíly po vesnicích)",
-    "popis": "Kniha oddaných fary Mirovice, po obcích (oddíl podle nevěsty); Horosedly 1820–1827 = snímky 42–43.",
-    "url": "https://digi.ceskearchivy.cz/5614"
+   "archiv": "SOA Třeboň – Sbírka matrik Jihočeského kraje, inv. č. 3450",
+   "portal": "Digitální archiv SOA v Třeboni",
+   "svazek": "Mirovice, kniha 11, O 1784–1835 (oddíly po vesnicích)",
+   "popis": "Kniha oddaných fary Mirovice, po obcích (oddíl podle nevěsty). Horosedly 1820–1827: sn. 42–43. Lety: s. 67–69 na sn. 56–58. Nerestce orlického panství: s. 149–152 na sn. 137–140.",
+   "url": "https://digi.ceskearchivy.cz/5614"
   },
   "technice_08": {
     "archiv": "SOA Praha – Sbírka matrik",
@@ -4353,5 +4353,33 @@
   "svazek": "Adreß- und Geschäftshandbuch der Königlichen Haupt- und Residenzstadt Breslau, 18. svazek, 1887",
   "popis": "První část, soupis obyvatel podle jmen. S. 120, digitální snímek 134, pravý sloupec.",
   "url": "https://digital.martin-opitz-bibliothek.de/resolver/0015029-18-1887"
+ },
+ "mirovice_6": {
+  "archiv": "SOA Třeboň – Sbírka matrik Jihočeského kraje, inv. č. 3445",
+  "portal": "Digitální archiv SOA v Třeboni",
+  "svazek": "Mirovice, kniha 6, N 1803–1825",
+  "popis": "Kniha narozených po obcích. Lety: s. 77 = sn. 72. Horní Nerestce (orlické panství): s. 333 = sn. 279, s. 335 = sn. 281, označení vsi na sn. 283. Nerestce čimelického panství mají vlastní oddíl.",
+  "url": "https://digi.ceskearchivy.cz/5609"
+ },
+ "cervenyujezd_01": {
+  "archiv": "SOA Praha – Sbírka matrik, Červený Újezd 01",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Červený Újezd 01, N 1757–1787, O/Z 1757–1786, index N 1757–1784",
+  "popis": "Starší smíšená matrika. Narození na listech 1–58, index N na listech 73–81. S. 26 = sn. 29, rejstřík K na sn. 67–68.",
+  "url": "https://ebadatelna.soapraha.cz/d/3730/1"
+ },
+ "cervenyujezd_02": {
+  "archiv": "SOA Praha – Sbírka matrik, Červený Újezd 02",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Červený Újezd 02, N 1784–1834",
+  "popis": "Křestní matrika po vesnicích. Červený Újezd (1784–1833) na fol. 1–27. Na sn. 12 je oddíl Červený Újezd s ročníky kolem 1810–1811.",
+  "url": "https://ebadatelna.soapraha.cz/d/3731/1"
+ },
+ "cervenyujezd_06": {
+  "archiv": "SOA Praha – Sbírka matrik, Červený Újezd 06",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Červený Újezd 06, Z 1784–1841",
+  "popis": "Kniha zemřelých po obcích. Červený Újezd fol. 1–14. S. 5 = sn. 5, s. 6 = sn. 6, s. 15 = sn. 10, s. 17 = sn. 11. Jmenný rejstřík je kniha 10.",
+  "url": "https://ebadatelna.soapraha.cz/d/3735/1"
  }
 }

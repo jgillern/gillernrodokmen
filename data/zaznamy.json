@@ -1292,14 +1292,15 @@
     "odkaz": "https://digi.ceskearchivy.cz/10752/145"
   },
   {
-    "klic": "n_1848_hridel_frantisek",
-    "druh": "N",
-    "datum": "19. 11. 1848",
-    "nazev": "Narození Františka Hřídela, Horosedly č. 17 (fara Mirovice)",
-    "shrnuti": "19. 11. 1848 narozen, 20. 11. pokřtěn, Horosedly č. 17: František Hřídel, syn Václava Hřídela, sedláka v Horosedlech, syna † Tomáše (?) Hřídela, sedláka v … (?) č. 3, a matky Barbory roz. … (?) z … (?) č. 6 – a Barbory, dcery Václava Hanzlíka, sedláka v Horosedlech č. 12, a matky Marie roz. Bednářové (?) z … (?). Kmotři František Bednář (?), … a Magdalena … (?); psáno kurentem, jména prarodičů nejistá.",
-    "svazek": "mirovice_7",
-    "strana": "55 (Horosedly 1848)",
-    "odkaz": "https://digi.ceskearchivy.cz/5610/58"
+   "klic": "n_1848_hridel_frantisek",
+   "druh": "N",
+   "datum": "19. 11. 1848",
+   "nazev": "Narození Františka Hřídela, Horosedly č. 17 (fara Mirovice)",
+   "shrnuti": "19. 11. 1848 narozen, 20. 11. pokřtěn, Horosedly č. 17: František Hřídel, syn Václava Hřídela, sedláka v Horosedlech, syna † Tomáše (?) Hřídela, sedláka v … (?) č. 3, a matky Barbory roz. … (?) z … (?) č. 6 – a Barbory, dcery Václava Hanzlíka, sedláka v Horosedlech č. 12, a matky Marie roz. Bednářové (?) z … (?). Kmotři František Bednář (?), … a Magdalena … (?); psáno kurentem, jména prarodičů nejistá.",
+   "svazek": "mirovice_7",
+   "strana": "55 (Horosedly 1848)",
+   "odkaz": "https://digi.ceskearchivy.cz/5610/58",
+   "pozn": "Vlastní křest otce upřesňuje Lety č. 3. Vlastní křest matky a křest jejího bratra dokládají jako jejich matku Marii Pádlovou (?) z Rakovic."
   },
   {
    "klic": "n_1868_stetinova_josefa",
@@ -1313,14 +1314,15 @@
    "pozn": "Křest Marie Teskové z roku 1838 a její oddavky z roku 1860 shodně uvádějí její matku Annu Oudranovou z Pročevil. Oddavky jmenují Janovu matku Annu Kodalovou z Plíškovic č. 8."
   },
   {
-    "klic": "o_1842_hridel_hanzlikova",
-    "druh": "O",
-    "datum": "3. 2. 1842",
-    "nazev": "Sňatek Václava Hřídela a Barbory Hanzlíkové, vdovy, Mirovice (Horosedly č. 17)",
-    "shrnuti": "3. 2. 1842, Horosedly č. 17 (oddával Šimon Wranický (?), farář): Václav Hřídel, čeledín v Letech č. 3, syn † Tomáše Hřídela, sedláka tamtéž č. 3, a matky Barbory roz. Hejzlové (?) z Nerestce (?), 36 let, svobodný – a Barbora, vdova po † Janu (?) Hanzlíkovi, sedláku v Horosedlech č. 17, dcera Václava Hanzlíka, sedláka v Nerestci (?) č. 6, a matky Marie roz. Pazdlové (?) z Čakovic (?) č. 1, 35 let. Svědci Matěj Hrubý (?), sedlák z Horosedel, a Josef Haluda (?), sedlák z Lety. Václav se tedy přiženil na Barbořin statek č. 17 v Horosedlech.",
-    "svazek": "mirovice_12",
-    "strana": "10 (Horosedly 1840–1842)",
-    "odkaz": "https://digi.ceskearchivy.cz/5615/13"
+   "klic": "o_1842_hridel_hanzlikova",
+   "druh": "O",
+   "datum": "3. 2. 1842",
+   "nazev": "Sňatek Václava Hřídela a Barbory Hanzlíkové, vdovy, Mirovice (Horosedly č. 17)",
+   "shrnuti": "3. 2. 1842, Horosedly č. 17 (oddával Šimon Wranický (?), farář): Václav Hřídel, čeledín v Letech č. 3, syn † Tomáše Hřídela, sedláka tamtéž č. 3, a matky Barbory roz. Hejzlové (?) z Nerestce (?), 36 let, svobodný – a Barbora, vdova po † Janu (?) Hanzlíkovi, sedláku v Horosedlech č. 17, dcera Václava Hanzlíka, sedláka v Horních Nerestcích č. 6, a matky Marie roz. Pádlové (?) z Rakovic (č. 1 podle nejistého čtení oddavek), 35 let. Svědci Matěj Hrubý (?), sedlák z Horosedel, a Josef Haluda (?), sedlák z Lety. Václav se tedy přiženil na Barbořin statek č. 17 v Horosedlech.",
+   "svazek": "mirovice_12",
+   "strana": "10 (Horosedly 1840–1842)",
+   "odkaz": "https://digi.ceskearchivy.cz/5615/13",
+   "pozn": "Václavův křest z 27. 5. 1806 potvrzuje Lety č. 3, Barbořin křest z 18. 8. 1808 Horní Nerestce č. 6. Křty Barbory a jejího bratra Matěje dokládají u matky Marianny příjmení od otce Šimona Pádla (?) a původ v Rakovicích. Věk nevěsty 35 let je údaj oddacího zápisu."
   },
   {
    "klic": "n_1830_stetina_jan",
@@ -1345,14 +1347,15 @@
    "pozn": "Příjmení nevěstina otce je zde nejasné. Janovy oddavky z 21. 7. 1860 jmenují matku Annu Kodalovou z téhož domu v Plíškovicích. Křest ženicha z roku 1804 potvrzuje Tomáše Štětinu a Alžbětu Turkovou z Chraštiček."
   },
   {
-    "klic": "o_1828_hanzlik_hanzlikova",
-    "druh": "O",
-    "datum": "15. 6. 1828",
-    "nazev": "Sňatek Jana Hanzlíka a Barbory Hanzlíkové, Mirovice (Horosedly č. 17) – 1. manželství",
-    "shrnuti": "15. 6. 1828, do Horosedel č. 17: Jan Hanzlík, sedlák v Horosedlech, syn Matěje Hanzlíka, sedláka v Nosálí (?) č. 2, a Kateřiny roz. Vaňkové (?) z Mišovic (?) č. 15, 25 let, svobodný – a Barbora, dcera Václava Hanzlíka, sedláka v Nerestci (?) č. 6, a Marie roz. Pazdlové (?) z Čakovic (?) č. 1, 17 let, svobodná. Za nezletilou nevěstu svolil otec (podepsán křížky); svědci František Mára, podruh z Mysliny (?), a Josef Hrubý (?). První manželství Barbory – po smrti Jana Hanzlíka se roku 1842 vdala za Václava Hřídela.",
-    "svazek": "mirovice_11",
-    "strana": "51 (Horosedly 1827–1832)",
-    "odkaz": "https://digi.ceskearchivy.cz/5614/44"
+   "klic": "o_1828_hanzlik_hanzlikova",
+   "druh": "O",
+   "datum": "15. 6. 1828",
+   "nazev": "Sňatek Jana Hanzlíka a Barbory Hanzlíkové, Mirovice (Horosedly č. 17) – 1. manželství",
+   "shrnuti": "15. 6. 1828, do Horosedel č. 17: Jan Hanzlík, sedlák v Horosedlech, syn Matěje Hanzlíka, sedláka v Nosálí (?) č. 2, a Kateřiny roz. Vaňkové (?) z Mišovic (?) č. 15, 25 let, svobodný – a Barbora, dcera Václava Hanzlíka, sedláka v Horních Nerestcích č. 6, a Marie roz. Pádlové (?) z Rakovic (č. 1 podle nejistého čtení oddavek), 17 let, svobodná. Za nezletilou nevěstu svolil otec (podepsán křížky); svědci František Mára, podruh z Mysliny (?), a Josef Hrubý (?). První manželství Barbory – po smrti Jana Hanzlíka se roku 1842 vdala za Václava Hřídela.",
+   "svazek": "mirovice_11",
+   "strana": "51 (Horosedly 1827–1832)",
+   "odkaz": "https://digi.ceskearchivy.cz/5614/44",
+   "pozn": "Vlastní křest Barbory z 18. 8. 1808 potvrzuje rodiče a Horní Nerestce č. 6. Křest Barbory a bratra Matěje uvádí matčina otce Šimona Pádla (?) z Rakovic. Č. 1 zůstává k ověření, 17 let je údaj oddacího zápisu."
   },
   {
     "klic": "n_1894_gillern_jan",
@@ -11651,7 +11654,7 @@
   "strana": "s. 6, sn. 8, poslední zápis",
   "svazek": "strezimir_11",
   "odkaz": "https://ebadatelna.soapraha.cz/d/12585/8",
-  "pozn": "Rodná příjmení obou matek a obec původu Anny jsou nejistá. V řádku výše jsou oddavky Jakubovy sestry Marie ve stejný den. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
+  "pozn": "Rodná příjmení obou matek a obec původu Anny jsou nejistá. V řádku výše jsou oddavky Jakubovy sestry Marie ve stejný den. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči. Vlastní křest Františky z 15. 5. 1811 v Červeném Újezdě č. 10 potvrzuje oba rodiče. Rodné příjmení Doroty je Kýžková (?) podle vlastního křtu Františky a starších pramenů."
  },
  {
   "klic": "n_1810_dolni_dobrejov_ded_jakub",
@@ -11728,5 +11731,126 @@
   "strana": "První část, s. 120, digi. sn. 134, pravý sloupec uprostřed",
   "svazek": "mob_breslau_adressbuch_1887",
   "odkaz": "https://digital.martin-opitz-bibliothek.de/detailseite/id/7677/page/134?tx_dlf_navigation%5Baction%5D=main&tx_dlf_navigation%5Bcontroller%5D=Navigation&cHash=b8b6da3b86c96dae76419658ffd176b0"
+ },
+ {
+  "klic": "n_1806_lety_hridel_vaclav",
+  "druh": "N",
+  "datum": "27. 5. 1806",
+  "nazev": "Křest Václava Hřídela, Lety č. 3",
+  "shrnuti": "Dne 27. 5. 1806 je v Letech č. 3 zapsán Václav Hřídel. Jeho otec je sedlák Tomáš Hřídel, matka Barbora je dcerou Jana Hejzla, sedláka z Nerestce orlického panství. Číslo domu i rodiče souhlasí s oddavkami Václava z roku 1842.",
+  "strana": "Mirovice 6, s. 77, sn. 72, oddíl Lety, řádek po 15. březnu 1806",
+  "svazek": "mirovice_6",
+  "odkaz": "https://digi.ceskearchivy.cz/5609/72",
+  "pozn": "Nerestec orlického panství odpovídá Horním Nerestcím podle záhlaví stejného svazku na sn. 283. Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
+ },
+ {
+  "klic": "n_1808_horni_nerestce_hanzlikova_barbora",
+  "druh": "N",
+  "datum": "18. 8. 1808",
+  "nazev": "Křest Barbory Hanzlíkové, Horní Nerestce č. 6",
+  "shrnuti": "Barbora v Horních Nerestcích č. 6 je dcera sedláka Václava Hanzlíka a Marianny, dcery Šimona Pádla (?), sedláka z Rakovic. Jména rodičů a dům č. 6 potvrzují totožnost nevěsty ze zápisů z roku 1828 a 1842.",
+  "strana": "Mirovice 6, s. 333, sn. 279, Nerestce orlického panství, řádek 18. srpna",
+  "svazek": "mirovice_6",
+  "odkaz": "https://digi.ceskearchivy.cz/5609/279",
+  "pozn": "Rok 1808 je v oddílu uveden u srpnových zápisů. Srpnový křest se podle rodičů a domu liší od Barbory Hanzlíkové z č. 2 zapsané 17. 6. 1811. Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
+ },
+ {
+  "klic": "n_1811_horni_nerestce_hanzlik_matej",
+  "druh": "N",
+  "datum": "17. 2. 1811",
+  "nazev": "Křest Matěje Hanzlíka, Horní Nerestce č. 5",
+  "shrnuti": "Matěj je syn sedláka Václava Hanzlíka a Marianny, dcery zesnulého Šimona Pádla (?), sedláka z Rakovic. Stejné rodiče a děda uvádí zápis jeho sestry Barbory z roku 1808.",
+  "strana": "Mirovice 6, s. 335, sn. 281, druhý řádek",
+  "svazek": "mirovice_6",
+  "odkaz": "https://digi.ceskearchivy.cz/5609/281",
+  "pozn": "Tvar příjmení v originálu je Padle. Vlastní křest Matějovy sestry je na sn. 279. Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
+ },
+ {
+  "klic": "o_1807_horni_nerestce_hanzlik_padlova",
+  "druh": "O",
+  "datum": "1. 12. 1807",
+  "nazev": "Sňatek Václava Hanzlíka s vdovou Marií, Horní Nerestce",
+  "shrnuti": "Václav Hanzlík, 25 let, je uveden jako syn Šimona Hanzlíka z Nerestec. U nevěsty Marie je přeškrtnutý údaj o otci Šimonovi Pádlovi (?) z Rakovic a pod ním je zapsáno, že je vdova. Její původ potvrzují křty dětí Barbory a Matěje.",
+  "strana": "Mirovice 11, s. 150, sn. 138, první řádek oddílu Nerestce orlického panství",
+  "svazek": "mirovice_11",
+  "odkaz": "https://digi.ceskearchivy.cz/5614/138",
+  "pozn": "Jména rodičů a vazbu potvrzují vlastní křty obou dětí. Znění jména prvního manžela zůstává nejisté. V kolonce domu jsou dvě čísla (2 a 6). Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
+ },
+ {
+  "klic": "n_1811_cerveny_ujezd_kremenova_frantiska",
+  "druh": "N",
+  "datum": "15. 5. 1811",
+  "nazev": "Křest Františky Křemenové, Červený Újezd č. 10",
+  "shrnuti": "Františka z Červeného Újezda č. 10 je dcera Josefa Křemena a Doroty rozené Kýžkové (?). Rodiče jsou svobodníci. Místo, oba rodiče a rok souhlasí s Františčinými oddavkami roku 1840.",
+  "strana": "Červený Újezd 02, list 11 (pravá strana), sn. 12, třetí řádek",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/12",
+  "pozn": "Rodné příjmení je v matrice psáno přes konec řádku. Srov. Kyzka v křtu Doroty 1768 a v úmrtním zápisu z roku 1801. Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "o_1789_cerveny_ujezd_kremen_kyzkova",
+  "druh": "O",
+  "datum": "23. 6. 1789",
+  "nazev": "Sňatek Josefa Křemena a Doroty Kýžkové (?), Červený Újezd č. 10",
+  "shrnuti": "V Červeném Újezdě č. 10 se oženil svobodný krejčí Josef Křemen s Dorotou Kýžkovou (?). U obou je uveden věk 20 let. Totožnost rodičů potvrzuje křest Františky na témže čísle roku 1811.",
+  "strana": "Červený Újezd 04, list 1, sn. 3, řádek 23. června 1789",
+  "svazek": "cervenyujezd_04",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3733/3",
+  "pozn": "Rejstřík Červený Újezd 08 sn. 13 je přímým vodítkem k originálu. Rodné příjmení v oddavkách má tvar Kyzowa (?). Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "n_1768_cerveny_ujezd_kyzkova_dorota",
+  "druh": "N",
+  "datum": "24. 2. 1768",
+  "nazev": "Křest Doroty Kýžkové (?), Červený Újezd",
+  "shrnuti": "Dorota se narodila a byla pokřtěna 24. 2. 1768. Byla dcerou Pavla Kýžky (?) a jeho ženy Alžběty, svobodníků z Červeného Újezda. Oba rodiče později zemřeli v domě č. 10, kde je doložena i Dorota.",
+  "strana": "Červený Újezd 01, s. 26, sn. 29, první zápis vpravo",
+  "svazek": "cervenyujezd_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3730/29",
+  "pozn": "V matrice stojí „Pauli Kyzka“. Vazba na Dorotu Křemenovou stojí na shodě jména, obce a rodiny v domě č. 10. Rozdíly v uvedeném věku jsou popsané ve zprávě. Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "z_1801_cerveny_ujezd_kyzka_pavel",
+  "druh": "Z",
+  "datum": "20. 8. 1801",
+  "nazev": "Úmrtí Pavla Kýžky (?), Červený Újezd č. 10",
+  "shrnuti": "Dne 20. 8. 1801 je na č. 10 zaznamenáno úmrtí svobodníka Pavla Kýžky (?), 70 let. Jeho vdova Alžběta zemřela na stejném čísle roku 1804.",
+  "strana": "Červený Újezd 06, fol. 3, s. 5, sn. 5, 20. srpna",
+  "svazek": "cervenyujezd_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3735/5",
+  "pozn": "Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "z_1804_cerveny_ujezd_kyzkova_alzbeta",
+  "druh": "Z",
+  "datum": "10. 4. 1804",
+  "nazev": "Úmrtí Alžběty, vdovy po Pavlovi Kýžkovi (?), Červený Újezd č. 10",
+  "shrnuti": "Alžběta, vdova po svobodníku Pavlovi Kýžkovi (?), zemřela v Červeném Újezdě č. 10. Matrika uvádí 75 let. Jméno manžela a dům souhlasí s jeho úmrtním zápisem z roku 1801.",
+  "strana": "Červený Újezd 06, s. 6, sn. 6, čtvrtý řádek vlevo",
+  "svazek": "cervenyujezd_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3735/6",
+  "pozn": "Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "z_1826_cerveny_ujezd_kremenova_dorota",
+  "druh": "Z",
+  "datum": "24. 6. 1826",
+  "nazev": "Úmrtí a pohřeb Doroty Křemenové, Červený Újezd č. 10",
+  "shrnuti": "Dorota Křemenová z č. 10 zemřela 24. 6. 1826 a byla pohřbena 26. 6. Matrika uvádí 56 let a vodnatelnost.",
+  "strana": "Červený Újezd 06, fol. 8, s. 15, sn. 10, předposlední řádek vpravo",
+  "svazek": "cervenyujezd_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3735/10",
+  "pozn": "Rejstřík a levý datumový sloupec uvádějí 26. 6. V řádku je výslovně odlišen den smrti 24. 6. a pohřeb 26. 6. Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "z_1829_cerveny_ujezd_kremen_josef",
+  "druh": "Z",
+  "datum": "26. 3. 1829",
+  "nazev": "Úmrtí a pohřeb Josefa Křemena, Červený Újezd č. 10",
+  "shrnuti": "Josef Křemen, svobodník z Červeného Újezda č. 10, zemřel 26. 3. 1829, byl pohřben 29. 3. a matrika uvádí 59 let. Předchozí řádek z téhož dne je pětiletý Josef Křemen z č. 26.",
+  "strana": "Červený Újezd 06, fol. 9, s. 17, sn. 11, druhý řádek vpravo",
+  "svazek": "cervenyujezd_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3735/11",
+  "pozn": "Shoduje se povolání i č. 10 z křtu dcery Františky. Křest Josefa zatím neurčen. Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
  }
 ]

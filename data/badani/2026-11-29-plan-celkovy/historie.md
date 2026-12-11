@@ -1,5 +1,11 @@
 
 
+## T1-45 3. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-45 | **Johannina rodina v domácnosti a kmotrovská síť (úvaha č. 2432).** Přečíst všechny pohřby v místech pobytu Maximiliána 1749–1782 (Bor/Nymburk, Hradištko/Sadská, Kladruby, Čelákovice, Poděbrady) a hledat tchyni, tchána, švagry či služebnictvo v myslivně; úplný soupis kmotrů a svědků Kladruby 1757–1761 a Čelákovice 1761–1766, původ nemístních kmotrů (Schültz, Puckowsky, Jablonský, Lambotte, Pailloux) a popis Jana Bedřicha de Gillern 1766. | 1 | otevřená | velký | eBadatelna SOA Praha, ARON SOA Zámrsk | Opus | rozpracováno. **1. kolo hotovo 10. 12. (č. 2459–2460, [výsledek](../2026-12-10-maximilian-domacnost-kolo1/README.md)):** pohřby Bor 1749–1754, Hradištko 1754–1757, Kladruby 1758–1763, Čelákovice 1760–1766 bez Johanniných příbuzných (Poděbrady prošlé dřív); úplné soupisy kmotrů Kladruby a Čelákovice; opravy: Jablonský = ředitel v Přerově n. L., „Herula“ Josefa; nová slabá stopa Schültz (hlavní kmotra 1757 Anna, manželka Karla Schültze, ředitele v Semíně; Eva, vdova po poděbradském měšťanu Josefu Schültzovi, † 1772, 67 let). **Pokračuje 2. kolem** [zadani_lokalni_maximilian_domacnost_kolo2.md](../../../zadani_lokalni_maximilian_domacnost_kolo2.md) (Opus) – Poděbrady 1712–1738, Přelouč/Semín 1745–1765, Kladruby Lambott. [Úvaha](../2026-12-10-strategie-maximilian-christoph/README.md) · [Historie](historie.md#t1-45-2-kolo-průběh-do-10-12-2026) |
+
 ## T2-17 4. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

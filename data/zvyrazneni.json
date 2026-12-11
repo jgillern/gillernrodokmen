@@ -12400,5 +12400,29 @@
   ],
   "status": "ok",
   "note": "Pohřeb Evy, manželky Martina Güllera (?), 4. (?) 2. 1670"
+ },
+ "o_1635_vielguth_gueller_martin_eva": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.85
+   ]
+  ],
+  "status": "ok",
+  "note": "sňatek 27. 2. 1635"
+ },
+ "n_1635_vielguth_gueller_christoph": {
+  "boxes": [
+   [
+    0.0,
+    0.2,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "křest Christopha 23. 10. 1635"
  }
 }

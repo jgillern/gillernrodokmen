@@ -11313,7 +11313,7 @@
   "svazek": "fs_vielguth_ev_1629_1676",
   "strana": "s. 248, sn. 335",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THQZ",
-  "pozn": "Přečetl pomocník (T2-33, 3. kolo, výřez CS3-12), výřez ověřil Claude: „Martin Giller Gärtner alhier“ – G má stejný tvar jako v „Gärtner“. V téže matrice je Martin s Evou zapsán už 1639 a 1640 jako „Merten Hüller (?)“ (počáteční písmeno spíš H) a 1657 jako „Martin Hüllern / Güllern (?)“. Vztah ke kunčickému rychtáři Christophovi (manželka Susanna Bartschová) žádný zápis nedokládá; kmotr Bartsch je jen shoda jména.",
+  "pozn": "Přečetl pomocník (T2-33, 3. kolo, výřez CS3-12; znovu 4. kolo, CS4-05), výřez ověřil Claude: „Martin Giller Gärtner alhier“ – G má stejný tvar jako v „Gärtner“. V téže matrice je Martin oddán 27. 2. 1635 jako Martin Güller (syn † Matthese Güllera) s Evou, vdovou po zahradníkovi, 23. 10. 1635 dává pokřtít syna Christopha, 1639 a 1640 je psán „Merten Hüller (?)“. Údaj 3. kola o křtu syna Martina 1657 byl mylný (jde o Martina Schwarze, výřez CS4-06). Vztah ke kunčickému rychtáři Christophovi (manželka Susanna Bartschová) žádný zápis nedokládá; kmotr Bartsch je jen shoda jména.",
   "klic": "n_1652_vielguth_giller_johannes"
  },
  {
@@ -11326,5 +11326,27 @@
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THS7",
   "pozn": "Přečetl pomocník (T2-33, 3. kolo, výřez CS3-16), výřez ověřil Claude: příjmení čtu „Güller (?)“, slovo „Gerichtsmanns“ je čitelné. [úsudek] Nejspíš manželka zahradníka Martina Gillera (křest syna 1652). Martin Giller, který zemřel 25. 11. 1692 v sousední Stroni ve věku 91 let (* asi 1601), by věkem mohl být její manžel; doloženo to není.",
   "klic": "z_1670_vielguth_giller_eva"
+ },
+ {
+  "druh": "O",
+  "datum": "27. 2. 1635",
+  "nazev": "Vielguth u Olešnice: sňatek Martina Güllera, syna zesnulého Matthese Güllera, s Evou, vdovou po zahradníkovi Hansi Vogelovi (?)",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie) na Olešnicku: 27. února 1635 oddán Martin Güller, pozůstalý manželský syn zesnulého Matthese Güllera, podruha („Haußgenoß“) v „Wenige (?) Kranst (?)“, s paní Evou, pozůstalou vdovou po zesnulém Hansi Vogelovi (?), bývalém zdejším zahradníkovi.",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "s. 122, sn. 220",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THC9",
+  "pozn": "Přečetl pomocník (T2-33, 4. kolo, výřez CS4-10), výřez ověřil Claude: „Martin Güller, weyland Mattheß Güller Haußgenoßens in der Wenige (?) Kranst (?) hinterlassener ehelicher Sohn“; G má u obou jmen stejný smyčkový tvar. Místo „Wenige Kranst“ (snad Klein-Kranst) není ztotožněno. Jediný dosud nalezený údaj o původu vielguthských Gillerů. Vztah ke kunčickému rychtáři Christophovi (* asi 1606) žádný zápis nedokládá [úsudek: věkem by mohl být Martinův bratr].",
+  "klic": "o_1635_vielguth_gueller_martin_eva"
+ },
+ {
+  "druh": "N",
+  "datum": "23. 10. 1635",
+  "nazev": "Vielguth u Olešnice: křest Christopha, syna zahradníka Martina Güllera a Evy; kmotrem farář David Bohemus",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 23. října 1635 (20. neděle po Trojici) pokřtěn Christoph, syn Martina Güllera, zdejšího zahradníka, a Evy. Kmotři: „já David Bohemus, farář“, Caspar Hentschel (?), švec, a Anna, vdova Scholtzová (?).",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "s. 121; v kopii DGS 102649571 sn. 108",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8P-2961-7",
+  "pozn": "Přečetl pomocník (T2-33, 4. kolo, výřez CS4-11 z paralelní kopie DGS 102649571), výřez ověřil Claude: „Christoph … Cujus parentes Martin Güller gärtner allhier undt Eva. Testes: Ego David Bohemus Pastor“. Tento Christoph není kunčický Christoph (* asi 1606); jméno se ale v rodině vielguthského Martina používalo.",
+  "klic": "n_1635_vielguth_gueller_christoph"
  }
 ]

@@ -2872,7 +2872,7 @@
   "archiv": "Archiwum Archidiecezjalne we Wrocławiu, matrika D 414",
   "portal": "FamilySearch",
   "svazek": "Jäschgüttel (Jaszkotle), katolické křty 1757–1800",
-  "popis": "DGS 008244981 levé strany se jmény, DGS 008244980 pravé strany se součty. Číslo Doppelseite je na filmové tabulce.",
+  "popis": "DGS 008244981 levé strany se jmény, DGS 008244980 pravé strany se součty. Číslo Doppelseite je na filmové tabulce. Přečteno souvisle sn. 4–401 (1757–1787, T1-46, 4. kolo): jediný Giller je Philippina v. Gillern 1761 (sn. 32); sn. 371 (1786) jen zčásti čitelný. Rok 1757 začíná sn. 4, 1761 sn. 29, 1770 sn. 112, 1780 sn. 260, 1788 sn. 401.",
   "url": "https://www.familysearch.org/en/records/images/search-results?place=9950869"
  },
  "warszawa_1869_drahni_soupis": {
@@ -4176,7 +4176,7 @@
   "archiv": "Archiwum Archidiecezjalne we Wrocławiu, katolická farnost Jäschgüttel (Jaszkotle, dnes Ślęza), kraj Breslau, kniha D 417",
   "portal": "FamilySearch",
   "svazek": "Jäschgüttel (Jaszkotle), katolická kniha zemřelých 1724–1784, DGS 8244982 (542 snímků)",
-  "popis": "Volně otevřený film (katalog FS koha:2138). Sn. 92 = dvojstrana, vpravo pag. 86 (X–XII/1752); sn. 89 = pag. 83 s nadpisem „Anno 1752“; sn. 359 = pag. 86 vlevo (VII–X/1752); sn. 360 = pag. 87 vlevo („Anno 1753“). Ke farnosti patřily Siebischau i Polnisch Gandau.",
+  "popis": "Volně otevřený film (katalog FS koha:2138). Sn. 92 = dvojstrana, vpravo pag. 86 (X–XII/1752); sn. 89 = pag. 83 s nadpisem „Anno 1752“; sn. 359 = pag. 86 vlevo (VII–X/1752); sn. 360 = pag. 87 vlevo („Anno 1753“). Od asi 1767 jsou jména jen na levých stranách. Přečteno souvisle V/1753 – VII/1784 (konec knihy, T1-46, 4. kolo): Giller v prošlém rozsahu není; mezera VI–X/1760. Pohřby 1765–1792 jsou ještě na zamčeném filmu DGS 8016287. Ke farnosti patřily Siebischau i Polnisch Gandau.",
   "url": "https://www.familysearch.org/search/film/008244982?cat=2138&i=91"
  },
  "fs_radomsko_lambert_o_1868_1882": {
@@ -4213,5 +4213,12 @@
   "svazek": "Vielguth (Wielgie), evangelická matrika s kronikou 1629–1676 (křty, sňatky, pohřby, komunikanti), DGS 105444875",
   "popis": "Do 1634 se střídá matrika s kronikou; od sn. 192 jen matrika. Sn. 320 = s. 221 („Annus 1641“, jinak prázdná), sn. 321 = s. 233 (1650). Stránkování knihy skáče z 221 na 233 a léta 1641–1649 v knize chybějí; paralelní kopie DGS 102649571 (film 1194009, jen pravé strany, tentýž sken) je má stejně (sn. 158 = s. 221, sn. 159 = s. 233). Přečteno v T2-33, 3. kole: sn. 13–478 (1629–1676); 4. kolo: cíleně sn. 77, 220, 244, 286, 290, 302, 331, 335, 343–344, 360–361, 382–383, 436, 440, 454, 472, 478 a kopie. Vybledlá léta 1667, 1671 a 1674 dosud jen zčásti.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-THQZ"
+ },
+ "jaschguettel_d413_n_1721_1756": {
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu, katolická farnost Jäschgüttel (Jaszkotle, dnes Ślęza), kraj Breslau, kniha D 413",
+  "portal": "FamilySearch",
+  "svazek": "Jäschgüttel (Jaszkotle), katolické křty 1721–1756, D 413: levé strany DGS 8244979, pravé strany DGS 8244978",
+  "popis": "Volně otevřené filmy ZfG (katalog FS koha:2138). Kniha má dvě souběžné řady zápisů (levé a pravé strany). Levé: „Anno 1750“ sn. 301, „Anno 1754“ sn. 339; pravé: 1751 sn. 311, 1752 sn. 321, 1753 sn. 332. Přečteno v T1-46, 4. kole: 1750–1756 obě řady. Ke farnosti patřily Siebischau i Polnisch Gandau.",
+  "url": "https://www.familysearch.org/search/film/008244979"
  }
 }

@@ -12424,5 +12424,53 @@
   ],
   "status": "ok",
   "note": "křest Christopha 23. 10. 1635"
+ },
+ "n_1752_jaschguettel_sluzka_pani_giller": {
+  "boxes": [
+   [
+    0.0,
+    0.5,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": "kmotra ve službě u paní von Giller"
+ },
+ "n_1752_jaschguettel_sluzka_pan_giller": {
+  "boxes": [
+   [
+    0.0,
+    0.62,
+    1.0,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": "kmotra ve službě u pana von Giller"
+ },
+ "n_1753_jaschguettel_giller_charlotta_ignatz_kmotri": {
+  "boxes": [
+   [
+    0.1,
+    0.2,
+    1.0,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": "Maria Charlotta a Ignatz (?) von Giller"
+ },
+ "n_1761_jaschguettel_philippina_gillern_kmotra": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Philippina v. Gillern von Breslau"
  }
 }

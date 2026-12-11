@@ -1,5 +1,11 @@
 
 
+## T1-46 5. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T1-46 | **Slezská evidence rodiny 1741–1752 (druhá stálá linka tématu 1, pokyn Jana 10. 12. 2026).** AP Wrocław 82/1338/0 sign. 11 – soupis vazalů 1752 (Volovsko: Hammer, Krehlau, šlechta bez statků; Hlohovsko, Stínavsko), edice Konopnické (Hlohovsko), AP Wrocław 82/2/0 oddíl IV – poručenství 1736 a dědictví 1752 pro Hammer a Krehlau, mužstvo pluku č. 15 v přehlídce 29. 1. 1745 (DGS 7607065), pruské nařízení k návratu z 15. 10. 1744 a seznamy zabavení. | 1 | otevřená | velký | szukajwarchiwach (AP Wrocław), ZBC, FamilySearch, Google Books, SBC, MDZ | Opus | rozpracováno. 1. kolo č. 2453–2454 ([výsledek](../2026-12-10-maximilian-slezska-evidence-kolo1/README.md)); 2. kolo č. 2463–2464 ([výsledek](../2026-12-10-maximilian-slezska-evidence-kolo2/README.md)): otec Carl Heinrich † 26. 10. 1752 (Priesdorff), od 1750 i Siebischau. **3. kolo hotovo 11. 12. (č. 2473–2474, [výsledek](../2026-12-11-maximilian-slezska-evidence-kolo3/README.md)):** pohřeb 30. 10. 1752 v katolické farnosti Jäschgüttel jako pán na Siebischau, 66 let, bez dětí a dědiců; Instantien-Notiz 1752–1753 už Kreckwitz a Bibra; Siebischau později Döbschütz → Stegmann; Schlesische Zeitung 1746–1755 v prošlých portálech není (SBC a Polona nefungovaly); Krehlau zemřelí zamčené. Nová stopa: do farnosti Jäschgüttel patřilo i Polnisch Gandau Carla Josepha. **Pokračuje 4. kolem** [zadani_lokalni_maximilian_slezska_evidence_kolo4.md](../../../zadani_lokalni_maximilian_slezska_evidence_kolo4.md) (Opus) – katalog farnosti, zemřelí 1753–1795 (Hedwig 1791), křty a oddavky 1750–1787, přechod Siebischau, rejstřík Krehlau. [Historie](historie.md#t1-46-4-kolo-průběh-do-11-12-2026) |
+
 ## T2-33 5. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

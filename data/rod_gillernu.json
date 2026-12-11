@@ -7967,10 +7967,12 @@
         "Při křtu Frantze Josepha Bäuera v Krehlau 28. 6. 1739 je prvním kmotrem jako „Ignatius Antonius Giller des Gnädigen Herrn Von Giller auff Hamer geliebter Herr Sohn“. Matrika jeho matku nejmenuje.",
         "Při křtu Marie Rosiny Bäuerové, sestry téhož dítěte, roku 1736 vystupuje Friedrich Igna[…] Giller, výslovně syn Carla Gillera. Podoby jmen se liší. Zda obě označují jediného muže, zůstává otevřené.",
         "V roce 1784 kmotroval v zastoupení Ignác z Gillernů, obyvatel Slezska. Mezi zápisy uplynulo 45 let a chybí společný doklad o totožnosti.",
-        "Závěť Karla z Rache (Hlohov, 4. 10. 1777) jmenuje mezi dětmi Cathariny Barbary roz. Nerlichové „Ignatz von Giller“ v Nise – nejspíš týž muž; tím je doloženo, že Carl Heinrich a Catharina měli syna Ignáce."
+        "Závěť Karla z Rache (Hlohov, 4. 10. 1777) jmenuje mezi dětmi Cathariny Barbary roz. Nerlichové „Ignatz von Giller“ v Nise – nejspíš týž muž; tím je doloženo, že Carl Heinrich a Catharina měli syna Ignáce.",
+        "V listopadu 1753, rok po otcově smrti, kmotroval v Siebischau (farnost Jäschgüttel) se slečnou Marií Charlottou von Giller jako „Herr Ignatz (?) von Giller, beyde von Siebischau“; jméno je v zápise zkrácené."
       ],
       "zaznamy": [
         "n_1738_krehlau_ignatius_antonius_giller_kmotr",
+        "n_1753_jaschguettel_giller_charlotta_ignatz_kmotri",
         "n_1736_krehlau_friedrich_ignatius_giller_kmotr",
         "j_1777_hlohov_zavet_rache"
       ],
@@ -10789,23 +10791,23 @@
                             "jmeno": "Ignatius Antonius (Ignác) Giller",
                             "stav": "doc",
                             "vazba": "prob",
-                            "roky": "kmotr v Krehlau 1739; 1777 v Nise; 1784 „ve Slezsku“",
-                            "pozn": "v závěti Karla z Rache 1777 jako „Ignatz von Giller“ v Nise mezi dětmi Cathariny Nerlichové",
+                            "roky": "kmotr v Krehlau 1739 a v Siebischau 1753; 1777 v Nise; 1784 „ve Slezsku“",
+                            "pozn": "v listopadu 1753 „Herr Ignatz (?) von Giller“ ze Siebischau kmotrem v Jäschgüttel; v závěti Karla z Rache 1777 jako „Ignatz von Giller“ v Nise mezi dětmi Cathariny Nerlichové",
                             "profil": "ignatius_antonius_1738"
                           },
                           {
                             "jmeno": "Charlotte, provdaná von Maxel (?)",
-                            "roky": "žila 1777",
+                            "roky": "žila 1753 a 1777",
                             "stav": "doc",
                             "vazba": "doc",
-                            "pozn": "závěť Karla z Rache 1777: „Frau Lieutenantin“, manželka poručíka dragounů pluku Althann; křest neztotožněn"
+                            "pozn": "v listopadu 1753 svobodná „Fräulein Maria Charlotta von Giller“ ze Siebischau kmotrou v Jäschgüttel; závěť Karla z Rache 1777: „Frau Lieutenantin“, manželka poručíka dragounů pluku Althann; křest neztotožněn"
                           },
                           {
                             "jmeno": "Philippine von Giller",
-                            "roky": "žila 1777 ve Vratislavi – † před 1783",
+                            "roky": "žila 1761 a 1777 ve Vratislavi – † před 1783",
                             "stav": "doc",
                             "vazba": "doc",
-                            "pozn": "závěť Rache 1777: svobodná ve Vratislavi; 1783 po ní Maximilián dědil 1 000 tolarů; křest neztotožněn"
+                            "pozn": "1761 „fräul. Philippina v. Gillern von Breslau“ kmotrou v Jäschgüttel (Siebischau); závěť Rache 1777: svobodná ve Vratislavi; 1783 po ní Maximilián dědil 1 000 tolarů; křest neztotožněn"
                           }
                         ],
                         "nase": true,

@@ -10,7 +10,7 @@ Cílem je zjistit, odkud pocházel **Christoph Giller** (* asi 1606, † 17. 4. 
 Pracuješ v Janově prohlížeči (Chrome): **Szukaj w Archiwach** (szukajwarchiwach.gov.pl), **SBC** (sbc.org.pl), **FBC** (fbc.pionier.net.pl), **Google Books**, **MDZ**, **archive.org**, **FamilySearch**.
 
 **Pravidla:**
-- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana. MÍSTO PRO VLOŽENÍ INSTRUKCE
+- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana.
 - **Nic nekupuj, neobjednávej ani neodesílej a nikoho nekontaktuj.**
 - Pracuj jen ručně, **jeden snímek nebo strana po druhé, s pauzou 5–10 vteřin**. Žádné skripty ani JavaScript v prohlížeči. Celé knihy ani celé archivní jednotky nestahuj – čti jen strany, které se týkají Kranstu.
 - **Vypni automatický překlad stránky v Chrome.** Cituj jen originál přečtený z obrazu.

@@ -12,7 +12,7 @@ Maximiliánova rodina sloužila ve Slezsku v okruhu **hrabat Hatzfeldů** (Trach
 Pracuješ v Janově prohlížeči (Chrome): **Digitální badatelna SOA Litoměřice** (digi.soalitomerice.cz) a **FamilySearch**.
 
 **Pravidla:**
-- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana. MÍSTO PRO VLOŽENÍ INSTRUKCE
+- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana.
 - **Nic nekupuj, neobjednávej ani neodesílej a nikoho nekontaktuj.**
 - Pracuj jen ručně, **jeden snímek po druhém, s pauzou 5–10 vteřin**. Žádné skripty ani JavaScript v prohlížeči. Celé knihy nestahuj.
 - **Vypni automatický překlad stránky v Chrome.** Cituj jen originál přečtený z obrazu.

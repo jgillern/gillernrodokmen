@@ -14,7 +14,7 @@ V **rejstříku ženichů farnosti Krnov** (FamilySearch DGS 5398583, snímek 16
 Pracuješ v Janově prohlížeči (Chrome): **Digitální badatelna ZA Opava** (digi.archives.cz), **FamilySearch** a podle rodiště ženicha **matriky online** příslušného archivu.
 
 **Pravidla:**
-- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana. MÍSTO PRO VLOŽENÍ INSTRUKCE
+- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana.
 - **Nic nekupuj, neobjednávej ani neodesílej a nikoho nekontaktuj.**
 - Pracuj jen ručně, **jeden snímek po druhém, s pauzou 5–10 vteřin**. Žádné skripty ani JavaScript v prohlížeči. Celé knihy nestahuj.
 - **Vypni automatický překlad stránky v Chrome.** Cituj jen originál přečtený z obrazu.

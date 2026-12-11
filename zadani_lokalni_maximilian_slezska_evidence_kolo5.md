@@ -22,7 +22,7 @@ Jeho otec **Carl Heinrich von Giller** (* 1687, † 26. 10. 1752) byl od roku 17
 Pracuješ v Janově prohlížeči (Chrome): **FamilySearch**, **ANNO** (anno.onb.ac.at), **Google Books**, **MDZ**, **SBC**, **Szukaj w Archiwach** (szukajwarchiwach.gov.pl), **Kramerius**.
 
 **Pravidla:**
-- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana. MÍSTO PRO VLOŽENÍ INSTRUKCE
+- Když FamilySearch nebo jiný web chce přihlášení, klikni na „Přihlásit přes Google“ a vyber Janův účet. Heslo ani ověřovací kód nikdy nezadávej, o ty požádej Jana.
 - **Nic nekupuj, neobjednávej ani neodesílej a nikoho nekontaktuj.**
 - Pracuj jen ručně, **jednu stránku či snímek po druhém, s pauzou 5–10 vteřin**. Žádné skripty ani JavaScript v prohlížeči. Celé knihy nestahuj.
 - **Vypni automatický překlad stránky v Chrome.** Cituj jen originál přečtený z obrazu.

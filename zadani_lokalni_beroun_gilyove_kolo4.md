@@ -50,7 +50,7 @@ Pracuješ v Janově prohlížeči (Chrome) na dvou webech:
    - Zapiš i jiné křty, kde je kmotrem „Christoph Giller“ nebo kdokoli z Kunčic s tímto jménem.
    - **Pohřby 1657–1680** (od sn. 320): hledej Ursulu, koláře Christopha, Annu a všechny tvary jména. Opiš věk a místo.
    - **Sňatky X/1651–1665:** všechny tvary jména; u každého nálezu otce a svědky.
-4. **Jen pokud zbude čas:** kniha svatebních smluv DGS 5123114 – rejstřík celý (pokud ho kniha má) a smlouvy 1647–1660 snímek po snímku: všechny tvary jména a každá smlouva, kde je svědkem Christoph Giller nebo někdo z Kunčic.
+4. **Kniha svatebních smluv DGS 5123114** – rejstřík celý (pokud ho kniha má) a smlouvy 1647–1660 snímek po snímku: všechny tvary jména a každá smlouva, kde je svědkem Christoph Giller nebo někdo z Kunčic.
 
 ## Výstup
 - Výstup ulož do nového souboru `Beroun_Gilg_kolo4.md`.

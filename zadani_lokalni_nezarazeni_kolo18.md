@@ -65,7 +65,7 @@ Pracuješ v Janově prohlížeči (Chrome) na těchto webech:
    - Rejstřík FamilySearch: Georg Krüger nebo Georg Gillern, narozen 3./4. 4. 1835, Vratislav (Breslau), katolíci i evangelíci, posádková obec i Dvorní církev (Hofkirche).
    - Když najdeš zápis s obrazem, **opiš všechny kmotry** a rodiče. Hledáme kmotry se jménem Gillern, Nerlich, von der Wense, Woyciechowsky nebo Winkler.
    - Zkus i křest Huga (asi 1826–1830) a Paula (asi 1833) ve Vratislavi.
-4. **Jen pokud zbude čas: Maria Amalia (* 1787).** V rejstřících FamilySearch a ve Slezském měsíčníku 1800–1830 (rubrika sňatků) hledej sňatek nebo úmrtí Amalie (Maria Amalia) von Gillern / von Giller. U každého nálezu opiš rodiče a manžela.
+4. **Maria Amalia (* 1787).** V rejstřících FamilySearch a ve Slezském měsíčníku 1800–1830 (rubrika sňatků) hledej sňatek nebo úmrtí Amalie (Maria Amalia) von Gillern / von Giller. U každého nálezu opiš rodiče a manžela.
 
 ## Výstup
 - Výstup ulož do nového souboru `Nezarazeni_kolo18.md`.

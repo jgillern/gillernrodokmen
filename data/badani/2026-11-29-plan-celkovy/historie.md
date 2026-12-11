@@ -1,5 +1,11 @@
 
 
+## T2-36 2. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-36 | **Odkud pocházel Mattheß Güller – „Wenige (?) Kranst (?)“ (sňatek Martina Güllera ve Vielguthu 27. 2. 1635).** Přečíst a ztotožnit místo (GOV, Meyers Gazetteer, Knie, Zimmermann), najít farnost a matriky 1590–1650 (FamilySearch, Metryki, Geneteka, Szukaj w Archiwach), hledat křty Martina (asi 1600–1601) a Christopha (asi 1604–1608), sňatek a pohřeb Matthese. | 2 | otevřená | střední | FamilySearch, GOV, SBC, Google Books, Geneteka, Metryki, Szukaj w Archiwach | Opus | nové 11. 12. 2026 (č. 2500) jako druhá linka tématu 2 místo pozastaveného T2-35; vychází z T2-33, 4. kola. [Zadání 1. kola](../../../zadani_lokalni_wenige_kranst_kolo1.md) |
+
 ## T6-1 19. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

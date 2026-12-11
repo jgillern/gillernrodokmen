@@ -35,6 +35,8 @@ Od 30. 11. večer do 5. 12. pracovali pomocníci (ChatGPT, Antigravity) – den�
 
 **T6-6, 11. kolo (č. 2479–2480):** sňatek Marie Anieli × Kowalski 15. 10. 1878 Radomsko přečten (otec Rudolf, 70 let, bývalý úředník); duplikát úmrtního aktu 1885 se nenačetl. **T6-6 pozastaveno [úsudek, pravidlo 14], neuzavřeno.** Úklid dál běží v T6-1 (17. kolo) a T6-7 (20. kolo).
 
+**T6-7, 20. kolo (č. 2485–2486):** oznámení o sňatku v Breslauer Zeitung 19. 11. 1840 ([výsledek](badani/2026-12-11-rosnochau-joseph-kolo20/README.md)) jmenuje ženicha **Jaroslav v. Czarnetzky**; podepsali jen novomanželé, Charlotte ani Gillernové ne; zeť 1869 je nejspíš v. Czarnetzky, premiérporučík zemské obrany propuštěný 1853 [úsudek]; Charlottiny rodiče dál nedoloženy, odhad „dcera Carla Josepha“ asi 55 %. SBC bylo mimo provoz (nedočteno BZ X/1842, PBl 1830 a 1842). **T6-7 pozastaveno [úsudek, pravidlo 14], neuzavřeno** – obnovit při online obrazu oddavek Groß Karlowitz 1813 nebo nové stopě. Úklid dál běží v T6-1.
+
 **T6-1, 16. kolo (č. 2471–2472):** SBC, Polona a MDZ nešly otevřít, prameny k Dominikovi zůstaly nepřečtené (ne záporné); [17. kolo](../zadani_lokalni_nezarazeni_kolo17.md) (Sonnet) je opakování ve dne. Odhad „syn Carla Josepha“ dál asi 85 %.
 
 **T6-7, 18. kolo (č. 2467–2468):** Charlotte von Woyciechowsky roz. von Gillern † 30. 5. 1869 Kladsko (Schlesische Zeitung 3. 6. 1869; zeť v. Czarnecki, vnučka Paula Hoffmannová); v Jäschgüttelu 1788–1790 se nenarodila; Helena Dorothea (Nisa 1774) je dcera Ernsta Heinricha; odhad „dcera Carla Josepha“ dál asi 55 %; [19. kolo](../zadani_lokalni_rosnochau_joseph_kolo19.md) (Sonnet).

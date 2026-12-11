@@ -12352,5 +12352,17 @@
   ],
   "status": "ok",
   "note": "Fol. 499: Christoph Gillg, kolář, přebírá dům 28. 12. 1650"
+ },
+ "o_1840_simsdorf_czarnetzky_woyciechowska_bz": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "celé oznámení"
  }
 }

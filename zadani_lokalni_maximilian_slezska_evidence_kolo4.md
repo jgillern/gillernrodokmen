@@ -41,7 +41,7 @@ Pracuješ v Janově prohlížeči (Chrome), hlavně na **FamilySearch** (Jan je 
    - Knie, *Alphabetisch-statistisch-topographische Übersicht … Schlesien* (1845), heslo Siebischau.
    - Triest, *Topographisches Handbuch von Oberschlesien* nemá Vratislavsko; zkus místo něj Schlesische Instantien-Notiz nebo *Schlesischer Kalender / Adress-Buch* z let 1755–1785 (oddíl Kreis Breslau, Kreis-Deputirte nebo seznam statků). Hledej, kdy se poprvé objeví „v. Döbschütz auf Siebischau“ a zda je předtím ještě Giller.
    - Zapiš jen stránky, které jsi skutečně přečetl.
-5. **Krehlau, rejstřík FamilySearch 1736–1780:** vyhledej Gillery (Giller, Gillern, Güller, Gieller) ve farnosti Krehlau 1736–1780 pro všechny druhy zápisů. Uveď jen zásahy, které nejsou v seznamu „Už prošlé“ ani v tomto: sňatek Elisabeth V. Gillerin × Noa 1747, sňatek Marie Josephy 1747, pohřeb Eleonory Hedwigis v. Gillerin 1755. U každého zásahu napiš, zda je obraz otevřený.
+5. **Jen pokud zbude čas:** v rejstříku FamilySearch vyhledej Gillery (Giller, Gillern, Güller, Gieller) ve farnosti Krehlau 1736–1780 pro všechny druhy zápisů. Uveď jen zásahy, které nejsou v seznamu „Už prošlé“ ani v tomto: sňatek Elisabeth V. Gillerin × Noa 1747, sňatek Marie Josephy 1747, pohřeb Eleonory Hedwigis v. Gillerin 1755. U každého zásahu napiš, zda je obraz otevřený.
 
 ## Výstup
 - Výstup ulož do nového souboru `Maximilian_slezska_evidence_kolo4.md`.

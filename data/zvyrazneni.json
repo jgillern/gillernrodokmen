@@ -12808,5 +12808,41 @@
   ],
   "status": "ok",
   "note": "Řádek v pravém sloupci."
+ },
+ "z_1793_kamnig_hund_caroline_ofb": {
+  "boxes": [
+   [
+    0.003,
+    0.045,
+    0.793,
+    0.606
+   ]
+  ],
+  "status": "ok",
+  "note": "Jméno, data úmrtí a pohřbu, věk v online výtahu."
+ },
+ "j_1786_schuetzendorf_hund_boitmannsdorf": {
+  "boxes": [
+   [
+    0.811,
+    0.474,
+    0.992,
+    0.586
+   ],
+   [
+    0.01,
+    0.587,
+    0.986,
+    0.898
+   ],
+   [
+    0.009,
+    0.903,
+    0.408,
+    0.982
+   ]
+  ],
+  "status": "ok",
+  "note": "Oznámení o předání léna synovi Hansovi."
  }
 }

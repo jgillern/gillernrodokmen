@@ -4,6 +4,12 @@
 
 
 
+## T6-3, Caroline a rettkauská křtěnka 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-3 | Ověřit nejkratší vazbu z Rettkau, dohledat původ Caroline a evidenci kanovnic v Barschau | 6 | střední | velký | OFB Kamnig, SBC, FamilySearch, GStA | ChatGPT | V tomto kole č. 2630–2636. Opraveno úmrtí na 5. 12. 1793. Soupis potvrzuje věk 56 let a Caroline nazývá i Josephou. Původ z Rettkau je silná hypotéza. Úkol zůstává otevřený. [Doklady a zbylé kroky](../2026-12-11-caroline-rettkau/README.md) |
+
 ## T6-5, úmrtní akty Thekly a Emilie 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

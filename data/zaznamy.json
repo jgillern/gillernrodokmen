@@ -10174,13 +10174,13 @@
  {
   "klic": "z_1793_schuetzendorf_hund_caroline_giller_tisk",
   "druh": "Z",
-  "datum": "5. 11. (?) 1793",
+  "datum": "5. 12. 1793",
   "nazev": "Úmrtí Caroline svobodné paní von Hund rozené svobodné paní von Giller na Schützendorfu u Münsterbergu",
-  "shrnuti": "V kronice úmrtí: „Den 5. des Hrn. Siegfried Freyherr v. Hund auf Schützendorf bey Münsterberg Gemahlin, Caroline, geb. Freyin v. Giller, am bösartigen Gallen und Faulfieber.“ – 5. [listopadu (?)] zemřela Caroline, rozená svobodná paní von Giller, manželka Siegfrieda svobodného pána von Hund na Schützendorfu u Münsterbergu (Ziębice), na zhoubnou žlučovou a hnilobnou horečku.",
-  "strana": "s. 562 (PDF 90)",
+  "shrnuti": "Dne 5. prosince 1793 zemřela Caroline, rozená svobodná paní von Giller, manželka Siegfrieda svobodného pána von Hund na Schützendorfu u Münsterbergu, na zhoubnou žlučovou a hnilobnou horečku.",
+  "strana": "s. 562 (PDF 90), záhlaví prosince s. 561 (PDF 89)",
   "svazek": "tisk_provinzialblaetter_1793_12",
-  "odkaz": "https://sbc.org.pl/dlibra/publication/3561/edition/3302",
-  "pozn": "Měsíc je odvozen ze sešitu (prosincový sešit uvádí úmrtí z listopadu), nadpis měsíce na výřezu není. Věk ani rodiče neuvedeny. Našel pomocník (T6-1, 8. kolo), výřez ověřil Claude."
+  "odkaz": "https://sbc.org.pl/Content/3302/PDF/i4002-1793-12-0001.pdf#page=90",
+  "pozn": "Původní výřez s. 562 ověřen v č. 2296. Měsíc opraven podle záhlaví „Im December“ na předchozí straně. Věk ani rodiče zpráva neuvádí. Schützendorf potvrzuje kamnický výtah z pohřbu a AP Opole 45/159/0."
  },
  {
   "klic": "o_1848_oppeln_wense_luise_gillern_gotha",
@@ -11852,5 +11852,27 @@
   "svazek": "cervenyujezd_06",
   "odkaz": "https://ebadatelna.soapraha.cz/d/3735/11",
   "pozn": "Shoduje se povolání i č. 10 z křtu dcery Františky. Křest Josefa zatím neurčen. Snímek pochází ze SOA Praha. Obrazová příloha neprošla kontrolou zveřejnění v repozitáři. Přímý odkaz vede na archivní snímek."
+ },
+ {
+  "klic": "z_1793_kamnig_hund_caroline_ofb",
+  "druh": "Z",
+  "datum": "5. 12. 1793",
+  "nazev": "Caroline von Hund, v kamnickém soupisu Josepha: úmrtí a pohřeb",
+  "shrnuti": "Ortsfamilienbuch Kamnig uvádí úmrtí 5. 12. 1793 ve Schützendorfu (Wilemowice), katolický pohřeb 7. 12. 1793 v Kamnigu a věk 56 let. Heslo vede tutéž manželku Siegfrieda jako Josephu v křtech dětí a jako Karoline v roce 1793. Úmrtí, manžel, příčina smrti a sídlo se shodují s dobovým oznámením Caroline rozené von Giller.",
+  "strana": "OFB Kamnig, X312312",
+  "svazek": "ofb_kamnig",
+  "odkaz": "https://www.online-ofb.de/famreport.php?ofb=kamnig&ID=X312312&lang=de",
+  "pozn": "Přečten výtah [R]. Originál pohřbu DGS 008023405 je určen pro centrum FamilySearch. U křtu dcery 23/1766 redaktor uvádí také tvar rozená von Hund. Podklad tohoto údaje je třeba ověřit na obraze. Rok 1737 je dopočet, rodiče výtah nezná."
+ },
+ {
+  "klic": "j_1786_schuetzendorf_hund_boitmannsdorf",
+  "druh": "J",
+  "datum": "březen 1786",
+  "nazev": "Siegfried von Hund na Schützendorfu předal léno Boittmannsdorf synovi Hansovi",
+  "shrnuti": "V březnu 1786 kronika oznámila, že baron Siegfried von Hund na Schützendorfu předal svému synovi Hansovi lenní statek Boittmannsdorf v kraji Grottkau. Dobový tisk uvádí otce a syna. Matku Hanse nejmenuje.",
+  "strana": "s. 293 (PDF 93), oddíl Gutsveränderungen",
+  "svazek": "tisk_provinzialblaetter_1786_03",
+  "odkaz": "https://sbc.org.pl/Content/991/PDF/i4002-1786-03-0001.pdf#page=93",
+  "pozn": "Měsíc je datem vydání oznámení. Znění zkontrolováno na obraze. Boittmannsdorf je dnešní Bogdanów."
  }
 ]

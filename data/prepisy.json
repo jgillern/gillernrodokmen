@@ -3772,8 +3772,8 @@
   "cs": "Sňatky. V listopadu [1788]. … 25. v Eisemostu na Hlohovsku pan poručík Friedr. Wilh. v. Giller se slečnou Mar. Theres. v. Klobuczinsky."
  },
  "z_1793_schuetzendorf_hund_caroline_giller_tisk": {
-  "orig": "Den 5. des Hrn. Siegfried Freyherr v. Hund auf Schützendorf bey Münsterberg Gemahlin, Caroline, geb. Freyin v. Giller, am bösartigen Gallen und Faulfieber.",
-  "cs": "5. [zemřela] choť pana Siegfrieda svobodného pána v. Hund na Schützendorfu u Münsterbergu, Caroline, rozená svobodná paní v. Giller, na zhoubnou žlučovou a hnilobnou horečku."
+  "orig": "Im December. [s. 562] Den 5. des Hrn. Siegfried Freyherr v. Hund auf Schützendorf bey Münsterberg Gemahlin, Caroline, geb. Freyin v. Giller, am bösartigen Gallen und Faulfieber.",
+  "cs": "V prosinci. Dne 5. zemřela Caroline, rozená svobodná paní von Giller, manželka Siegfrieda svobodného pána von Hund na Schützendorfu u Münsterbergu, na zhoubnou žlučovou a hnilobnou horečku."
  },
  "o_1848_oppeln_wense_luise_gillern_gotha": {
   "orig": "† Friedrich Georg Ludwig von der Wense, geb. Celle 5. Mai 1779, † Oppeln 19. Aug. 1861, Kgl. preuß. Hptm. a. D.; verm. I) …. 9. Sept. 1800 mit Karoline Hampel …; II) …. mit Marie Bülesfeld (?), geb. Mühlheim a. Rh. …., † Oppeln ….; III) Oppeln …. 1848 mit Luise von Gillern, geb. Nieder-Kempendorf 12. Mai 1796, † Oppeln 5. Aug. 1882 (kath.).",
@@ -4382,5 +4382,13 @@
  "z_1829_cerveny_ujezd_kremen_josef": {
   "orig": "1829. 26 Brzezna, 29 – 10. – Jozef Krzemen Swobodnik a … [katol., muž., 59]. – Na … – zaopatřil a pohrzebal … Waclaw … Administrator …",
   "cs": "Josef Křemen, katolický svobodník z Červeného Újezda č. 10, zemřel 26. března 1829 a byl pohřben 29. března. Úmrtní zápis uvádí 59 let."
+ },
+ "z_1793_kamnig_hund_caroline_ofb": {
+  "orig": "Josepha VON HUND […] auch bekannt als: Karoline von Hundt […] An einem Faulfieber gestorben im Alter von 56 Jahren.",
+  "cs": "Josepha von Hund, známá též jako Karoline von Hundt. Zemřela na hnilobnou horečku ve věku 56 let."
+ },
+ "j_1786_schuetzendorf_hund_boitmannsdorf": {
+  "orig": "Gutsveränderungen. […] Der Hr. Baron Siegfried v. Hund, auf Schützendorf, hat das Lehnsgut Boittmannsdorf im Grottkauischen seinem Hrn. Sohn, Hans Freyh. v. Hund eigenthümlich überlassen.",
+  "cs": "Změny v držbě statků. Pan baron Siegfried von Hund na Schützendorfu přenechal do vlastnictví svému synovi Hansovi, svobodnému pánu von Hund, lenní statek Boittmannsdorf v kraji Grottkau."
  }
 }

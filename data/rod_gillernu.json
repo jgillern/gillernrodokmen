@@ -8866,15 +8866,19 @@
     "caroline_hund_giller": {
       "jmeno": "Caroline von Hund, rozená von Giller",
       "krest": "Caroline",
-      "roky": "† 5. 11. (?) 1793 Schützendorf u Münsterbergu",
+      "roky": "* asi 1737, † 5. 12. 1793 Schützendorf (Wilemowice)",
       "stav": "doc",
-      "vazba": "Manželka Siegfrieda svobodného pána von Hund na Schützendorfu u Münsterbergu (Ziębice). Rodiče nejsou doloženi.",
+      "vazba": "Manželka Carla Siegfrieda svobodného pána von Hundt na Schützendorfu (Wilemowice). Její původ zůstává otevřený.",
       "fakta": [
-        "Zemřela 5. dne měsíce (podle sešitu nejspíš listopadu) 1793 na Schützendorfu u Münsterbergu na zhoubnou žlučovou a hnilobnou horečku. Kronika ji uvádí jako „Caroline, geb. Freyin v. Giller“, choť Siegfrieda svobodného pána von Hund.",
-        "Přehled statků rodu ve Slezsku uvádí Schützendorf (1793); zřejmě právě podle tohoto sňatku."
+        "Zemřela 5. 12. 1793 na Schützendorfu u Münsterbergu na zhoubnou žlučovou a hnilobnou horečku. Dobové oznámení ji uvádí jako rozenou svobodnou paní von Giller. Katalog AP Opole 45/159/0 jmenuje téhož roku na tomto statku Carla Siegfrieda von Hundt.",
+        "Podle katolického soupisu Kamnig byla pohřbena 7. 12. 1793 v Kamnigu a zemřela ve věku 56 let. V křtech dětí od roku 1763 ji soupis vede jako Josephu, v roce 1793 jako Karoline. U dceřina křtu č. 23/1766 redaktor uvádí i čtení rozená von Hund. Obraz křtu čeká na ověření.",
+        "V březnu 1786 tisk zaznamenal, že její manžel Siegfried přenechal synovi Hansovi lenní statek Boittmannsdorf na Grottkavsku. Hansovu matku oznámení nejmenuje.",
+        "[Úsudek] Shoda jmen Josepha a Carolina, rodného příjmení a dopočteného roku narození ukazuje na Marii Josefu Elisabethu Carolinu Antonii, pokřtěnou roku 1737 v Rettkau. Rozhodující bude doklad o rodičích nebo původu nevěsty."
       ],
       "zaznamy": [
-        "z_1793_schuetzendorf_hund_caroline_giller_tisk"
+        "z_1793_schuetzendorf_hund_caroline_giller_tisk",
+        "z_1793_kamnig_hund_caroline_ofb",
+        "j_1786_schuetzendorf_hund_boitmannsdorf"
       ]
     },
     "sophie_zehge_bolkenhain": {
@@ -12218,8 +12222,8 @@
           {
             "jmeno": "Caroline von Hund, rozená von Giller",
             "stav": "doc",
-            "roky": "† 5. 11. (?) 1793 Schützendorf u Münsterbergu",
-            "pozn": "Manželka Siegfrieda svobodného pána von Hund. Rodiče neznámí.",
+            "roky": "* asi 1737, † 5. 12. 1793 Schützendorf (Wilemowice)",
+            "pozn": "Manželka Carla Siegfrieda von Hundt. V kamnickém soupisu také Josepha. [Úsudek] Možná Marie Josefa Carolina pokřtěná roku 1737 v Rettkau.",
             "profil": "caroline_hund_giller"
           },
           {

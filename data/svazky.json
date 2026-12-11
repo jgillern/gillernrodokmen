@@ -3637,7 +3637,7 @@
   "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
   "portal": "Śląska Biblioteka Cyfrowa",
   "svazek": "Schlesische Provinzialblätter, prosinec 1793 (sv. 18, sešit 12)",
-  "popis": "Kronika: úmrtí na s. 562 (PDF 90).",
+  "popis": "Kronika úmrtí. Prosincové záhlaví na s. 561 (PDF 89), úmrtí Caroline na s. 562 (PDF 90).",
   "url": "https://sbc.org.pl/dlibra/publication/3561/edition/3302"
  },
  "gotha_adelige_haeuser_1900": {
@@ -4250,10 +4250,10 @@
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R2MT"
  },
  "ofb_kamnig": {
-  "archiv": "Online-Ortsfamilienbuch Kamnig (Kamienna, kraj Grottkau), Verein für Computergenealogie; zpracováno z katolických matrik Kamnig od 1751",
+  "archiv": "Online-Ortsfamilienbuch Kamnig (Kamiennik, kraj Grottkau), Verein für Computergenealogie. Zpracováno z katolických matrik Kamnig od roku 1751.",
   "portal": "online-ofb.de",
   "svazek": "Rodinná kniha farnosti Kamnig (online), výtah z katolických křtů, oddavek a pohřbů od 1751",
-  "popis": "Výtah, ne snímek matriky; u osoby uvádí číslo zápisu (např. „Kamnig, kath. Taufe 28/1759“). Originální křty 1751–1827: FamilySearch DGS 008023402 (katalog 301729), snímky jen ve FamilySearch Center.",
+  "popis": "Výtah z katolických matrik. U některých osob uvádí číslo zápisu. FamilySearch, katalog 301729: křty 1751–1827 DGS 008023402, oddavky 1751–1836 DGS 008023404 a pohřby 1751–1870 DGS 008023405 jsou přístupné v centru FamilySearch.",
   "url": "https://www.online-ofb.de/kamnig/"
  },
  "za_opava_krnov_desky_947": {
@@ -4381,5 +4381,12 @@
   "svazek": "Červený Újezd 06, Z 1784–1841",
   "popis": "Kniha zemřelých po obcích. Červený Újezd fol. 1–14. S. 5 = sn. 5, s. 6 = sn. 6, s. 15 = sn. 10, s. 17 = sn. 11. Jmenný rejstřík je kniha 10.",
   "url": "https://ebadatelna.soapraha.cz/d/3735/1"
+ },
+ "tisk_provinzialblaetter_1786_03": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, březen 1786 (sv. 3, sešit 3)",
+  "popis": "Kronika, změny v držbě statků na s. 293 (PDF 93).",
+  "url": "https://sbc.org.pl/Content/991/PDF/i4002-1786-03-0001.pdf"
  }
 }

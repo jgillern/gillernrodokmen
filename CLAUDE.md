@@ -7,6 +7,7 @@ Tohle je projekt rodokmenu vedený skillem **rodokmen**. Na začátku každé ko
 4. Síť na weby archivů jen přes brzdu `tools/slusne.py` (vlastní skripty, curl), i v zadání pomocníků – viz skill, „Šetrně k archivům“.
    **Výjimka (výslovně povolil Jan 19. 11. 2026, bez časového omezení, chce maximální autonomii):** když nástroj `rodokmen`/`slusne.py` web archivu blokuje, ale Claude ho technicky umí číst, smí k němu přistupovat i mimo nástroj – jako „Claude-User“, pomalu a po jednotlivých stránkách (aspoň 5–10 s mezi stránkami, nic souběžně, žádné stahování celých knih). Soubor pravidel webu (`robots.txt`) smí číst vždy.
 5. Co by šlo ve skillu zlepšit (chyby nástrojů, nové archivy, nápady), zapisuj do `poznamky_pro_skill.md` – viz skill, sekce „Poznámky pro správce skillu“.
+6. Pokud se na nějakém webu objeví ověření proti robotům (např. zaškrtávátko nebo obrázková úloha), zkus to nejdřív vyřešit sám a Jana o vyřešení požádej až jako poslední instanci.
 
 ## Pokyn Jana pro výzkum Gillernů od 27. 11. 2026
 

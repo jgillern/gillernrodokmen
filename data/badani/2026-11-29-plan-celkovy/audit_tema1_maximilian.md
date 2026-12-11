@@ -935,3 +935,11 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **Druhá evidence filmů (č. 2577).** Saský soupis StA-L 21962 potvrzuje D 0413 (1721–1756) a datuje D 0416 do 1720.
 
 [Výsledek](../2026-12-11-dlazkovice-jaschguettel-hatzfeld/README.md)
+
+### Doplněk 11. 12. 2026 (č. 2598–2607)
+
+- **Vratislavský dóm D 137 (č. 2598–2599).** S. 310 vlevo, DGS 8244689 sn. 162, nově celá ve čteném detailu 29. 1. – 8. 2. 1747. S. 311 vpravo, DGS 8244688 sn. 161, nově zobrazen pokračující únor. Antonius Josephus Ernestus z 30. 1. má otce Antona, malíře za dómem, a matku Johannu. Únorový Antonius Josephus je Wincklerovo dvojče. Oba mají v zápise uvedeného odlišného otce.
+- **Jäschgüttel D 413 (č. 2600–2603).** DGS 8244978 sn. 276–289, s. 271–284 vpravo, prohlédnuty bez shody v čitelných jménech. Zbylé neostré části podle tabulky. Levá s. 278 dokládá předěl ledna a února 1747. Na s. 277 vpravo doklad z 7. 1. o křtu v modlitebně v Herrmannsdorfu, další odkazy s. 279 a 283. Současný soupis evangelických knih Herrmannsdorfu u Vratislavi má 1842–1849. Pro katolický výzkum vymezená filiální kniha Groß Schottgau D 1074-1 až 3, zatím nečtená.
+- **Hatzfeld a Litoměřice (č. 2604–2607).** AP Wrocław 82/145/0/7/6490 a 6492 jsou Taborův chronologický soupis spisů a rejstřík osob i statků. Seitzův personální a věcný repertář je 82/145/0/7/6493. Bez snímků. Friedhoff vymezuje trachenberské místní spisy Dlažkovic na léta 1727–1735. Bouchalova dlažkovická pamětnice má jako kandidátní úložiště Sbírku pamětnic. Ve složkách Archivu far I se zachovaly staré písemnosti jiných farností. U NAD 872 ověřeny typy knih, pro roky 1733 a 1738 konkrétní kniha nedohledána. Originály obou dopisů otevřené, Kloftův jmenný rejstřík při pokusu nedostupný.
+
+[Výsledek](../2026-12-11-domske-krty-a-hatzfeldovy-rejstriky/README.md)

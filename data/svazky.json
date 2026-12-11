@@ -4262,5 +4262,19 @@
   "svazek": "Zemské desky knížectví krnovského 1581–1619, sign. 3, inv. č. 947",
   "popis": "Česky psané vklady. Snímek 30 je fol. 22v–23r, 31 je fol. 23v–24r a 32 je fol. 24v–25r. Vklady Žopov jsou na fol. 23r–24r a na 24v začíná vklad Poruby.",
   "url": "https://digi.archives.cz/da/entityDetail/F834CB6A83A611E187A40025649FEBC7"
+ },
+ "ap_opole_brzeg_ev_taufbuch_1594_1614": {
+  "archiv": "Archiwum Państwowe w Opolu, Parafia Ewangelicka w Brzegu, 45/1237/0/1/1",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Brzeg (Brieg), evangelická matrika křtů 1594–1614",
+  "popis": "913 snímků jednotlivých stran. Snímek 521 = fol. 261r. FamilySearch DGS 007998048 (film 879599) obsahuje tento svazek a křty 1626–1635.",
+  "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/4923484"
+ },
+ "fs_neumarkt_kat_n_1612_1642": {
+  "archiv": "FamilySearch, kopie katolické matriky Neumarkt (Środa Śląska), mikrofilm 1194220",
+  "portal": "FamilySearch",
+  "svazek": "Neumarkt, Taufen 1612–1642, DGS 007993584",
+  "popis": "Katalog č. 319117. Film obsahuje 283 snímků. Na sn. 194 je štítek AS 1983; vpravo zápis č. 71 ze 14. 8. 1620.",
+  "url": "https://www.familysearch.org/pl/search/catalog/319117"
  }
 }

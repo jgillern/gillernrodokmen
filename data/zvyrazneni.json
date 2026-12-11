@@ -12616,5 +12616,65 @@
   ],
   "status": "ok",
   "note": "Heslo OFB, jméno, rodiče, data narození a křtu a označení pramene."
+ },
+ "n_1598_brzeg_geller_johannes": {
+  "boxes": [
+   [
+    0.055,
+    0.065,
+    0.94,
+    0.81
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1601_brzeg_giller_barbara": {
+  "boxes": [
+   [
+    0.065,
+    0.015,
+    0.95,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1603_brzeg_giller_jacobus": {
+  "boxes": [
+   [
+    0.045,
+    0.025,
+    0.88,
+    0.915
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1606_brzeg_giller_mattheus": {
+  "boxes": [
+   [
+    0.008,
+    0.07,
+    0.961,
+    0.947
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1620_neumarkt_geller_christoph": {
+  "boxes": [
+   [
+    0.018,
+    0.06,
+    0.94,
+    0.955
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

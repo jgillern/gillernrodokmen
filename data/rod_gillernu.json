@@ -1193,6 +1193,50 @@
     }
   ],
   "profily": {
+    "martin_giller_brzeg_1598": {
+     "jmeno": "Martin Geller / Giller z Brzegu",
+     "krest": "Marten / Martinus",
+     "roky": "doložen 1598–1606 v Brzegu",
+     "stav": "doc",
+     "vazba": "Pivovarník v Brzegu, otec čtyř doložených dětí. Příbuzenství s kunčickým Christophem zůstává otevřené.",
+     "fakta": [
+      "V Brzegu měl s Margaretou čtyři doložené děti. Johannes byl pokřtěn 3. 1. 1598, Barbara 23. 11. 1601, Jacobus v červenci 1603 a Mattheus 3. 1. 1606.",
+      "Při křtu Johannese je otec „Marten Geller ein breuer“ a u Barbary „Martinus Giller ein breuer“, tedy pivovarník. Křty Jakuba a Matthese jej uvádějí jako pivovarského tovaryše.",
+      "Mezi kmotry se opakují lidé z rodiny pekařů Drischelových, koželuh Georg Seidel a rodina městského mlynáře Adama Springera."
+     ],
+     "zdroje": [
+      {
+       "nazev": "AP Opole, Parafia Ewangelicka w Brzegu, 45/1237/0/1/1, sn. 182, 314, 398 a 521",
+       "odkaz": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/4923484"
+      }
+     ],
+     "zaznamy": [
+      "n_1598_brzeg_geller_johannes",
+      "n_1601_brzeg_giller_barbara",
+      "n_1603_brzeg_giller_jacobus",
+      "n_1606_brzeg_giller_mattheus"
+     ]
+    },
+    "christoph_geller_neumarkt_1620": {
+     "jmeno": "Christoph Geller ze Středy Slezské",
+     "krest": "Christoph",
+     "roky": "křest 14. 8. 1620",
+     "stav": "doc",
+     "vazba": "Syn Christofa Gellera. Jeho případná totožnost s kunčickým rychtářem zůstává otevřená.",
+     "fakta": [
+      "Pokřtěn 14. 8. 1620 ve Středě Slezské (Neumarkt) jako Christoph, syn Christofa Gellera.",
+      "Řádek o povolání otce je nejistý a může označovat přepravce pivních sudů (Bierschröter)."
+     ],
+     "zdroje": [
+      {
+       "nazev": "FamilySearch, Neumarkt, DGS 007993584, sn. 194, zápis 71",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RCC?view=explore"
+      }
+     ],
+     "zaznamy": [
+      "n_1620_neumarkt_geller_christoph"
+     ]
+    },
     "johann_joseph_constantin_giller_trachenberg": {
      "jmeno": "Johann Joseph Constantin Giller z Trachenbergu",
      "krest": "Johann Joseph Constantin",
@@ -11708,6 +11752,28 @@
                 "profil": "maryna_lilienfeld_1588"
               }
             ]
+          }
+        ],
+        "mimo": true
+      },
+      {
+        "nadpis": "Zatím nezařazení – Brzeg a Středa Slezská, 1598–1620",
+        "text": "Doložené rodiny Gillera a Gellera ve dvou slezských městech na přelomu 16. a 17. století. Jejich vztah ke kunčickému rychtáři zůstává otevřený.",
+        "uzly": [
+          {
+            "jmeno": "Martin Geller / Giller z Brzegu",
+            "roky": "doložen 1598–1606",
+            "stav": "doc",
+            "manzel": "Margareta",
+            "pozn": "Pivovarník, otec Johannese, Barbary, Jakuba a Matthese.",
+            "profil": "martin_giller_brzeg_1598"
+          },
+          {
+            "jmeno": "Christoph Geller ze Středy Slezské",
+            "roky": "křest 14. 8. 1620",
+            "stav": "doc",
+            "pozn": "Syn Christofa Gellera.",
+            "profil": "christoph_geller_neumarkt_1620"
           }
         ],
         "mimo": true

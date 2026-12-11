@@ -787,3 +787,10 @@ U Raczeka na obraze s. 81 ověřena spojitost Bedřicha z Lambsdorfu, dědičné
 ### Doplněk 11. 12. 2026 (č. 2526–2527)
 
 Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečného Gillera. Staré Město u Uherského Hradiště, sign. 12051 sn. 30–35 (konec 1630–únor 1632) a 42 bez bezpečné shody. ZA Opava inv. 947 sn. 30–32, dva vklady Žopov v roce 1619. Lichnovský → Bedřich Čamr a Zuzana Adelsbachová → Bedřich Cetrys. Na fol. 24v už vklad Poruby. Příbuzenství s Christophem zůstává otevřené. [Výsledek](../2026-12-11-zopovy-krnovske-desky/README.md)
+
+### Doplněk 11. 12. 2026 (č. 2539–2544)
+
+- **Brzeg (T2-37).** FS DGS 007998048 podle filmu a originálního místa, 22 výsledků na Giller a čtyři na otce Mart* G?ller. Originál AP Opole 45/1237/0/1/1, sn. 182, 314, 398 a 521. Čtyři děti Martina a Margarety 1598–1606. Otec pivovarník/tovaryš, doložena varianta Geller. Záběr eviduje vybrané křty, ne celou knihu.
+- **Neumarkt (T2-37).** [S] DGS 007993584 sn. 194, č. 71, Christoph Geller 14. 8. 1620 s otcem Christofem. Veřejný film 1612–1642 je jiný než zamčené filmy z T2-33. Neztotožněno s rychtářem.
+- **Laskowitz (T2-36).** Ehrhardt 1782, s. 216–217, pozn. (g), rok 1587 patří knize epištol a evangelií. Wackwitz 1919, s. 3, 61 a 94, farní knihy od 1646 a účty 1646–1648. S. 30–31 dokládají typ povolení k odchodu z poddanství. Katalogy dnešních fondů a cechovní možnosti Brzegu jsou evidované ve výstupu.
+- [Výsledek](../2026-12-11-puvod-christopha-brzeg-neumarkt/README.md)

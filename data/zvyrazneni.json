@@ -12940,5 +12940,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1818_mezno_doubek_papouskova": {
+  "boxes": [
+   [
+    0.012,
+    0.724,
+    0.992,
+    0.942
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1760_cerveny_ujezd_kyzkova_katerina": {
+  "boxes": [
+   [
+    0.005,
+    0.019,
+    0.995,
+    0.927
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

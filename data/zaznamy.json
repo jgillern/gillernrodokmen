@@ -11774,7 +11774,7 @@
   "strana": "Mirovice 11, s. 150, sn. 138, první řádek oddílu Nerestce orlického panství",
   "svazek": "mirovice_11",
   "odkaz": "https://digi.ceskearchivy.cz/5614/138",
-  "pozn": "Jména rodičů a vazbu potvrzují vlastní křty obou dětí. Znění jména prvního manžela zůstává nejisté. V kolonce domu jsou dvě čísla (2 a 6). Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
+  "pozn": "Jména rodičů a vazbu potvrzují vlastní křty obou dětí. V opětovném čtení je jméno prvního manžela patrně „Hansowy Hanzlikowy“. Vlastní oddavky a pohřeb tohoto Jana Hanzlíka zatím nejsou ztotožněné. V kolonce domu jsou dvě čísla (2 a 6). Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
  },
  {
   "klic": "n_1811_cerveny_ujezd_kremenova_frantiska",
@@ -11962,5 +11962,38 @@
   "svazek": "fs_neumarkt_kat_n_1612_1642",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RTH",
   "pozn": "Příjmení Galler je v obraze čitelné. Čtení hodnosti, jména prvního kmotra a dvou dalších příjmení má výhradu. Zápis neuvádí pluk ani příbuzenskou vazbu ke kunčickému Christophovi. Výřez je pořízen ze zvětšeného veřejně přístupného snímku."
+ },
+ {
+  "klic": "n_1781_horni_nerestce_hanzlik_vaclav",
+  "druh": "N",
+  "datum": "21. 8. 1781",
+  "nazev": "Křest Václava Hanzlíka, Horní Nerestce č. 2",
+  "shrnuti": "Václav je zapsán jako syn sedláka Šimona Hanzlíka a Mariany. Rodiče byli poddaní orlického panství, dům č. 2 je v orlické části Nerestec. Otec i číslo domu odpovídají Václavovým oddavkám roku 1807.",
+  "strana": "Mirovice 4, s. 475, sn. 247, druhý řádek vpravo",
+  "svazek": "mirovice_4_n",
+  "odkaz": "https://digi.ceskearchivy.cz/5607/247",
+  "pozn": "Den 21. srpna upřesňuje rejstřík Mirovice 21, sn. 24. Křest je v oddílu srpna. V oddavkách je uvedeno 25 let, podle křtu 26. Podmínky DigiArchivu SOA Třeboň omezují další zveřejňování obrazů. K dispozici je přepis a přímý odkaz na archivní snímek."
+ },
+ {
+  "klic": "o_1818_mezno_doubek_papouskova",
+  "druh": "O",
+  "datum": "13. 1. 1818",
+  "nazev": "Oddavky Františka Doubka a Anny Papouškové (?), Mezno č. 4",
+  "shrnuti": "Devětadvacetiletý František Doubek, syn sedláka Jana Doubka z obce zapsané asi jako „Ginticz“ č. 14, se oženil s devětadvacetiletou Annou, dcerou zesnulého Jana Papouška (?), chalupníka v Mezně č. 4. Jména snoubenců i číslo domu se shodují s křtem jejich syna Matěje z roku 1819.",
+  "strana": "Střezimíř 10, s. 33, sn. 34, čtvrtý řádek",
+  "svazek": "strezimir_10_o",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12586/34",
+  "pozn": "Určení obce ženichova otce zůstává otevřené. U nevěsty a jejího otce stojí Mezno č. 4. Výřez je pořízen z archivního prohlížeče v dostupném rozlišení."
+ },
+ {
+  "klic": "n_1760_cerveny_ujezd_kyzkova_katerina",
+  "druh": "N",
+  "datum": "27. 7. 1760",
+  "nazev": "Křest Kateřiny Kýžkové (?), Červený Újezd",
+  "shrnuti": "Kateřina se narodila a byla pokřtěna 27. července 1760. Je manželskou dcerou Pavla Kýžky (?) a jeho ženy Alžběty, svobodníků z Červeného Újezda. Jména i postavení rodičů se shodují s křtem Doroty roku 1768. Oddavky rodičů lze hledat před červencem 1760.",
+  "strana": "Červený Újezd 01, fol. 4v, sn. 7, druhý červencový zápis vlevo",
+  "svazek": "cervenyujezd_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3730/7",
+  "pozn": "V matrice stojí „Pauli Kyzka“. Zápis neuvádí číslo domu. Výřez je pořízen z archivního prohlížeče v dostupném rozlišení."
  }
 ]

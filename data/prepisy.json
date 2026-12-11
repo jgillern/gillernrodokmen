@@ -4352,8 +4352,8 @@
   "cs": "Dne 17. února 1811 je v Horních Nerestcích č. 5 zapsán Matěj Hanzlík, syn sedláka Václava Hanzlíka a Marianny, dcery zesnulého Šimona Pádla (?), sedláka z Rakovic. Mezi kmotry byl rakovický sedlák."
  },
  "o_1807_horni_nerestce_hanzlik_padlova": {
-  "orig": "[Neresstce Worlická] 1807, Decembr. 1. – [2, 6] – Wenczel (?) Hanzlik Syn Ssimona Hanzlika z Nerestecz. … copul. – [katol., 25 let, svob.] – [škrtnuto: Maria … dcera † Ssimona Padli (?) z Rakowic Sedlaka] – Maria Wdowa po † Hansowy (?) … – [katol., vdova] – Pawel … Chalupnik z Let … Johan …",
-  "cs": "Dne 1. prosince 1807 se v Horních Nerestcích oženil svobodný pětadvacetiletý Václav Hanzlík, syn Šimona Hanzlíka z Nerestec. U Marie je nejdřív uvedeno, že je dcerou zesnulého Šimona z Rakovic. Tato část je přeškrtnuta a nevěsta je uvedena jako vdova. Mezi svědky byl chalupník Pavel z Let."
+  "orig": "[Neresstce Worlická] 1807, Decembr. 1. – [2, 6] – Wenczel (?) Hanzlik Syn Ssimona Hanzlika z Nerestecz. … copul. – [katol., 25 let, svob.] – [škrtnuto: Maria … dcera † Ssimona Padli (?) z Rakowic Sedlaka] – Maria Wdowa po † Hansowy Hanzlikowy (?) – [katol., vdova] – Pawel … Chalupnik z Let … Johan …",
+  "cs": "Dne 1. prosince 1807 se v Horních Nerestcích oženil svobodný pětadvacetiletý Václav Hanzlík, syn Šimona Hanzlíka z Nerestec. U Marie je nejdřív uvedeno, že je dcerou zesnulého Šimona z Rakovic. Tato část je přeškrtnuta a nevěsta je uvedena jako vdova patrně po Janu Hanzlíkovi. Mezi svědky byl chalupník Pavel z Let."
  },
  "n_1811_cerveny_ujezd_kremenova_frantiska": {
   "orig": "[Czerweneg Augezd] 1811, 15 May – 10. – Frantisska. Baptisavi Jos: Novotny Cap. Loci. [katol., žen., manž.] – Jozef Krzemen … Swobodnik. – Dorota rozena Kyzkowa (?) z Augezda N. 10, oba swobodni. – Martin … Sedlak z … Barbara … Swobodnice … Baba Magdalena … z Augezda. Waclaw …",
@@ -4422,5 +4422,17 @@
  "n_1639_neumarkt_galler_ferdinandus": {
   "orig": "27 Marty. / Pr. Michael galler Capiten (?) Leÿten[ant] (?) / Inf. Ferdinandus. / T. H. Ferdinand … Hauptm[ann] (?) / H. Fridrich Krauße (?) Senator / Fr. Martha Fÿschin (?).",
   "cs": "Dne 27. března. Otec Michael Galler, snad kapitán-poručík. Dítě Ferdinand. Kmotři pan Ferdinand s nejistě čitelným příjmením, zřejmě hejtman, pan Bedřich Krause (?), radní, a paní Marta Fischová (?)."
+ },
+ "n_1781_horni_nerestce_hanzlik_vaclav": {
+  "orig": "[Augustus, 21 podle rejstříku.] P. Mathias Blahota Capell. — Wenceslaus. — Simon Hanz:lik rusticus, Mariana M[ater]. Subditi Dominio Worlicensi. — Levans Paulus … rusticus in Rakowiz, Adalbertus Schebek (?), Magdalena … — Cath. — Ex Worlicensibus Neresstecz, 2.",
+  "cs": "Dne 21. srpna 1781 je zapsán křest Václava, číslo domu 2 v Nerestcích na orlickém panství. Křtil kaplan Matěj Blahota. Otec Šimon Hanzlík byl sedlák, matka se jmenovala Mariana, oba byli poddaní orlického panství. Dítě nesl ke křtu Pavel …, rolník v Rakovicích. Dále jsou uvedeni Vojtěch Šebek (?) a Magdalena … Katolický křest."
+ },
+ "o_1818_mezno_doubek_papouskova": {
+  "orig": "[Wes Mezno, pag. 33.] 1818, 13 Januar. — 4. — Franz Daubek …, Syn Janowi Daubek Sedlaka z Ginticz (?) N. 14. [Katol., 29, svobodný.] — Anna Papau… dcera po † Janowi Papau… Chal. z Meyna N. 4. [Katol., 29, svobodná.] Copulavi Joannes Polz. — [Svědkové] Martin …, Sedlak, Waclaw Kobel (?), Sedlak, Franz …",
+  "cs": "Dne 13. ledna 1818 se v Mezně č. 4 oženil František Doubek, syn sedláka Jana Doubka z obce čtené asi jako Ginticz, dům č. 14. Nevěsta Anna byla dcerou zesnulého Jana Papouška (?), chalupníka z Mezna č. 4. Oběma snoubencům bylo 29 let, byli katolíci a svobodní. Oddal Jan Polz. Mezi svědky byli sedláci Martin … a Václav Kobel (?) a František …"
+ },
+ "n_1760_cerveny_ujezd_kyzkova_katerina": {
+  "orig": "[A° 1760, Rubro Augeda.] Die 27 Mensis Julij in Ecclesia Filiali Rubro Augeda S. Matthæi Evangelistæ a me Presbytero Bernardo Holle ejusdem Ecclesiæ Curato Baptizata e[st] Catharina filia legitima Pauli Kyzka et uxoris ejus Elisabethæ parentum ex Rubro Augeda Libertinorum. Nata e[st] eodem die. Levans ejus fuit Anna Wolffinkowa (?) ex Nahlitz (?). Testes fuere Magdalena Hrubantowa Rzikow et Martinus Lauda Iescheticz (?).",
+  "cs": "Dne 27. července 1760 pokřtil Bernard Holle, správce filiálního kostela sv. Matěje v Červeném Újezdě, Kateřinu, manželskou dceru Pavla Kýžky (?) a jeho ženy Alžběty, svobodníků z Červeného Újezda. Kateřina se narodila téhož dne. Ke křtu ji nesla Anna Wolffinková (?) z obce čtené jako Nahlitz (?). Svědčili Magdalena Hrubantová z Říkova a Martin Lauda z Ješetic (?)."
  }
 }

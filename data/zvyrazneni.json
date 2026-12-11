@@ -12232,5 +12232,17 @@
   ],
   "status": "ok",
   "note": "Úmrtní oznámení Charl. v. Woyciechowsky geb. Freiin von Gillern"
+ },
+ "z_1692_stron_giller_martin": {
+  "boxes": [
+   [
+    0.01,
+    0.55,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": "Pohřeb Martina Gillera, podruha, 91 let, 1692"
  }
 }

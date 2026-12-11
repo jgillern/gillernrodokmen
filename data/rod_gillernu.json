@@ -3056,7 +3056,8 @@
         "V květnu 1801 prodal „Joseph svobodný pán von Gillern“ statek Nieder-Kunzendorf královskému urbariálnímu komisaři Johannu Gläserovi za 37 000 tolarů a 1 000 tolarů klíčného. [úsudek] Jde o Carla Josepha, který statek koupil roku 1796.",
         "Měsíční seznam zemřelých za říjen 1791 uvádí bez dne „slečnu Hedwig von Giller z rodu Krehlau“, 61 let, zemřelou v Polnisch Gandau na žlučovou horečku. Rodiče neuvádí. Syn Maria Carl Anton zemřel v Polnisch Gandau 17. 10. 1793 ve věku 9 měsíců.",
         "Zimmermannův popis Slezska (1784) uvádí, že Dolní Kunzendorf (Nieder-Kunzendorf) v knížectví Münsterberg měl dva panské dvory, z nichž jeden se jmenoval Löwengut, 7 sedláků, 19 zahradníků, 3 domkáře a 192 obyvatel. Luteráni odtud patřili k evangelickému kostelu v Münsterbergu; obyvatelstvo bylo smíšené, katolickou faru pro Kunzendorf popis neuvádí.",
-        "Roku 1836 byl „der Carl Joseph von Gillern“ předvolán jako věřitel zapsaný v pozemkové knize rytířského statku Horní Marklowice v Rybnickém kraji, který kolem 1818–1830 držel Joseph baron von Gillern; pobyt věřitele byl soudu neznámý."
+        "Roku 1836 byl „der Carl Joseph von Gillern“ předvolán jako věřitel zapsaný v pozemkové knize rytířského statku Horní Marklowice v Rybnickém kraji, který kolem 1818–1830 držel Joseph baron von Gillern; pobyt věřitele byl soudu neznámý.",
+        "Dne 30. 10. 1752 byl v katolické farnosti Jäschgüttel, kam patřilo i Carlovo pozdější sídlo Polnisch Gandau, pohřben Carl Heinrich von Giller, pán na Siebischau, Maximiliánův otec. [úsudek] Krehlavští Gillernové tedy měli k této farnosti vazbu už 36 let před Carlovou koupí Polnisch Gandau; spolu se sňatkem s Nerlichovou to podporuje Carlův původ z této větve, ale přímý doklad to není."
       ],
       "vztahy": [
         {
@@ -3152,7 +3153,8 @@
         "j_1801_pbl_nieder_kunzendorf_gillern_prodej",
         "z_1791_gandau_giller_hedwig_pbl",
         "j_1836_oppeln_ober_marklowitz_carl_joseph_gillern_veritel",
-        "n_1774_neisse_gillern_helena_dorothea"
+        "n_1774_neisse_gillern_helena_dorothea",
+        "z_1752_jaschguettel_giller_carl_heinrich_pohreb"
       ]
     },
     "maria_ernestina_giller_1788": {
@@ -7642,7 +7644,8 @@
         "Jmenný rejstřík oddavek uvádí u sňatku Carla Friedricha Wilhelma von Gillern s Friederike von Koenig (Vratislav 15. 10. 1817) otce ženicha Friedricha Wilhelma von Gillern; oddací zápis z roku 1833/1834 dává ženichovi rodiště Hlohov a věk 40 let. [úsudek] Carl Friedrich Wilhelm je tím jeho synem asi na 95 %; vnučkou je pak Agnes von Hollink (* 1820).",
         "V říjnu 1798 uvádí slezský měsíčník v oddílu změn ve vojenském stavu, že „kapitán pan von Gillern od pluku hraběte Wartenslebena“ byl dán do penze se 300 tolary ročně. [úsudek] Jde o lehnického kapitána, manžela Mariany rozené von Rochow (pluk Wartensleben 1798), kterého ročenka 1799 vede jako penzionovaného majora.",
         "Jmenný rejstřík lehnické posádkové matriky uvádí 13. 5. 1792 sňatek Friedricha Wilhelma Gillera s nevěstou von Rochow (křestní jméno zkráceno „Willhelm.“), jejímž otcem byl Ernst Ludwig Rochow. [úsudek] Jde o sňatek s Marianou rozenou von Rochow, matkou dětí z let 1793–1798; první dítě se narodilo v červnu 1793.",
-        "[úsudek] Rodina dávala děti křtít katolicky: dcera Henriette 1794 je v plukovním rejstříku označena „cathol.“ a pohřbena katolickou městskou farností v Hlohově, syn Carl je ve školní matrice katolík. Katolické vyznání tak lehnickou rodinu od katolického Carla Josepha neodlišuje."
+        "[úsudek] Rodina dávala děti křtít katolicky: dcera Henriette 1794 je v plukovním rejstříku označena „cathol.“ a pohřbena katolickou městskou farností v Hlohově, syn Carl je ve školní matrice katolík. Katolické vyznání tak lehnickou rodinu od katolického Carla Josepha neodlišuje.",
+        "Dcera Heinrietta Louisa Amalia byla 22. 7. 1794 pokřtěna i v katolické městské farnosti sv. Mikuláše v Hlohově (narozena 21. 7. v půl páté ráno); matka zde „Anna Mariana von Güllern gebohrne von Rochow“. Kmotry byli hlohovští měšťané (vdova Rittlerová, vdova Dittrichová, punčochář Frantz Zweigelt), stejně jako u syna roku 1793; příbuzní mezi nimi nejsou."
       ],
       "zaznamy": [
         "j_1795_liegnitz_gillern_kapitan_43_pluk",
@@ -7662,7 +7665,8 @@
         "o_1834_breslau_garnison_gillern_grumbkow",
         "j_1798_pbl_gillern_kapitan_wartensleben_penze",
         "n_1794_glogau_ir37_giller_henriette_krest",
-        "z_1794_glogau_giller_henrietta_pohreb"
+        "z_1794_glogau_giller_henrietta_pohreb",
+        "n_1794_glogau_kat_giller_henriette_krest"
       ]
     },
     "mariane_rochow_liegnitz": {

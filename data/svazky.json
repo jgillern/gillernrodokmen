@@ -3732,11 +3732,11 @@
   "url": "https://metryki.genealodzy.pl/index.php?op=pg&id=1020&sy=1883d&kt=1"
  },
  "fs_glogau_n_1790_1795": {
-  "archiv": "Hlohov (Glogau), křty 1790–1795",
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu, katolická městská farnost sv. Mikuláše Hlohov (Glogau), kniha D 234",
   "portal": "FamilySearch",
-  "svazek": "Glogau, Taufen 1790–1795, DGS 007993896 (540 snímků)",
-  "popis": "Snímek 438 se zápisem z 30. 6. 1793 je volně čitelný (6. 12. 2026). Záhlaví strany „D234“. Kniha garnizonní (vrchní kaplan); vyznání knihy z katalogu neověřeno.",
-  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-XPD5"
+  "svazek": "Hlohov, katolická městská farnost sv. Mikuláše – křty 1790–1795 (D 234), DGS 007993896 (540 snímků)",
+  "popis": "Kniha městské farnosti, zápisy podepisuje vrchní kaplan Caspar Weinert. Sn. 438 = křest 30. 6. 1793 (Carl Friedrich Wilhelm von Gillern), sn. 482–483 = křest 22. 7. 1794 (Henriette). Celá kniha 1790–1795 prošla pomocníkem v T6-5, 10. kole; jiní Gillernové v ní nejsou.",
+  "url": "https://www.familysearch.org/search/film/007993896?i=481"
  },
  "stammliste_preussen_1787_slub": {
   "archiv": "SLUB Dresden, VD18 90157435",
@@ -4171,5 +4171,12 @@
   "svazek": "Stronn (Stroń), evangelická matrika 1654–1700 (křty, sňatky, pohřby), DGS 102649652",
   "popis": "Křty sn. 40–92, sňatky sn. 11–23, pohřby sn. 190–213 (s. 466–515). Pohřby od dubna 1697 do roku 1700 v knize chybí.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8P-57MJ?i=207&cc=3015626"
+ },
+ "jaschguettel_z_1724_1784": {
+  "archiv": "Archiwum Archidiecezjalne we Wrocławiu, katolická farnost Jäschgüttel (Jaszkotle, dnes Ślęza), kraj Breslau, kniha D 417",
+  "portal": "FamilySearch",
+  "svazek": "Jäschgüttel (Jaszkotle), katolická kniha zemřelých 1724–1784, DGS 8244982 (542 snímků)",
+  "popis": "Volně otevřený film (katalog FS koha:2138). Sn. 92 = dvojstrana, vpravo pag. 86 (X–XII/1752); sn. 89 = pag. 83 s nadpisem „Anno 1752“; sn. 359 = pag. 86 vlevo (VII–X/1752); sn. 360 = pag. 87 vlevo („Anno 1753“). Ke farnosti patřily Siebischau i Polnisch Gandau.",
+  "url": "https://www.familysearch.org/search/film/008244982?cat=2138&i=91"
  }
 }

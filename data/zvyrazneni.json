@@ -12244,5 +12244,29 @@
   ],
   "status": "ok",
   "note": "Pohřeb Martina Gillera, podruha, 91 let, 1692"
+ },
+ "z_1752_jaschguettel_giller_carl_heinrich_pohreb": {
+  "boxes": [
+   [
+    0.06,
+    0.495,
+    0.9,
+    0.595
+   ]
+  ],
+  "status": "ok",
+  "note": "Pohřeb Carla Heinricha v. Giller 30. 10. 1752, na okraji Siebischau / Cathol."
+ },
+ "n_1794_glogau_kat_giller_henriette_krest": {
+  "boxes": [
+   [
+    0.15,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Farní křest Heinrietty Louisy Amalie 22. 7. 1794"
  }
 }

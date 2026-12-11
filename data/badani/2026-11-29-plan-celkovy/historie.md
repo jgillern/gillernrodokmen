@@ -1,5 +1,17 @@
 
 
+## T1-46 4. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T1-46 | **Slezská evidence rodiny 1741–1752 (druhá stálá linka tématu 1, pokyn Jana 10. 12. 2026).** AP Wrocław 82/1338/0 sign. 11 – soupis vazalů 1752 (Volovsko: Hammer, Krehlau, šlechta bez statků; Hlohovsko, Stínavsko), edice Konopnické (Hlohovsko), AP Wrocław 82/2/0 oddíl IV – poručenství 1736 a dědictví 1752 pro Hammer a Krehlau, mužstvo pluku č. 15 v přehlídce 29. 1. 1745 (DGS 7607065), pruské nařízení k návratu z 15. 10. 1744 a seznamy zabavení. | 1 | otevřená | velký | szukajwarchiwach (AP Wrocław), ZBC, FamilySearch, Google Books, SBC, MDZ | Opus | rozpracováno. 1. kolo č. 2453–2454 ([výsledek](../2026-12-10-maximilian-slezska-evidence-kolo1/README.md)). **2. kolo hotovo 10. 12. (č. 2463–2464, [výsledek](../2026-12-10-maximilian-slezska-evidence-kolo2/README.md)):** otec Carl Heinrich † 26. 10. 1752 (Priesdorff 1937), od 1750 i Siebischau; holdování 1741 Gillery nejmenuje; nařízení 1744 a 1747 bez jmen, drážďanský mír ruší konfiskace; edice tabulek vazalů online není. **Pokračuje 3. kolem** [zadani_lokalni_maximilian_slezska_evidence_kolo3.md](../../../zadani_lokalni_maximilian_slezska_evidence_kolo3.md) (Opus) – pohřeb 1752, noviny 10/1752–6/1753 (dědicové, předvolání, prodej statků), Instantien-Notiz 1752–1754, Siebischau. [Historie](historie.md#t1-46-3-kolo-průběh-do-10-12-2026) |
+
+## T6-5 11. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T6-5 | **Oswaldovi pruští Gillernové.** Vyhledat originál oddavek Gillern–Hinke 14. 11. 1827 v Goldbergu a dohledat online obsah rodového spisu GStA I. HA Rep. 176 Nr. 2707. Hledat Arthurův a Annin sňatek podle údaje 30. 3. 1882 v Berlíně a Olžin sňatek s Arthurem Ackermannem, uvedený v Gothě 1884. Hledat také jmenný služební záznam inspektora v Altwasseru a Groß-Gräditz. | 6 | otevřená | velký | GStA PK, AP Wrocław, Landesarchiv Berlin, vojenské seznamy a tisk | Sonnet | Rozpracováno – cíl Jana: uklidit nezařazené (Oswaldova a lehnická rodina). 1.–9. kolo (č. 2195–2199, 2230–2232, 2279–2282, 2305–2309, 2346–2351, 2372–2375, 2384–2386, 2400–2404, 2414–2418). 6.–8. kolo: rytmistr † 1866 = Carl Friedrich Wilhelm asi 95 %; Agnes (× 1844) jeho dcera; CFW rodák z Hlohova, syn Friedricha Wilhelma asi 95 %. **9. kolo:** dcera Henriette pokřtěna 22. 7. 1794 „cathol.“ (plukovní rejstřík č. 37, matka Mariana v. Rochow), † 30. 7. 1794, pohřbena 2. 8. katolickou farností Hlohov (dřívější 27. 7. opraveno); rejstřík zná sňatek 13. 5. 1792 s nevěstou v. Rochow, otec nevěsty Ernst Ludwig Rochow (obraz zamčený); Eisemost 1788 v sňatcích Ober Gläsersdorfu není. Rodiče Friedricha Wilhelma dál neznámí – skupina nezařazená. Dál [10. kolo](../../../zadani_lokalni_goldberg_moritz_kolo10.md) (Opus): katolický Hlohov – křty 1784–1795 s kmotry, zemřelí 1787–1796, sňatky 1786–1795; katolické knihy Lehnice 1796–1798 a 1835. [Výsledek 9. kola](../2026-12-10-goldberg-moritz-kolo9/README.md) · [Výsledek 8. kola](../2026-12-08-goldberg-moritz-kolo8/README.md) · [Historie](historie.md#t6-5-10-kolo-průběh-do-10-12-2026) |
+
 ## T2-33 3. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

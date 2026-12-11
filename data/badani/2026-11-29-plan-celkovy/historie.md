@@ -40,6 +40,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1-41 | **České panství Hatzfeldů před lednem 1750.** Dočíst Dlažkovice O před listopadem 1743 a N 1737–1738. Dále hledat kancelář hejtmana a rentovní kancelář a jmennou vazbu na slezské zaměstnance. | 1 | dle stopy | střední | SOA Litoměřice, SOA Plzeň, AP Wrocław | ChatGPT | Č. 1964–1969. Hotové Dlažkovice O 1744–1749, N 1746–1747 a Sutom N 1737–1738 a 1746–1747. V Sutomě O cílený rozsah i s individuálními výhradami. Doloženi rentovní písař na Skalce a hejtman na třech českých statcích. Jako první doplnit listy Dlažkovic do sn. 768, prověřit K 13 pro Lauby a konkrétní jména v korespondenci po 1738. [Zpráva](../2026-12-05-dlazkovice-sutom/README.md) |
 
+**11. 12. 2026, dílčí výsledek 2. kola.** Oddavky Dlažkovice 29/1, sn. 739–768, dočtené od začátku knihy v roce 1736. V 84 zápisech hledaný pár není (č. 2529). Zápis z 26. 5. 1742 dokládá povolení konzistoře oddat bez ohlášek (č. 2530 je stav katalogu). Křty 1737–1738 a správa statků zůstávají rozpracované. [Výsledek](../2026-12-11-maximilian-josef-prameny/README.md)
+
 ## T1-47 2. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

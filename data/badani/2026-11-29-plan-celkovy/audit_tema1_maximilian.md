@@ -917,3 +917,11 @@ Sutom N, sn. 79, dne 27. 2. 1747 výslovně společná správa Dlažkovic, Podse
 ### Doplněk 11. 12. 2026 (č. 2526, 2528)
 
 Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva Gillerové na s. 225 už známi. Rodinná kniha Kamnig má matriční podklady od 1751. Tři hesla rodiny k roku 1759, včetně údaje o křtu a titulu dědičného pána. Autor výtahu uvedl pochybnost o čtení Nerlich. Obraz křtu DGS 008023402 je přístupný v centru FamilySearch. [Výsledek](../2026-12-11-kamnig-hesla-nerlich/README.md)
+
+### Doplněk 11. 12. 2026 (č. 2529–2538)
+
+- **T1-41, Dlažkovice (č. 2529–2530).** Sign. 29/1, inv. 1355, NAD 856, oddavky sn. 739–768, 1736 – zač. XI/1743, 84 začátků zápisů bez páru. Sn. 751/753 a 752/754 jsou duplicity. Navazuje č. 1964 od 5. 11. 1743. Sn. 758 dne 26. 5. 1742 dokládá povolení konzistoře ke svatbě bez ohlášek. V online detailu fondu NAD 872 chybí digitální pomůcka k povolení. Další test pro českou stopu jsou původní křty 1737–1738 a případný opis povolení ve farní nebo vikariátní agendě.
+- **T1-48, Vratislav (č. 2531–2532).** Dóm D 137 v originálních křtech, ročník 1746. DGS 8244688 sn. 148–159 vpravo, DGS 8244689 sn. 149–161 vlevo, 25 otevřených stran. Čitelná jména dětí, rodičů a kmotrů bez shody. Horší obraz vpravo zejména sn. 149, 152–153, 155–156 a část 159, vlevo sn. 153–156, 158, 161. Rok 1747 zůstává k četbě. APWr 82/167/0/1/217, sn. 4–8, na s. 1 dokládá knihu N 1737–1756 a mezeru oddavek 1738–1752.
+- **Siebischau (č. 2533–2538).** 82/260/0/4.3.2.18/1 a 82/170/0/1.2.1/322 jsou pozdější jednotky. Sondy 82/167/0/1/220 sn. 1–9 a 1/224 sn. 4–5 a přehled GStA XVII. HA Rep. 222 b neurčily cílový soudní spis. Ohlas dražby v č. 125 z 23. 10. 1782 pouze [R]. Ročenka 1790 dává jméno Ernst Gottfr. Berger [R], jeho totožnost s radou z inzerátu 1782 zůstává [úsudek]. Další katalogová cesta je 82/10/0 a český spis z roku 1783.
+
+[Výsledek](../2026-12-11-maximilian-josef-prameny/README.md)

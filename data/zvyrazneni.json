@@ -12568,5 +12568,29 @@
   ],
   "status": "ok",
   "note": "Sňatek Catharine Gillerové, 1698"
+ },
+ "j_1782_sz_siebischau_philippine_gillern_erben": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": "Dražba Siebischau na žádost dědiců Philippine v. Gillern"
+ },
+ "z_1838_glatz_arnold_friedrich_wilhelm_ludwig": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Úmrtí F. W. L. Arnolda, Glatz 1838"
  }
 }

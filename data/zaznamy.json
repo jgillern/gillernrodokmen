@@ -11447,5 +11447,38 @@
   "strana": "s. 388, sn. 474",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-TH55",
   "pozn": "Přečetl pomocník (T2-33, 5. kolo, výřez CS5-17), výřez ověřil Claude: „Martin güllers“ s minuskulním g stejným jako v „gärtners“ na témže řádku; rejstřík FS („Hüllers“) čte chybně. Tentýž pár (mladší Martin, zahradník, × Anna) má ve Vielguthu děti Annu (7. 3. 1673), Johanna (17. 3. 1680) a Christopha (14. 11. 1683); písař let 1680–1683 píše „Biller“. Mladší Martin je nejspíš syn staršího Martina (× 1635 Eva) [úsudek]; jeho sňatek v prošlých letech 1670–1672 není."
+ },
+ {
+  "klic": "z_1698_vielguth_giller_dorothea",
+  "druh": "Z",
+  "datum": "1. 4. 1698",
+  "nazev": "Vielguth u Olešnice: pohřeb Dorothey, vdovy po Martinu Gillerovi, bývalém kostelníkovi a konšelovi, 56 let",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): Dorothea, pozůstalá manželka Martina Gillera, bývalého zdejšího kostelníka („Kirchvater“) a konšela („Gerichtsmann“), zemřela 31. března 1698 mezi 11. a 12. hodinou a 1. dubna byla pohřbena s pohřebním kázáním, ve věku 56 let.",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "s. 646 (?), sn. 728 (pohřby 1698, č. 3)",
+  "odkaz": "https://www.familysearch.org/search/film/105444875?i=727",
+  "pozn": "Přečetl pomocník (T2-33, 6. kolo, výřez CS6-24), výřez ověřil Claude. Dorothea je druhá manželka staršího Martina Güllera (× 25. 11. 1670, záznam o_1670_vielguth_gueller_martin_dorothea); Martin v roce 1698 už nežil („gewesenen … hinterlassene Ehewirthin“). Jeho pohřeb ve vielguthských pohřbech 1677–1700 zapsán není."
+ },
+ {
+  "klic": "n_1687_vielguth_giller_rosina",
+  "druh": "N",
+  "datum": "15. 6. 1687",
+  "nazev": "Vielguth u Olešnice: křest Rosiny, dcery Martina Gillera staršího (?), zahradníka, a Dorothey",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 15. června 1687 pokřtěna Rosina, dcera Martina Gillera, „des Alten“ (staršího?), zdejšího zahradníka („Schößel Gärtner“), a manželky Dorothey. Pět kmotrů, vesměs zdejších: kostelní písař a učitel Johann Gentschel (?), kovář Hanß Labisch (?), George Bartsch (?), Elisabeth, manželka kostelníka George Büttnera (?), a Maria, manželka tesaře Hanße Melligera (?).",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "sn. 583",
+  "odkaz": "https://www.familysearch.org/search/film/105444875?i=582",
+  "pozn": "Přečetl pomocník (T2-33, 6. kolo, výřez CS6-13), výřez ověřil Claude: „Martin Giller deß Alten Schößel Gärtners allhier, uxor Dorothea“. Matka Dorothea odpovídá druhé manželce staršího Martina (× 1670); starší Martin tedy v červnu 1687 žil. Slova „deß Alten“ mohou znamenat „staršího“ (na rozdíl od mladšího Martina) [úsudek]. Jména kmotrů čtena nejistě."
+ },
+ {
+  "klic": "o_1698_vielguth_thieler_giller_catharina",
+  "druh": "O",
+  "datum": "4. 2. 1698",
+  "nazev": "Vielguth u Olešnice: sňatek Christopha Thielera (?) z Laskowitz (?) s Catharinou, dcerou zesnulého zahradníka Martina Gillera",
+  "shrnuti": "Evangelická matrika Vielguthu (Wielgie): 4. února 1698 oddán Christoph Thieler (?), mládenec, manželský syn Michaela Thielera (?), souseda v Laskowitz (?), s pannou Catharinou Gillerovou, pozůstalou dcerou zesnulého Martina Gillera, bývalého zdejšího zahradníka („Schößel Gärtner“).",
+  "svazek": "fs_vielguth_ev_1629_1676",
+  "strana": "sn. 725 (oddavky 1698, č. 1)",
+  "odkaz": "https://www.familysearch.org/search/film/105444875?i=724",
+  "pozn": "Přečetl pomocník (T2-33, 6. kolo, výřez CS6-23), výřez ověřil Claude; místo ženichova otce čtu „in Laßkowitz (?)“. Zda je Catharinin otec starší Martin († mezi 6/1687 a 2/1698), nebo mladší Martin, zápis neříká. Pokud jde o Laskowitz u Olavy, je to evangelická farnost, k níž patřil Kranst, odkud pocházel Mattheß Güller [úsudek]."
  }
 ]

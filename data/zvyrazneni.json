@@ -12532,5 +12532,41 @@
   ],
   "status": "ok",
   "note": "George, syn Martina Güllera, zahradníka"
+ },
+ "z_1698_vielguth_giller_dorothea": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Pohřeb Dorothey, vdovy po Martinu Gillerovi, 1698"
+ },
+ "n_1687_vielguth_giller_rosina": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Rosiny, dcery Martina Gillera staršího (?), 1687"
+ },
+ "o_1698_vielguth_thieler_giller_catharina": {
+  "boxes": [
+   [
+    0.0,
+    0.3,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Sňatek Catharine Gillerové, 1698"
  }
 }

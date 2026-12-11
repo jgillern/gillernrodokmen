@@ -30,7 +30,7 @@ Postup, jak se přes ověření dostat, tu záměrně není. Je tu jen, **co a p
 - **Podklad:** [data/badani/2026-11-29-rychtar-pred-1646/README.md](../data/badani/2026-11-29-rychtar-pred-1646/README.md) a [data/badani/2026-11-29-gillerove-v-kraji/README.md](../data/badani/2026-11-29-gillerove-v-kraji/README.md)
 
 ### Ú3 – Duplikát úmrtního aktu Rudolpha Gillerna, 1885 (úklid: polská větev)
-- **Web:** Szukaj w Archiwach (szukajwarchiwach.gov.pl). 11. 12. 2026 chyba serveru a potom ochrana Incapsula.
+- **Web:** Szukaj w Archiwach (szukajwarchiwach.gov.pl). 11. 12. 2026 se snímek pomocníkovi třikrát nenačetl kvůli chybě serveru (HTTP 502) – to není ověření proti robotům. Ochranu Incapsula ukázal až Claudovi při kontrole z cloudu. Úkol tedy nejspíš zvládne i běžné zadání.
 - **Proč:** akt by měl uvádět Rudolfovo rodiště v Prusku a rodiče (podle dosavadního čtení Jan a Joanna Sobert (?)). Tím by se polská skupina připojila ke stromu.
 - **Co hledat:** úmrtní akt č. **373/1885** (duplikát civilní matriky; přesná jednotka je v podkladu). Opiš celý akt.
 - **Podklad:** [data/badani/2026-12-11-rybnik-rudolph-kolo11/README.md](../data/badani/2026-12-11-rybnik-rudolph-kolo11/README.md) a [pracovni.md](../data/badani/2026-12-11-rybnik-rudolph-kolo11/pracovni.md)
@@ -48,9 +48,9 @@ Postup, jak se přes ověření dostat, tu záměrně není. Je tu jen, **co a p
 - **Podklad:** [data/badani/2026-11-26-sedme-kolo/clanner/nerlich.md](../data/badani/2026-11-26-sedme-kolo/clanner/nerlich.md)
 
 ### Ú6 – Google Books: pruské Rangliste 1816–1820 (úklid: Joseph z Rosnochau)
-- **Web:** Google Books (CAPTCHA „unusual traffic“, 5. a 6. 12. 2026).
+- **Web:** Google Books (CAPTCHA „unusual traffic“, 5. 12. 2026). Ročník 1819 už přečetl jiný pomocník na SBC (č. 1517) a ročník 1820 je přečten v Rosnochau, 2. kolo. Zbývají 1816–1818, zvlášť 1817, s. 160.
 - **Proč:** odchod důstojníka Gillern z armády („Abgang“) by dal datum a pluk.
-- **Co hledat:** Rangliste der Königlich Preußischen Armee 1816, 1817, 1818, 1819, 1820 – heslo Gillern v rejstříku a v oddílu Abgang.
+- **Co hledat:** Rangliste der Königlich Preußischen Armee 1816, 1817 (s. 160) a 1818 – heslo Gillern v rejstříku a v oddílu Abgang.
 - **Podklad:** [data/badani/2026-12-05-rosnochau-joseph-1790/pracovni.md](../data/badani/2026-12-05-rosnochau-joseph-1790/pracovni.md)
 
 ### Ú7 – ZA Opava, Slezský stavovský archiv inv. č. 947, fol. 24 (téma 2: starší vrstva)

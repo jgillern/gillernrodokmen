@@ -4105,8 +4105,8 @@
  "fs_index_slezsko_woyciechowsky": {
   "archiv": "FamilySearch, indexy slezských a vratislavských církevních knih (Deutschland, Preußen, Schlesien, Katholische und Lutherische Kirchenbücher 1551–1992; Deutschland, ausgewählte evangelische Kirchenbücher 1500–1971)",
   "portal": "FamilySearch",
-  "svazek": "Indexové záznamy Woyciechowsky a Gillern, Otmuchov, Groß Karlowitz a Vratislav 1811–1837",
-  "popis": "Jen index; obrazy knih jsou dostupné jen v centru FamilySearch, u partnera nebo v archivu. Groß Karlowitz oddavky DGS 4124424 sn. 261; Otmuchov oddavky DGS 4274626 sn. 55 a 77; Otmuchov křty DGS 7996933 sn. 214 (duplikát DGS 4091823 sn. 99); vratislavská evangelická posádková obec, film 70757, DGS 102469306 sn. 41 (duplikát sn. 128).",
+  "svazek": "Indexové záznamy Woyciechowsky a Gillern, Otmuchov, Groß Karlowitz, Simsdorf a Vratislav 1811–1842",
+  "popis": "Jen index; obrazy knih jsou dostupné jen v centru FamilySearch, u partnera nebo v archivu. Groß Karlowitz oddavky DGS 4124424 sn. 261; Otmuchov oddavky DGS 4274626 sn. 55 a 77; Otmuchov křty DGS 7996933 sn. 214 (duplikát DGS 4091823 sn. 99); vratislavská evangelická posádková obec, film 70757, DGS 102469306 sn. 41 (duplikát sn. 128); Simsdorf (Gostomia, kraj Neustadt) kat. oddavky a zemřelí 1765–1870, DGS 7997013 (oddavky sn. 129, zemřelí sn. 126 a 163).",
   "url": "https://www.familysearch.org/search/record/results?q.surname=Gillern"
  },
  "fs_radomsko_lambert_zgony_1885_1890": {
@@ -4178,5 +4178,12 @@
   "svazek": "Jäschgüttel (Jaszkotle), katolická kniha zemřelých 1724–1784, DGS 8244982 (542 snímků)",
   "popis": "Volně otevřený film (katalog FS koha:2138). Sn. 92 = dvojstrana, vpravo pag. 86 (X–XII/1752); sn. 89 = pag. 83 s nadpisem „Anno 1752“; sn. 359 = pag. 86 vlevo (VII–X/1752); sn. 360 = pag. 87 vlevo („Anno 1753“). Ke farnosti patřily Siebischau i Polnisch Gandau.",
   "url": "https://www.familysearch.org/search/film/008244982?cat=2138&i=91"
+ },
+ "fs_radomsko_lambert_o_1868_1882": {
+  "archiv": "Farnost sv. Lamberta, Radomsko (Nowo-Radomsk); FamilySearch, sbírka Poland, Częstochowa Roman Catholic Church Books",
+  "portal": "FamilySearch",
+  "svazek": "Radomsko, sv. Lambert – sňatky 1868–1882 (akta stanu cywilnego), DGS 004424424 (518 snímků)",
+  "popis": "Volně otevřený film. Roční rejstříky sňatků: 1874 sn. 209–210, 1875 sn. 243–244, 1876 sn. 283–285, 1878 sn. 333 (ř. 27 Kowalski × Gillern, akt 56); akt 56/1878 na sn. 327. Roky 1877 a 1879–1882 neprocházeny.",
+  "url": "https://www.familysearch.org/search/film/004424424?i=326"
  }
 }

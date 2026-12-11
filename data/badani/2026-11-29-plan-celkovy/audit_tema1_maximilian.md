@@ -925,3 +925,13 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **Siebischau (č. 2533–2538).** 82/260/0/4.3.2.18/1 a 82/170/0/1.2.1/322 jsou pozdější jednotky. Sondy 82/167/0/1/220 sn. 1–9 a 1/224 sn. 4–5 a přehled GStA XVII. HA Rep. 222 b neurčily cílový soudní spis. Ohlas dražby v č. 125 z 23. 10. 1782 pouze [R]. Ročenka 1790 dává jméno Ernst Gottfr. Berger [R], jeho totožnost s radou z inzerátu 1782 zůstává [úsudek]. Další katalogová cesta je 82/10/0 a český spis z roku 1783.
 
 [Výsledek](../2026-12-11-maximilian-josef-prameny/README.md)
+
+### Doplněk 11. 12. 2026 (č. 2570–2577)
+
+- **T1-41, Dlažkovice (č. 2570).** N 29/1, sn. 335–345 (1737) a 346–352 (1738), počty 41 a 29 podle originálních součtů, bez rodiny. Obroční Jan Josef Hofman, farář Pittermann, kaplan Mittendorfer a důchodní ze Skalky jsou na sn. 339.
+- **T1-49, Jäschgüttel (č. 2571–2572).** D 413, 1746–1747 vlevo sn. 271–286 (DGS 8244979), vpravo zatím sn. 274–276 (DGS 8244978), bez rodiny v čitelných zápisech. S. 269 výslovně odkazuje na křest ve Vratislavi. Zbývají jmenná čtení vpravo a jednotlivé rozmazané strany vlevo.
+- **T1-48, dóm (č. 2573).** Leden a část února 1747, s. 308–310 a 312 bez rodiny v čitelném rozsahu. S. 310 je zčásti rozmazaná, s. 311 se nezobrazila. Dál pokračování obou filmů.
+- **Patronát (č. 2574–2576).** Bouchal, 1912, s. 98, popisuje dopisy Hatzfelda pro Pittermanna 1733 a Mittendorfera 1738 z Vratislavi. Český inv. 211 je účetní a vratislavská související skupina 82/145/0/6/2766–2772 nemá skeny. Listy zatím bez jednotky a bez původního obrazu.
+- **Druhá evidence filmů (č. 2577).** Saský soupis StA-L 21962 potvrzuje D 0413 (1721–1756) a datuje D 0416 do 1720.
+
+[Výsledek](../2026-12-11-dlazkovice-jaschguettel-hatzfeld/README.md)

@@ -49,6 +49,8 @@
 
 **11. 12. 2026, dílčí výsledek 2. kola.** Oddavky Dlažkovice 29/1, sn. 739–768, dočtené od začátku knihy v roce 1736. V 84 zápisech hledaný pár není (č. 2529). Zápis z 26. 5. 1742 dokládá povolení konzistoře oddat bez ohlášek (č. 2530 je stav katalogu). Křty 1737–1738 a správa statků zůstávají rozpracované. [Výsledek](../2026-12-11-maximilian-josef-prameny/README.md)
 
+**11. 12. 2026, pokračování.** Přečteny i úplné ročníky křtů Dlažkovic 1737–1738, 41 + 29 zápisů bez rodiny (č. 2570). Jmenné patronátní dopisy z Vratislavi jsou citovány k 25. 6. 1733 a 9. 2. 1738 (č. 2574–2576). Položky dalšího pátrání v panství zůstávají otevřené. [Výsledek](../2026-12-11-dlazkovice-jaschguettel-hatzfeld/README.md)
+
 ## T1-47 2. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

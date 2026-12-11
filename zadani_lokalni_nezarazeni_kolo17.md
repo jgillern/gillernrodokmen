@@ -24,7 +24,6 @@ Pravidla:
 - Pracuj jen ručně, **jednu stránku po druhé, s pauzou 5–10 vteřin**. Nepoužívej skripty ani JavaScript v prohlížeči. Celé svazky nestahuj.
 - **Vypni automatický překlad stránky v Chrome.** Cituj jen originál přečtený z obrazu stránky.
 - **Rozliš katalog, rejstřík a skutečně přečtený text.** Každý nález otevři na obrazu stránky a ulož výřez jen té části. Než výřez uložíš, odsuň kurzor myši z textu.
-- Když SBC nefunguje, zkus to během dne nejvýš třikrát s odstupem aspoň 30 minut a zapiš časy pokusů.
 
 **Už prošlé (neopakuj):**
 - Deutsches Zeitungsportal, plný text „Gillern“ 1800–1814 a 1837–1871 (berlínské noviny 1864, Militär-Wochenblatt);

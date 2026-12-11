@@ -4248,5 +4248,19 @@
   "svazek": "Jäger-Bataillon Nr. 5, Glatz: křty, sňatky a úmrtí 1806–1868, DGS 102791066",
   "popis": "V prohlížeči FS mylně nadepsáno „Breslau. Baptism Records 1810–1815“. Snímek 377 = úmrtí 1838.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R2MT"
+ },
+ "ofb_kamnig": {
+  "archiv": "Online-Ortsfamilienbuch Kamnig (Kamienna, kraj Grottkau), Verein für Computergenealogie; zpracováno z katolických matrik Kamnig od 1751",
+  "portal": "online-ofb.de",
+  "svazek": "Rodinná kniha farnosti Kamnig (online), výtah z katolických křtů, oddavek a pohřbů od 1751",
+  "popis": "Výtah, ne snímek matriky; u osoby uvádí číslo zápisu (např. „Kamnig, kath. Taufe 28/1759“). Originální křty 1751–1827: FamilySearch DGS 008023402 (katalog 301729), snímky jen ve FamilySearch Center.",
+  "url": "https://www.online-ofb.de/kamnig/"
+ },
+ "za_opava_krnov_desky_947": {
+  "archiv": "Zemský archiv v Opavě, NAD 1 Slezský stavovský archiv",
+  "portal": "digi.archives.cz",
+  "svazek": "Zemské desky knížectví krnovského 1581–1619, sign. 3, inv. č. 947",
+  "popis": "Česky psané vklady krnovských zemských desek. Snímek 31 = fol. 23v–24r.",
+  "url": "https://digi.archives.cz/da/entityDetail/F834CB6A83A611E187A40025649FEBC7"
  }
 }

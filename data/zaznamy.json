@@ -11081,9 +11081,9 @@
   "nazev": "Úmrtí Rudolfa Gillerna v Radomsku",
   "shrnuti": "Rudolf Gillern, emeritní úředník Varšavsko-vídeňské železnice bydlící v Noworadomsku (Radomsku), zemřel 23. 8. 1885 v deset hodin večer ve věku 79 let. Narodil se v Połomi (?) v Prusku jako syn Jana a Joanny rozené Sobertové (?). Zanechal vdovu Teresu rozenou Mühlbauerovou. Akt sepsán 25. 8. 1885 na ohlášení dvou kostelníků.",
   "svazek": "fs_radomsko_lambert_zgony_1885_1890",
-  "strana": "akt č. 373, třetí shora, sn. 77 z 548; v duplikátu rejstřík 1885 č. 110 (sken 268)",
+  "strana": "akt č. 373, třetí shora, sn. 77 z 548; duplikát: AP Piotrków Trybunalski 48/298/0 sign. 12, sn. 246 z 275 (rejstřík 1885 č. 110, sken 268)",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DTW5-78?i=76&cat=olib%3A1930309",
-  "pozn": "Akt je rusky. Místo narození je rozděleno mezi řádky „а во По-“ / „ломѣ(?) въ Пруссіи“; čtení Połom(ia) je pravděpodobné, ne jisté. Rodné příjmení matky „изъ Собертовъ“ podporuje dřívější nejisté čtení Soubert z oddavek 1861. Příjmení zemřelého je v úvodu psáno s kličkou, dále jasně Гиллерновъ a Гиллерна; rejstřík duplikátu píše Гилерцъ (?). Věk 79 let odpovídá narození v letech 1805–1806. Duplikát aktu (sken 246) zatím přečten není."
+  "pozn": "Akt je rusky. V prvopisu je místo narození rozděleno mezi řádky „а во По-“ / „ломѣ(?) въ Пруссіи“; duplikát (Szukaj w Archiwach, jednotka 10040464, sn. 246, přečten 11. 12. 2026 při ověření v Chromu, výřez ověřil Claude) píše na jednom řádku „а во Поламъ (?) / Полюмъ (?) въ Пруссіи“. Połom(ia) je tedy pravděpodobná, ne jistá. Rodné příjmení matky „изъ Собертовъ“ stojí shodně v obou vyhotoveních a podporuje dřívější nejisté čtení Soubert z oddavek 1861. Duplikát se shoduje i v datu, věku 79 let, zaměstnání a vdově Terese roz. Mühlbauerové. Příjmení zemřelého je v úvodu psáno s kličkou, dále jasně Гиллерновъ a Гиллерна; rejstřík duplikátu píše Гилерцъ (?). Věk 79 let odpovídá narození v letech 1805–1806. Duplikát: https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=13788093&jednostkaid=10040464&idjednostkipliku=10040464&liczbawszystkichskanow=275&jezyk=en_US"
  },
  {
   "svazek": "beroun_mesto_kaufbuch_5121122",
@@ -11502,5 +11502,27 @@
   "strana": "sn. 377 (úmrtí 1838)",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDP-R2MT",
   "pozn": "Přečetl pomocník (T6-1, 19. kolo, výřez T19-05), výřez ověřil Claude. Manžel Caroline Auguste roz. von Gillern († 1827). Věk odpovídá křtu v Berlíně (* 26. 7. 1788, pokřtěn 5. 8. 1788, rodiče Jacob Siegfried Wilhelm Arnold a Charlotte Louise Friederike roz. Scheel – shodně s nekrologem z roku 1816). Manželka v zápisu není."
+ },
+ {
+  "klic": "n_1759_schuetzendorf_nerlich_maria_antonia",
+  "druh": "N",
+  "datum": "13. 12. 1759",
+  "nazev": "Narození Marie Antonie von Nerlich v Schützendorfu (kraj Grottkau)",
+  "shrnuti": "Maria Antonia Anna Sabina Ottilia von Nerlich se narodila 13. 12. 1759 v Schützendorfu (farnost Kamnig, kraj Grottkau). Otec Franz von Nerlich, matka Maria Antonia rozená von Kohler. Pramen: katolický křest Kamnig č. 28/1759.",
+  "svazek": "ofb_kamnig",
+  "strana": "osoba X312329, otec X312328 (podle zápisu „Kamnig, kath. Taufe 28/1759“)",
+  "odkaz": "https://www.online-ofb.de/famreport.php?ofb=kamnig&ID=X312329&lang=de",
+  "pozn": "Jen výtah v online rodinné knize [R], ne snímek matriky; přečteno 11. 12. 2026 při ověření v Chromu (Ú5). Claudovi stránku nezobrazila ochrana proti robotům. [úsudek] Velmi pravděpodobně jde o Antonii von Nerlich, manželku Carla Josepha z Gillernů (× 26. 4. 1785 Groß Karlowitz): otec Franz (Christoph) von Nerlich a matka Antonia jsou doloženi v Nise 1774 a na Reisewitz, Antonie † 18. 10. 1830 v 72. roce (* 1758/59). Originál křtu: FamilySearch DGS 008023402, jen ve FamilySearch Center."
+ },
+ {
+  "klic": "j_1618_krnov_desky_zopovy_camr_cetrys",
+  "druh": "J",
+  "datum": "neděle Invocavit, 1618 nebo 1619 (?)",
+  "nazev": "Krnovské zemské desky: Bedřich Čamr z Lambinova prodává Žopovy Bedřichu Cetrysovi z Kynšperka",
+  "shrnuti": "V neděli Invocavit předstoupil před krnovský zemský úřad Bedřich Čamr z Lambinova, který jednal i za svou manželku Zuzanu Adelsbachovou, a prodal statek Žopovy (tvrz a ves v Krnovském knížectví) s podacím právem a příslušenstvím Bedřichu Cetrysovi z Kynšperka a jeho potomkům k dědičnému držení za 20 000 zlatých opavského počtu.",
+  "svazek": "za_opava_krnov_desky_947",
+  "strana": "fol. 24r, sn. 31",
+  "odkaz": "https://digi.archives.cz/da/entityDetail/F834CB6A83A611E187A40025649FEBC7",
+  "pozn": "Přečteno 11. 12. 2026 při ověření v Chromu (Ú7), výřez ověřil Claude. Rok na této straně není (odkaz „Stalo se leta a dne zhury psaneho“); Zukal klade další převod na Fragsteina k 10. 2. 1618, Weltzel oba převody do roku 1619. Rub fol. 24v s následujícím převodem dosud přečten není. Děti Čamrových ani Giller na straně nejsou; vztah k Tschammerové, první manželce Heinricha Christofa Gillera, není doložen."
  }
 ]

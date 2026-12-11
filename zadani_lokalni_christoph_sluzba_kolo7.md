@@ -1,4 +1,4 @@
-# Úkol: Kde dožil starší Martin Güller (komunikanti 1687–1698, Stroń 1692) a Gillerové v kraji Brieg kolem 1606 (7. kolo) – krok T2-33
+# Úkol: Kde dožil starší Martin Güller (komunikanti 1687–1698, Stroń 1692) a dospělý Christoph Güller ve Vielguthu 1629–1640 (7. kolo) – krok T2-33
 
 **Model:** Opus (německá a latinská kurenta 17. století, tisky 17. století).
 
@@ -28,7 +28,8 @@ Pracuješ v Janově prohlížeči (Chrome): **FamilySearch**, **Szukaj w Archiwa
   - 1. 4. 1698 pohřbena Dorothea, vdova po Martinu Gillerovi, „gewesenen Kirchvaters und Gerichtsmanns“, 56 let (sn. 728).
   - **Pohřeb staršího Martina ve vielguthských pohřbech 1677–1700 zapsán není.** Zemřel tedy mezi 6/1687 a 3/1698, nejspíš jinde.
   - Kandidát: **Martin Giller, „Inwohner“, † 25. 11. 1692 ve Stroni (Stroń), 91 let**, pohřben s pohřebním kázáním (Stroń DGS 102649652, s. 502, sn. 208). Stroń sousedí s Vielguthem.
-- **Rejstřík FS** uvádí **Mattheus Giller, křest 3. 1. 1606, rodiče Martin Giller a Margareta, Kreis Brieg, s. 261** (záznam `6FYZ-HDP7`). Snímek je přístupný jen ve FamilySearch Center. Kunčický Christoph (* asi 1606) by mohl být z téže rodiny – zatím jen domněnka.
+- **Martin Güller měl syna Christopha** (pokřtěn ve Vielguthu 23. 10. 1635). Jméno Christoph v rodině tedy bylo. Kunčický Christoph (* asi 1606) by věkem mohl být Martinův bratr – zatím jen domněnka. Kdyby žil v letech 1629–1640 ve Vielguthu nebo okolí, mohl by se tam objevit jako kmotr, svědek nebo komunikant.
+- Matrika farnosti Laskowitz, kam patřil Kranst, začíná až 1646/47; Martinův ani Christophův křest tedy v Kranstu doložit nelze.
 
 ## Už prošlé (neopakuj)
 - Vielguth DGS 105444875: souvisle sn. 13–478 (1629–1676); pohřby 1677–1700 (sn. 492–752); oddavky 1660–1669 a 1673–1674; vybrané křty a sňatky 1679–1698; sn. 879 (1712).
@@ -42,11 +43,11 @@ Pracuješ v Janově prohlížeči (Chrome): **FamilySearch**, **Szukaj w Archiwa
    - V knize Stroń **DGS 102649652** najdi seznamy komunikantů **1687–1692** (kniha je má od 1654) a hledej Martina Gillera. Zapiš, od kdy tam je.
    - Přečti znovu celý **pohřeb 25./30. 11. 1692** (s. 502, sn. 208) a opiš ho **doslova celý** včetně všeho, co následuje za jménem (stáří, odkud, u koho bydlel, kdo platil kázání). Ulož výřez celé strany a zvlášť výřez zápisu.
    - Projdi pohřby ve Stroni **1687–1698** a hledej další Gillery (Dorothea, děti).
-3. **Gillerové v kraji Brieg kolem 1606.**
-   - Otevři záznam rejstříku FS **6FYZ-HDP7** (Mattheus Giller, 3. 1. 1606) a zapiš všechno, co ukazuje: farnost, sbírku, číslo filmu nebo DGS, číslo snímku, stranu.
-   - V katalogu FS najdi tuto farnost a zapiš všechny její filmy a **zda je některý z nich přístupný mimo FamilySearch Center** (ikona fotoaparátu, jiná kopie téhož svazku, jiný DGS). Ověř i Szukaj w Archiwach a Geneteku pro tutéž farnost.
-   - Pokud najdeš přístupné snímky, projdi křty **1598–1615** a hledej všechny děti **Martina Gillera a Margarety** (hlavně **Christoph**) a další Gillery. Opiš celé zápisy s kmotry.
-   - V rejstříku FS hledej i **Christoph** + **Giller / Güller / Gieller** s místem **Brieg**, roky **1598–1615**, a **Martin Giller** s místem Brieg, roky **1590–1650** (sňatek, pohřeb). Projdi všechny výsledky.
+3. **Dospělý Christoph Güller ve Vielguthu 1629–1640.**
+   - V knize **DGS 105444875** projdi křty **1629–1640** (začátek knihy, sn. asi 13–130; druhá kopie téže knihy je DGS 102649571, křest Christopha 23. 10. 1635 je tam na sn. 108) znovu řádek po řádku, tentokrát **jen kmotry a svědky**. Hledej **Christopha** (i Christof, Christophorus, Stoffel) s příjmením **Güller / Giller / Hüller / Biller / Gieller**, a také **Matthese** a další Güllery.
+   - Stejně projdi **oddavky 1629–1640** (svědci, otcové snoubenců) a **seznamy komunikantů 1631–1640** (kniha je má za jednotlivými roky; obsahují i lidi „ze Šternberka“, Sternbergenses).
+   - Ke každému nálezu zapiš rok, snímek, stranu a celý zápis doslova; ulož výřez.
+   - Pokud Christoph nebude nikde, zapiš přesně, které roky a snímky jsi prošel.
 4. **Pohřební kázání.**
    - V **GESA** hledej pohřební kázání pro **Gillera, Güllera, Billera** z let **1690–1715** (Stroń 1692, Dorothea 1698, Martin 1712) a obecně všechny tisky z Vielguthu, Stroně a Korschlitz.
    - Na **SBC** hledej „Leichpredigt“ / „Leich-Sermon“ s místy Vielguth, Stronn, Korschlitz, Oels 1690–1715 a jménem Giller.

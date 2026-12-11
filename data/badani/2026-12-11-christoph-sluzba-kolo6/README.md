@@ -48,7 +48,7 @@ Viz [pracovni.md](pracovni.md), oddíl „Shrnutí“, bod 5, a svazek `fs_vielg
 **T2-33 pokračuje 7. kolem.** Kolo přineslo nové konkrétní stopy: časové okno Martinova úmrtí, Gillery v kraji Brieg 1606 a vazbu na Laskowitz. Zbývají nečtené online prameny se skutečnou šancí:
 - seznamy komunikantů ve Vielguthu a ve Stroni 1687–1698 (kde a do kdy Martin žil);
 - celý zápis o pohřbu ve Stroni 1692 v kontextu;
-- určení farnosti a filmu u záznamu 6FYZ-HDP7 (kraj Brieg 1606) a hledání jiné přístupné kopie;
+- určení farnosti a filmu u záznamu 6FYZ-HDP7 (kraj Brieg 1606) a hledání jiné přístupné kopie (11. 12. přesunuto do nové linky T2-37, [zadání](../../../zadani_lokalni_slezsti_gilleri_fs_kolo1.md); do 7. kola místo toho přidáni kmotři a komunikanti ve Vielguthu 1629–1640);
 - GESA a SBC (pohřební kázání).
 
 [Zadání 7. kola](../../../zadani_lokalni_christoph_sluzba_kolo7.md) (Opus) je připravené. Podle Janova pokynu z 11. 12. ho zatím neposílám.

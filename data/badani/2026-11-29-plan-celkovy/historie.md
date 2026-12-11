@@ -3,6 +3,13 @@
 
 
 
+
+## T2-36 4. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-36 | **Odkud pocházel Mattheß Güller – „in der Wenige Kranst“ = Malý Kranst u Vratislavi (Marienkranst nebo Klarenkranst; sňatek Martina Güllera ve Vielguthu 27. 2. 1635).** Matriky farností Laskowitz (ev.) a Margareth (kat.) z let 1590–1650 v prošlých katalozích nejsou; hledat Matthese ve vrchnostenských písemnostech Sandstiftu a klarisek, v daňových soupisech knížectví vratislavského a ve vizitacích. | 2 | otevřená | střední | Szukaj w Archiwach, SBC, FBC, Google Books, MDZ, archive.org, FamilySearch | Opus | nové 11. 12. 2026 (č. 2500) jako druhá linka tématu 2 místo pozastaveného T2-35; vychází z T2-33, 4. kola. **1. kolo hotovo (č. 2506–2507, [výsledek](../2026-12-11-wenige-kranst-kolo1/README.md)):** čtení „Wenige Kranst“ jisté; místo Marienkranst (Chrząstawa Mała) nebo Klarenkranst, kraj Breslau, 9–11 km od Vielguthu; matriky 1590–1650 nejsou. **2. kolo hotovo (č. 2516–2517, [výsledek](../2026-12-11-wenige-kranst-kolo2/README.md)):** Güller v Kranstu v prošlých pramenech není (Steuer-Rectification 1723 jen domkáři Haller v Klarenkranstu); urbáře 1570–1660 bez skenů; Kranst byl „hostem“ ev. Laskowitz, jejíž nejstarší kniha (1587) existovala ještě 1782. Dál [3. kolo](../../../zadani_lokalni_wenige_kranst_kolo3.md) (Opus): soupisy matrik a katalogy pro Laskowitz a Jeltsch, Ehrhardt díl 1 s. 556, Soffner 1899, repertoria klarisek a Sandstiftu, rejstřík FS Ohlau. [Zadání 1. kola](../../../zadani_lokalni_wenige_kranst_kolo1.md) · [Historie](historie.md#t2-36-3-kolo-průběh-do-11-12-2026) |
+
 ## T1-7 3. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

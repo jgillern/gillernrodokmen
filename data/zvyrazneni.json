@@ -914,14 +914,14 @@
  "n_1820_pigl_josef": {
   "boxes": [
    [
-    0.0,
-    0.83,
-    1.0,
-    0.985
+    0.036,
+    0.779,
+    0.96,
+    0.917
    ]
   ],
   "status": "ok",
-  "note": ""
+  "note": "Poslední zápis na stránce včetně jména dítěte a obou sloupců rodičů."
  },
  "n_1821_melichova_katerina": {
   "boxes": [
@@ -938,14 +938,14 @@
  "o_1844_pigl_sedinova": {
   "boxes": [
    [
-    0.0,
-    0.1,
-    1.0,
-    0.32
+    0.026,
+    0.151,
+    0.986,
+    0.322
    ]
   ],
   "status": "ok",
-  "note": ""
+  "note": "První zápis na snímku. Datum je v levém sloupci."
  },
  "n_1867_richtr_frantisek": {
   "boxes": [
@@ -1010,14 +1010,14 @@
  "n_1876_otradovcova_bozena": {
   "boxes": [
    [
-    0.0,
-    0.39,
-    1.0,
-    0.78
+    0.017,
+    0.465,
+    0.987,
+    0.828
    ]
   ],
   "status": "ok",
-  "note": ""
+  "note": "Řádek Boženy včetně konce údaje o Vojtěchu Pětivlasovi ve sloupci otce."
  },
  "o_1893_hridel_stetinova": {
   "boxes": [
@@ -1082,14 +1082,14 @@
  "n_1830_stetina_jan": {
   "boxes": [
    [
-    0.0,
-    0.2,
-    1.0,
-    0.31
+    0.023,
+    0.273,
+    0.991,
+    0.378
    ]
   ],
   "status": "ok",
-  "note": ""
+  "note": "Řádek Jana Štětiny od data narození až po poznámku o vydaném dokladu."
  },
  "o_1826_stetina_vdova_anna": {
   "boxes": [

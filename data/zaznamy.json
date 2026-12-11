@@ -1178,35 +1178,37 @@
     "odkaz": "https://ebadatelna.soapraha.cz/d/12590/52"
   },
   {
-    "klic": "n_1820_pigl_josef",
-    "druh": "N",
-    "datum": "12. 3. 1820",
-    "nazev": "Narození Josefa Pigla, Střezimíř č. 46",
-    "shrnuti": "12. 3. 1820, Střezimíř č. 46 (křtil Joannes Polz, kaplan; bába Ludmila … ze Střezimíře): Josef Pigl, syn Jakuba Pigla, domkáře ve Střezimíři, poddaného k Jistebnici (?), a Josefy, dcery … Duška (?), … z Klepaného (?), a matky Barbory (?) roz. Hulkové (?). Kmotři Jakub Nowak, sedlák z …, a Anna Wiš (?), selka z … – čtení většiny jmen nejisté.",
-    "svazek": "strezimir_n1816",
-    "strana": "89 (Střezimíř)",
-    "odkaz": "https://ebadatelna.soapraha.cz/d/12590/79"
+   "klic": "n_1820_pigl_josef",
+   "druh": "N",
+   "datum": "12. 3. 1820",
+   "nazev": "Narození Josefa Pigla, Střezimíř č. 46",
+   "shrnuti": "12. 3. 1820, Střezimíř č. 46. Josef Pigl, syn domkáře Jakuba Pigla a Josefy, dcery Tomáše Duška (?) z Pačic (?). Jeho křest i oddavky z roku 1844 mají stejná jména rodičů a děda z matčiny strany. Křtil kaplan Jan Polz, bábou byla Ludmila … ze Střezimíře. Kmotři Jakub Novák a Anna Višová (?).",
+   "svazek": "strezimir_n1816",
+   "strana": "s. 89, sn. 79, poslední zápis (Střezimíř)",
+   "odkaz": "https://ebadatelna.soapraha.cz/d/12590/79",
+   "pozn": "Ve sloupci matky je čteno „Tomasse Dusska z Paczicz“ (?). Jméno její matky lze pracovně číst jako „Dorotky“ (?). Přesné čtení příjmení a určení obce jsou otevřené."
   },
   {
    "klic": "n_1821_melichova_katerina",
    "druh": "N",
    "datum": "20. 10. 1821",
    "nazev": "Narození Kateřiny Melichové, Mezno č. 35 (fara Střezimíř)",
-   "shrnuti": "20. 10. 1821, Mezno č. 35. Kateřina Melichová, dcera Jana Melicha z Mezna, poddaného k Jistebnici, a Barbory, dcery Tomáše Švece (?) a Anny. Křest bratra Martina z roku 1820 opakuje údaje o rodičích a prarodičích z matčiny strany.",
+   "shrnuti": "20. 10. 1821, Mezno č. 35. Kateřina Melichová, dcera Jana Melicha, domkáře poddaného k Jistebnici, a Barbory, dcery Tomáše Šventaly (?) a Anny. V zápisu je čteno „Swen-tala“ (?). Křest bratra Martina z roku 1820 opakuje údaje o rodičích a prarodičích z matčiny strany.",
    "svazek": "strezimir_n1816",
-   "strana": "65 (Mezno)",
+   "strana": "s. 65, sn. 62 (Mezno)",
    "odkaz": "https://ebadatelna.soapraha.cz/d/12590/62",
-   "pozn": "Snímek znovu přečten společně s křtem Martina. Obec děda, rodné příjmení babičky a některá jména kmotrů nejistá."
+   "pozn": "Oba křty dávají podobnou podobu dědova příjmení. Obec děda, rodné příjmení babičky a některá jména kmotrů zůstávají nejistá. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
   },
   {
-    "klic": "o_1844_pigl_sedinova",
-    "druh": "O",
-    "datum": "16. 6. 1844",
-    "nazev": "Sňatek Josefa Pigla a Marie Šedinové, Střezimíř (Mezno č. 40)",
-    "shrnuti": "16. 6. 1844, Mezno č. 40 (oddával P. Hinkelmann, administrátor): Josef Pigl, krejčovský tovaryš ze Střezimíře č. 46, 24 let, syn Jakuba Pigla, krejčího z Mezna, a Josefy, dcery Tomáše Duška (?), … z Pačic (?) – a Marie, dcera Jana Šediny, domkáře z Mezna č. 40, a Marianny roz. … (?) z Rašovic (?), 24 let. Svědci František Melich, sedlák z Mezna, a Václav Plomenský (?), domkář z Mezna.",
-    "svazek": "strezimir_11",
-    "strana": "fol. 17",
-    "odkaz": "https://ebadatelna.soapraha.cz"
+   "klic": "o_1844_pigl_sedinova",
+   "druh": "O",
+   "datum": "16. 7. 1844",
+   "nazev": "Sňatek Josefa Pigla a Marie Šedinové, Střezimíř (Mezno č. 40)",
+   "shrnuti": "16. 7. 1844, Mezno č. 40 (oddával P. Hinkelmann, administrátor): Josef Pigl, krejčovský tovaryš ze Střezimíře č. 46, 24 let, syn Jakuba Pigla, krejčího z Mezna, a Josefy, dcery Tomáše Duška (?), … z Pačic (?) – a Marie, dcera Jana Šediny, domkáře z Mezna č. 40, a Marianny roz. … (?) z Rašovic (?), 24 let. Svědci František Melich, sedlák z Mezna, a Václav Plomenský (?), domkář z Mezna.",
+   "svazek": "strezimir_11",
+   "strana": "fol. 17, sn. 19, první zápis",
+   "odkaz": "https://ebadatelna.soapraha.cz/d/12585/19",
+   "pozn": "Den je zapsán „16 čerwen-ce“. Na témže řádku je povolení ze dne 22. června 1844 a ohlášky včetně svátku Petra a Pavla."
   },
   {
     "klic": "n_1867_richtr_frantisek",
@@ -1259,14 +1261,15 @@
     "odkaz": "https://ebadatelna.soapraha.cz/d/11705/388"
   },
   {
-    "klic": "n_1876_otradovcova_bozena",
-    "druh": "N",
-    "datum": "28. 7. 1876",
-    "nazev": "Narození Boženy Otradovcové, Mutice č. 22 (fara Nová Ves u Mladé Vožice)",
-    "shrnuti": "28. 7. 1876 narozena, 30. 7. pokřtěna (Josef Dvořák, farář), Mutice č. 22: Božena Otradovcová, dcera Františka Otradovce, rolníka z Mutic č. 22, syna Františka Otradovce, chalupníka v Nových Dvořích č. ? (okres Sedlčany), a Františky, dcery Vojtěcha Pětivlasa, rolníka ze Zhoře (?), okres Tábor – a Karoliny, dcery Jakuba Děda, rolníka v Dolním Dobřejově č. 1, a Františky, dcery Josefa Křemena, rolníka v Červeném Újezdě (okres Sedlčany). Kmotři František Sobíšek, chalupník v Rohově č. 9, a Antonie …, dcera Jakuba Děda z Dobřejova č. 1; bába Apollonie Nová z Nové Vsi č. 14.",
-    "svazek": "novaves_6",
-    "strana": "234 (ves Mutice)",
-    "odkaz": "https://digi.ceskearchivy.cz/5972/243"
+   "klic": "n_1876_otradovcova_bozena",
+   "druh": "N",
+   "datum": "28. 7. 1876",
+   "nazev": "Narození Boženy Otradovcové, Mutice č. 22 (fara Nová Ves u Mladé Vožice)",
+   "shrnuti": "28. 7. 1876 narozena, 30. 7. pokřtěna (Josef Dvořák, farář), Mutice č. 22: Božena Otradovcová, dcera Františka Otradovce, rolníka z Mutic č. 22, syna Františka Otradovce, chalupníka v Nových Dvořích č. ? (okres Sedlčany), a Františky, dcery Vojtěcha Pětivlasa, rolníka v tehdejším táborském okrese – a Karoliny, dcery Jakuba Děda, rolníka v Dolním Dobřejově č. 1, a Františky, dcery Josefa Křemena, rolníka v Červeném Újezdě (okres Sedlčany). Kmotři František Sobíšek, chalupník v Rohově č. 9, a Antonie …, dcera Jakuba Děda z Dobřejova č. 1; bába Apollonie Nová z Nové Vsi č. 14.",
+   "svazek": "novaves_6",
+   "strana": "234 (ves Mutice)",
+   "odkaz": "https://digi.ceskearchivy.cz/5972/243",
+   "pozn": "Sloupec otce jmenuje Vojtěcha Pětivlasa jako rolníka v tehdejším táborském okrese. Přesné čtení obce je nejisté."
   },
   {
     "klic": "o_1893_hridel_stetinova",
@@ -1322,13 +1325,13 @@
   {
    "klic": "n_1830_stetina_jan",
    "druh": "N",
-   "datum": "5. 6. (?) 1830",
+   "datum": "5. 9. 1830",
    "nazev": "Narození Jana Štětiny, Horosedly č. 2 (fara Mirovice)",
-   "shrnuti": "1830, Horosedly č. 2. Jan, syn sedláka Vojtěcha Štětiny a Anny z Plíškovic č. 8. Otcovi rodiče jsou Tomáš Štětina a Alžběta Turková z Chraštiček, matčini rodiče Vojtěch z Plíškovic č. 8 a Rozina. Matčino rodné příjmení Kodalová uvádějí Janovy oddavky z roku 1860.",
+   "shrnuti": "5. 9. 1830 se v Horosedlech č. 2 narodil a byl pokřtěn Jan, syn sedláka Vojtěcha Štětiny a Anny z Plíškovic č. 8. Otcovi rodiče jsou Tomáš Štětina a Alžběta Turková z Chraštiček, matčini rodiče Vojtěch z Plíškovic č. 8 a Rozina. Matčino rodné příjmení Kodalová uvádějí Janovy oddavky z roku 1860.",
    "svazek": "mirovice_7",
-   "strana": "26 (Horosedly 1830–1831)",
+   "strana": "s. 26, sn. 29 (Horosedly)",
    "odkaz": "https://digi.ceskearchivy.cz/5610/29",
-   "pozn": "Rodné příjmení Roziny a den narození zůstávají nejisté. Na okraji „d. 18. Julii 1860“, pravděpodobně vydání dokladu pro oddavky."
+   "pozn": "Jan se podle zápisu 5. září narodil i byl pokřtěn. Rodné příjmení Roziny zůstává nejisté. Na okraji „d. 18. Julii 1860“, pravděpodobně vydání dokladu pro oddavky."
   },
   {
    "klic": "o_1826_stetina_vdova_anna",
@@ -11626,7 +11629,7 @@
   "strana": "s. 39, sn. 30, třetí zápis",
   "svazek": "chrastice_06",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6025/30",
-  "pozn": "Den v únoru není čitelný. Příbytky snoubenců zapsány zřejmě jako č. 9 a 10."
+  "pozn": "Den v únoru není čitelný. Příbytky snoubenců zapsány zřejmě jako č. 9 a 10. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
  },
  {
   "klic": "n_1804_chrasticky_stetina_vojtech",
@@ -11637,7 +11640,7 @@
   "strana": "s. 63, sn. 62",
   "svazek": "chrastice_03",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6022/62",
-  "pozn": "Číslo domu u křtu je nejasné. Chraštičky č. 17 je doložené bydliště při oddavkách roku 1826."
+  "pozn": "Číslo domu u křtu je nejasné. Chraštičky č. 17 je doložené bydliště při oddavkách roku 1826. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
  },
  {
   "klic": "o_1840_dolni_dobrejov_ded_kremenova",
@@ -11648,7 +11651,7 @@
   "strana": "s. 6, sn. 8, poslední zápis",
   "svazek": "strezimir_11",
   "odkaz": "https://ebadatelna.soapraha.cz/d/12585/8",
-  "pozn": "Rodná příjmení obou matek a obec původu Anny jsou nejistá. O jednu řádku výš jsou oddavky Jakubovy sestry Marie ve stejný den."
+  "pozn": "Rodná příjmení obou matek a obec původu Anny jsou nejistá. V řádku výše jsou oddavky Jakubovy sestry Marie ve stejný den. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
  },
  {
   "klic": "n_1810_dolni_dobrejov_ded_jakub",
@@ -11659,18 +11662,18 @@
   "strana": "s. 31, sn. 35, poslední zápis",
   "svazek": "strezimir_05_n",
   "odkaz": "https://ebadatelna.soapraha.cz/d/12591/35",
-  "pozn": "Přesné znění příjmení děda, obec č. 3 a jména kmotrů jsou nejistá."
+  "pozn": "Nejisté je přesné znění příjmení děda, obec s domem č. 3 a jména kmotrů. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
  },
  {
   "klic": "n_1820_mezno_melich_martin",
   "druh": "N",
   "datum": "24. 10. 1820",
   "nazev": "Křest Martina Melicha, Mezno č. 35",
-  "shrnuti": "Martin, syn domkáře Jana Melicha z Mezna a Barbory, dcery Tomáše Švece (?) a Anny. Křest Martinovy sestry Kateřiny v roce 1821 uvádí stejnou adresu a stejné rodiče i prarodiče z matčiny strany.",
+  "shrnuti": "Martin, syn domkáře Jana Melicha z Mezna a Barbory, dcery Tomáše Šventaly (?) a Anny. V zápisu je čteno „Swentala“ (?). Křest Martinovy sestry Kateřiny v roce 1821 uvádí stejnou adresu, rodiče i prarodiče z matčiny strany.",
   "strana": "s. 62, sn. 59",
   "svazek": "strezimir_n1816",
   "odkaz": "https://ebadatelna.soapraha.cz/d/12590/59",
-  "pozn": "Zápis zaznamenán při starším hledání č. 245. Čtení jména děda, jeho obce a rodného příjmení babičky zůstávají nejistá."
+  "pozn": "Zápis zaznamenán při starším hledání č. 245. Čtení příjmení a obce děda i rodného příjmení babičky zůstávají nejistá. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
  },
  {
   "klic": "n_1838_koupe_teskova_marie",

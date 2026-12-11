@@ -1,5 +1,11 @@
 
 
+## T2-17 4. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| T2-17 | **Moravský Beroun a Šternberk – rodina Gilge / Bilge:** berounské městské knihy 5121120–5121122 přečteny celé (2. kolo); 3. kolo: kam odešel Hans Gilge (Beroun 1618–1639) – šternberské purkrechtní knihy 5082793, 5082795, svatební smlouvy 5123114, gruntovní 5082800, matrika Št I 1 (všechny tvary Gilg / Gily / Bilge); Michel Bilgen „von ?übendorff“ 1617/1618 | 2 | nízká | střední | FamilySearch, ZA Opava (katalog) | Opus | rozpracováno. **2. kolo hotovo 10. 12. (č. 2457–2458, [výsledek](../2026-12-10-beroun-gilg-kolo2/README.md)):** Hans Gilge usedlík v Berouně 1618–1639, pak mizí – téměř jistě otec šternberského koláře Christopha (1650); rodina Bilge / Gilge v Berouně od 1587 (Bartel pekař a bratr Michel 1617); „Georg Zilgen“ opraveno na Georg Gilge (1640–1641); Christoph Giller ani Valentin Gyller v knihách nejsou. **Pokračuje 3. kolem** [zadani_lokalni_beroun_gilyove_kolo3.md](../../../zadani_lokalni_beroun_gilyove_kolo3.md) (Opus) – Šternberk po 1639. [Výsledek 1. kola (T2-15)](../2026-11-30-beroun-gilyove/README.md) · [Historie](historie.md#t2-17-3-kolo-průběh-do-10-12-2026) |
+
 ## T6-6 12. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

@@ -5018,15 +5018,15 @@
     "pozn": "FamilySearch DGS 5387534 (Burials 1681–1745, vol. 6190); našel pomocník (T2-12), cloudový Claude ověřil výřez."
   },
   {
-    "klic": "o_1650_sternberk_christoph_gilgs_kolar",
-    "druh": "O",
-    "datum": "2. 9. 1650",
-    "nazev": "Šternberk: sňatek koláře Christopha, syna zemřelého Hanse Gilgse (?) „von Bähren“ (?), s Annou, vdovou po koláři Heinrichu Schultzovi (?)",
-    "shrnuti": "2. 9. 1650 byl ve Šternberku oddán Christoph, kolářský tovaryš, manželský syn zemřelého Hanse Gilgse (?) „von Bähren“ (?) – nejspíš Moravský Beroun (Bärn), čtení místa nejisté – s Annou, pozůstalou vdovou po Heinrichu Schultzovi (?), měšťanu a koláři ve Šternberku. Svědci Georg Nössel (?) a Balthasar Mitschke (?). Svatební smlouva v knize smluv je z 10. 9. 1650 („Christoph gillges … deß Hans gillges zu Bähren (?) nachgelassenen Sohnes“). Kolář je jiný muž než kunčický rychtář Christoph Giller (ten byl tehdy ženatý se Susannou Bartsch a dožil se roku 1704); 21. 9. 1651 je kmotrem jako „Christoph Gilly“.",
-    "pozn": "Otec Hans je pravděpodobně „Hansel Gilgens (?)“ / „Hans Gilge“, usedlík v Moravském Berouně 1618–1639 (j_1618_beroun_gilge_hans_koupe, j_1635_beroun_gilge_hans_splatky); to podporuje čtení „von Bähren“ = Beroun. Doplněno 10. 12. 2026 (data/badani/2026-12-10-beroun-gilg-kolo2).",
-    "strana": "Št I 1, sňatky, str. 465, sn. 237",
-    "svazek": "st_i_1_7538",
-    "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263"
+   "klic": "o_1650_sternberk_christoph_gilgs_kolar",
+   "druh": "O",
+   "datum": "2. 9. 1650",
+   "nazev": "Šternberk: sňatek koláře Christopha, syna zemřelého Hanse Gilgse (?) „von Bähren“ (?), s Annou, vdovou po koláři Heinrichu Schultzovi (?)",
+   "shrnuti": "2. 9. 1650 byl ve Šternberku oddán Christoph, kolářský tovaryš, manželský syn zemřelého Hanse Gilgse (?) „von Bähren“ (?) – nejspíš Moravský Beroun (Bärn), čtení místa nejisté – s Annou, pozůstalou vdovou po Heinrichu Schultzovi (?), měšťanu a koláři ve Šternberku. Svědci Georg Nössel (?) a Balthasar Mitschke (?). Svatební smlouva v knize smluv je z 10. 9. 1650 („Christoph gillges … deß Hans gillges zu Bähren (?) nachgelassenen Sohnes“). Kolář je jiný muž než kunčický rychtář Christoph Giller (ten byl tehdy ženatý se Susannou Bartsch a dožil se roku 1704); 21. 9. 1651 je kmotrem jako „Christoph Gilly“.",
+   "pozn": "Otec Hans je pravděpodobně „Hansel Gilgens (?)“ / „Hans Gilge“, usedlík v Moravském Berouně 1618–1639 (j_1618_beroun_gilge_hans_koupe, j_1635_beroun_gilge_hans_splatky); to podporuje čtení „von Bähren“ = Beroun. Doplněno 10. 12. 2026 (data/badani/2026-12-10-beroun-gilg-kolo2). Při novém čtení (T2-17, 3. kolo) čte pomocník svědky „Georg Nüßler (?)“ a „Balthasar Witschke (?)“, ve smlouvě „Georg Nüßel (?) und Baltzer Witschke (?) beede Mitbürger alhier“; dům a roli koláře viz j_1650_sternberk_gillges_dum_role.",
+   "strana": "Št I 1, sňatky, str. 465, sn. 237",
+   "svazek": "st_i_1_7538",
+   "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263"
   },
   {
     "klic": "j_1763_hkr_giller_christian_quittierung",
@@ -11249,5 +11249,38 @@
   "strana": "s. 245–246, DGS 7997013 (složka _002) sn. 126 (index)",
   "odkaz": "https://www.familysearch.org/ark:/61903/1:1:6ZQV-JXHL",
   "pozn": "Jen index, obraz jen v centru FamilySearch. [domněnka] Indexátor nejspíš spojil dvě jména, např. „Woyciechowsky geb. Winkler“ nebo „Winkler, verw. Woyciechowsky“; kdo zemřelá byla, zůstává otevřené. Příjmení Winkler nese i Charlotte von Winkler, manželka Josepha von Gillern (sňatek 1818 Rosnochau); souvislost nedoložena."
+ },
+ {
+  "klic": "j_1650_sternberk_gillges_dum_role",
+  "druh": "J",
+  "datum": "28. 12. 1650 – 28. 8. 1652",
+  "nazev": "Šternberk: kolář Christoph Gillges (Gillg, Gilly) přebírá dům vdovy Schultzové a kupuje roli",
+  "shrnuti": "Gruntovní kniha Šternberka: 28. 12. 1650 se před městským rychtářem a purkmistrem Martinem Tünckelem dostavil kolář „Christoph Gillg“ s manželkou Annou, vdovou po Heinrichu Schultzovi, a podle svatební smlouvy z 10. 9. 1650 převzal dům, který Anna 1. 3. 1650 koupila po svém otci (fol. 498–499). Závdavek 60 zl. složil ve dvou splátkách, 16. 6. 1651 první dědické peníze 10 zl. („Christoph Gilly“); 31. 10. 1651 prodal Johann Cambinus, švagr nevěsty, dědický podíl své zesnulé manželky na částce „auf Christoph Gillgen Hauß“ Georgu Ulricimu (fol. 499v–500). 28. 8. 1652 koupil „Christoph Gilly Wagner“ od kožešníka Hanse Meiwalda roli za cihelnou a zaplatil hotově (fol. 546). Ve svatební smlouvě z 10. 9. 1650 (kniha smluv DGS 5123114, fol. 15–15v) stáli za ženicha měšťané Georg Nüßel (?) a Baltzer Witschke (?).",
+  "svazek": "fs_sternberk_grundbuch_1629",
+  "strana": "fol. 499 (sn. 966), 499v (sn. 967), 500 (sn. 968), 546 (sn. 1062); rejstřík sn. 8",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-9T15-Q7M",
+  "pozn": "Přečetl pomocník (T2-17, 3. kolo). Jméno je v téže knize psáno Gillges, Gillg, Gilly a Gillgen. Kolář je jiný muž než kunčický rychtář Christoph Giller (ten byl tehdy ženatý se Susannou Bartsch). Nesvědčí o tom, že by kolář šel do Kunčic: ještě 1652 kupuje půdu ve Šternberku."
+ },
+ {
+  "klic": "n_1641_sternberk_kmotra_ursula_hans_giller",
+  "druh": "N",
+  "datum": "9. 3. 1641",
+  "nazev": "Šternberk: kmotrou je „Vrsula Hanß gillerß“, žena Hanse Gillera",
+  "shrnuti": "Křestní matrika Šternberka, březen 1641, řádek 9: otec Thomas Gö? (?) z „Bo?tzhau“ (?), matka Ursula, dítě Eva; kmotr Thomas Primel (?), kmotra „Vrsula Hanß gillerß“ – Uršula, žena Hanse Gillera.",
+  "svazek": "st_i_1_7538",
+  "strana": "str. 18–19, sn. 11",
+  "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263",
+  "pozn": "Přečetl pomocník (T2-17, 3. kolo), výřez ověřil Claude: příjmení čtu „gillerß“ s malým g, tatáž ruka píše 25. 2. 1641 kmotra „Andreß gily“. [úsudek] Hans je nejspíš Hans Gilge, usedlík v Moravském Berouně 1618–1639, otec šternberského koláře Christopha (1650)."
+ },
+ {
+  "klic": "o_1641_sternberk_weber_giller_elisabeth",
+  "druh": "O",
+  "datum": "17. 11. 1641",
+  "nazev": "Šternberk: sňatek Elisabeth, dcery měšťana Hanse Gillera (?), s olomouckým perníkářským tovaryšem Georgem Weberem",
+  "shrnuti": "Oddací matrika Šternberka: 17. listopadu 1641 byl oddán Georg Weber, perníkářský tovaryš z Olomouce, s Elisabeth, dcerou Hanse Gillera (?), zdejšího spoluměšťana (?).",
+  "svazek": "st_i_1_7538",
+  "strana": "str. 456, sn. 233",
+  "odkaz": "https://digi.archives.cz/da/permalink?xid=be93e27c-f13c-102f-8255-0050568c0263",
+  "pozn": "Přečetl pomocník (T2-17, 3. kolo), výřez ověřil Claude. Počáteční písmeno příjmení je nejisté: G, nebo Z (čtení „Zeillers“ nelze vyloučit); slovo „mitburgers“ (?) je také nejisté. [úsudek] Pokud jde o Gillera, je to nejspíš rodina Hanse a Uršuly z křtu 9. 3. 1641."
  }
 ]

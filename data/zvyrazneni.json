@@ -12316,5 +12316,41 @@
   ],
   "status": "ok",
   "note": "Údaje indexu FamilySearch (obraz nepřístupný)"
+ },
+ "n_1641_sternberk_kmotra_ursula_hans_giller": {
+  "boxes": [
+   [
+    0.0,
+    0.385,
+    1.0,
+    0.47
+   ]
+  ],
+  "status": "ok",
+  "note": "Řádek 9: kmotra Vrsula Hanß gillerß"
+ },
+ "o_1641_sternberk_weber_giller_elisabeth": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": "Georg Weber × Elisabeth, dcera Hanse Gillera (?)"
+ },
+ "j_1650_sternberk_gillges_dum_role": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Fol. 499: Christoph Gillg, kolář, přebírá dům 28. 12. 1650"
  }
 }

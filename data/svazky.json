@@ -4276,5 +4276,26 @@
   "svazek": "Neumarkt, Taufen 1612–1642, DGS 007993584",
   "popis": "Katalog č. 319117. Film obsahuje 283 snímků. Na sn. 194 je štítek AS 1983; vpravo zápis č. 71 ze 14. 8. 1620.",
   "url": "https://www.familysearch.org/pl/search/catalog/319117"
+ },
+ "tisk_provinzialblaetter_1815_12": {
+  "archiv": "Śląska Biblioteka Cyfrowa, edice 18984",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, sv. 62, sešit 12 (prosinec 1815)",
+  "popis": "S. 564, snímek PDF 72, oddavky pod záhlavím Im December.",
+  "url": "https://sbc.org.pl/dlibra/publication/21657/edition/18984"
+ },
+ "tisk_provinzialblaetter_1840_07": {
+  "archiv": "Śląska Biblioteka Cyfrowa, edice 737174",
+  "portal": "Śląska Biblioteka Cyfrowa",
+  "svazek": "Schlesische Provinzialblätter, sv. 112, sešit 7 (červenec 1840)",
+  "popis": "S. 84, snímek PDF 86, červnová narození dcer ve Vratislavi.",
+  "url": "https://sbc.org.pl/dlibra/publication/788165/edition/737174"
+ },
+ "tisk_sz_1913_217": {
+  "archiv": "Biblioteka Uniwersytecka we Wrocławiu, GSL P 31292 IV, roč. 172, č. 217",
+  "portal": "Biblioteka Cyfrowa Uniwersytetu Wrocławskiego",
+  "svazek": "Schlesische Zeitung, 29. března 1913, č. 217, Sechster Bogen",
+  "popis": "Snímek PDF 19, první sloupec, vratislavská soudní výzva ze 17. března 1913.",
+  "url": "https://bibliotekacyfrowa.pl/Content/138925/GSL_P_31292_IV_1913_26511_217.pdf?handler=pdf#page=19"
  }
 }

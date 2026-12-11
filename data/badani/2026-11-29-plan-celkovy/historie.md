@@ -4,6 +4,13 @@
 
 
 
+## T6-1 a T6-5, Haynová a dědicové Thekly 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-1 | Obraz oznámení sňatku Arnold v Lehnici v prosinci 1815 | 6 | – | velký | SBC | ChatGPT | Hotovo (č. 2545, 2551). Caroline Auguste byla dříve Haynová, sjednocena v rodině z Kulmikau. Dědictví po Philippine 1782 a rodiče dětí Carla Josepha zůstávají otevřené. [Výsledek](../2026-12-11-hayn-arnold-thekla-gillern/README.md) |
+| T6-5 | Hledat rodinnou vazbu Oswalda v soudním tisku také přes známé příbuzné | 6 | – | velký | BUWr, SBC | ChatGPT | Hotovo (č. 2546–2548). Dědictví po Thekle jmenuje Arthura, Olgu, lehnického kapitána a dvě manželky. T6-5 obnoveno, přesná vazba k Moritzovi otevřená. [Výsledek](../2026-12-11-hayn-arnold-thekla-gillern/README.md) |
+
 ## T2-36 4. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

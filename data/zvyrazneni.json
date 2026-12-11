@@ -12676,5 +12676,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "o_1815_liegnitz_arnold_gillern_hayn": {
+  "boxes": [
+   [
+    0.035,
+    0.8,
+    0.975,
+    0.988
+   ]
+  ],
+  "status": "ok",
+  "note": "Sňatek k 4. prosinci, poslední čtyři řádky výřezu."
+ },
+ "n_1840_breslau_gillern_thekla": {
+  "boxes": [
+   [
+    0.018,
+    0.675,
+    0.982,
+    0.768
+   ]
+  ],
+  "status": "ok",
+  "note": "Zápis na konci prvního a v následujícím řádku, jméno Tekul. Wilh. Emilie."
+ },
+ "j_1913_breslau_gillern_thekla_dedici": {
+  "boxes": [
+   [
+    0.015,
+    0.038,
+    0.993,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": "Celý první sloupec s dědickou výzvou, nahoře je číslo vydání."
  }
 }

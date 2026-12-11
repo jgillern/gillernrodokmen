@@ -1451,17 +1451,19 @@
       "krest": "Friedrich Benno Alexander Wilhelm Oswald",
       "roky": "* 17. 9. 1828 Goldberg – † 7. 5. 1897 Bydhošť",
       "stav": "doc",
-      "vazba": "Syn Moritze Eduarda Alexandra von Giller a Henrietty Dorothey rozené Hincke. Napojení Moritzovy rodiny na hlavní kmen zůstává otevřené.",
+      "vazba": "Syn Moritze Eduarda Alexandra von Giller a Henrietty Dorothey rozené Hincke. Jeho děti spojuje soudní výzva s lehnickými Gillerny. Přesná cesta k hlavnímu kmeni se dál hledá.",
       "fakta": [
         "Narozen 17. 9. 1828 v Goldbergu (Złotoryja), katolicky pokřtěn 9. 10. 1828. Matrika jmenuje oba rodiče, poručíka Carla Friedricha Wilhelma von Giller a majora ve výslužbě von Giller z Lehnice.",
         "Později evangelík, penzista s bydlištěm ve Štětíně. Zemřel 7. 5. 1897 v Bydhošti. Úmrtí ohlásil syn Arthur.",
         "Pozdější přípis u křtu uvádí „1854 verheiratet“. Rodopisný lexikon uvádí jako manželku Marii Lutze.",
-        "Manželka Marie rozená Lutze (1829–1877). Gotha uvádí děti Arthura a Olgu. Kristiána z Koryčan označuje za Oswaldova praděda, mezilehlé generace neuvádí."
+        "Manželka Marie rozená Lutze (1829–1877). Gotha uvádí děti Arthura a Olgu. Kristiána z Koryčan označuje za Oswaldova praděda, mezilehlé generace neuvádí.",
+        "Arthur i Olga byli podle vratislavské soudní výzvy z roku 1913 zjištěnými dědici Thekly von Gillern. Mezi prarodiči, od nichž se dědické právo odvozuje, figuruje lehnický kapitán Carl Friedrich von Gillern a jeho dvě manželky."
       ],
       "zaznamy": [
         "n_1828_goldberg_giller_oswald",
         "z_1897_gillern_oswald",
-        "j_1884_gotha_gillern_oswald_olga"
+        "j_1884_gotha_gillern_oswald_olga",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -1492,12 +1494,14 @@
         "Poznaňská pobytová karta potvrzuje narození 4. 4. 1855 v Altwasseru u Hlohova a uvádí manželku Annu Strobellovou.",
         "Literatura klade sňatek na 30. 3. 1882 do Berlína. Poznaňská pobytová karta uvádí 6. 5. 1882 příjezd manželů z Alfeldu, odkud Anna pocházela.",
         "Arthur roku 1897 ohlásil úmrtí otce v Bydhošti.",
+        "V březnu 1913 ho vratislavský soud uvádí mezi zjištěnými dědici Thekly von Gillern jako generálmajora a velitele 17. brigády polního dělostřelectva ve Schwerinu.",
         "Pruský generálporučík, zemřel 4. 5. 1916 v Berlíně."
       ],
       "zaznamy": [
         "j_1882_poznan_gillern_arthur_karta",
         "z_1897_gillern_oswald",
-        "j_1884_gotha_gillern_oswald_olga"
+        "j_1884_gotha_gillern_oswald_olga",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -1523,10 +1527,12 @@
       "stav": "lit",
       "vazba": "Podle Gothy 1884 dcera Oswalda von Gillern a Marie rozené Lutze.",
       "fakta": [
-        "Podle Gothy se narodila 10. 4. 1858. V době vydání ročenky byla provdaná za Arthura Ackermanna, pruského nadporučíka polního dělostřeleckého pluku č. 11."
+        "Podle Gothy se narodila 10. 4. 1858. V době vydání ročenky byla provdaná za Arthura Ackermanna, pruského nadporučíka polního dělostřeleckého pluku č. 11.",
+        "V březnu 1913 ji vratislavský soud uvádí mezi zjištěnými dědici Thekly von Gillern jako vdovu Olgu Ackermannovou rozenou svobodnou paní von Gillern ve Štětíně."
       ],
       "zaznamy": [
-        "j_1884_gotha_gillern_oswald_olga"
+        "j_1884_gotha_gillern_oswald_olga",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -2369,6 +2375,7 @@
       "stav": "lit",
       "vazba": "Gillernové v pruském Slezsku a Prusku. Generál Ernst Heinrich (1730–1792) byl mladší bratr našeho Maximiliána. Přesné napojení Oswaldovy větve zůstává otevřené.",
       "fakta": [
+        "Vratislavská soudní výzva z roku 1913 uvádí Oswaldovy děti Arthura a Olgu mezi zjištěnými dědici Thekly von Gillern, vnučky lehnického kapitána Carla Friedricha von Gillern. Výzva odvozuje dědické právo od potomků Thekliných prarodičů. Přesný stupeň příbuzenství a rodiče Moritze dál hledáme.",
        "V katolické Stínavě se 16. 6. 1744 ženil Johann Gottlieb Bergmann (?), myslivec u pana von Giller v Altwohlau. Zaměstnavatelovo křestní jméno zápis neuvádí.",
         "Carl Friedrich Wilhelm von Gillern se 15. 10. 1817 oženil s von Königovou ve Vratislavi. Je pravděpodobně totožný s lehnickým poručíkem z Oswaldova křtu. Samostatný profil sleduje jeho matriční a vojenské stopy.",
         "V katolické matrice Hochkirchu je v Rettkau v letech 1750–1754 doloženo pět dětí Marie Franciscy rozené hraběnky von Osteschau. Nově Ernst Wilhelm (28. 5. 1753) a Leopold Antonius (30. 5. 1754). Leopoldův zápis výslovně jmenuje Franze Josepha a rok 1753 přesně potvrzuje kmotrovství koryčanského páru.",
@@ -2487,7 +2494,8 @@
         "o_1817_breslau_gillern_carl_von_koenig",
         "j_1828_halberstadt_gillern_7_kyrysnicky_pluk",
         "j_1880_weber_jb8_kmenovy_list_gillern_kruger_120",
-        "z_1870_pflugradt_jb2_gillern_padl"
+        "z_1870_pflugradt_jb2_gillern_padl",
+        "j_1913_breslau_gillern_thekla_dedici"
       ]
     },
     "dominika_rettkau": {
@@ -7518,16 +7526,21 @@
       ]
     },
     "giller_hayn_lehnice": {
-      "jmeno": "Auguste von Gillern, provdaná Haynová",
-      "roky": "× 28. 5. 1804 Kulmikau",
+      "jmeno": "Caroline Auguste von Gillern, provdaná Haynová a Arnoldová",
+      "roky": "asi * 1788/1789 – † 14. 2. 1827 Vratislav",
       "stav": "doc",
-      "vazba": "Sestra Leopolda von Gillern. Dcera barona Johanna von Gillern, držitele Kulmikau (zpráva 1810); ten je podle oznámení z roku 1804 Johann Christoph.",
-      "fakta": ["V prosinci 1811 se jí na Kulmikau narodila dcera Amalie Auguste: „Dr. Hayn geb. Freyin v. Gillern auf Culmikau, den 12., Amalie Auguste“ (Schlesische Provinzialblätter 1812, 2. sešit, s. 180).", 
-        "Dne 28. 5. 1804 se v Kulmikau provdala za lékaře a veřejného porodníka Hayna z Lehnice. Oznámení ji uvádí jménem Auguste a označuje za dceru zdejšího barona. Otcovo křestní jméno chybí a podoba příjmení čeká na kontrolu obrazu.",
+      "vazba": "Dcera Johanna Christopha von Gillern z Kulmikau a sestra Leopolda. Poprvé vdaná za lehnického lékaře Hayna, podruhé za Friedricha Wilhelma Ludwiga Arnolda.",
+      "fakta": [
+        "Dne 28. 5. 1804 se v Kulmikau provdala za lehnického lékaře a veřejného porodníka Hayna. Oznámení ji uvádí jako Augustu, jedinou dceru zdejšího barona. Otcovo křestní jméno uvádí zpráva o převzetí statku z roku 1810.",
         "Podle úmrtního oznámení zemřel necelý měsíc po svatbě Johann Christoph von Gillern, dědičný pán na témže Kulmikau. Rok 1809 dokládá paní von Hayn v Lehnici jako Leopoldovu sestru a oba jako pozůstalé po zesnulém baronovi z Kulmikau.",
         "Dne 7. 11. 1805 se manželce lékaře Hayna, rozené von Gillern, v Lehnici narodila dcera Constantie Emma Cäsarea Augusta.",
-        "Dne 4. 12. 1823 zemřel v Lehnici lékař Hayn, 48 let. Jeho ztotožnění s Augustiným mužem podporuje město, příjmení a povolání. Křestní jméno ženicha dosud neznáme.",
-        "Roku 1810 převzala jako „paní doktorová Haynová v Lehnici“ statek Kulmikau, který držel její zesnulý otec Johann baron von Gillern, z otcovské pozůstalosti za 30 500 tolarů."
+        "Roku 1810 převzala jako paní doktorová Haynová z Lehnice otcův statek Kulmikau za 30 500 tolarů.",
+        "Dne 12. 12. 1811 se jí na Kulmikau narodila dcera Amalie Auguste (Schlesische Provinzialblätter 1812, sešit 2, s. 180).",
+        "Dne 4. 12. 1815 se v Lehnici provdala za poručíka Arnolda, krajského důstojníka dolnoslezské brigády. Tisk ji jmenuje Caroline Luise, rozenou svobodnou paní von Gillern a dřívější manželku doktora Hayna.",
+        "V srpnu 1816 podepsala nekrolog Arnoldovy sestry Caroline Friederike Juliane jako „Auguste Carol. verehl. Arnold, geb. Freyin v. Gillern“. Nekrolog uvádí jméno manžela Friedrich Wilhelm Ludwig Arnold a jeho rodiče Jacoba Siegfrieda Wilhelma Arnolda a Charlotte Louise Friederike rozenou Scheel.",
+        "V Lehnici zemřel 4. 12. 1823 lékař Hayn, 48 let. [úsudek] Mohl to být její první manžel. Jeho totožnost a okolnosti skončení prvního manželství zůstávají otevřené.",
+        "Caroline Auguste zemřela 14. 2. 1827 ve Vratislavi v 39. roce života. Podle rejstříku byla pohřbena 18. 2. evangelickou posádkovou obcí. Manžel Arnold byl nadporučíkem ve výslužbě a vládním sekretářem.",
+        "Friedrich Wilhelm Ludwig Arnold se narodil 26. 7. 1788 v Berlíně a zemřel 29. 6. 1838 v Kladsku. [úsudek] K jejich dětem pravděpodobně patřil Herrmann Louis Maximilian Eduard Arnold († 11. 4. 1822, 4 roky), jehož rejstřík jmenuje jen otce, a Clara Emilie Leopold. Arnoldová (* 17. 5. 1825)."
       ],
       "zaznamy": [
         "o_1804_kulmikau_gillern_auguste_hayn",
@@ -7535,9 +7548,13 @@
         "n_1805_liegnitz_hayn_constancie_emma",
         "j_1809_kulmikau_gillern_leopold_von_hahn",
         "z_1823_liegnitz_hayn_lekar",
-        "j_1810_kulmikau_hayn_prevzeti"
+        "j_1810_kulmikau_hayn_prevzeti",
+        "o_1815_liegnitz_arnold_gillern_hayn",
+        "j_1816_pbl_arnold_nekrolog_auguste_gillern",
+        "n_1825_breslau_arnold_clara_emilie_tisk",
+        "z_1827_breslau_arnold_caroline_auguste_gillern_tisk",
+        "z_1838_glatz_arnold_friedrich_wilhelm_ludwig"
       ],
-      "krest": "Auguste",
       "vztahy": [
         {
           "vztah": "otec (zpráva 1810)",
@@ -7546,6 +7563,10 @@
         {
           "vztah": "bratr",
           "profil": "leopold_kulmikau"
+        },
+        {
+          "vztah": "pravděpodobná dcera z druhého manželství",
+          "profil": "clara_emilie_leopold_arnold"
         }
       ]
     },
@@ -7561,14 +7582,16 @@
         "[úsudek] V říjnu 1817 se Carl Friedrich Wilhelm von Gillern oženil ve Vratislavi s von Königovou. Příbuznost v rámci obou párů a totožnost lehnického majora se ověřují.",
         "Dobový tisk vede Sophii Amal. Fridr. narozenou 21. 4. 1798 v Lehnici v rodině kapitána von Gillern a jeho ženy rozené von Rochow. Jde o druhou kandidátku vedle Sophie Ernestiny Friederiky z rejstříku roku 1797. Obě stopy čekají na ověření originálními zápisy.",
         "Rejstřík lehnické posádkové matriky přiřazuje obě Sophie (1797 i 1798) Friedrichu Wilhelmovi von Gillern a Anně Marianě. [úsudek] Pokud starší dívka zemřela, byla nevěstou roku 1818 spíše Sophie Amalie (* 1798). Oddací zápis z roku 1818 zatím doložen není.",
-        "V Bolkenhainu (Bolków) zemřel 30. 7. (?) 1844 Alexander von König ve 24. roce, narozený tedy asi 1820. [domněnka] Mohl být synem Sophie a poručíka von König z roku 1818. V Bolkenhainu tehdy žila Sophie Zehgeová rozená svobodná paní von Gillern (sňatek 1837); mohla to být Sophiina sestra, nebo Sophie sama jako vdova po druhém sňatku."
+        "V Bolkenhainu (Bolków) zemřel 30. 7. (?) 1844 Alexander von König ve 24. roce, narozený tedy asi 1820. [domněnka] Mohl být synem Sophie a poručíka von König z roku 1818. V Bolkenhainu tehdy žila Sophie Zehgeová rozená svobodná paní von Gillern (sňatek 1837); mohla to být Sophiina sestra, nebo Sophie sama jako vdova po druhém sňatku.",
+        "Mezi zjištěnými dědici Thekly von Gillern je v roce 1913 August Friedrich Georg von König z Vratislavi. Jeho příbuzenský vztah k Sophii zůstává otevřený."
       ],
       "zaznamy": [
         "n_1821_liegnitz_koenig_adelgunde_tisk",
         "o_1818_liegnitz_gillern_sophie_von_koenig",
         "n_1798_liegnitz_gillern_sophie_amalie_friederike",
         "n_1798_liegnitz_gillern_sophie_amalie_rejstrik",
-        "z_1844_bolkenhain_koenig_alexander_pbl"
+        "z_1844_bolkenhain_koenig_alexander_pbl",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -7672,10 +7695,11 @@
     "friedrich_wilhelm_liegnitz": {
       "jmeno": "Friedrich Wilhelm von Gillern",
       "krest": "Friedrich Wilhelm",
-      "roky": "jménem doložen 1792 (sňatek, rejstřík), 1793 a 1794 Hlohov, 1797 Lehnice; [úsudek] * asi 5/1748 – † 16. 11. 1835 Lehnice",
-      "stav": "prob",
-      "vazba": "Lehnická domácnost s Annou Marianou. Carl Friedrich Wilhelm z Oswaldova křtu je kandidát na stejnojmenného syna.",
+      "roky": "* asi květen 1748 – † 16. 11. 1835 Lehnice",
+      "stav": "doc",
+      "vazba": "Lehnický kapitán a později major ve výslužbě, otec rytmistra Carla Friedricha Wilhelma. Soudní výzva z roku 1913 uvádí jeho křestní jména jako Carl Friedrich.",
       "fakta": [
+        "Vratislavský soud v roce 1913 označil Theklina dědečka z otcovy strany za pruského premiérkapitána Carla Friedricha von Gillern, zemřelého 16. 11. 1835 v Lehnici. Jeho první žena Marie rozená von Klebnizinsky zemřela 22. 9. 1789, druhá Marianne rozená von Rochow 9. 3. 1817. [úsudek] Datum úmrtí, druhá manželka a jméno syna spojují kapitána z křtu 1793 s lehnickým majorem zemřelým 1835.",
         "Při úmrtí Mariany rozené von Rochow 9. 3. 1817 v Lehnici dobový tisk označuje jejího manžela jako majora von Gillern ve výslužbě. [úsudek] Hodnost, město a rodné jméno ženy spojují kapitána s manželem Mariany. Friedrich Wilhelm je znám jménem z křestního rejstříku 1797. Ztotožnění s kmotrem z roku 1828 vyžaduje doklad, že tehdy ještě žil.",
         "Kapitán von Gillern od granátníků lehnického 43. pěšího pluku je doložen v ročenkách 1795 a 1798. Ročenka 1799 uvádí jeho odchod jako majora s penzí. V roce 1795 byl pluk podle ročenky právě v Jižním Prusku.",
         "Dobové oznámení dokládá Carla Friedricha Wilhelma jako ženicha ve Vratislavi 15. 10. 1817. Jde o nezávislou stopu k lehnickému kmotrovi. Ženichovy rodiče může určit až příslušný matriční zápis nebo hlohovský křest.",
@@ -7684,9 +7708,9 @@
         "Dne 30. 6. 1793 byl v Hlohově pokřtěn jeho syn Carl Friedrich Wilhelm (* 29. 6. 1793). Zápis jmenuje otce Friedricha Wilhelma von Gillern, královského pruského kapitána u pluku generálporučíka prince Anhalta, a matku Annu Marianu rozenou Rochow. Tím je jeho křestní jméno i rodné jméno manželky doloženo přímo zápisem.",
         "Dobové oznámení z dubna 1798 potvrzuje v Lehnici von Gillernovu manželku rozenou von Rochow a jejich dceru Sophie Amal. Fridr. Otec byl kapitánem pluku hraběte Wartenslebena. Jeho ztotožnění s Friedrichem Wilhelmem je pravděpodobné podle shody jména rodiny, místa a pluku.",
         "Oswaldův křest v Goldbergu 9. 10. 1828 uvádí stejnojmenného poručíka z Lehnice. Pro ztotožnění a případné příbuzenství Moritze Eduarda s Friedrichem Wilhelmem chybí přímý doklad.",
-        "16. 11. 1835 zemřel v Lehnici major ve výslužbě svobodný pán von Gillern na sešlost věkem, 87 let a 6½ měsíce (narozen tedy asi v květnu 1748). Seznam zemřelých důstojníků ho vede jako penzionovaného majora rozpuštěného pěšího pluku Strachwitz. Křestní jméno ani jeden zápis neuvádí. [úsudek] Lehnice, hodnost i penze odpovídají majorovi z let 1799 a 1817. Závěť majora ve výslužbě z roku 1835 v lehnickém archivu je ale vedena na jméno Franz Leopold von Gillern z Peiswitz.",
-        "Peiswitz, sídlo majora ve výslužbě Franze Leopolda von Gillern podle katalogu jeho závěti z roku 1835, je podle místopisného slovníku Meyers ves v kraji Goldberg-Haynau ve vládním obvodu Lehnice (katolická fara Rothbrünnig, evangelická Straupitz). Katalogové ztotožnění s Pyskowicemi (Peiskretscham) je chybné. [úsudek] Závěť tak patří muži usedlému u Lehnice, kde zemřel penzionovaný major pluku Strachwitz (č. 43); od tohoto pluku odešel roku 1799 jako major i kapitán von Gillern. Křestní jména Friedrich Wilhelm (křest dcery 1797) a Franz Leopold (katalog závěti) se ale liší, zda jde o jednoho, nebo dva muže, zůstává otevřené.",
-        "Dne 25. 11. 1788 se v Eisemostu (Żelazny Most) na Hlohovsku oženil poručík Friedrich Wilhelm von Giller se slečnou Marií Theresií von Klobuczinsky. [domněnka] Mohl to být týž Friedrich Wilhelm v prvním manželství; jeho manželka zemřelá 1817 se jmenovala Mariana rozená von Rochow. Doklad chybí.",
+        "Úmrtní zpráva z roku 1835 uvádí věk 87 let a 6½ měsíce, tedy narození asi v květnu 1748. Vojenský seznam zemřelých ho vede jako penzionovaného majora rozpuštěného pěšího pluku Strachwitz.",
+        "Závěť z roku 1835 je katalogově vedena na majora Franze Leopolda von Gillern z Peiswitz v kraji Goldberg-Haynau. Odlišné jméno a zpráva z dubna 1837 o žádosti majora von Gillern z Peiswitz zvyšují pravděpodobnost, že šlo o jiného muže.",
+        "Dne 25. 11. 1788 se v Eisemostu (Żelazny Most) na Hlohovsku oženil poručík Friedrich Wilhelm von Giller s Marií Theresií von Klobuczinsky. [úsudek] Je to pravděpodobně první žena, jejíž jméno výzva roku 1913 uvádí jako Marie von Klebnizinsky a úmrtí klade na 22. 9. 1789.",
         "21. 7. 1794 se v Hlohově narodila jeho dcera Henriette Amalia Aloisia Magdalena. Plukovní křestní rejstřík (22. 7. 1794, vyznání „cathol.“) jmenuje otce Friedricha Wilhelma von Giller, královského kapitána pluku prince Anhalta, a matku Marianu rozenou von Rochow. Podle katolické knihy zemřelých městské farnosti zemřela 30. 7. 1794 odpoledne na psotník, stará devět dní, a 2. 8. byla pohřbena na hřbitově sv. Barbory; otec je tu kapitánem pluku generálporučíka hraběte (?) von Anhalt. Slezský měsíčník uvádí úmrtí k 27. 7.",
         "Jmenný rejstřík oddavek uvádí u sňatku Carla Friedricha Wilhelma von Gillern s Friederike von Koenig (Vratislav 15. 10. 1817) otce ženicha Friedricha Wilhelma von Gillern; oddací zápis z roku 1833/1834 dává ženichovi rodiště Hlohov a věk 40 let. [úsudek] Carl Friedrich Wilhelm je tím jeho synem asi na 95 %; vnučkou je pak Agnes von Hollink (* 1820).",
         "V říjnu 1798 uvádí slezský měsíčník v oddílu změn ve vojenském stavu, že „kapitán pan von Gillern od pluku hraběte Wartenslebena“ byl dán do penze se 300 tolary ročně. [úsudek] Jde o lehnického kapitána, manžela Mariany rozené von Rochow (pluk Wartensleben 1798), kterého ročenka 1799 vede jako penzionovaného majora.",
@@ -7713,7 +7737,22 @@
         "j_1798_pbl_gillern_kapitan_wartensleben_penze",
         "n_1794_glogau_ir37_giller_henriette_krest",
         "z_1794_glogau_giller_henrietta_pohreb",
-        "n_1794_glogau_kat_giller_henriette_krest"
+        "n_1794_glogau_kat_giller_henriette_krest",
+        "j_1913_breslau_gillern_thekla_dedici"
+      ],
+      "vztahy": [
+        {
+          "vztah": "druhá manželka",
+          "profil": "mariane_rochow_liegnitz"
+        },
+        {
+          "vztah": "syn",
+          "profil": "carl_friedrich_wilhelm_lehnice"
+        },
+        {
+          "vztah": "vnučka podle soudní výzvy 1913",
+          "profil": "thekla_gillern_breslau"
+        }
       ]
     },
     "mariane_rochow_liegnitz": {
@@ -7721,7 +7760,7 @@
       "krest": "Mariane",
       "roky": "† 9. 3. 1817 Lehnice, 45 let",
       "stav": "doc",
-      "vazba": "Manželka lehnického majora von Gillern ve výslužbě. Pravděpodobně Mariana z posádkového křestního rejstříku 1797.",
+      "vazba": "Druhá manželka lehnického majora Friedricha Wilhelma von Gillern. Matka rytmistra Carla Friedricha Wilhelma.",
       "fakta": [
         "Dobový tisk zaznamenal v Lehnici 9. 3. 1817 úmrtí Mariany von Gillern, rozené von Rochow, na mrtvici ve věku 45 let. Manžel je uveden jako major ve výslužbě.",
         "Oznámení z dubna 1798 uvádí ženu rozenou von Rochow a kapitána von Gillern z Wartenslebenova pluku jako rodiče Sophie Amal. Fridr. [úsudek] Její jméno a osud upřesňuje oznámení z roku 1817. Hlohovský křest syna Carla Friedricha Wilhelma z 30. 6. 1793 ji jmenuje Anna Mariana rozená Rochow, manželka kapitána Friedricha Wilhelma von Gillern."
@@ -7730,11 +7769,12 @@
         "z_1817_liegnitz_gillern_mariane_rochow_tisk",
         "n_1798_liegnitz_gillern_sophie_amalie_friederike",
         "n_1797_liegnitz_gillern_sophie_ernestine_friederike",
-        "n_1793_glogau_gillern_carl_friedrich_wilhelm"
+        "n_1793_glogau_gillern_carl_friedrich_wilhelm",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
-          "vztah": "pravděpodobný manžel",
+          "vztah": "manžel",
           "profil": "friedrich_wilhelm_liegnitz"
         }
       ]
@@ -7743,7 +7783,7 @@
       "jmeno": "Moritz Eduard Alexander svobodný pán z Gillernů",
       "roky": "× 14. 11. 1827 Goldberg",
       "stav": "doc",
-      "vazba": "otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg)",
+      "vazba": "Otec Oswalda svobodného pána z Gillernů (* 1828 Goldberg). Dědická výzva z roku 1913 spojuje jeho potomky s lehnickou rodinou, Moritzovy rodiče dál hledáme.",
       "fakta": [
         "V Lehnici je roku 1817 doložen major von Gillern ve výslužbě, manžel Mariany von Rochow. Jeho služební stopa vede od kapitána 43. pluku k odchodu jako major s penzí v ročence 1799. [úsudek] Jde o konkrétního kandidáta na Oswaldova kmotra z roku 1828. Jeho totožnost i vztah k Moritzovi vyžadují další doklad.",
         "Sňatek stejnojmenného poručíka Carla Friedricha Wilhelma 15. 10. 1817 ve Vratislavi je doložen dobovým oznámením. Stupeň příbuznosti mezi poručíkem a Moritzem není doložen.",
@@ -7751,7 +7791,8 @@
         "Pravděpodobná totožnost Oswaldova lehnického kmotra Carla Friedricha Wilhelma s Carlem z Hlohova narozeným roku 1793 získala nezávislou oporu v lehnické školní matrice. Jejich rodiče a stupeň příbuznosti zápis neřeší.",
         "14. 11. 1827 se v Goldbergu ve Slezsku (Złotoryja) oženil baron Mor. Eduard Alexand. von Gillern, majitel poplužního dvora, se slečnou Henriettou Dorotheou Wilhelminou Hinke.",
         "Katolický křest z 9. 10. 1828 jmenuje Moritze Eduarda Alexandra von Giller jako Oswaldova otce a Henriettu Dorotheu rozenou Hincke jako matku. Pod číslem 1 v rubrice kmotrů stojí major ve výslužbě bez křestního jména a pruský poručík Carl Friedrich Wilhelm, oba z Lehnice. Význam zkratky mezi jmény zatím není ověřen.",
-        "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Křest dává přímou vazbu na osoby z lehnického okruhu, mezi nimiž je poručík shodného jména s Carlem Friedrichem Wilhelmem narozeným roku 1793 Friedrichu Wilhelmovi von Gillern a Marianě von Rochow. Rodiče Moritze Eduarda Alexandra dosud neznáme."
+        "Gotha 1884 uvádí Kristiána Matyáše Antonína z Koryčan jako Oswaldova praděda. Křest dává přímou vazbu na osoby z lehnického okruhu, mezi nimiž je poručík shodného jména s Carlem Friedrichem Wilhelmem narozeným roku 1793 Friedrichu Wilhelmovi von Gillern a Marianě von Rochow.",
+        "Vratislavská dědická výzva z roku 1913 uvádí dvě Moritzova vnoučata po synu Oswaldovi mezi dědici Thekly von Gillern. [úsudek] Prvním kandidátem na Moritzova otce je lehnický kapitán z výzvy, otec Theklina otce. Výzva neuvádí, přes kterého potomka Thekliných prarodičů Arthur a Olga dědí."
       ],
       "zaznamy": [
         "j_1799_liegnitz_gillern_major_vysluzba",
@@ -7762,7 +7803,8 @@
         "j_1884_gotha_gillern_oswald_olga",
         "j_1809_liegnitz_giller_carl_akademie",
         "o_1817_breslau_gillern_carl_von_koenig",
-        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk"
+        "j_1828_halberstadt_gillern_7_kyrysnicky_pluk",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -8714,7 +8756,7 @@
       "jmeno": "Frd. Wilh. Ottilie von Gillern",
       "roky": "* 21. 12. 1820 Vratislav",
       "stav": "doc",
-      "vazba": "Pravděpodobná dcera Carla Friedricha Wilhelma a jeho první manželky rozené von König.",
+      "vazba": "Frd. Wilh. Ottilie je zkrácená podoba jmen Agnes Friederike Wilhelmine Ottilie, později provdané von Hollink. Údaje z křtu a oddavek jsou v jejím společném profilu.",
       "fakta": [
         "Manželce poručíka 1. kyrysnického pluku von Gillern, rozené von König, se ve Vratislavi narodila dcera Frd. Wilh. Ottilie."
       ],
@@ -8723,12 +8765,8 @@
       ],
       "vztahy": [
         {
-          "vztah": "pravděpodobný otec",
-          "profil": "carl_friedrich_wilhelm_lehnice"
-        },
-        {
-          "vztah": "pravděpodobná matka",
-          "profil": "friedr_gottliebe_sophie_carol_von_koenig"
+          "vztah": "společný profil",
+          "profil": "agnes_gillern_hollinck_1844"
         }
       ]
     },
@@ -8754,23 +8792,14 @@
       "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
       "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
       "stav": "doc",
-      "vazba": "Manželka Friedricha Wilhelma Ludwiga Arnolda, poručíka a krajského důstojníka četnictva, později nadporučíka ve výslužbě a vládního sekretáře. Rodiče dosud neurčeni.",
-      "fakta": [
-        "V srpnu 1816 podepsala nekrolog švagrové Caroline Friederike Juliane Arnoldové (1793–1816) jako „Auguste Carol. verehl. Arnold, geb. Freyin v. Gillern“, švagrová; manžel Friedrich Wilhelm Ludwig Arnold byl tehdy královský poručík a krajský důstojník četnictva, tchán Jacob Siegfried Wilhelm Arnold penzionovaný hornoslezský inspektor továren, tchyně Charlotte Louise Friederike roz. Scheel. Sňatek byl tedy před létem 1816.",
-        "Ve Vratislavi zemřela 14. 2. 1827 v 39. roce života a 18. 2. byla pohřbena evangelickou posádkovou obcí. Manžel Arnold byl tehdy nadporučík ve výslužbě a vládní sekretář.",
-        "Manžel Friedrich Wilhelm Ludwig Arnold se narodil 26. 7. 1788 v Berlíně a zemřel 29. 6. 1838 v Kladsku jako nadporučík mimo službu a vládní sekretář. Jejich syn byl nejspíš Herrmann Louis Maximilian Eduard Arnold, který zemřel 11. 4. 1822 ve Vratislavi ve 4 letech (otec Friedrich Wilhelm Ludwig Arnold, matka neuvedena).",
-        "Podle kombinace příjmení, místa, hodnosti a úřadu manžela velmi pravděpodobně matka Clary Emilie Leopold., narozené 17. 5. 1825."
-      ],
+      "vazba": "Sňatek z roku 1815 ji doložil jako dřívější manželku doktora Hayna. Obě životní etapy jsou v jejím společném profilu.",
       "zaznamy": [
-        "j_1816_pbl_arnold_nekrolog_auguste_gillern",
-        "z_1827_breslau_arnold_caroline_auguste_gillern_tisk",
-        "n_1825_breslau_arnold_clara_emilie_tisk",
-        "z_1838_glatz_arnold_friedrich_wilhelm_ludwig"
+        "o_1815_liegnitz_arnold_gillern_hayn"
       ],
       "vztahy": [
         {
-          "vztah": "pravděpodobná dcera",
-          "profil": "clara_emilie_leopold_arnold"
+          "vztah": "společný profil",
+          "profil": "giller_hayn_lehnice"
         }
       ]
     },
@@ -8788,7 +8817,7 @@
       "vztahy": [
         {
           "vztah": "pravděpodobná matka",
-          "profil": "caroline_auguste_gillern_arnold"
+          "profil": "giller_hayn_lehnice"
         }
       ]
     },
@@ -8862,14 +8891,16 @@
         "Obchodník C. G. Zehge v Bolkenhainu byl roku 1846 potvrzen jako agent Berlínské požární pojišťovny.",
         "Evangelická pohřební kniha Bolkenhainu 1848–1859 její úmrtí neuvádí. Zapisuje 17. 11. 1850 smrt vdovy Johanne Friederike Zehge rozené Gelhold (?), 73 let, [domněnka] nejspíš matky nebo tchyně obchodníka Zehgeho, a roku 1850 dítě obchodníka Schlaweho a Eveline (?) rozené von König.",
         "Obchodník Zehge byl v Bolkenhainu ještě v září 1853, kdy složil agenturu Pruské národní pojišťovny. Podle rejstříku polských matrik byl roku 1834 v Bolkenhainu pokřtěn syn Christiana Gottlieba Zehgeho a Johanny Christiany Eleonory rozené Geschwendt. [úsudek] Pokud jde o téhož C. G. Zehgeho, byla Sophie jeho druhou manželkou.",
-        "[úsudek] Carl Friedrich Wilhelm von Gillern měl podle oddacího zápisu z prosince 1833 z prvního manželství jen jednu (?) dceru, a to Agnes (* 1820). Sophie Zehgeová, vdaná 1837, tedy jeho dcerou nejspíš nebyla; zůstává možnost, že byla jeho sestrou z lehnické rodiny Friedricha Wilhelma. Evangelická oddací kniha Bolkenhainu je dochována online až od 5. 5. 1840; oddací zápis z roku 1837 tak dosud k dispozici není."
+        "[úsudek] Carl Friedrich Wilhelm von Gillern měl podle oddacího zápisu z prosince 1833 z prvního manželství jen jednu (?) dceru, a to Agnes (* 1820). Sophie Zehgeová mohla být jeho sestrou z lehnické rodiny Friedricha Wilhelma. Evangelické oddavky Bolkenhainu jsou dostupné od 5. 5. 1840.",
+        "Vratislavská soudní výzva roku 1913 uvádí mezi zjištěnými dědici Thekly železničního technika Ernsta Adolfa Oskara Zehgeho a dělníka Paula Zehgeho z Vratislavi, Richarda Eugena Gottloba Zehgeho a Olgu Kataniovou (?) rozenou Zehgeovou v Brémách. Jejich rodiče lze hledat v matrikách podle plných jmen."
       ],
       "zaznamy": [
         "o_1837_bolkenhain_zehge_sophie_gillern_pbl",
         "n_1838_bolkenhain_zehge_gillern_syn_pbl",
         "z_1844_bolkenhain_koenig_alexander_pbl",
         "n_1840_bolkenhain_zehge_syn_pbl",
-        "j_1846_bolkenhain_zehge_agent_pbl"
+        "j_1846_bolkenhain_zehge_agent_pbl",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -8897,6 +8928,7 @@
         "Jmenný rejstřík křtů vratislavské evangelické posádkové obce (kniha 1806–1868, s. 58–59) uvádí křest Agnes Friedericke Wilhelmine Ottilie von Gillern 10. 1. 1821, narozené 1820; otec Carl Friedr. Wilhelm von Gillern, matka Friedericke Gottliebe Sophie Caroline von Gillern. Rejstřík tak potvrzuje rodiče i shodu s narozením „Frd. Wilh. Ottilie“ 21. 12. 1820."
       ],
       "zaznamy": [
+        "n_1820_breslau_gillern_friederike_wilhelmine_ottilie_tisk",
         "o_1844_breslau_hollinck_agnes_gillern_pbl",
         "n_1845_frankenstein_hollink_gillern_dcera",
         "z_1847_frankenstein_hollink_manzelka",
@@ -8911,6 +8943,10 @@
         {
           "vztah": "otec (oddací zápis 1844, křestní rejstřík 1821)",
           "profil": "carl_friedrich_wilhelm_lehnice"
+        },
+        {
+          "vztah": "matka (křestní rejstřík 1821)",
+          "profil": "friedr_gottliebe_sophie_carol_von_koenig"
         }
       ]
     },
@@ -8975,10 +9011,12 @@
     "carl_friedrich_wilhelm_lehnice": {
       "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
       "krest": "Carl Friedrich Wilhelm",
-      "roky": "* 29. 6. 1793 Hlohov – † 26. 6. 1866 Vratislav; rytmistr 1. kyrysnického pluku",
+      "roky": "* 29. 6. 1793 Hlohov – † 1866 nebo 1868 Vratislav",
       "stav": "doc",
-      "vazba": "Oswaldův pravděpodobný stejnojmenný kmotr. Příbuzenský vztah k jeho otci Moritzovi zůstává otevřený.",
+      "vazba": "Syn lehnického majora Friedricha Wilhelma a Mariany rozené von Rochow. Rytmistr 1. kyrysnického pluku a pravděpodobný Oswaldův kmotr.",
       "fakta": [
+        "Ve Vratislavi se 23. 6. 1840 narodila dcera Thekla Wilhelmine Emilie jeho druhé manželce Emilii Julianě Augustě rozené von Grumbkow. Tisk uvádí jméno dítěte „Tekul. Wilh. Emilie“.",
+        "Vratislavská soudní výzva k pozůstalosti dcery Thekly (1913) ho jmenuje plnými jmény a udává úmrtí 27. 6. 1868. Jeho druhá manželka podle výzvy zemřela 16. 10. 1889 tamtéž. Ztotožnění s rytmistrem téhož pluku zemřelým 26. 6. 1866 vyžaduje kontrolu původního pohřebního zápisu. Otcem rytmistra je podle výzvy lehnický premiérkapitán Carl Friedrich von Gillern († 1835), manžel Mariany rozené von Rochow.",
         "V červenci 1832 dobový tisk uvádí povýšení nadporučíka barona von Gillern od 1. kyrysnického pluku na rytmistra a velitele eskadrony. [úsudek] Navažuje na hodnost a útvar v ročenkách 1829 a 1830. Může tedy jít o rytmistra von Gillern na Kurzegasse 14a ve vratislavském adresáři 1835.",
         "V témže adresáři je na Weidenstraße 14 nadporučík baron von Gillern u střelců. [úsudek] Od rytmistra u kyrysníků jej odlišují hodnost a zbraň. Pravděpodobným kandidátem je Dominikus von Gillern, pozdější velitel praporu slezských myslivců.",
         "Ve Vratislavi se 3. 8. 1818 narodil Aug. Friedr. Wilh. baronce von Gillern, manželce poručíka 1. kyrysnického pluku. Dne 21. 12. 1820 se důstojnické manželce rozené von König téhož pluku ve Vratislavi narodila Frd. Wilh. Ottilie. [úsudek] Oba záznamy odpovídají Carlově domácnosti.",
@@ -9024,7 +9062,9 @@
         "n_1835_breslau_garnison_gillern_ernst_heinrich_adolph",
         "o_1834_breslau_garnison_gillern_grumbkow",
         "o_1844_breslau_garnison_hollinck_gillern_agnes",
-        "o_1834_dresden_neustadt_gillern_grumbkow"
+        "o_1834_dresden_neustadt_gillern_grumbkow",
+        "n_1840_breslau_gillern_thekla",
+        "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
         {
@@ -9032,7 +9072,7 @@
           "text": "Friedr. Gottliebe Sophie Carol. von König"
         },
         {
-          "vztah": "otec (asi 95 %: křest Hlohov 1793, rodiště a věk v oddacím zápisu 1834, rejstřík oddavek 1817)",
+          "vztah": "otec (křest 1793, rejstřík 1817, dědická výzva 1913)",
           "profil": "friedrich_wilhelm_liegnitz"
         },
         {
@@ -9046,6 +9086,46 @@
         {
           "vztah": "dcera z prvního manželství",
           "profil": "agnes_gillern_hollinck_1844"
+        },
+        {
+          "vztah": "dcera z druhého manželství",
+          "profil": "thekla_gillern_breslau"
+        }
+      ]
+    },
+    "thekla_gillern_breslau": {
+      "jmeno": "Thekla Wilhelmine Emilie svobodná paní von Gillern",
+      "roky": "* 23. 6. 1840 – † 25. 2. 1911 Vratislav",
+      "stav": "lit",
+      "vazba": "Dcera rytmistra Carla Friedricha Wilhelma a Emilie Juliany Augusty rozené von Grumbkow. Vnučka lehnického kapitána von Gillern.",
+      "fakta": [
+        "Narodila se 23. 6. 1840 ve Vratislavi. Dobové oznámení uvádí jména „Tekul. Wilh. Emilie“ a matku rozenou von Grumbkow, manželku rytmistra ve výslužbě.",
+        "Zemřela neprovdaná 25. 2. 1911 ve Vratislavi. Vratislavský soud jmenuje její rodiče, prarodiče z obou stran a 43 zjištěných dědiců. Mezi nimi byli Arthur von Gillern a Olga Ackermannová rozená von Gillern, August Friedrich Georg von König a čtyři osoby z rodiny Zehgeových."
+      ],
+      "zaznamy": [
+        "n_1840_breslau_gillern_thekla",
+        "j_1913_breslau_gillern_thekla_dedici"
+      ],
+      "vztahy": [
+        {
+          "vztah": "otec",
+          "profil": "carl_friedrich_wilhelm_lehnice"
+        },
+        {
+          "vztah": "matka",
+          "text": "Emilie Juliane Auguste von Grumbkow († 16. 10. 1889 Vratislav podle soudní výzvy)"
+        },
+        {
+          "vztah": "dědeček z otcovy strany",
+          "profil": "friedrich_wilhelm_liegnitz"
+        },
+        {
+          "vztah": "dědic",
+          "profil": "arthur_gillern"
+        },
+        {
+          "vztah": "dědička",
+          "profil": "olga_gillern"
         }
       ]
     },
@@ -11948,12 +12028,21 @@
                     "profil": "leopold_kulmikau"
                   },
                   {
-                    "jmeno": "Auguste von Gillern, provdaná Haynová",
+                    "jmeno": "Caroline Auguste von Gillern",
                     "stav": "doc",
                     "vazba": "doc",
-                    "roky": "× 28. 5. 1804 Kulmikau",
+                    "roky": "asi * 1788/1789 – † 14. 2. 1827 Vratislav",
                     "profil": "giller_hayn_lehnice",
-                    "manzel": "lékař Hayn z Lehnice"
+                    "manzel": "× 1804 lékař Hayn, × 1815 Friedrich Wilhelm Ludwig Arnold",
+                    "deti": [
+                      {
+                        "jmeno": "Clara Emilie Leopold. Arnoldová",
+                        "stav": "doc",
+                        "roky": "* 17. 5. 1825 Vratislav",
+                        "vazba": "prob",
+                        "profil": "clara_emilie_leopold_arnold"
+                      }
+                    ]
                   },
                   {
                     "jmeno": "Johanne Augustine Barbara Caroline von Gillern",
@@ -12024,8 +12113,8 @@
         "mimo": true
       },
       {
-        "nadpis": "Zatím nezařazení – Lehnice, Vratislav a Kladsko, 1715–1870",
-        "text": "Pruští důstojníci, úředníci a měšťané jména Giller a Gillern v Dolním Slezsku a v Kladsku. Vzájemné vztahy jsou zčásti jen pravděpodobné, vazba k hlavnímu stromu není doložena.",
+        "nadpis": "Zatím nezařazení – Lehnice, Vratislav, Kladsko, Goldberg a Štětín",
+        "text": "Vratislavská soudní výzva z roku 1913 spojuje Oswaldovy děti s lehnickou rodinou Gillernů. Přesná cesta příbuzenství a napojení na hlavní strom zůstávají otevřené. V této části jsou také další nositelé jména z Dolního Slezska a Kladska.",
         "uzly": [
           {
             "jmeno": "Carl von Giller z Lehnicka",
@@ -12042,10 +12131,10 @@
           },
           {
             "jmeno": "Friedrich Wilhelm von Gillern (Lehnice)",
-            "stav": "prob",
-            "roky": "doložen v rejstříku 1797",
-            "manzel": "Mariana rozená von Rochow († 1817)",
-            "pozn": "Rodinu dokládají posádkový rejstřík, dobový tisk a vojenské ročenky. Ztotožnění majora s kmotrem z roku 1828 a vztah k Moritzovi jsou otevřené.",
+            "stav": "doc",
+            "roky": "* asi 1748 – † 16. 11. 1835 Lehnice",
+            "manzel": "Marie rozená von Klobuczinsky († 1789) a Mariana rozená von Rochow († 1817)",
+            "pozn": "V soudní výzvě z roku 1913 uveden jako Carl Friedrich. Jeho rodinu s Oswaldovými dětmi spojuje dědictví po vnučce Thekle.",
             "profil": "friedrich_wilhelm_liegnitz",
             "deti": [
               {
@@ -12066,9 +12155,9 @@
               {
                 "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
                 "stav": "doc",
-                "roky": "× 15. 10. 1817 Vratislav, pravděpodobně lehnický kmotr 1828",
-                "manzel": "Friedr. Gottliebe Sophie Carol. von König",
-                "pozn": "Samostatný profil. Pravděpodobný syn Friedricha Wilhelma podle starší rešerše. Vztah k Moritzovi a přesná filiace čekají na doklad.",
+                "roky": "* 29. 6. 1793 Hlohov – † 1866 nebo 1868 Vratislav",
+                "manzel": "× 1817 Friederike von König, × 1834 Emilie von Grumbkow",
+                "pozn": "Rytmistr 1. kyrysnického pluku, podle výzvy z roku 1913 otec Thekly.",
                 "profil": "carl_friedrich_wilhelm_lehnice",
                 "deti": [
                   {
@@ -12079,14 +12168,22 @@
                     "profil": "august_friedrich_wilhelm_gillern_breslau"
                   },
                   {
-                    "jmeno": "Frd. Wilh. Ottilie von Gillern",
+                    "jmeno": "Agnes Friederike Wilhelmine Ottilie von Gillern",
                     "stav": "doc",
-                    "vazba": "prob",
-                    "roky": "* 21. 12. 1820 Vratislav",
-                    "profil": "friederike_wilhelmine_ottilie_gillern_breslau"
+                    "vazba": "doc",
+                    "roky": "* 21. 12. 1820 Vratislav – † 4. 11. 1847 Frankenstein",
+                    "profil": "agnes_gillern_hollinck_1844",
+                    "manzel": "× 1844 August Heinrich Leopold von Hollinck"
+                  },
+                  {
+                    "jmeno": "Thekla Wilhelmine Emilie von Gillern",
+                    "stav": "lit",
+                    "vazba": "doc",
+                    "roky": "* 23. 6. 1840 – † 25. 2. 1911 Vratislav",
+                    "profil": "thekla_gillern_breslau"
                   }
                 ],
-                "vazba": "prob"
+                "vazba": "doc"
               }
             ]
           },
@@ -12104,21 +12201,6 @@
             "profil": "sophie_zehge_bolkenhain"
           },
           {
-            "jmeno": "Caroline Auguste Arnoldová, rozená von Gillern",
-            "stav": "doc",
-            "roky": "asi * 1788/1789, † 14. 2. 1827 Vratislav",
-            "profil": "caroline_auguste_gillern_arnold",
-            "deti": [
-              {
-                "jmeno": "Clara Emilie Leopold. Arnoldová",
-                "stav": "doc",
-                "roky": "* 17. 5. 1825 Vratislav",
-                "vazba": "prob",
-                "profil": "clara_emilie_leopold_arnold"
-              }
-            ]
-          },
-          {
             "jmeno": "Charlotte von Woyciechowsky, rozená von Gillern",
             "stav": "doc",
             "roky": "* asi 1789/1790 – † 30. 5. 1869 Kladsko; × 23. 2. 1813 Groß Karlowitz; doložena 1815 a 1820 Otmuchov, 1824 Simsdorf",
@@ -12130,13 +12212,6 @@
             "roky": "† 5. 11. (?) 1793 Schützendorf u Münsterbergu",
             "pozn": "Manželka Siegfrieda svobodného pána von Hund. Rodiče neznámí.",
             "profil": "caroline_hund_giller"
-          },
-          {
-            "jmeno": "Agnes von Hollink, rozená von Gillern",
-            "stav": "doc",
-            "roky": "× 22. 8. 1844 Vratislav, pravděpodobně † 4. 11. 1847 Frankenstein",
-            "pozn": "Manželka poručíka a daňového úředníka z Frankensteinu, dcera * 5. 6. 1845. Rodiče neznámí.",
-            "profil": "agnes_gillern_hollinck_1844"
           },
           {
             "jmeno": "Eleonore Gillernová",
@@ -12193,19 +12268,12 @@
             "stav": "doc",
             "profil": "benjamin_giller_scharffeneck",
             "pozn": "Výběrčí celní pobočky ve Scharffenecku u Wünschelburgu (Radków), úřední adresář 1748."
-          }
-        ],
-        "mimo": true
-      },
-      {
-        "nadpis": "Zatím nezařazení – Goldberg a Štětín, 1827–1944",
-        "text": "Gotha 1884 uvádí Kristiána z Koryčan jako Oswaldova praděda. Dvě mezilehlé generace dosud nejsou doložené.",
-        "uzly": [
+          },
           {
             "jmeno": "Pruští svobodní páni z Gillernů (Goldberg, Štětín)",
             "stav": "lit",
             "roky": "19.–20. století",
-            "pozn": "Gotha 1884 uvádí Kristiána z Koryčan jako Oswaldova praděda. Dvě mezilehlé generace dosud nejsou doložené.",
+            "pozn": "Oswaldovy děti Arthur a Olga jsou v roce 1913 mezi dědici Thekly von Gillern. Rodiče Moritze a údaj Gothy o pradědovi Kristiánovi zůstávají k ověření.",
             "deti": [
               {
                 "jmeno": "Moritz Eduard Alexander svobodný pán z Gillernů",

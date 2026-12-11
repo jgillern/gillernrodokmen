@@ -12376,5 +12376,29 @@
   ],
   "status": "ok",
   "note": "Nadpis a začátek zápisu: Christoph Gillger (?) kupuje pole od J. S. Raschky, 25. 11. 1664 (?)"
+ },
+ "n_1652_vielguth_giller_johannes": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ]
+  ],
+  "status": "ok",
+  "note": "Křest Johanna 1652, otec Martin Giller, kmotr Georg Bartsch"
+ },
+ "z_1670_vielguth_giller_eva": {
+  "boxes": [
+   [
+    0.1,
+    0.5,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": "Pohřeb Evy, manželky Martina Güllera (?), 4. (?) 2. 1670"
  }
 }

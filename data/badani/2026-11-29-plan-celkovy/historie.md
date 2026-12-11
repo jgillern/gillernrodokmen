@@ -1,5 +1,11 @@
 
 
+## T2-33 4. kolo průběh do 11. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-33 | **Christoph ve službě olešnických knížat nebo u vojska (úvaha č. 2432).** Sinapius, Olsnographia (1706–1707) – úředníci Karla Fridricha z Minsterberka-Olešnice a Silvia Nimroda; HStA Stuttgart G 99/G 100 (Šternberk, Giller); AP Wrocław – olešnické knížectví 1630–1665 a protějšek sporu 1748; HKR 1644–1650 (G/K) a Hoffinanz 1636–1638 (hejtman Giller 1637); jmenné rejstříky FamilySearch a Geneteka pro Christopha * 1600–1620; seznam Gallasových důstojníků 1653. | 2 | otevřená | velký | MDZ, Google Books, SBC, LABW, szukajwarchiwach, Hungaricana, FamilySearch | Opus | nové 10. 12. 2026 (č. 2432, 2434); navazuje na HKR 1630–1643 (č. 1049). **1. kolo** (č. 2449–2450): HKR 1644–1650 a Hoffinanz 1637–1638 Gillera nemají; Martin Giller † 1692 Stroń na Olešnicku (* asi 1601, obraz); rejstřík FS: Christoph Giller * 1597 Neumarkt (Środa Śląska), otec Christoph, rodina 1597–1631 (film zamčen); Gallasův seznam důstojníků Meiningen 166 je z 1645, nedigitalizován. **2. kolo** (č. 2469–2470): Stroń 1654–1697 celý – jen Martin Giller † 1692 (zapsán); Vielguth Gillerové až od 1677 (rejstřík, 6 zápisů na obraze); okresy Bernstadt, Namslau, Trebnitz, Wartenberg 1600–1720 bez Gillera; Neumarkt bez Christopha 1604–1618, filmy zamčené; AP Wrocław 82/7/0/1 celá v katalogu, Šternberk jen jednotka 526 (1692) bez skenů. Od 10. 12. sloučen T2-34. **Dál 3. kolo (Opus):** GESA a VD17 (Giller, Bartsch, Böhme, Schwemm), Vielguth 1629–1676 na obraze, starší fara Stroně. [Zadání 3. kola](../../../zadani_lokalni_christoph_sluzba_kolo3.md) · [Výsledek 2. kola](../2026-12-11-christoph-sluzba-kolo2/README.md) · [Výsledek 1. kola](../2026-12-10-christoph-sluzba-kolo1/README.md) · [Úvaha](../2026-12-10-strategie-maximilian-christoph/README.md) · [Historie](historie.md#t2-33-3-kolo-průběh-do-11-12-2026) |
+
 ## T1-45 4. kolo průběh do 11. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

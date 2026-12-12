@@ -4857,5 +4857,47 @@
   "svazek": "Nisa, sv. Jakub, oddavky D 821b",
   "popis": "Ročník 1604, očíslované zápisy na sn. 271–275, s. 1–5. Technická karta sn. 276.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-QQLT-Y"
+ },
+ "belcice_04": {
+  "archiv": "Státní oblastní archiv v Třeboni, Sbírka matrik jihočeských far",
+  "portal": "Digitální badatelna SOA Třeboň",
+  "svazek": "Bělčice 4, narození 1784–1824, inv. č. 88",
+  "popis": "Oddíl Koupě, starší s. 24 na snímku 135.",
+  "url": "https://digi.ceskearchivy.cz/2091"
+ },
+ "belcice_05": {
+  "archiv": "Státní oblastní archiv v Třeboni, Sbírka matrik jihočeských far",
+  "portal": "Digitální badatelna SOA Třeboň",
+  "svazek": "Bělčice 5, narození 1801–1824, inv. č. 89",
+  "popis": "Křest Václava Tesky z Koupě v roce 1806 na s. 35.",
+  "url": "https://digi.ceskearchivy.cz/2092"
+ },
+ "belcice_10": {
+  "archiv": "Státní oblastní archiv v Třeboni, Sbírka matrik jihočeských far",
+  "portal": "Digitální badatelna SOA Třeboň",
+  "svazek": "Bělčice 10, oddaní 1784–1846, inv. č. 94",
+  "popis": "Oddíl Koupě, starší s. IV na snímku 45.",
+  "url": "https://digi.ceskearchivy.cz/2097"
+ },
+ "belcice_19": {
+  "archiv": "Státní oblastní archiv v Třeboni, Sbírka matrik jihočeských far",
+  "portal": "Digitální badatelna SOA Třeboň",
+  "svazek": "Bělčice 19, rejstřík narozených, oddaných a zemřelých 1784–1839, inv. č. 103",
+  "popis": "Příjmení Teska a odkazy na zápisy pro Koupě na snímku 123.",
+  "url": "https://digi.ceskearchivy.cz/2106"
+ },
+ "tochovice_01": {
+  "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Tochovice 01, narození 1771–1839",
+  "popis": "Do roku 1784 společná chronologická řada. Chrást je po roce 1784 veden i v samostatném oddílu.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10472"
+ },
+ "bubovice_05a": {
+  "archiv": "Státní oblastní archiv v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA Praha",
+  "svazek": "Bubovice 05a, smíšená matrika filiálního kostela v Tochovicích, 1759–1784",
+  "popis": "Narození na s. 1–83, rejstřík na s. 108–116. Souběžné zápisy k Tochovice 01.",
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4333"
  }
 }

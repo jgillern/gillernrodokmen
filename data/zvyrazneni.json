@@ -15004,5 +15004,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1782_chrast_svoboda_matej": {
+  "boxes": [
+   [
+    0.049,
+    0.235,
+    0.847,
+    0.86
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1783_chrast_teska_vaclav": {
+  "boxes": [
+   [
+    0.025,
+    0.37,
+    0.947,
+    0.875
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1783_chrast_teska_vaclav_bubovice": {
+  "boxes": [
+   [
+    0.025,
+    0.145,
+    0.98,
+    0.875
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

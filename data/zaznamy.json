@@ -11630,11 +11630,11 @@
   "druh": "O",
   "datum": "únor 1789",
   "nazev": "Oddavky Tomáše Štětiny a Alžběty Turkové, Chraštičky",
-  "shrnuti": "Tomáš Štětina, 21 let, syn Jakuba z Chraštiček, a Alžběta, 17 let, dcera sedláka Matěje Turka. Oba snoubenci svobodní a katoličtí. V křtu syna Vojtěcha v roce 1804 jsou znovu uvedeni Tomáš, Alžběta i Matěj.",
+  "shrnuti": "Tomáš Štětina, 21 let, z Chraštiček č. 9, syn Jakuba, a Alžběta, 17 let, z Chraštiček č. 10, dcera sedláka Matěje Turka. Oba snoubenci svobodní a katoličtí. V křtu syna Vojtěcha v roce 1804 jsou znovu uvedeni Tomáš, Alžběta i Matěj.",
   "strana": "s. 39, sn. 30, třetí zápis",
   "svazek": "chrastice_06",
   "odkaz": "https://ebadatelna.soapraha.cz/d/6025/30",
-  "pozn": "Den v únoru není čitelný. Příbytky snoubenců zapsány zřejmě jako č. 9 a 10. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
+  "pozn": "Den v únoru je nejasný. Čísla 9 a 10 označují domy snoubenců při oddavkách. Znaménko + u nevěsty se opakuje i v dalších řádcích. Zdrojový výřez má rozlišení pořízeného zobrazení v prohlížeči."
  },
  {
   "klic": "n_1804_chrasticky_stetina_vojtech",
@@ -11685,11 +11685,11 @@
   "druh": "N",
   "datum": "6. 7. 1838",
   "nazev": "Křest Marie Teskové, Koupě č. 1",
-  "shrnuti": "Marie je dcerou Václava Tesky a Anny Oudranové. Prarodiče z otcovy strany jsou Jan Teska a Anna Hájková (?) z Koupě, z matčiny strany Matěj Oudran z Pročevil a jeho manželka Marie. Sňatek v roce 1860 opakuje jména Mariiných rodičů.",
+  "shrnuti": "Marie je dcerou Václava Tesky a Anny Oudranové. Prarodiče z otcovy strany jsou Jan Teska a Anna Hájková z Koupě, z matčiny strany Matěj Oudran z Pročevil a jeho manželka Marie. Sňatek v roce 1860 opakuje jména Mariiných rodičů.",
   "strana": "s. 296, sn. 231, poslední zápis",
   "svazek": "belcice_06",
   "odkaz": "https://digi.ceskearchivy.cz/2093/231",
-  "pozn": "Rodná příjmení babiček jsou čtena nejistě. Zveřejňování obrazových dat badatelnou není povoleno. K dispozici je odkaz na originální snímek."
+  "pozn": "Čtení rodného příjmení otcovy matky potvrzuje Václavův křest z roku 1806 a oddavky jeho rodičů z roku 1802. Obrazový výřez není zveřejněn s ohledem na podmínky digitální badatelny. Odkaz vede přímo na originální snímek."
  },
  {
   "klic": "o_1860_belcice_stetina_teskova",
@@ -13981,5 +13981,82 @@
   "svazek": "fs_destne_grunt_dgs5562120",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7HL",
   "pozn": "[S] Obraz. Datum podle začátku téže smlouvy na sn. 347. Které Kunčice měl pisatel na mysli a návaznost na Mücka před Christophovou koupí vyžadují další doklad."
+ },
+ {
+  "klic": "o_1802_koupe_teska_hajkova",
+  "druh": "O",
+  "datum": "10. 10. 1802",
+  "nazev": "Oddavky Jana Tesky a Anny Hájkové, oddíl Koupě",
+  "shrnuti": "Jan, syn sedláka Vavřince Tesky, se oženil s Annou, dcerou sedláka Jakuba Hájka. Oba snoubenci zapsáni jako svobodní a dvacetiletí.",
+  "strana": "Bělčice 10, oddíl Koupě, s. IV, sn. 45, poslední oddavky",
+  "svazek": "belcice_10",
+  "odkaz": "https://digi.ceskearchivy.cz/2097/45",
+  "pozn": "Datum je psáno „10 8bris.“. Zkratka v ženichově domovním sloupci je nejistá, snad „Chrast.“. Obrazový výřez není zveřejněn s ohledem na podmínky digitální badatelny. Odkaz vede přímo na originální snímek."
+ },
+ {
+  "klic": "n_1806_koupe_teska_vaclav",
+  "druh": "N",
+  "datum": "7. 9. 1806",
+  "nazev": "Křest Václava Tesky, Koupě č. 1",
+  "shrnuti": "Václav je katolický manželský syn sedláka Jana Tesky a Anny Hájkové, obou z Koupě. Jména a usedlost se shodují s popisem rodičů Václava ve křtu jeho dcery Marie roku 1838.",
+  "strana": "Bělčice 5, s. 35, sn. 35, řádek 7. září",
+  "svazek": "belcice_05",
+  "odkaz": "https://digi.ceskearchivy.cz/2092/35",
+  "pozn": "Kniha má v řádku jedno datum. Čtení jmen kmotrů, křtícího a porodní báby je nejisté. Obrazový výřez není zveřejněn s ohledem na podmínky digitální badatelny. Odkaz vede přímo na originální snímek."
+ },
+ {
+  "klic": "n_1809_koupe_teska_frantisek",
+  "druh": "N",
+  "datum": "17. 3. 1809",
+  "nazev": "Křest Františka Tesky, Koupě č. 1",
+  "shrnuti": "František je syn sedláka Jana Tesky a Anny. Její otec je přímo uveden jako Jakub Hájek, sedlák z Koupě. Zápis spojuje Jakuba s toutéž rodinou, s níž jej spojují oddavky roku 1802.",
+  "strana": "Bělčice 4, starší s. 24, sn. 135, poslední zápis",
+  "svazek": "belcice_04",
+  "odkaz": "https://digi.ceskearchivy.cz/2091/135",
+  "pozn": "Čtení svědků a báby je zčásti nejisté. Obrazový výřez není zveřejněn s ohledem na podmínky digitální badatelny. Odkaz vede přímo na originální snímek."
+ },
+ {
+  "klic": "j_1802_koupe_teska_rejstrik",
+  "druh": "J",
+  "datum": "1802, 1806 a 1809",
+  "nazev": "Jan, Václav a František Teskovi v bělčickém rejstříku",
+  "shrnuti": "Rejstřík uvádí Tesku Jana v oddavkách roku 1802 na s. 4, Václava v narozeních roku 1806 na s. 35 a Františka roku 1809 na s. 24. Položky odkazují na oddíly Koupě a na dochované matriční zápisy.",
+  "strana": "Bělčice 19, sn. 123, druhá skupina Teska",
+  "svazek": "belcice_19",
+  "odkaz": "https://digi.ceskearchivy.cz/2106/123",
+  "pozn": "Citovány jsou jen položky, které lze přiřadit k otevřeným matričním zápisům. Obrazový výřez není zveřejněn s ohledem na podmínky digitální badatelny. Odkaz vede přímo na originální snímek."
+ },
+ {
+  "klic": "n_1782_chrast_svoboda_matej",
+  "druh": "N",
+  "datum": "21. 1. 1782",
+  "nazev": "Křest Matěje Svobody, Chrást",
+  "shrnuti": "Křest Matěje, syna Václava Svobody a Magdaleny, uvádí kmotry Josefa Tesku a Vavřince Tesku, oba z Chrástu. Vavřinec je kandidátem na otce Jana Tesky z oddavek roku 1802.",
+  "strana": "Tochovice 01, s. 63, sn. 35, druhý křest roku 1782",
+  "svazek": "tochovice_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/10472/35",
+  "pozn": "V předchozím křtu téhož dne je Josef Teska sedlák v Chrástu č. 6. Příbuzenství obou Tesků není v Matějově zápisu vyjádřeno."
+ },
+ {
+  "klic": "n_1783_chrast_teska_vaclav",
+  "druh": "N",
+  "datum": "20. 8. 1783",
+  "nazev": "Křest Václava Tesky, Chrást č. 1",
+  "shrnuti": "Václav je synem sedláka Vavřince Tesky a jeho manželky Anny rozené Škutkové (?) z Chrástu č. 1. Shoda jména sedláka, obce a domu podporuje ztotožnění Vavřince s otcem Jana, jenž se ženil roku 1802.",
+  "strana": "Tochovice 01, s. 70, sn. 39, poslední řádek vlevo",
+  "svazek": "tochovice_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/10472/39",
+  "pozn": "Den narození či křtu je v řádku jediný, čtení 20. srpna potvrzuje souběžná kniha Bubovice 05a, s. 81."
+ },
+ {
+  "klic": "n_1783_chrast_teska_vaclav_bubovice",
+  "druh": "N",
+  "datum": "20. 8. 1783",
+  "nazev": "Křest Václava Tesky z Chrástu č. 1 v souběžné knize",
+  "shrnuti": "Týž křest Václava. Sedlák Vavřinec Teska a jeho žena Anna rozená Škutková (?) z Chrástu č. 1. Jistě čitelný den 20. srpna a číslo 1.",
+  "strana": "Bubovice 05a, s. 81, sn. 45, čtvrtý křest vlevo",
+  "svazek": "bubovice_05a",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4333/45",
+  "pozn": "Souběžný zápis téhož křtu je v Tochovice 01, s. 70."
  }
 ]

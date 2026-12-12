@@ -1,3 +1,9 @@
+## T6, Hochkirch, Priedemost a Tworóg 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-1, T6-3, T6-5 a T6-6 | Prověřit původ nezařazených rodin a konkrétní nové prameny | 6 | otevřená | velký | FamilySearch, BU Wrocław, PBl, GStA | ChatGPT | Hotovo č. 2885–2894 v tomto kole. Určen luteránský oddíl Hochkirchu 1748, notář Brodkorb a digitální křestní film Tworógu. [Výsledek](../2026-12-12-nezarazeni-brodkorb-tworog/README.md) |
+
 ## T6, Muszyna, Grottkau a Lehnice 12. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

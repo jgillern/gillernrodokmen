@@ -1,0 +1,29 @@
+# Priorita 4 – sedmá generace a rozpracované vazby (12. 12. 2026)
+
+Vlákno priority 4 podle plánu čtyř priorit z 12. 12. 2026 (kroky P4-1 až P4-4). Čísla deníku 3400–3499.
+
+## Martin Otradovec – křest (P4-2)
+
+**Výsledek: NEGATIVNÍ v celém věkovém okně.** Martin zemřel 27. 12. 1817 na Řikově č. 2 ve věku 70 let, narodil se tedy asi mezi koncem prosince 1746 a koncem prosince 1747. Kniha Arnoštovice 04 (N 1745–1762, chronologicky za celou faru, Řikov tehdy patřil pod Arnoštovice) je teď přečtena souvisle od posledního zápisu roku 1746 (18. 12., sn. 28) do konce roku 1748 (sn. 42). Předchozí kolo (č. 2934 a kolo 6) četlo sn. 29–33 do 8. 10. 1747, toto kolo doplnilo sn. 28 (přelom 1746/1747) a sn. 34–42 (listopad 1747 – prosinec 1748). Dítě Otradovcových ani zápis z Řikova s otcem Vítem v čitelných jménech není.
+
+Dvě místa, která se na první pohled podobala, nepatří:
+- 7. 11. 1747 (sn. 34, levá strana dole, jiná ruka): pokřtěn Martin, otec ale Vojtěch Obecn[ý] (?), matka Anna.
+- 28. 8. 1748 (sn. 40, levá strana nahoře): pokřtěn Václav, otec Vít, příjmení čteno Ohlen… (?), matka Dorota – ne Otradovec a ne Eva.
+
+[Úsudek] Martin byl pokřtěn jinde (sousední fara, např. Prčice nebo Sedlec, kam mohla mít Eva vazby) nebo je věk 70 let v pohřebním zápisu jen přibližný. Rozšířené okno (č. 3403): přečteno i 1. 1. – 14. 5. 1749 (sn. 42 vpravo – 45 vlevo), také bez nálezu. Další krok: zbytek roku 1749, rok 1750 a 1745–1746 (sn. 45–50 a 1–27), teprve potom sousední fary.
+
+Čteno ve vestavěném prohlížeči při zvětšení 40–50 %, odkazy: [sn. 28](https://ebadatelna.soapraha.cz/d/3718/28) · [sn. 34](https://ebadatelna.soapraha.cz/d/3718/34) · [sn. 40](https://ebadatelna.soapraha.cz/d/3718/40) · [sn. 42](https://ebadatelna.soapraha.cz/d/3718/42)
+
+## Vavřinec Myslík – oddavky (P4-1)
+
+**NALEZENO: otec Vavřince je Jakub Myslík z Branišova (nový předek č. 192).** Zdíkovec 21 (O 1781–1827), oddíl Branišov, s. 62, sn. 32, levá strana, druhý zápis. Na stopu vedla dobrovolnická poznámka u snímku v DigiArchivu („Vavřinec Myslík a Kateřina Harvařík“); rozhoduje přečtený obraz.
+
+Přepis (česky, nejistá místa s otazníkem): *14. Novembri, copul. a P. D. Curato Kraus. No 14, Brančov. Wawřinec, syn Jakuba Myslíka, chalupníka (?) z Branšowa No … – 22 let. Kateřina, dcera Jiřího Harwaníka, sedláka z Branšowa No 10 – 24 let. Svědci Woytěch Konstel (?) … +++, Jiří Šlehofer (?) … +++. Jakub Myslík, otec ženichův, +++.* Rok 1815 plyne z nadpisu „Anno 1815“ nad únorovým zápisem téže strany; další zápis je až z roku 1819. Matku ženicha zápis neuvádí.
+
+Výřez se nedělá (podmínky DigiArchivu SOA Třeboň). [Snímek](https://digi.ceskearchivy.cz/8793/32)
+
+Orientace pro křest Vavřince (asi XI/1792 – XI/1793): Zdíkovec 2 (N 1781–1802) má oddíl Branišov na sn. 55–60 (sn. 60 vlevo už rok 1795, sn. 61 Hodonín). Cílový snímek je tedy asi 58–59. **Nečteno** – od 12. 12. 2026 platí Janovo pravidlo, že v prioritě 4 se archivy bez možnosti zveřejnit výřez (SOA Třeboň) neprocházejí.
+
+## Pravidlo od 12. 12. 2026 (Jan)
+
+V prioritě 4 se neprocházejí archivy, kde nelze práci doložit výřezem na webu – nyní DigiArchiv SOA Třeboň. Jen přes Třeboň jsou dosažitelní: Hřídel, Hejzlová, Pádlová (Mirovice), Myslík, Staněk, Křížová, Šustr (Zdíkovec, Vacov, Stachy), Svátkovi (Šebířov), Teska a Harvaníkovi. Zůstávají otevření, nic se neuzavírá.

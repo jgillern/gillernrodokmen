@@ -45,3 +45,14 @@ Toto kolo nepřineslo nového předka. Zužuje ale pole: slezské stavovské plu
 - **Kunčice, sirotčí registra, DGS 7253613, sn. 143–278:** sondy sn. 143, 144, 200 a 260 ukazují zápisy z let 1770–1790 (sn. 144: „Anno 1772“). Pro předky Christopha tento úsek nemá význam. Souvisle nečten.
 - **DBBTI I–VII** (Documenta Bohemica Bellum Tricennale Illustrantia, MZK Kramerius, plnotextový index): Giller, Gillern, Güller, Gieller, Geller, Gellern ani Tschammer se nevyskytují. „Keller“ je jednou ve sv. I na s. 122 (uuid:35932e7a-9632-4736-a4c7-030b62a4bf6a). Text je přístupný jen po přihlášení (DNNT), proto zatím nečten.
 - **Gallasova kartotéka** (SOkA Děčín, inv. 1397, kart. 391) online není.
+
+## Doplněk 2: Michel Kelr(?) po roce 1665 v Deštném
+
+- Mezi první deštenskou gruntovnicí (DGS 005562120, končí 1665) a obnovenou knihou z roku 1695 (DGS 005562121) **chybí kniha pro léta 1665–1684**. Obnovená kniha začíná přepsanými účty z let 1684–1686 (č. 3014). Matrika Deštného J I 6 začíná až rokem 1683 (č. 693).
+- Rejstřík obnovené knihy podle domů (sn. 638–) je seznam držitelů kolem roku 1695. Kontrolovány sn. 638–649: Matthes Thomes (Dolní mlynář), Florian Schüssel (Horní mlynář), Melchior Fritsch, Wenzel Thomes, Friedrich Katerle, Georg Sieder, Hans Kudalka, Matthes Unterreiter(?), Valten Bischof(?), Georg Katterle, Hans Steiger, Paul a Hans Benesch. Keller mezi nimi zatím není. Zbytek rejstříku (sn. 650–704) zbývá.
+- Pavel Keller kupuje roku 1695 domek od vrchnosti a zápis výslovně říká, že kromě vrchnosti nemá nárok žádný dědic (sn. 332, č. 3014). Navázání na Michala proto z tohoto zápisu neplyne.
+- Michal Keller byl jezdcem už 1629, takže po roce 1665 už sotva žil. Cesta „Michal po 1665“ tedy pravděpodobně vede jen přes zmínky o jeho dědicích v účtech 1684–1695 (sn. 13–330 obnovené knihy), které byly čteny jen sondami.
+
+## Kramerius: přihlášení
+
+Svazek DBBTI I v prohlížeči MZK hlásí „K tomuto dokumentu nemáte přístup“ (dílo nedostupné na trhu, DNNT). V Honzově prohlížeči přihlášení do Krameria není. Pro čtení s. 122 se musí Honza přihlásit (tlačítko „Přihlásit“ na digitalniknihovna.cz, přes účet knihovny nebo eduID).

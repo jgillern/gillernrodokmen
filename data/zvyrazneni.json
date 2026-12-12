@@ -16396,5 +16396,89 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1811_cerveny_ujezd_kremenova_frantiska": {
+  "boxes": [
+   [
+    0.0,
+    0.405,
+    1.0,
+    0.525
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1789_cerveny_ujezd_kremen_kyzkova": {
+  "boxes": [
+   [
+    0.03,
+    0.755,
+    0.97,
+    0.835
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1768_cerveny_ujezd_kyzkova_dorota": {
+  "boxes": [
+   [
+    0.02,
+    0.065,
+    0.99,
+    0.26
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1801_cerveny_ujezd_kyzka_pavel": {
+  "boxes": [
+   [
+    0.03,
+    0.39,
+    0.98,
+    0.445
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1804_cerveny_ujezd_kyzkova_alzbeta": {
+  "boxes": [
+   [
+    0.04,
+    0.41,
+    0.99,
+    0.485
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1826_cerveny_ujezd_kremenova_dorota": {
+  "boxes": [
+   [
+    0.03,
+    0.765,
+    0.97,
+    0.835
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1829_cerveny_ujezd_kremen_josef": {
+  "boxes": [
+   [
+    0.03,
+    0.255,
+    0.98,
+    0.345
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -1,6 +1,6 @@
 # Plán výzkumu podle čtyř priorit (12. 12. 2026)
 
-Sestaveno 12. 12. 2026 večer na Janův pokyn. Nahrazuje pořadí práce v [celkovém plánu z 29. 11.](../2026-11-29-plan-celkovy/README.md) (ten zůstává jako historie a soupis prověřeného). Platí po Janově potvrzení.
+Sestaveno 12. 12. 2026 večer na Janův pokyn, priorita 2 přepracována týž večer po Janově připomínce. Nahrazuje pořadí práce v [celkovém plánu z 29. 11.](../2026-11-29-plan-celkovy/README.md) (ten zůstává jako historie a soupis prověřeného). Platí po Janově potvrzení.
 
 **Priority (Jan, 12. 12. 2026), v tomto pořadí:**
 1. Nejstarší předci Gillernů – předci rychtáře Christopha Gillera (kdo byli jeho rodiče a odkud přišel).
@@ -19,7 +19,7 @@ Sestaveno 12. 12. 2026 večer na Janův pokyn. Nahrazuje pořadí práce v [celk
 1. **Pravidlo „dvě otevřené linky u každého tématu“ udržovalo při životě slabé stopy.** Kovanice měla 16 kol, Kufstein 7, Hatzfeldovy kalendáře 10, Rosnochau 20, Rybnik 11, Vielguth 7. Většina posledních kol přinesla jen další jmenovce nebo katalogová čísla. Nový plán místo počtu linek používá **test mostu**: kolo má smysl jen tehdy, když může najít zápis, který výslovně spojí dvě osoby (dědictví, poručenství, svatební smlouva, kmotr s uvedeným příbuzenstvím, původ v zápisu).
 2. **U priority 1 se práce ChatGPT rozběhla do šířky.** Za 11.–12. 12. přibyli jmenovci ve Středě Slezské (1597, 1620, 1631), ve Vielguthu, Brzegu, Toruni, Padově, Nise, Lehnici, u Borriho pluku, v Mělníku a Litoměřicích. Žádný z nich nemá s rychtářem společnou osobu, místo ani majetek. Příjmení Giller/Geller je ve Slezsku běžné, takže samotná shoda jména a věku nic nedokazuje.
 3. **Jediná nová stopa, která souhlasí s rodovou tradicí, je Deštné (Deschna).** Podrobně v oddílu 2.
-4. **U priority 2 je plošné čtení far vyčerpané.** Prošlo přes 40 far ve Slezsku a v Čechách, často dvakrát. Zbývají jen přesně vymezené mezery v knihách a služební nebo soudní spisy, které jsou většinou offline. Odhad, že se priorita 2 online vyřeší, je poctivě **asi 15 %**.
+4. **U priority 2 je plošné čtení far vyčerpané.** Prošlo přes 40 far ve Slezsku a v Čechách, často dvakrát. Zbývají jen přesně vymezené mezery v knihách a služební nebo soudní spisy, které jsou většinou offline. Proto nový plán pro prioritu 2 přidává jiné typy hledání (oddíl 3) a zvedá odhad z asi 15 % na 30–35 %.
 5. **Priorita 4 je nejvýnosnější práce v celém projektu.** Kola „nejkratší linie“ přidala 11.–12. 12. desítky doložených předků. V sedmé generaci chybí už jen 24 míst.
 6. **Kontrola výstupů ChatGPT.** Z 546 řádků deníku je 215 „NALEZENO“, ale jen 82 řádků má přečtený obraz [S]; 42 řádků je jen katalog [K]. ChatGPT také 12. 12. smazal boční karty (vráceno). Pro další kola: za nález se počítá jen přečtený zápis, katalog patří do seznamu „co hledat“.
 
@@ -67,25 +67,56 @@ To sedí se vším, co tradice říká: místo (Deschna), vojenská služba, dob
 ### Co víme
 - Maximilián (* 1719 Krehlau, syn Carla Heinricha a Cathariny Nerlichové) je poprvé v Čechách **23. 1. 1750 v Boru Bobnickém** jako myslivec, s Annou Johannou. Pak Hradištko, Kladruby, Čelákovice, † 1789 Stará Boleslav.
 - Johanna (asi 1723–1782): rodné jméno neznámé, v zápisech nikdy „nata“, jednou „liberi“ (svobodná, neurozená). Stínavská Nerlichová je vyloučena (Kottwitzová).
-- Josef: sňatek 1786 „syn Maximiliána“, 48 let (→ 1737/38); pohřeb 1799, 52 let (→ 1746/47). Bratr Franz † 1817 v 70 letech (→ 1746/47). Pracovní okno **1744–1749**.
-- Prošlo přes 40 far (Volovsko, Stínava, Hlohov, Vratislav, Nisa, Polabí, komorní panství, Vídeň, Tyrolsko). Nalezeno nic.
+- Josef: sňatek 1786 „syn Maximiliána“, 48 let (→ 1737/38); pohřeb 1799, 52 let (→ 1746/47). Mezi lety 1766 a 1784 o něm není jediný zápis, ačkoli sestry v Poděbradech kmotří. Pracovní okno narození **1744–1749**.
+- Před rokem 1750 se narodily nejspíš ještě dvě děti: **Franz** († 24. 4. 1817 Malejovice, 70 let, „penzionovaný adjunkt u myslivosti“) a **Anna „starší“** (svědkyně sňatku v Kladrubech 1759).
+- Prošlo přes 40 far (Volovsko, Stínava, Hlohov, Vratislav, Nisa, Žmigród, Polabí, komorní panství, Vídeň, Tyrolsko). Nic nenalezeno.
 
-### Co z práce ChatGPT 11.–12. 12. má cenu
-- Přesně vymezené nepřečtené mezery: Jäschgüttel D 413 (pravá řada od sn. 276 do přelomu 1747/48), vratislavský dóm D 137 s. 310–311, Nisa pravé snímky 428 a 430.
-- Rozálie, Josefova dcera, se vdávala 1810 nezletilá – muselo existovat soudní svolení (Poděbrady NAD 196, jen katalog).
-- Trnavští Gillerové (Severin Eusebius, poštmistr Jan) – zatím bez vazby na Maximiliána; jako stopa k Johanně je to domněnka.
-- Siebischau a dlažkovická pamětnice – jen katalogy, pro sňatek ani Josefa nic.
+### Proč dosavadní hledání nevyšlo – a co z toho plyne
+Hledalo se hlavně **čtením far po okolí podle příjmení**. To selže, když (a) je příjmení v zápisu zkomolené (u rodiny doloženo Hiller, Killer, Güller, Gyller), (b) zápis je v knize, kterou jsme nečetli (evangelická, vojenská, panská), nebo (c) rodina žila mimo dosavadní okruh. Nový plán proto pro prioritu 2 staví na čtyřech jiných typech hledání:
+1. **síta podle křestních jmen bez příjmení** (Maximilián + Johanna, Josef + otec Maximilián) – obchází zkomolené příjmení;
+2. **doklady, které rodiště uvádějí samy od sebe** – vojenské kmenové listy (rodiště a věk vojáka), služební záznamy myslivců, svatební smlouvy, záznamy sourozenců narozených před 1750;
+3. **typy knih, které se nečetly** – evangelické modlitebny po roce 1742, žmigródské mezery, Rettkau a Preichau;
+4. **vodítka ze jmen dětí** – Constantia, Ludovicus, Juliana, Genoveva, Alexander nemají vysvětlení na Gillernově straně, mohou ukazovat na Johanninu rodinu.
 
 ### Kroky
 
+**A. Síta bez příjmení (levná, dosud neudělaná)**
+
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |
 |---|---|---|---|---|---|---|---|
-| **P2-1** | **Dočíst vymezené mezery v rodinném okruhu** (Josefův křest 1744–1749, sňatek 1742–1749): Jäschgüttel D 413 od sn. 276 do 1748, dóm D 137 s. 310–311 a navazující 1747, Nisa sn. 428 a 430 v lepším zobrazení, Krehlau – znovu všechny čitelné části 1742–1746 se zesílením kontrastu. Jedno kolo, pak konec čtení far. | 2 | 8–10 % | rozhodující | FamilySearch | Opus | nové (sloučeno z T1-7, T1-48, T1-49) |
-| P2-2 | **Josefův třetí údaj o věku nebo původu z online pramenů:** křty jeho dětí 1785–1797 (Poděbrady, Ovčáry pro Býchory) – zda farář nepsal prarodiče nebo Josefovo rodiště; znovu ověřit obě čísla věku (48 a 52) na originálech; kmotři Josefových dětí jako možní příbuzní z matčiny strany. | 2 | 5 % | velký | eBadatelna (Janův prohlížeč) | Opus | nové |
-| P2-3 | **Johannini příbuzní v Polabí po 1750:** u křtů a pohřbů v Boru, Hradištku, Kladrubech, Čelákovicích a Poděbradech 1750–1782 hledat ženu nebo muže označené jako matka, sestra, bratr či švagr Johanny („socrus“, „soror uxoris“). Lotrinské okolí Kladrub (Lambotte, Pailloux) a trnavské jméno Trawniczek jen jako kontrolní jména, jedno kolo. | 2 | 5 % | rozhodující | eBadatelna | Opus | nové (místo T1-45, T1-52) |
-| P2-4 | **Bratr Ignác v Nise** (3. kolo T1-7, připravené): sňatky 1750–1766, pohřby 1777–1800. Ignác je jediný sourozenec doložený v okolí, kde Josef mohl vyrůstat. | 2 | 3 % | střední | FamilySearch | Opus | připraveno |
+| **P2-1** | **Rejstříková síta podle křestních jmen.** FamilySearch (sbírky Slezsko, Čechy, Morava, Rakousko, Uhry), Matricula, GenTeam, Geneteka: sňatky 1740–1750 ženich *Maximilian* + nevěsta *Johanna / Anna Johanna*, jakékoli příjmení; křty 1736–1749 dítě *Joseph* (i *Joseph Emanuel*) s otcem *Maximilian*. Výsledky třídit podle příjmení podobných Giller (Hiller, Killer, Siller, Geller, Güller, Gühler, „de G.“). | 2 | 8–10 % | rozhodující | FamilySearch (přihlášení), další weby v Janově prohlížeči | Sonnet (rejstříky), shody ověří Opus | nové |
+| P2-2 | **Plnotextové hledání FamilySearch** (Full-Text, pozemkové, soudní a notářské knihy): Maximilian Giller/Gyller/Gillern, Johanna Gillerin/Gillerowa, Joseph von Gillern, 1740–1800. Zachytí i pozemkové knihy Polabí, kde mohla být smlouva s rodným jménem Johanny. | 2 | 5–8 % | velký | FamilySearch | Sonnet | nové |
 
-**Návrh pozastavit (neuzavírat; platí až po Janově souhlasu):** Kovanice (T1-43), Hoffmann (T1-44), Schultz (T1-45), Hatzfeldovy kalendáře (T1-42), Krnov (T1-47), slezská evidence a Siebischau (T1-46, T1-49; obnovit jen pro listinu, která jmenuje dědice i s věkem), Trnava nad rámec P2-3.
+**B. Doklady, které samy uvádějí rodiště**
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| **P2-3** | **Josef jako voják 1766–1784.** Josef v té době v Polabí chybí a pozdě začínal jako prostý „venator“ – nejjednodušší vysvětlení je vojenská služba. Kmenové listy uvádějí rodiště a věk. Prošly IR 15, 21, 11, 18, 3, 23, 43 a KR 1. Nejdřív určit, které pluky v letech 1766–1784 doplňovaly mužstvo z Kouřimského, Bydžovského, Boleslavského a Čáslavského kraje (verbířské okresy od 1771), a jejich kmenové listy 1771–1784 projít pod G/K/H. Zvlášť mysliveckou jednotku z války o bavorské dědictví 1778–1779, kam se brali myslivci. | 2 | 10 % | rozhodující | FamilySearch (rakouské vojenské záznamy) | Opus | nové |
+| **P2-4** | **Sourozenci narození před 1750.** Franz († 1817 Malejovice, adjunkt u myslivosti): jeho sňatek, křty dětí, služební zápisy a úmrtní zápis – kde je uvedeno rodiště nebo „rodem z“. Anna „starší“ (svědkyně 1759): její sňatek a úmrtí. Rodiště sourozence je zároveň nejpravděpodobnější místo Josefova křtu a sňatku rodičů. | 2 | 8 % | rozhodující | eBadatelna, Zámrsk | Opus | nové |
+| P2-5 | **Josefovy vlastní zápisy znovu a úplně:** oba věkové údaje (48 a 52) na originálech; křty jeho dětí 1785–1797 (Poděbrady, Ovčáry pro Býchory), zda farář nepsal prarodiče nebo rodiště; jeho kmotři jako možní příbuzní z matčiny strany. | 2 | 5 % | velký | eBadatelna | Opus | nové |
+| P2-6 | **Svatební smlouvy dětí** (Eleonora × Clanner 1780, Filipína 1781, Josef 1786, další dcery): zjistit, které městské a soudní knihy Poděbrad, Pardubic, Brandýsa a Staré Boleslavi 1770–1800 jsou online, a v nich hledat smlouvy a dědická řízení po Johanně († 1782) a Maximiliánovi († 1789). Smlouvy často jmenují matku nevěsty i s rodným jménem. | 2 | 5 % | velký | ARON SOA Praha, Zámrsk, eBadatelna | Sonnet katalog, Opus četba | nové |
+
+**C. Knihy a místa, která se nečetla**
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| P2-7 | **Vymezené mezery v rodinném okruhu, jedno uzavírací kolo:** Jäschgüttel D 413 od sn. 276 do 1748, vratislavský dóm D 137 s. 310–311, Nisa sn. 428 a 430 v lepším zobrazení, Krehlau čitelné části 1742–1746 se zesílením kontrastu, **Žmigród (Trachenberg) 1742–1744 a 1748–1749** (prošlé jen 1745–1747). | 2 | 8–10 % | rozhodující | FamilySearch | Opus | sloučeno z T1-7, T1-48, T1-49 |
+| P2-8 | **Evangelické modlitebny po roce 1742.** Po připojení Slezska k Prusku vznikly v okolí Volova evangelické modlitebny s vlastními knihami. Pokud byla Johanna evangelička, sňatek a Josefův křest mohou být tam. Prošly jen evangelické knihy Wohlau. Zbývá Winzig, Herrnstadt, Steinau, Raudten, Prausnitz, Schlichtingsheim 1742–1750. | 2 | 5–8 % | rozhodující | FamilySearch, Szukaj w Archiwach | Opus | nové |
+| P2-9 | **Strýcova domácnost v Rettkau a Preichau 1740–1749** (Johann Christoph, bratranec Joseph Anton): sňatky a křty Hochkirch D 1422 1742–1749. Čte se ve stejné knize jako P3-1, takže obě priority spojit do jednoho kola. | 2 | 5 % | velký | FamilySearch | Opus | nové, spojit s P3-1 |
+| P2-10 | **Sestra Maria Josepha × Noha von Schwarzenfeld** (Volov 1747): křty jejích dětí 1748–1760 a kmotři; Maximilián nebo Johanna jako kmotři by ukázali, kde byli. | 2 | 4 % | střední | FamilySearch | Opus | nové |
+
+**D. Vodítka ze jmen a z prostředí**
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+|---|---|---|---|---|---|---|---|
+| P2-11 | **Jména dětí jako stopa k Johanně.** Sestavit, kde se v rodinném a služebním okruhu 1700–1750 objevují jména Constantia, Ludovicus, Juliana, Genoveva a Alexander. Konkrétní první test: žmigródští Gillerové **Joseph Constantin** a **Leopold Constantin** (Žmigród 1737–1747). Jejich rodiny a kmotři, zda mezi nimi nebyla Johanna. | 2 | 5 % | rozhodující | FamilySearch | Opus | nové, spojit s P3-2 |
+| P2-12 | **Johannini příbuzní v Polabí po 1750:** u křtů a pohřbů v Boru, Hradištku, Kladrubech, Čelákovicích a Poděbradech 1750–1782 hledat osoby označené jako matka, sestra nebo švagr Johanny („socrus“, „soror uxoris“). Lotrinští svědci z Kladrub (Lambotte, Pailloux) a trnavské jméno Trawniczek jako kontrolní jména. | 2 | 5 % | rozhodující | eBadatelna | Opus | nové (místo T1-45, T1-52) |
+| P2-13 | **Nástup Maximiliána do služby 1745–1750 z online inventářů:** v ARON SOA Praha a v inventářích velkostatků Poděbrady, Brandýs a Kolín najít jednotky s personálem myslivosti, deputáty a výplatami 1745–1752 a ověřit, zda mají snímky. Na Hungaricaně v rejstřících Hoffinanz 1745–1750 hledat pod hesly Poděbrady a myslivost, ne pod Giller (pod G už prošlo). | 2 | 5 % | velký | ARON, Hungaricana | Sonnet | nové |
+| P2-14 | **Bratr Ignác v Nise** (3. kolo T1-7, připravené): sňatky 1750–1766, pohřby 1777–1800. | 2 | 3 % | střední | FamilySearch | Opus | připraveno |
+
+Dohromady dávám prioritě 2 s těmito kroky šanci asi **30–35 %**, že se online najde aspoň jeden ze tří cílů (sňatek, Johannino jméno, Josefův křest či rodiště). Dosud to bylo asi 15 %.
+
+**Návrh pozastavit (neuzavírat; platí až po Janově souhlasu):** Kovanice (T1-43), Hoffmann (T1-44), Schultz (T1-45), Hatzfeldovy kalendáře (T1-42), Krnov (T1-47), slezská evidence a Siebischau (T1-46, T1-49; obnovit jen pro listinu, která jmenuje dědice i s věkem), Trnava nad rámec P2-12.
 
 ---
 
@@ -118,15 +149,17 @@ Stav: VI. generace úplná (64 z 64), **VII. 104 ze 128**, VIII. 84 z 256, IX. 3
 
 ## 6. Pořadí a rozdělení práce
 
-**Rozdělení úsilí:** priorita 1 asi 40 %, priorita 2 asi 25 %, priorita 3 asi 20 %, priorita 4 asi 15 % (u čtvrté je výnos nejvyšší, a proto stačí menší díl na velký posun).
+**Rozdělení úsilí podle pořadí priorit (Jan 12. 12.):** priorita 1 asi **40 %**, priorita 2 asi **30 %**, priorita 3 asi **20 %**, priorita 4 asi **10 %**. Při dvou souběžných pomocnících to znamená zhruba: pomocník A střídá prioritu 1 a 2 (P1 dvě kola, P2 jedno až dvě), pomocník B dělá P2, P3 a P4 v poměru 2 : 2 : 1.
 
-**Prvních šest kroků v tomto pořadí:**
+**Prvních osm kol v tomto pořadí:**
 1. **P1-1 Deštné** – nejvyšší šance u nejdůležitější otázky.
-2. **P4-1 VII. generace** – běží souběžně, jiný archiv, jistý výsledek.
-3. **P2-1 mezery ve Slezsku** – jedno uzavírací kolo.
-4. **P3-1 Rettkau a Kulmikau.**
-5. **P1-2 nebo P1-3** podle výsledku Deštného (když Deštné dá jméno, P1-2; když ne, P1-3).
-6. **P2-2 Josefovy vlastní doklady.**
+2. **P2-1 síta podle křestních jmen** – levné a dosud neudělané.
+3. **P2-3 Josef u vojska** – zdroj, který uvádí rodiště.
+4. **P1-2 nebo P1-3** podle výsledku Deštného (když Deštné dá jméno, P1-2; když ne, P1-3).
+5. **P2-4 sourozenci narození před 1750.**
+6. **P3-1 + P2-9 Hochkirch** – jedna kniha pro dvě priority.
+7. **P2-7 mezery ve Slezsku včetně Žmigródu** a **P2-8 evangelické modlitebny.**
+8. **P4-1 VII. generace** (běží průběžně jako práce pro druhého pomocníka mezi koly).
 
 **Pravidla pro další kola:**
 - Kolo pokračuje jen tehdy, když minulé kolo přineslo konkrétní nové jméno, místo nebo listinu, která může spojit dvě osoby. Po dvou kolech bez toho Claude navrhne Janovi krok pozastavit (nic se neuzavírá) a zatím pokračuje dalším krokem z tabulky.

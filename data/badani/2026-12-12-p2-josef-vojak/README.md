@@ -41,3 +41,11 @@ Podobná jména, která se ukázala jako cizí lidé (zvětšený řádek):
 ## Jak to pomáhá k cíli
 
 Josef v roce 1779 nesloužil v devíti přečtených setninách pluku Wallis. Vojenská stopa tím není vyloučena: zbývají zbylé setniny téhož pluku (sn. 220–843 a film 007607948) a pluky IR 18, 21 a 28, jejichž kmenové listy 1771–1782 jsme dosud nečetli celé (dřív jen seznamy odchodů 1782–1785).
+
+## Kritické přezkoumání stopy (12. 12. večer)
+
+- **Volba pluku byla správná:** podle přehledu verbířských okresů 1781 ([myczechroots, recruitment locality index](https://myczechroots.com/search-tools/recruitment-locality-index)) patřil Kouřimský kraj (Poděbrady) k IR 11 Wallis, Bydžovský k IR 21, Boleslavský k IR 18 a Čáslavský k IR 28.
+- **Předpoklad „Josef v Polabí 1766–1784 chybí“ neplatí úplně:** 23. 4. 1771 byl „urozený pan Josef de Giller“ svědkem na svatbě v Poděbradech (záznam v `data/zaznamy.json`). Jako svědek v civilním prostředí tehdy nejspíš nesloužil u pluku jinde.
+- [úsudek] Šlechtici byli od odvodů osvobozeni. Pokud Josef sloužil, pak spíš jako dobrovolník, kadet nebo myslivec u polní myslivecké jednotky 1778–1779, ne jako odvedenec svého kraje.
+- **Věk:** Johanna měla při úmrtí 1782 59 let (* asi 1723). Údaj 48 let (1786, * asi 1738) by znamenal, že ho porodila v 15 letech. Údaj 52 let (1799, * asi 1746/47) je proto pravděpodobnější a hledání křtu se má soustředit na **1745–1748**.
+- Další postup místo celých kmenových listů: polní myslivecké sbory 1778–1779 a stránky přírůstků IR 11 1780–1784.

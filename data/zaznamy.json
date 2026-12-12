@@ -13387,5 +13387,49 @@
   "svazek": "tisk_delvert_beitraege_23",
   "odkaz": "https://books.google.cz/books?id=YsgJAAAAIAAJ&pg=PA88",
   "pozn": "[S, tisk] Přímý obraz edice. Soupis Hoffinanz Expedit kniha 753, fol. 390r dokládá předchozí žádost ze 7. 8. 1635. Vztah k rychtáři Christophovi nebo Tschammerovým z tohoto pramene nevyplývá."
+ },
+ {
+  "klic": "j_1781_rikov_otradovec_martin_vklad",
+  "druh": "J",
+  "datum": "11. 1. 1781",
+  "nazev": "Martin Otradovec, převzetí gruntu v Řikově po otci Vítovi",
+  "shrnuti": "Svobodný Martin Otradovec přebírá v Řikově grunt, v rejstříku označený číslem 2, po nebožtíku otci Vítovi. Zápis připomíná Vítovu kupní smlouvu ze 4. 6. 1775.",
+  "strana": "Velkostatek Smilkov, OS Votice 56, inv. č. 25, fol. 387r, sn. 408 vpravo",
+  "svazek": "smilkov_grunt_a",
+  "odkaz": "https://ebadatelna.soapraha.cz/a/6771/408",
+  "pozn": "Identitu statku a rodinnou posloupnost potvrzuje rejstřík na sn. 9 a navazující vklad syna Jana na fol. 387v. Výřez z obrazu archivu."
+ },
+ {
+  "klic": "j_1816_rikov_otradovec_jan_vklad",
+  "druh": "J",
+  "datum": "1816 (?)",
+  "nazev": "Jan Otradovec, převzetí Řikova č. 2 od otce Martina",
+  "shrnuti": "Martin Otradovec postupuje synu Janovi grunt v Řikově č. 2. Dokument odkazuje na Martinův vlastní vklad na foliu 387.",
+  "strana": "Velkostatek Smilkov, OS Votice 56, inv. č. 25, fol. 387v–388r, sn. 409",
+  "svazek": "smilkov_grunt_a",
+  "odkaz": "https://ebadatelna.soapraha.cz/a/6771/409",
+  "pozn": "Datace 1816 podle přípisu v horním okraji pokračování folia 388. Přesný den a závěrečný ověřovací text nebyly v tomto kole přečteny. Výřez z obrazu archivu."
+ },
+ {
+  "klic": "j_1869_bzova_svatkovi_arch",
+  "druh": "J",
+  "datum": "31. 12. 1869",
+  "nazev": "Svátkovi, sčítací arch v Bzové č. 1",
+  "shrnuti": "V domácnosti Jana Krále je jeho manželka Kateřina (1843), její matka Barbora Svátková (1815), vdova a výměnkářka, a Barbořiny děti Anna (1847) a Jan (1852), krejčovský tovaryš nepřítomný ve Vídni. U Barbory, Kateřiny, Anny a Jana je jako rodiště uvedena Bzová.",
+  "strana": "SOkA Tábor, sčítání 1869, okres Mladá Vožice, Běleč–Bzová, inv. 4450, sn. 2",
+  "svazek": "scitani_bzova_1869",
+  "odkaz": "https://digi.ceskearchivy.cz/631051/2",
+  "pozn": "Číslo 1 vyplývá z pořadí archů. Na sn. 3 je vlevo rub tohoto archu a vpravo nový formulář výslovně označený č. 2. Josefa z posledního řádku není přiřazena ke konkrétním rodičům. Výřez z obrazu archivu."
+ },
+ {
+  "klic": "z_1936_bukova_svatek_jan",
+  "druh": "Z",
+  "datum": "11. 12. 1936",
+  "nazev": "Jan Svátek, úmrtí v Bukové č. 5",
+  "shrnuti": "Jan Svátek, ženatý katolík a výměnkář z Bukové č. 5, tam zemřel 11. prosince 1936 a byl pohřben 13. prosince v Pravoníně. Rodiště Bzová, narozen 19. 12. 1852. Uveden věk 83 let, 11 měsíců a 22 dnů a příčina marasmus senilis.",
+  "strana": "Pravonín 27, fol. 206, sn. 193, poslední řádek",
+  "svazek": "pravonin_27",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/15261/193",
+  "pozn": "Zařazení už dříve přečteného dokladu. Výřez převzat z dřívější zprávy Bzová a Buková. Sčítací arch 1869 nově nezávisle potvrzuje rok 1852, rodiště a řemeslo."
  }
 ]

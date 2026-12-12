@@ -14356,5 +14356,53 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1781_rikov_otradovec_martin_vklad": {
+  "boxes": [
+   [
+    0.095,
+    0.038,
+    0.949,
+    0.814
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1816_rikov_otradovec_jan_vklad": {
+  "boxes": [
+   [
+    0.022,
+    0.016,
+    0.493,
+    0.577
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1869_bzova_svatkovi_arch": {
+  "boxes": [
+   [
+    0.014,
+    0.503,
+    0.985,
+    0.968
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1936_bukova_svatek_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

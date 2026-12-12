@@ -4430,5 +4430,26 @@
   "svazek": "Zdíkovec 21, oddaní 1781–1827",
   "popis": "124 snímků. Starší zápisy jsou společné a od roku 1784 převažují oddíly po vsích. Malý Zdíkov je na sn. 96–101 a Velký Zdíkov 1785–1818 na sn. 102–114.",
   "url": "https://digi.ceskearchivy.cz/8793"
+ },
+ "strobach_1805_trebnitz_jubilaeum": {
+  "archiv": "Zentralbibliothek Zürich, RRl 312,6",
+  "portal": "e-rara",
+  "svazek": "Johann Strobach, Rede am Jubelfeste der erneuerten Ordensgelübde … Dominica Freyin von Giller, Vratislav [1805]",
+  "popis": "Jubilejní řeč z 22. 9. 1805, 15 číslovaných stran. Na s. 8 vysvětluje přijetí řeholního jména Dominica.",
+  "url": "https://www.e-rara.ch/zuz/content/titleinfo/31254317"
+ },
+ "tisk_provinzialblaetter_1792_02": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter, 4002 I",
+  "portal": "SBC",
+  "svazek": "Schlesische Provinzialblätter, sv. 15, č. 2, únor 1792",
+  "popis": "Na s. 116–119 zveřejněn seznam členek a správců ústavu Barschau.",
+  "url": "https://sbc.org.pl/Content/3255/PDF/i4002-1792-02-0001.pdf"
+ },
+ "tisk_provinzialblaetter_1793_03": {
+  "archiv": "Śląska Biblioteka Cyfrowa, Schlesische Provinzialblätter, 4002 I",
+  "portal": "SBC",
+  "svazek": "Schlesische Provinzialblätter, sv. 17, č. 3, březen 1793",
+  "popis": "Na s. 268–270 jsou změny v držbě statků, včetně prodeje Koschpendorfu.",
+  "url": "https://sbc.org.pl/Content/3293/PDF/i4002-1793-03-0001.pdf"
  }
 }

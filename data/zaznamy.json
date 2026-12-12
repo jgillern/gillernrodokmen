@@ -4331,10 +4331,10 @@
     "druh": "N",
     "datum": "15. 4. 1751",
     "nazev": "Stínava: kmotrem Joseph Anton svobodný pán von Giller, dědičný pán na Rettkau a podílu Priedemostu",
-    "shrnuti": "15. dubna 1751 byl ve Stínavě pokřtěn Johann Heinrich Joseph, syn zdejšího zednického mistra Georga Heinricha Scholtze a Barbary Johanny. Kmotři: slečna Josepha von Klobuschitzky, dcera pana von Klobuschitzky; paní Maria Magdalena von Gärtel (?), manželka pana von Gärtel (?), pána na Horní a Dolní Kroschlau (?); [přeškrtnuto: Maximilianus von Klobuschitzky, syn téhož pána]; a „Joseph Anton Freyherr von Giller Erbherr auf Rettkau und antheil Priedemost“.",
+    "shrnuti": "15. dubna 1751 byl ve Stínavě pokřtěn Johann Heinrich Joseph, syn zdejšího zednického mistra Georga Heinricha Scholtze a Barbary Johanny. Kmotři: slečna Josepha von Klobuschitzky, dcera pana von Klobuschitzky, dědičného pána na Eisemust (?) (Eisemost); paní Maria Magdalena von Gärtel (?), manželka pana von Gärtel (?), pána na Horní a Dolní Kroschlau (?); [přeškrtnuto: Maximilianus von Klobuschitzky, syn téhož pána]; a „Joseph Anton Freyherr von Giller Erbherr auf Rettkau und antheil Priedemost“.",
     "strana": "D 1492, s. 252 vlevo, sn. 273 (FamilySearch DGS 8241028)",
     "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPD-H38W-9",
-    "pozn": "Katolická farnost Stínava (Steinau an der Oder). Pomocník četl sídlo jako „Krehlau (?) und antheil Schridemast (?)“; na výřezu je zřetelně „Rettkau und antheil Priedemost“ (čtení v cloudu) – shoda se slezskou lenní tabulkou 1752 (Joseph Anton na Rettkau a Priedemostu). Přeškrtnutý Maximilián je Klobuschitzky, ne náš Maximilián. Nalezeno 28. 11. 2026 (data/badani/2026-11-29-johanna-hlohov-stinava)."
+    "pozn": "Katolická farnost Stínava (Steinau an der Oder). Pomocník četl sídlo jako „Krehlau (?) und antheil Schridemast (?)“; na výřezu je zřetelně „Rettkau und antheil Priedemost“ (čtení v cloudu) – shoda se slezskou lenní tabulkou 1752 (Joseph Anton na Rettkau a Priedemostu). Přeškrtnutý Maximilián je Klobuschitzky, ne náš Maximilián. Nalezeno 28. 11. 2026 (data/badani/2026-11-29-johanna-hlohov-stinava). Dne 12. 12. 2026 na výřezu nově čteno „Eisemust (?)“ jako sídlo otce Josephy."
   },
   {
     "klic": "o_1792_vlasim_solnar_ruzkova",
@@ -12018,5 +12018,38 @@
   "svazek": "zdikovec_21",
   "odkaz": "https://digi.ceskearchivy.cz/8793/105",
   "pozn": "Příjmení a křestní jméno nevěstina otce i příjmení prvního muže jsou čteny nejistě. Podmínky SOA Třeboň omezují další zveřejňování obrazů, proto je připojen přepis a přímý odkaz na originál."
+ },
+ {
+  "klic": "j_1805_trebnitz_dominika_jubileum",
+  "druh": "J",
+  "datum": "22. 9. 1805",
+  "nazev": "Jubilejní řeč výslovně spojuje Marii Annu s řeholním jménem Dominika",
+  "shrnuti": "Johann Strobach při jubileu řeholních slibů třebnické abatyše Dominiky říká, že její světské jméno bylo Maria Anna. Zmiňuje odloučení od rodičů a příbuzných při vstupu do řádu.",
+  "strana": "s. 8, snímek 31254326",
+  "svazek": "strobach_1805_trebnitz_jubilaeum",
+  "odkaz": "https://www.e-rara.ch/i3f/v20/31254326/full/1600,/0/default.jpg",
+  "pozn": "Čten přímo obraz s. 8. Citované místo neuvádí jména rodičů."
+ },
+ {
+  "klic": "j_1790_barschau_giller_josepha_kanovnice",
+  "druh": "J",
+  "datum": "18. 6. 1790",
+  "nazev": "Maria Josepha von Giller z dědova Rettkau přijata do ústavu v Barschau",
+  "shrnuti": "Ve zveřejněném seznamu obdržela katolická slečna Maria Josepha svobodná paní von Giller z dědova rodového sídla Rettkau třetí řádový kříž. Zakladatelkou byla Barbara von Campanini, paní na Barschau, Polach a Borschütz. Správcem ústavu byl Joseph Heinrich von Langenickel na Gurkau. Podle jména a sídla velmi pravděpodobně týž Joseph von Langenickel, který roku 1786 spolu s Barbarou kmotroval při křtu v rodině Gillernů z Kulmikau.",
+  "strana": "s. 116–117, PDF sn. 20–21",
+  "svazek": "tisk_provinzialblaetter_1792_02",
+  "odkaz": "https://sbc.org.pl/Content/3255/PDF/i4002-1792-02-0001.pdf#page=20",
+  "pozn": "Ověřeno v textové vrstvě digitalizátu. Přímý obraz k výřezu se v tomto kole nepodařilo načíst (HTTP 503). Seznam neříká, kdo byl dědem nebo otcem Marie Josefy."
+ },
+ {
+  "klic": "j_1793_koschpendorf_hundt_prodej",
+  "druh": "J",
+  "datum": "březen 1793",
+  "nazev": "Zpráva o prodeji Koschpendorfu baronem von Hundt ze Schützendorfu",
+  "shrnuti": "Baron von Hundt na Schützendorfu prodal Koschpendorf v kraji Grottkau panu von Döbschützovi, někdejšímu držiteli Goldschmieden a Siebischau. Jde o dnešní Chociebórz. Uvedené sídlo a soupis držby Schützendorfu ukazují na Carla Siegfrieda von Hundta, manžela Caroline rozené von Giller.",
+  "strana": "s. 269, PDF sn. 77, oddíl změn držby statků",
+  "svazek": "tisk_provinzialblaetter_1793_03",
+  "odkaz": "https://sbc.org.pl/Content/3293/PDF/i4002-1793-03-0001.pdf#page=77",
+  "pozn": "V tomto kole ověřeno v textové vrstvě digitalizátu. Přímý obraz k výřezu se na tomto portálu nepodařilo načíst. Křestní jméno prodávajícího a rodinné vztahy oznámení neuvádí."
  }
 ]

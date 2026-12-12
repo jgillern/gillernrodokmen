@@ -1644,8 +1644,8 @@
     "cs": "27. srpna jsem pokřtil (dítě) pana Georga Raaba, dědičného rychtáře v Medlicích; matka Mariana, dítě Magdalena. Kmotři: ctihodný, vážený a vznešený pan Franciscus Leopold Giller, správce a pán a purkmistr města Dvorce, a paní Marina, manželka ctihodného pana Heinricha Schmitze (?), krčmáře."
   },
   "n_1751_stinava_joseph_anton_giller_kmotr": {
-    "orig": "N: 15 April ist getaufft worden ein Söhnlein Joann Heinrich Joseph, der Vatter georg Heinrich Scholtz Maurer Meister allhier, die Mutter Frau barbara Joanna, die Pathen die H. gnädige Fräule Josepha von Klobuschitzkin des Edel gebohrenen H. von Klobuschitzky Erbherren in … (?) Fräule Tochter. Item die H. Frau Maria Magdalena von Gärtelin (?) des Edel gebohrenen H. von Gärtel (?) Herren auf Ober und Nieder Kroschlau (?) Ehegemahlin. [škrtnuto: Item Maximilianus von Klobuschitzky des Edelgebohrenen ut supra Herren Sohn.] Item Joseph Anton Freyherr von Giller Erbherr auf Rettkau und antheil Priedemost.",
-    "cs": "15. dubna byl pokřtěn syn Johann Heinrich Joseph; otec Georg Heinrich Scholtz, zdejší zednický mistr, matka paní Barbara Johanna. Kmotři: milostivá slečna Josepha von Klobuschitzky, dcera urozeného pana von Klobuschitzky, dědičného pána v …; paní Maria Magdalena von Gärtel (?), manželka urozeného pana von Gärtel (?), pána na Horní a Dolní Kroschlau (?); [přeškrtnuto: Maximilián von Klobuschitzky, syn téhož pána]; a Joseph Anton svobodný pán von Giller, dědičný pán na Rettkau a podílu Priedemostu."
+    "orig": "N: 15 April ist getaufft worden ein Söhnlein Joann Heinrich Joseph, der Vatter georg Heinrich Scholtz Maurer Meister allhier, die Mutter Frau barbara Joanna, die Pathen die H. gnädige Fräule Josepha von Klobuschitzkin des Edel gebohrenen H. von Klobuschitzky Erbherren in Eisemust (?) Fräule Tochter. Item die H. Frau Maria Magdalena von Gärtelin (?) des Edel gebohrenen H. von Gärtel (?) Herren auf Ober und Nieder Kroschlau (?) Ehegemahlin. [škrtnuto: Item Maximilianus von Klobuschitzky des Edelgebohrenen ut supra Herren Sohn.] Item Joseph Anton Freyherr von Giller Erbherr auf Rettkau und antheil Priedemost.",
+    "cs": "15. dubna byl pokřtěn syn Johann Heinrich Joseph; otec Georg Heinrich Scholtz, zdejší zednický mistr, matka paní Barbara Johanna. Kmotři: milostivá slečna Josepha von Klobuschitzky, dcera urozeného pana von Klobuschitzky, dědičného pána v Eisemust (?) (Eisemost); paní Maria Magdalena von Gärtel (?), manželka urozeného pana von Gärtel (?), pána na Horní a Dolní Kroschlau (?); [přeškrtnuto: Maximilián von Klobuschitzky, syn téhož pána]; a Joseph Anton svobodný pán von Giller, dědičný pán na Rettkau a podílu Priedemostu."
   },
   "o_1792_vlasim_solnar_ruzkova": {
     "orig": "[Febr.] 20. | 98 (?) | Jann Syn Jana Solnaře ze wsy Mitrowa | 1 | .. | 21. | 1. | .. | Anna dcera Waclawa Růžka Sauseda z Miesta Wlassimi | 1 | .. | 16. | 1. | .. | Franc Růžek, Jan Wesely (?) | Saused., Kloboučnjk || Copulavit Decanus.",
@@ -4442,5 +4442,17 @@
  "o_1796_zdikov_franta_sulerova": {
   "orig": "[Welkey Zdjkow, pag. 213, 1796.] 29. Maji. – 1. – Wazlaw Franta Pocztiwy Mladenecz, Syn po † Martinowi Frantowi Sedlaku z Zdjkowa. [Katol., 27, svobodný.] – Katržina Pocztiwa Wdowa po † Wawrzinczi Nowotnym (?), dczera Wenczslawa (?) neb … (?), Chalupnjk[a] z Zdjkowa, M[atky] Lydmilly N. 23. [Katol., 30, vdova.] – Jakub … +++, Tomass … +++.",
   "cs": "Dne 29. května 1796 se ve Velkém Zdíkově oženil svobodný Václav Franta (27 let), syn zesnulého sedláka Martina Franty, s Kateřinou (30 let), vdovou po Vavřinci Novotném (?). Jméno jejího otce je nejisté. Matka se jmenovala Ludmila a v rodičovském údaji je č. 23. U ženicha je uvedeno č. 1. Svědky byli Jakub a Tomáš, jejich příjmení jsou špatně čitelná."
+ },
+ "j_1805_trebnitz_dominika_jubileum": {
+  "orig": "[…] die Trennung von Aeltern und Verwandten […] den weltlichen Namen Maria Anna mit dem geistlichen Namen Dominica […]",
+  "cs": "[…] odloučení od rodičů a příbuzných […] světské jméno Marie Anna [vyměnila] za řeholní jméno Dominika […]"
+ },
+ "j_1790_barschau_giller_josepha_kanovnice": {
+  "orig": "StiftsProbst. Hr. Joseph: Heinrich v. Langenickel auf Gurkau. […] 3. Den 18. Jun. Fräulein Maria Josepha Freyin von Giller, aus dem großväterlichen Stammhause Rettkau […]",
+  "cs": "Správce ústavu, pan Joseph Heinrich von Langenickel na Gurkau. […] 3. Dne 18. června slečna Maria Josepha svobodná paní von Giller z dědova rodového sídla Rettkau […]"
+ },
+ "j_1793_koschpendorf_hundt_prodej": {
+  "orig": "Hr. Baron v. Hundt auf Schützendorf, Koschpendorf im Grottkauschen, an den Hrn. v. Dobschütz, gewesenen Besitzer von Goldschmieden und Siebischau […]",
+  "cs": "Pan baron von Hundt ze Schützendorfu [prodal] Koschpendorf v kraji Grottkau panu von Döbschützovi, někdejšímu držiteli Goldschmieden a Siebischau […]"
  }
 }

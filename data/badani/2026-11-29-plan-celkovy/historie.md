@@ -4,6 +4,12 @@
 
 
 
+## T6, Eisemost, Lindenau a Radomsko 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-1, T6-3, T6-5, T6-6 | Zhodnotit rozpracované vazby a prověřit nové prameny k nezařazeným rodinám | 6 | otevřená | velký | FamilySearch, SBC, GStA, AP Opole a Wrocław, Martin-Opitz-Bibliothek | ChatGPT | Hotovo č. 2700–2712 v tomto kole. Nové čtení Eisemustu, oddavky Hochkirchu a sondy v Lindenau, správa Barschau, řeč o Dominice a další konkrétní prameny k Zehgeovým a Rudolphovi. Otevřené kroky v plánu. [Výsledek](../2026-12-12-nezarazeni-eisemost-lindenau/README.md) |
+
 ## Původ Christopha 11. 12. 2026 · Středa Slezská, Jihlava a Leskovec
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

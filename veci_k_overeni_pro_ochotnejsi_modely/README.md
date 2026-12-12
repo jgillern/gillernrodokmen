@@ -73,7 +73,7 @@ Postup, jak se přes ověření dostat, tu záměrně není. Je tu jen, **co a p
 
 - **Stav 11. 12. 2026 – hotovo** ([výřezy a údaje](../data/badani/2026-12-11-kamnig-hesla-nerlich/README.md)): všechna tři hesla uložena. Připsán křest v Kamnigu, titul dědičného pána a poznámka autora o nejistém čtení otcova příjmení.
 
-### Ú9 – SOA Třeboň (DigiArchiv): výřezy k 27 už přečteným zápisům (úklid: chybí výřez)
+### Ú9 – SOA Třeboň (DigiArchiv): výřezy k 28 už přečteným zápisům (úklid: chybí výřez)
 - **Web:** DigiArchiv SOA v Třeboni (digi.ceskearchivy.cz).
 - **Proč:** zápisy jsou přečtené a přepsané v `data/prepisy.json`. Na webu u nich chybí výřez, takže kontrola hlásí „chybí výřez“. Jan 12. 12. 2026 chce výřezy doplnit.
 - **Podmínky archivu (stav 12/2026):** snímky jsou podle archivu poskytnuty jen k on-line prohlížení. Kopírování a použití na jiných stránkách je zakázáno a ke zveřejnění je třeba souhlas vlastníka archiválií. Export vestavěným nástrojem je povolen jen registrovaným uživatelům a jen ke soukromému studiu. Claude proto výřezy nedělal. Souhlas lze žádat na digi@ceskearchivy.cz.
@@ -108,6 +108,7 @@ Postup, jak se přes ověření dostat, tu záměrně není. Je tu jen, **co a p
 | `j_1790_horni_nerestce_cibrant_ondrej_mariana` | 8. 10. 1790 | Ondřej Cibrant a vdova Mariana Hanzlíková v Nerestcích | OS Mirovice 116, sn. 533, vpravo dole, pokračování na sn. 534 vlevo | [snímek](https://digi.ceskearchivy.cz/721225/533) |
 | `j_1806_horni_nerestce_hanzlik_josef_grunt` | 1806, vyúčtování 1811–1820 | Josef Hanzlík přebírá rodinný grunt v Nerestcích | OS Mirovice 116, sn. 534, vpravo, pokračování na sn. 535 | [snímek](https://digi.ceskearchivy.cz/721225/534) |
 | `j_1827_horni_nerestce_hanzlik_simon_josefuv_syn` | 1827 | Josef Hanzlík předává grunt synu Šimonovi | OS Mirovice 116, sn. 536, vlevo nahoře, pokračování na sn. 536–537 | [snímek](https://digi.ceskearchivy.cz/721225/536) |
+| `o_1815_myslik_harvanikova` | 14. 11. 1815 | Oddavky Vavřince Myslíka a Kateřiny Harvaníkové, Branišov č. 14 (otec ženicha Jakub Myslík) | Zdíkovec 21, oddíl Branišov, s. 62, sn. 32, levá strana, 2. zápis | [snímek](https://digi.ceskearchivy.cz/8793/32) |
 
 ## Jak doplňovat
 Když Claude nebo pomocník narazí na ověření proti robotům, Claude sem přidá nový úkol (Ú8, Ú9, …) se stejnými body: web, proč, co hledat, podklad.

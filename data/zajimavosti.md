@@ -12,7 +12,7 @@ V srpnu 1922 se v Pravoníně vdávala Anežka Svatková, mladší sestra prabab
 
 ## Když byla dospělost až ve čtyřiadvaceti
 
-Až do roku 1919 se v Rakousku za plnoletého považoval až čtyřiadvacetiletý. [Alois Sluneček](/osoba/alois-slunecek-1863/) se ženil ve 23 letech, a tak ho musel okresní soud v Dolních Kralovicích v únoru 1887 nejdřív prohlásit za zletilého. Za mladší nevěsty dávali souhlas otcové: v roce 1848 se pod svatební zápis dcery [Anny](/osoba/anna-musilova-1826/) vlastní rukou podepsal [Jan Musil](/osoba/jan-musil-1794/), v roce 1914 svolil ke sňatku dvacetileté [Ludmily Svatkové](/osoba/ludmila-svatkova-1893/) její otec [Jan Svatek](/osoba/jan-svatek/). Pod Šumavou to bylo stejné: [Annu Šimkovou](/osoba/anna-simkova-1862/), které bylo 23 a otec už nežil, prohlásil v prosinci 1885 za svéprávnou okresní soud ve Volyni; za osiřelého třiadvacetiletého [Josefa Šustra](/osoba/josef-sustr-1868/) svolil roku 1892 poručenský soud ve Vimperku; a pod svatbu nezletilých [Václava Volfa](/osoba/vaclav-volf-1847/) a [Františky Sovové](/osoba/frantiska-sovova-1848/) se roku 1869 podepsali oba otcové.
+Až do roku 1919 se v Rakousku za plnoletého považoval až čtyřiadvacetiletý. [Alois Sluneček](/osoba/alois-slunecek-1863/) se ženil ve 23 letech, a tak ho musel okresní soud v Dolních Kralovicích v únoru 1887 nejdřív prohlásit za zletilého. Za mladší nevěsty dávali souhlas otcové: v roce 1848 se pod svatební zápis dcery [Anny](/osoba/anna-musilova-1826/) vlastní rukou podepsal [Jan Musil](/osoba/jan-musil-1794/), v roce 1914 svolil ke sňatku dvacetileté [Ludmily Svatkové](/osoba/ludmila-svatkova-1893/) její otec [Jan Svatek](/osoba/jan-svatek-1852/). Pod Šumavou to bylo stejné: [Annu Šimkovou](/osoba/anna-simkova-1862/), které bylo 23 a otec už nežil, prohlásil v prosinci 1885 za svéprávnou okresní soud ve Volyni; za osiřelého třiadvacetiletého [Josefa Šustra](/osoba/josef-sustr-1868/) svolil roku 1892 poručenský soud ve Vimperku; a pod svatbu nezletilých [Václava Volfa](/osoba/vaclav-volf-1847/) a [Františky Sovové](/osoba/frantiska-sovova-1848/) se roku 1869 podepsali oba otcové.
 
 ## Faráři se taky pletli
 
@@ -20,7 +20,7 @@ Matriky nejsou neomylné. Otec [Jana Křtitele Píši](/osoba/jan-krtitel-pisa-1
 
 ## Ševci, hokynáři, kovář a cihlář
 
-Z matrik je vidět, čím se předkové živili. [František Sluneček](/osoba/frantisek-slunecek-1823/) byl roku 1848 „mistr ševcovský“ a ševcem byl už jeho dědeček v Jeníkově i jeho vnuk [František](/osoba/frantisek-slunecek-1888/) v Bukové. [Alois Sluneček](/osoba/alois-slunecek-1863/) byl zámečník a později hokynář – drobný obchodník. [Jan Jahoda](/osoba/jan-jahoda/) byl v roce 1781 kovářem v Kondraci, [Jan Svatek](/osoba/jan-svatek/) krejčím v Bukové. Pradědeček [Josef Beran](/osoba/josef-beran-1910/) a nejspíš už jeho otec vlastnili ve třicátých letech cihelnu v Pravoníně – v dobových adresářích firem je „Beran, Jos., cihelna“ uveden každý rok od 1930 do 1939.
+Z matrik je vidět, čím se předkové živili. [František Sluneček](/osoba/frantisek-slunecek-1823/) byl roku 1848 „mistr ševcovský“ a ševcem byl už jeho dědeček v Jeníkově i jeho vnuk [František](/osoba/frantisek-slunecek-1888/) v Bukové. [Alois Sluneček](/osoba/alois-slunecek-1863/) byl zámečník a později hokynář – drobný obchodník. [Jan Jahoda](/osoba/jan-jahoda/) byl v roce 1781 kovářem v Kondraci, [Jan Svatek](/osoba/jan-svatek-1852/) krejčím v Bukové. Pradědeček [Josef Beran](/osoba/josef-beran-1910/) a nejspíš už jeho otec vlastnili ve třicátých letech cihelnu v Pravoníně – v dobových adresářích firem je „Beran, Jos., cihelna“ uveden každý rok od 1930 do 1939.
 
 ## Družba rok před vlastní svatbou
 
@@ -74,7 +74,7 @@ V chalupě č. 26 ve Zdíkově se Václavu a Kateřině Frantovým narodila v b�
 
 ## Podpis třemi křížky
 
-Když se v květnu 1887 vdávala třiadvacetiletá [Barbora Doubková](/osoba/barbora-doubkova-1863/) z Mezna, potřebovala jako nezletilá souhlas otce. [Matěj Doubek](/osoba/matej-doubek-1819/) psát neuměl – farář za něj do matriky napsal „Matěj Doubek, otec“ a Matěj připojil vlastní rukou tři křížky. O čtvrt století dřív, v roce 1862, se pod podobný souhlas v Prčicích podepsal sedlák [Tomáš Kypta](/osoba/tomas-kypta/) ze Záběhlic celým jménem. Z matrik je tak vidět i to, kdo z předků uměl číst a psát.
+Když se v květnu 1887 vdávala třiadvacetiletá [Barbora Doubková](/osoba/barbora-doubkova-1863/) z Mezna, potřebovala jako nezletilá souhlas otce. [Matěj Doubek](/osoba/matej-doubek-1819/) psát neuměl – farář za něj do matriky napsal „Matěj Doubek, otec“ a Matěj připojil vlastní rukou tři křížky. O čtvrt století dřív, v roce 1862, se pod podobný souhlas v Prčicích podepsal sedlák [Tomáš Kypta](/osoba/tomas-kypta-1810/) ze Záběhlic celým jménem. Z matrik je tak vidět i to, kdo z předků uměl číst a psát.
 
 ## Dvakrát ženatý domkář z Mezna
 

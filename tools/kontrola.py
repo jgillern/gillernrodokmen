@@ -161,7 +161,8 @@ def main():
         except re.error:   # špatný výraz hlásí kontrola míst níž
             pass
     bez_mista = [k for k, p in sorted(P.items()) if isinstance(k, int) and p.get("st") == "doc" and p.get("f")
-                 and not any(rx.search(" ".join(p["f"])) for rx in vzory)]
+                 and not any(rx.search(" ".join(p["f"])) for rx in vzory)
+                 and not re.search(r"obec zatím neztotožněn", " ".join(p["f"]))]   # obec v prameni nečitelná – mapa ji ukázat nemůže
     if bez_mista:   # mapa na webu ukáže jen obce z data/mista.json
         ukazka = ", ".join(f"{k} {P[k].get('n', '?')}" + (f" [{', '.join(s)}]" if (s := slova_obce(P[k]["f"])) else "")
                            for k in bez_mista[:3])

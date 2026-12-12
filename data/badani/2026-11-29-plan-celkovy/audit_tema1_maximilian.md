@@ -969,3 +969,12 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **Siebischau (T1-46, T1-49).** Sinapius a Doerr již čteni 26. 11.; další četba týchž stran není novým průzkumem. Dobový tisk z roku 1793 (OCR) a obraz ročenky 1783 ukazují na Wilhelma Siegmunda von Dobschütz. Zimmermann a polský místopis odlišují dva podobné místní názvy. AP Wrocław 82/317/0, 49 a 501 katalogových titulů, bez spisu pojmenovaného pro Siebischau. U berlínské normy z roku 1765 zatím žádná osoba z rodiny.
 
 [Výsledek](../2026-12-12-maximilian-nisa-a-sprava/README.md)
+
+### Doplněk 12. 12. 2026 (č. 2800–2813)
+
+- **T1-50.** Oddací souhlas Rozálie cílit v Poděbradech na NAD 196 inv. 623–624 (sirotci, jmění), 46, 48 a 622 a v Bydžově na NAD 14 inv. 69–70. Jmenovitý kontrolní případ Hoffmann/Paroubek 1814–1815 potvrzuje druh městské agendy. Cíle katalogové bez obrazů. Pro Josefův případ 1799 přibyl oddělený kouřimský okruh (Býchory pod Vs Kolín).
+- **T1-45.** Kladruby sign. 1776 sn. 16 a 19 obrazem, Verviers 523 — D10 — 401 soupisem. Svědkyně Marie Magdalena Lambottová pravděpodobně rozená Bailoux, dcera vdova Travnitzky v Trnavě. Příbuznost s ostatními svědky a Johannou zatím bez průkazu. Trnavský jmenný index DGS 004630101 určen, obrazy nečteny.
+- **T1-7.** D 844 L sn. 466–474 souvisle v čitelných řádcích, 475–476 dílčím způsobem, 24. 8.–9. 12. 1777, bez Ignáce z Gillernů. Jmenovec na sn. 472 je švec Breyer. D 845 L sn. 204 a 216 jen sondy, zima 1784/jaro 1785. Neuland OFB G/K/N negativní, sn. 1 originálního indexu omezený. Hlavní pozdější okno po 8. 11. 1784 zůstává.
+- **T1-41, T1-51.** Dlažkovický lesní atlas M13, 1754, list 2 legenda a 3–8 bez jmen. Dlažkovice 29/1 s. 282 obraz v tomto kole neověřen. Nový katalogový cíl GStA PK I. HA GR Rep. 36 č. 3660, lesní agenda Gramschützu 1743–1756, veřejný obraz nedohledán.
+- **T1-49.** S. 269 tisku z března 1793 nově v obrazu. Dobschütz byl bývalým držitelem Siebischau a za 63 000 tolarů koupil Koschpendorf. Pro jeho druhou transakci AP Opole 45/1251/0/11.33/13 a /18. V dobovém tisku po dražbě Siebischau, č. 129–140 v listopadu 1782, cílené OCR bez výsledku. Akt o nabytí Siebischau zatím chybí.
+- **Tisk 1789/1799.** Schönfeldské pražské noviny č. 24 obrazem, č. 25–27 OCR a obrazové sondy, okraje 28 a 30 bez shody. Kramérius 1799 č. 6–9 s. 41–72 OCR s překryvy a zopakované kontroly konců vybraných čísel, nově hlavně č. 21 s. 172–173. Německý NK 52 D 85 nedostupný v cílovém obraze. [Výsledek](../2026-12-12-maximilian-porucnictvi-a-svedci/README.md)

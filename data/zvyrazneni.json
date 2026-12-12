@@ -13576,5 +13576,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1793_koschpendorf_hundt_prodej": {
+  "boxes": [
+   [
+    0.89,
+    0.01,
+    0.98,
+    0.16
+   ],
+   [
+    0.04,
+    0.16,
+    0.98,
+    0.72
+   ],
+   [
+    0.04,
+    0.73,
+    0.48,
+    0.91
+   ]
+  ],
+  "status": "ok",
+  "note": "Zpráva o prodeji Koschpendorfu, březen 1793"
  }
 }

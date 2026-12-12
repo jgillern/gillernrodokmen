@@ -2149,7 +2149,8 @@
     "nazev": "Křest Marie Eleonory, dcery Maximiliána de Güllern, lesního v Kladrubech nad Labem",
     "shrnuti": "23. 4. 1757 narozena i pokřtěna v Kladrubech nad Labem (kostel sv. Václava a Leopolda): Maria Eleonora, dcera urozeného pana Maximiliána de Güllern, kladrubského lesního (Sylvanus Cladrubiensis), a jeho manželky Johanny; kmotra urozená paní Anna, manželka Karla Schültze, ředitele v Semíně (?); svědci Marie Magdalena Lambottin a Vilém Pailloux, ředitel manufaktury; křtil administrátor Jan Hrubý. Křest se konal 78 dní před požárem z 10. 7. 1757. Administrátor Hrubý v úvodu dochované knihy popsal její obnovu po požáru.",
     "strana": "fol. 16, poslední zápis (ARON sign. 1776, snímek 19)",
-    "odkaz": "https://aron.vychodoceskearchivy.cz/api/aron/referencedfiles/0074d002-fcb0-4034-9063-a22af99538a6"
+    "odkaz": "https://aron.vychodoceskearchivy.cz/api/aron/referencedfiles/0074d002-fcb0-4034-9063-a22af99538a6",
+    "pozn": "Svědkyni Marii Magdalenu Lambottovou lze podle jmen obou manželů pravděpodobně ztotožnit s Marií Magdalenou Bailoux, manželkou Jeana Lambotta v inventáři Archives de l’État à Liège 523 — D10 — 401. Jde o katalogový popis. Příbuznost s Paillouxem či s Johannou nedoložena. https://agatha.arch.be/fr/data/ead/BE-A0523_712721_713041/#I712721713041401"
   },
   {
     "klic": "n_1759_giller_maria_filipina",
@@ -12047,10 +12048,10 @@
   "datum": "březen 1793",
   "nazev": "Zpráva o prodeji Koschpendorfu baronem von Hundt ze Schützendorfu",
   "shrnuti": "Baron von Hundt na Schützendorfu prodal Koschpendorf v kraji Grottkau panu von Döbschützovi, někdejšímu držiteli Goldschmieden a Siebischau. Jde o dnešní Chociebórz. Uvedené sídlo a soupis držby Schützendorfu ukazují na Carla Siegfrieda von Hundta, manžela Caroline rozené von Giller.",
-  "strana": "s. 269, PDF sn. 77, oddíl změn držby statků",
+  "strana": "s. 269, Harvard/Internet Archive sn. n317, oddíl změn držby statků",
   "svazek": "tisk_provinzialblaetter_1793_03",
-  "odkaz": "https://sbc.org.pl/Content/3293/PDF/i4002-1793-03-0001.pdf#page=77",
-  "pozn": "V tomto kole ověřeno v textové vrstvě digitalizátu. Přímý obraz k výřezu se na tomto portálu nepodařilo načíst. Křestní jméno prodávajícího a rodinné vztahy oznámení neuvádí."
+  "odkaz": "https://archive.org/details/ruebezahlidersc06unkngoog/page/n317/mode/1up",
+  "pozn": "Ověřeno na snímku v Harvard/Internet Archive. Tisk uvádí 63 000 říšských tolarů za Koschpendorf. Křestní jméno prodávajícího, rodinné vztahy a datum dřívějšího převodu Siebischau neuvádí. Srovnávací polský digitalizát SBC, PDF sn. 77."
  },
  {
   "klic": "n_1649_leskovec_eyser_dorothea",

@@ -978,3 +978,12 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **T1-41, T1-51.** Dlažkovický lesní atlas M13, 1754, list 2 legenda a 3–8 bez jmen. Dlažkovice 29/1 s. 282 obraz v tomto kole neověřen. Nový katalogový cíl GStA PK I. HA GR Rep. 36 č. 3660, lesní agenda Gramschützu 1743–1756, veřejný obraz nedohledán.
 - **T1-49.** S. 269 tisku z března 1793 nově v obrazu. Dobschütz byl bývalým držitelem Siebischau a za 63 000 tolarů koupil Koschpendorf. Pro jeho druhou transakci AP Opole 45/1251/0/11.33/13 a /18. V dobovém tisku po dražbě Siebischau, č. 129–140 v listopadu 1782, cílené OCR bez výsledku. Akt o nabytí Siebischau zatím chybí.
 - **Tisk 1789/1799.** Schönfeldské pražské noviny č. 24 obrazem, č. 25–27 OCR a obrazové sondy, okraje 28 a 30 bez shody. Kramérius 1799 č. 6–9 s. 41–72 OCR s překryvy a zopakované kontroly konců vybraných čísel, nově hlavně č. 21 s. 172–173. Německý NK 52 D 85 nedostupný v cílovém obraze. [Výsledek](../2026-12-12-maximilian-porucnictvi-a-svedci/README.md)
+
+### Doplněk 12. 12. 2026 (č. 2907–2921)
+
+- Jäschgüttel D 413, sn. 298–300 L, sondy v druhé polovině 1749 bez bezpečné shody. U Siebischau je nově určen soupis převodů AP Wrocław 82/10/0/8/751. Vlastní vklad nebyl čten.
+- Trnavský poštmistr je v katalogu zapsán celým jménem Severin Eusebius Giller a dva spory určují dům v Hrnčiarovcích. Hrnčiarovské pohřby před srpnem 1747 mají mezeru, čitelné části a indexové sn. 14, 16, 17 bez poštmistra. Příbuznost s naším rodem nedoložena.
+- Archivní citace Černého rozlišila starší účty od roku 1744 a účty předávané do Prahy od roku 1774. Pro první službu doplněny vídeňské jednotky AKA 25-1, pro rok 1799 pražský inventář NA NAD 184, ČDKM VI, kart. 41 (penze a výpomoci) a 56 (účetnictví).
+- Personální kontext Hatzfeldů a manufaktury je doplněn o cílené prameny. Jihlavský křest Jana Josefa 1749 patří rodině sedláře Gilcha podle dvou originálních zápisů. Služba Maximiliána před lednem 1750, Johannino rodné jméno a Josefovo narození stále čekají na přímý doklad.
+
+[Výsledek](../2026-12-12-maximilian-josef-nove-prameny/README.md).

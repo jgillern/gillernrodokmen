@@ -16,6 +16,10 @@ Dvě místa, která se na první pohled podobala, nepatří:
 
 **Doplněno (deník 3405):** prošel jsem i červen 1749 – únor 1750 (sn. 45–50). Čtyři křty jménem Martin, ale žádný z Řikova ani od Otradovce. Jeden zápis ze září 1749 (sn. 47) je vybledlý a nečitelný. Dál zbývá zbytek roku 1750 (od sn. 51) a roky 1745–1746 (sn. 1–27).
 
+**Doplněno (deník 3408–3409) – změna úvahy:** přečetl jsem i celý rok 1746 (u každého zápisu je na okraji obec, Řikov se neobjevuje ani jednou) a velkou část roku 1750. Martin s otcem Vítem tam není. Dříve sporné zápisy „Vít a Dorota“ (1746, 1748, 1749) patří Vítovi Obrsdorfskému (?) a Vítovi Ohlenkovi (?), ne Otradovcům. Rejstřík křtů Červeného Újezda 1757–1784 nemá oddíl O vůbec a Otradovce nemá ani pod W.
+
+[Úsudek] Vít Otradovec koupil řikovský grunt až smlouvou ze 4. 6. 1775 (smilkovský vklad 1781). Jeho děti nejsou v Arnoštovicích 1746–1750 ani v Červeném Újezdě 1757–1784. Rodina tedy před rokem 1775 nejspíš žila jinde a Martin byl pokřtěn v jiné farnosti. Hledat dál ve křtech sousedních far kolem roku 1747 (otec Vít): Votice, Sedlec/Prčice, Neustupov, Jankov, Miličín. Nejkratší cesta k místu původu je ale původní kupní smlouva z roku 1775 (fol. 83 neurčené smilkovské knihy), která by měla uvést, odkud Vít přišel.
+
 ## Vavřinec Myslík – oddavky (P4-1)
 
 **NALEZENO: otec Vavřince je Jakub Myslík z Branišova (nový předek č. 192).** Zdíkovec 21 (O 1781–1827), oddíl Branišov, s. 62, sn. 32, levá strana, druhý zápis. Na stopu vedla dobrovolnická poznámka u snímku v DigiArchivu („Vavřinec Myslík a Kateřina Harvařík“); rozhoduje přečtený obraz.

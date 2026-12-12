@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3304
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3310
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -28,7 +28,8 @@ Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodujíc
 
 **Co by rozhodlo a je to online?**
 - Oddavky v Kamnigu (FamilySearch DGS 008023404), křest č. 23/1766 s rodným jménem matky (DGS 008023402) a pohřeb 1793 (DGS 008023405): **obrazy zamčené** (z domu i po přihlášení odmítnuty, ověřeno 12. 12.).
-- Hochkirch 1751–1754 (strany 386–409, snímky 426–437 a 199–210) zůstává nečtený; Caroline by tehdy bylo 14–17 let, proto má nižší přednost.
+- Hochkirch 1751–1754 (strany 386–409) je přečtený celý (č. 3308): NEGATIVNÍ, jen nešlechtické sňatky. Hochkirch je tak prošlý souvisle od roku 1750 do srpna 1763.
+- Lindenau (farnost Hundtova statku Koschpendorf), D 328a, DGS 007993688: oddavky 1759 – I/1764 (s. 435–444) znovu přečteny se zesíleným kontrastem, i dříve rozmazané strany (č. 3309). NEGATIVNÍ. Jediný šlechtický sňatek (1. 2. 1763, s. 442) je důstojník kyrysnického pluku s Johannou Helenou, ne náš pár.
 - Majetková listina o převodu Rettkau (GStA I. HA Rep. 46 B č. 94 a 96, AP Wrocław) jen v katalogu.
 
 ## P3-2 Žmigród
@@ -40,6 +41,16 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 **Co by rozhodlo:** pohřební zápis Marie Apollonie von Rohrscheidt s věkem (narození 1691 by potvrdilo dceru Friedricha Wilhelma I.). Pokud zemřela do roku 1761, je v dostupném D 1151 (pohřby 1737–1761); dosavadní čtení té části hledalo jen jméno Giller, ne Rohrscheidt. To je nejlevnější další krok.
 
 **Příprava čtení (č. 3304).** Pohřby D 1151 (DGS 008245736) jdou střídavě levými a pravými snímky: levý sn. 529 = s. 451 (srpen–září 1748), pravý sn. 224 = s. 454 (leden–únor 1749). Na rok připadá asi 12 stran, od IX/1748 do 1761 tedy asi 150 stran. Zápisy jsou husté a tmavé, spolehlivě se čtou jen po polovinách strany (asi 300 výřezů). Proto jde o samostatné delší kolo; v tomto kole přečteny jen ukázkové strany 451 a 454, bez Rohrscheidtové.
+
+**Souvislé čtení pohřbů (č. 3305–3306).** Přečteny všechny zápisy D 1151 od s. 451 (VIII/1748) do konce filmu na s. 620 (asi X/1761): levé snímky 529–613 a pravé 223–307, každá strana celá (horní i dolní polovina, u tmavých stran se zesíleným jasem). **Maria Apollonia von Rohrscheidt v nich pohřbena není.** Žila ještě v roce 1748 (kmotrovství), takže v Trachenbergu do X/1761 pravděpodobně nezemřela.
+
+**Nález:** 22. 1. 1761 (s. 608, pravý sn. 301) pohřeb jejího manžela: „Tit. Tit. H. Carl von Rohrscheidt Hochfürstlicher Forstmeister, alt 89. Jahr mit 10. Glocken“, vpředu velké pohřební sukno (?), varhany. Narodil se tedy kolem roku 1672, asi o 19 let dřív než Maria Apollonia pokřtěná 1691. Věkový rozdíl sňatek z roku 1708 nevylučuje, ale o jejím původu nerozhoduje. [Výřez](../../../vyrezy/z_1761_trachenberg_rohrscheidt_carl_pohreb.jpg)
+
+Další drobnosti z čtení: červen 1752 pohřeb manželky zahradníka „bey Ihr. Gn. Herrn von Rohrscheidt“ (s. 493), tedy rodina tehdy v Trachenbergu bydlela; jiné šlechtické pohřby (kaplan 1752, kníže Hatzfeld 1753, arcikněz 1758) se Gillerů netýkají.
+
+**Hodnocení:** Maria Apollonia (* 1691) zůstává „pravděpodobně“ dcerou Friedricha Wilhelma I., odhad beze změny pod 90 %; do stromu nepřesunuta. **Co by rozhodlo:** její pohřeb po X/1761 s věkem – je ve druhém filmování Trachenbergu (DGS 8019623, 8019624, 8017097), které je online zamčené. Jiné online cesty: pozůstalostní nebo poručenské spisy Rohrscheidtů v katalogu AP Wrocław (fond Hatzfeld-Trachenberg), případně vdovská penze v knížecích účtech.
+
+**Katalog archivu ve Vratislavi (č. 3307).** Hledáno „Rohrscheidt“, „Rohrscheydt“, „Giller“, „Gillern“ a „Trachenberg Forstamt“. Pozůstalostní ani poručenské spisy Rohrscheidtů z 18. století v katalogu nejsou. Jediná starší stopa: inkolát pro Ludwiga von Rohrscheicht z roku 1729 (AP Wrocław 82/163/0/-/156, bez skenů). Nová, zatím nezařazená položka: „Giller, Handschriftliche Hirschberg'sche Chronik“ 1730–1781 (AP Wrocław, pobočka Jelenia Góra, 83/3/0/28/3598, fond města Hirschbergu, bez skenů; tištěná edice nenalezena, č. 3310). [Úsudek] Autor patří spíš k hirschberským měšťanským Gillerům než k našim šlechtickým skupinám.
 
 ## P3-3 Oswald, Moritz a Thekla (Lehnice)
 
@@ -58,6 +69,7 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 | Lehnice | Rawicz: křest Friedricha Wilhelma Benedicta 30. 3. 1748, sn. 63 | 007765878 |
 | Rosnochau | Rosnochau: oddavky Josepha 30. 6. 1818 | 008020952 |
 | Rosnochau | Ober-Glogau: pohřeb Carla Josepha 14. 4. 1824 | 007769350 |
+| Žmigród | Trachenberg: pohřby po X/1761 (hledaný pohřeb Marie Apollonie von Rohrscheidt s věkem) | 8019623, 8019624, 8017097 |
 | Žmigród | Trachenberg: pohřby 1761–1796 (2. filmování) | 8019624, 8017097 |
 
 ## Jak číst obrazy FamilySearch rychleji (pro další kola)

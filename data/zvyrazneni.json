@@ -15040,5 +15040,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1773_trnava_giller_jan": {
+  "boxes": [
+   [
+    0.015,
+    0.41,
+    0.98,
+    0.66
+   ]
+  ],
+  "status": "ok",
+  "note": "Jan, syn Jana Gillera, řádek Ead. pod datem 25. ledna."
+ },
+ "o_1770_trnava_giller_jan": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Trnava, Jan Giller a Anežka, listopad 1770, s. 345."
  }
 }

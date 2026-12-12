@@ -987,3 +987,13 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - Personální kontext Hatzfeldů a manufaktury je doplněn o cílené prameny. Jihlavský křest Jana Josefa 1749 patří rodině sedláře Gilcha podle dvou originálních zápisů. Služba Maximiliána před lednem 1750, Johannino rodné jméno a Josefovo narození stále čekají na přímý doklad.
 
 [Výsledek](../2026-12-12-maximilian-josef-nove-prameny/README.md).
+
+### Doplněk 12. 12. 2026 – komorní služba a Trnava
+
+Č. 2987–3008 v deníku, [Pokračování](../2026-12-12-komorni-sluzba-trnava/README.md).
+
+- T1-53: Úřední souhlas a oddavky Hanuše 1755 se dají přiřadit podle jména, funkce, místa a data. Talatzko 1741 [S edice], pravděpodobně také korespondence 1745. Nový katalogový cíl GB 381, vedle GB 382 a AKA 25-1-13.
+- T1-41: Exaequatorium A inv. 609 kart. 61, K 37 stálé platy, poručenské rozhodnutí DZV 123 fol. J 7v–8. Pro mladší pamětnici nová datace založení roku 1821.
+- T1-49 a T1-7: Wernher R 551 a IV F 113 b mají jméno statku bez vlastníka, daňová edice ukazuje jinou šanci. Ignatz Gilner v Jarischau bez propojení, v Nise přibyl katalog knihy Friedrichstadt a Graberův urbář Neuland 1786.
+- T1-50: Ve věcném indexu 000028/00 přečteny hesla k odříkacím listinám žen, kart. 16–19, elench I s. 105–181, a k penzím, kart. 39–41, elench II s. 117–156. Samostatná příloha původních elenchů mezi online pomůckami nenalezena.
+- T1-52: Trnavský úmrtní rejstřík inv. 2450, DGS 004630101, G s. 12–13, mezera před 1748 a původní pohřební doklad syna Jana Gillera z 25. 1. 1773. Oddavky 1770 potvrzují, že Jan byl poštmistr. Nový katalogový cíl Post-Hofkommissions-Akten (1750–1771). Rejstříková podoba místa u Severina v Hoffinanz 1185 dovoluje prověřit Hrnčiarovce.

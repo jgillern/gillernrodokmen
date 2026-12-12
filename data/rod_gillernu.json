@@ -8927,6 +8927,36 @@
         "j_1748_hf_anna_gertraud_gillerin_trnava"
       ]
     },
+    "jan_gillerove_trnava_1773": {
+      "jmeno": "Jan Giller a syn Jan (Trnava)",
+      "krest": "Joannes",
+      "roky": "otec doložen 1770–1773, syn asi 1771–1773",
+      "stav": "doc",
+      "vazba": "nezařazeno – trnavská domácnost Gillerových, doložená v letech 1770–1773",
+      "fakta": [
+        "V Trnavě byl 25. 1. 1773 zapsán mezi zemřelé Jan Giller ve věku 1½ roku. Byl synem pana Jana Gillera, poštmistra.",
+        "Matka není v pohřebním zápisu uvedena. Vazba na trnavského poštmistra Severina, Maximiliána a Johannu zůstává otevřená.",
+        "V listopadu 1770 se v Trnavě oženil mládenec Jan Giller, v matrice označený jako poštmistr, s pannou Anežkou. Stejné jméno, místo a označení otce při pohřbu v roce 1773 podporují jeho ztotožnění. Mateřství Anežky zatím čeká na ověření křtem."
+      ],
+      "zdroje": [
+        {
+          "nazev": "ŠA Bratislava, Trnava Z inv. 2438, sn. 150, s. 199/203",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BB4S-3?i=149"
+        },
+        {
+          "nazev": "Trnava, úmrtní rejstřík inv. 2450, s. 12, sn. 18",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-1MNR-V?i=17"
+        },
+        {
+          "nazev": "ŠA Bratislava, Trnava O inv. 2434, sn. 283, s. 345",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BZ98-G?i=282"
+        }
+      ],
+      "zaznamy": [
+        "z_1773_trnava_giller_jan",
+        "o_1770_trnava_giller_jan"
+      ]
+    },
     "veit_giller_1635": {
       "jmeno": "Veit Giller (1635, Česká komora)",
       "roky": "17. století (doložen 1635)",
@@ -13241,6 +13271,12 @@
             "stav": "doc",
             "roky": "18. století (1740–1749)",
             "profil": "anna_gertraud_gillerin_trnava"
+          },
+          {
+            "jmeno": "Jan Giller a syn Jan (Trnava)",
+            "stav": "doc",
+            "roky": "otec doložen 1770–1773, syn asi 1771–1773",
+            "profil": "jan_gillerove_trnava_1773"
           },
           {
             "jmeno": "Franz Anton Gillern",

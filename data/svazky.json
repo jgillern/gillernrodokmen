@@ -4549,5 +4549,54 @@
   "svazek": "Evangelické pohřby Bolkenhain (Bolków) 1841",
   "popis": "22 snímků. Rukopisná strana 7 je na snímku 9.",
   "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10993656"
+ },
+ "edice_matrikula_olomouc_1590_1651": {
+  "archiv": "MZA Brno, G 12 Cerroniho sbírka II, č. 6, inv. č. 143 (rukopis B nejstarší matriky)",
+  "portal": "Univerzita Palackého v Olomouci, edice v PDF",
+  "svazek": "Libuše a Vladimír Spáčilovi (eds.), Nejstarší matrika olomoucké univerzity z let (1576) 1590–1651. Olomouc 2016",
+  "popis": "Hranaté číslování v edici odkazuje na strany rukopisu B. Depozice 6. 2. 1629 v oddílu syntaxe na edičních s. 141–142.",
+  "url": "https://matricula.upol.cz/wp-content/uploads/2023/11/Nejstarsi-matrika-olomoucke-univerzity.pdf"
+ },
+ "ap_lehnice_85_21_0_1_4": {
+  "archiv": "Archiwum Państwowe we Wrocławiu, oddíl Legnica, 85/21/0/1/4",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Lehnice, evangeličtí sv. Petr a Pavel, křty 1595–1607",
+  "popis": "Původní matrika, jmenný rejstřík pod G sn. 585–587. Přečteny jmenovité křty na sn. 44, 98, 134, 310, 317, 447 a 448.",
+  "url": "https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/10990121"
+ },
+ "ap_lehnice_85_3_0_4_ii_136": {
+  "archiv": "AP Wrocław, oddíl Legnica, Akta miasta Legnicy, 85/3/0/4/II/136",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Bürgerbuch z počátku 17. století",
+  "popis": "182 snímků v prohlížeči. Obsahuje jmenné soupisy podle okrsků a ulic, někde přípisky a škrtání.",
+  "url": "https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=460832&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+ },
+ "kastner_nisa_1854_ii": {
+  "archiv": "Bayerische Staatsbibliothek, digitální kopie 10013356bsb",
+  "portal": "Internet Archive",
+  "svazek": "August Kastner, Geschichte der Stadt Neisse, II, von 1608 bis 1655, Nisa 1854",
+  "popis": "Edice a výtahy z nyských písemností. Volba rady na s. 490, zpráva z věžní makovice a dopis na s. 491, odpověď biskupa a datace příloh na s. 492.",
+  "url": "https://archive.org/details/10013356bsb"
+ },
+ "edice_matrikula_olomouc_1652_1729": {
+  "archiv": "ZA Opava, pobočka Olomouc, Universita Olomouc, kn. 6, inv. č. 54 (rukopis O)",
+  "portal": "Univerzita Palackého v Olomouci, edice v PDF",
+  "svazek": "Libuše a Vladimír Spáčilovi (eds.), Matricula olomoucké univerzity (1636–1637) 1652–1729. Olomouc 2023",
+  "popis": "Zápisy a promoce olomouckého jezuitského učení. Leopold Geller na edičních s. 146–147, č. 2867, a s. 335, č. 10429.",
+  "url": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf"
+ },
+ "ap_lehnice_85_21_0_1_5": {
+  "archiv": "Archiwum Państwowe we Wrocławiu, oddíl Legnica, 85/21/0/1/5",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Lehnice, evangeličtí sv. Petr a Pavel, křty 1608–1617, pohřby 1606–1617",
+  "popis": "Jmenný rejstřík pod G sn. 885–886. Staré modré číslování na úseku 1616 je o čtyři menší než číslo digitálního snímku.",
+  "url": "https://www.szukajwarchiwach.gov.pl/de/jednostka/-/jednostka/10990132"
+ },
+ "wrede_geschichte_iii_2": {
+  "archiv": "Digitální kopie Internet Archive, geschichtederku00wredgoog",
+  "portal": "Internet Archive",
+  "svazek": "Alphons von Wrede, Geschichte der k. und k. Wehrmacht, III/2",
+  "popis": "Obraz tisku. Chorvaté pod Schwarzenbergem s. 773, husaři pod Gallerem s. 777.",
+  "url": "https://archive.org/details/geschichtederku00wredgoog"
  }
 }

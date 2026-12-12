@@ -2676,8 +2676,8 @@
   "cs": "Dne 12. července 1642 dal Heinrich Schultz s manželkou Annou pokřtít dceru Marinu. Kmotři byli Lorentz Herdel (?) z Reittenbercku (?), Christoph Giller, dědičný rychtář v Kunčicích, a Marina Bartschová, manželka dědičného rychtáře v Bílčicích."
  },
  "n_1646_leskovec_giller_kmotr": {
-  "orig": "Anno 1646 den 20 Marty hatt Laßen tauffen / Andreaß Eÿser (?) Uxor Dorothea, Filius, Lau… / Compatres, Herr Giller Von Contzydorff der / Breüer Von E… Andreass genandt, Jacob Erle (?) / Von … Undt Marina Bräuerin (?) Von der …",
-  "cs": "Dne 20. března 1646 dal Andreas Eyser (?) s manželkou Dorotheou pokřtít syna. Jeho jméno začíná pravděpodobně na Lau. Mezi kmotry je pan Giller z Kunčic, zřejmě další kmotr, sládek jménem Andreas z místa začínajícího E…, dále Jakub Erle (?) a Marina Bräuerová (?)."
+  "orig": "Anno 1646 den 20 Marty hatt Laßen tauffen / Andreaß Eÿser (?) Uxor Dorothea, Filius, Lucaß / Compatres, Herr Giller Von Contzydorff der / Breüer Von E… Andreass genandt, Jacob Erle (?) / Von … Undt Marina Breüerin (?) Von der Raße (?)",
+  "cs": "Dne 20. března 1646 dal Andreas Eyser (?) s manželkou Dorotheou pokřtít syna Lucase. Mezi kmotry je pan Giller z Kunčic, zřejmě další kmotr, sládek jménem Andreas z nejasného místa, dále Jakub Erle (?) a Marina Breüerová (?) z Razové (?)."
  },
  "n_1647_leskovec_giller_christoph_kmotr": {
   "orig": "Den 29 Marty Anno 1647 ist getauffett worden / Heinrich Schültz(?) Uxor Anna, Filius Paulus, / Compatres, Christoff Giller Undt Marina Richterin / Zum Piltsch(?).",
@@ -4586,5 +4586,97 @@
  "z_1841_bolkenhain_zehge_hugo_wilhelm_august_guido": {
   "orig": "Bolkenhain. 56. Sonnabend den 3ten April 1841 ist still begraben, der den 31t. März gestorbene Hugo Wilhelm August Guido, Sohn des Tuchkaufmanns und Tuchfabrikanten Christian Gottlieb Zehge und dessen Ehefrau, Frau Sophie Friederike geborene von Gillern, alt 5 Monat. Krämpfe.",
   "cs": "Bolków. Č. 56. V sobotu 3. dubna 1841 byl tiše pohřben Hugo Wilhelm August Guido, zemřelý 31. března, syn obchodníka se suknem a výrobce sukna Christiana Gottlieba Zehgeho a jeho manželky Sophie Friederiky, rozené von Gillern, ve věku pěti měsíců. Křeče."
+ },
+ "j_1629_olomouc_gellerus_christophorus": {
+  "orig": "Ex syntaxi: […] Christophorus Gellerus, Silesius, Nissensis",
+  "cs": "Ze třídy syntaxe: […] Kryštof Geller, Slezan z Nisy."
+ },
+ "j_1603_1608_lehnice_giller_merten": {
+  "orig": "[přeškrtnuto] Merten (?) Giller",
+  "cs": "[přeškrtnuto] Martin (?) Giller."
+ },
+ "n_1596_lehnice_giller_ursula": {
+  "orig": "Denn 14 october ist Nickel Giller und seinem weibe Vrsula ein junge tochter getaufft wordenn Vrsula. Die paten Michel Daniel, Vrsula Herr Heinrichs (?) Haußfraw des Cantzlers zu Lubÿ (?), jungfraw Vrsula Jorge Pfeiffers tochter.",
+  "cs": "Dne 14. října byla Nickelovi Gillerovi a jeho ženě Ursule pokřtěna dcera Ursula. Kmotři byli Michel Daniel, Ursula, manželka kancléře s nejistě čitelným jménem a místem, a Ursula, dcera Jorgeho Pfeiffera."
+ },
+ "n_1597_lehnice_giller_maria": {
+  "orig": "Den 7. December ist Caspar Gillern, und seinem weibe Vrsula, eine junge tochter getaufft Maria genandt, des kindes paten Christoff Aßman (?), Barbara, Wolff Hendels (?) hausfrau, Sibilla, Georgij Goldtpachs hausfraw des jungeren.",
+  "cs": "Dne 7. prosince byla pokřtěna Maria, dcera Caspara Gillera a Ursuly. Kmotři byli Christoph Aßman (?), Barbara, manželka Wolffa Hendela (?), a Sibilla, manželka Georga Goldtpacha mladšího."
+ },
+ "n_1598_lehnice_giller_dorothea": {
+  "orig": "Denn 13 December ist Hans Gillern und seinem weibe Eua ist ein junge tochter getaufft wordenn Dorothea. Die patenn Hans Weschinitz (?), jungfraw Catharina Matz Haullichs (?) tochter, Anna Baltzer Zedlitz haußfraw.",
+  "cs": "Dne 13. prosince byla pokřtěna Dorothea, dcera Hanse Gillera a Evy. Kmotry byli Hans Weschinitz (?), Catharina, dcera Matze Haullicha (?), a Anna, manželka Baltzera Zedlitze."
+ },
+ "n_1603_lehnice_geller_melchior": {
+  "orig": "Den 9. martij ist […] Sebastian Gellern, und seinem weibe Vrsula ein junger sohn getaufft Melchior genandt, des kindes paten sindt Melchior Schopff (?) zum Kunterfurwerg (?), Margaretha Marx Grundmans hausfrau, Vrsula Herr Schubarttes (?) hausfrau.",
+  "cs": "Dne 9. března byl pokřtěn Melchior, syn Sebastiana Gellera a jeho ženy Ursuly. Kmotři byli Melchior Schopff (?) z poplužního dvora Kunterfurwerg (?), Margaretha, žena Marxe Grundmana, a Ursula, manželka pana Schubartta (?)."
+ },
+ "n_1603_lehnice_giller_david": {
+  "orig": "Den 29 Aprilis […] Dauidt Giller und seinem weibe Barbara ein junger sohn getaufft worden, Dauidt genandt, die paten Caspar Gröger (?) ein Leinweber, fraw Barbara, Caspar Weigels am Ringe Haußfraw, Jungfraw Margreta, Adam Kretzmers des Rihmers (?) Tochter.",
+  "cs": "Dne 29. dubna byl pokřtěn David, syn Davida Gillera a jeho ženy Barbary. Kmotři byli pláteník Caspar Gröger (?), paní Barbara, manželka Caspara Weigela z náměstí, a panna Margreta, dcera Adama Kretschmera s nejistě čitelným označením."
+ },
+ "n_1605_lehnice_giller_nicolaus": {
+  "orig": "Den 24 Augustij […] Nickell Giller dem Rott gerber und seinem weibe Dorotea, ein junger sohn getaufft worden Nickolaus genandt […] fraw Marta, Nickell Gillers des forbrigs mans (?) Haußfraw.",
+  "cs": "Dne 24. srpna byl pokřtěn Mikuláš, syn koželuha Nickella Gillera a Dorothey. Mezi kmotry byla paní Marta, manželka Nickella Gillera, pravděpodobně muže od poplužního dvora."
+ },
+ "n_1605_lehnice_giller_marta_kmotra": {
+  "orig": "[…] fraw Marta, Nickell Gillers des forbrigs mans Haußfraw.",
+  "cs": "[…] paní Marta, manželka Nickella Gillera, muže od poplužního dvora."
+ },
+ "n_1605_lehnice_giller_margreta": {
+  "orig": "Den 25 Augustij ist Hannsen Gillern dem Herdtbeu[ner] (?) und seinem weibe Anna ein junge tochter getaufft worden, Margreta genandt […].",
+  "cs": "Dne 25. srpna byla pokřtěna Margreta, dcera Hanse Gillera a Anny. Otcovo označení je nejisté."
+ },
+ "n_1605_lehnice_giller_merten_kmotr": {
+  "orig": "Den 26 Augustij ist von Herr M. Breuhen (?) dem Caplan, Merten Strempell, ein gerttner auß dem weissen hoff, und seinem weibe Vrsula ein junge tochter getaufft worden Barbara genandt, die paten Merten Giller ein Bauersman von Johns(?)dorff, Baltzer Kloß, des alten Baltzer Kloßs des Bauersmans zu Waldaw sohn, jungfraw Anna, George Scheffers (?) des Bauersmans zu Johns(?)dorff tochter.",
+  "cs": "Dne 26. srpna kaplan pokřtil Barbaru, dceru zahradníka Mertena Strempella z Bílého dvora a Ursuly. Kmotři byli Merten Giller, sedlák z Johnsdorfu (?), Baltzer Kloß, syn staršího sedláka Baltzera Kloße z Waldau, a Anna, dcera sedláka Georga Scheffera (?) z téže vsi jako Merten."
+ },
+ "n_1653_leskovec_bartsch_rosina": {
+  "orig": "den 28 Junij hatt laßen tauffen Andreaß Bartsch / Uxor Anna Filia Rosina Compatres Hannß Berger / Von Carlßberck, Dorothea Mertin (?) greüßlin (?).",
+  "cs": "Dne 28. června dal Andreas Bartsch s manželkou Annou pokřtít dceru Rosinu. Kmotři byli Hans Berger z Karlovce a Dorothea Mertin (?) greüßlin (?)."
+ },
+ "n_1653_leskovec_heintz_rosina": {
+  "orig": "den 2 Julius hatt laßen tauffen Christoff Heintz / Uxor Marina Filia Rosina, Compatres Tobiaß / Förster, Heinrich Schülzin Anna genand.",
+  "cs": "Dne 2. července dal Christoph Heintz s manželkou Marinou pokřtít dceru Rosinu. Kmotři byli Tobias Förster a Anna, manželka Heinricha Schultze."
+ },
+ "j_1651_nisa_geller_christoph_rada": {
+  "orig": "[dosavadní rada] D. Christoph Geller",
+  "cs": "[dosavadní rada] Doktor Kryštof Geller."
+ },
+ "j_1654_nisa_geller_christoph_soudce": {
+  "orig": "Christoph Geller, der Philosophie und Medicin Doctor, Stadtrichter.",
+  "cs": "Kryštof Geller, doktor filozofie a medicíny, městský soudce."
+ },
+ "j_1672_olomouc_geller_leopoldus": {
+  "orig": "Ex logica: […] Leopoldus Geller, Silesius, Nissensis, nobilis.",
+  "cs": "Ze třídy logiky […] šlechtic Leopold Geller, Slezan z Nisy."
+ },
+ "j_1674_olomouc_geller_leopoldus_promoce": {
+  "orig": "Nob. D. Leopoldus Geller, Silesius, Nissensis.",
+  "cs": "Urozený pan Leopold Geller, Slezan z Nisy."
+ },
+ "j_1678_karlovec_bergerin_marina_dum": {
+  "orig": "Ao 1678. d[en] 8ten Maÿ, Mit Consens der Gnädigsten Obrigkeit, In begegsein der Gerichten, Verkauffte Marina Bergerin deß In Gott ruhenden Hanß Bergers Hinderlaßene Wittib, Ihre Haußliche Nahrung, dem Andreas John, In Der Summa umb […] 54 fl: M: […].",
+  "cs": "Dne 8. května 1678 se souhlasem milostivé vrchnosti a v přítomnosti rychtářského soudu prodala Marina Bergerová, vdova po zesnulém Hansi Bergerovi, domácí usedlost Andreasu Johnovi za 54 moravských zlatých."
+ },
+ "n_1616_lehnice_giller_elisabet": {
+  "orig": "Denn 30 Martij […] Caspar Giller dem Landtkutschen (?), und seinem weibe Vrsula ein Junge Tochter Elisabet genandt getaufft worden […] Balthasar Zimmer der Ballbier, fraw Vrsula Caspar Langens Fürstlichen Liegnitzschen RentSchreibers haußfraw, fraw Maria, George Elßners (?) des Landtkutschen (?) haußfraw.",
+  "cs": "Dne 30. března byla pokřtěna Elisabet, dcera Caspara Gillera, pravděpodobně zemského kočího, a Ursuly. Kmotři byli lazebník Balthasar Zimmer, Ursula, manželka lehnického knížecího důchodního písaře Caspara Langeho, a Maria, žena George Elßnera (?), pravděpodobně také kočího."
+ },
+ "n_1616_lehnice_giller_baltzer": {
+  "orig": "Den 7 October […] Michell Giller ein tage lohner und seinem weibe ein Junger sohn getaufft worden Baltzer genandt […].",
+  "cs": "Dne 7. října byl pokřtěn Baltzer, syn nádeníka Michella Gillera a jeho ženy."
+ },
+ "j_1616_lehnice_giller_heinrich": {
+  "orig": "Gi(e)ller […] Heinrich 213 16",
+  "cs": "Gi(e)ller […] Heinrich, dům 213, rok 1616."
+ },
+ "j_1637_vojsko_gaeller_schwarzenberg": {
+  "orig": "1637 Gäller, Obristlieutenant.",
+  "cs": "Roku 1637 Gäller, podplukovník."
+ },
+ "j_1643_vojsko_galler_wesselenyi": {
+  "orig": "die Abtheilung wurde vom Obristlieutenant Galler geführt und diente in Mähren und Ober-Ungarn.",
+  "cs": "Oddílu velel podplukovník Galler a sloužil na Moravě a v Horních Uhrách."
  }
 }

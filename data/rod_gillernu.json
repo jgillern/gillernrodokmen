@@ -1237,6 +1237,135 @@
       "n_1620_neumarkt_geller_christoph"
      ]
     },
+    "christoph_geller_nisa_1629": {
+     "jmeno": "Christophorus Gellerus z Nisy",
+     "krest": "Christophorus Gellerus",
+     "roky": "doložen 6. 2. 1629",
+     "stav": "doc",
+     "vazba": "Jeho totožnost s pozdějším nyským soudcem stejného jména je pravděpodobná.",
+     "fakta": [
+      "Dne 6. 2. 1629 je uveden u studentské depozice v Olomouci ve třídě syntaxe. Matrika ho označuje jako Slezana z Nisy."
+     ],
+     "zdroje": [{"nazev": "Spáčilová a Spáčil, Nejstarší matrika olomoucké univerzity, s. 141–142, č. 3144", "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Nejstarsi-matrika-olomoucke-univerzity.pdf#page=142"}],
+     "zaznamy": ["j_1629_olomouc_gellerus_christophorus"]
+    },
+    "christoph_geller_nisa_soudce": {
+     "jmeno": "Christoph Geller, městský soudce v Nise",
+     "krest": "Christoph Geller",
+     "roky": "doložen 1651 a 1654",
+     "stav": "doc",
+     "vazba": "Případná totožnost se studentem z Nisy z roku 1629 zůstává otevřená.",
+     "fakta": [
+      "Dne 10. 11. 1651 je v dopise biskupským správcům jmenován ve staré nyské radě jako doktor Christoph Geller.",
+      "V červenci 1654 je uváděn jako městský soudce a doktor filozofie a medicíny. Biskup v listopadu 1654 ponechal dosavadní radu pro rok 1655."
+     ],
+     "zdroje": [{"nazev": "August Kastner, Geschichte der Stadt Neisse II, s. 490–492", "odkaz": "https://archive.org/details/10013356bsb/page/n503/mode/1up"}],
+     "zaznamy": ["j_1651_nisa_geller_christoph_rada", "j_1654_nisa_geller_christoph_soudce"]
+    },
+    "leopold_geller_nisa": {
+     "jmeno": "Leopold Geller z Nisy",
+     "krest": "Leopoldus Geller",
+     "roky": "doložen 1672 a 1674",
+     "stav": "doc",
+     "vazba": "Rodinná vazba na nyského soudce Christopha Gellera zůstává otevřená.",
+     "fakta": [
+      "Dne 9. 12. 1672 je v Olomouci zapsán jako šlechtic z Nisy a posluchač logiky. Dne 21. 5. 1674 v Olomouci získal první akademickou hodnost z filozofie a svobodných umění."
+     ],
+     "zdroje": [{"nazev": "Matricula olomoucké univerzity, s. 147 a 335", "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf#page=147"}],
+     "zaznamy": ["j_1672_olomouc_geller_leopoldus", "j_1674_olomouc_geller_leopoldus_promoce"]
+    },
+    "merten_giller_lehnice_johnsdorf": {
+     "jmeno": "Merten Giller z Johnsdorfu (?)",
+     "krest": "Merten Giller",
+     "roky": "doložen 1605",
+     "stav": "doc",
+     "vazba": "Vztah k Martinu Gillerovi z Brzegu a k dalším Gillernům je otevřený.",
+     "fakta": [
+      "Dne 26. 8. 1605 je u křtu v Lehnici uveden jako sedlák z Johnsdorfu (?), patrně dnešního Jaszkówa.",
+      "Lehnická městská kniha má přeškrtnutý řádek čtený jako Merten (?) Giller. Totožnost s kmotrem z roku 1605 zůstává otevřená."
+     ],
+     "zaznamy": ["n_1605_lehnice_giller_merten_kmotr", "j_1603_1608_lehnice_giller_merten"]
+    },
+    "caspar_giller_lehnice_1597": {
+     "jmeno": "Caspar Giller a Ursula z Lehnice",
+     "stav": "doc",
+     "roky": "doloženi 1597 a 1616",
+     "vazba": "Vztah ke kunčickému rychtáři zůstává otevřený.",
+     "fakta": ["Dne 7. 12. 1597 pokřtili dceru Marii. Dne 30. 3. 1616 jsou u křtu Elisabet uvedeni rodiče stejných jmen. Otec byl tehdy patrně zemský kočí. Totožnost obou manželských párů je pravděpodobná."],
+     "zaznamy": ["n_1597_lehnice_giller_maria", "n_1616_lehnice_giller_elisabet"]
+    },
+    "nickel_giller_lehnice_1596": {
+     "jmeno": "Nickel Giller a Ursula z Lehnice",
+     "stav": "doc",
+     "roky": "doloženi 1596",
+     "vazba": "Vztah ke dvěma Nickellům z roku 1605 zůstává otevřený.",
+     "fakta": ["Jejich dcera Ursula byla v Lehnici pokřtěna 14. 10. 1596."],
+     "zaznamy": ["n_1596_lehnice_giller_ursula"]
+    },
+    "nickell_giller_lehnice_1605": {
+     "jmeno": "Nickell Giller, koželuh v Lehnici",
+     "stav": "doc",
+     "roky": "doložen 1605",
+     "vazba": "Vztah mezi stejnojmennými muži v Lehnici zůstává otevřený.",
+     "fakta": ["Dne 24. 8. 1605 dal se ženou Dorotheou pokřtít syna Nicolause. V zápisu je koželuh. Mezi kmotry vystupuje Marta, žena jiného Nickella Gillera, pravděpodobně muže od poplužního dvora."],
+     "zaznamy": ["n_1605_lehnice_giller_nicolaus", "n_1605_lehnice_giller_marta_kmotra"]
+    },
+    "hans_giller_lehnice_1598": {
+     "jmeno": "Hans Giller z Lehnice",
+     "stav": "doc",
+     "roky": "doložen 1598 a 1605",
+     "vazba": "Totožnost dvou Hansů Gillera zůstává otevřená.",
+     "fakta": ["Dne 13. 12. 1598 měl Hans Giller s Evou pokřtěnou dceru Dorotheu. Dne 25. 8. 1605 měl Hans Giller s Annou pokřtěnou dceru Margretu."],
+     "zaznamy": ["n_1598_lehnice_giller_dorothea", "n_1605_lehnice_giller_margreta"]
+    },
+    "sebastian_geller_lehnice": {
+     "jmeno": "Sebastian Geller z Lehnice",
+     "stav": "doc",
+     "roky": "doložen 1603",
+     "vazba": "Totožnost jeho syna s Melchiorem Gillerem ze Středy Slezské zůstává otevřená.",
+     "fakta": ["Dne 9. 3. 1603 byl v Lehnici pokřtěn Melchior, syn Sebastiana Gellera a Ursuly."],
+     "zaznamy": ["n_1603_lehnice_geller_melchior"]
+    },
+    "david_giller_lehnice": {
+     "jmeno": "David Giller z Lehnice",
+     "stav": "doc",
+     "roky": "doložen 1603",
+     "vazba": "Vztah ke kunčickému rychtáři zůstává otevřený.",
+     "fakta": ["Dne 29. 4. 1603 byl v Lehnici pokřtěn David, syn Davida Gillera a Barbary."],
+     "zaznamy": ["n_1603_lehnice_giller_david"]
+    },
+    "michell_giller_lehnice_1616": {
+     "jmeno": "Michell Giller, nádeník v Lehnici",
+     "stav": "doc",
+     "roky": "doložen 1616",
+     "vazba": "Případná totožnost s Michaelem Gallerem ze Středy Slezské je otevřená.",
+     "fakta": ["Dne 7. 10. 1616 byl v Lehnici pokřtěn Baltzer, syn nádeníka Michella Gillera. Jedním z kmotrů byl George Schoff, syn zemřelého Melchiora Schoffa od poplužního dvora."],
+     "zaznamy": ["n_1616_lehnice_giller_baltzer"]
+    },
+    "heinrich_giller_lehnice_1616": {
+     "jmeno": "Heinrich Giller z Lehnice",
+     "stav": "doc",
+     "roky": "doložen 1616",
+     "vazba": "Vztah ke kunčickému rychtáři zůstává otevřený.",
+     "fakta": ["Jmenný výtah z lehnické městské knihy ho uvádí roku 1616 u domu 213."],
+     "zaznamy": ["j_1616_lehnice_giller_heinrich"]
+    },
+    "gaeller_schwarzenberg_1637": {
+     "jmeno": "Podplukovník Gäller u Schwarzenberga",
+     "stav": "doc",
+     "roky": "doložen 1637",
+     "vazba": "Velmi pravděpodobně Jan Vilém Galler, hejtman v Križevcích. Vztah k rychtářské rodině zůstává otevřený.",
+     "fakta": ["U chorvatských jednotek Georga Ludwiga Schwarzenberga je roku 1637 uváděn podplukovník Gäller. V květnovém Keglevićově zápisu vystupuje u stejných vojsk Galler, který působil jako hejtman v Križevcích."],
+     "zaznamy": ["j_1637_vojsko_gaeller_schwarzenberg"]
+    },
+    "galler_wesselenyi_1643": {
+     "jmeno": "Podplukovník Galler u Wesselényiho husarů",
+     "stav": "doc",
+     "roky": "doložen 1643",
+     "vazba": "Totožnost s dalšími stejnojmennými důstojníky zůstává otevřená.",
+     "fakta": ["Podplukovník Galler velel oddílu husarů najatému Wesselényim. Jednotka v letech 1643 a 1644 sloužila na Moravě a v Horních Uhrách."],
+     "zaznamy": ["j_1643_vojsko_galler_wesselenyi"]
+    },
     "christoph_giller_neumarkt_1631": {
      "jmeno": "Christoph Giller ze Středy Slezské (1631)",
      "krest": "Christoph",
@@ -8245,6 +8374,9 @@
       ],
       "zaznamy": [
         "j_1649_kuncice_giller_odkup_kuntz",
+        "n_1653_leskovec_bartsch_rosina",
+        "n_1653_leskovec_heintz_rosina",
+        "j_1678_karlovec_bergerin_marina_dum",
         "j_1661_kuncice_giller_odkup_herolt",
         "j_1646_kuncice_koupe_rychty",
         "j_1665_kuncice_giller_zet_bartsch",
@@ -11976,6 +12108,50 @@
             "pozn": "Syn Christofa Gellera.",
             "profil": "christoph_geller_neumarkt_1620"
           }
+        ],
+        "mimo": true
+      },
+      {
+        "nadpis": "Zatím nezařazení – Nisa, 1629–1674",
+        "text": "Gellerové z Nisy doložení v olomoucké matrice a nyských městských písemnostech.",
+        "uzly": [
+          {
+            "jmeno": "Christophorus Gellerus z Nisy",
+            "roky": "doložen 6. 2. 1629",
+            "stav": "doc",
+            "pozn": "Student syntaxe v Olomouci.",
+            "profil": "christoph_geller_nisa_1629"
+          },
+          {
+            "jmeno": "Christoph Geller z Nisy",
+            "roky": "doložen 1651 a 1654",
+            "stav": "doc",
+            "pozn": "Doktor filozofie a medicíny, městský soudce.",
+            "profil": "christoph_geller_nisa_soudce"
+          },
+          {
+            "jmeno": "Leopold Geller z Nisy",
+            "roky": "doložen 1672 a 1674",
+            "stav": "doc",
+            "pozn": "Šlechtic, bakalář filozofie a svobodných umění.",
+            "profil": "leopold_geller_nisa"
+          }
+        ],
+        "mimo": true
+      },
+      {
+        "nadpis": "Zatím nezařazení – Lehnice, 1596–1616",
+        "text": "Osoby doložené v lehnické městské a farní evidenci. Jejich vztah ke kunčickému rychtáři zůstává otevřený.",
+        "uzly": [
+          {"jmeno": "Nickel Giller a Ursula", "stav": "doc", "roky": "1596", "profil": "nickel_giller_lehnice_1596"},
+          {"jmeno": "Caspar Giller a Ursula", "stav": "doc", "roky": "1597 a 1616", "profil": "caspar_giller_lehnice_1597"},
+          {"jmeno": "Hans Giller", "stav": "doc", "roky": "1598 a 1605", "profil": "hans_giller_lehnice_1598"},
+          {"jmeno": "Sebastian Geller", "stav": "doc", "roky": "1603", "profil": "sebastian_geller_lehnice"},
+          {"jmeno": "David Giller", "stav": "doc", "roky": "1603", "profil": "david_giller_lehnice"},
+          {"jmeno": "Nickell Giller a Dorothea", "stav": "doc", "roky": "1605", "profil": "nickell_giller_lehnice_1605"},
+          {"jmeno": "Merten Giller z Johnsdorfu (?)", "stav": "doc", "roky": "1605", "profil": "merten_giller_lehnice_johnsdorf"},
+          {"jmeno": "Michell Giller", "stav": "doc", "roky": "1616", "profil": "michell_giller_lehnice_1616"},
+          {"jmeno": "Heinrich Giller", "stav": "doc", "roky": "1616", "profil": "heinrich_giller_lehnice_1616"}
         ],
         "mimo": true
       },

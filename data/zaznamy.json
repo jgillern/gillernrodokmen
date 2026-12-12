@@ -7168,11 +7168,11 @@
   "druh": "N",
   "datum": "20. 3. 1646",
   "nazev": "Leskovec · Giller z Kunčic kmotrem u Eyserových",
-  "shrnuti": "Křest syna Andrease Eysera (?) a Dorothey uvádí mezi kmotry „Herr Giller Von Contzydorff“. Velmi pravděpodobně jde o kunčického rychtáře Christopha, který doloženě koupil tamní rychtu čtyři dny před křtem.",
+  "shrnuti": "Křest Lucase, syna Andrease Eysera (?) a Dorothey, uvádí mezi kmotry „Herr Giller Von Contzydorff“. Velmi pravděpodobně jde o kunčického rychtáře Christopha, který tamní rychtu koupil čtyři dny před křtem.",
   "strana": "Leskovec, Br VI 2, s. 26 dole, sn. 12 vlevo",
   "svazek": "leskovec_br_vi_2_548",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9MM-C?lang=en&i=11&groupId=1804263",
-  "pozn": "Křestní jméno Gillera v zápisu chybí. Spojení „der Breüer … Andreass genandt“ podle členění nejspíš označuje dalšího kmotra, sládka Andrease. Andreas Eyser (?) je na řádku rodičů. Jméno syna začíná pravděpodobně Lau… ."
+  "pozn": "Křestní jméno Gillera v zápisu chybí. Spojení „der Breüer … Andreass genandt“ podle členění nejspíš označuje dalšího kmotra, sládka Andrease. Andreaß Eyser (?) je na řádku rodičů. Jméno syna nově přečteno jako Lucaß. Marinino jméno a bydliště zůstávají nejisté."
  },
  {
   "klic": "n_1647_leskovec_giller_christoph_kmotr",
@@ -11193,7 +11193,7 @@
   "svazek": "fs_stron_ev_1654_1700",
   "strana": "s. 502, sn. 208",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS8P-57MJ?i=207&cc=3015626",
-  "pozn": "Přečteno na snímku (výřez ověřil Claude). Manželka, děti ani zmínka o Moravě v matrice 1654–1697 nejsou. Jediný Giller na Olešnicku věkem srovnatelný s rychtářem Christophem; vztah nedoložen. Našel pomocník (T2-33, 1. a 2. kolo)."
+  "pozn": "Předchozí četba snímku dává Giller. Richard Bardehle v tištěném výtahu (1983), s. 116, u téhož věku a roku uvádí Hiller. Příjmení je potřeba znovu porovnat s písmeny H a G téhož písaře. Odkaz na výtah https://www.gca.ch/_downloads/Bardehle_Stronn.pdf#page=8."
  },
  {
   "klic": "z_1752_jaschguettel_giller_carl_heinrich_pohreb",
@@ -12398,5 +12398,258 @@
   "svazek": "bolkenhain_ev_z_1841_ap_legnica",
   "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/1dab7a43031f03773f6914131d7b88d61e24b4491f1e85f3616fb4650d0273b0",
   "pozn": "Přečten celý zápis na snímku. Jména a věk odpovídají křtu v Bolkenhainu 19. 11. 1840."
+ },
+ {
+  "klic": "j_1629_olomouc_gellerus_christophorus",
+  "druh": "J",
+  "datum": "6. 2. 1629",
+  "nazev": "Olomouc · Christophorus Gellerus ze slezské Nisy",
+  "shrnuti": "Při studentské depozici v Olomouci je ve třídě syntaxe zapsán „Christophorus Gellerus, Silesius, Nissensis“. Matrika uvádí původ z Nisy ve Slezsku. Jeho věk a rodiče tento řádek neuvádí.",
+  "strana": "edice s. 141–142, č. 3144, rukopis B s. 150",
+  "svazek": "edice_matrikula_olomouc_1590_1651",
+  "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Nejstarsi-matrika-olomoucke-univerzity.pdf#page=142",
+  "pozn": "Ověřeno na obrazovém výřezu kritické edice, s. 141 nadpis dne i třídy. Rukopis v tomto kole nebyl přečten. Ztotožnění s kunčickým rychtářem zůstává otevřené."
+ },
+ {
+  "klic": "j_1603_1608_lehnice_giller_merten",
+  "druh": "J",
+  "datum": "asi 1603–1608",
+  "nazev": "Lehnice · Merten (?) Giller v městské knize",
+  "shrnuti": "V posledním řádku jmenného soupisu je přeškrtnuté jméno čtené jako Merten (?) Giller. U řádku chybí datum, zaměstnání i údaj o původu.",
+  "strana": "II/136, sn. 3, tužkou fol. 1, poslední řádek",
+  "svazek": "ap_lehnice_85_3_0_4_ii_136",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/cf905883d8d4ceebc2bdec6a93a49ae31e647914ccaa8351e5c25c0330641118",
+  "pozn": "Zařazení do let 1603–1608 podle jednotky a dosavadní katalogové rešerše. Důvod přeškrtnutí a totožnost s kterýmkoli jiným Mertenem jsou otevřené."
+ },
+ {
+  "klic": "n_1596_lehnice_giller_ursula",
+  "druh": "N",
+  "datum": "14. 10. 1596",
+  "nazev": "Lehnice · Ursula, dcera Nickela Gillera a Ursuly",
+  "shrnuti": "Nickel Giller a jeho žena Ursula dali pokřtít dceru Ursulu. Otcovo povolání v tomto zápisu uvedeno není.",
+  "strana": "s. 42, sn. 44, prostřední zápis",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/e360cf115e4588f4f7748bd5d911a28cdb707aa674d214eeaf19881c9e1308fe",
+  "pozn": "Totožnost s Nickelly z roku 1605 zůstává otevřená."
+ },
+ {
+  "klic": "n_1597_lehnice_giller_maria",
+  "druh": "N",
+  "datum": "7. 12. 1597",
+  "nazev": "Lehnice · Maria, dcera Caspara Gillera a Ursuly",
+  "shrnuti": "Křest Marie, dcery Caspara Gillera a jeho ženy Ursuly.",
+  "strana": "s. 96, sn. 98",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/aace4d071a7a3fb1314de528e468b6fcc8a2cb4313f60f8eb55419d2dd8bc3cb",
+  "pozn": "Jmenný výtah uvádí lehnického Caspara u domu 176 v roce 1596. Shodu s otcem Marie je třeba ověřit."
+ },
+ {
+  "klic": "n_1598_lehnice_giller_dorothea",
+  "druh": "N",
+  "datum": "13. 12. 1598",
+  "nazev": "Lehnice · Dorothea, dcera Hanse Gillera a Evy",
+  "shrnuti": "Hans Giller a jeho žena Eva dali pokřtít dceru Dorotheu. Shoda s Hansem Gillerem z roku 1605 je otevřená.",
+  "strana": "s. 132, sn. 134",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/16ecd476e4e35d536da6c3cbf33c9fb5754fa115671693ea5349b56609a44",
+  "pozn": "Otcovo povolání zápis neuvádí."
+ },
+ {
+  "klic": "n_1603_lehnice_geller_melchior",
+  "druh": "N",
+  "datum": "9. 3. 1603",
+  "nazev": "Lehnice · Melchior, syn Sebastiana Gellera a Ursuly",
+  "shrnuti": "Křest Melchiora, syna Sebastiana Gellera a jeho ženy Ursuly.",
+  "strana": "s. 308, sn. 310",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/53996cb00dbc67efed89184c0b2978798a1b37fd34c1c421810ac57f3360ed99",
+  "pozn": "Jeho případné ztotožnění s Melchiorem Gillerem ze Středy Slezské zůstává otevřené."
+ },
+ {
+  "klic": "n_1603_lehnice_giller_david",
+  "druh": "N",
+  "datum": "29. 4. 1603",
+  "nazev": "Lehnice · David, syn Davida Gillera a Barbary",
+  "shrnuti": "Křest Davida, syna Davida Gillera a Barbary. Mezi kmotry byl pláteník Caspar Gröger (?).",
+  "strana": "s. 315, sn. 317",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/a8d65b7286de31ea6476412b1a16ab24851e08df7a47a2be13a6da58f732349a",
+  "pozn": "Začátek zápisu a příjmení některých kmotrů nejisté."
+ },
+ {
+  "klic": "n_1605_lehnice_giller_nicolaus",
+  "druh": "N",
+  "datum": "24. 8. 1605",
+  "nazev": "Lehnice · Nicolaus, syn koželuha Nickella Gillera",
+  "shrnuti": "Koželuh Nickell Giller a Dorothea dali pokřtít syna Nicolause. Mezi kmotry je Marta, manželka dalšího Nickella Gillera s jiným dobovým označením.",
+  "strana": "s. 445, sn. 447",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/134ce07531c439b047499cd072e64c1014cbc9235f2c6788206f2c78817d82bc",
+  "pozn": "Slovo forbrig označuje poplužní dvůr. Totožnost s Nickelem z roku 1596 není doložena."
+ },
+ {
+  "klic": "n_1605_lehnice_giller_marta_kmotra",
+  "druh": "N",
+  "datum": "24. 8. 1605",
+  "nazev": "Lehnice · Marta Gillerová znovu jako kmotra",
+  "shrnuti": "Při křtu Barbary je Marta znovu uvedena jako manželka Nickella Gillera, pravděpodobně muže od poplužního dvora.",
+  "strana": "s. 446 nahoře, sn. 448",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/27db34e121339aaa6f7c00896942dc0a965a53ee2b7e1a41c6ec7ab6dc6b5c3c",
+  "pozn": "Údaj je srovnatelný se zápisem o křtu Nicolause na předcházející straně."
+ },
+ {
+  "klic": "n_1605_lehnice_giller_margreta",
+  "druh": "N",
+  "datum": "25. 8. 1605",
+  "nazev": "Lehnice · Margreta, dcera Hanse Gillera a Anny",
+  "shrnuti": "Křest Margrety, dcery Hanse Gillera a jeho ženy Anny.",
+  "strana": "s. 446, sn. 448",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/27db34e121339aaa6f7c00896942dc0a965a53ee2b7e1a41c6ec7ab6dc6b5c3c",
+  "pozn": "Otcovo povolání je v zápisu nejisté. Shoda s Hansem, manželem Evy roku 1598, zůstává otevřená."
+ },
+ {
+  "klic": "n_1605_lehnice_giller_merten_kmotr",
+  "druh": "N",
+  "datum": "26. 8. 1605",
+  "nazev": "Lehnice · Merten Giller, sedlák z Johnsdorfu (?), jako kmotr",
+  "shrnuti": "U křtu Barbary, dcery zahradníka Mertena Strempella z Bílého dvora, je Merten Giller výslovně sedlák z Johnsdorfu (?).",
+  "strana": "s. 446, sn. 448",
+  "svazek": "ap_lehnice_85_21_0_1_4",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/27db34e121339aaa6f7c00896942dc0a965a53ee2b7e1a41c6ec7ab6dc6b5c3c",
+  "pozn": "Pravděpodobný dnešní Jaszków u Lehnice. Povolání a okolí se liší od dokladů břežského pivovarského tovaryše."
+ },
+ {
+  "klic": "n_1653_leskovec_bartsch_rosina",
+  "druh": "N",
+  "datum": "28. 6. 1653",
+  "nazev": "Leskovec · Rosina, dcera Andrease Bartsche a Anny",
+  "shrnuti": "Kmotři Rosiny jsou Hans Berger z Karlovce a Dorothea s nejistě čitelným označením.",
+  "strana": "Br VI 2, sn. 14, s. 30 vlevo",
+  "svazek": "leskovec_br_vi_2_548",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MH-Y1BK?i=13",
+  "pozn": "Rok navazuje na záhlaví 1653 na sn. 13 vpravo. Kmotrovo jméno a sídlo podporuje výpis z urbáře 1652, s. 81, č. 7."
+ },
+ {
+  "klic": "n_1653_leskovec_heintz_rosina",
+  "druh": "N",
+  "datum": "2. 7. 1653",
+  "nazev": "Leskovec · Rosina, dcera Christopha Heintze a Mariny",
+  "shrnuti": "Kmotři Rosiny jsou Tobias Förster a Anna, manželka Heinricha Schultze. Křty Schultzových dokládají ve stejném okruhu Christopha Gillera.",
+  "strana": "Br VI 2, sn. 14, s. 30 vlevo",
+  "svazek": "leskovec_br_vi_2_548",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9MH-Y1BK?i=13",
+  "pozn": "Rok navazuje na záhlaví 1653 na sn. 13 vpravo."
+ },
+ {
+  "klic": "j_1651_nisa_geller_christoph_rada",
+  "druh": "J",
+  "datum": "10. 11. 1651",
+  "nazev": "Nisa · Doktor Christoph Geller ve staré městské radě",
+  "shrnuti": "Dopis nyské rady biskupským správcům zaznamenává volbu. Christoph Geller je ve výčtu dosavadní rady s titulem D.",
+  "strana": "Kastner II, s. 490, sn. n503, pozn. 5",
+  "svazek": "kastner_nisa_1854_ii",
+  "odkaz": "https://archive.org/details/10013356bsb/page/n503/mode/1up",
+  "pozn": "Obraz vydaného tisku. Kastner v poznámce výslovně odkazuje na originál dopisu. Původní list nebyl v tomto kole přečten."
+ },
+ {
+  "klic": "j_1654_nisa_geller_christoph_soudce",
+  "druh": "J",
+  "datum": "červenec 1654",
+  "nazev": "Nisa · Christoph Geller, doktor filozofie a medicíny a městský soudce",
+  "shrnuti": "Zpráva z makovice nyské radniční věže jmenuje Christopha Gellera městským soudcem s doktorátem z filozofie a medicíny. V listopadové korespondenci se řeší obnovení dosavadní rady.",
+  "strana": "Kastner II, s. 491, sn. n504, a s. 492, sn. n505",
+  "svazek": "kastner_nisa_1854_ii",
+  "odkaz": "https://archive.org/details/10013356bsb/page/n504/mode/1up",
+  "pozn": "Ověřeno na obrazovém vydání. Věžní přílohy jsou z 2. a 3. července 1654. Identita lékaře a olomouckého studenta Gellera z roku 1629 je pravděpodobná, stále však bez propojujícího dokladu."
+ },
+ {
+  "klic": "j_1672_olomouc_geller_leopoldus",
+  "druh": "J",
+  "datum": "9. 12. 1672",
+  "nazev": "Olomouc · Leopold Geller z Nisy mezi posluchači logiky",
+  "shrnuti": "Matrika uvádí Leopolda jako šlechtice ze slezské Nisy, ve třídě logiky.",
+  "strana": "edice s. 146–147, č. 2867, rukopis O s. 362",
+  "svazek": "edice_matrikula_olomouc_1652_1729",
+  "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf#page=147",
+  "pozn": "Přečten obraz edice. Vztah k Christophu Gellerovi z Nisy není uveden."
+ },
+ {
+  "klic": "j_1674_olomouc_geller_leopoldus_promoce",
+  "druh": "J",
+  "datum": "21. 5. 1674",
+  "nazev": "Olomouc · bakalářská promoce Leopolda Gillera z Nisy",
+  "shrnuti": "Leopold Geller, šlechtic ze slezské Nisy, zapsán mezi absolventy s první akademickou hodností ze svobodných umění a filozofie.",
+  "strana": "edice s. 335, č. 10429, rukopis O s. 681",
+  "svazek": "edice_matrikula_olomouc_1652_1729",
+  "odkaz": "https://matricula.upol.cz/wp-content/uploads/2023/11/Matricula-olomoucke-univerzity%E2%80%93Edice.pdf#page=335",
+  "pozn": "Přečten obraz edice. Vztah k Christophu Gellerovi z Nisy není uveden."
+ },
+ {
+  "klic": "j_1678_karlovec_bergerin_marina_dum",
+  "druh": "J",
+  "datum": "8. 5. 1678",
+  "nazev": "Karlovec · Marina Bergerová, vdova po Hansu Bergerovi, prodává dům",
+  "shrnuti": "Marina, vdova po Hansi Bergerovi, prodala domácí usedlost Andreasu Johnovi za 54 moravských zlatých.",
+  "strana": "inv. 35, DGS 007253010, sn. 62, fol. 47r",
+  "svazek": "karlovec_gruntovnice_35_7253010",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-TQK2?i=61",
+  "pozn": "Manžel jmenován v úplném znění. Vztah k Marině z leskoveckého křtu 1646 zůstává otevřený."
+ },
+ {
+  "klic": "n_1616_lehnice_giller_elisabet",
+  "druh": "N",
+  "datum": "30. 3. 1616",
+  "nazev": "Lehnice · Elisabet, dcera Caspara Gillera a Ursuly",
+  "shrnuti": "Caspar Giller, podle nejistého čtení zemský kočí, a Ursula dali pokřtít dceru Elisabet.",
+  "strana": "stará s. 481, sn. 485",
+  "svazek": "ap_lehnice_85_21_0_1_5",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/44b6f3c296d86086c342fceae575227930bc610f948cb68287192f0a6814cdc0",
+  "pozn": "Shoda obou rodičů s křtem Marie 1597 je pravděpodobná."
+ },
+ {
+  "klic": "n_1616_lehnice_giller_baltzer",
+  "druh": "N",
+  "datum": "7. 10. 1616",
+  "nazev": "Lehnice · Baltzer, syn nádeníka Michella Gillera",
+  "shrnuti": "Michell Giller a jeho v této položce nejmenovaná manželka dali pokřtít syna Baltzera. Otec je výslovně nádeník.",
+  "strana": "stará s. 515, sn. 519",
+  "svazek": "ap_lehnice_85_21_0_1_5",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/230295572bfd483844cbd1ebe8ab1d8ed1fb921846fe5a71c5cb7191356d4aff",
+  "pozn": "Ztotožnění s Michaelem Gallerem ze Středy roku 1639 není doloženo. Dva kmotři patří k okruhu poplužního dvora."
+ },
+ {
+  "klic": "j_1616_lehnice_giller_heinrich",
+  "druh": "J",
+  "datum": "1616",
+  "nazev": "Lehnice · Heinrich Giller u domu 213",
+  "shrnuti": "Tschersichův jmenný výtah uvádí u čísla domu 213 Heinricha Gillera roku 1616.",
+  "strana": "s. 219, heslo Gi(e)ller, sn. 229",
+  "svazek": "tschersich_alt_liegnitzer_stadt_buergerbuch",
+  "odkaz": "https://bookcase.legnica.eu/djvu.php?book=40_Mitteilungen_Tom-14_1932-1933.djvu",
+  "pozn": "Tiskový výtah. Druhé křestní jméno, rodina ani původní městský zápis nebyly zjištěny."
+ },
+ {
+  "klic": "j_1637_vojsko_gaeller_schwarzenberg",
+  "druh": "J",
+  "datum": "1637",
+  "nazev": "Schwarzenbergovy oddíly · Podplukovník Gäller",
+  "shrnuti": "Wrede uvádí u chorvatských jednotek Georga Ludwiga Schwarzenberga podplukovníka Gällera. Keglević jej uvádí dříve jako hejtmana v Križevcích a Lopašić tuto funkci spojuje s baronem Janem Vilémem Gallerem.",
+  "strana": "III/2, s. 773, sn. n473",
+  "svazek": "wrede_geschichte_iii_2",
+  "odkaz": "https://archive.org/download/geschichtederku00wredgoog/page/n473.jpg",
+  "pozn": "Ztotožnění s Hansem Wilhelmem je silně pravděpodobné z kombinace dokladů. Wrede křestní jméno neuvádí a archivní květnový originál nebyl v tomto kole přečten."
+ },
+ {
+  "klic": "j_1643_vojsko_galler_wesselenyi",
+  "druh": "J",
+  "datum": "1643",
+  "nazev": "Wesselényiho husaři · Podplukovník Galler",
+  "shrnuti": "Wrede uvádí podplukovníka Gallera jako velitele husarů, které najal Wesselényi. Jednotka sloužila na Moravě a v Horních Uhrách.",
+  "strana": "III/2, s. 777, sn. n479",
+  "svazek": "wrede_geschichte_iii_2",
+  "odkaz": "https://archive.org/download/geschichtederku00wredgoog/page/n479.jpg",
+  "pozn": "Křestní jméno chybí, vztah k jiným Gallerům z let 1637 a 1639 je otevřený."
  }
 ]

@@ -862,3 +862,11 @@ Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečné
 - Pruský soupis s. 26–27 a dodatek bez uznání Gillernů 1744. U staršího podání možný protějšek v redakční korespondenci Gen 1601.
 
 [Úplný výsledek, odkazy a výřezy](../2026-12-12-destne-fojti-nisa/README.md)
+
+### Doplněk 12. 12. 2026 (č. 2971–2977)
+
+- **Deštné a Kunčice.** DGS 005562120 sn. 349–415 a 417–420. Nový účet Dolního mlýna Jiří Kegler/Kägler/Keller, poslední osobní splátka 11. 11. 1626, 11. 11. 1628 vdova, sirotci a bratr Michal. Eyzak na mlýně i zahradě, totožnost Jiřím Gellerem možná. U vrchní krčmy Michal Geller/Kaller bývalý vojenský jezdec a v paralelním smíru Keller. Samostatný Malý mlýn Matyáše Kellera. Dále kunčický fojt Mořic Fal roku 1629 a nový účet deštenské rychty 1658.
+- **Nisa.** D 819 sn. 26–66 do 1. 7. 1593. Hedvika a dcera Markéta v Martinově okruhu. Markéta Nitzscheová společná kmotra s Martinovou dcerou a při křtu Jiřího Tschammerova syna. Druhý Adamův dětský křest s Justovými. D 821b sn. 271–275 roku 1604 s Hansem Gillerem a Marinou dcerou Petra Gellera. Podrobné čtení jména nevěsty a řemesla Hanse pokračuje.
+- **Další prameny.** Niská cechovní listina 1653 jmenuje dřívější vratislavská pravidla. Digitální /3896 má koncový index F/G/H na sn. 320–322. K.46, pekaři a řezníci v Opolí identifikováni katalogově.
+
+[Výsledek](../2026-12-12-nisa-1591-1593-a-destne/README.md)

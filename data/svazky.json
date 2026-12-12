@@ -4743,7 +4743,7 @@
   "archiv": "Zemský archiv v Opavě, gruntovní kniha Deštné u Jakartovic, položka 217000010-0000173-0000020, FamilySearch DGS 005562120",
   "portal": "FamilySearch",
   "svazek": "Gruntovní kniha vsi Deštné",
-  "popis": "425 snímků. Česky a německy. Georg Geller sn. 302–303 a 319–320. Jiřík Eyzak a jeho držba sn. 331, 334–335. Deštenské fojtství sn. 341–345, 346 a 347.",
+  "popis": "425 snímků. Česky a německy. Georg Geller sn. 302–303 a 319–320. Jiřík Eyzak sn. 331, 334–335 a 382. Deštenské fojtství sn. 341–347, 355–357 a 396. Vrchní krčma sn. 360–372, 406–409. Dolní mlýn sn. 381–386, zahrada Kellera sn. 387–392, Malý mlýn sn. 399–402.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7S4"
  },
  "tisk_schwoy_topographie_1794_3": {
@@ -4848,7 +4848,14 @@
   "archiv": "Nisa, sv. Jakub, FamilySearch film 1202524, DGS 008245167, D 819",
   "portal": "FamilySearch",
   "svazek": "Nisa, sv. Jakub, kniha křtů D 819",
-  "popis": "Začíná rokem 1590, křty byly kontrolovány podle gregoriánského kalendáře. Data na sn. 4, 9 a 13.",
+  "popis": "Kniha začíná rokem 1590. Kontrolovány sn. 4–66 do 1. 7. 1593. Přechody ročníků sn. 37 (1591/1592), 55–56 (1592/1593). Datace podle gregoriánského kalendáře.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQSW"
+ },
+ "fs_nisa_sv_jakub_d821b_dgs8245164": {
+  "archiv": "Nisa, sv. Jakub, FamilySearch, DGS 008245164, D 821b",
+  "portal": "FamilySearch",
+  "svazek": "Nisa, sv. Jakub, oddavky D 821b",
+  "popis": "Ročník 1604, očíslované zápisy na sn. 271–275, s. 1–5. Technická karta sn. 276.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-QQLT-Y"
  }
 }

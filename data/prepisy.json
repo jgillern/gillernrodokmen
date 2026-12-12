@@ -4824,8 +4824,8 @@
   "cs": "Císařsko-královský lesní okres Niepołomice. […] Na panství Niepołomice. Lesník první třídy […] August Mühlbauer v Dziewinu."
  },
  "j_1615_destne_geller_georg_koupe": {
-  "orig": "Ao 1615 Hat George geller seinen gartten / erkaufft von dem Edlen gestrengen / undt Ehrenvesten Herren George / Czyza[k?] (?) von Richnow, Herr auf / Deschna. In der Summa umb 42 R / Zum Ersten Angeldt 18 R / bey (?) ein … hat Käuffer erlegt 8 R / Auff Georgi tag des 1616 Jar 6 R / undt in dem folgenden Jar den … / nächsten die letzten angelder 4 R / undt jerlichen 1 R bis zu / völliger bezahlung. … Diese 8 R der ersten angelder hat / der Herr seiner Gnaden empfangen / undt es hat wolgedachter Herr dem / Käuffer zu dem gartten gegeben / zu 5 Scheffel acker (?).",
-  "cs": "Roku 1615 koupil Jiří Geller svou zahradu od urozeného, statečného a ctihodného pána Jiřího Czyza[k?] (?) z Rychnova, pána na Deštném, za 42 R. Závdavek 18 R byl rozdělen do splátek 8, 6 a 4 R, potom po 1 R ročně do úplného zaplacení. Prvních 8 R přijal pán. Kupujícímu přidal k zahradě pole o pěti měřicích (?)."
+  "orig": "Ao 1615 Hat George geller seinen gartten / erkaufft von dem Edlen gestrengen / undt Ehrenvesten Herren George / Eÿzack von Richnow, Herr auf / Deschna. In der Summa umb 42 R / Zum Ersten Angeldt 18 R / bey (?) ein … hat Käuffer erlegt 8 R / Auff Georgi tag des 1616 Jar 6 R / undt in dem folgenden Jar den … / nächsten die letzten angelder 4 R / undt jerlichen 1 R bis zu / völliger bezahlung. … Diese 8 R der ersten angelder hat / der Herr seiner Gnaden empfangen / undt es hat wolgedachter Herr dem / Käuffer zu dem gartten gegeben / zu 5 Scheffel acker (?).",
+  "cs": "Roku 1615 koupil Jiří Geller svou zahradu od urozeného, statečného a ctihodného pána Jiříka Eyzaka z Rychnova, pána na Deštném, za 42 R. Závdavek 18 R byl rozdělen do splátek 8, 6 a 4 R, potom po 1 R ročně do úplného zaplacení. Prvních 8 R přijal pán. Kupujícímu přidal k zahradě pole o pěti měřicích (?)."
  },
  "j_1603_destne_cisak_georg_lehen_schwoy": {
   "orig": "Eine Hälfte des Dorfs hieß Unter-Deschna, gehörte im J. 1590 dem Wenzel Mittrowsky von Nemischl, dessen Söhne sie im J. 1603 dem Georg Cisak v. Richnow um 4500 Thl. mähr. verkauften, und fiel nach des letzteren Tod dem Bisthum heim, welches sie darauf im J. 1628 dem olmützer Domherrn Karl v. Hüttendorf um 2000 Thl. mähr. zu Lehen gab.",
@@ -5046,5 +5046,121 @@
  "n_1590_nisa_gortz_catharina_kmotra_anna_gullner": {
   "orig": "Andræ gortzs (?). F. Catharina. P. Doct. Sebast. Hartman. Catharina Friderici R… (?) uxor. Anna Nicolai Gülners (?) uxor.",
   "cs": "Kateřina, dcera Ondřeje Görtze (?). Kmotři doktor Sebastian Hartman, Kateřina, manželka Bedřicha R… (?), a Anna, manželka Mikuláše Gülnera (?)."
+ },
+ "n_1591_nisa_kublers_joannes_kmotra_margaretha_giler": {
+  "orig": "Feria 2da, 2da Septemb. / … / Stanislaj Kublers (?). F. Joannes. P. Christophorus / Nitzsch[e]. Bartholomæus Seldm-rich (?), Margaretha / Martini Gilers (?) rel. filia.",
+  "cs": "V pondělí 2. září byl pokřtěn Jan, syn Stanislava Kublera (?). Kmotři Kryštof Nitzsche, Bartoloměj Seldm-rich (?) a Markéta, dcera zemřelého Martina Gilera (?)."
+ },
+ "n_1592_nisa_christa_agnes_kmotra_anna_guller": {
+  "orig": "Feria [6ta?] 10. Januarij / Mathej Christa F. Agnes. P. Thomas Gre„ / gor[i]us Anna Nicolaj Güllers. Ux. Cathari„ / na Georgij Kürsch[n]ers (?) Uxor.",
+  "cs": "Dne 10. ledna byla pokřtěna Anežka, dcera Matěje Christy. Kmotři Tomáš Gregorius, Anna, manželka Mikuláše Güllera, a Kateřina, manželka Jiřího Kürschnera (?)."
+ },
+ "n_1592_nisa_hutler_christina_kmotra_margaretha_geller": {
+  "orig": "Feria 2da Pasce / … / Christoffori Hütlers (?). F. Christina P. Georgius / Korn Margaretha Christoffori Nitzschers (?) Uxor / Virg. Margaretha Martini Gellers (?) Re. filia.",
+  "cs": "O velikonočním pondělí byla pokřtěna Kristina, dcera Kryštofa Hütlera (?). Kmotři Jiří Korn, Markéta, manželka Kryštofa Nitzscheho (?), a panna Markéta, dcera zemřelého Martina Gellera (?)."
+ },
+ "n_1592_nisa_walter_eua_kmotra_margaretha": {
+  "orig": "Sabbatho 25 April. / Hedersdorf Joanni Walters F. / Eua P. Jacob Meis[?]. Margaretha / Georgi Czammers (?) Ux. Anna / Michael[i] Chans (?) Ux.",
+  "cs": "V sobotu 25. dubna byla pokřtěna Eva, dcera Jana Waltera z Hedersdorfu. Kmotři Jakub Meis (?), Markéta, manželka Jiřího Tschammera, a Anna, manželka Michala Chana (?)."
+ },
+ "n_1592_nisa_neumann_michael_kmotra_margaretha_giler": {
+  "orig": "Feria Tertia. 12 Maij / Balthazaris Neümans. F. Michael. P. Martinus / Bortzhaus[en?], Balthazar goldner. x Margaretha / Martini Gilers (?) [rel. přeškrtnuto?] filia.",
+  "cs": "V úterý 12. května byl pokřtěn Michal, syn Baltazara Neumana. Kmotři Martin Bortzhaus[en?], Baltazar Goldner a Markéta, dcera Martina Gilera (?)."
+ },
+ "n_1592_nisa_scholtz_elizabeth_kmotra_anna_guller": {
+  "orig": "Feria 3tia 23 Iunij / … / Michaelis scholtzes F Elizabeth. P. Ada[m] / [Tr/S]ubisch (?), Dorothea Michaelis Gaudij ux., / Anna Michaelis Güllers ux.",
+  "cs": "V úterý 23. června byla pokřtěna Alžběta, dcera Michala Scholtze. Kmotři Adam [Tr/S]ubisch (?), Dorota, žena Michala Gaudia, a Anna, žena Michala Güllera."
+ },
+ "n_1592_nisa_guler_joachim_ursula": {
+  "orig": "Feria 6ta 25 Septemb. / Joachimi gulers F. Vrsula. P. Zacharias / gisdorf (?). Hedwigis Gregorij sch[o]ltzigers (?) / ux. Barbara Valentini Dollij uxor.",
+  "cs": "V pátek 25. září byla pokřtěna Voršila, dcera Jáchyma Gulera. Kmotři Zachariáš Gisdorf (?), Hedvika, manželka Řehoře Scholtzigera (?), a Barbora, manželka Valentina Dolliho."
+ },
+ "n_1592_nisa_tschammer_georg_andreas": {
+  "orig": "Feria 3tia. 1. Decemb. / Georgij Tz[a]mmers. F. Andreas. P. D. / Balthazar S[t]rauser (?), Adamus Vincen„ / tij, Margaretha Christophori Nitzsch[e] ux.",
+  "cs": "V úterý 1. prosince byl pokřtěn Ondřej, syn Jiřího Tschammera. Kmotři pan Baltazar Strauser (?), Adam Vincentii a Markéta, manželka Kryštofa Nitzscheho."
+ },
+ "n_1592_nisa_galler_abraham_petrus": {
+  "orig": "D[omi]nica 4ta Aduentus / Qua erat 20 Decembris. / […] / Abraham Gallers F. Petrus P. D[omi]n[u]s / Magister [Wenceslaus] Cromeus (?), Joannes Nimß„ / dorf (?), Anna Jacobi Schorelij (?) rel. vid.",
+  "cs": "Čtvrtou neděli adventní, která připadla na 20. prosince, byl pokřtěn Petr, syn Abrahama Gallera. Kmotři pan magistr Václav Cromeus (?), Jan Nimßdorf (?) a Anna, vdova po Jakubu Schoreliovi (?)."
+ },
+ "j_1616_destne_kegler_georg_dolni_mlyn": {
+  "orig": "Den 12. Februarij Anno 1616 […] Es verkaufft Steffen Tengler seine Mü[h]le dem George Ke[g/h]„ / ler welche vnter dem Dorff Deßen in dem Grunde / ligett In der Summa vmb 360 [R] Zum angelde 250 [R].",
+  "cs": "Dne 12. února 1616 uzavřeli Štěpán Tengler a Jiří Kegler smlouvu o mlýně pod Deštným v údolí. Cena byla 360, závdavek 250 a zbytek činil 110."
+ },
+ "j_1622_destne_eyzak_kegler_dedicove_tengler": {
+  "orig": "Den 6. Octobr[is] Anno 1622 […] deß Edlen gestrengen herren / George Eyzack … vnd auff seine Gnaden Be„ / vehlich […].",
+  "cs": "Dne 6. října 1622 […] urozeného a statečného pána Jiříka Eyzaka […] a na příkaz Jeho Milosti […]."
+ },
+ "j_1623_destne_kaegler_georg_flagner_prodej_mlyna": {
+  "orig": "[Anno 1623 den 13 Nouember] […] Hatt dem nach George Kägler / seine Mühle verkaufft dem Erbahren Andrean Flauger / In der Summa ein Taußendt Thaller […].",
+  "cs": "Dne 13. listopadu 1623 […] Jiří Kägler […] Ondřej Flauger (?) […] jeden tisíc tolarů […]."
+ },
+ "j_1626_destne_keller_georg_splatka_mlyn": {
+  "orig": "Anno 1626 Hatt Andris Flauger bey / wesen der Ebaren gerichtes zur teschen / dem george Keller Erbgeltt erlegatt alß / namlich 25 taller welche er zu seinen / handen Empfangen am tage Martini.",
+  "cs": "Roku 1626 složil Ondřej Flauger v přítomnosti deštenského soudu Jiřímu Kellerovi 25 tolarů splátky, kterou Jiří přijal do vlastních rukou na svatého Martina."
+ },
+ "j_1628_destne_keller_georg_vdova_sirotci_bratr_michal": {
+  "orig": "Anno Im 1628 Jar am tage Martini […] seine freye Mille, gelegen vntter der / Dorffteschen, am wasser flus, die Hossnitz genandt […] deß in Gott Ruhenden george Kellers / hinderlassene Wittib vnd waisen […] vielgedachter Michell / Keller, an statt seines In Gott Ruhenden lieben / bruders, wittib vnd waisen […].",
+  "cs": "Roku 1628 ke dni svatého Martina […] svobodný mlýn ležící pod Deštným na toku zvaném Hvozdnice […] pozůstalá vdova a sirotci po zemřelém Jiřím Kellerovi […] zmíněný Michal Keller jménem vdovy a sirotků po svém zemřelém bratru […]."
+ },
+ "j_1629_destne_keller_michel_langer_prodej_zahrady": {
+  "orig": "Kauff zwischen Michel Keller vndt Hanß Langer / von Herzogwalde vmb seinen garten. […] seinen gartten welcher zu Dorff Deschen / gelegen, wie es alle Vorfahren von alters here gehalten / vndt genossen haben […].",
+  "cs": "Kupní smlouva mezi Michalem Kellerem a Janem Langerem z Herčivaldu o jeho zahradě. […] Jeho zahrada ležící ve vsi Deštné, jak ji předchůdci odedávna drželi a užívali […]."
+ },
+ "j_1629_destne_michel_geller_kaller_krcma": {
+  "orig": "Kauff Michel Gellers / wegen deß Kretscham am Dultz[…] / Kundt […] den 30. Octobris Anno 1629 […] und bescheiden Michel Kaller gewesenen Kriegß Reütter / undt Gärtnern (?) alhir […].",
+  "cs": "Kupní smlouva Michala Gellera o krčmě při Dultz[…] […] dne 30. října 1629 […] Michal Kaller, bývalý vojenský jezdec a zdejší zahradník (?) […]."
+ },
+ "j_1629_destne_michel_keller_kriegsreiter_smir": {
+  "orig": "Den 26ten Octobris Anno 1629 […] Michel Keller, Kriegs Reitter alhir […] Michel Kriegs Reitter […].",
+  "cs": "Dne 26. října 1629 […] Michal Keller, zdejší vojenský jezdec […] Michal, vojenský jezdec […]."
+ },
+ "j_1616_destne_schubert_krchma_jakartovice": {
+  "orig": "Krčmu swau dessenskau, kteraž na sylnicy při hranicych Jakartowskych leži […].",
+  "cs": "Svou deštenskou krčmu, která leží na silnici u jakartovických hranic […]."
+ },
+ "j_1628_destne_schubert_huttendorf_krcma_dultz": {
+  "orig": "9. 8bre […] sein Kretscham, gelegen an der Strassen, zum Dultz[e] genant […] mit allen Gerechtigkeiten, an Zinsen, Gaben, Rainen und Grenzen […].",
+  "cs": "9. října […] svou krčmu ležící u silnice, zvanou Dultz[e] […], se všemi právy, dávkami, výnosy, mezemi a hranicemi […]."
+ },
+ "j_1638_destne_keller_michal_osvobozeny_statek": {
+  "orig": "Letha 1638 d. 1 February při posudku držaným Michal Keller na statek swůg zúplna a doczela osvobozený, a tak wicze žádný na tom statku natahowati nemá.",
+  "cs": "Roku 1638 dne 1. února při konaném posudku [byl] Michal Keller na svém statku zplna a docela osvobozen a tak na tom statku už nikdo nemá nic vymáhat."
+ },
+ "o_1604_nisa_giller_hans": {
+  "orig": "3 Hans Giller (?) den Weißbe[ck?] / alhir mitt Jungfraw[en] […] / Schlegels (?) [F]ischhandl[er?] […]",
+  "cs": "Číslo 3. Zdejší Hans Giller (?), [patrně pekař bílého pečiva], s pannou […] Schlegels (?) […]."
+ },
+ "o_1604_nisa_geller_marina_fleischer": {
+  "orig": "Michel Hannßdorff (?) ein fleischer / alhier mitt Jungfrawen Marina / Peter Geller[s?] Rotgießers auff / der Brüdergaße gelassen tochter.",
+  "cs": "Zdejší řezník Michal Hannßdorff (?) s pannou Marinou, dcerou po zemřelém Petru Gellerovi, slévači měděných slitin z Bratrské ulice."
+ },
+ "n_1593_nisa_christoph_kmotra_hedwig_giler": {
+  "orig": "Feria 3tia 2 Martij / … / Christoph: güthlebers F Christoph: / P. Fabianus Knollman (?), Vincen„ / tius Schmider, Hedwigis Martinj / Gillers rel. vidua.",
+  "cs": "V úterý 2. března byl pokřtěn Kryštof, syn Kryštofa Güthlebera (?). Kmotři Fabián Knollman (?), Vincenc Schmider a Hedvika, vdova po Martinu Gillerovi."
+ },
+ "n_1593_nisa_tschammer_adam_andreas": {
+  "orig": "D[omi]nica Reminiscere. / Quæ erat 14 Martij / … / Adamj Thammers (?) F. Andreas P / Henricus Holtzgrafe, Georgius / Schmide, Agnes Barth: Justs ux.",
+  "cs": "V neděli Reminiscere 14. března byl pokřtěn Ondřej, syn Adama Tschammera. Kmotři Jindřich Holtzgrafe, Jiří Schmide a Anežka, žena Bartoloměje Justa."
+ },
+ "n_1593_nisa_kresher_susanna_kmotra_hedwig_giler": {
+  "orig": "Andreæ Kreshers (?) F Susanna / P. Nicolaus Conrad, Hedwigis / Martini Gilers rel. vid. x Anna / Joannis Kassers (?) filia.",
+  "cs": "Zuzana, dcera Ondřeje Kreshera (?). Kmotři Mikuláš Conrad, Hedvika, vdova po Martinu Gilerovi, a Anna, dcera Jana Kassera (?)."
+ },
+ "n_1593_nisa_guller_nicodemus": {
+  "orig": "Feria 4. 2 Junij / Michaelis Gellers (?) f. Nicodemus p. Hermannus / Kilman. Joh[ann]es Litzhe (?). Margaretha Andreæ Son„ / tags uxor.",
+  "cs": "Ve středu 2. června byl pokřtěn Nikodém, syn Michala Gellera (?). Kmotři Heřman Kilman, Jan Litzhe (?) a Markéta, žena Ondřeje Sontaga."
+ },
+ "n_1593_nisa_geller_jacobus": {
+  "orig": "Feria 4ta 30 Junij / [přeškrtnuto: Mi…; nadepsaná nejistá oprava] Geller f. Jacobus. p. D. Martinus Siber, / her Matthæus Scholtz, Barbara Martini Weissers (?) uxor.",
+  "cs": "Ve středu 30. června byl pokřtěn Jakub, syn [nejasné jméno] Gellera. Kmotři pan Martin Siber, pan Matěj Scholtz a Barbora, žena Martina Weissera (?)."
+ },
+ "j_1630_destne_keller_matyas_maly_mlyn": {
+  "orig": "[…] Mathias keller, Miller in der kleinen Mühlen […].",
+  "cs": "[…] Matyáš Keller, mlynář na Malém mlýně […]."
+ },
+ "j_1629_destne_fal_maurycz_fojt_kunicky": {
+  "orig": "[…] z strany Ženichowe pocztiwy Muži / Maurycz Fal ffojt kuniczky […] / a z Strany Newiestine Giržik Bernart ffojt oticzky […].",
+  "cs": "[…] Ze strany ženicha poctiví muži Mořic Fal, kunčický fojt […] a ze strany nevěsty Jiřík Bernart, otický fojt […]."
  }
 }

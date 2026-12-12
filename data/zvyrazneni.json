@@ -14416,5 +14416,41 @@
   ],
   "status": "ok",
   "note": "Nadpis výzvy, bod I.1 a obě jména."
+ },
+ "z_1780_rikov_otradovec_vit": {
+  "boxes": [
+   [
+    0.025,
+    0.73,
+    0.98,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1781_rikov_otradovec_otradovcova": {
+  "boxes": [
+   [
+    0.025,
+    0.42,
+    0.98,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1782_rikov_fugista_otradovcova": {
+  "boxes": [
+   [
+    0.022,
+    0.54,
+    0.98,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

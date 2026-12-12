@@ -13442,5 +13442,38 @@
   "svazek": "tisk_reichsanzeiger_1904_296",
   "odkaz": "https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/059-9467/0264.jp2",
   "pozn": "Přečteno z obrazu. Prvopis zmíněného protokolu ze 12. 5. 1840 ani postupní smlouva nebyly čteny. Příbuzenství s Puppeovými výzva neuvádí."
+ },
+ {
+  "klic": "z_1780_rikov_otradovec_vit",
+  "druh": "Z",
+  "datum": "28. 9. 1780",
+  "nazev": "Vít Otradovec, úmrtí v Řikově",
+  "shrnuti": "Na Řikově zemřel 28. září 1780 svobodník Vít Otradovec, katolík, ve věku 64 let. V kolonce hřbitova „In Eodem“. Kolonka č. domu je prázdná. [Úsudek] Věk dává pracovní odhad narození kolem roku 1716. Jméno, místo, svobodnický stav a doba úmrtí odpovídají otci Martina ze smilkovského vkladu z 11. ledna 1781.",
+  "strana": "Červený Újezd 01, sn. 108, levá strana, září 1780",
+  "svazek": "cervenyujezd_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3730/108",
+  "pozn": "Čteno přímo ze snímku. Výřez z obrazu digitálního prohlížeče archivu."
+ },
+ {
+  "klic": "o_1781_rikov_otradovec_otradovcova",
+  "druh": "O",
+  "datum": "13. 11. 1781",
+  "nazev": "Oddavky Bartoloměje Otradovce a Magdaleny Otradovcové",
+  "shrnuti": "Nevěsta Magdalena je manželskou dcerou Víta Otradovce a jeho ženy Evy, svobodníků ze vsi Řikov. Ženich Bartoloměj Otradovec, voják, je synem Martina a Doroty. [Úsudek] Otcem ženicha nemohl být bez dalšího přímý předek Martin (* asi 1747), protože by vzhledem k věku musel být při narození dospělého ženicha nezvykle mladý. Zápis k mateřství Evy u přímého předka Martina nesvědčí.",
+  "strana": "Červený Újezd 01, sn. 132, levá strana, první listopadový zápis",
+  "svazek": "cervenyujezd_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3730/132",
+  "pozn": "Čteno přímo ze snímku. Výřez z obrazu digitálního prohlížeče archivu. Ročník 1781 z průběžného záhlaví, nový ročník 1782 začíná na přilehlé straně."
+ },
+ {
+  "klic": "o_1782_rikov_fugista_otradovcova",
+  "druh": "O",
+  "datum": "5. 2. 1782",
+  "nazev": "Oddavky Josefa Fugisty (?) a Kateřiny Otradovcové",
+  "shrnuti": "Nevěsta Kateřina („Catharina“) je manželskou dcerou Víta Otradovce a jeho ženy Evy, svobodníků z Řikova. Ženich Josef je synem Jana Fugisty (?) a jeho ženy Kateřiny. Rodné příjmení Evy v zápisu chybí.",
+  "strana": "Červený Újezd 01, sn. 132, pravá strana, druhý únorový zápis",
+  "svazek": "cervenyujezd_01",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3730/132",
+  "pozn": "Čteno přímo ze snímku. Výřez z obrazu digitálního prohlížeče archivu. Oprava pracovního čtení jména nevěsty ze zprávy kola 5."
  }
 ]

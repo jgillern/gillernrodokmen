@@ -959,3 +959,13 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **Dlažkovice (č. 2698–2699).** ABL, Biskupská konzistoř, VIII-3 obsahuje soupisy pamětních knih vyžádané oběžníkem 30/1954. Souběžná řada soupisů farních archivů je II-A-5. Cílem je položka Dlažkovic a svazek s počátkem rokem 1670. Knihy emanát jsou v literatuře doložené i konkrétní signaturou inv. č. 7, kart. 6 pro 1702–1708. Svazek ke konfirmaci 30. 6. 1733 a originál stále hledáme.
 
 [Výsledek](../2026-12-12-siebischau-dlazkovicke-soupisy/README.md)
+
+
+### Doplněk 12. 12. 2026 (č. 2727–2735)
+
+- **Nisa (T1-7).** D 834, DGS 8245326 sn. 199–205 L, 18. 11. 1750 – 2. 8. 1751, bez bezpečné shody ve čtených zápisech. Záznam Elisabeth Gillern × Bernhard Reiman z 28. 8. 1774 ztotožněn katalogově s plukem č. 49. DGS 102469356 sn. 178, GStA VIII. HA, MKB č. 1878. Čten jen index, obraz nebyl dostupný.
+- **Hatzfeld (T1-41).** AP Wrocław 82/145/0/6/3463 a 3464 mají převzetí správy Trachenbergu 1738 a 1743–1744, 6/3491 je platový soupis 1733–1737. Bez skenů. Tištěná literatura umožňuje zkusit spojit hejtmana Václava Viléma Schmidta s korespondentem v 6/2771.
+- **Josef (T1-50).** Z 22 let Rozálie při svatbě a § 8 patentu plyne nový cíl, soudní povolení z I–II/1810. Roční výkazy poručenců zkusit i u kraje a odvolacího soudu. Pro úřední vyhlášky určeny samostatné německé řady NK 52 D 85 a 65 D 397, cílové obrazy zatím nečteny.
+- **Siebischau (T1-46, T1-49).** Sinapius a Doerr již čteni 26. 11.; další četba týchž stran není novým průzkumem. Dobový tisk z roku 1793 (OCR) a obraz ročenky 1783 ukazují na Wilhelma Siegmunda von Dobschütz. Zimmermann a polský místopis odlišují dva podobné místní názvy. AP Wrocław 82/317/0, 49 a 501 katalogových titulů, bez spisu pojmenovaného pro Siebischau. U berlínské normy z roku 1765 zatím žádná osoba z rodiny.
+
+[Výsledek](../2026-12-12-maximilian-nisa-a-sprava/README.md)

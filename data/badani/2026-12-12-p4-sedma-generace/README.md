@@ -42,7 +42,9 @@ Porta fontium (SOA Plzeň), Kostelec 04, oddaní, oddíl Nedražice s. 1–4 (17
 
 Nová stopa: v květnu 1781 (snímek 10, pravá strana) je svědkem „Matthaeus Kapl, pastor Nedraschicensis“, tedy Matěj Kapl, pastýř v Nedražicích. Jan Angl je v Robousích zapisován i jako Kapl a jeho děd Augustin byl v Nedražicích slouhou. Rodina tam tedy mohla žít pod jménem Kapl. Příbuznost Matěje s Augustinem zatím doložená není.
 
-Další online cesty: oddaní v knize Kostelec 03 (1744–1770, fol. 200–224) a křty Nedražice 1771–1784 v knize Kostelec 04 (s. 1–13), hledat Angl i Kapl. Křest Jana (1800–1801) v knize Kostelec 06.
+Kostelec 03, oddaní 1757–1770 (sn. 113–125, deník 3407): sňatek Augustina tam není. V Kostelci ale žil celý rod Kaplů – pastýřů: 1765 Benedikt Kapl (svědek Adam Kapl, pastýř), 1768 Matěj Kapl, pastýř z Lázu, × Dorota Hentlová (nejspíš týž Matěj, který byl 1781 pastýřem v Nedražicích), 1770 Ondřej Kappl, vdovec z Mühlhöfen. Augustin k nim nejspíš patří, spojení ale zatím není doložené.
+
+Další online cesty: oddaní v knize Kostelec 03 za 1744–1756 (sn. 101–112) a křty Nedražice 1771–1784 v knize Kostelec 04 (s. 1–13), hledat Angl i Kapl. Křest Jana (1800–1801) v knize Kostelec 06.
 
 ## Pravidlo od 12. 12. 2026 (Jan)
 

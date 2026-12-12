@@ -49,3 +49,5 @@ Josef v roce 1779 nesloužil v devíti přečtených setninách pluku Wallis. Vo
 - [úsudek] Šlechtici byli od odvodů osvobozeni. Pokud Josef sloužil, pak spíš jako dobrovolník, kadet nebo myslivec u polní myslivecké jednotky 1778–1779, ne jako odvedenec svého kraje.
 - **Věk:** Johanna měla při úmrtí 1782 59 let (* asi 1723). Údaj 48 let (1786, * asi 1738) by znamenal, že ho porodila v 15 letech. Údaj 52 let (1799, * asi 1746/47) je proto pravděpodobnější a hledání křtu se má soustředit na **1745–1748**.
 - Další postup místo celých kmenových listů: polní myslivecké sbory 1778–1779 a stránky přírůstků IR 11 1780–1784.
+- Katalog FamilySearch (autor „Österreich. Armee. Jäger…“, „Feldjäger“, 12. 12.): jen pozdější myslivecké pluky (Tiroler Jäger, Kaiserjäger, Fränkische Legion). **Polní myslivecký sbor z let 1778–1779 v katalogu FS v dosud prošlých heslech není.** Dál: katalog Kriegsarchivu (archivinformationssystem.at) a Wrede, Geschichte der k. u. k. Wehrmacht V (myslivecké sbory).
+- IR 11 má na FS i filmy 1770–1773 (DGS 7607950) a 1772–1775 (DGS 7607949), tedy z doby, kdy byl Josef 1771 svědkem v Poděbradech.

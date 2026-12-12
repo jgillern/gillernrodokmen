@@ -1866,6 +1866,7 @@
         "Poznaňská pobytová karta potvrzuje narození 4. 4. 1855 v Altwasseru u Hlohova a uvádí manželku Annu Strobellovou.",
         "Literatura klade sňatek na 30. 3. 1882 do Berlína. Poznaňská pobytová karta uvádí 6. 5. 1882 příjezd manželů z Alfeldu, odkud Anna pocházela.",
         "Arthur roku 1897 ohlásil úmrtí otce v Bydhošti.",
+        "Goldberská soudní výzva z 2. 12. 1904 uvádí majora Arthura v Magdeburgu. Se sestrou Olgou získal postoupením od Puppeových hypoteční pohledávku na listu 641 v Goldbergu.",
         "V březnu 1913 ho vratislavský soud uvádí mezi zjištěnými dědici Thekly von Gillern jako generálmajora a velitele 17. brigády polního dělostřelectva ve Schwerinu.",
         "Pruský generálporučík, zemřel 4. 5. 1916 v Berlíně."
       ],
@@ -1873,6 +1874,7 @@
         "j_1882_poznan_gillern_arthur_karta",
         "z_1897_gillern_oswald",
         "j_1884_gotha_gillern_oswald_olga",
+        "j_1904_goldberg_gillern_arthur_olga_hypoteka",
         "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [
@@ -1900,10 +1902,12 @@
       "vazba": "Podle Gothy 1884 dcera Oswalda von Gillern a Marie rozené Lutze.",
       "fakta": [
         "Podle Gothy se narodila 10. 4. 1858. V době vydání ročenky byla provdaná za Arthura Ackermanna, pruského nadporučíka polního dělostřeleckého pluku č. 11.",
+        "Goldberská soudní výzva z 2. 12. 1904 uvádí Olgu ve Štětíně s oslovením „Frau Major“. S bratrem Arthurem získala postoupením od Puppeových hypoteční pohledávku na listu 641 v Goldbergu.",
         "V březnu 1913 ji vratislavský soud uvádí mezi zjištěnými dědici Thekly von Gillern jako vdovu Olgu Ackermannovou rozenou svobodnou paní von Gillern ve Štětíně."
       ],
       "zaznamy": [
         "j_1884_gotha_gillern_oswald_olga",
+        "j_1904_goldberg_gillern_arthur_olga_hypoteka",
         "j_1913_breslau_gillern_thekla_dedici"
       ],
       "vztahy": [

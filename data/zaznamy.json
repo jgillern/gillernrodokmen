@@ -11623,7 +11623,7 @@
   "strana": "č. 217 z 29. 3. 1913, šestý arch, sn. 19, levý sloupec",
   "svazek": "tisk_sz_1913_217",
   "odkaz": "https://bibliotekacyfrowa.pl/Content/138925/GSL_P_31292_IV_1913_26511_217.pdf?handler=pdf#page=19",
-  "pozn": "Přečten veřejný tisk, spis Amtsgericht Breslau 43. VI. 47/11. Tisk udává smrt Theklina otce 27. 6. 1868, starší prameny uvádějí u rytmistra téhož pluku 26. 6. 1866 bez křestních jmen. Přesná cesta dědické příbuznosti Arthura a Olgy v oznámení rozepsána není. Část levého okraje mikrofilmu je zastíněná."
+  "pozn": "Přečten veřejný tisk, spis Amtsgericht Breslau 43. VI. 47/11. Tisk udává smrt Theklina otce 27. 6. 1868, starší prameny uvádějí u rytmistra téhož pluku 26. 6. 1866 bez křestních jmen. Přesná cesta dědické příbuznosti Arthura a Olgy v oznámení rozepsána není. Část levého okraje mikrofilmu je zastíněná. Další otisk v Deutscher Reichs-Anzeiger, č. 77 z 1. 4. 1913, s. 4, sn. 0566, potvrzuje číslo spisu a šestitýdenní lhůtu. U první manželky má tvar Klobnizinsky."
  },
  {
   "klic": "o_1789_chrasticky_stetina_turkova",
@@ -13431,5 +13431,16 @@
   "svazek": "pravonin_27",
   "odkaz": "https://ebadatelna.soapraha.cz/d/15261/193",
   "pozn": "Zařazení už dříve přečteného dokladu. Výřez převzat z dřívější zprávy Bzová a Buková. Sčítací arch 1869 nově nezávisle potvrzuje rok 1852, rodiště a řemeslo."
+ },
+ {
+  "klic": "j_1904_goldberg_gillern_arthur_olga_hypoteka",
+  "druh": "J",
+  "datum": "2. 12. 1904",
+  "nazev": "Arthur a Olga von Gillern v hypoteční výzvě Goldbergu",
+  "shrnuti": "Goldberský soud uvedl, že major Arthur von Gillern z Magdeburgu a Olga Ackermannová rozená von Gillern ze Štětína získali od dědiců Heinricha Puppeho zbytek pohledávky ve výši 200 tolarů. Zástava byla v pozemkové knize městských domů Goldberg na listu 641, oddíl III č. 2.",
+  "strana": "č. 296 z 16. 12. 1904, s. 6, sn. 0264, Öffentlicher Anzeiger, č. 68738, I.1",
+  "svazek": "tisk_reichsanzeiger_1904_296",
+  "odkaz": "https://digi.bib.uni-mannheim.de/viewer/reichsanzeiger/film/059-9467/0264.jp2",
+  "pozn": "Přečteno z obrazu. Prvopis zmíněného protokolu ze 12. 5. 1840 ani postupní smlouva nebyly čteny. Příbuzenství s Puppeovými výzva neuvádí."
  }
 ]

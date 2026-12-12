@@ -1,3 +1,9 @@
+## T6, Goldberg, Barschau a Radomsko 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-1, T6-3, T6-5 a T6-6 | Prověřit soudní přílohy a dosud nečtené matriční a pobytové řady | 6 | otevřená | velký | UB Mannheim, FamilySearch, SBC, AP Legnica a Piotrków | ChatGPT | Hotovo č. 2941–2953 v tomto kole. Hypoteční výzva s Arthurem a Olgou, druhý otisk Thekliny výzvy, Brodkorbův úřad a úmrtí, Kobiela D 1589 a dochované radomské pobyty. [Výsledek](../2026-12-12-nezarazeni-goldberg-barschau-radomsko/README.md) |
+
 ## T6, Hochkirch, Priedemost a Tworóg 12. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

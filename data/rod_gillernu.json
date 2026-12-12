@@ -1201,7 +1201,8 @@
      "vazba": "Kmotrem Christopha Gellera, pokřtěného 14. 8. 1620 ve Středě Slezské. Rodinná vazba na Gillery zůstává otevřená.",
      "fakta": [
       "V katolické matrice je švec Christof nebo Christoph Junge otcem Christopha, Ursuly, Caspara, Friedricha a Georga v letech 1613–1625.",
-      "Mezi kmotry jeho dětí se opakují truhlář Adam Scholz a manželé z domácnosti ševce Georga Thomase. Přípisky ke kmotrům vedou pravděpodobně také do Komornik (Kammendorf)."
+      "Mezi kmotry jeho dětí se opakují truhlář Adam Scholz a manželé z domácnosti ševce Georga Thomase. Přípisky ke kmotrům vedou pravděpodobně také do Komornik (Kammendorf).",
+      "Středecký index křtů k 26. 12. 1610 jmenuje Annu Junge a otce Christofa. Ztotožnění otce se ševcem z let 1613–1625 je otevřené, index neuvádí povolání."
      ],
      "zdroje": [
       {
@@ -1215,7 +1216,8 @@
       "n_1616_neumarkt_junge_ursula",
       "n_1620_neumarkt_junge_caspar",
       "n_1623_neumarkt_junge_friedrich",
-      "n_1625_neumarkt_junge_george"
+      "n_1625_neumarkt_junge_george",
+      "n_1610_neumarkt_junge_anna_fs_index"
      ]
     },
     "georg_geller_destne": {
@@ -1226,7 +1228,9 @@
      "vazba": "Držitel v Deštném u Jakartovic. Příbuzenství s kunčickým Christophem zůstává otevřené.",
      "fakta": [
       "Roku 1615 koupil zahradu od urozeného Jiřího s predikátem von Richnow za 42 R.",
-      "[úsudek] Prodávající byl nejspíš Jiří Cisak z Rychnova. Podle Schwoye koupil roku 1603 Dolní Deštné od synů Václava Mitrovského. Odpovídá místo, křestní jméno i predikát."
+      "[úsudek] Prodávající byl nejspíš Jiří Eisak z Rychnova (u Schwoye Cisak). Podle Schwoye koupil roku 1603 Dolní Deštné od synů Václava Mitrovského. Odpovídá místo, křestní jméno i predikát.",
+      "Roku 1619 Jiří ještě odvedl roční splátku zahrady, za léta 1620–1623 jsou splátky vedeny ve jménu Bartoše Neimana, který na Gellerovu smlouvu koupil.",
+      "Podle Zukala koupil Dolní Deštné 18. 7. 1628 od Eisakových dědiců Karel z Hüttendorfu. Jména dědiců a případné závazky držitelů půdy má objasnit původní deskový zápis."
      ],
      "zdroje": [
       {
@@ -1236,7 +1240,10 @@
      ],
      "zaznamy": [
       "j_1615_destne_geller_georg_koupe",
-      "j_1603_destne_cisak_georg_lehen_schwoy"
+      "j_1603_destne_cisak_georg_lehen_schwoy",
+      "j_1619_1623_destne_geller_neiman_splatky",
+      "j_1628_destne_eisak_dedicove_prodej",
+      "j_1623_destne_drahotus_volf_zahrada"
      ]
     },
     "heinrich_bartsch_porucnik_1691": {
@@ -7378,6 +7385,7 @@
         "j_1644_opava_giller_matyas_prodej",
         "j_1681_schmettau_kunsch_giller",
         "j_1635_hf_matthias_gieller_lilienfeld_opava",
+        "j_1635_opava_gillern_matyas_vraceni_upisu",
         "o_1662_krnov_giller_ignac_lilienfeld"
       ]
     },
@@ -9550,6 +9558,7 @@
         "Dobový tisk v prosinci 1847 ohlásil jmenování kapitána barona von Gillern od 6. oddílu myslivců velitelem 8. oddílu. Výslovně připomněl, že dříve velel rotě u 5. oddílu.",
         "Pruská ročenka z roku 1852 uvádí majora barona von Gillern jako velitele 8. praporu myslivců ve Wetzlaru. Ročenka 1853 potvrzuje jeho přesun k 6. praporu ve Vratislavi. [úsudek] Křestní jméno do této řady doplňuje soupis velitelů 6. praporu u roku 1853.",
         "Soupis velitelů jmenuje podplukovníka Dominika barona von Gillern v čele 2. slezského praporu myslivců od 15. 3. 1853 do 18. 12. 1854. Ročenka 1855 uvádí odchod dosavadního velitele s penzí a s uniformou 8. praporu.",
+        "Gritzner uvádí uznání titulu 3. 11. 1855 pro podplukovníka ve výslužbě von Gillern, nekrolog Georga v Gothě 1872 totéž rozhodnutí pro jeho otce. [úsudek] Příjemcem byl velmi pravděpodobně Dominicus.",
         "[úsudek] Vratislavský nadporučík baron von Gillern u střelců, bytem na Weidenstraße 14 roku 1835, je pravděpodobně Dominikus. Starší ročenka 1826 uvádí barona von Gillern jako pobočníka u 2. oddílu střelců, předchůdce jeho pozdějšího praporu. Křestní jméno v obou starších dokladech chybí.",
         "[úsudek] Ročenka pruské armády 1821 (s. 96) uvádí podporučíka barona von Gillern u 1. a 2. oddílu střelců ve Vratislavi. Pravděpodobně jde o téhož důstojníka jako pobočník 2. oddílu střelců v ročence 1826. Už ročenka 1820 vede barona von Gillern jako podporučíka 1. slezského praporu střelců ve Vratislavi.",
         "[úsudek] Úmrtní oznámení Antonie von Gillern rozené von Nerlich (Horní Hlohov, 20. 10. 1830) podepsal její syn „Baron von Gillern, Lieut. und Adjutant der 2ten Schützen-Abtheilung“, tedy důstojník ve stejné funkci jako pobočník z roku 1826. Pokud jde o Dominika, byl synem Carla Josepha svobodného pána z Gillernů a Antonie von Nerlich. Křestní jméno oznámení neuvádí.",
@@ -9622,6 +9631,7 @@
         "j_1870_berlin_adresar_gillern_vdova_kruger",
         "j_1871_berlin_adresar_gillern_vdova_kruger",
         "z_1864_berlin_garnison_dominicus_gillern_pohreb",
+        "j_1855_berlin_gillern_reskript_heroldsamt",
         "o_1862_berlin_gillern_hugo_zimmermann_fs_index",
         "z_1871_berlin_gillern_marie_henriette_kruger_fs_index",
         "n_1797_nieder_kunzendorf_pbl_gillern_syn",

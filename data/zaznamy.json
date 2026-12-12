@@ -13067,7 +13067,7 @@
   "strana": "Schwoy III, s. 34, BSB sn. 42, heslo Deschen",
   "svazek": "tisk_schwoy_topographie_1794_3",
   "odkaz": "https://www.digitale-sammlungen.de/en/view/bsb10011320?page=42",
-  "pozn": "Obraz tisku. Přesná podoba jména v dobovém gruntovním rukopisu je nejistá. Horní Deštné na s. 34–35 přešlo na Hüttendorfa zvlášť roku 1622."
+  "pozn": "Obraz tisku. Podoba jména v dobovém gruntovním rukopisu zůstává pracovní. Zukal s. 101 výslovně uvádí 18. 7. 1628 koupi od Eisakových dědiců. Schwoy klade převod horního dílu do 1622. Zukal uvádí konfiskaci horního dílu roku 1627 a gruntovní kniha jmenuje Volfa z Drahotuš při prodeji zahrady v září 1623."
  },
  {
   "klic": "n_1613_neumarkt_junge_christoph",
@@ -13288,5 +13288,104 @@
   "svazek": "cervenyujezd_06",
   "odkaz": "https://ebadatelna.soapraha.cz/d/3735/42",
   "pozn": "Přiřazení k otci Jana podle domu a souvisejících oddavek a křtů. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "j_1619_1623_destne_geller_neiman_splatky",
+  "druh": "J",
+  "datum": "1619–1623",
+  "nazev": "Deštné · Splátky Jiřího Gellera a Bartoše Neimana",
+  "shrnuti": "Jiří Geller zaplatil roku 1619 jeden R vrchnosti. Bartoš Neiman platil v letech 1620–1623 po jednom R a zápis výslovně odkazuje na Gellerovu koupi a zbývající dluh za zahradu.",
+  "strana": "DGS 005562120, sn. 320, s. 351, horní odstavec",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7V8",
+  "pozn": "Obraz gruntovní knihy [S]. Text nedatuje dohodu mezi Gellerem a Neimanem ani neudává, proč se změnil plátce. Nejistá část přepisu označena (?)."
+ },
+ {
+  "klic": "j_1623_destne_drahotus_volf_zahrada",
+  "druh": "J",
+  "datum": "28. 9. 1623",
+  "nazev": "Deštné · Prodej zahrady s povolením Volfa z Drahotuš",
+  "shrnuti": "Smlouva o prodeji jiné zahrady v Deštném byla uzavřena se svolením Volfa z Drahotuš na sv. Václava roku 1623.",
+  "strana": "DGS 005562120, sn. 317, s. 346",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H79R",
+  "pozn": "Obraz gruntovní knihy [S]. Úryvek s datací a právním úkonem. Zápis nerozlišuje horní a dolní díl ani pánův právní titul. Se zahradou Georga Gellera spojení nedoloženo."
+ },
+ {
+  "klic": "j_1628_destne_eisak_dedicove_prodej",
+  "druh": "J",
+  "datum": "18. 7. 1628",
+  "nazev": "Dolní Deštné · Prodej po smrti Jiříka Eisaka",
+  "shrnuti": "Podle Zukala Karel z Hüttendorfu koupil Dolní Deštné od dědiců Jiříka Eisaka z Rychnova. Jejich jména tisk neuvádí.",
+  "strana": "Zukal, s. 101, sn. 107; Manské D. V",
+  "svazek": "tisk_zukal_slezske_konfiskace_1916",
+  "odkaz": "https://kramerius.lib.cas.cz/uuid/uuid:906e1642-d0dd-4b14-bd8f-37dacb18172b",
+  "pozn": "[L] Obraz tisku. Hosák odkazuje na DMb V.3, původní zápis ještě nečten. Autorské erratum mění tvar Dešnou na Deštnou. Soudobá gruntovnice s. 350 má roku 1615 prodávajícího s odpovídajícím predikátem von Richnow."
+ },
+ {
+  "klic": "j_1635_oldrisov_tschammer_zuzana_zavet",
+  "druh": "J",
+  "datum": "28. 4. 1635",
+  "nazev": "Oldřišov · Poručenství Zuzany rozené z Adelsbachu",
+  "shrnuti": "Podle Zukala Zuzana rozená z Adelsbachu, vdova po Fridrichu Tschammerovi, ustanovila Jiříka Vranínského dědicem svého jmění.",
+  "strana": "Zukal, s. 99, sn. 105; Hosák, s. 796, pozn. 11",
+  "svazek": "tisk_zukal_slezske_konfiskace_1916",
+  "odkaz": "https://kramerius.lib.cas.cz/view/uuid:ffdc99ae-8b89-4c67-ab4e-ad9a0c915887",
+  "pozn": "[L] Tištěný výtah. Hosák odkazuje na rukopis Františkova muzea č. 614 k 1635. Věcně odpovídá MZA G 11, sign. 614, kart. 300, opavské soudní nálezy. Folio a případné další osoby v neprohlédnutém rukopisu zůstávají neověřené."
+ },
+ {
+  "klic": "j_1589_nisa_tschammer_christine_mohr",
+  "druh": "J",
+  "datum": "1589",
+  "nazev": "Niwnice u Nisy · Christine rozená Tschammer",
+  "shrnuti": "Müllerův rodokmen eviduje Christine rozenou Tschammer jako manželku Hanse Mohra k roku 1589.",
+  "strana": "Müller, s. 52, OBC PDF sn. 34, tabule Mohrů",
+  "svazek": "tisk_mueller_neunz_1923",
+  "odkaz": "https://obc.opole.pl/Content/1252/PDF/D1099.pdf#page=34",
+  "pozn": "[L] Obraz tištěného rodokmenu. Müller čerpá z niských zemských knih, konkrétní folio u sňatku chybí. Rok v závorce může být rokem doložení, den svatby není uveden. Rodiče, další sňatek a rodinný vztah ke Gillerovým nejsou doloženy."
+ },
+ {
+  "klic": "j_1855_berlin_gillern_reskript_heroldsamt",
+  "druh": "J",
+  "datum": "3. 11. 1855",
+  "nazev": "Prusko · Reskript o titulu svobodného pána pro podplukovníka von Gillern",
+  "shrnuti": "Gritzner uvádí pruské uznání titulu pro podplukovníka ve výslužbě von Gillern. Gotha 1872 spojuje rozhodnutí se stejným datem s otcem Georga. Podle berlínského pohřbu a služebních údajů je nositelem pravděpodobně Dominicus.",
+  "strana": "Gritzner, s. 120, BSB sn. 128",
+  "svazek": "tisk_gritzner_chronologische_matrikel_1874",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb11176981?page=128",
+  "pozn": "[L] Obraz tisku. Gritzner křestní jméno nejmenuje. Přítomnost reskriptu či rodových důkazů v GStA I. HA Rep. 176 č. 2707 zatím není ověřená."
+ },
+ {
+  "klic": "j_1609_arnsdorf_tschammer_hans_posloupnost",
+  "druh": "J",
+  "datum": "1609",
+  "nazev": "Hans Tschammer z Arnsdorfu · řízení o příbuzenství a zmínka o závěti",
+  "shrnuti": "Caspar měl roku 1609 prokázat nejbližší příbuzenství po mužské linii k Hansi Tschammerovi z Arnsdorfu. Raczek zná i závěť Hanse mladšího a uvádí jeho službu biskupského rady a dvorského maršálka.",
+  "strana": "Raczek s. 81, BSB / IA obraz n108",
+  "svazek": "tisk_raczek_geschichte_tschammer_1868",
+  "odkaz": "https://archive.org/details/11747757bsb/page/n108/mode/1up",
+  "pozn": "[L] Obraz tisku. Datum 1609 patří výzvě Casparovi. Datum závěti, dnešní signatura a osoby v ní uvedené zůstávají otevřené. Ztotožnění Hanse se svědkem z Greise 1591 je úsudek opřený o shodu predikátu a úřadu."
+ },
+ {
+  "klic": "n_1610_neumarkt_junge_anna_fs_index",
+  "druh": "N",
+  "datum": "26. 12. 1610",
+  "nazev": "Středa Slezská · Anna Junge v indexu křtů",
+  "shrnuti": "Rejstřík uvádí dne 26. 12. 1610 Annu Junge a otce Christofa Jungeho. Zda šlo o otce stejného jména jako u středeckých křtů ševcových dětí z let 1613–1625, zůstává otevřené.",
+  "strana": "DGS 007672051_003_M995-L2F, sn. 227",
+  "svazek": "fs_neumarkt_katolicke_krtiny_dgs7672051",
+  "odkaz": "https://www.familysearch.org/ark:/61903/1:1:6FYH-27BT?lang=en",
+  "pozn": "[R] Rejstřík. Index uvádí původní obec Neumarkt, Kreis Neumarkt. Povolání index neuvádí. Obraz při tomto přístupu není otevřen."
+ },
+ {
+  "klic": "j_1635_opava_gillern_matyas_vraceni_upisu",
+  "druh": "J",
+  "datum": "11. 8. 1635",
+  "nazev": "Matyáš Gillern · Rozkaz vrátit úpis na prominutou pokutu",
+  "shrnuti": "Císař nařídil Karlu Eusebiovi z Lichtenštejna vrátit Matyáši Gillernovi úpis na již prominutou pokutu 300 zlatých.",
+  "strana": "d’Elvert, Beiträge XXIII, s. 88",
+  "svazek": "tisk_delvert_beitraege_23",
+  "odkaz": "https://books.google.cz/books?id=YsgJAAAAIAAJ&pg=PA88",
+  "pozn": "[S, tisk] Přímý obraz edice. Soupis Hoffinanz Expedit kniha 753, fol. 390r dokládá předchozí žádost ze 7. 8. 1635. Vztah k rychtáři Christophovi nebo Tschammerovým z tohoto pramene nevyplývá."
  }
 ]

@@ -844,3 +844,12 @@ Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečné
 - **Gotha a Tschammer.** Obraz 1884 s. 276 přisuzuje rozenou von Tschammer matce Johanna Christofa. Roku 1885, s. 270, jen odkaz na 1884. Cerroni zná vojenské podání bez údaje o Tschammerové. Niský Hans von Arnsdorf nově doložen na Greise. Závěť 1635 a přihláška 1629 zůstávají ve fázi odkazů.
 - **Leskovec a Středa.** V nových snímcích gruntovnice 6–9 a 186 Heinrich a Maria Bartschovi, dva kontexty u Heinricha. V AS 1983 sn. 270, 231, 193, 170 a 148 všech pět křtů Jungeových; švec byl kmotrem Christopha Gellera 1620. Dále Daniel Feige v letech 1620 a 1631 a oddělení kožešníka Geißlera.
 - **Pluky.** Bussere jmenovitě v Gallasových dragounech roku 1647. Korespondenti hledatelní v děčínské kartotéce 391. Doklad příbuznosti ani příslušnosti Christopha k útvaru zatím chybí. [Výsledek](../2026-12-12-christoph-deschna-tschammer/README.md)
+
+### Doplněk 12. 12. 2026 (č. 2922–2930)
+
+- Deštné DGS 005562120 sn. 302–303 a 316–321 cíleně podle domovních položek. Splátka Jiřího 1619 a splátky nástupce Bartoše Neimana 1620–1623 u téže zahrady. Opraveny částky 1605–1610 a 1613 na 1 R; ověřeno povolení Volfa z Drahotuš 28. 9. 1623. Rukopisný Dolní mlýn neztotožněn. V Zukalovi doložena koupě od Eisakových dědiců 18. 7. 1628, originál DMb V.3 otevřený k budoucí četbě. Veřejné karty pomůcek 1667, 1348 a 592 bez obrazů.
+- Oldřišov a Tschammer. Hosákova č. 614 je nejspíš dnešní MZA G 11/614, kart. 300, Schram 688, 84 listů, bez veřejných snímků. Fuchs s. 41 uvádí první patent (8. 10. na 23. 11. 1629). Původní prosincové nároky a závěť neotevřeny. Raczek výslovně zná Hansovu závěť a Müller eviduje Christine × Mohr k 1589.
+- Gotha 1872 a Gritzner 1874 dokládají reskript Heroldsamtu 3. 11. 1855 pro podplukovníka, podle berlínských dokladů velmi pravděpodobně Dominica. Přítomnost rodových příloh v GStA 2707 dosud neověřena.
+- Středa: Komorniki jako Khemmerdorf v listině z 1611 podle Żerelika, index Anna Junge 1610 v DGS 007672051, sn. 227. Potvrzeno původní místo. Matrika a totožnost otce se ševcem čekají na obraz. Vedlejší opavský doklad d’Elvert s. 88, vrácení úpisu Matyáši 1635, nenese vazbu na rychtáře.
+
+[Obrazy, přepisy a přesné odkazy](../2026-12-12-destne-dedictvi-tschammer/README.md)

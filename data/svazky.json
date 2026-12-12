@@ -4743,7 +4743,7 @@
   "archiv": "Zemský archiv v Opavě, gruntovní kniha Deštné u Jakartovic, FamilySearch DGS 005562120",
   "portal": "FamilySearch",
   "svazek": "Gruntovní kniha vsi Deštné",
-  "popis": "Listy jsou vedeny česky a německy. Pro Jiřího Gellera sn. 302–303 a 319–320, s. 331–332 a 350–351.",
+  "popis": "České a německé zápisy. Pro Jiřího Gellera sn. 302–303 a 319–320, s. 331–332 a 350–351. Sousední zahrada s povolením Volfa z Drahotuš sn. 317, s. 346.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7S4"
  },
  "tisk_schwoy_topographie_1794_3": {
@@ -4752,5 +4752,47 @@
   "svazek": "Franz Joseph Schwoy, Topographie vom Markgrafthum Mähren, III, Wien 1794",
   "popis": "S. 34–35, sn. 42–43, heslo Deschen/Dorfdeschen, Dolní a Horní Deštné.",
   "url": "https://www.digitale-sammlungen.de/en/view/bsb10011320?page=42"
+ },
+ "tisk_zukal_slezske_konfiskace_1916": {
+  "archiv": "Knihovna AV ČR, digitální knihovna Kramerius",
+  "portal": "Kramerius KNAV",
+  "svazek": "Josef Zukal, Slezské konfiskace 1620–1630, Praha 1916",
+  "popis": "Tištěné zpracování z exekučních protokolů, manských desek a dalších archiválií. Oldřišov s. 99, Dolní Deštné s. 101.",
+  "url": "https://kramerius.lib.cas.cz/uuid/uuid:906e1642-d0dd-4b14-bd8f-37dacb18172b"
+ },
+ "tisk_mueller_neunz_1923": {
+  "archiv": "Opolska Biblioteka Cyfrowa, D1099",
+  "portal": "OBC",
+  "svazek": "August Müller, Geschichte der Gemeinde Neunz im Kreise Neisse, 1923",
+  "popis": "S. 52, rodokmen Mohrů sestavený z niských zemských knih.",
+  "url": "https://obc.opole.pl/Content/1252/PDF/D1099.pdf#page=34"
+ },
+ "tisk_gritzner_chronologische_matrikel_1874": {
+  "archiv": "Bayerische Staatsbibliothek, 4 Geneal. 31 hk, bsb11176981",
+  "portal": "Digitale Sammlungen BSB",
+  "svazek": "M. Gritzner, Chronologische Matrikel der Brandenburgisch-Preussischen Standeserhöhungen und Gnadenacte, Berlin 1874",
+  "popis": "S. 120, položka 3. listopadu 1855.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb11176981?page=128"
+ },
+ "tisk_raczek_geschichte_tschammer_1868": {
+  "archiv": "Bayerische Staatsbibliothek, digitální kopie v Internet Archive, 11747757bsb",
+  "portal": "Internet Archive",
+  "svazek": "P. Raczek, Geschichte des Geschlechtes von Tschammer, Breslau 1868",
+  "popis": "S. 81, Hans z Arnsdorfu, jeho závěť a zjišťování nejbližšího agnáta v roce 1609.",
+  "url": "https://archive.org/details/11747757bsb/page/n108/mode/1up"
+ },
+ "fs_neumarkt_katolicke_krtiny_dgs7672051": {
+  "archiv": "FamilySearch, katalog 673443, film 1539019 pol. 3–6, DGS 007672051",
+  "portal": "FamilySearch",
+  "svazek": "Katolické křty Neumarkt (Środa Śląska) 1590–1654",
+  "popis": "Pro Annu Junge 1610 segment 007672051_003_M995-L2F, sn. 227. Film zahrnuje i další lokality.",
+  "url": "https://www.familysearch.org/en/search/catalog/673443"
+ },
+ "tisk_delvert_beitraege_23": {
+  "archiv": "Digitální kopie Google Books, YsgJAAAAIAAJ",
+  "portal": "Google Books",
+  "svazek": "Christian d’Elvert, Beiträge zur Geschichte der Rebellion, Reformation, des dreißigjährigen Krieges und der Neugestaltung Mährens, XXIII",
+  "popis": "S. 27–28 březnové rozkazy týkající se zprávy a obligací opavských komisařů. S. 88 císařský rozkaz k úpisu Matyáše Gillera.",
+  "url": "https://books.google.cz/books?id=YsgJAAAAIAAJ&pg=PA88"
  }
 }

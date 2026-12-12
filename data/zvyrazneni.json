@@ -16000,5 +16000,401 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1700_bilcice_dedici_christopha_bartsche": {
+  "boxes": [
+   [
+    0.07,
+    0.12,
+    0.92,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1609_bilcice_balcar_borz_fojt": {
+  "boxes": [
+   [
+    0.0,
+    0.17,
+    0.95,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1701_kuncice_prodej_rychty_zeti": {
+  "boxes": [
+   [
+    0.06,
+    0.1,
+    1.0,
+    0.48
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1706_kuncice_dedici_rychtare_giller": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    1.0,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1640_kuncice_prodej_rychty_eusert": {
+  "boxes": [
+   [
+    0.18,
+    0.12,
+    0.99,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1693_hlubcice_bartsch_georg_eustach": {
+  "boxes": [
+   [
+    0.02,
+    0.57,
+    0.95,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1700_hlubcice_giller_johann_peter": {
+  "boxes": [
+   [
+    0.0,
+    0.1,
+    0.95,
+    0.55
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1762_wien_totenbeschau_gillern": {
+  "boxes": [
+   [
+    0.1,
+    0.18,
+    0.92,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1615_bilcice_koupe_rychty_lorenc_borc": {
+  "boxes": [
+   [
+    0.04,
+    0.15,
+    0.9,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1619_bilcice_lorenz_bortsch_richter": {
+  "boxes": [
+   [
+    0.0,
+    0.08,
+    0.88,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1702_hlohov_dom_catharina_nerlich_kmotra": {
+  "boxes": [
+   [
+    0.08,
+    0.08,
+    0.95,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1724_dvorce_prodej_posty_karel_josef": {
+  "boxes": [
+   [
+    0.03,
+    0.05,
+    0.94,
+    0.48
+   ],
+   [
+    0.12,
+    0.51,
+    0.93,
+    0.74
+   ],
+   [
+    0.04,
+    0.76,
+    0.9,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1706_dvorce_giller_maria_johanna": {
+  "boxes": [
+   [
+    0.09,
+    0.53,
+    0.9,
+    0.72
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1727_dvorce_frantz_giller_mladsi_koupe": {
+  "boxes": [
+   [
+    0.04,
+    0.07,
+    0.87,
+    0.73
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1771_dvorce_franciscus_giller": {
+  "boxes": [
+   [
+    0.08,
+    0.29,
+    0.93,
+    0.45
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1687_vratislav_giller_carl_heinrich": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.92,
+    0.24
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1685_vratislav_giller_maria_clara_charlotta": {
+  "boxes": [
+   [
+    0.0,
+    0.0,
+    0.97,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1662_vratislav_hentschel_anna_victoria": {
+  "boxes": [
+   [
+    0.1,
+    0.12,
+    0.92,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1666_vratislav_hentschel_maria_regina": {
+  "boxes": [
+   [
+    0.0,
+    0.27,
+    0.88,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1690_vratislav_conrad_hentschel": {
+  "boxes": [
+   [
+    0.02,
+    0.13,
+    0.82,
+    0.7
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1698_vratislav_hentschel_anna_regina": {
+  "boxes": [
+   [
+    0.12,
+    0.12,
+    0.99,
+    0.31
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1685_vratislav_hentschel_anna_regina_kmotra": {
+  "boxes": [
+   [
+    0.0,
+    0.77,
+    0.99,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1594_bilcice_balcar_fojt_lorenz_konsel": {
+  "boxes": [
+   [
+    0.07,
+    0.07,
+    0.95,
+    0.43
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1612_bilcice_marina_dcera_balcara_bortsche": {
+  "boxes": [
+   [
+    0.3,
+    0.0,
+    0.92,
+    0.27
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1667_hlohov_adam_nerlich": {
+  "boxes": [
+   [
+    0.06,
+    0.41,
+    0.92,
+    0.57
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1670_hlohov_hedwig_nerlich_vdova": {
+  "boxes": [
+   [
+    0.04,
+    0.19,
+    0.84,
+    0.46
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1657_hlohov_adam_nerlich_hofrichter_kmotr": {
+  "boxes": [
+   [
+    0.42,
+    0.11,
+    1.0,
+    0.38
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1653_hlohov_sartorius_nerlich": {
+  "boxes": [
+   [
+    0.04,
+    0.42,
+    0.82,
+    0.67
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1650_kuncice_giller_rychtar_soud": {
+  "boxes": [
+   [
+    0.13,
+    0.0,
+    0.99,
+    0.74
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1745_hoffinanz_giller_christian_friedrich_daun": {
+  "boxes": [
+   [
+    0.04,
+    0.22,
+    0.92,
+    0.68
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1745_hkr_gillern_fahnrich_alt_koenigsegg": {
+  "boxes": [
+   [
+    0.03,
+    0.25,
+    0.95,
+    0.42
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1745_instantien_notitz_giller_carl_heinrich": {
+  "boxes": [
+   [
+    0.09,
+    0.775,
+    0.99,
+    0.875
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

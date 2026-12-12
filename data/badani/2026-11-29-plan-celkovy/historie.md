@@ -1,3 +1,9 @@
+## T6-5 a T6-3, Rawicz a Theklini dědicové 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-5, T6-3 | Ověřit skupiny dědiců, hledat lehnického majora v katolických a vojenských pramenech, doplnit Barschau | 6 | otevřená | velký | FamilySearch, AP Poznań, GStA, tisky Grumbkowů, SBC | ChatGPT | Hotovo č. 3017–3028 v tomto kole. Rascherovi určují matčinu stranu, Friedrich Wilhelm Benedict z Rawicze je konkrétní kandidát pro spojení s hlavním stromem. Barschau, kontrola odkazu s. 102. [Výsledek](../2026-12-12-nezarazeni-rawicz-thekla/README.md) |
+
 ## T6, Goldberg, Barschau a Radomsko 12. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

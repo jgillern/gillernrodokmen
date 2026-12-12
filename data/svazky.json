@@ -4948,5 +4948,19 @@
   "svazek": "Schneider, opis zakládací listiny Milotic nad Opavou z roku 1608",
   "popis": "Tištěné s. 114–115, ve skenu OBC PDF sn. 52–53, v SBC PDF sn. 119–120. Fojtství a držba Leonharta Källera.",
   "url": "https://obc.opole.pl/Content/7751/D8269-24.pdf#page=52"
+ },
+ "jahrbuch_deutscher_adel_1896_1": {
+  "archiv": "Digitalizát dobového rodopisného tisku, svazek I, Berlin 1896",
+  "portal": "Wikimedia Commons",
+  "svazek": "Jahrbuch des Deutschen Adels, svazek I",
+  "popis": "Heslo von Grumbkow, s. 751–754, PDF sn. 772–775.",
+  "url": "https://commons.wikimedia.org/wiki/File:Adel-band-1.pdf"
+ },
+ "slub_dresden_adressbuch_1913": {
+  "archiv": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden, id20137067Z",
+  "portal": "Digitale Sammlungen der SLUB Dresden",
+  "svazek": "Adressbuch für Dresden und seine Vororte 1913",
+  "popis": "Abecední soupis obyvatel. Příjmení Rascher na s. 753, sn. 873.",
+  "url": "https://digital.slub-dresden.de/id20137067Z"
  }
 }

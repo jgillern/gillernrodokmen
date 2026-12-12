@@ -5180,16 +5180,16 @@
   "cs": "Oddaní, Jan Teska, 1802, strana 4, Koupě. Narození, Václav, 1806, strana 35, Koupě, a František, 1809, strana 24, Koupě."
  },
  "n_1782_chrast_svoboda_matej": {
-  "orig": "In Januario 21 | P. Henricus Taſtera (?) | ad S. Ignatium, Matthias | Wenceslaus Swoboda, Maddalena uxor, subditi Brzehnizium | Josephus Teska et Laurentius Teska, ambo ex Chrast | Catholic. | Chrast | 11.",
-  "cs": "Dne 21. ledna u sv. Ignáce pokřtil páter Jindřich Tastera (?) Matěje. Rodiče byli Václav Svoboda a jeho žena Magdalena, poddaní k Březnici. Kmotry byli Josef a Vavřinec Teskovi, oba z Chrástu. Katolík, Chrást č. 11."
+  "orig": "In Januario 21 | P. Henricus Taſtera (?) | ad S. Ignatium, Matthias | Wenceslaus Swoboda, Maddalena uxor, subditi Drahenizium | Josephus Teska et Laurentius Teska, ambo ex Chrast | Catholic. | Chrast | 11.",
+  "cs": "Dne 21. ledna u sv. Ignáce pokřtil páter Jindřich Tastera (?) Matěje. Rodiče byli Václav Svoboda a jeho žena Magdalena, poddaní k Drahenicím. Kmotry byli Josef a Vavřinec Teskovi, oba z Chrástu. Katolík, Chrást č. 11."
  },
  "n_1783_chrast_teska_vaclav": {
-  "orig": "In Mense Augusto | 20 | Idem | ad S. Ignatium, Wenceslaus | Laurentius Teska Rusticus, Anna Nata Sskutkowa (?) Subditi Brzehnizium | Joannes Chalaupezki (?) ex Namnicz (?) et Anna Sspalowa (?) ex Chrast | Cathol. | Chrast | 1.",
-  "cs": "Dne 20. srpna týž kněz pokřtil u sv. Ignáce Václava. Rodiče byli sedlák Vavřinec Teska a Anna rozená Škutková (?), poddaní k Březnici. Kmotři Jan Chaloupecký (?) z Namnic (?) a Anna Špálová (?) z Chrástu. Katolík, Chrást č. 1."
+  "orig": "In Mense Augusto | 20 | Idem | ad S. Ignatium, Wenceslaus | Laurentius Teska Rusticus, Anna Nata Sskutkowa (?) Subditi Drahenizium | Joannes Chalaupezki (?) ex Namnicz (?) et Anna Sspalowa (?) ex Chrast | Cathol. | Chrast | 1.",
+  "cs": "Dne 20. srpna týž kněz pokřtil u sv. Ignáce Václava. Rodiče byli sedlák Vavřinec Teska a Anna rozená Škutková (?), poddaní k Drahenicím. Kmotři Jan Chaloupecký (?) z Namnic (?) a Anna Špálová (?) z Chrástu. Katolík, Chrást č. 1."
  },
  "n_1783_chrast_teska_vaclav_bubovice": {
-  "orig": "In Augusto | 20 | Idem ad S. Rochum (?) | Wenceslaus | Laurentius Teska rust., uxor eius Anna nata Szkutkowa (?) subd. Brzehnizium | Joannes Chalaupezki (?) rust. ex pago Namnicz (?) et Anna uxor Thomae Sspale (?) rust. ex Chrast | Catholica | Chrast | 1.",
-  "cs": "Dne 20. srpna zapsán Václav, katolický syn sedláka Vavřince Tesky a jeho ženy Anny rozené Škutkové (?), poddaných k Březnici. Kmotři sedlák Jan Chaloupecký (?) ze vsi Namnice (?) a Anna, žena sedláka Tomáše Špály (?) z Chrástu. Chrást č. 1."
+  "orig": "In Augusto | 20 | Idem ad S. Rochum (?) | Wenceslaus | Laurentius Teska rust., uxor eius Anna nata Szkutkowa (?) subd. Drahenizium | Joannes Chalaupezki (?) rust. ex pago Namnicz (?) et Anna uxor Thomae Sspale (?) rust. ex Chrast | Catholica | Chrast | 1.",
+  "cs": "Dne 20. srpna zapsán Václav, katolický syn sedláka Vavřince Tesky a jeho ženy Anny rozené Škutkové (?), poddaných k Drahenicím. Kmotři sedlák Jan Chaloupecký (?) ze vsi Namnice (?) a Anna, žena sedláka Tomáše Špály (?) z Chrástu. Chrást č. 1."
  },
  "z_1773_trnava_giller_jan": {
   "orig": "[Mense Januario, 25ta:] Ead. Joan[n]es f. D. Joan[n]is Giller Postæ(?) Mag. | 1½ | — | Ibid.",
@@ -5346,5 +5346,57 @@
  "n_1771_trnava_trott_ignac_kmotr_giller": {
   "orig": "Ignatium Nat[um] Eadem Idem Baptizavit ex patre / Adalberto Trott(?) Matre Maria Bernatorin(?) / Levavit D. … Joannes Giller actualis Pos- / tæ Magister cum D. Conthorali sua Ag- / nete.",
   "cs": "Ignáce, narozeného téhož dne [14. září], pokřtil týž [kněz], z otce Vojtěcha Trotta (?) a matky Marie Bernatorinové (?). Kmotrem byl pan Jan Giller, úřadující poštmistr, se svou manželkou paní Anežkou."
+ },
+ "j_1729_chrast_teska_josef_grunt": {
+  "orig": "Grunt Bachowsky. Josef Teska. Leta Pánie 1729 dne 1. Aprilis, dosazen gest na […]",
+  "cs": "Bachovský grunt. Josef Teska. Léta Páně 1729, dne 1. dubna byl dosazen na […]."
+ },
+ "j_1797_chrast_teska_jan_grunt": {
+  "orig": "Zápis Jana Teski N. 1. Dnes níže psaného dne a Roku předstaupil před Auřad Wrchnostenský Wawržinecz Teska z Chrastu s geho Synem Janem […] Bratru Waczlawowi […] Bratru Jakubowi […] Sestře Maryaně (?) […] Barboře […] Wawržinecz Teska otec odstupugiczy.",
+  "cs": "Zápis Jana Tesky č. 1. Níže uvedeného dne se před vrchnostenský úřad dostavil Vavřinec Teska z Chrástu se svým synem Janem. […] Podíly bratra Václava, bratra Jakuba, sestry Mariany (?) a Barbory. […] Vavřinec Teska, odstupující otec."
+ },
+ "j_1805_chrast_teska_vaclav_grunt": {
+  "orig": "Zápis Waczlawa Tesky na Grunt Bachowský we wsy Chrastě pod Nro. […] 1. […] s Janem Teskau, tehdy […] poddaným we wsy Kaupy, panstwj Brzeznickeho […] a geho bratrem Waczlawem Teskau […] geho dwěma Bratrům Jakubowi, a Janowi […]",
+  "cs": "Zápis Václava Tesky na Bachovský grunt v Chrástu č. 1. […] Jedná se s Janem Teskou, tehdy poddaným z Koupě na březnickém panství, a jeho bratrem Václavem Teskou. […] Václavovým dvěma bratrům Jakubovi a Janovi […]."
+ },
+ "n_1771_chrast_teskova_barbora": {
+  "orig": "December | 3 | Wenceslaus […] | Barbara | Laurentius Teska rusticus uxor Catharina subditi Drahenicenses | Elisabetha […] rustica vidua Chrasti, Joannes Chalaupezky ex pago Namnicz (?) | Cath. | Chrast | 1.",
+  "cs": "Dne 3. prosince pokřtil Václav […] Barboru, dceru sedláka Vavřince Tesky a jeho manželky Kateřiny, poddaných drahenického panství. Kmotry byli Alžběta […], vdova v Chrástu, a Jan Chaloupecký ze vsi Namnice (?). Katolička, Chrást č. 1."
+ },
+ "n_1774_chrast_teskova_barbora": {
+  "orig": "Mensis December | […] | Idem | Barbara | Laurentius Teska, uxor Anna, subditi Drahenicenses | Joannes Chalaupezky (?) et Elisabetha uxor Antonii (?) […] | Cath. | Chrast | 1.",
+  "cs": "V prosinci týž kněz pokřtil Barboru, dceru Vavřince Tesky a jeho ženy Anny, poddaných drahenického panství. Kmotry byli Jan Chaloupecký (?) a Alžběta, manželka Antonína (?) […]. Katolička, Chrást č. 1."
+ },
+ "n_1776_chrast_teskova_katerina": {
+  "orig": "Mensis October 1776 | 25 | Josephus Schinka (?) | Catharina | Laurentius Teska rusticus, Anna uxor subditi Drahenicenses | Catharina […] et Jos. Chalaupezky (?) | Cath. | Chrast | 1.",
+  "cs": "Dne 25. října 1776 pokřtil Josef Schinka (?) Kateřinu, dceru sedláka Vavřince Tesky a jeho manželky Anny, poddaných drahenického panství. Kmotry byli Kateřina […] a Josef Chaloupecký (?). Katolička, Chrást č. 1."
+ },
+ "n_1779_chrast_teskova_anna": {
+  "orig": "Junius | 6 | Josephus Schinka ad S. Ignatium | Anna | Laurentius Teska, Anna Pernatkowa (?) | Magdalena Sch[…] vidua ex Chrast, Joannes Chalaupezki ex Namnicz (?) | Cathol. | Chrast | 1.",
+  "cs": "Dne 6. června u sv. Ignáce pokřtil Josef Schinka Annu, dceru Vavřince Tesky a Anny Pernátkové (?). Kmotry byli Magdalena Sch[…], vdova z Chrástu, a Jan Chaloupecký z Namnic (?). Katolička, Chrást č. 1."
+ },
+ "j_1780_horni_nerestce_hanzlik_simon_soupis": {
+  "orig": "[Dorf Nerestetz. Würthe mit Kindern.] 2 | 82 | Simon Hanzlyk | 28 (?) | Weib Mariana | 29 | Kind Mariana | 7 | Joseph | 5 | Veronica | 2 (?) | Anna | 1.",
+  "cs": "[Ves Nerestce. Hospodáři s dětmi.] V domě č. 2 je Šimon Hanzlík, 28 (?) let, žena Mariana, 29 let, děti Mariana, 7 let, Josef, 5 let, Veronika, 2 (?) roky, a Anna, 1 rok."
+ },
+ "j_1736_horni_nerestce_hanzlik_bartolomej_grunt": {
+  "orig": "Kauff des Bartelme Hanzlict. Alß die hinterbliebene Wittib Anna nach Tod Andreas Hanzlik ihren […] Grund nicht mehr länger […] hat dieselbe […] ihrem Ehelichen Sohn nach ged[achten] Andreas Hanzlik, nahmens Bartlme Hanzlik, ihren Hauß und Gut sambt […]",
+  "cs": "Koupě Bartoloměje Hanzlíka. Když vdova Anna po smrti Ondřeje Hanzlíka už nemohla dále […] svůj grunt, převedla […] na svého manželského syna se zmíněným Ondřejem Hanzlíkem, jménem Bartoloměj Hanzlík, svůj dům a hospodářství s […]."
+ },
+ "j_1770_horni_nerestce_hanzlik_simon_grunt": {
+  "orig": "Simon Hanzlyk. Nachdem als Bartlome Hanzlyk vor […] Jahren gestorben und ist völlig außgezahlt, wird dessen Sohn Simon erblich zugestellet […] [sn. 533:] der alten Wirthin Catharina […] deren Kindern Catharina, Mariana, Simon jetziger Wirth, Theresia, Barbara, Jacob […] der Mutter […].",
+  "cs": "Šimon Hanzlík. Poté, co Bartoloměj Hanzlík před […] lety zemřel a byl úplně vyplacen, se [grunt] dědičně předává jeho synu Šimonovi. […] Staré hospodyni Kateřině […] jejím dětem Kateřině, Marianě, nynějšímu hospodáři Šimonovi, Terezii, Barboře a Jakubovi. […] Matce […]."
+ },
+ "j_1790_horni_nerestce_cibrant_ondrej_mariana": {
+  "orig": "Andreas Cibrant den Hanzlik […] Leta Pánie 790 dne 8. Ržigna […] wdowy panj Maryany Hanzlykowy nynj ale wdany za Andrzege Cžibrantem w Nerestczych. Maryana Hanzlykowa nynj Cžibrantka […]",
+  "cs": "Ondřej Cibrant na Hanzlíkově gruntě. […] Dne 8. října 1790 […] vdova Mariana Hanzlíková, nyní provdaná za Ondřeje Cibranta v Nerestcích. Mariana Hanzlíková, nyní Cibrantová […]."
+ },
+ "j_1806_horni_nerestce_hanzlik_josef_grunt": {
+  "orig": "Joseph Hanzlik […] Leta Pánie 1806 […] [sn. 535:] Veroni Hanzlik […] der Mutter Mariana […] der Schwester Mariana […].",
+  "cs": "Josef Hanzlík […] léta Páně 1806 […] Veronice Hanzlíkové […] matce Marianě […] sestře Marianě […]."
+ },
+ "j_1827_horni_nerestce_hanzlik_simon_josefuv_syn": {
+  "orig": "Simon Hanzlik. […] Nize psaneho dne a roku mezy Josefem Hanzlikem, osedlym sedlakem z Nerestcz […] a geho wlastnjm synem Ssymonem Hanzlikem […]",
+  "cs": "Šimon Hanzlík. Níže uvedeného dne a roku mezi Josefem Hanzlíkem, usedlým sedlákem z Nerestců, a jeho vlastním synem Šimonem Hanzlíkem […]."
  }
 }

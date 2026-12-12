@@ -14031,7 +14031,7 @@
   "druh": "N",
   "datum": "21. 1. 1782",
   "nazev": "Křest Matěje Svobody, Chrást",
-  "shrnuti": "Křest Matěje, syna Václava Svobody a Magdaleny, uvádí kmotry Josefa Tesku a Vavřince Tesku, oba z Chrástu. Vavřinec je kandidátem na otce Jana Tesky z oddavek roku 1802.",
+  "shrnuti": "Křest Matěje, syna Václava Svobody a Magdaleny, uvádí kmotry Josefa Tesku a Vavřince Tesku, oba z Chrástu. Vavřince jako Janova otce potvrzuje gruntovní kniha z roku 1797.",
   "strana": "Tochovice 01, s. 63, sn. 35, druhý křest roku 1782",
   "svazek": "tochovice_01",
   "odkaz": "https://ebadatelna.soapraha.cz/d/10472/35",
@@ -14042,7 +14042,7 @@
   "druh": "N",
   "datum": "20. 8. 1783",
   "nazev": "Křest Václava Tesky, Chrást č. 1",
-  "shrnuti": "Václav je synem sedláka Vavřince Tesky a jeho manželky Anny rozené Škutkové (?) z Chrástu č. 1. Shoda jména sedláka, obce a domu podporuje ztotožnění Vavřince s otcem Jana, jenž se ženil roku 1802.",
+  "shrnuti": "Václav je synem sedláka Vavřince Tesky a jeho manželky Anny rozené Škutkové (?) z Chrástu č. 1. Vazbu této domácnosti k přímé linii dokládají převody gruntu mezi Vavřincem, synem Janem a Václavem.",
   "strana": "Tochovice 01, s. 70, sn. 39, poslední řádek vlevo",
   "svazek": "tochovice_01",
   "odkaz": "https://ebadatelna.soapraha.cz/d/10472/39",
@@ -14487,5 +14487,144 @@
   "svazek": "trnava_2419_n",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BCSM-3V?i=540",
   "pozn": "Datum je převzato z předchozího řádku, k němuž odkazuje Eadem. Jména Ignácových rodičů čtena předběžně. Dochovaný rejstřík na s. 45 indexuje v tomto případě kmotra."
+ },
+ {
+  "klic": "j_1729_chrast_teska_josef_grunt",
+  "druh": "J",
+  "datum": "1. 4. 1729",
+  "nazev": "Josef Teska na Bachovském gruntě v Chrástu",
+  "shrnuti": "Starší zápis opsaný v pozdějším svazku jmenuje Josefa Tesku jako hospodáře Bachovského gruntu, pozdějšího č. 1. Příbuzenský vztah k Vavřinci se tímto zápisem nedokládá.",
+  "strana": "OS Březnice 116, fol. 257r, sn. 232, začátek zápisu",
+  "svazek": "breznice_os_116",
+  "odkaz": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/F147A9B46BD511E4A0F87446A0B326F9/ba97939894a74b07bf5d03bc71c051ef",
+  "pozn": "Přepis genealogicky rozhodných pasáží. Hranaté závorky označují vypuštěné části zápisu."
+ },
+ {
+  "klic": "j_1797_chrast_teska_jan_grunt",
+  "druh": "J",
+  "datum": "1797",
+  "nazev": "Vavřinec Teska předává grunt v Chrástu č. 1 synu Janovi",
+  "shrnuti": "Vavřinec z Chrástu předává grunt č. 1 synu Janovi. Rozpis jmenuje bratry Václava a Jakuba a sestru Barboru. Další sestřino jméno se čte jako Mariana (?). Sňatek z roku 1802 a další převod spojují Jana s Koupí.",
+  "strana": "OS Březnice 116, fol. 259v–260r, sn. 235, levá strana a podpisy vpravo",
+  "svazek": "breznice_os_116",
+  "odkaz": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/F147A9B46BD511E4A0F87446A0B326F9/1a0d1d4378bd4bbc8b7ee9d9d0c7cfb0",
+  "pozn": "Přepis genealogicky rozhodných pasáží. Hranaté závorky označují vypuštěné části zápisu."
+ },
+ {
+  "klic": "j_1805_chrast_teska_vaclav_grunt",
+  "druh": "J",
+  "datum": "1805–1806",
+  "nazev": "Jan Teska z Koupě prodává chrástecký grunt bratrovi Václavovi",
+  "shrnuti": "Úvod jmenuje Jana Tesku jako poddaného v Koupi na březnickém panství a kupce Václava jako jeho bratra. Další text ukládá Václavovi vyrovnat podíly bratrům Jakubovi a Janovi. Pod smlouvou se společně uvádějí Václav jako kupující, Jan jako prodávající a Vavřinec jako otec.",
+  "strana": "OS Březnice 116, fol. 260v–261r, sn. 236, nadpis, úvod a body 2 a 7. Podpisy a potvrzení na sn. 237",
+  "svazek": "breznice_os_116",
+  "odkaz": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/F147A9B46BD511E4A0F87446A0B326F9/c566e03ba48d4100affb3391c9398406",
+  "pozn": "Přepis genealogicky rozhodných pasáží. Hranaté závorky označují vypuštěné části zápisu. Pokračování a podpisy: https://digi.soalitomerice.cz/digitalnibadatelna/permalink/F147A9B46BD511E4A0F87446A0B326F9/c1f99b4a1746467cb5936fb7ee0e8fd9"
+ },
+ {
+  "klic": "n_1771_chrast_teskova_barbora",
+  "druh": "N",
+  "datum": "3. 12. 1771",
+  "nazev": "Křest Barbory Teskové, Chrást č. 1",
+  "shrnuti": "Sedlák Vavřinec Teska a jeho žena Kateřina, poddaní k Drahenicím.",
+  "strana": "Bubovice 05a, s. 46, sn. 27",
+  "svazek": "bubovice_05a",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4333/27"
+ },
+ {
+  "klic": "n_1774_chrast_teskova_barbora",
+  "druh": "N",
+  "datum": "prosinec 1774",
+  "nazev": "Křest Barbory Teskové, Chrást č. 1",
+  "shrnuti": "Vavřinec Teska a jeho žena Anna, poddaní k Drahenicím. Jde o další křest stejného jména v témže domě. Číslice dne je vybledlá.",
+  "strana": "Bubovice 05a, s. 54, sn. 31",
+  "svazek": "bubovice_05a",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4333/31"
+ },
+ {
+  "klic": "n_1776_chrast_teskova_katerina",
+  "druh": "N",
+  "datum": "25. 10. 1776",
+  "nazev": "Křest Kateřiny Teskové, Chrást č. 1",
+  "shrnuti": "Sedlák Vavřinec Teska a jeho žena Anna, poddaní k Drahenicím.",
+  "strana": "Bubovice 05a, s. 62, sn. 35",
+  "svazek": "bubovice_05a",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4333/35"
+ },
+ {
+  "klic": "n_1779_chrast_teskova_anna",
+  "druh": "N",
+  "datum": "6. 6. 1779",
+  "nazev": "Křest Anny Teskové, Chrást č. 1",
+  "shrnuti": "Vavřinec Teska a Anna Pernátková (?). Rodné příjmení matky je předběžně čteno jako Pernátková a liší se od předběžného čtení Škutková ve křtech Václava roku 1783.",
+  "strana": "Bubovice 05a, s. 72, sn. 40",
+  "svazek": "bubovice_05a",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4333/40"
+ },
+ {
+  "klic": "j_1780_horni_nerestce_hanzlik_simon_soupis",
+  "druh": "J",
+  "datum": "1780",
+  "nazev": "Domácnost Šimona a Mariany Hanzlíkových v Horních Nerestcích č. 2",
+  "shrnuti": "Soupis poddaných v č. 2 uvádí Šimona Hanzlíka, manželku Marianu a děti Marianu, Josefa, Veroniku a Annu. Při křtu Václava v srpnu 1781 se shodují oba rodiče, ves i číslo domu.",
+  "strana": "Velkostatek Orlík, inv. č. 320, sign. V AU 1/41, sn. 28, s. 47 (868), předposlední domácnost na pravé straně",
+  "svazek": "orlik_soupis_1780",
+  "odkaz": "https://digi.ceskearchivy.cz/53447/28",
+  "pozn": "Ke snímku je přímý odkaz do DigiArchivu SOA Třeboň, výřez v repozitáři nezveřejňujeme podle podmínek portálu."
+ },
+ {
+  "klic": "j_1736_horni_nerestce_hanzlik_bartolomej_grunt",
+  "druh": "J",
+  "datum": "nejpozději 1736",
+  "nazev": "Anna předává v Nerestcích grunt synu Bartoloměji Hanzlíkovi",
+  "shrnuti": "Anna, vdova po Ondřejovi Hanzlíkovi, předala dům a hospodářství jejich manželskému synovi Bartoloměji. Předchozí list vede držbu Ondřeje na fol. 82. Bartolomějovy splátky jsou zapsané od roku 1736.",
+  "strana": "OS Mirovice 116, sn. 531, rub a pokračování fol. 82, pravá strana, pokračování účetnictví na sn. 532 vlevo",
+  "svazek": "orlik_os_mirovice_116",
+  "odkaz": "https://digi.ceskearchivy.cz/721225/531",
+  "pozn": "Odkaz na snímek v DigiArchivu SOA Třeboň. Výřez se kvůli podmínkám portálu nezveřejňuje. Přepis genealogicky rozhodných pasáží. Pokračování: https://digi.ceskearchivy.cz/721225/532"
+ },
+ {
+  "klic": "j_1770_horni_nerestce_hanzlik_simon_grunt",
+  "druh": "J",
+  "datum": "kolem 1770",
+  "nazev": "Šimon Hanzlík dědí nerestecký grunt po otci Bartoloměji",
+  "shrnuti": "Kniha po smrti Bartoloměje uvádí dědičné předání jeho synu Šimonovi. Navazující rozpis uvádí starou hospodyni Kateřinu, její děti a výměnek pro matku. Mezi dětmi jsou Kateřina, Mariana, hospodář Šimon, Terezie, Barbora a Jakub.",
+  "strana": "OS Mirovice 116, sn. 532, sn. 532 dole vpravo, pokračování a výměnek na sn. 533 vlevo",
+  "svazek": "orlik_os_mirovice_116",
+  "odkaz": "https://digi.ceskearchivy.cz/721225/532",
+  "pozn": "Odkaz na snímek v DigiArchivu SOA Třeboň. Výřez se kvůli podmínkám portálu nezveřejňuje. Přepis genealogicky rozhodných pasáží. Pokračování: https://digi.ceskearchivy.cz/721225/533"
+ },
+ {
+  "klic": "j_1790_horni_nerestce_cibrant_ondrej_mariana",
+  "druh": "J",
+  "datum": "8. 10. 1790",
+  "nazev": "Ondřej Cibrant a vdova Mariana Hanzlíková v Nerestcích",
+  "shrnuti": "Po Šimonových splátkách následuje smlouva z roku 1790. Vdova Mariana Hanzlíková je v ní psána jako znovu provdaná za Ondřeje Cibranta. Totožnost s Marianou ze soupisu z roku 1780 podpírá držba a následné Josefovo vyrovnání s matkou Marianou.",
+  "strana": "OS Mirovice 116, sn. 533, vpravo dole, pokračování na sn. 534 vlevo",
+  "svazek": "orlik_os_mirovice_116",
+  "odkaz": "https://digi.ceskearchivy.cz/721225/533",
+  "pozn": "Odkaz na snímek v DigiArchivu SOA Třeboň. Výřez se kvůli podmínkám portálu nezveřejňuje. Přepis genealogicky rozhodných pasáží. Pokračování: https://digi.ceskearchivy.cz/721225/534"
+ },
+ {
+  "klic": "j_1806_horni_nerestce_hanzlik_josef_grunt",
+  "druh": "J",
+  "datum": "1806, vyúčtování 1811–1820",
+  "nazev": "Josef Hanzlík přebírá rodinný grunt v Nerestcích",
+  "shrnuti": "Po Ondřeji Cibrantovi následuje kupní zápis Josefa Hanzlíka. Vyúčtování výslovně jmenuje Josefovu matku Marianu a sestru Marianu a uvádí i Václava a Veroniku Hanzlíkovy. Spojení se soupisem je založeno na hospodářství a shodě několika jmen a vztahů.",
+  "strana": "OS Mirovice 116, sn. 534, vpravo, pokračování na sn. 535",
+  "svazek": "orlik_os_mirovice_116",
+  "odkaz": "https://digi.ceskearchivy.cz/721225/534",
+  "pozn": "Odkaz na snímek v DigiArchivu SOA Třeboň. Výřez se kvůli podmínkám portálu nezveřejňuje. Přepis genealogicky rozhodných pasáží. Pokračování: https://digi.ceskearchivy.cz/721225/535"
+ },
+ {
+  "klic": "j_1827_horni_nerestce_hanzlik_simon_josefuv_syn",
+  "druh": "J",
+  "datum": "1827",
+  "nazev": "Josef Hanzlík předává grunt synu Šimonovi",
+  "shrnuti": "Nová smlouva v pokračování předávek jmenuje Josefa Hanzlíka, osedlého sedláka z Nerestců, a jeho vlastního syna Šimona.",
+  "strana": "OS Mirovice 116, sn. 536, vlevo nahoře, pokračování na sn. 536–537",
+  "svazek": "orlik_os_mirovice_116",
+  "odkaz": "https://digi.ceskearchivy.cz/721225/536",
+  "pozn": "Odkaz na snímek v DigiArchivu SOA Třeboň. Výřez se kvůli podmínkám portálu nezveřejňuje. Přepis genealogicky rozhodných pasáží."
  }
 ]

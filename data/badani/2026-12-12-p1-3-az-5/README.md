@@ -38,3 +38,10 @@ Toto kolo nepřineslo nového předka. Zužuje ale pole: slezské stavovské plu
 1. **Op I 97 a opavské křty 1606–1618** přečíst, až ZA Opava blokaci zruší (zkusit znovu později z Honzova prohlížeče).
 2. **Gallasova kartotéka** SOkA Děčín, inv. 1397, kart. 391: zjistit, zda je online (eBadatelna SOA Litoměřice).
 3. **DBBTI** (Documenta Bohemica Bellum Tricennale Illustrantia), svazky V–VII, rejstříky jmen na Geller/Giller/Keller.
+
+## Doplněk (12. 12. večer): Kunčice a DBBTI
+
+- **Kunčické knihy 1603–1650** přečetla už dřívější kola (deník č. 1040: kunčický oddíl berounské knihy smluv DGS 007253594 sn. 407–443 celý, gruntovní kniha DGS 7253013 zápisy 1637–1650 celé). Christoph tam před 16. 3. 1646 není.
+- **Kunčice, sirotčí registra, DGS 7253613, sn. 143–278:** sondy sn. 143, 144, 200 a 260 ukazují zápisy z let 1770–1790 (sn. 144: „Anno 1772“). Pro předky Christopha tento úsek nemá význam. Souvisle nečten.
+- **DBBTI I–VII** (Documenta Bohemica Bellum Tricennale Illustrantia, MZK Kramerius, plnotextový index): Giller, Gillern, Güller, Gieller, Geller, Gellern ani Tschammer se nevyskytují. „Keller“ je jednou ve sv. I na s. 122 (uuid:35932e7a-9632-4736-a4c7-030b62a4bf6a). Text je přístupný jen po přihlášení (DNNT), proto zatím nečten.
+- **Gallasova kartotéka** (SOkA Děčín, inv. 1397, kart. 391) online není.

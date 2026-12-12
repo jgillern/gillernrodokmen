@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3306
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3307
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -48,6 +48,8 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 Další drobnosti z čtení: červen 1752 pohřeb manželky zahradníka „bey Ihr. Gn. Herrn von Rohrscheidt“ (s. 493), tedy rodina tehdy v Trachenbergu bydlela; jiné šlechtické pohřby (kaplan 1752, kníže Hatzfeld 1753, arcikněz 1758) se Gillerů netýkají.
 
 **Hodnocení:** Maria Apollonia (* 1691) zůstává „pravděpodobně“ dcerou Friedricha Wilhelma I., odhad beze změny pod 90 %; do stromu nepřesunuta. **Co by rozhodlo:** její pohřeb po X/1761 s věkem – je ve druhém filmování Trachenbergu (DGS 8019623, 8019624, 8017097), které je online zamčené. Jiné online cesty: pozůstalostní nebo poručenské spisy Rohrscheidtů v katalogu AP Wrocław (fond Hatzfeld-Trachenberg), případně vdovská penze v knížecích účtech.
+
+**Katalog archivu ve Vratislavi (č. 3307).** Hledáno „Rohrscheidt“, „Rohrscheydt“, „Giller“, „Gillern“ a „Trachenberg Forstamt“. Pozůstalostní ani poručenské spisy Rohrscheidtů z 18. století v katalogu nejsou. Jediná starší stopa: inkolát pro Ludwiga von Rohrscheicht z roku 1729 (AP Wrocław 82/163/0/-/156, bez skenů). Nová, zatím nezařazená položka: „Giller, Handschriftliche Hirschberg'sche Chronik“ 1730–1781 (AP Wrocław 83/3/0/28/3598, bez skenů).
 
 ## P3-3 Oswald, Moritz a Thekla (Lehnice)
 

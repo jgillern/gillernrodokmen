@@ -25,6 +25,14 @@ Podobná jména, která se ukázala jako cizí lidé (zvětšený řádek):
 - sn. 119, č. 100: Philip Koller, 37 let, z Říše.
 - sn. 184, č. 113: Friedrich Stiller (?), 19½ roku, Ulm (Přední Rakousy).
 
+## Přehlídka 1780 (sn. 223 a dál), přečtený začátek
+
+- sn. 223: titul „Muster Lista 1st Grenadier Compagnie … Musterplatz Arnau … May 1780“.
+- sn. 224–234: 1. granátnická setnina, č. 1 až asi 110 – **bez Gillera** (mj. Georg Mannel, Joseph Weismann, Carl Gerauer, Joseph Wolff, Georg Götz).
+- sn. 235: přírůstky a úbytky 1779–1780 (převelení, nováčci) – bez Gillera; jména jen při malém rozlišení prohlížeče, čtení místy nejisté.
+- sn. 236–249: podpisy, prázdné listy a další setnina; sn. 250 titul další granátnické setniny (květen 1780).
+- Jedna setnina 1780 zabírá asi 26 snímků, takže sn. 250–843 je zhruba 23 dalších setnin nebo ročníků. Muži z roku 1779 se v nich z velké části opakují; pro Josefa jsou nové jen přírůstky („Zuwachs“) na konci každé setniny.
+
 ## Co zbývá (tentýž film, nepřečteno)
 
 - sn. 217–219: „Muster Tabella … Juny 1780“ a souhrnné tabulky (bez jmen).

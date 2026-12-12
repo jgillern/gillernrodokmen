@@ -15460,5 +15460,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "n_1748_trnava_giller_jan_nepomuk": {
+  "boxes": [
+   [
+    0.012,
+    0.1,
+    0.985,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "Trnava, křty 1748, inv. 2418, sn. 569 vlevo, s. 775"
+ },
+ "n_1771_trnava_giller_jan_nepomuk_rafael": {
+  "boxes": [
+   [
+    0.012,
+    0.39,
+    0.98,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": "Trnava, křty 1771, inv. 2419, sn. 531 vpravo, s. 730"
+ },
+ "n_1771_trnava_trott_ignac_kmotr_giller": {
+  "boxes": [
+   [
+    0.012,
+    0.53,
+    0.985,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Trnava, křty 1771, inv. 2419, sn. 541 vlevo, s. 739"
  }
 }

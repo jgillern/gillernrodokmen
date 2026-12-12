@@ -9130,30 +9130,42 @@
       "fakta": [
         "Dne 2. 5. 1740 (Hoffinanz 1184, fol. 278r) mu bylo jako poštmistrovi v Grammetschen(?) spolu s poštmistry ve Slavonicích a Deutsch-Altenburgu prodlouženo propachtování listovného; 19. 8. 1745 (Hoffinanz 1205, fol. 419r) obdržel jako poštmistr v Trnavě („zu Tyrnau Severin Giller“) 232 zl. 27 kr. za koně a lidi postavené roku 1742 při pohybu pruského vojska k Uhrám. V letech 1748–1749 žádala jeho ovdovělá manželka Anna Gertraud Gillerin o dědičné ponechání trnavské poštovní stanice (Hoffinanz 1215 fol. 315v, 1218 str. 157, 1222 str. 149).",
         "12. 6. 1748 podala přes c. k. poštovní ředitelství žádost k dvorské komoře (Hoffinanz) jako „verwittibte Postmeisterin zu Tyrnau“ (ovdovělá poštmistrová v Trnavě), aby jí a jejím potomkům zůstala tamní poštovní stanice",
-        "časově i místně navazuje na poštmistra Severina von Gillern (doložen 1740–1745/46, Trnava?; krok T6-1); vazba na přímou linii zatím nezjištěna"
+        "časově i místně navazuje na poštmistra Severina von Gillern (doložen 1740–1745/46, Trnava?; krok T6-1); vazba na přímou linii zatím nezjištěna",
+        "V Trnavě byl 30. 3. 1748 pokřtěn jejich syn Jan Nepomuk František Karel (?) Severin Giller. Matrika jmenuje otce Severina Eusebia a matku Annu Gertrudu a uvádí narození v Trnavě.",
+        "Soudní katalog rodu Erdödy označuje vdovu po trnavském poštmistrovi Severinovi v roce 1748 jako Gertrudis Jilg. Originál spisu čeká na ověření."
       ],
       "zdroje": [
         {
           "nazev": "ÖStA (FHKA), Hoffinanz Expedit 1748, kniha 1215, fol. 315v, sn. 258 (Hungaricana)",
           "odkaz": "https://library.hungaricana.hu/en/view/FHKA_HF_1215_1748E_prot/?pg=257&layout=s"
+        },
+        {
+          "nazev": "Trnava, křty 1748, inv. 2418, sn. 569 vlevo, s. 775",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BZNN-7?i=568"
+        },
+        {
+          "nazev": "ÖStA, HHStA, Familienarchiv Erdödy, Bücher 84, soudní věc vdovy Gertrudis Jilg, 1748",
+          "odkaz": "https://archivinformationsystem.at/archivplansuche.aspx?ID=4362787"
         }
       ],
       "zaznamy": [
         "j_1745_hf_severin_giller_trnava",
         "j_1740_hf_severin_gillern_postmeister",
-        "j_1748_hf_anna_gertraud_gillerin_trnava"
+        "j_1748_hf_anna_gertraud_gillerin_trnava",
+        "n_1748_trnava_giller_jan_nepomuk"
       ]
     },
     "jan_gillerove_trnava_1773": {
-      "jmeno": "Jan Giller a syn Jan (Trnava)",
+      "jmeno": "Poštmistr Jan Giller a syn Jan Nepomuk Rafael (Trnava)",
       "krest": "Joannes",
-      "roky": "otec doložen 1770–1773, syn asi 1771–1773",
+      "roky": "otec pravděpodobně * 1748, doložen 1770–1773; syn 1771–1773",
       "stav": "doc",
-      "vazba": "nezařazeno – trnavská domácnost Gillerových, doložená v letech 1770–1773",
+      "vazba": "trnavští Gillerové, pravděpodobně potomci poštmistra Severina. Vazba na přímou linii zůstává otevřená.",
       "fakta": [
-        "V Trnavě byl 25. 1. 1773 zapsán mezi zemřelé Jan Giller ve věku 1½ roku. Byl synem pana Jana Gillera, poštmistra.",
-        "Matka není v pohřebním zápisu uvedena. Vazba na trnavského poštmistra Severina, Maximiliána a Johannu zůstává otevřená.",
-        "V listopadu 1770 se v Trnavě oženil mládenec Jan Giller, v matrice označený jako poštmistr, s pannou Anežkou. Stejné jméno, místo a označení otce při pohřbu v roce 1773 podporují jeho ztotožnění. Mateřství Anežky zatím čeká na ověření křtem."
+        "V listopadu 1770 se v Trnavě oženil mládenec Jan Giller, v matrice označený jako poštmistr, s pannou Anežkou. Křest jejich syna umožnil číst její příjmení jako Matyijkovics (?).",
+        "5. 7. 1771 byl pokřtěn jejich syn Jan Nepomuk Rafael Giller. Věk při úmrtí stejnojmenného syna poštmistra 25. 1. 1773 odpovídá tomuto křtu.",
+        "14. 9. 1771 byl v Trnavě Jan úřadujícím poštmistrem a s manželkou Anežkou kmotřili Ignácovi.",
+        "[Úsudek] Trnavský ženich z roku 1770 velmi pravděpodobně odpovídá Janu Nepomuku, který byl v témže městě roku 1748 pokřtěn jako syn poštmistra Severina Eusebia a Anny Gertrudy. Oddací zápis neuvádí ženichovy rodiče. Příbuznost s hlavní linií zůstává otevřená."
       ],
       "zdroje": [
         {
@@ -9167,11 +9179,26 @@
         {
           "nazev": "ŠA Bratislava, Trnava O inv. 2434, sn. 283, s. 345",
           "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BZ98-G?i=282"
+        },
+        {
+          "nazev": "Trnava, křty 1748, inv. 2418, sn. 569 vlevo, s. 775",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BZNN-7?i=568"
+        },
+        {
+          "nazev": "Trnava, křty 1771, inv. 2419, sn. 531 vpravo, s. 730",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BCSM-CG?i=530"
+        },
+        {
+          "nazev": "Trnava, křty 1771, inv. 2419, sn. 541 vlevo, s. 739",
+          "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BCSM-3V?i=540"
         }
       ],
       "zaznamy": [
         "z_1773_trnava_giller_jan",
-        "o_1770_trnava_giller_jan"
+        "o_1770_trnava_giller_jan",
+        "n_1748_trnava_giller_jan_nepomuk",
+        "n_1771_trnava_giller_jan_nepomuk_rafael",
+        "n_1771_trnava_trott_ignac_kmotr_giller"
       ]
     },
     "veit_giller_1635": {
@@ -13496,9 +13523,9 @@
             "profil": "anna_gertraud_gillerin_trnava"
           },
           {
-            "jmeno": "Jan Giller a syn Jan (Trnava)",
+            "jmeno": "Poštmistr Jan Giller a syn Jan Nepomuk Rafael (Trnava)",
             "stav": "doc",
-            "roky": "otec doložen 1770–1773, syn asi 1771–1773",
+            "roky": "otec pravděpodobně * 1748, doložen 1770–1773; syn 1771–1773",
             "profil": "jan_gillerove_trnava_1773"
           },
           {

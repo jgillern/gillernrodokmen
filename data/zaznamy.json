@@ -14075,7 +14075,7 @@
   "druh": "O",
   "datum": "21. (?) 11. 1770",
   "nazev": "Poštmistr Jan Giller a Anežka, oddavky v Trnavě",
-  "shrnuti": "V listopadu 1770 byl v Trnavě oddán mládenec Jan Giller, označený „Postæ Mag.“ (poštmistr), s pannou Anežkou. Přesné čtení dne a příjmení nevěsty je nejisté. Shodné jméno, místo a poštovní funkce podporují totožnost s otcem Jana zemřelého roku 1773. Rodiče ženicha tento zápis neuvádí.",
+  "shrnuti": "V listopadu 1770 byl v Trnavě oddán mládenec Jan Giller, označený „Postæ Mag.“ (poštmistr), s pannou Anežkou. Přesné čtení dne je nejisté. Anežčino příjmení lze podle křtu syna roku 1771 číst Matyijkovics (?). Shodné jméno, místo a poštovní funkce podporují totožnost s otcem Jana zemřelého roku 1773. Rodiče ženicha tento zápis neuvádí.",
   "strana": "Trnava inv. 2434, sn. 283 vpravo, s. 345, třetí zápis. Rejstřík inv. 2450, s. 71, sn. 87 ve společné obrazové řadě.",
   "svazek": "trnava_2434_o",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BZ98-G?i=282",
@@ -14454,5 +14454,38 @@
   "svazek": "slub_dresden_adressbuch_1913",
   "odkaz": "https://digital.slub-dresden.de/id20137067Z/873",
   "pozn": "Obraz adresáře. Adresa může určit obvod pro civilní doklady."
+ },
+ {
+  "klic": "n_1748_trnava_giller_jan_nepomuk",
+  "druh": "N",
+  "datum": "30. 3. 1748",
+  "nazev": "Jan Nepomuk Giller, křest syna Severina Eusebia a Anny Gertrudy v Trnavě",
+  "shrnuti": "V Trnavě byl 30. března 1748 pokřtěn Jan Nepomuk František Karel (?) Severin, syn Severina Eusebia Gillera a Anny Gertrudy. Narodil se v Trnavě. Kmotrem byl zřejmě trnavský radní Jan s manželkou Annou Terezií. [Úsudek] Křtěný je velmi pravděpodobně poštmistr Jan Giller z trnavských zápisů 1770 a 1771.",
+  "strana": "Inv. 2418, sn. 569 vlevo, s. 775, mezi zápisy Josefa a dalšího Jana před nadpisem Aprilis 1748. Souběžně sn. 570.",
+  "svazek": "trnava_2418_n",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BZNN-7?i=568",
+  "pozn": "Zapsáno datum křtu. Otcovo povolání ani přesné datum narození dítěte přepis nepřidává. Závěr o pozdějším poštmistrovi stojí na souběhu nezávislých zápisů."
+ },
+ {
+  "klic": "n_1771_trnava_giller_jan_nepomuk_rafael",
+  "druh": "N",
+  "datum": "5. 7. 1771",
+  "nazev": "Jan Nepomuk Rafael Giller, křest syna Jana Gillera a Anežky Matyijkovicsové (?)",
+  "shrnuti": "V Trnavě byl 5. července 1771 pokřtěn Jan Nepomuk Rafael, syn Jana Gillera a Anežky Matyijkovicsové (?). Kmotři Rafael a Juliana nesou urozené tituly. Věk při úmrtí v lednu 1773 odpovídá tomuto křtu.",
+  "strana": "Inv. 2419, sn. 531 vpravo, s. 730, poslední zápis. Den převzat z předchozího zápisu 5. 7. 1771.",
+  "svazek": "trnava_2419_n",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BCSM-CG?i=530",
+  "pozn": "Původní jméno Josef v kolonce otce je škrtnuté a v konečném znění je Joanne Giller. Rodné příjmení matky potvrzené v podobě Matyijkovics (?), elektronický index má Matyejkovics. Kmotrové v úplnosti zatím nepřečteni."
+ },
+ {
+  "klic": "n_1771_trnava_trott_ignac_kmotr_giller",
+  "druh": "N",
+  "datum": "14. 9. 1771",
+  "nazev": "Křest Ignáce, kmotry poštmistr Jan Giller a jeho manželka Anežka",
+  "shrnuti": "Jan Giller je jako kmotr Ignáce označen „actualis Postæ Magister“, úřadující poštmistr. Kmotrou je jeho manželka Anežka. Zápis potvrzuje manželství i funkci v září 1771 a doplňuje trnavské oddavky a křest vlastního syna.",
+  "strana": "Inv. 2419, sn. 541 vlevo, s. 739, druhý zápis. Opakovaný záběr sn. 542.",
+  "svazek": "trnava_2419_n",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:939F-BCSM-3V?i=540",
+  "pozn": "Datum je převzato z předchozího řádku, k němuž odkazuje Eadem. Jména Ignácových rodičů čtena předběžně. Dochovaný rejstřík na s. 45 indexuje v tomto případě kmotra."
  }
 ]

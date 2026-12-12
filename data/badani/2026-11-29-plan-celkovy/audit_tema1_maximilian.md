@@ -997,3 +997,13 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - T1-49 a T1-7: Wernher R 551 a IV F 113 b mají jméno statku bez vlastníka, daňová edice ukazuje jinou šanci. Ignatz Gilner v Jarischau bez propojení, v Nise přibyl katalog knihy Friedrichstadt a Graberův urbář Neuland 1786.
 - T1-50: Ve věcném indexu 000028/00 přečteny hesla k odříkacím listinám žen, kart. 16–19, elench I s. 105–181, a k penzím, kart. 39–41, elench II s. 117–156. Samostatná příloha původních elenchů mezi online pomůckami nenalezena.
 - T1-52: Trnavský úmrtní rejstřík inv. 2450, DGS 004630101, G s. 12–13, mezera před 1748 a původní pohřební doklad syna Jana Gillera z 25. 1. 1773. Oddavky 1770 potvrzují, že Jan byl poštmistr. Nový katalogový cíl Post-Hofkommissions-Akten (1750–1771). Rejstříková podoba místa u Severina v Hoffinanz 1185 dovoluje prověřit Hrnčiarovce.
+
+### Doplněk 12. 12. 2026 (č. 3029–3044)
+
+- **T1-52:** dva trnavské křty 1748 a 1771 a kmotrovství 1771 dokládají dvě domácnosti. Pravděpodobnou Janovu totožnost ověřit předáním pošty. ÖStA Erdödy Bücher 84 dává podobu Gertrudis Jilg v katalogu. Přesun stanice Gerencsér → Trnava doložen edicí dekretu z roku 1730.
+
+- **T1-45, T1-49:** Trnava ověřila oddavky Turanszky 1743 a otce Karla Trawniczka 1781. D 413, pravá řada s. 272, 280, 284–286, bez Gillernů v čitelných záznamech. Rod Rava nově v obrazu 1747.
+
+- **T1-50, T1-53:** NAD 137, mladší Kouřimsko nejdříve 1809. Karl Peche dohledán v kolínské státní správě i roku 1800. Lovecká agenda s kontrolními zaměstnanci doplňuje předávací a účetní prameny.
+
+[Výsledek kola](../2026-12-12-trnava-krty-a-gertruda-jilg/README.md)

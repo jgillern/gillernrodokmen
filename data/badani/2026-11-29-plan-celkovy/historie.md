@@ -1,8 +1,10 @@
+## Původ Christopha 12. 12. 2026 · Moreno, Leskovec a Lehnice
 
-
-
-
-
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T2-31 | Srovnat kmotry Eyserových a Brauserových | 2 | otevřená | velký | ZA Opava, FamilySearch, SBC | ChatGPT | Hotovo č. 2718–2720. Nové přepisy z let 1649 a 1650, Brauser jako kandidát pro sládka a stará signatura pivního urbáře. [Výsledek](../2026-12-12-christoph-moreno-leskovec-lehnice/README.md) |
+| T2-35 | Určit jméno a jednotku de Morena | 2 | otevřená | velký | Google Books, ÖStA | ChatGPT | Hotovo č. 2713–2717. Michael Moreno a návaznost jednotky jsou na obraze Wredeho tisku. Ověření Gallera zůstává otevřené. [Výsledek](../2026-12-12-christoph-moreno-leskovec-lehnice/README.md) |
+| T2-37 | Určit nejstarší svazek a otevřít městskou alternativu | 2 | otevřená | střední | Lehnice, FamilySearch | ChatGPT | Hotovo č. 2721, 2723–2726. Lehnický výtah uvádí dva Gillery u domu 218 roku 1605. [Výsledek](../2026-12-12-christoph-moreno-leskovec-lehnice/README.md) |
 
 ## T6, Eisemost, Lindenau a Radomsko 12. 12. 2026
 

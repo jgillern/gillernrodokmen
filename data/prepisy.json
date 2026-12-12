@@ -4420,8 +4420,8 @@
   "cs": "Léta 1658 … Jiří Giller, koželuh."
  },
  "n_1639_neumarkt_galler_ferdinandus": {
-  "orig": "27 Marty. / Pr. Michael galler Capiten (?) Leÿten[ant] (?) / Inf. Ferdinandus. / T. H. Ferdinand … Hauptm[ann] (?) / H. Fridrich Krauße (?) Senator / Fr. Martha Fÿschin (?).",
-  "cs": "Dne 27. března. Otec Michael Galler, snad kapitán-poručík. Dítě Ferdinand. Kmotři pan Ferdinand s nejistě čitelným příjmením, zřejmě hejtman, pan Bedřich Krause (?), radní, a paní Marta Fischová (?)."
+  "orig": "27 Marty. / Pr. Michael galler Capiten (?) Leÿten[ant] (?) / Inf. Ferdinandus. / T. H. Ferdinand[us?] Sadler (?) Hauptm[ann] (?) / H. Fridrich Krauße (?) Senator / Fr. Martha Fÿschin (?).",
+  "cs": "Dne 27. března. Otec Michael Galler, snad kapitán-poručík. Dítě Ferdinand. Kmotři pan Ferdinand Sadler (?), zřejmě hejtman, pan Bedřich Krause (?), radní, a paní Marta Fischová (?)."
  },
  "n_1781_horni_nerestce_hanzlik_vaclav": {
   "orig": "[Augustus, 21 podle rejstříku.] P. Mathias Blahota Capell. — Wenceslaus. — Simon Hanz:lik rusticus, Mariana M[ater]. Subditi Dominio Worlicensi. — Levans Paulus … rusticus in Rakowiz, Adalbertus Schebek (?), Magdalena … — Cath. — Ex Worlicensibus Neresstecz, 2.",
@@ -4454,5 +4454,21 @@
  "j_1793_koschpendorf_hundt_prodej": {
   "orig": "Hr. Baron v. Hundt auf Schützendorf, Koschpendorf im Grottkauschen, an den Hrn. v. Dobschütz, gewesenen Besitzer von Goldschmieden und Siebischau […]",
   "cs": "Pan baron von Hundt ze Schützendorfu [prodal] Koschpendorf v kraji Grottkau panu von Döbschützovi, někdejšímu držiteli Goldschmieden a Siebischau […]"
+ },
+ "n_1649_leskovec_eyser_dorothea": {
+  "orig": "Anno 1649 hatt laßen tauffen Matheus Eÿser (?) / Uxor Marina Filia Dorothea Compatres Tobias Förster / Catharine Bartschin.",
+  "cs": "Roku 1649 dal Matheus Eyser (?) s manželkou Marinou pokřtít dceru Dorotheu. Kmotři Tobias Förster a Catharina Bartschová."
+ },
+ "n_1650_leskovec_eyser_marina": {
+  "orig": "Anno 1650 den 22 July Martin Eÿser (?) / Uxor Dorothea Filia Marina, Compatres, Hanß / Frantz, Tobias Förster, die Val Hanslin (?), / Christofft (?) Bartschin.",
+  "cs": "Dne 22. července 1650. Martin Eyser (?) a jeho manželka Dorothea, dcera Marina. Kmotři Hans Frantz, Tobias Förster, žena s nejistě čitelným označením a paní Christopha Bartsche."
+ },
+ "n_1651_leskovec_bartsch_lorentz_kmotr": {
+  "orig": "Den 31 Octobris ist getaufft worden Andreas / Brauser Uxor Anna Filius Andreas Compa- / tres, Hanß Frantz, Stephahn Heintz (?), Paulsin (?), / Lorentz Bartsch, Christofft Bartschin.",
+  "cs": "Dne 31. října byl pokřtěn Andreas, syn Andrease Brausera a Anny. Kmotři Hans Frantz, Stephan Heintz (?), Paulsová (?), Lorentz Bartsch a paní Christopha Bartsche."
+ },
+ "j_1605_lehnice_giller_blasius_friedrich": {
+  "orig": "Gi(e)ller, Blasius […] ders. 218 (05) […] Friedrich 218 (05).",
+  "cs": "V hesle Gi(e)ller jsou pro rok 1605 u domu 218 zapsáni Blasius a Friedrich."
  }
 }

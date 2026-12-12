@@ -11958,11 +11958,11 @@
   "druh": "N",
   "datum": "27. 3. 1639",
   "nazev": "Středa Slezská · Křest Ferdinanda Gallera",
-  "shrnuti": "Ferdinandus, syn Michaela Gallera, byl pokřtěn ve Středě Slezské. Titul otce zní nejspíš „Capiten (?) Leÿten[ant] (?)“, kapitán-poručík. Mezi kmotry jsou Ferdinand s nejistě čitelným příjmením, radní Fridrich Krauße (?) a Martha Fÿschin (?).",
+  "shrnuti": "Ferdinandus, syn Michaela Gallera, byl pokřtěn ve Středě Slezské. Titul otce zní nejspíš „Capiten (?) Leÿten[ant] (?)“, kapitán-poručík. Kmotři jsou Ferdinand Sadler (?), patrně hejtman, radní Fridrich Krauße (?) a Martha Fÿschin (?).",
   "strana": "AS 1983, DGS 007993584, sn. 39/283, s. 243 vpravo, č. 20",
   "svazek": "fs_neumarkt_kat_n_1612_1642",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RTH",
-  "pozn": "Příjmení Galler je v obraze čitelné. Čtení hodnosti, jména prvního kmotra a dvou dalších příjmení má výhradu. Zápis neuvádí pluk ani příbuzenskou vazbu ke kunčickému Christophovi. Výřez je pořízen ze zvětšeného veřejně přístupného snímku."
+  "pozn": "Příjmení Galler je v obraze čitelné. Čtení Sadler (?) je pracovní. Zápis neuvádí pluk ani příbuzenskou vazbu ke kunčickému Christophovi. Výřez je pořízen ze zvětšeného veřejně přístupného snímku."
  },
  {
   "klic": "n_1781_horni_nerestce_hanzlik_vaclav",
@@ -12051,5 +12051,49 @@
   "svazek": "tisk_provinzialblaetter_1793_03",
   "odkaz": "https://sbc.org.pl/Content/3293/PDF/i4002-1793-03-0001.pdf#page=77",
   "pozn": "V tomto kole ověřeno v textové vrstvě digitalizátu. Přímý obraz k výřezu se na tomto portálu nepodařilo načíst. Křestní jméno prodávajícího a rodinné vztahy oznámení neuvádí."
+ },
+ {
+  "klic": "n_1649_leskovec_eyser_dorothea",
+  "druh": "N",
+  "datum": "1649",
+  "nazev": "Leskovec · Dorothea Eyserová, kmotry Tobias Förster a Catharina Bartschová",
+  "shrnuti": "Dorothea je dcera Matheuse Eysera (?) a Mariny. V zápisu jsou Tobias Förster a Catharine Bartschin. Förster byl také kmotrem u Martina Eysera (?) a Dorothey roku 1650.",
+  "strana": "s. 28, DGS 005396992, sn. 13 vlevo",
+  "svazek": "leskovec_br_vi_2_548",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9MM-K?i=12",
+  "pozn": "V položce není den. Příbuzenský vztah k Martinovi Eyserovi (?) ani k Susanně Bartschové není v zápisu uveden."
+ },
+ {
+  "klic": "n_1650_leskovec_eyser_marina",
+  "druh": "N",
+  "datum": "22. 7. 1650",
+  "nazev": "Leskovec · Marina Eyserová, kmotry Hans Frantz, Tobias Förster a paní Bartschová",
+  "shrnuti": "Marina je dcera Martina Eysera (?) a Dorothey. Mezi kmotry jsou Hans Frantz, Tobias Förster a žena označená jménem Christopha Bartsche.",
+  "strana": "s. 28, DGS 005396992, sn. 13 vlevo",
+  "svazek": "leskovec_br_vi_2_548",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y9MM-K?i=12",
+  "pozn": "Totožnost paní Bartschové a příbuznost s bílčickou rodinou nejsou v zápisu výslovně uvedeny."
+ },
+ {
+  "klic": "n_1651_leskovec_bartsch_lorentz_kmotr",
+  "druh": "N",
+  "datum": "31. 10. 1651",
+  "nazev": "Leskovec · Lorentz Bartsch a paní Bartschová kmotry Andrease Brausera",
+  "shrnuti": "Andreas je syn Andrease Brausera a Anny. Mezi kmotry jsou Hans Frantz, Lorentz Bartsch a žena označená jako Christofft Bartschin. Zápis neuvádí zaměstnání otce ani titul nebo obec těchto kmotrů.",
+  "strana": "Br VI 1, sn. 35, s. 67 nahoře",
+  "svazek": "leskovec_br_vi_1_547",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89MH-Y1YL?i=34",
+  "pozn": "Přečteno dříve v kole č. 1701, nově porovnáno s Br VI 2. Bílčická totožnost Lorentze je možná. Shoda Andrease Brausera se sládkem z března 1646 zůstává pracovní domněnkou."
+ },
+ {
+  "klic": "j_1605_lehnice_giller_blasius_friedrich",
+  "druh": "J",
+  "datum": "1605",
+  "nazev": "Lehnice · Blasius a Friedrich Giller ve výtahu z městské knihy",
+  "shrnuti": "Jmenný výtah z lehnické městské knihy uvádí u domu 218 v roce 1605 Blasia i Friedricha pod heslem Gi(e)ller. Číslo domu doplnil editor podle mladší evidence.",
+  "strana": "s. 219, heslo G č. 19, sn. 229 lehnické kopie",
+  "svazek": "tschersich_alt_liegnitzer_stadt_buergerbuch",
+  "odkaz": "https://bookcase.legnica.eu/djvu.php?book=40_Mitteilungen_Tom-14_1932-1933.djvu",
+  "pozn": "Přečten výtah v tisku. Původní znění smlouvy, příbuznost osob a vztah ke kunčickému rychtáři nejsou doloženy."
  }
 ]

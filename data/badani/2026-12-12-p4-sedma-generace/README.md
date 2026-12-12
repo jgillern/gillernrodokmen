@@ -24,6 +24,14 @@ Výřez se nedělá (podmínky DigiArchivu SOA Třeboň). [Snímek](https://digi
 
 Orientace pro křest Vavřince (asi XI/1792 – XI/1793): Zdíkovec 2 (N 1781–1802) má oddíl Branišov na sn. 55–60 (sn. 60 vlevo už rok 1795, sn. 61 Hodonín). Cílový snímek je tedy asi 58–59. **Nečteno** – od 12. 12. 2026 platí Janovo pravidlo, že v prioritě 4 se archivy bez možnosti zveřejnit výřez (SOA Třeboň) neprocházejí.
 
+## Mezno – oddavky Pigl, Šedina, Melich (P4-1)
+
+Střezimíř 09 (oddaní 1760–1815, https://ebadatelna.soapraha.cz/d/12587) má pro Mezno dva oddíly: první na sn. 44–46 (1796–1810, prošel ChatGPT, deník 2669) a pokračování na sn. 67–68 (s. 140–143, únor 1807 – duben 1815). Pokračování jsem prošel (deník 3404): **žádný Pigl, Šedina ani Melich** v čitelných jménech. Inkoust je bledý, čtení proto berte jako orientační.
+
+Jediný nejistý kandidát: 3. 2. 1807 (sn. 67, s. 140) ženich Jan … (příjmení nečitelné) a nevěsta Marianna, dcera … chalupníka (?) z Mezna (?). Na Jana Šedinu to zřetelně nevypadá.
+
+Další online cesty: oddavky v sousedních farnostech nevěst (Marianna „ze Stašova/Rašovic (?)“ podle křtu vnuka 1848), u Jakuba Pigla vojenské matriky pěšího pluku č. 11 (FamilySearch / Vojenský ústřední archiv), u Jana Melicha oddavky 1798 (deník 2669) – ověřit, zda šlo o první manželství.
+
 ## Pravidlo od 12. 12. 2026 (Jan)
 
 V prioritě 4 se neprocházejí archivy, kde nelze práci doložit výřezem na webu – nyní DigiArchiv SOA Třeboň. Jen přes Třeboň jsou dosažitelní: Hřídel, Hejzlová, Pádlová (Mirovice), Myslík, Staněk, Křížová, Šustr (Zdíkovec, Vacov, Stachy), Svátkovi (Šebířov), Teska a Harvaníkovi. Zůstávají otevření, nic se neuzavírá.

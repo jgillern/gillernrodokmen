@@ -13,3 +13,17 @@ Dvě místa, která se na první pohled podobala, nepatří:
 [Úsudek] Martin byl pokřtěn jinde (sousední fara, např. Prčice nebo Sedlec, kam mohla mít Eva vazby) nebo je věk 70 let v pohřebním zápisu jen přibližný. Další krok: rozšířit okno v téže knize na 1745–1746 a 1749–1750 (sn. 1–27 a 43–50), teprve potom sousední fary.
 
 Čteno ve vestavěném prohlížeči při zvětšení 40–50 %, odkazy: [sn. 28](https://ebadatelna.soapraha.cz/d/3718/28) · [sn. 34](https://ebadatelna.soapraha.cz/d/3718/34) · [sn. 40](https://ebadatelna.soapraha.cz/d/3718/40) · [sn. 42](https://ebadatelna.soapraha.cz/d/3718/42)
+
+## Vavřinec Myslík – oddavky (P4-1)
+
+**NALEZENO: otec Vavřince je Jakub Myslík z Branišova (nový předek č. 192).** Zdíkovec 21 (O 1781–1827), oddíl Branišov, s. 62, sn. 32, levá strana, druhý zápis. Na stopu vedla dobrovolnická poznámka u snímku v DigiArchivu („Vavřinec Myslík a Kateřina Harvařík“); rozhoduje přečtený obraz.
+
+Přepis (česky, nejistá místa s otazníkem): *14. Novembri, copul. a P. D. Curato Kraus. No 14, Brančov. Wawřinec, syn Jakuba Myslíka, chalupníka (?) z Branšowa No … – 22 let. Kateřina, dcera Jiřího Harwaníka, sedláka z Branšowa No 10 – 24 let. Svědci Woytěch Konstel (?) … +++, Jiří Šlehofer (?) … +++. Jakub Myslík, otec ženichův, +++.* Rok 1815 plyne z nadpisu „Anno 1815“ nad únorovým zápisem téže strany; další zápis je až z roku 1819. Matku ženicha zápis neuvádí.
+
+Výřez se nedělá (podmínky DigiArchivu SOA Třeboň). [Snímek](https://digi.ceskearchivy.cz/8793/32)
+
+Orientace pro křest Vavřince (asi XI/1792 – XI/1793): Zdíkovec 2 (N 1781–1802) má oddíl Branišov na sn. 55–60 (sn. 60 vlevo už rok 1795, sn. 61 Hodonín). Cílový snímek je tedy asi 58–59. **Nečteno** – od 12. 12. 2026 platí Janovo pravidlo, že v prioritě 4 se archivy bez možnosti zveřejnit výřez (SOA Třeboň) neprocházejí.
+
+## Pravidlo od 12. 12. 2026 (Jan)
+
+V prioritě 4 se neprocházejí archivy, kde nelze práci doložit výřezem na webu – nyní DigiArchiv SOA Třeboň. Jen přes Třeboň jsou dosažitelní: Hřídel, Hejzlová, Pádlová (Mirovice), Myslík, Staněk, Křížová, Šustr (Zdíkovec, Vacov, Stachy), Svátkovi (Šebířov), Teska a Harvaníkovi. Zůstávají otevření, nic se neuzavírá.

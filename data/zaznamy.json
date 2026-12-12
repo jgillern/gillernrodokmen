@@ -11018,7 +11018,7 @@
   "svazek": "fs_glogau_ir37_taufen_1792_1806",
   "strana": "p. 13 vpravo, č. 35 (img 19)",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C394-ZWXT",
-  "pozn": "Týž křest je v rejstříku FamilySearch ještě ve dvou dalších knihách (posádka Hlohov, DGS 102469439; Posen, DGS 102791034). Katolický křest v knize městské farnosti (D 234, VII/1794) zatím přečten není."
+  "pozn": "Jde o záznam v knize 37. pluku. Katolický křest v městské farnosti Hlohov je přečten samostatně jako n_1794_glogau_kat_giller_henriette_krest. DGS 102791034 označený u FamilySearch Posen je paralelní snímek téhož plukovního zápisu. Vlastní pluk otce je soudobým tiskem označen jako pluk hraběte z Anhaltu, tedy 43. pěší pluk."
  },
  {
   "klic": "z_1851_breslau_hofkirche_kruger_anna_maria_clara_fs_index",
@@ -15000,5 +15000,27 @@
   "svazek": "tisk_zukal_vmo_1912_opavske_mlyny",
   "odkaz": "https://www.digitalniknihovna.cz/uuid:377621ba-d433-4b67-8fa3-fbd9efbade25",
   "pozn": "[S, tisk] Přepis z edice, plné znění i datum na následující s. 15. Moderní označení knihy Slezský stavovský archiv v Opavě, inv. č. 815, sign. I. Folio 108 ověřit v originále. Michal v nálezu nemá příjmení."
+ },
+ {
+  "klic": "j_1781_liegnitz_giller_porucik_anhalt",
+  "druh": "J",
+  "datum": "červenec 1781",
+  "nazev": "Giller mezi nadporučíky v Anhaltově pěším pluku v Lehnici",
+  "shrnuti": "Rukopisný soupis uvádí Gillera mezi premiérporučíky u pluku „Graf Anhalt zu Fuß“ s posádkou „Liegnitz“. Podle vojenského inventáře je to 43. pěší pluk. [Úsudek] Odpovídá pozdějšímu kapitánovi Friedrichu Wilhelmovi z téhož pluku.",
+  "strana": "sn. 40, pravý sloupec, skupina premiérporučíků",
+  "svazek": "gsta_rep1_nr21_rangliste_1781",
+  "odkaz": "https://archivdatenbank.gsta.spk-berlin.de/midosasearch-gsta/MidosaSEARCH/iv_ha_rep_1/mets/IV.%20HA,%20Rep.%201,%20Nr.%2021/Default/00000040.jpg",
+  "pozn": "Přečteno z obrazu. Seznam je v katalogu označen červencem 1781, vznik a doplňky spadají do 1781–1787. Řádek dává pouze příjmení."
+ },
+ {
+  "klic": "n_1796_liegnitz_gillern_christoph_eduard_carl_index",
+  "druh": "N",
+  "datum": "1. 2. 1796",
+  "nazev": "Křest Christopha Eduarda Carla von Gillern (lehnický posádkový rejstřík)",
+  "shrnuti": "Jmenný rejstřík z 1. 2. 1796 jmenuje křtěného Christopha Eduarda Carla von Gillern a rodiče Friedricha Wilhelma von Gillern a Annu Marianu von Gillern. Normalizované místo je Lehnice, v přepisu místa je uvedeno „Regte, Legnica“.",
+  "strana": "DGS 102469345, s. 72;72;73;73 podle elektronického rejstříku",
+  "svazek": "fs_liegnitz_garnison_72112",
+  "odkaz": "https://www.familysearch.org/ark:/61903/1:1:QPVY-YZTL",
+  "pozn": "Přečteny jednotlivé údaje elektronického rejstříku. Obraz původního zápisu je ve FamilySearch omezený a výřez chybí. Datum narození a přesné místo v prvopise zatím neověřeny."
  }
 ]

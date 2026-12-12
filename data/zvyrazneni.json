@@ -15988,5 +15988,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1781_liegnitz_giller_porucik_anhalt": {
+  "boxes": [
+   [
+    0.172,
+    0.836,
+    0.398,
+    0.886
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

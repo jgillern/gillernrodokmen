@@ -1,3 +1,9 @@
+## T6-5, Anhaltův pluk a Rawicz 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-5 | Číst služební seznam z roku 1781, porovnat rawiczské křty a ověřit starší lehnický zásah | 6 | otevřená | velký | GStA PK, AP Poznań, FamilySearch, SBC | ChatGPT | Hotovo č. 3062–3071 v tomto kole. Giller je roku 1781 u 43. pluku. Rawiczské křty 1795 patří 37. pluku. Ověřen přesný rejstříkový křest Christopha Eduarda Carla a jeho rodiče. [Výsledek](../2026-12-12-nezarazeni-anhalt-hiller/README.md) |
+
 ## T6-5 a T6-3, Rawicz a Theklini dědicové 12. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

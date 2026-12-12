@@ -231,7 +231,7 @@
   "osm": "Střezimíř, okres Benešov, Středočeský kraj, 257 87, Česko"
  },
  "Stachy": {
-  "re": "Stach",
+  "re": "Stach|stachovsk",
   "dotaz": "Stachy, okres Prachatice",
   "lat": 49.1018,
   "lon": 13.6666,
@@ -434,7 +434,7 @@
   "osm": "Nespice, Vacov, okres Prachatice, Jihočeský kraj, Česko"
  },
  "Nerestce": {
-  "re": "Nerestc",
+  "re": "Nerestc|[Nn]eresteck",
   "dotaz": "Nerestce, Česko",
   "lat": 49.4975,
   "lon": 14.0683,
@@ -448,7 +448,7 @@
   "osm": "Jaroškov, Stachy, okres Prachatice, Jihočeský kraj, 384 73, Česko"
  },
  "Červený Újezd u Votic": {
-  "re": "Červen(ém Újezdě|ého Újezda)",
+  "re": "Červen(ém Újezdě|ého Újezda|ý Újezd)",
   "dotaz": "Červený Újezd, Benešov, Česko",
   "lat": 49.5554,
   "lon": 14.6039,
@@ -476,7 +476,7 @@
   "pozn": "osada obce Orlík nad Vltavou (okr. Písek); souřadnice ručně, přibližně"
  },
  "Lety": {
-  "re": "Letech",
+  "re": "Letech|[Ll]etovsk",
   "dotaz": "Lety, okres Písek",
   "lat": 49.5169,
   "lon": 14.0877,
@@ -716,5 +716,48 @@
   "lat": 49.471216,
   "lon": 14.054555,
   "pozn": "Obec západně od Čimelic. Souřadnice: https://www.mistopisy.cz/pruvodce/obec/5941/rakovice/"
+ },
+ "Řikov": {
+  "re": "Řikov",
+  "dotaz": "Řikov, Ješetice",
+  "lat": 49.5667,
+  "lon": 14.5942,
+  "osm": "Řikov, Ješetice, okres Benešov, Středočeský kraj, 257 88, Česko"
+ },
+ "Nové Dvory (u Smilkova)": {
+  "re": "Nov(ých|é|ými) Dvor",
+  "dotaz": "Nové Dvory, Červený Újezd, okres Benešov",
+  "lat": 49.565,
+  "lon": 14.6061,
+  "osm": "Nové Dvory, Červený Újezd, okres Benešov, Středočeský kraj, 257 88, Česko"
+ },
+ "Chrást (u Drahenic)": {
+  "re": "Chrást",
+  "dotaz": "Chrást, okres Příbram",
+  "lat": 49.5969,
+  "lon": 13.9402,
+  "osm": "Chrást, okres Příbram, Středočeský kraj, Česko",
+  "pozn": "Chrást, kde hospodařil Vavřinec Teska; gruntovní knihy vedené pod Drahenicemi."
+ },
+ "Bezděkov pod Třemšínem": {
+  "re": "Bezděkov",
+  "dotaz": "Bezděkov pod Třemšínem",
+  "lat": 49.5779,
+  "lon": 13.8775,
+  "osm": "Bezděkov pod Třemšínem, okres Příbram, Středočeský kraj, Česko"
+ },
+ "Hlohov (Głogów)": {
+  "re": "Hlohov",
+  "dotaz": "Głogów, Polska",
+  "lat": 51.6636,
+  "lon": 16.0845,
+  "osm": "Głogów, powiat głogowski, województwo dolnośląskie, Polska"
+ },
+ "Vratislav (Wrocław)": {
+  "re": "Vratislav",
+  "dotaz": "Wrocław, Polska",
+  "lat": 51.11,
+  "lon": 17.0333,
+  "osm": "Wrocław, województwo dolnośląskie, Polska"
  }
 }

@@ -951,3 +951,11 @@ Schubert, s. 65 bez Nerlichů a rejstřík G a N bez hledaných příjmení, dva
 - **Josefovy služební písemnosti (č. 2628–2629).** NAD 638, inv. č. 260, kart. 37, 1789 I, veřejně jen inventární popis sedmi aktů. Velkostatek Kolín NAD 298, pom. 339 II 187, šest podacích protokolů 1782–1889. Filtr v ARONu nedal digitalizáty. Žádná Josefova žádost ani jmenování se v této sondě nečetly.
 
 [Výsledek](../2026-12-11-sadkow-krty-oddavky/README.md)
+
+### Doplněk 12. 12. 2026 (č. 2691–2699)
+
+- **Jäschgüttel D 413 a daňová evidence (č. 2691–2693).** DGS 8244979 sn. 287, 288 a 291, s. 285, 286 a 289 vlevo, částečná cílená sonda roku 1748, bez shody v čitelných pasážích. Zbytek levé řady a vpravo zůstává k četbě. Rok 1749 nečten. Vratislavská řada Karolínského katastru 82/164/0/1 končí 1726, pruský pramen pro rok 1748 nedohledán.
+- **Přechod statku Siebischau (č. 2694–2697).** Novodobá časová řada o Männiších nepostačuje k výkladu původních dokladů Gillernů z let 1752 a 1782. Podle slezského řádu z 4. 8. 1750 se do prvního pozemkového listu zapisoval i právní důvod nabytí (§ 2). Dobové pozemkové folio a podkladové akty Siebischau zatím neurčeny. Sbírka AP Wrocław 82/163/0 je řazena podle příjemců, seznam jednotek v kontrole bez obsahu. GStA Rep. 46 B, 2861–2862, jsou organizační spisy, bez jmenovitého údaje o statku.
+- **Dlažkovice (č. 2698–2699).** ABL, Biskupská konzistoř, VIII-3 obsahuje soupisy pamětních knih vyžádané oběžníkem 30/1954. Souběžná řada soupisů farních archivů je II-A-5. Cílem je položka Dlažkovic a svazek s počátkem rokem 1670. Knihy emanát jsou v literatuře doložené i konkrétní signaturou inv. č. 7, kart. 6 pro 1702–1708. Svazek ke konfirmaci 30. 6. 1733 a originál stále hledáme.
+
+[Výsledek](../2026-12-12-siebischau-dlazkovicke-soupisy/README.md)

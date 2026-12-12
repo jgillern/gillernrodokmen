@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3304
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3306
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -41,6 +41,14 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 
 **Příprava čtení (č. 3304).** Pohřby D 1151 (DGS 008245736) jdou střídavě levými a pravými snímky: levý sn. 529 = s. 451 (srpen–září 1748), pravý sn. 224 = s. 454 (leden–únor 1749). Na rok připadá asi 12 stran, od IX/1748 do 1761 tedy asi 150 stran. Zápisy jsou husté a tmavé, spolehlivě se čtou jen po polovinách strany (asi 300 výřezů). Proto jde o samostatné delší kolo; v tomto kole přečteny jen ukázkové strany 451 a 454, bez Rohrscheidtové.
 
+**Souvislé čtení pohřbů (č. 3305–3306).** Přečteny všechny zápisy D 1151 od s. 451 (VIII/1748) do konce filmu na s. 620 (asi X/1761): levé snímky 529–613 a pravé 223–307, každá strana celá (horní i dolní polovina, u tmavých stran se zesíleným jasem). **Maria Apollonia von Rohrscheidt v nich pohřbena není.** Žila ještě v roce 1748 (kmotrovství), takže v Trachenbergu do X/1761 pravděpodobně nezemřela.
+
+**Nález:** 22. 1. 1761 (s. 608, pravý sn. 301) pohřeb jejího manžela: „Tit. Tit. H. Carl von Rohrscheidt Hochfürstlicher Forstmeister, alt 89. Jahr mit 10. Glocken“, vpředu velké pohřební sukno (?), varhany. Narodil se tedy kolem roku 1672, asi o 19 let dřív než Maria Apollonia pokřtěná 1691. Věkový rozdíl sňatek z roku 1708 nevylučuje, ale o jejím původu nerozhoduje. [Výřez](../../../vyrezy/z_1761_trachenberg_rohrscheidt_carl_pohreb.jpg)
+
+Další drobnosti z čtení: červen 1752 pohřeb manželky zahradníka „bey Ihr. Gn. Herrn von Rohrscheidt“ (s. 493), tedy rodina tehdy v Trachenbergu bydlela; jiné šlechtické pohřby (kaplan 1752, kníže Hatzfeld 1753, arcikněz 1758) se Gillerů netýkají.
+
+**Hodnocení:** Maria Apollonia (* 1691) zůstává „pravděpodobně“ dcerou Friedricha Wilhelma I., odhad beze změny pod 90 %; do stromu nepřesunuta. **Co by rozhodlo:** její pohřeb po X/1761 s věkem – je ve druhém filmování Trachenbergu (DGS 8019623, 8019624, 8017097), které je online zamčené. Jiné online cesty: pozůstalostní nebo poručenské spisy Rohrscheidtů v katalogu AP Wrocław (fond Hatzfeld-Trachenberg), případně vdovská penze v knížecích účtech.
+
 ## P3-3 Oswald, Moritz a Thekla (Lehnice)
 
 **Rozhodující doklad:** prvopis křtu Friedricha Wilhelma Benedicta 30. 3. 1748 v Rawiczi (DGS 007765878, sn. 63), který by jmenoval kmotry a rodné jméno matky. **Ověřeno 12. 12.: obraz zamčený**, k dispozici je jen rejstřík (rodiče Johann Carl Ludwig de Giller a Johanna Eleonora). Dál: Moritzův sňatek 1827 v Goldbergu.
@@ -58,6 +66,7 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 | Lehnice | Rawicz: křest Friedricha Wilhelma Benedicta 30. 3. 1748, sn. 63 | 007765878 |
 | Rosnochau | Rosnochau: oddavky Josepha 30. 6. 1818 | 008020952 |
 | Rosnochau | Ober-Glogau: pohřeb Carla Josepha 14. 4. 1824 | 007769350 |
+| Žmigród | Trachenberg: pohřby po X/1761 (hledaný pohřeb Marie Apollonie von Rohrscheidt s věkem) | 8019623, 8019624, 8017097 |
 | Žmigród | Trachenberg: pohřby 1761–1796 (2. filmování) | 8019624, 8017097 |
 
 ## Jak číst obrazy FamilySearch rychleji (pro další kola)

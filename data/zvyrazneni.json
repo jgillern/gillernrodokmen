@@ -16480,5 +16480,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1761_trachenberg_rohrscheidt_carl_pohreb": {
+  "boxes": [
+   [
+    0.03,
+    0.17,
+    0.92,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

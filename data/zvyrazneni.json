@@ -13600,5 +13600,209 @@
   ],
   "status": "ok",
   "note": "Zpráva o prodeji Koschpendorfu, březen 1793"
+ },
+ "j_1818_strezimir_pigl_jakub_koupe46": {
+  "boxes": [
+   [
+    0.005,
+    0.2,
+    0.5,
+    0.992
+   ],
+   [
+    0.505,
+    0.02,
+    0.99,
+    0.984
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1820_strezimir_pigl_jakub_koupe47": {
+  "boxes": [
+   [
+    0.01,
+    0.01,
+    0.5,
+    0.99
+   ],
+   [
+    0.51,
+    0.012,
+    0.99,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": "Dvě strany v pořadí textu."
+ },
+ "j_1820_strezimir_pigl_jakub_prodej46": {
+  "boxes": [
+   [
+    0.01,
+    0.32,
+    0.332,
+    0.95
+   ],
+   [
+    0.34,
+    0.02,
+    0.665,
+    0.99
+   ],
+   [
+    0.67,
+    0.02,
+    0.99,
+    0.89
+   ]
+  ],
+  "status": "ok",
+  "note": "Tři strany v pořadí textu."
+ },
+ "o_1847_mezno_doubek_piglova": {
+  "boxes": [
+   [
+    0.01,
+    0.53,
+    0.995,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1788_prcice_bartak_katerina": {
+  "boxes": [
+   [
+    0.01,
+    0.891,
+    0.995,
+    0.987
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1790_prcice_bartakova_anna": {
+  "boxes": [
+   [
+    0.003,
+    0.895,
+    0.996,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1808_bezdekov_oudran_sykorova": {
+  "boxes": [
+   [
+    0.01,
+    0.643,
+    0.994,
+    0.898
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1809_procevily_oudranova_marie": {
+  "boxes": [
+   [
+    0.012,
+    0.618,
+    0.757,
+    0.948
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1835_popovice_kozakova_marie": {
+  "boxes": [
+   [
+    0.014,
+    0.672,
+    0.994,
+    0.984
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1784_popovice_kozak_frantisek": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1805_libun_kozak_matej_vyuctovani": {
+  "boxes": [
+   [
+    0.015,
+    0.145,
+    0.995,
+    0.997
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1874_dolni_dobrejov_otradovec_dedova": {
+  "boxes": [
+   [
+    0.004,
+    0.643,
+    0.996,
+    0.993
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1850_nove_dvory_otradovec_frantisek_rejstrik": {
+  "boxes": [
+   [
+    0.006,
+    0.584,
+    0.998,
+    0.625
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1818_procevily_oudranova_rozalie": {
+  "boxes": [
+   [
+    0.005,
+    0.71,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1789_bezdekov_sykora_blahova": {
+  "boxes": [
+   [
+    0.005,
+    0.683,
+    0.99,
+    0.867
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

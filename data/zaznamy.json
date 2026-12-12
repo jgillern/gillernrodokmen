@@ -4221,15 +4221,15 @@
     "pozn": "Matka Barbory Kaplové. Věk 27 let 3 měsíce při sňatku 14. 8. 1842 i 69 let při úmrtí 1884 odpovídají. Sourozenci: dvojčata Jan a Anna (* 21. 6. 1812, týž dům a rodiče)."
   },
   {
-    "klic": "o_1805_popovice_kozak_cerna",
-    "svazek": "f3377806",
-    "druh": "O",
-    "datum": "3. 11. 1805",
-    "nazev": "Sňatek Františka Kozáka a Kateřiny Černé, Popovice",
-    "shrnuti": "3. listopadu 1805 oddán v Popovicích (čp. 19) Franc Kozák, baráčník, katolík, svobodný, 21 let, s Kateřinou, dcerou po Matějovi Černém z Labouně, katoličkou, svobodnou, 28 let.",
-    "strana": "s. 16, sn. 12, poslední zápis levé strany",
-    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/13d79b32-ffe6-40ce-8592-e2852d1f7684",
-    "pozn": "Rodiče Kateřiny Kozákové (* 1815). Zápis neuvádí ženichovy rodiče; věk 21 let ukazuje na narození asi 1784 (kandidát: František, * 10. 12. 1784 Popovice čp. 35, syn Jana a Doroty – neověřeno)."
+   "klic": "o_1805_popovice_kozak_cerna",
+   "svazek": "f3377806",
+   "druh": "O",
+   "datum": "3. 11. 1805",
+   "nazev": "Sňatek Františka Kozáka a Kateřiny Černé, Popovice",
+   "shrnuti": "3. listopadu 1805 oddán v Popovicích (čp. 19) Franc Kozák, baráčník, katolík, svobodný, 21 let, s Kateřinou, dcerou po Matějovi Černém z Labouně, katoličkou, svobodnou, 28 let.",
+   "strana": "s. 16, sn. 12, poslední zápis levé strany",
+   "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/13d79b32-ffe6-40ce-8592-e2852d1f7684",
+   "pozn": "Rodiče Kateřiny Kozákové (* 1815). Zápis neuvádí ženichovy rodiče. Věk 21 let odpovídá křtu 10. 12. 1784 v Popovicích č. 35. Rodiče Jana a Dorotu Podláčkovou pro Františka z č. 19 potvrdil křest dcery Marie roku 1835."
   },
   {
     "klic": "o_1840_robousy_angl_valkova",
@@ -12177,7 +12177,7 @@
   "druh": "N",
   "datum": "28. 3. 1815",
   "nazev": "Narození Anny Oudranové, Pročevily č. 1",
-  "shrnuti": "Anna se narodila 28. a byla pokřtěna 29. března 1815. Otec Matěj Oudran, sedlák z Pročevil č. 1, matka Marie Peterová (?). Jména rodičů, obec a věk odpovídají údajům ve křtu její dcery Marie Teskové roku 1838.",
+  "shrnuti": "Anna se narodila 28. a byla pokřtěna 29. března 1815. Otec Matěj Oudran, sedlák v Pročevilech č. 1, matka Marie Sýkorová z Bezděkova. Rodné jméno a obec potvrdily oddavky rodičů z roku 1808.",
   "svazek": "bubovice_n_12",
   "strana": "Pročevily, s. 12, sn. 182, dole vlevo",
   "odkaz": "https://ebadatelna.soapraha.cz/d/4404/182"
@@ -12186,8 +12186,8 @@
   "klic": "n_1821_procevily_oudranova_barbora",
   "druh": "N",
   "datum": "22. 11. 1821",
-  "nazev": "Křest Barbory Oudranové a původ Marie Peterové",
-  "shrnuti": "Barbora z Pročevil č. 1, dcera Matěje Oudrana a Marie. Marie je dcerou mlynáře Josefa Petery z č. 1 a Magdaleny Blahové (?) z č. 9. Dům a rodiče odpovídají staršímu křtu Anny, který uvádí i rodné příjmení matky.",
+  "nazev": "Křest Barbory Oudranové a původ Marie Sýkorové",
+  "shrnuti": "Barbora z Pročevil č. 1, dcera Matěje Oudrana a Marie. Marie je dcerou mlynáře Josefa Sýkory z Bezděkova, číslo snad 1, a Magdaleny Blahové (?) z čísla 9 v obci s nejistým čtením. Oddavky Marie 1808 potvrzují jméno otce a Bezděkov, uvádějí č. 9.",
   "svazek": "bubovice_n_12",
   "strana": "Pročevily, s. 17 (novější 350), sn. 185, poslední zápis z roku 1821 vlevo",
   "odkaz": "https://ebadatelna.soapraha.cz/d/4404/185"
@@ -12268,10 +12268,11 @@
   "druh": "O",
   "datum": "16. 5. 1834",
   "nazev": "Třetí sňatek Františka Kozáka z Popovic",
-  "shrnuti": "16. května 1834 se v Popovicích čp. 19 oženil tamní baráčník, 48letý vdovec František Kozák, se svobodnou Johannou, 42letou dcerou Jana Palatky (?) z Robouska (?) a Johany. Oba byli katolíci. Mezi svědky byl patrně popovický rychtář. Příjmení Janovo podporuje čtení úmrtí z roku 1853, dům a povolání svazují oddavky s roky 1805 a 1832. Věk opět ukazuje k narození cca 1785–1786.",
+  "shrnuti": "V Popovicích č. 19 se 16. 5. 1834 oženil 48letý vdovec František Kozák, baráčník, s 42letou Johannou Jandovou. Byla dcerou Jana Jandy, sedláka z Rovenska na hruboskalském panství, a Johany rozené Miškové. Křest dcery 1835 potvrzuje Rovensko č. 49, otce Jana Jandu a rodné jméno matky Mišková, ale její křestní jméno dává Mariana.",
   "svazek": "f3377806",
   "strana": "s. 40, sn. 24, druhý vlevo",
-  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/1a04a1fa-57e7-4151-8d72-56ec96ce9af2"
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/1a04a1fa-57e7-4151-8d72-56ec96ce9af2",
+  "pozn": "Původní klíč záznamu byl ponechán. Čtení Jandová, Rovensko je ověřeno křtem dcery Marie roku 1835."
  },
  {
   "klic": "o_1835_popovice_zajicek_kozakova",
@@ -12298,10 +12299,11 @@
   "druh": "Z",
   "datum": "6. 6. 1853",
   "nazev": "Úmrtí Johany, manželky výměnkáře Františka Kozáka",
-  "shrnuti": "6. června 1853 ve dvě hodiny odpoledne v Popovicích čp. 19 zemřela v 61 letech Johana Kozáková, rozená Palatková (?) z Robouska (?), manželka výměnkáře Františka Kozáka. Zaopatřil a 8. června pohřbil místní duchovní Josef Müller. Je zapsaná jako manželka a potvrzuje, že jeho úmrtí má smysl hledat po 6. červnu 1853. Věk 61 let při úmrtí odpovídá věku 42 let v roce 1834.",
+  "shrnuti": "Dne 6. června 1853 ve dvě hodiny odpoledne v Popovicích č. 19 zemřela v 61 letech Johana Kozáková, rozená Jandová z Rovenska, manželka výměnkáře Františka Kozáka. Zaopatřil ji a 8. června pohřbil místní duchovní Josef Müller. Františkovo úmrtí má smysl hledat po 6. červnu 1853. Věk Johany odpovídá údaji 42 let při jejích oddavkách roku 1834.",
   "svazek": "6f007d06",
   "strana": "s. 86, sn. 48, předposlední vlevo",
-  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6f007d06-c7c1-453a-939c-b03564214ad5/dao/6f007d06-c7c1-453a-939c-b03564214ad5/file/9c5e6beb-48b6-4b8f-afd7-76526a2cf51d"
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6f007d06-c7c1-453a-939c-b03564214ad5/dao/6f007d06-c7c1-453a-939c-b03564214ad5/file/9c5e6beb-48b6-4b8f-afd7-76526a2cf51d",
+  "pozn": "Příjmení a obec znovu přečteny ve srovnání s křtem dcery Marie 1835."
  },
  {
   "klic": "o_1805_prcice_pelik_bartakova",
@@ -12652,5 +12654,221 @@
   "svazek": "wrede_geschichte_iii_2",
   "odkaz": "https://archive.org/download/geschichtederku00wredgoog/page/n479.jpg",
   "pozn": "Křestní jméno chybí, vztah k jiným Gallerům z let 1637 a 1639 je otevřený."
+ },
+ {
+  "klic": "j_1728_lety_hridel_bartolomej_pozustalost",
+  "druh": "J",
+  "datum": "10. 11. 1728",
+  "nazev": "Pozůstalost Bartoloměje Hřídela v Letech",
+  "shrnuti": "Bartoloměj Hřídel zemřel a hospodářství mu bylo připsáno na nejmladšího manželského syna Martina. V soupisu dědiců stojí vdova Dorota. Zápis neupřesňuje, zda byla Martinovou matkou.",
+  "strana": "Lety, fol. 2, sn. 8 vpravo, střed a seznam dědiců",
+  "svazek": "orlik_os_mirovice_117_lety",
+  "odkaz": "https://digi.ceskearchivy.cz/721362/8",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá."
+ },
+ {
+  "klic": "j_1758_lety_hridel_martin_grunt",
+  "druh": "J",
+  "datum": "7. 11. 1758",
+  "nazev": "Starší Martin Hřídel přenechává svůj grunt synu Martinovi",
+  "shrnuti": "U téže usedlosti končí platby starého hospodáře roku 1757. Při novém vkladu od 7. listopadu 1758 mají starý Martin Hřídel a jeho žena výměnek u nového hospodáře Martina, který je označuje za otce a matku. Jméno jeho matky není uvedeno.",
+  "strana": "Lety, oddíl fol. 2, sn. 9 vpravo dole a sn. 10 vlevo",
+  "svazek": "orlik_os_mirovice_117_lety",
+  "odkaz": "https://digi.ceskearchivy.cz/721362/10",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá. Začátek je na https://digi.ceskearchivy.cz/721362/9."
+ },
+ {
+  "klic": "n_1772_libun_kozak_vaclav",
+  "druh": "N",
+  "datum": "31. 10. 1772",
+  "nazev": "Narození Václava Kozáka, Libuň č. 32",
+  "shrnuti": "Václav se narodil v Libuni č. 32 dne 31. října a 1. listopadu byl pokřtěn. Rodiči byli Matěj Kozák a Terezie. Věk Václava, jména rodičů i obec souhlasí se soupisem 1783. Číslo domu spojuje dítě s Václavem z pozdějších dokladů.",
+  "strana": "Libuň 4963, sn. 71, pravá strana, poslední řádek",
+  "svazek": "libun_n_4963",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/8283749e-051d-4a29-b8d5-2681eab09fd1/dao/8283749e-051d-4a29-b8d5-2681eab09fd1/file/013b2c0e-d16a-422e-8434-c2f49a5a87a8",
+  "pozn": "Ověřeno na snímku. Stažení samostatného snímku z ARONu nedoběhlo. Odkaz vede přímo na list v archivu."
+ },
+ {
+  "klic": "n_1774_kneznice_brunclikova_anna",
+  "druh": "N",
+  "datum": "26. 3. 1774",
+  "nazev": "Narození a křest Anny Brunclíkové, Kněžnice č. 31",
+  "shrnuti": "Annu v Kněžnicích č. 31 pokřtili 26. března 1774. Jejími rodiči byli chalupník Václav Brunclík a Kateřina. Oba rodiče a věk odpovídají soupisu 1783. Shodný dům a kmotru má i křest starší sestry Kateřiny roku 1771.",
+  "strana": "Libuň 4963, sn. 80, levá strana, předposlední řádek",
+  "svazek": "libun_n_4963",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/8283749e-051d-4a29-b8d5-2681eab09fd1/dao/8283749e-051d-4a29-b8d5-2681eab09fd1/file/9f5fb1ec-d3c0-4cee-b3a8-668530ae3f4e",
+  "pozn": "Ověřeno na snímku. Stažení samostatného snímku z ARONu nedoběhlo. Odkaz vede přímo na list v archivu."
+ },
+ {
+  "klic": "n_1771_kneznice_brunclikova_katerina",
+  "druh": "N",
+  "datum": "13. 8. 1771",
+  "nazev": "Narození a křest Kateřiny Brunclíkové, Kněžnice č. 31",
+  "shrnuti": "Kateřina je dcera Václava Brunclíka a Kateřiny z Kněžnic č. 31. Shoduje se dům, rodiče i kmotra s Annou z roku 1774. Křest dává nejzazší termín pro hledání oddavek rodičů.",
+  "strana": "Libuň 4963, sn. 68, levá strana, druhý řádek",
+  "svazek": "libun_n_4963",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/8283749e-051d-4a29-b8d5-2681eab09fd1/dao/8283749e-051d-4a29-b8d5-2681eab09fd1/file/c6031673-4ef5-4f4f-b2a7-f1d792dd28c1",
+  "pozn": "Ověřeno na snímku. Stažení samostatného snímku z ARONu nedoběhlo. Odkaz vede přímo na list v archivu."
+ },
+ {
+  "klic": "o_1788_prcice_bartak_katerina",
+  "druh": "O",
+  "datum": "11. 11. 1788",
+  "nazev": "Oddavky Františka Bartáka a Kateřiny, Prčice č. 35",
+  "shrnuti": "V Prčicích č. 35 jsou oddáni František Barták, 28 let, a Kateřina, 22 let, oba svobodní. Příjmení nevěsty je nejisté. Dvojice je kandidátem na rodiče Magdaleny Bartákové podle sušetického křtu z roku 1823.",
+  "strana": "Prčice 06, s. 249, sn. 62, pravá strana",
+  "svazek": "prcice_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13061/62",
+  "pozn": "Totožnost s rodiči předkyně se zatím neopírá o vlastní křest Magdaleny. Údaj o věku nevěsty v roce 1805 dává narození před rokem 1788."
+ },
+ {
+  "klic": "n_1790_prcice_bartakova_anna",
+  "druh": "N",
+  "datum": "4. 4. 1790",
+  "nazev": "Křest Anny Bartákové, Prčice č. 35",
+  "shrnuti": "Manželská dcera Františka Bartáka, chalupníka, a Kateřiny. Číslo 35 je shodné s oddavkami z roku 1788. Podporuje určení páru, spojení s přímou předkyní Magdalenou zůstává otevřené.",
+  "strana": "Prčice 07, fol. 1, sn. 3, pravá strana, poslední řádek",
+  "svazek": "prcice_07",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13062/3"
+ },
+ {
+  "klic": "j_1818_strezimir_pigl_jakub_koupe46",
+  "druh": "J",
+  "datum": "24. 5. 1818",
+  "nazev": "Jakub Pigl kupuje ve Střezimíři chalupu č. 46",
+  "shrnuti": "Jakub Pigl kupuje od vrchnosti nově vystavěnou dominikální chalupu se zahrádkou za 40 zlatých. Č. 46 je také u úmrtí Františka roku 1819 a v křtu Josefa roku 1820. Mezi podepsanými je svědek Jan Pigl s nejistě čitelným přídomkem.",
+  "strana": "Gruntovní kniha B, fol. 6v–7, sn. 9",
+  "svazek": "strezimir_grunt_b",
+  "odkaz": "https://ebadatelna.soapraha.cz/a/2266/9",
+  "pozn": "Smlouva neuvádí otce Jakuba. Totéž jméno svědka se opakuje v prodeji z roku 1820."
+ },
+ {
+  "klic": "o_1847_mezno_doubek_piglova",
+  "druh": "O",
+  "datum": "19. 1. 1847",
+  "nazev": "Oddavky Jana Doubka a Marie Magdaleny Piglové",
+  "shrnuti": "Nevěsta Marie Magdalena, 35 let, je dcera krejčího Jakuba Pigla z Mezného č. 38 a Josefy rozené Duškové. U Josefina původu stojí číslo 1, obec je psána nejasně. Nevěsta je starší sestra Josefa Pigla.",
+  "strana": "Střezimíř 11, Mezno, fol. 23, sn. 25, první zápis",
+  "svazek": "strezimir_11",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12585/25",
+  "pozn": "Oprava čtení v deníku č. 242. Věk 35 let dává přibližný rok narození 1811–1812. Nevylučuje odchylku v udaném věku."
+ },
+ {
+  "klic": "j_1820_strezimir_pigl_jakub_koupe47",
+  "druh": "J",
+  "datum": "19. 2. 1820",
+  "nazev": "Jakub Pigl kupuje ve Střezimíři chalupu č. 47",
+  "shrnuti": "Vrchnost prodává Jakubovi nově vystavěnou dominikální chalupu se zahrádkou za 40 zlatých. O měsíc později je křest syna Josefa zapsán ještě v č. 46, které Jakub prodal v červenci.",
+  "strana": "Gruntovní kniha B, fol. 15r–15v, sn. 17 vpravo a 18 vlevo",
+  "svazek": "strezimir_grunt_b",
+  "odkaz": "https://ebadatelna.soapraha.cz/a/2266/17",
+  "pozn": "Druhá strana https://ebadatelna.soapraha.cz/a/2266/18, úřední potvrzení 24. 12. 1820."
+ },
+ {
+  "klic": "j_1820_strezimir_pigl_jakub_prodej46",
+  "druh": "J",
+  "datum": "20. 7. 1820",
+  "nazev": "Jakub Pigl prodává ve Střezimíři chalupu č. 46",
+  "shrnuti": "Jakub prodává Janu Černíkovi (?) dům č. 46 a zahrádku za 295 zlatých. Smlouva výslovně odkazuje na původní koupi z roku 1818. Znovu svědčí Jan Pigl Kauzal (?).",
+  "strana": "Gruntovní kniha B, fol. 13v–14v, sn. 16 a 17 vlevo",
+  "svazek": "strezimir_grunt_b",
+  "odkaz": "https://ebadatelna.soapraha.cz/a/2266/16",
+  "pozn": "Datum a svědci na https://ebadatelna.soapraha.cz/a/2266/17. Úřední doložka 6. 8. 1820."
+ },
+ {
+  "klic": "o_1808_bezdekov_oudran_sykorova",
+  "druh": "O",
+  "datum": "24. 1. 1808",
+  "nazev": "Oddavky Matěje Oudrana a Marie Sýkorové",
+  "shrnuti": "Matěj z Pročevil č. 1 je synem sedláka Matěje Oudrana. Marie je dcera sedláka Josefa Sýkory z Bezděkova pod Třemšínem č. 9. Svědek Vojtěch Michal z Vševil se objevuje u křtů jejich dětí.",
+  "strana": "Starý Rožmitál 17, Bezděkov pod Třemšínem, s. 73 (další pag. 79), sn. 36, vpravo",
+  "svazek": "stary_rozmital_17",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12493/36",
+  "pozn": "Údaj o věku ženicha se rozchází s možným křtem roku 1788. Otcovství stojí přímo na oddavkách. Kapitála S je podobná P, čtení Sýkora podporují křest Rozálie 1818 a další zápisy v téže farnosti."
+ },
+ {
+  "klic": "n_1809_procevily_oudranova_marie",
+  "druh": "N",
+  "datum": "28. 5. 1809",
+  "nazev": "Křest Marie Oudranové, Pročevily č. 1",
+  "shrnuti": "Dcera sedláka Matěje Oudrana a Marie, dcery Josefa Sýkory z Bezděkova. Jména a dům odpovídají oddavkám 1808 i křtům 1812–1821. Kmotrem je Vojtěch Michal.",
+  "strana": "Bubovice 12, Pročevily, s. 11, sn. 181, druhý zápis vpravo",
+  "svazek": "bubovice_n_12",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4404/181"
+ },
+ {
+  "klic": "n_1835_popovice_kozakova_marie",
+  "druh": "N",
+  "datum": "2. 7. 1835",
+  "nazev": "Narození Marie Kozákové, Popovice č. 19",
+  "shrnuti": "Otec František Kozák je výslovně synem Jana Kozáka, baráčníka z Popovic č. 19, a Doroty Podláčkové z Vrbice č. 21. Matkou je Johana, dcera Jana Jandy z Rovenska č. 49 a Mariany rozené Miškové. Rodiče Františka odpovídají křtu v č. 35 roku 1784.",
+  "strana": "Popovice 131-2, s. 24, FS DGS 100760228 sn. 29/61, druhý řádek",
+  "svazek": "popovice_n_131_2",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9GF-59F3-L",
+  "pozn": "Zápis ztotožňuje rodiče Františka. Datum jeho narození čerpáme z původního křtu roku 1784."
+ },
+ {
+  "klic": "n_1784_popovice_kozak_frantisek",
+  "druh": "N",
+  "datum": "10. 12. 1784",
+  "nazev": "Křest Františka Kozáka, Popovice č. 35",
+  "shrnuti": "František Kozák, syn Jana Kozáka a Doroty Podláčkové, je zapsán v Popovicích č. 35. Stejné rodiče jmenuje křest Františkovy dcery roku 1835 u č. 19. Věk Františka v oddavkách z roku 1805 odpovídá.",
+  "strana": "Popovice 131-1, s. 2 vlevo, sn. 5/192, čtvrtý řádek",
+  "svazek": "4cf739bb",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/4cf739bb-efa3-4efd-af10-546a21e6ba08/dao/4cf739bb-efa3-4efd-af10-546a21e6ba08/file/bea97077-79c5-46fd-9857-05575486f4e1"
+ },
+ {
+  "klic": "j_1805_libun_kozak_matej_vyuctovani",
+  "druh": "J",
+  "datum": "1805",
+  "nazev": "Vyúčtování Kozákových z Libuně na starém fol. 78",
+  "shrnuti": "Vyúčtování Františka Kozáka u splátek Matěje uvádí Václava hospodáře, Františka, Annu provdanou za Václava Kozáka, Ludmilu a její děti, Kateřinu, Dorotu, Alžbětu a Veroniku. Všech osm křestních jmen odpovídá domácnosti Matěje a Terezie v soupisu poddaných 1783.",
+  "strana": "Hrubá Skála, inv. 290, vložené listy u fol. 78, sn. 224 vpravo",
+  "svazek": "vs_hruba_skala_inv290_libun",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9L9-RW77?i=223",
+  "pozn": "Václav hospodář je v zápisu veden samostatně vedle Anny provdané za muže stejného jména. Fol. 78 zároveň odkazuje v rejstříku na č. 32 a 35."
+ },
+ {
+  "klic": "o_1874_dolni_dobrejov_otradovec_dedova",
+  "druh": "O",
+  "datum": "20. 6. 1874",
+  "nazev": "Oddavky Františka Otradovce a Karoliny Dědové",
+  "shrnuti": "Ženich (23), majitel gruntu v Muticích č. 22, je synem zesnulého Františka Otradovce z Nových Dvorů Smilkovských č. 26 a Františky, dcery Vojtěcha Pětivlasa z obce nejistého čtení, č. 3. Karolina (28) je dcerou zesnulého Jakuba Děda z Dolního Dobřejova č. 1 a Františky, dcery Josefa Křemena z Červeného Újezda.",
+  "strana": "Střezimíř 11, s. 89, sn. 91, Dolní Dobřejov č. 1",
+  "svazek": "strezimir_11",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12585/91"
+ },
+ {
+  "klic": "j_1850_nove_dvory_otradovec_frantisek_rejstrik",
+  "druh": "J",
+  "datum": "11. 10. 1850",
+  "nazev": "Rejstříkový odkaz na narození Františka Otradovce",
+  "shrnuti": "Rejstřík uvádí u Františka Otradovce z Nových Dvorů č. 26 den 11. října 1850, otce Františka a stranu 101. Odpovídá domu a věku z oddavek roku 1874. Prvopis narození zůstává k ověření.",
+  "strana": "Červený Újezd 07, sn. 18 vlevo, písmeno O",
+  "svazek": "cerveny_ujezd_07",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3736/18",
+  "pozn": "Jde o přečtený matriční rejstřík. Prvopis Červený Újezd 03, s. 101, se po odmítnutí přístupu k archivu v tomto kole nepodařilo zobrazit."
+ },
+ {
+  "klic": "n_1818_procevily_oudranova_rozalie",
+  "druh": "N",
+  "datum": "9. 2. 1818 (?)",
+  "nazev": "Křest Rozálie Oudranové, Pročevily č. 1",
+  "shrnuti": "Rozálie je dcera Matěje Oudrana a Marianny, dcery Josefa Sýkory, mlynáře z Bezděkova. Spojuje jeho povolání s dalšími křty a oddavkami téže rodiny. Kmotrem je Vojtěch Michal z Vševil.",
+  "strana": "Bubovice 12, Pročevily, s. 14, sn. 183, první zápis roku 1818 vlevo",
+  "svazek": "bubovice_n_12",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4404/183",
+  "pozn": "Datum je čteno s výhradou. Shodu s rodinou potvrzuje matčino jméno, otec i shodný dům a kmotr."
+ },
+ {
+  "klic": "o_1789_bezdekov_sykora_blahova",
+  "druh": "O",
+  "datum": "5. 7. 1789",
+  "nazev": "Oddavky Josefa Sýkory a Rozálie Blahové v Bezděkově",
+  "shrnuti": "V Bezděkově č. 7 se oženil Josef Sýkora, 25 let, s Rozálií Blahovou, 20 let. Jejich dcera Josefa byla v témže čísle křtěna roku 1790. Totožnost ženicha s Josefem Sýkorou z č. 9 z roku 1808 je otevřená.",
+  "strana": "Starý Rožmitál 10, Bezděkov, s. 67, sn. 31, druhý zápis vpravo",
+  "svazek": "stary_rozmital_10",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12500/31",
+  "pozn": "Kandidátní doklad. Marie Sýkorová je v oddavkách roku 1808 z č. 9, v křtu její dcery 1821 je jako Mariina matka uvedena Magdalena Blahová (?)."
  }
 ]

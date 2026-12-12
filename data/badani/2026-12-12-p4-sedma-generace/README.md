@@ -14,6 +14,8 @@ Dvě místa, která se na první pohled podobala, nepatří:
 
 Čteno ve vestavěném prohlížeči při zvětšení 40–50 %, odkazy: [sn. 28](https://ebadatelna.soapraha.cz/d/3718/28) · [sn. 34](https://ebadatelna.soapraha.cz/d/3718/34) · [sn. 40](https://ebadatelna.soapraha.cz/d/3718/40) · [sn. 42](https://ebadatelna.soapraha.cz/d/3718/42)
 
+**Doplněno (deník 3405):** prošel jsem i červen 1749 – únor 1750 (sn. 45–50). Čtyři křty jménem Martin, ale žádný z Řikova ani od Otradovce. Jeden zápis ze září 1749 (sn. 47) je vybledlý a nečitelný. Dál zbývá zbytek roku 1750 (od sn. 51) a roky 1745–1746 (sn. 1–27).
+
 ## Vavřinec Myslík – oddavky (P4-1)
 
 **NALEZENO: otec Vavřince je Jakub Myslík z Branišova (nový předek č. 192).** Zdíkovec 21 (O 1781–1827), oddíl Branišov, s. 62, sn. 32, levá strana, druhý zápis. Na stopu vedla dobrovolnická poznámka u snímku v DigiArchivu („Vavřinec Myslík a Kateřina Harvařík“); rozhoduje přečtený obraz.

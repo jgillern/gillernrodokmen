@@ -1225,7 +1225,7 @@
      "vazba": "Syn Christofa Gellera. Jeho případná totožnost s kunčickým rychtářem zůstává otevřená.",
      "fakta": [
       "Pokřtěn 14. 8. 1620 ve Středě Slezské (Neumarkt) jako Christoph, syn Christofa Gellera.",
-      "Řádek o povolání otce je nejistý a může označovat přepravce pivních sudů (Bierschröter)."
+      "Řádek o povolání otce je nejistý a může označovat přepravce pivních sudů (Bierschröter). Jméno a řemeslo kmotra se jeví jako Christof Junge (?), švec."
      ],
      "zdroje": [
       {
@@ -1242,7 +1242,7 @@
      "krest": "Christophorus Gellerus",
      "roky": "doložen 6. 2. 1629",
      "stav": "doc",
-     "vazba": "Jeho totožnost s pozdějším nyským soudcem stejného jména je pravděpodobná.",
+     "vazba": "Totožnost s nyským soudcem zůstává otevřená. Pravděpodobného absolventa, který odpovídá soudcově titulu, uvádí padovská matrika jako Slezana z Vratislavi.",
      "fakta": [
       "Dne 6. 2. 1629 je uveden u studentské depozice v Olomouci ve třídě syntaxe. Matrika ho označuje jako Slezana z Nisy."
      ],
@@ -1254,13 +1254,54 @@
      "krest": "Christoph Geller",
      "roky": "doložen 1651 a 1654",
      "stav": "doc",
-     "vazba": "Případná totožnost se studentem z Nisy z roku 1629 zůstává otevřená.",
+     "vazba": "Pravděpodobně doktor Christoph Geller ze slezské Vratislavi, který promoval v Padově roku 1639. Případná totožnost s olomouckým žákem z Nisy roku 1629 zůstává otevřená.",
      "fakta": [
       "Dne 10. 11. 1651 je v dopise biskupským správcům jmenován ve staré nyské radě jako doktor Christoph Geller.",
       "V červenci 1654 je uváděn jako městský soudce a doktor filozofie a medicíny. Biskup v listopadu 1654 ponechal dosavadní radu pro rok 1655."
      ],
      "zdroje": [{"nazev": "August Kastner, Geschichte der Stadt Neisse II, s. 490–492", "odkaz": "https://archive.org/details/10013356bsb/page/n503/mode/1up"}],
      "zaznamy": ["j_1651_nisa_geller_christoph_rada", "j_1654_nisa_geller_christoph_soudce"]
+    },
+    "christoph_geller_padova_1639": {
+     "jmeno": "Christoph Geller z Vratislavi, doktor v Padově",
+     "krest": "Christophorus Geller",
+     "roky": "zápis a promoce 1639",
+     "stav": "doc",
+     "vazba": "Úplné jméno a oba obory doktorského titulu odpovídají nyskému městskému soudci z roku 1654. Ztotožnění je pravděpodobné.",
+     "fakta": ["Dne 9. 3. 1639 je zapsán v matrice německé artistické korporace v Padově. Dne 10. 7. promoval na doktora filozofie a medicíny jako Slezan z Vratislavi."],
+     "zaznamy": ["j_1639_padova_geller_christophorus"]
+    },
+    "thomas_gull_leskovec": {
+     "jmeno": "Thomas Güll z Leskovce",
+     "roky": "doložen roku 1710",
+     "stav": "doc",
+     "vazba": "Vztah k rychtářské rodině a ke stejnojmenným z Moravice zůstává otevřený.",
+     "fakta": ["Za 107 zlatých převzal zahradu od svého otce. První přípis je z roku 1710. Křestní jméno otce v čteném úseku chybí."],
+     "zaznamy": ["j_1710_leskovec_gull_thomas_zahrada"]
+    },
+    "friedrich_heintz_leskovec": {
+     "jmeno": "Friedrich Heintz z Leskovce",
+     "roky": "doložen roku 1731",
+     "stav": "doc",
+     "vazba": "Vztah ke Christophu Heintzovi doloženému v Leskovci roku 1653 zůstává otevřený.",
+     "fakta": ["Dne 26. 8. 1731 prodal svůj domek Martinu Grabnerovi za 83 zlatých."],
+     "zaznamy": ["j_1731_leskovec_heintz_friedrich_prodej"]
+    },
+    "carl_joseph_bartsch_leskovec": {
+     "jmeno": "Carl Joseph Bartsch, sirotčí poručník v Leskovci",
+     "roky": "doložen roku 1734",
+     "stav": "doc",
+     "vazba": "Vztah k dříve doloženým Bartschovým a totožnost svěřených sirotků zůstávají otevřené.",
+     "fakta": ["V březnu 1734 obdržel jako sirotčí poručník dva zlaté při splátce za domek, který roku 1731 koupil Martin Grabner od Friedricha Heintze."],
+     "zaznamy": ["j_1734_leskovec_bartsch_carl_joseph_porucnik"]
+    },
+    "georg_berger_karlovec": {
+     "jmeno": "Georg Berger z Karlovce",
+     "roky": "doložen roku 1688",
+     "stav": "doc",
+     "vazba": "Vztah k Hansi Bergerovi a jeho vdově Marině zůstává otevřený.",
+     "fakta": ["Dne 8. 3. 1688 prodal domek se zahradou Hansi Schoberovi za 72 moravských zlatých. Přípis pravděpodobně z roku 1701 jmenuje Georgovy dědice bez křestních jmen."],
+     "zaznamy": ["j_1688_karlovec_berger_georg_prodej"]
     },
     "leopold_geller_nisa": {
      "jmeno": "Leopold Geller z Nisy",
@@ -1373,7 +1414,7 @@
      "stav": "doc",
      "vazba": "Při koupi kunčické rychty v březnu 1646 by mu bylo čtrnáct let. Jde o jmenovce rychtáře.",
      "fakta": [
-      "Otec je v křtu ve Středě Slezské zapsán jako Melchior Giller. Povolání se jeví jako pekař (becker?).",
+      "Otec je v křtu ve Středě Slezské zapsán jako Melchior Giller. Nové čtení podporuje povolání pekaře (becker).",
       "Christoph pokřtěný v téže farnosti roku 1620 měl otce Christofa Gellera. Příbuzenství dvou doložených rodin zůstává otevřené."
      ],
      "zdroje": [{"nazev": "FamilySearch, Neumarkt, AS 1983, sn. 86, č. 87", "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RKN"}],
@@ -12126,7 +12167,7 @@
             "jmeno": "Christoph Geller z Nisy",
             "roky": "doložen 1651 a 1654",
             "stav": "doc",
-            "pozn": "Doktor filozofie a medicíny, městský soudce.",
+            "pozn": "Doktor filozofie a medicíny, městský soudce. Pravděpodobně absolvent Padovy z roku 1639.",
             "profil": "christoph_geller_nisa_soudce"
           },
           {

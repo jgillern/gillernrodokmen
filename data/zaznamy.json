@@ -11586,7 +11586,7 @@
   "druh": "N",
   "datum": "14. 8. 1620",
   "nazev": "Neumarkt · Křest Christopha Gellera",
-  "shrnuti": "Dne 14. 8. 1620 byl v Neumarktu (Środa Śląska) pokřtěn Christoph, syn Christofa Gellera. Křest matku nejmenuje. Čtení povolání „Bierschröter“ je nejisté. Vztah ke kunčickému rychtáři stejného jména zůstává otevřený.",
+  "shrnuti": "Dne 14. 8. 1620 byl v Neumarktu (Środa Śląska) pokřtěn Christoph, syn Christofa Gellera. Křest matku nejmenuje. Čtení povolání „Bierschröter“ je nejisté. Vztah ke kunčickému rychtáři stejného jména zůstává otevřený. Kmotrem je podle nového čtení pravděpodobně švec Christof Junge (?).",
   "strana": "sn. 194/283, s. 89 podle rejstříku, pravá strana, zápis 71",
   "svazek": "fs_neumarkt_kat_n_1612_1642",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RCC?view=explore",
@@ -11882,7 +11882,7 @@
   "druh": "N",
   "datum": "10. 10. 1631",
   "nazev": "Neumarkt · Křest Christopha Gillera, syna Melchiora",
-  "shrnuti": "Christoph byl pokřtěn ve Středě Slezské. Otec Melchior Giller byl podle nejistého čtení pekař („becker“). Při koupi kunčické rychty v březnu 1646 by dítěti bylo čtrnáct let.",
+  "shrnuti": "Christoph byl pokřtěn ve Středě Slezské. Otec Melchior Giller byl podle opakovaného čtení pravděpodobně pekař („becker“). Při koupi kunčické rychty v březnu 1646 by dítěti bylo čtrnáct let.",
   "strana": "AS 1983, sn. 86/283, s. 196 vpravo, č. 87",
   "svazek": "fs_neumarkt_kat_n_1612_1642",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RKN",
@@ -12594,7 +12594,7 @@
   "druh": "J",
   "datum": "8. 5. 1678",
   "nazev": "Karlovec · Marina Bergerová, vdova po Hansu Bergerovi, prodává dům",
-  "shrnuti": "Marina, vdova po Hansi Bergerovi, prodala domácí usedlost Andreasu Johnovi za 54 moravských zlatých.",
+  "shrnuti": "Marina, vdova po Hansi Bergerovi, prodala domácí usedlost Andreasu Johnovi za 54 moravských zlatých. Závěrečná doložka potvrzuje, že jí bylo vyplaceno 21 zlatých jako celý její vlastní podíl.",
   "strana": "inv. 35, DGS 007253010, sn. 62, fol. 47r",
   "svazek": "karlovec_gruntovnice_35_7253010",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G94V-TQK2?i=61",
@@ -12870,5 +12870,60 @@
   "svazek": "stary_rozmital_10",
   "odkaz": "https://ebadatelna.soapraha.cz/d/12500/31",
   "pozn": "Kandidátní doklad. Marie Sýkorová je v oddavkách roku 1808 z č. 9, v křtu její dcery 1821 je jako Mariina matka uvedena Magdalena Blahová (?)."
+ },
+ {
+  "klic": "j_1639_padova_geller_christophorus",
+  "druh": "J",
+  "datum": "10. 7. 1639",
+  "nazev": "Padova · Doktorát Christopha Gellera z Vratislavi",
+  "shrnuti": "Kryštof Geller, Slezan z Vratislavi, se 9. 3. 1639 zapsal do matriky a 10. 7. promoval na doktora filozofie a medicíny. Oba obory a shodné jméno podporují ztotožnění s nyským soudcem z roku 1654.",
+  "strana": "Weigle s. 348, č. 312, předloha ms. 468 s. 21; Zonta s. 202, č. 379",
+  "svazek": "edice_padova_weigle_1965",
+  "odkaz": "https://perspectivia.net/servlets/MCRFileNodeServlet/ploneimport4_derivate_00008192/weigle_doktorpromotionen.pdf#page=25",
+  "pozn": "Weigle ověřen cíleně v textové vrstvě. Výřez je vizuálně ověřený paralelní biogram Zonty, který cituje MNGA č. 2085 a AUP 468. Originální padovské rukopisy nečteny."
+ },
+ {
+  "klic": "j_1710_leskovec_gull_thomas_zahrada",
+  "druh": "J",
+  "datum": "1710, podle první zapsané platby",
+  "nazev": "Leskovec · Thomas Güll kupuje otcovu zahradu",
+  "shrnuti": "Thomas Güll koupil od svého otce zahradu za 107 zlatých. Otcovo křestní jméno v čteném úseku chybí. První přípis je z roku 1710, roční splátky od masopustu 1711.",
+  "strana": "č. 80, DGS 005330566, sn. 176, tištěné fol. 86r, rukou 98, č. 10",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-5QC?i=175&groupId=1918632",
+  "pozn": "Příjmení je psáno güll; vazba na stejnojmenné z Moravice zůstává otevřená."
+ },
+ {
+  "klic": "j_1731_leskovec_heintz_friedrich_prodej",
+  "druh": "J",
+  "datum": "26. 8. 1731",
+  "nazev": "Leskovec · Friedrich Heintz prodává domek Martinu Grabnerovi",
+  "shrnuti": "Friedrich Heintz prodal Martinu Grabnerovi domek za 83 zlatých. Závdavek 50 zlatých, roční splátka tři zlaté o Hromnicích. V navazujícím účtu je sirotčí poručník Carl Joseph Bartsch.",
+  "strana": "č. 80, DGS 005330566, sn. 330, tištěné fol. 197r, rukou 176",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-81R4-B4P?i=329&groupId=1918632",
+  "pozn": "Podoba označení domku je nejistá. K příbuznosti s leskoveckými Heintzovými doloženými v 17. století doklad chybí."
+ },
+ {
+  "klic": "j_1734_leskovec_bartsch_carl_joseph_porucnik",
+  "druh": "J",
+  "datum": "13. 3. 1734 (?)",
+  "nazev": "Leskovec · Carl Joseph Bartsch přebírá splátku jako sirotčí poručník",
+  "shrnuti": "V účtu Martina Grabnera přijal Carl Joseph Bartsch dva zlaté jako sirotčí poručník. Po splátce zbývalo uhradit 27 zlatých. Jména sirotků a příbuznost v čteném přípisu neuvedeny.",
+  "strana": "č. 80, DGS 005330566, sn. 331, tištěné fol. 197v",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-81R4-BSY?i=330&groupId=1918632",
+  "pozn": "Číslice dne je čtena 13 s výhradou. Pravý okraj výřezu není zachycen, ostatní osoby jsou proto nečitelné."
+ },
+ {
+  "klic": "j_1688_karlovec_berger_georg_prodej",
+  "druh": "J",
+  "datum": "8. 3. 1688",
+  "nazev": "Karlovec · Georg Berger prodává domek se zahradou Hansi Schoberovi",
+  "shrnuti": "Georg Berger prodal domek a zahradu za 72 moravských zlatých Hansi Schoberovi. Přípis patrně z 15. 3. 1701 uvádí šest zlatých vyplacených Georgovým dědicům. Vztah k Hansi Bergerovi a jeho vdově z roku 1678 zůstává otevřený.",
+  "strana": "inv. 35, DGS 007253010, sn. 74, fol. 57r (tužkou 78)",
+  "svazek": "karlovec_gruntovnice_35_7253010",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994V-TQXF?i=73&groupId=1918632",
+  "pozn": "Oprava staršího pracovního čtení Gebauer na Schober podle záhlaví a první věty. Výřez zahrnuje i účet."
  }
 ]

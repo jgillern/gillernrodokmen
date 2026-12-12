@@ -13804,5 +13804,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1639_padova_geller_christophorus": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1710_leskovec_gull_thomas_zahrada": {
+  "boxes": [
+   [
+    0.035,
+    0.067,
+    0.99,
+    0.64
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1731_leskovec_heintz_friedrich_prodej": {
+  "boxes": [
+   [
+    0.015,
+    0.07,
+    0.99,
+    0.62
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1734_leskovec_bartsch_carl_joseph_porucnik": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1688_karlovec_berger_georg_prodej": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

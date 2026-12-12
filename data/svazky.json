@@ -4654,5 +4654,19 @@
   "svazek": "Starý Rožmitál 10, oddaní",
   "popis": "Oddíl Bezděkov pod Třemšínem na s. 67, svatba Sýkora–Blahová na sn. 31.",
   "url": "https://ebadatelna.soapraha.cz/d/12500"
+ },
+ "edice_padova_weigle_1965": {
+  "archiv": "Archivio antico dell’Università di Padova, ms. 468 a matriční údaje z mss. 465/466",
+  "portal": "Perspectivia.net a repozitář Universität Stuttgart",
+  "svazek": "Zápisy o německých doktorátech filozofie a medicíny v Padově, 1616–1663, edice Fritz Weigle, 1965",
+  "popis": "QFIAB 45, s. 325–384. Záznam č. 312 na s. 348, předloha ms. 468 s. 21. Jmenný doklad v textové vrstvě edice; paralelní výřez z biogramu č. 379 u Claudie Zonty.",
+  "url": "https://perspectivia.net/receive/ploneimport4_mods_00008192"
+ },
+ "leskovec_gruntovni_80_5330566": {
+  "archiv": "Zemský archiv v Opavě, gruntovní kniha č. 80, 217000010-0000189-0000080",
+  "portal": "FamilySearch, DGS 005330566",
+  "svazek": "Leskovec nad Moravicí, gruntovní kniha 1669–1768",
+  "popis": "556 snímků. Karta uvádí 319 folií a absenci indexu. Na sn. 4–5 dochována ručně psaná Lista s odkazy ve starší foliaci.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-T6L?i=0&groupId=1918632"
  }
 }

@@ -1,3 +1,9 @@
+## T6, Bolkenhain, Kobiela a Radomsko 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-1, T6-3 až T6-6 | Prověřit nové doklady k rodinám mimo hlavní strom | 6 | otevřená | velký | FamilySearch, AP Legnica, AP Opole, BSB, BaSIA, PTG | ChatGPT | Hotovo č. 2756–2776 v tomto kole. Dva křty a pohřeb Zehgeových, oddavky Lindenau, jmenovitá držba Siegfrieda v Bogdanówě, Engemann a prvopis Eduardových oddavek podle rejstříku. [Výsledek](../2026-12-12-nezarazeni-bolkenhain-kobiela/README.md) |
+
 ## Původ Christopha 12. 12. 2026 · Moreno, Leskovec a Lehnice
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

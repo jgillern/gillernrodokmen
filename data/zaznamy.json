@@ -7278,7 +7278,7 @@
   "druh": "N",
   "datum": "13. 11. 1841",
   "nazev": "Narození a křest Celestyny Marie Gillernové, ověřený opis",
-  "shrnuti": "Celestyna Maria se narodila 13. 11. 1841 v Żarkách a byla pokřtěna 7. 11. 1847 v Godzianówě. Narození nechal 13. 6. 1853 dodatečně zanést otec Rudolf Gillern, 47letý přednosta stanice Płyćwia, s manželkou Otylií rozenou Raseckou, 31 let. Mezi lidmi u křtu je jmenována Antonina Gillernová.",
+  "shrnuti": "Celestyna Maria se narodila 13. 11. 1841 v Żarkách a byla pokřtěna 7. 11. 1847 v Godzianówě. Narození nechal 13. 6. 1853 dodatečně zanést otec Rudolf Gillern, 47letý přednosta stanice Płyćwia, s manželkou Otylií rozenou Raseckou, 31 let. Antonina Gillernová je uvedena mezi asistujícími u křtu.",
   "strana": "Wiskitki, přílohy 1859, s. 57, sn. 61/90, 60.jpg, příloha k oddavkám č. 66. Godzianów N 1853 č. 24.",
   "svazek": "wiskitki_alegata_1859",
   "odkaz": "https://metryki.genealodzy.pl/index.php?id=43&kt=1859&op=pg&plik=60.jpg&sy=7000",
@@ -12343,5 +12343,60 @@
   "strana": "s. 22–23, sn. 15, třetí zápis vpravo",
   "odkaz": "https://digi.ceskearchivy.cz/8774/15",
   "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá."
+ },
+ {
+  "klic": "j_1784_zimmermann_beithmannsdorf_hundt",
+  "druh": "J",
+  "datum": "1784",
+  "nazev": "Carl Siegfried von Hundt drží léno Beithmannsdorf",
+  "shrnuti": "Zimmermann jmenuje Carla Siegfrieda svobodného pána von Hundt jako držitele léna Beithmannsdorf (Bogdanów). Roku 1786 jeho převod na syna Hanse doložil dobový tisk.",
+  "strana": "sv. III, s. 379, č. 3, sn. 389",
+  "svazek": "tisk_zimmermann_schlesien_1784_iii",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10014526?page=389",
+  "pozn": "Přečten celý oddíl č. 3 na obrazu. Sousední oddíl č. 2 odlišuje na Brucksteinu Antona von Hundt. Přímý doklad o rodičích Caroline zde není."
+ },
+ {
+  "klic": "n_1838_bolkenhain_zehge_hermann_paul_felix",
+  "druh": "N",
+  "datum": "30. 12. 1838",
+  "nazev": "Narození a křest Hermanna Paula Felixe Zehgeho",
+  "shrnuti": "Narodil se 30. 12. 1838 v Bolkenhainu, pokřtěn 16. 1. 1839. Rodiče Christian Gottlieb Zehge, obchodník a výrobce sukna, a Sophie Friederike rozená von Gillern.",
+  "svazek": "bolkenhain_ev_n_1838_1840_dgs5480513",
+  "strana": "s. 118, č. 12, sn. 121 vlevo dole",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99H-69TR",
+  "pozn": "Křest je v oddílu 1839. Dvě jména jsou společná dvěma lehnickým křtům. Totožnost matky s jednou z lehnických sester a totožnost dítěte s vratislavským dědicem Paulem jsou otevřené."
+ },
+ {
+  "klic": "n_1840_bolkenhain_zehge_hugo_wilhelm_august_guido",
+  "druh": "N",
+  "datum": "29. 10. 1840",
+  "nazev": "Narození a křest Huga Wilhelma Augusta Guida Zehgeho",
+  "shrnuti": "Narodil se 29. 10. 1840 v Bolkenhainu, pokřtěn 19. 11. 1840. Rodiče Christian Gottlieb Zehge, obchodník se suknem a výrobce sukna, a Sophie Friederike rozená von Gillern. Křestní svědkyně Charlotte Zehgeová byla ze Střihomi.",
+  "svazek": "bolkenhain_ev_n_1838_1840_dgs5480513",
+  "strana": "s. 244, č. 195, sn. 248 vlevo nahoře",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899H-69TV",
+  "pozn": "Druhý obrazový doklad dvou křestních jmen matky. Vztah k lehnickým dívkám pokřtěným 1797 a 1798 vyžaduje další doklad."
+ },
+ {
+  "klic": "j_1849_bolkenhain_zehge_dum38",
+  "druh": "J",
+  "datum": "27. 6. 1849",
+  "nazev": "Christian Gottlieb Zehge nabízí dům č. 38 v Bolkenhainu",
+  "shrnuti": "C. G. Zehge nabízí prodej nebo pronájem domu č. 38 v Bolkenhainu, který je příslušný ke Klein-Waltersdorfu, s polnostmi, ovocným sadem a vinicí.",
+  "svazek": "tisk_bote_riesengebirge_1849_51",
+  "strana": "č. 51, s. 818, sn. 14, pravý sloupec, inzerát 2441",
+  "odkaz": "https://jbc.bj.uj.edu.pl/Content/753806/0051_NDIGCZAS040199_109695546.pdf#page=14",
+  "pozn": "Přečteno z obrazu. Číslo v inzerátu je číslem domu, shoda s pozemkovou vložkou není doložena."
+ },
+ {
+  "klic": "z_1841_bolkenhain_zehge_hugo_wilhelm_august_guido",
+  "druh": "Z",
+  "datum": "31. 3. 1841",
+  "nazev": "Úmrtí a pohřeb Huga Wilhelma Augusta Guida Zehgeho v Bolkenhainu",
+  "shrnuti": "Hugo Wilhelm August Guido zemřel 31. 3. 1841 na křeče v pěti měsících a byl pohřben 3. 4. 1841. Rodiče Christian Gottlieb Zehge a Sophie Friederike rozená von Gillern.",
+  "strana": "s. 7, č. 56, sn. 9 z 22, poslední zápis",
+  "svazek": "bolkenhain_ev_z_1841_ap_legnica",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/1dab7a43031f03773f6914131d7b88d61e24b4491f1e85f3616fb4650d0273b0",
+  "pozn": "Přečten celý zápis na snímku. Jména a věk odpovídají křtu v Bolkenhainu 19. 11. 1840."
  }
 ]

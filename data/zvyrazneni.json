@@ -13240,5 +13240,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1784_zimmermann_beithmannsdorf_hundt": {
+  "boxes": [
+   [
+    0.04,
+    0.51,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": "Položka č. 3."
+ },
+ "n_1838_bolkenhain_zehge_hermann_paul_felix": {
+  "boxes": [
+   [
+    0.01,
+    0.36,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1840_bolkenhain_zehge_hugo_wilhelm_august_guido": {
+  "boxes": [
+   [
+    0.01,
+    0.39,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1849_bolkenhain_zehge_dum38": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1841_bolkenhain_zehge_hugo_wilhelm_august_guido": {
+  "boxes": [
+   [
+    0.01,
+    0.22,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": "Č. 56, Bolkenhain."
  }
 }

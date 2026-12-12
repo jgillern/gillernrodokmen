@@ -7980,6 +7980,7 @@
       "vazba": "Malíř slezského původu působící v Poznani. Jeho rodiče a vazba k hlavnímu stromu zůstávají otevření.",
       "fakta": [
         "Matriční přehled katolické farnosti sv. Markéty v Poznani, položka 62, dokládá sňatek 23. 11. 1830. Ženich „Josephus Edvardus Gillern“, malíř, měl 36 let, nevěsta Anna Maj 24 let. Oba bydleli v Chwaliszewu a vzali se v kostele. Přehled neuvádí jména rodičů, rodiště ani svědky.",
+        "Nezávislý index BaSIA k prvopisu AAP PM 228/2, zápis 62/1830, jmenuje u sňatku také Henrica Boetkeho, účetního vládního obvodu, a Daniela Zillera z Poznaně. Jejich role a text prvopisu čekají na ověření.",
         "Literatura klade jeho narození na 3. 8. 1794 do Wanowitzu (Wojnowice u Hlubčic) a uvádí studium ve Vídni v letech 1814–1817. Jméno otce v původním dokladu zatím ověřeno není.",
         "Alfred Brosig uvádí, že kolem roku 1844 bydlel v Poznani na Wilhelmowském náměstí č. 1. Jde o pozdější biografickou zprávu. Literatura uvádí různá data jeho úmrtí."
       ],
@@ -7996,6 +7997,10 @@
         {
           "nazev": "Archiwum Państwowe w Poznaniu, 53/3459/0/2/3, s. 11, č. 62, sn. 8",
           "odkaz": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1485643"
+        },
+        {
+          "nazev": "BaSIA, rejstříkový výpis z AAP PM 228/2, oddavky 1830 č. 62",
+          "odkaz": "https://basia.famula.pl/record/QUFQX1BNIDIyOF8tXzJfMF82Ml9fXzE4MzBfODVlMTI5MWYxYzA2Zjc0N2RkOTRhY2I3ODIxNWNkZGVfa2F0X2I"
         },
         {
           "nazev": "Halina Załęska, Edward Gillern – malarz poznański z pierwszej połowy XIX wieku, 1967, s. 35–69 (bibliografie)",
@@ -8966,6 +8971,7 @@
         "Zemřela 5. 12. 1793 na Schützendorfu u Münsterbergu na zhoubnou žlučovou a hnilobnou horečku. Dobové oznámení ji uvádí jako rozenou svobodnou paní von Giller. Katalog AP Opole 45/159/0 jmenuje téhož roku na tomto statku Carla Siegfrieda von Hundt.",
         "Podle katolického soupisu Kamnig byla pohřbena 7. 12. 1793 v Kamnigu a zemřela ve věku 56 let. V křtech dětí od roku 1763 ji soupis vede jako Josephu, v roce 1793 jako Karoline. U dceřina křtu č. 23/1766 redaktor uvádí i čtení rozená von Hund. Obraz křtu čeká na ověření.",
         "V březnu 1786 tisk zaznamenal, že její manžel Siegfried přenechal synovi Hansovi lenní statek Boittmannsdorf na Grottkavsku. Hansovu matku oznámení nejmenuje.",
+        "Roku 1784 uvádí Zimmermann jejího manžela Carla Siegfrieda jmenovitě jako držitele léna Beithmannsdorf (Bogdanów). Ke katolickým dokladům rodiny vede také farnost Kühschmalz (Kobiela).",
         "V březnu 1793 tisk oznámil, že baron von Hundt ze Schützendorfu prodal Koschpendorf (dnešní Chociebórz) panu von Döbschützovi. [Úsudek] Podle sídla a držby Schützendorfu šlo pravděpodobně o jejího manžela.",
         "[Úsudek] Shoda jmen Josepha a Carolina, rodného příjmení a dopočteného roku narození ukazuje na Marii Josefu Elisabethu Carolinu Antonii, pokřtěnou roku 1737 v Rettkau. Rozhodující bude doklad o rodičích nebo původu nevěsty."
       ],
@@ -8973,20 +8979,23 @@
         "z_1793_schuetzendorf_hund_caroline_giller_tisk",
         "z_1793_kamnig_hund_caroline_ofb",
         "j_1786_schuetzendorf_hund_boitmannsdorf",
-        "j_1793_koschpendorf_hundt_prodej"
+        "j_1793_koschpendorf_hundt_prodej",
+        "j_1784_zimmermann_beithmannsdorf_hundt"
       ]
     },
     "sophie_zehge_bolkenhain": {
       "jmeno": "Sophie Zehgeová, rozená svobodná paní von Gillern",
-      "krest": "Sophie",
+      "krest": "Sophie Friederike",
       "roky": "× 26. 9. 1837 Bolkenhain",
       "stav": "doc",
-      "vazba": "Manželka obchodníka C. G. Zehgeho v Bolkenhainu (Bolków). Rodiče nejsou doloženi.",
+      "vazba": "Manželka obchodníka a výrobce sukna Christiana Gottlieba Zehgeho v Bolkenhainu (Bolków). Rodiče se dál hledají.",
       "fakta": [
         "Dne 26. 9. 1837 se v Bolkenhainu oženil C. G. Zehge se Sophií svobodnou paní von Gillern.",
-        "Koncem prosince 1838 se paní obchodníka Zehgeho, rozené von Gillern, v Bolkenhainu narodil syn; jméno dítěte zpráva neuvádí.",
+        "Syn Hermann Paul Felix Zehge se narodil v Bolkenhainu 30. 12. 1838 a byl pokřtěn 16. 1. 1839. Zápis jmenuje otce Christiana Gottlieba Zehgeho, obchodníka a výrobce sukna, a matku Sophii Friederiku rozenou von Gillern.",
         "[domněnka] Mohla pocházet z lehnické rodiny majora Friedricha Wilhelma von Gillern a Mariany rozené von Rochow, kde jsou doloženy dvě dcery jménem Sophie (1797, 1798). V Bolkenhainu zemřel roku 1844 Alexander von König ve 24. roce, pravděpodobně syn lehnické Sophie provdané roku 1818 za poručíka von König. Sophie Zehgeová tak mohla být jeho tetou, nebo matkou, pokud se ovdovělá Sophie von König znovu vdala. Oddací zápis s rodiči nevěsty dosud k dispozici není.",
-        "Dne 29. 10. 1840 se v Bolkenhainu narodil syn paní obchodníka se suknem Zehgeho; rodné jméno matky ani jméno dítěte zpráva neuvádí.",
+        "Syn Hugo Wilhelm August Guido Zehge se narodil v Bolkenhainu 29. 10. 1840 a byl pokřtěn 19. 11. 1840. Zápis znovu jmenuje oba rodiče, mezi křestními svědky je Charlotte Zehgeová ze Střihomi.",
+        "Hugo zemřel 31. 3. 1841 ve věku pěti měsíců. Při pohřbu 3. 4. 1841 jsou znovu zapsáni oba rodiče.",
+        "Dne 27. 6. 1849 otiskly noviny inzerát C. G. Zehgeho na prodej nebo pronájem domu č. 38 v Bolkenhainu, příslušného ke Klein-Waltersdorfu.",
         "Obchodník C. G. Zehge v Bolkenhainu byl roku 1846 potvrzen jako agent Berlínské požární pojišťovny.",
         "Evangelická pohřební kniha Bolkenhainu 1848–1859 její úmrtí neuvádí. Zapisuje 17. 11. 1850 smrt vdovy Johanne Friederike Zehge rozené Gelhold (?), 73 let, [domněnka] nejspíš matky nebo tchyně obchodníka Zehgeho, a roku 1850 dítě obchodníka Schlaweho a Eveline (?) rozené von König.",
         "Obchodník Zehge byl v Bolkenhainu ještě v září 1853, kdy složil agenturu Pruské národní pojišťovny. Podle rejstříku polských matrik byl roku 1834 v Bolkenhainu pokřtěn syn Christiana Gottlieba Zehgeho a Johanny Christiany Eleonory rozené Geschwendt. [úsudek] Pokud jde o téhož C. G. Zehgeho, byla Sophie jeho druhou manželkou.",
@@ -8999,12 +9008,16 @@
         "z_1844_bolkenhain_koenig_alexander_pbl",
         "n_1840_bolkenhain_zehge_syn_pbl",
         "j_1846_bolkenhain_zehge_agent_pbl",
-        "j_1913_breslau_gillern_thekla_dedici"
+        "j_1913_breslau_gillern_thekla_dedici",
+        "n_1838_bolkenhain_zehge_hermann_paul_felix",
+        "n_1840_bolkenhain_zehge_hugo_wilhelm_august_guido",
+        "z_1841_bolkenhain_zehge_hugo_wilhelm_august_guido",
+        "j_1849_bolkenhain_zehge_dum38"
       ],
       "vztahy": [
         {
           "vztah": "manžel",
-          "text": "C. G. Zehge, obchodník v Bolkenhainu"
+          "text": "Christian Gottlieb Zehge, obchodník a výrobce sukna v Bolkenhainu"
         },
         {
           "vztah": "možná totožná nebo sestra (domněnka)",
@@ -12302,10 +12315,10 @@
             "profil": "sophie_liegnitz_von_koenig"
           },
           {
-            "jmeno": "Sophie Zehgeová, rozená von Gillern",
+            "jmeno": "Sophie Friederike Zehgeová, rozená von Gillern",
             "stav": "doc",
             "roky": "× 26. 9. 1837 Bolkenhain",
-            "pozn": "Manželka obchodníka C. G. Zehgeho. Rodiče neznámí; možná souvisí s lehnickou Sophií provdanou von König.",
+            "pozn": "Manželka Christiana Gottlieba Zehgeho, v letech 1838 a 1840 matka Hermanna a Huga. Rodiče se dál hledají.",
             "profil": "sophie_zehge_bolkenhain"
           },
           {

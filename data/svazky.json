@@ -4521,5 +4521,33 @@
   "svazek": "Sedlec-BN 12, narození, oddíl Sušetice",
   "popis": "Křest Josefa Pelíka z č. 10, s. 36, sn. 39.",
   "url": "https://ebadatelna.soapraha.cz/d/11706"
+ },
+ "tisk_zimmermann_schlesien_1784_iii": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10014526",
+  "portal": "Münchener DigitalisierungsZentrum",
+  "svazek": "Friedrich Albert Zimmermann, Beyträge zur Beschreibung von Schlesien III, Brieg 1784",
+  "popis": "Šestý oddíl o kraji Grottkau. Strana 379 odpovídá snímku 389.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10014526"
+ },
+ "bolkenhain_ev_n_1838_1840_dgs5480513": {
+  "archiv": "FamilySearch, DGS 005480513",
+  "portal": "FamilySearch",
+  "svazek": "Evangelická matrika křtů Bolkenhain (Bolków), doklady z let 1838–1840",
+  "popis": "Roční oddíly podle data křtu. Městské zápisy označeny Bolkenhain. Vlevo text, vpravo souhrnné rubriky.",
+  "url": "https://www.familysearch.org/en/search/catalog/olib:2562617"
+ },
+ "tisk_bote_riesengebirge_1849_51": {
+  "archiv": "Biblioteka Jagiellońska, NDIGCZAS040199, 109695546",
+  "portal": "Jagiellońska Biblioteka Cyfrowa",
+  "svazek": "Der Bote aus dem Riesen-Gebirge, 37, č. 51, 27. 6. 1849",
+  "popis": "S. 818 odpovídá sn. 14. Rubrika Zu verkaufen oder zu verpachten.",
+  "url": "https://jbc.bj.uj.edu.pl/Content/753806/0051_NDIGCZAS040199_109695546.pdf"
+ },
+ "bolkenhain_ev_z_1841_ap_legnica": {
+  "archiv": "Archiwum Państwowe we Wrocławiu, Oddział w Legnicy, 85/54/0/16/86",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Evangelické pohřby Bolkenhain (Bolków) 1841",
+  "popis": "22 snímků. Rukopisná strana 7 je na snímku 9.",
+  "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10993656"
  }
 }

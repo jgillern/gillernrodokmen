@@ -714,8 +714,8 @@
     "archiv": "SOA Třeboň – Sbírka matrik Jihočeského kraje",
     "portal": "Digitální archiv SOA v Třeboni",
     "svazek": "Čimelice, kniha 12, O 1739–1784 (inv. č. 946)",
-    "popis": "Kniha oddaných fary Čimelice, česky, chronologicky, foliace; vevázaný rejstřík (písm. L). Výstřižky poslal Jan Gillern (odkaz na snímek zatím chybí).",
-    "url": "https://digi.ceskearchivy.cz/"
+    "popis": "Chronologická kniha oddaných fary Čimelice s vevázaným rejstříkem. Zápis oddavek Martina Linka je na snímku 28 vlevo.",
+    "url": "https://digi.ceskearchivy.cz/2986"
   },
   "veselicko_2": {
     "archiv": "SOA Třeboň – Sbírka matrik Jihočeského kraje",
@@ -4423,5 +4423,12 @@
   "svazek": "Střezimíř 10, Matrica copulatorum IV, oddaní 1815–1838",
   "popis": "Oddíly po obcích. Mezno 1816–1838 začíná na s. 33, sn. 34.",
   "url": "https://ebadatelna.soapraha.cz/d/12586/1"
+ },
+ "zdikovec_21": {
+  "archiv": "SOA Třeboň, Sbírka matrik Jihočeského kraje, Zdíkovec 21",
+  "portal": "DigiArchiv SOA Třeboň",
+  "svazek": "Zdíkovec 21, oddaní 1781–1827",
+  "popis": "124 snímků. Starší zápisy jsou společné a od roku 1784 převažují oddíly po vsích. Malý Zdíkov je na sn. 96–101 a Velký Zdíkov 1785–1818 na sn. 102–114.",
+  "url": "https://digi.ceskearchivy.cz/8793"
  }
 }

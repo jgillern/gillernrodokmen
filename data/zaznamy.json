@@ -982,10 +982,11 @@
     "druh": "N",
     "datum": "6. 10. 1807",
     "nazev": "Narození Kateřiny Sovové, Masákova Lhota č. 53",
-    "shrnuti": "6. 10. 1807 narozena, 7. 10. pokřtěna, Masákova Lhota č. 53: Kateřina Sovová, dcera Tomáše Sovy, domkáře, poddaného k Zdíkovu, a Rozyny, dcery † … Hada (?), sedláka z … (?), a matky Anny, poddaných … (?) č. 2 (čtení příjmení a obce nejisté). Kmotři Alžběta Wondrová (?) z Kolářova (?) a Tomáš …, chalupník z Lhoty; porodní bába Kateřina Myšková (?) ze Lhoty.",
+    "shrnuti": "6. 10. 1807 narozena, 7. 10. pokřtěna, Masákova Lhota č. 53: Kateřina Sovová, dcera Tomáše Sovy, domkáře a bednáře, poddaného k Zdíkovu, a Rozyny, dcery zemřelého Pavla Hada, sedláka ze Zdíkova, a Anny. V údaji o rodičích Rozyny stojí č. 2. Kmotři Alžběta Wondrová (?) z Kolářova (?) a Tomáš …, chalupník z Lhoty.",
     "svazek": "zdikovec_3",
-    "strana": "73 (Lhota Masákova)",
-    "odkaz": "https://digi.ceskearchivy.cz/8775/34"
+    "strana": "Zdíkovec 3, s. 73 vpravo, Masákova Lhota, předposlední řádek",
+    "odkaz": "https://digi.ceskearchivy.cz/8775/33",
+    "pozn": "Znovu přečten zvětšený snímek. Starý odkaz končil /34 a otevíral následující dvojstranu s. 74–75. Podmínky SOA Třeboň omezují další zveřejňování obrazů."
   },
   {
     "klic": "n_1809_sova_vaclav",
@@ -1012,7 +1013,7 @@
     "druh": "N",
     "datum": "30. 5. 1802",
     "nazev": "Narození Františka Vaňka, Zdíkov č. 58 (mlýn)",
-    "shrnuti": "30. 5. 1802 narozen, 31. 5. pokřtěn, Velký Zdíkov č. 58: František Vaněk, syn Josefa Vaňka, mlynáře, poddaného k Zdíkovu, a Rozálie, dcery † Jana … (?), sedláka z Branišova (?), a Anny, č. 24 (?). Kmotři Jan Myslík, sedlák z Branišova, a Anna; porodní bába Johanna Jiříčková (?) ze Zdíkova.",
+    "shrnuti": "30. 5. 1802 narozen, 31. 5. pokřtěn, Velký Zdíkov č. 58: František Vaněk, syn Josefa Vaňka, mlynáře, poddaného k Zdíkovu, a Rozálie, dcery zemřelého Jana Chalupy (?) a Anny z Branišova. Při jménu Jana je ještě druhá podoba za slovem „neb“. Číslo domu u rodičů je nejisté. Kmotři Jan Myslík, sedlák z Branišova, a Anna; porodní bába Johanna Jiříčková (?) ze Zdíkova.",
     "svazek": "zdikovec_2",
     "strana": "345 (Velký Zdíkov)",
     "odkaz": "https://digi.ceskearchivy.cz/8774/165"
@@ -1052,7 +1053,7 @@
     "druh": "N",
     "datum": "6. 8. 1807",
     "nazev": "Narození Anny Frantové, Zdíkov č. 26",
-    "shrnuti": "6. 8. 1807 narozena, 7. 8. pokřtěna, Velký Zdíkov č. 26: Anna Frantová, dcera Václava Franty, chalupníka, poddaného k Zdíkovu, a Kateřiny, dcery Jakuba Šulera (?), domkáře ze Zdíkova, a Ludmily. Kmotři Anna Železná a Vít Železný, chalupník ze Zdíkova; porodní bába Anna Šulerová (?) ze Zdíkova.",
+    "shrnuti": "6. 8. 1807 narozena, 7. 8. pokřtěna, Velký Zdíkov č. 26: Anna Frantová, dcera Václava Franty, chalupníka, a Kateřiny, dcery Jakuba Šulera (?), domkáře ze Zdíkova, a Ludmily. Číslo domu u rodičů Kateřiny je 23. Kmotři Anna Železná a Vít Železný, chalupník ze Zdíkova; porodní bába Anna Šulerová (?) ze Zdíkova.",
     "svazek": "zdikovec_3",
     "strana": "321 (Velký Zdíkov)",
     "odkaz": "https://digi.ceskearchivy.cz/8775/160"
@@ -1534,8 +1535,8 @@
     "nazev": "Sňatek Martina Linka a Barbory Hubertové, Čimelice („od Linka pod Lhotou“)",
     "shrnuti": "24. 10. 1756 oddáni (Jan Zielinský, kurát) – záhlaví „od Lynka pod Lhotau / Čimelice“: mládenec Martin, vlastní syn Pavla Linka, mlynáře pod Lhotou, s poctivou pannou Barborou, vlastní dcerou Jana Huberta (?), … (?) čimelického (?); oba poddaní čimeličtí. Ohlášky 3., 10. a 17. října. Svědci Jan Šustr (?) z Kralovic a Kateřina Winklerová ze Zvírotic (?), Jiřík Formánek ze Strpí (?). Týž den se oženil Martinův bratr Jan (s Mariannou, Barbořinou sestrou ?).",
     "svazek": "cimelice_12",
-    "strana": "fol. 29v, 1. zápis",
-    "odkaz": ""
+    "strana": "Čimelice 12, fol. 29v, dvojstrana 909–910, první zápis vlevo, snímek 28",
+    "odkaz": "https://digi.ceskearchivy.cz/2986/28"
   },
   {
     "klic": "o_1859_gillern_vejdovcova",
@@ -11995,5 +11996,27 @@
   "svazek": "cervenyujezd_01",
   "odkaz": "https://ebadatelna.soapraha.cz/d/3730/7",
   "pozn": "V matrice stojí „Pauli Kyzka“. Zápis neuvádí číslo domu. Výřez je pořízen z archivního prohlížeče v dostupném rozlišení."
+ },
+ {
+  "klic": "o_1799_zdikovec_bartusek_volfova",
+  "druh": "O",
+  "datum": "11. 11. 1799",
+  "nazev": "Oddavky Martina Bartuška a Mariany Volfové, Zdíkovec",
+  "shrnuti": "Čtyřiadvacetiletý Martin, syn zemřelého Víta Bartuška, sedláka v Malém Zdíkově, se oženil s devatenáctiletou Marianou, dcerou Václava Volfa z č. 1. V rubrice u ženicha je č. 7. Jména a obě čísla domu odpovídají údajům při křtu dcery Kateřiny v roce 1801.",
+  "strana": "Zdíkovec 21, snímek 97, s. 197 vpravo, druhý zápis",
+  "svazek": "zdikovec_21",
+  "odkaz": "https://digi.ceskearchivy.cz/8793/97",
+  "pozn": "Zápis přečten na zvětšeném snímku. Podmínky SOA Třeboň omezují další zveřejňování obrazů, proto je připojen přepis a přímý odkaz na originál."
+ },
+ {
+  "klic": "o_1796_zdikov_franta_sulerova",
+  "druh": "O",
+  "datum": "29. 5. 1796",
+  "nazev": "Oddavky Václava Franty a ovdovělé Kateřiny, Velký Zdíkov",
+  "shrnuti": "Sedmadvacetiletý svobodný Václav Franta, syn zemřelého sedláka Martina Franty ze Zdíkova, se oženil s třicetiletou Kateřinou, vdovou po Vavřinci Novotném (?). Matka nevěsty je Ludmila a v údaji u jejích rodičů je č. 23. [Úsudek] Pravděpodobně jde o manžele z křtů Anny Frantové (1797 a 1807). Čtení křestního jména nevěstina otce se liší od obou křtů.",
+  "strana": "Zdíkovec 21, snímek 105, s. 213 vpravo, předposlední zápis",
+  "svazek": "zdikovec_21",
+  "odkaz": "https://digi.ceskearchivy.cz/8793/105",
+  "pozn": "Příjmení a křestní jméno nevěstina otce i příjmení prvního muže jsou čteny nejistě. Podmínky SOA Třeboň omezují další zveřejňování obrazů, proto je připojen přepis a přímý odkaz na originál."
  }
 ]

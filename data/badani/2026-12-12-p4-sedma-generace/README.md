@@ -14,6 +14,8 @@ Dvě místa, která se na první pohled podobala, nepatří:
 
 Čteno ve vestavěném prohlížeči při zvětšení 40–50 %, odkazy: [sn. 28](https://ebadatelna.soapraha.cz/d/3718/28) · [sn. 34](https://ebadatelna.soapraha.cz/d/3718/34) · [sn. 40](https://ebadatelna.soapraha.cz/d/3718/40) · [sn. 42](https://ebadatelna.soapraha.cz/d/3718/42)
 
+**Doplněno (deník 3405):** prošel jsem i červen 1749 – únor 1750 (sn. 45–50). Čtyři křty jménem Martin, ale žádný z Řikova ani od Otradovce. Jeden zápis ze září 1749 (sn. 47) je vybledlý a nečitelný. Dál zbývá zbytek roku 1750 (od sn. 51) a roky 1745–1746 (sn. 1–27).
+
 ## Vavřinec Myslík – oddavky (P4-1)
 
 **NALEZENO: otec Vavřince je Jakub Myslík z Branišova (nový předek č. 192).** Zdíkovec 21 (O 1781–1827), oddíl Branišov, s. 62, sn. 32, levá strana, druhý zápis. Na stopu vedla dobrovolnická poznámka u snímku v DigiArchivu („Vavřinec Myslík a Kateřina Harvařík“); rozhoduje přečtený obraz.
@@ -24,6 +26,8 @@ Výřez se nedělá (podmínky DigiArchivu SOA Třeboň). [Snímek](https://digi
 
 Orientace pro křest Vavřince (asi XI/1792 – XI/1793): Zdíkovec 2 (N 1781–1802) má oddíl Branišov na sn. 55–60 (sn. 60 vlevo už rok 1795, sn. 61 Hodonín). Cílový snímek je tedy asi 58–59. **Nečteno** – od 12. 12. 2026 platí Janovo pravidlo, že v prioritě 4 se archivy bez možnosti zveřejnit výřez (SOA Třeboň) neprocházejí.
 
+**Počítání (Jan, 12. 12. 2026):** předek se počítá jako doložený jen s výřezem. Jakub Myslík je proto zatím veden jako „pravděpodobný“ a výřez zápisu je zařazen do úkolu Ú9 ve složce veci_k_overeni_pro_ochotnejsi_modely.
+
 ## Mezno – oddavky Pigl, Šedina, Melich (P4-1)
 
 Střezimíř 09 (oddaní 1760–1815, https://ebadatelna.soapraha.cz/d/12587) má pro Mezno dva oddíly: první na sn. 44–46 (1796–1810, prošel ChatGPT, deník 2669) a pokračování na sn. 67–68 (s. 140–143, únor 1807 – duben 1815). Pokračování jsem prošel (deník 3404): **žádný Pigl, Šedina ani Melich** v čitelných jménech. Inkoust je bledý, čtení proto berte jako orientační.
@@ -31,6 +35,14 @@ Střezimíř 09 (oddaní 1760–1815, https://ebadatelna.soapraha.cz/d/12587) m�
 Jediný nejistý kandidát: 3. 2. 1807 (sn. 67, s. 140) ženich Jan … (příjmení nečitelné) a nevěsta Marianna, dcera … chalupníka (?) z Mezna (?). Na Jana Šedinu to zřetelně nevypadá.
 
 Další online cesty: oddavky v sousedních farnostech nevěst (Marianna „ze Stašova/Rašovic (?)“ podle křtu vnuka 1848), u Jakuba Pigla vojenské matriky pěšího pluku č. 11 (FamilySearch / Vojenský ústřední archiv), u Jana Melicha oddavky 1798 (deník 2669) – ověřit, zda šlo o první manželství.
+
+## Jan Angl (Kapl) – prarodiče v Nedražicích (P4-1, deník 3406)
+
+Porta fontium (SOA Plzeň), Kostelec 04, oddaní, oddíl Nedražice s. 1–4 (1773–1783), https://www.portafontium.eu/iipimage/30064047/kostelec-04_0090-o až _0110-o. Prošel jsem všechny zápisy. Sňatek Augustina Angla tam není.
+
+Nová stopa: v květnu 1781 (snímek 10, pravá strana) je svědkem „Matthaeus Kapl, pastor Nedraschicensis“, tedy Matěj Kapl, pastýř v Nedražicích. Jan Angl je v Robousích zapisován i jako Kapl a jeho děd Augustin byl v Nedražicích slouhou. Rodina tam tedy mohla žít pod jménem Kapl. Příbuznost Matěje s Augustinem zatím doložená není.
+
+Další online cesty: oddaní v knize Kostelec 03 (1744–1770, fol. 200–224) a křty Nedražice 1771–1784 v knize Kostelec 04 (s. 1–13), hledat Angl i Kapl. Křest Jana (1800–1801) v knize Kostelec 06.
 
 ## Pravidlo od 12. 12. 2026 (Jan)
 

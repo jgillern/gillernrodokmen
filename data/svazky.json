@@ -4465,5 +4465,61 @@
   "svazek": "E. Tschersich, Aus dem Alt-Liegnitzer Stadt- und Bürgerbuche (1517–1618), Mitteilungen des Geschichts- und Altertums-Vereins zu Liegnitz, sv. XIV",
   "popis": "Městské smlouvy ve výběru a jmenný výtah. S. 218–219 odpovídají sn. 228–229 lehnické kopie. Čísla domů jsou zpětně přiřazena podle mladší evidence.",
   "url": "https://bookcase.legnica.eu/djvu.php?book=40_Mitteilungen_Tom-14_1932-1933.djvu"
+ },
+ "stachy_o_9": {
+  "archiv": "SOA v Třeboni, Sbírka matrik Jihočeského kraje",
+  "portal": "DigiArchiv SOA v Třeboni",
+  "svazek": "Stachy 9, oddaní 1787–1849",
+  "popis": "Na sn. 39 jsou vedle sebe obě svatby rodin Uhlířových ze Stach č. 123 a Šustrových z Masákovy Lhoty č. 18.",
+  "url": "https://digi.ceskearchivy.cz/DA?id=7346&menu=3"
+ },
+ "orlik_os_mirovice_117_lety": {
+  "archiv": "SOA v Třeboni, Velkostatek Orlík nad Vltavou, inv. č. 204, sign. OS Mirovice 117, kniha 66",
+  "portal": "DigiArchiv SOA v Třeboni",
+  "svazek": "Pozemková kniha rychty Lety (1672) 1712–1850 (1880)",
+  "popis": "Rejstřík na sn. 1. Hřídelova usedlost od fol. 2 na sn. 8. Tomášův vklad na sn. 11, návaznost na nabyvatele v č. 3 na sn. 12.",
+  "url": "https://digi.ceskearchivy.cz/721362/1"
+ },
+ "sedlec_bn_o_18": {
+  "archiv": "SOA v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA v Praze",
+  "svazek": "Sedlec-BN 18, oddaní 1807–1843",
+  "popis": "Oddíl Sušetice pokračuje po s. 82 na s. 308. Oddavky Kypta–Pelíková na sn. 144.",
+  "url": "https://ebadatelna.soapraha.cz/d/11700"
+ },
+ "bubovice_n_12": {
+  "archiv": "SOA v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA v Praze",
+  "svazek": "Bubovice 12, narození 1788–1856, oddíl Pročevily",
+  "popis": "Křty dětí Matěje Oudrana v Pročevilech č. 1, sn. 182 a 185.",
+  "url": "https://ebadatelna.soapraha.cz/d/4404"
+ },
+ "strezimir_13_z": {
+  "archiv": "SOA v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA v Praze",
+  "svazek": "Střezimíř 13, M 26-9, zemřelí 1805–1833",
+  "popis": "Litera D, František Pigl, sn. 76, s. 139.",
+  "url": "https://ebadatelna.soapraha.cz/d/12584"
+ },
+ "sedlec_bn_n_11": {
+  "archiv": "SOA v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA v Praze",
+  "svazek": "Sedlec-BN 11, narození 1807–1818",
+  "popis": "Oddíl Sušetice, s. 87–91, sn. 80–84.",
+  "url": "https://ebadatelna.soapraha.cz/d/11707"
+ },
+ "prcice_o_11": {
+  "archiv": "SOA v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA v Praze",
+  "svazek": "Prčice 11, oddaní 1790–1832",
+  "popis": "Oddavky Františka Pelíka a Marie Bartákové sn. 7 na pátém řádku.",
+  "url": "https://ebadatelna.soapraha.cz/d/13066"
+ },
+ "sedlec_bn_n_12": {
+  "archiv": "SOA v Praze, Sbírka matrik",
+  "portal": "eBadatelna SOA v Praze",
+  "svazek": "Sedlec-BN 12, narození, oddíl Sušetice",
+  "popis": "Křest Josefa Pelíka z č. 10, s. 36, sn. 39.",
+  "url": "https://ebadatelna.soapraha.cz/d/11706"
  }
 }

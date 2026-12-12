@@ -1079,14 +1079,14 @@
     "odkaz": "https://digi.ceskearchivy.cz/8776/201"
   },
   {
-    "klic": "n_1832_benesova_marie_anna",
-    "druh": "N",
-    "datum": "12. 12. 1832",
-    "nazev": "Narození Marie Anny Benešové, Zdíkovec č. 19",
-    "shrnuti": "12. 12. 1832 narozena, 13. 12. pokřtěna, Zdíkovec č. 19 (statek Přečín): Marie Anna Lucie Benešová, dcera Františka Beneše, chalupníka ze Zdíkovce č. 19, vlastního syna Josefa Beneše, sedláka ze Zdíkovce č. 6, a Alžběty roz. Šauerové (?) z Hodonína č. 19 – a Anny Křížové, vlastní dcery … Kříže, chalupníka z … (?) č. 15, a Rozyny (?) roz. … (?). Kmotři Martin Nowák (?), domkář ze Zdíkovce č. 1, a Marie Anna, jeho manželka; křtil Václav Stawinoha (?), kooperátor.",
-    "svazek": "zdikovec_5",
-    "strana": "140–141",
-    "odkaz": "https://digi.ceskearchivy.cz/8777/72"
+   "klic": "n_1832_benesova_marie_anna",
+   "druh": "N",
+   "datum": "12. 12. 1832",
+   "nazev": "Narození Marie Anny Benešové, Zdíkovec č. 19",
+   "shrnuti": "12. 12. 1832 narozena, 13. 12. pokřtěna, Zdíkovec č. 19 (statek Přečín): Marie Anna Lucie Benešová, dcera Františka Beneše, chalupníka ze Zdíkovce č. 19, vlastního syna Josefa Beneše, sedláka ze Zdíkovce č. 6, a Alžběty roz. Šauerové (?) z Hodonína č. 19 – a Anny Křížové, vlastní dcery Pavla Kříže, chalupníka z Vrbice č. 15, a Roziny z Vrbice (rodné příjmení nevyplněno). Kmotři Martin Nowák (?), domkář ze Zdíkovce č. 1, a Marie Anna, jeho manželka; křtil Václav Stawinoha (?), kooperátor.",
+   "svazek": "zdikovec_5",
+   "strana": "140–141",
+   "odkaz": "https://digi.ceskearchivy.cz/8777/72"
   },
   {
     "klic": "n_1836_vankova_frantiska",
@@ -1183,11 +1183,11 @@
    "druh": "N",
    "datum": "12. 3. 1820",
    "nazev": "Narození Josefa Pigla, Střezimíř č. 46",
-   "shrnuti": "12. 3. 1820, Střezimíř č. 46. Josef Pigl, syn domkáře Jakuba Pigla a Josefy, dcery Tomáše Duška (?) z Pačic (?). Jeho křest i oddavky z roku 1844 mají stejná jména rodičů a děda z matčiny strany. Křtil kaplan Jan Polz, bábou byla Ludmila … ze Střezimíře. Kmotři Jakub Novák a Anna Višová (?).",
+   "shrnuti": "12. 3. 1820, Střezimíř č. 46. Josef Pigl, syn domkáře Jakuba Pigla, pěšáka od pluku č. 11, a Josefy, dcery Tomáše Duška, pastýře (?), a Doroty Dudlové (?). Křtil Jan Polz, bábou byla Ludmila (…) ze Střezimíře. Kmotři Jakub Novák a Anna Višová (?).",
    "svazek": "strezimir_n1816",
    "strana": "s. 89, sn. 79, poslední zápis (Střezimíř)",
    "odkaz": "https://ebadatelna.soapraha.cz/d/12590/79",
-   "pozn": "Ve sloupci matky je čteno „Tomasse Dusska z Paczicz“ (?). Jméno její matky lze pracovně číst jako „Dorotky“ (?). Přesné čtení příjmení a určení obce jsou otevřené."
+   "pozn": "Druhý křest týchž rodičů z roku 1817 potvrzuje jméno Dorota i pluk č. 11. Rodné příjmení Doroty v tomto zápisu je předběžně čteno „Důdle (?)“. Dřívější čtení obce jako „Pačice (?)“ není v tomto řádku jisté."
   },
   {
    "klic": "n_1821_melichova_katerina",
@@ -12095,5 +12095,253 @@
   "svazek": "tschersich_alt_liegnitzer_stadt_buergerbuch",
   "odkaz": "https://bookcase.legnica.eu/djvu.php?book=40_Mitteilungen_Tom-14_1932-1933.djvu",
   "pozn": "Přečten výtah v tisku. Původní znění smlouvy, příbuznost osob a vztah ke kunčickému rychtáři nejsou doloženy."
+ },
+ {
+  "klic": "o_1807_stachy_sustr_uhlirova",
+  "druh": "O",
+  "datum": "24. 11. 1807",
+  "nazev": "Oddavky Josefa Šustra a Terezie Uhlířové ve Stachách",
+  "shrnuti": "Josef z Masákovy Lhoty č. 18 je manželským synem Václava Šustra. Terezie ze Stach č. 123, 21 let, je manželskou dcerou Josefa Uhlíře a Rosiny. Matka nevěsty je dcerou stachovského mlynáře Jana Holuba a Evy, jejímž otcem byl Jiří Raml (?). Dům ženicha odpovídá křtu syna Tomáše roku 1812, dům nevěsty jejímu vlastnímu křtu roku 1786.",
+  "svazek": "stachy_o_9",
+  "strana": "sn. 39, poslední řádek",
+  "odkaz": "https://digi.ceskearchivy.cz/7346/39",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá."
+ },
+ {
+  "klic": "o_1807_stachy_uhlir_sustrova",
+  "druh": "O",
+  "datum": "24. 11. 1807",
+  "nazev": "Oddavky Vojtěcha Uhlíře a Marie Anny Šustrové ve Stachách",
+  "shrnuti": "Vojtěch ze Stach č. 123 je manželským synem Josefa Uhlíře. Marie Anna z Masákovy Lhoty č. 18 je manželskou dcerou Václava Šustra a Ludmily. Ludmila je dcerou Tomáše Železného (?) z Velkého Zdíkova a Ludmily. Následující řádek téhož snímku uvádí oddavky Josefa Šustra, syna Václava ze stejného domu, s Terezií Uhlířovou.",
+  "svazek": "stachy_o_9",
+  "strana": "sn. 39, předposlední řádek",
+  "odkaz": "https://digi.ceskearchivy.cz/7346/39",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá."
+ },
+ {
+  "klic": "j_1790s_lety_hridel_tomas_grunt",
+  "druh": "J",
+  "datum": "90. léta 18. století",
+  "nazev": "Tomáš Hřídel přebírá grunt po otci Martinovi v Letech",
+  "shrnuti": "Nadpis jmenuje Tomáše Hřídela. Odstavec o předání jmenuje starého hospodáře a otce Martina Hřídela a jeho vlastního manželského svobodného syna. V navazující evidenci sn. 12 je po Tomášově úmrtí výslovně řeč o rolnické živnosti Lety č. 3. Číslo odpovídá Tomášovu domu při křtu Václava roku 1806 a oddavkách syna Jakuba roku 1840.",
+  "svazek": "orlik_os_mirovice_117_lety",
+  "strana": "sn. 11 vlevo, první odstavec a splátky",
+  "odkaz": "https://digi.ceskearchivy.cz/721362/11",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá. Přesný den a rok smlouvy se nepodařilo bezpečně přečíst."
+ },
+ {
+  "klic": "j_1838_lety_hridel_tomas_pozustalost",
+  "druh": "J",
+  "datum": "1838 (?)",
+  "nazev": "Pozůstalost Tomáše Hřídela u usedlosti Lety č. 3",
+  "shrnuti": "Navazující český zápis u Hřídelova gruntu jmenuje zemřelého Tomáše a pozůstalou rolnickou živnost č. 3 v Letech. Tím propojuje Tomášův starší vklad s domem, v němž se roku 1806 narodil jeho syn Václav.",
+  "svazek": "orlik_os_mirovice_117_lety",
+  "strana": "sn. 12 vlevo, začátek smlouvy",
+  "odkaz": "https://digi.ceskearchivy.cz/721362/12",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá. Datace je pracovní. Pro identifikaci rozhoduje čitelné jméno, ves a číslo živnosti."
+ },
+ {
+  "klic": "n_1800_libun_kozak_vaclav",
+  "druh": "N",
+  "datum": "10. 4. 1800",
+  "nazev": "Křest Václava Kozáka a rodiče Anny Brunclíkové",
+  "shrnuti": "Libuň č. 32. Václav, syn sedláka Václava Kozáka z Libuně a Anny. Anna je dcerou Václava Brunclíka, sedláka z Kněžnic, a Kateřiny rozené ‚Lo=waz‘ z Kněžnic. Číslo kněžnického domu je ve sloupci obtížně čitelné.",
+  "svazek": "libun_n_4964",
+  "strana": "s. 22, sn. 24, poslední položka pod dubnem",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6be6c23b-e235-4c74-bb15-5975b185d402/dao/6be6c23b-e235-4c74-bb15-5975b185d402/file/5d90fa83-8583-4a1a-a644-7cbf937d87a8",
+  "pozn": "Rodné příjmení babičky stojí přes dva řádky. Číslo kněžnického domu se v jiných zápisech liší. Křest dokládá oba rodiče Anny nezávisle na řešení čísla."
+ },
+ {
+  "klic": "n_1817_strezimir_pigl_frantisek",
+  "druh": "N",
+  "datum": "4. 12. 1817",
+  "nazev": "Křest Františka Pigla ve Střezimíři",
+  "shrnuti": "František Pigl se narodil v č. 24. Otec Jakub Pigl je granátníkem c. k. pěšího pluku č. 11 Rainer. Matka Josefa je dcerou Tomáše Duška a Doroty. Zápis potvrzuje křestní jméno Josefiny matky, čtené nejistě v křtu druhého syna Josefa z roku 1820.",
+  "svazek": "strezimir_n1816",
+  "strana": "s. 84, sn. 74, poslední řádek",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12590/74"
+ },
+ {
+  "klic": "o_1838_susetice_kypta_pelikova",
+  "druh": "O",
+  "datum": "26. 2. 1838",
+  "nazev": "Oddavky Tomáše Kypty a Marie Pelíkové",
+  "shrnuti": "Tomáš, 28 let, syn Františka Kypty, sedláka ze Záběhlic č. 1, a Kateřiny Piligrové (?) ze Dvorců č. 3. Marie, 22 let, dcera Františka Pelíka, chalupníka ze Sušetic č. 10, a Magdaleny rozené Huliškové (?) z Prčic.",
+  "svazek": "sedlec_bn_o_18",
+  "strana": "s. 307–308, sn. 144, třetí zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11700/144"
+ },
+ {
+  "klic": "n_1815_procevily_oudranova_anna",
+  "druh": "N",
+  "datum": "28. 3. 1815",
+  "nazev": "Narození Anny Oudranové, Pročevily č. 1",
+  "shrnuti": "Anna se narodila 28. a byla pokřtěna 29. března 1815. Otec Matěj Oudran, sedlák z Pročevil č. 1, matka Marie Peterová (?). Jména rodičů, obec a věk odpovídají údajům ve křtu její dcery Marie Teskové roku 1838.",
+  "svazek": "bubovice_n_12",
+  "strana": "Pročevily, s. 12, sn. 182, dole vlevo",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4404/182"
+ },
+ {
+  "klic": "n_1821_procevily_oudranova_barbora",
+  "druh": "N",
+  "datum": "22. 11. 1821",
+  "nazev": "Křest Barbory Oudranové a původ Marie Peterové",
+  "shrnuti": "Barbora z Pročevil č. 1, dcera Matěje Oudrana a Marie. Marie je dcerou mlynáře Josefa Petery z č. 1 a Magdaleny Blahové (?) z č. 9. Dům a rodiče odpovídají staršímu křtu Anny, který uvádí i rodné příjmení matky.",
+  "svazek": "bubovice_n_12",
+  "strana": "Pročevily, s. 17 (novější 350), sn. 185, poslední zápis z roku 1821 vlevo",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/4404/185"
+ },
+ {
+  "klic": "o_1840_hridel_hybrantova",
+  "druh": "O",
+  "datum": "16. 8. 1840 (?)",
+  "nazev": "Oddavky Jakuba Hřídela a Marie Hybrantové (?)",
+  "shrnuti": "Jakub, 27letý vdovec, sedlák v Letech č. 3, syn zesnulého Tomáše, sedláka tamtéž, a Barbory Hejzlové (?) z Horních Nerestec č. 6. Nevěsta Marie, 24 let, je dcera Matěje Hybranta (?) a Anny Roďatové (?) z Královy Lhoty. Rodiče a dům spojují Jakuba s Václavem Hřídelem.",
+  "svazek": "mirovice_12",
+  "strana": "s. 10, sn. 13, první řádek",
+  "odkaz": "https://digi.ceskearchivy.cz/5615/13",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá. Opětovná četba snímku již dříve uloženého pro jiný řádek."
+ },
+ {
+  "klic": "z_1819_strezimir_pigl_frantisek",
+  "druh": "Z",
+  "datum": "25. 2. 1819",
+  "nazev": "Úmrtí Františka Pigla ve Střezimíři",
+  "shrnuti": "František, 1¼ roku, zemřel v č. 46, syn domkáře Jakuba Pigla. U otce je uveden c. k. pěší pluk Rainer. V témže domě je roku 1820 pokřtěn Josef, syn Jakuba Pigla a Josefy Duškové.",
+  "svazek": "strezimir_13_z",
+  "strana": "s. 139, sn. 76, poslední řádek",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/12584/76"
+ },
+ {
+  "klic": "n_1816_susetice_pelikova_marie_anna",
+  "druh": "N",
+  "datum": "19. 2. 1816",
+  "nazev": "Křest Marie Anny Pelíkové ze Sušetic č. 10",
+  "shrnuti": "Marie Anna, dcera sedláka Františka Pelíka a Marie Anny rozené Bartákové. Dům, otec i věk souhlasí s Marií provdanou za Tomáše Kyptu. Oddavky 1838 a křest Kyptovy dcery 1841 dávají jiné jméno matky. Ztotožnění zůstává pracovní.",
+  "svazek": "sedlec_bn_n_11",
+  "strana": "s. 91, sn. 84",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11707/84"
+ },
+ {
+  "klic": "n_1811_susetice_pelikova_veronika",
+  "druh": "N",
+  "datum": "19. 12. 1811",
+  "nazev": "Křest Veroniky Pelíkové ze Sušetic č. 10",
+  "shrnuti": "Veronika, dcera Františka Pelíka a Mariany Bartákové, se narodila v Sušeticích č. 10. Srovnávací zápis ke křtu Marie Anny z roku 1816. Pravděpodobné oddavky Veroniky v roce 1833 uvádějí u matky jiné rodné příjmení.",
+  "svazek": "sedlec_bn_n_11",
+  "strana": "s. 87, sn. 80, dolní řádek",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11707/80"
+ },
+ {
+  "klic": "z_1820_popovice_kozakova_dorota",
+  "druh": "Z",
+  "datum": "29. 4. 1820",
+  "nazev": "Pohřeb Doroty, vdovy po Janu Kozákovi",
+  "shrnuti": "29. dubna 1820 zemřela v Popovicích čp. 19 Dorota, vdova po Janu Kozákovi, pravděpodobně baráčníkovi. Bylo jí 60 let. Příčina nejistá, snad vnitřní hlíza. Pohřbil týž kněz.",
+  "svazek": "6f007d06",
+  "strana": "s. 49, sn. 29, předposlední vlevo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6f007d06-c7c1-453a-939c-b03564214ad5/dao/6f007d06-c7c1-453a-939c-b03564214ad5/file/f2ee09cc-a057-4afc-9043-93f43257fe15"
+ },
+ {
+  "klic": "o_1832_popovice_kozak_doboslavova",
+  "druh": "O",
+  "datum": "22. 1. 1832",
+  "nazev": "Druhý sňatek Františka Kozáka z Popovic",
+  "shrnuti": "22. ledna 1832 se popovický baráčník František Kozák, 46letý katolický vdovec, oženil s Kateřinou z Popovic, vdovou po Františkovi Doboslavovi (?) ve věku 80 (?) let. Oddal místní kaplan Malý. Svědčili Václav a Jan z Popovic. Dům čp. 19 i povolání odpovídají první svatbě 1805. Věky nevěsty při svatbě a pohřbu se rozcházejí, 80 (?) a 72, oddavky a úmrtí se shodují v domě, jméně, manželovi a jeho povolání. Ženichův věk ukazuje k roku 1785–1786, kandidátu křtu 10. 12. 1784 bylo tehdy 47 let.",
+  "svazek": "f3377806",
+  "strana": "s. 38, sn. 23, první vlevo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/290789f0-e17d-412e-a1d4-81f2d82f9476"
+ },
+ {
+  "klic": "z_1832_popovice_kozakova_katerina_druha",
+  "druh": "Z",
+  "datum": "13. 4. 1832",
+  "nazev": "Úmrtí druhé manželky Františka Kozáka z Popovic",
+  "shrnuti": "13. dubna 1832 v Popovicích čp. 19 zemřela 72letá Kateřina, manželka tamního baráčníka Františka Kozáka. Příčinou podle zápisu byla cholera se zvracením a průjmem. Pohřbil místní kaplan Malý. Jde o druhou manželku oddanou v lednu 1832 [úsudek].",
+  "svazek": "6f007d06",
+  "strana": "s. 61, sn. 35, první vlevo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6f007d06-c7c1-453a-939c-b03564214ad5/dao/6f007d06-c7c1-453a-939c-b03564214ad5/file/2926e0e2-53af-43ef-ba71-db91db919b73"
+ },
+ {
+  "klic": "o_1834_popovice_kozak_palatkova",
+  "druh": "O",
+  "datum": "16. 5. 1834",
+  "nazev": "Třetí sňatek Františka Kozáka z Popovic",
+  "shrnuti": "16. května 1834 se v Popovicích čp. 19 oženil tamní baráčník, 48letý vdovec František Kozák, se svobodnou Johannou, 42letou dcerou Jana Palatky (?) z Robouska (?) a Johany. Oba byli katolíci. Mezi svědky byl patrně popovický rychtář. Příjmení Janovo podporuje čtení úmrtí z roku 1853, dům a povolání svazují oddavky s roky 1805 a 1832. Věk opět ukazuje k narození cca 1785–1786.",
+  "svazek": "f3377806",
+  "strana": "s. 40, sn. 24, druhý vlevo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/1a04a1fa-57e7-4151-8d72-56ec96ce9af2"
+ },
+ {
+  "klic": "o_1835_popovice_zajicek_kozakova",
+  "druh": "O",
+  "datum": "8. 2. 1835",
+  "nazev": "Oddavky Josefa Zajíčka a Anny Kozákové",
+  "shrnuti": "8. února 1835 se oženil svobodný Josef Zajíček, 31 let, syn Josefa, s dvaadvacetiletou Annou, dcerou Františka Kozáka, baráčníka z Popovic čp. 19, a Kateřiny z Labouně čp. 11 na milíčevském panství. Otec nevěsty dal svolení a jméno Františka Kozáka je uvedeno pod zápisem. Čtení jména děda v této nepřímé zmínce je nejisté a v každém případě se liší od přímých oddavek Kateřiny Černé a křtu její dcery Kateřiny. Věk Anny odpovídá dceři narozené roku 1812. Pro její ztotožnění je podpůrný sňatek v roce 1842, kde je již vdovou Zajíčkovou. K dohledání původní labouňská domácnost podle čísla 11 a křty dětí.",
+  "svazek": "f3377806",
+  "strana": "s. 41, sn. 24, prostřední vpravo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/f3377806-de30-4656-952d-dce0f3a58df3/dao/f3377806-de30-4656-952d-dce0f3a58df3/file/1a04a1fa-57e7-4151-8d72-56ec96ce9af2"
+ },
+ {
+  "klic": "z_1841_popovice_kozakova_marie",
+  "druh": "Z",
+  "datum": "7. 3. 1841",
+  "nazev": "Úmrtí Marie Kozákové, Popovice č. 19",
+  "shrnuti": "7. března 1841 v Popovicích čp. 19 zemřela pětiletá Marie, manželská dcera výměnkáře Františka Kozáka, na nervovou horečku, pohřbena 9. března. Podle věku pravděpodobně jeho dcera s Johannou (sňatek 1834). Nově nejpozději roku 1841 doloženo postavení výměnkáře.",
+  "svazek": "6f007d06",
+  "strana": "s. 72, sn. 40, vpravo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6f007d06-c7c1-453a-939c-b03564214ad5/dao/6f007d06-c7c1-453a-939c-b03564214ad5/file/2186c046-ea46-4fa2-9f6b-e34e77b2c7fb"
+ },
+ {
+  "klic": "z_1853_popovice_kozakova_johana",
+  "druh": "Z",
+  "datum": "6. 6. 1853",
+  "nazev": "Úmrtí Johany, manželky výměnkáře Františka Kozáka",
+  "shrnuti": "6. června 1853 ve dvě hodiny odpoledne v Popovicích čp. 19 zemřela v 61 letech Johana Kozáková, rozená Palatková (?) z Robouska (?), manželka výměnkáře Františka Kozáka. Zaopatřil a 8. června pohřbil místní duchovní Josef Müller. Je zapsaná jako manželka a potvrzuje, že jeho úmrtí má smysl hledat po 6. červnu 1853. Věk 61 let při úmrtí odpovídá věku 42 let v roce 1834.",
+  "svazek": "6f007d06",
+  "strana": "s. 86, sn. 48, předposlední vlevo",
+  "odkaz": "https://aron.vychodoceskearchivy.cz/apu/6f007d06-c7c1-453a-939c-b03564214ad5/dao/6f007d06-c7c1-453a-939c-b03564214ad5/file/9c5e6beb-48b6-4b8f-afd7-76526a2cf51d"
+ },
+ {
+  "klic": "o_1805_prcice_pelik_bartakova",
+  "druh": "O",
+  "datum": "30. 7. 1805 (?)",
+  "nazev": "Oddavky Františka Pelíka a Marie Bartákové",
+  "shrnuti": "Vdovec František Pelík, sedlák ze Sušetic, 25 let, a Marie Bartáková z Prčic, 18 let. Jde o možný vlastní sňatek rodičů Marie Pelíkové. Rok je odvozen ze sledu zápisů.",
+  "svazek": "prcice_o_11",
+  "strana": "s. 8–9, sn. 7, pátý řádek",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/13066/7",
+  "pozn": "Oddavky uvádějí domu č. 44 v prčickém oddílu. Ženichovu usedlost určují pozdější křty dětí."
+ },
+ {
+  "klic": "n_1823_susetice_pelik_josef",
+  "druh": "N",
+  "datum": "15. 1. 1823",
+  "nazev": "Křest Josefa Pelíka a původ Magdaleny Bartákové",
+  "shrnuti": "Josef ze Sušetic č. 10, syn chalupníka Františka Pelíka. O matce zápis uvádí, že je Magdalena, dcera Františka a Kateřiny Bartákových z Prčic. Křest spojuje Magdalenu s příjmením z dřívějších křtů v téže domácnosti.",
+  "svazek": "sedlec_bn_n_12",
+  "strana": "Sušetice, s. 36, sn. 39",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11706/39"
+ },
+ {
+  "klic": "o_1833_susetice_hruban_pelikova",
+  "druh": "O",
+  "datum": "6. 8. 1833",
+  "nazev": "Oddavky Veroniky Pelíkové ze Sušetic č. 10",
+  "shrnuti": "Veronika, 22 let, dcera Františka Pelíka ze Sušetic a Mariany s rodným příjmením zapsaným jako Huline-ka (?) z Prčic. Dům, otec i věk souhlasí s křtem z 19. 12. 1811, který dává Marianě příjmení Bartáková.",
+  "svazek": "sedlec_bn_o_18",
+  "strana": "s. 81–82, sn. 44, první zápis",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/11700/44"
+ },
+ {
+  "klic": "n_1782_masakova_lhota_sustrova_marie_anna",
+  "druh": "N",
+  "datum": "15. 1. 1782",
+  "nazev": "Křest Marie Anny Šustrové z Masákovy Lhoty č. 18",
+  "shrnuti": "Marie Anna, dcera Václava Šustra a Ludmily z č. 18. Jména a adresa odpovídají Marie Anniným oddavkám roku 1807.",
+  "svazek": "zdikovec_2",
+  "strana": "s. 22–23, sn. 15, třetí zápis vpravo",
+  "odkaz": "https://digi.ceskearchivy.cz/8774/15",
+  "pozn": "Přímý odkaz na originál. Výřez se z důvodu podmínek dalšího zveřejňování obrazů DigiArchivu SOA v Třeboni nepřikládá."
  }
 ]

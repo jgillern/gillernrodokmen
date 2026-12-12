@@ -13024,5 +13024,221 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1820_popovice_kozakova_dorota": {
+  "boxes": [
+   [
+    0.01,
+    0.924,
+    0.99,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1832_popovice_kozak_doboslavova": {
+  "boxes": [
+   [
+    0.01,
+    0.498,
+    0.99,
+    0.991
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1832_popovice_kozakova_katerina_druha": {
+  "boxes": [
+   [
+    0.01,
+    0.574,
+    0.99,
+    0.892
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1834_popovice_kozak_palatkova": {
+  "boxes": [
+   [
+    0.01,
+    0.602,
+    0.99,
+    1.0
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1835_popovice_zajicek_kozakova": {
+  "boxes": [
+   [
+    0.01,
+    0.513,
+    0.99,
+    0.936
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1841_popovice_kozakova_marie": {
+  "boxes": [
+   [
+    0.01,
+    0.889,
+    0.99,
+    0.971
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1853_popovice_kozakova_johana": {
+  "boxes": [
+   [
+    0.01,
+    0.868,
+    0.99,
+    0.982
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1800_libun_kozak_vaclav": {
+  "boxes": [
+   [
+    0.009,
+    0.25,
+    0.97,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1817_strezimir_pigl_frantisek": {
+  "boxes": [
+   [
+    0.008,
+    0.12,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "z_1819_strezimir_pigl_frantisek": {
+  "boxes": [
+   [
+    0.015,
+    0.07,
+    0.995,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1838_susetice_kypta_pelikova": {
+  "boxes": [
+   [
+    0.02,
+    0.77,
+    0.98,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1816_susetice_pelikova_marie_anna": {
+  "boxes": [
+   [
+    0.003,
+    0.84,
+    0.988,
+    0.995
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1811_susetice_pelikova_veronika": {
+  "boxes": [
+   [
+    0.003,
+    0.875,
+    0.99,
+    0.998
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1815_procevily_oudranova_anna": {
+  "boxes": [
+   [
+    0.01,
+    0.53,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1821_procevily_oudranova_barbora": {
+  "boxes": [
+   [
+    0.01,
+    0.43,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1805_prcice_pelik_bartakova": {
+  "boxes": [
+   [
+    0.008,
+    0.78,
+    0.98,
+    0.996
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1823_susetice_pelik_josef": {
+  "boxes": [
+   [
+    0.003,
+    0.8,
+    0.99,
+    0.992
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "o_1833_susetice_hruban_pelikova": {
+  "boxes": [
+   [
+    0.003,
+    0.51,
+    0.996,
+    0.994
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -853,3 +853,12 @@ Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečné
 - Středa: Komorniki jako Khemmerdorf v listině z 1611 podle Żerelika, index Anna Junge 1610 v DGS 007672051, sn. 227. Potvrzeno původní místo. Matrika a totožnost otce se ševcem čekají na obraz. Vedlejší opavský doklad d’Elvert s. 88, vrácení úpisu Matyáši 1635, nenese vazbu na rychtáře.
 
 [Obrazy, přepisy a přesné odkazy](../2026-12-12-destne-dedictvi-tschammer/README.md)
+
+### Doplněk 12. 12. 2026 (č. 2960–2970)
+
+- Deštné DGS 005562120 sn. 330–348 a sondy 416, 423–424. Na obraze Eyzak na polovině vsi 1603 a 1614, role k hranicím kunčickým. Deštenské fojtství 1629 Winkler a Wachen, švagr Langer, 1638 Langer fojt a Wachen úředník. Pro další dědické doklady otevřené snímky 349–415, manské V.3, IV.5 a kniha inv. 386. K přísaze 1639 kandidát inv. 424, k berním listům 1590–1602 pravděpodobně MZA A 7.
+- Zuzana a Oldřišov. Svatební P. Marie v Opavě DGS 005393171 sn. 8–9 a rejstřík 005393174 sn. 44 a 47 bez sňatku v kontrolovaném rozsahu. Weltzel majetkový spolek 1635, odlišně datovaný nákup. Hoffinanz protokoly 1629–1631 přidávají úřední stopu 13. 12. 1629 a další folia, v čtených rejstřících a položkách žádné doložené dědické podání rodiny.
+- Nisa D 818b sn. 164 a 187–196, D 818a sn. 151–153, D 819 sn. 4–25. Dva barvíři, Martin a Nicolaus, jakož i Anna Tschammer manželka maršálka a Catharina dcera Adama doloženi na snímcích. Ztotožnění Hanse se svědkem z Greise 1591 má kromě funkce i shodu s Christoffem Maltizem. Niská farnost doložená zpět do 1581, další čtení od 1591.
+- Pruský soupis s. 26–27 a dodatek bez uznání Gillernů 1744. U staršího podání možný protějšek v redakční korespondenci Gen 1601.
+
+[Úplný výsledek, odkazy a výřezy](../2026-12-12-destne-fojti-nisa/README.md)

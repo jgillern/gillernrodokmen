@@ -4740,10 +4740,10 @@
   "url": "https://www.mtg-malopolska.org.pl/images/skany/schematyzmy/szematyzm_1854.pdf"
  },
  "fs_destne_grunt_dgs5562120": {
-  "archiv": "Zemský archiv v Opavě, gruntovní kniha Deštné u Jakartovic, FamilySearch DGS 005562120",
+  "archiv": "Zemský archiv v Opavě, gruntovní kniha Deštné u Jakartovic, položka 217000010-0000173-0000020, FamilySearch DGS 005562120",
   "portal": "FamilySearch",
   "svazek": "Gruntovní kniha vsi Deštné",
-  "popis": "České a německé zápisy. Pro Jiřího Gellera sn. 302–303 a 319–320, s. 331–332 a 350–351. Sousední zahrada s povolením Volfa z Drahotuš sn. 317, s. 346.",
+  "popis": "425 snímků. Česky a německy. Georg Geller sn. 302–303 a 319–320. Jiřík Eyzak a jeho držba sn. 331, 334–335. Deštenské fojtství sn. 341–345, 346 a 347.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7S4"
  },
  "tisk_schwoy_topographie_1794_3": {
@@ -4822,5 +4822,33 @@
   "svazek": "Deutscher Reichs-Anzeiger und Königlich Preußischer Staats-Anzeiger, 1904, č. 296",
   "popis": "Vydání 16. 12. 1904. S. 6, sn. 0264, veřejné výzvy v příloze Öffentlicher Anzeiger.",
   "url": "https://digi.bib.uni-mannheim.de/reichsanzeiger/ausgaben/1904/5/296"
+ },
+ "fs_nisa_sv_jakub_d818b_dgs8245170": {
+  "archiv": "Sbírka niských matrik sv. Jakuba, FamilySearch, DGS 008245170, D 818b, katalog 350765",
+  "portal": "FamilySearch",
+  "svazek": "Nisa, sv. Jakub, oddavky D 818b 1581–1589",
+  "popis": "Rukopis s. 1–33. Sn. 164 začátek 1581, sn. 192 leden 1589, sn. 194 rozhraní účetních roků, sn. 197 technický popis filmu.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-2FN4"
+ },
+ "tisk_weltzel_besiedelungen_1890_1": {
+  "archiv": "Miejska i Powiatowa Biblioteka Publiczna w Raciborzu, digitální knihovna",
+  "portal": "Biblrac",
+  "svazek": "Augustin Weltzel, Besiedelungen des nördlich der Oppa gelegenen Landes, I, 1890",
+  "popis": "S. 4–5, heslo Odersch, sn. 5–6 digitálního souboru.",
+  "url": "https://www.biblrac.pl/files/weltzel__besiedelungen_oppaland_bd1_1890_1504612725.djvu"
+ },
+ "tisk_tiller_troppau_1856": {
+  "archiv": "Moravská zemská knihovna, digitální knihovna Kramerius",
+  "portal": "MZK",
+  "svazek": "Franz Tiller, Beiträge zu Troppau’s Geschichte, Schriften der historisch-statistischen Section IX, 1856",
+  "popis": "S. 169, příspěvek města Opavy roku 1629. S. 177–179, obsazení Opavy císařským vojskem v březnu 1634.",
+  "url": "https://www.digitalniknihovna.cz/mzk/view/uuid:a720cad0-7044-11e6-a429-001018b5eb5c?page=uuid:eb51a380-7a05-11e6-8340-5ef3fc9ae867"
+ },
+ "fs_nisa_sv_jakub_d819_dgs8245167": {
+  "archiv": "Nisa, sv. Jakub, FamilySearch film 1202524, DGS 008245167, D 819",
+  "portal": "FamilySearch",
+  "svazek": "Nisa, sv. Jakub, kniha křtů D 819",
+  "popis": "Začíná rokem 1590, křty byly kontrolovány podle gregoriánského kalendáře. Data na sn. 4, 9 a 13.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQSW"
  }
 }

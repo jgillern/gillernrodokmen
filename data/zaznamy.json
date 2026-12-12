@@ -13051,12 +13051,12 @@
   "klic": "j_1615_destne_geller_georg_koupe",
   "druh": "J",
   "datum": "1615",
-  "nazev": "Deštné · Jiří Geller kupuje zahradu od Jiřího z Rychnova",
-  "shrnuti": "Georg Geller koupil v Deštném zahradu za 42 R. Prodávajícím byl Jiří s predikátem von Richnow, pravděpodobně Georg Cisak, držitel Dolního Deštného. Příbuzní kupujícího nejsou v položce uvedeni.",
+  "nazev": "Deštné · Jiří Geller kupuje zahradu od Jiříka Eyzaka z Rychnova",
+  "shrnuti": "Georg Geller koupil v Deštném zahradu za 42 R od urozeného Jiřího s predikátem von Richnow, pána na Deštném, podle jiných záznamů v téže gruntovnici Jiříka Eyzaka z Rychnova. Příbuzní kupujícího nejsou v položce uvedeni.",
   "strana": "DGS 005562120, sn. 319, s. 350",
   "svazek": "fs_destne_grunt_dgs5562120",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7S4",
-  "pozn": "Přepis pánova příjmení zůstává pracovní. Jméno Cisak v. Richnow má Schwoy III, s. 34. Dochovaný projektový výřez zachycuje začátek smlouvy. Pokračování přepisu podle starší obrazové četby."
+  "pozn": "Přesné čtení příjmení v německém zápisu zůstává pracovní. Totožnost pánova podporuje shoda jména, predikátu a držby s českými zápisy 1603 a 1614 v téže knize, sn. 331, 334–335. Dochovaný výřez zachycuje začátek smlouvy. Pokračování přepisu podle starší obrazové četby."
  },
  {
   "klic": "j_1603_destne_cisak_georg_lehen_schwoy",
@@ -13475,5 +13475,192 @@
   "svazek": "cervenyujezd_01",
   "odkaz": "https://ebadatelna.soapraha.cz/d/3730/132",
   "pozn": "Čteno přímo ze snímku. Výřez z obrazu digitálního prohlížeče archivu. Oprava pracovního čtení jména nevěsty ze zprávy kola 5."
+ },
+ {
+  "klic": "j_1603_destne_eyzak_jirik_povoleni_fischer",
+  "druh": "J",
+  "datum": "1603",
+  "nazev": "Deštné · Jiřík Eyzak povoluje koupi gruntu",
+  "shrnuti": "V pondělí masopustní roku 1603 povolil urozený Jiřík Eyzak, který je už tehdy uveden na polovině Deštného, koupi gruntu Vavřincem Fischerem od Christopha Jabyrze (?).",
+  "strana": "DGS 005562120, sn. 331, s. 356, první odstavec",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89S7-H7KR",
+  "pozn": "[S] Obraz. Tvary Fischer/Fisser a příjmení prodávajícího jsou pracovní. Sídlo i rok jsou čitelné. Osvědčuje držbu poloviny už v roce 1603, celý převod na Eyzaka ani datum jeho deskového vkladu neuvádí."
+ },
+ {
+  "klic": "j_1614_destne_eyzak_jirik_pul_ves",
+  "druh": "J",
+  "datum": "15. 5. 1614",
+  "nazev": "Deštné · Jiřík Eyzak z Rychnova na polovině vsi",
+  "shrnuti": "Dva dobové zápisy téhož dne jmenují Jiříka Eyzaka z Rychnova a na půl Deštném. Jeden popisuje roli při držbě deštenského fojta až ke hranicím Kunčic. Druhý upravuje doživotní užívání půdy a stavbu chaloupky pro muže, který převedl grunt na syna.",
+  "strana": "DGS 005562120, sn. 334–335, s. 359–360",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7M2",
+  "pozn": "[S] První z dvojice na tomto snímku. Druhý zápis sn. 335: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7J4. Jistý je titul i úvod. U pojmenování hranic a příjmení poddaných zůstávají místa k dočtení."
+ },
+ {
+  "klic": "j_1629_destne_winkler_wachen_prodej_rychty",
+  "druh": "J",
+  "datum": "16. 9. 1629",
+  "nazev": "Deštné · Matěj Winkler prodává rychtu a krčmu",
+  "shrnuti": "Karel z Hüttendorfu je označen jako pán na Deštném. Se svolením vrchnosti Matěj Winkler prodává držbu s rychtou, krčmou a poli. Následující účet ukazuje platby kupce Heinricha Wachena.",
+  "strana": "DGS 005562120, sn. 341–343, s. 370–372",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7FR",
+  "pozn": "[S] Koupě a splátky. První splátky výslovně jmenují Heinricha Wachena (sn. 343 https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7Z4). Jde o Deštné u Jakartovic."
+ },
+ {
+  "klic": "j_1629_destne_wachen_heinrich_margareta_svatebni_smlouva",
+  "druh": "J",
+  "datum": "19. 10. 1629",
+  "nazev": "Deštné · Svatební smlouva fojta Heinricha Wachena",
+  "shrnuti": "Deštenský fojt Heinrich Wach(e)n uzavřel svatební smlouvu s pannou Margaretou, vlastní dcerou zesnulého Jana, dřívějšího obyvatele Otic (?).",
+  "strana": "DGS 005562120, sn. 347, s. 392, nahoře",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7DT",
+  "pozn": "[S] Obraz svatební smlouvy. Příjmení nevěstina otce a poslední čtení názvu Otic zatím pracovní. Datum listiny není automaticky dnem oddavek."
+ },
+ {
+  "klic": "j_1633_destne_langer_wachen_prodej_rychty",
+  "druh": "J",
+  "datum": "16. 11. 1633 (?)",
+  "nazev": "Deštné · Fojt Wachen přenechává rychtu Hansi Langerovi",
+  "shrnuti": "Heinrich Wach(e)n, označený jako tehdejší dědičný rychtář, prodává rychtu Hansi Langerovi, označenému za jeho švagra. Sepsáno se svolením vrchnosti Karla z Hüttendorfu a s vůlí Heinrichovy ženy Markéty.",
+  "strana": "DGS 005562120, sn. 344, s. 373, zarámovaný zápis",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7Z9",
+  "pozn": "[S] Obraz. Jednotka roku je čtená pracovně. Pokračování zachycuje Langerovy platby nejméně do 1643 (sn. 345). Švagrovství genericky označuje vztah sňatkem, zápis zatím neumožňuje určit přesnou cestu."
+ },
+ {
+  "klic": "j_1638_destne_langer_fojt_wachen_urednik",
+  "druh": "J",
+  "datum": "1. 2. 1638",
+  "nazev": "Deštné · Hans Langer jako fojt a Heinrich Wachen jako úředník",
+  "shrnuti": "Zápis do gruntovních register odděleně označuje Heinricha Wach(e)na za deštenského úředníka a Hanse Langera za fojta. Uvádí vrchnost Karla z Hüttendorfu.",
+  "strana": "DGS 005562120, sn. 346, s. 389, začátek zápisu",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S7-H7HP",
+  "pozn": "[S] Obraz. Jde o místní zápis o krčmě a jejím příslušenství, nikoli výčet všech držitelů rychty. Přesná koncovka Wach(e)nova jména ve skloňování je pracovní."
+ },
+ {
+  "klic": "o_1589_nisa_galler_caspar_olbrich_christina",
+  "druh": "O",
+  "datum": "15. 1. 1589",
+  "nazev": "Nisa · Barvíř Caspar Galler a Christina Olbrichová",
+  "shrnuti": "Caspar Galler, barvíř načerno, se oženil s pannou Christinou, pozůstalou dcerou Blažeje Olbricha. Příjmení ženicha je nejlépe čitelné jako Galler. Zápis nejmenuje jeho rodiče.",
+  "strana": "Sv. Jakub D 818b, DGS 008245170, sn. 192 vpravo, s. 29",
+  "svazek": "fs_nisa_sv_jakub_d818b_dgs8245170",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-2FWV",
+  "pozn": "[S] Obraz. Rok 1589 plyne z běhu oddavek a účetního součtu následujících stran. Srovnávací zápis 1581 má stejné řemeslo a nejistý tvar Gitler. Příbuzenství s Christophem v Kunčicích zůstává otevřené."
+ },
+ {
+  "klic": "o_1581_nisa_gitler_paulus_bardt_ursula",
+  "druh": "O",
+  "datum": "7. 5. 1581",
+  "nazev": "Nisa · Barvíř Paulus Gitler (?) a Ursula Bardtová (?)",
+  "shrnuti": "Barvíř načerno Paulus s pracovně čteným příjmením Gitler si vzal pannu Ursulu, pozůstalou dceru Jakuba Bardta (?).",
+  "strana": "Sv. Jakub D 818b, DGS 008245170, sn. 164 vpravo, s. 1",
+  "svazek": "fs_nisa_sv_jakub_d818b_dgs8245170",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-2FN4",
+  "pozn": "[S] Obraz. Písmeno po i je psané s příčným tahem, tvar Gitler je pracovní. Ze stejné profese a města lze vycházet pro další hledání, vazba na Caspara Gallera nebo bílčické Bartschovy otevřená."
+ },
+ {
+  "klic": "j_1635_oldrisov_adelsbach_wraninski_majetkovy_spolek",
+  "druh": "J",
+  "datum": "1635",
+  "nazev": "Oldřišov · Majetkové společenství Zuzany s Jiříkem Vranínským podle Weltzela",
+  "shrnuti": "Weltzel uvádí, že Zuzana rozená Adelsbachová zdědila také Fridrichův podíl a roku 1635 vzala druhého manžela Jiříka Vranínského do majetkového společenství na Oldřišov. Koupě Oldřišova oběma prvními manžely je u Weltzela čtyři roky po roku 1612, zatímco Hosák a Zukal kladou jejich držbu k roku 1614.",
+  "strana": "Weltzel, I, s. 4, sn. 5, heslo Odersch",
+  "svazek": "tisk_weltzel_besiedelungen_1890_1",
+  "odkaz": "https://www.biblrac.pl/files/weltzel__besiedelungen_oppaland_bd1_1890_1504612725.djvu",
+  "pozn": "[L] Obraz tisku. Další sekundární podání právní stránky. Převod podílu, majetkový spolek a Zuzanino poručenství vyžadují oddělené ověření. Text nejmenuje děti, dědice Fridricha ani datum původního vkladu."
+ },
+ {
+  "klic": "j_1634_opava_wraninski_georg_vezneni",
+  "druh": "J",
+  "datum": "březen 1634",
+  "nazev": "Opava · Georg Wranisky mezi zadrženými stavy",
+  "shrnuti": "Tillerova edice jmenuje Georga Wraniskyho (Wranitzky) mezi příslušníky stavů zavedenými do opavské vojenské věznice. Souvislost s druhým manželem Zuzany je pracovní podle jména, oblasti a doby.",
+  "strana": "Tiller, s. 178, odstavec před datem 22. 3. 1634",
+  "svazek": "tisk_tiller_troppau_1856",
+  "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:a720cad0-7044-11e6-a429-001018b5eb5c?page=uuid:eb51a380-7a05-11e6-8340-5ef3fc9ae867",
+  "pozn": "[S, tisk] Přímý obraz edice. Jde o časový úsek mezi událostmi 18.–19. 3. a datovanými událostmi 22. 3. Tisk pro tohoto muže neuvádí důvod věznění. Weltzel cituje stranu 179, dotčený text je na s. 178."
+ },
+ {
+  "klic": "n_1590_nisa_taumer_marina_kmotra_anna_tschammer",
+  "druh": "N",
+  "datum": "15. 1. 1590",
+  "nazev": "Nisa · Anna, manželka maršálka Hanse Tschammera, jako kmotra",
+  "shrnuti": "Při křtu Mariny, dcery Jana Taumera (?), je jako kmotra jmenována Anna, manželka Jana Tschammera, maršálka. Dalším kmotrem je Christoff Maltiz.",
+  "strana": "Sv. Jakub D 819, DGS 008245167, sn. 4 vpravo, list 2",
+  "svazek": "fs_nisa_sv_jakub_d819_dgs8245167",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQSW",
+  "pozn": "[S] Ztotožnění manžela s Hansem z Arnsdorfu je dobře podložený úsudek ze shody úřadu a kmotra Christoffa Maltize, který je společně s Hansem uveden v listině z 9. 10. 1591. Rodné příjmení Anny, její děti a vztah ke Gillerovým zůstávají otevřené."
+ },
+ {
+  "klic": "n_1590_nisa_tschammer_catharina",
+  "druh": "N",
+  "datum": "23. 3. 1590",
+  "nazev": "Nisa · Kateřina Tschammerová, Adamova dcera",
+  "shrnuti": "Kateřina je v niské křestní matrice uvedena jako dcera Adama Tschammera. Kmotry byli Bartoloměj Just, Markéta, manželka Martina Thomy, a Marta, manželka Jiřího Schmundta (?).",
+  "strana": "Sv. Jakub D 819, DGS 008245167, sn. 9 vlevo",
+  "svazek": "fs_nisa_sv_jakub_d819_dgs8245167",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQ9P",
+  "pozn": "[S] Obraz. Povolání a predikát otce ani jméno matky zápis neuvádí. Ztotožnění s rozenou von Tschammer z Gothy zůstává bez dokladu."
+ },
+ {
+  "klic": "n_1590_nisa_richter_simon_kmotr_guller",
+  "druh": "N",
+  "datum": "3. 4. 1590",
+  "nazev": "Nisa · Nicolaus Güller jako kmotr",
+  "shrnuti": "Při křtu Simona, syna Jiřího Richtera (?), je mezi kmotry Nicolaus Güller. Dalšími kmotry jsou Jiří Lange a Anna, manželka Martina Bruicha (?).",
+  "strana": "Sv. Jakub D 819, DGS 008245167, sn. 9 vpravo, list 7",
+  "svazek": "fs_nisa_sv_jakub_d819_dgs8245167",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQ9P",
+  "pozn": "[S] Křest dokládá Güllera jako kmotra. Pramen neuvádí jeho rodiče ani povolání. Místní Lange nemá zatím vazbu na deštenské Langery."
+ },
+ {
+  "klic": "n_1590_nisa_galler_matheus",
+  "druh": "N",
+  "datum": "8. 4. 1590",
+  "nazev": "Nisa · Matheus Galler, Martinův syn",
+  "shrnuti": "Matheus byl pokřtěn v neděli Judica 8. dubna, otcem je Martin Galler. Kmotry jsou Eliáš Werner, Jan Ehricht (?) a Dorota, dcera Pavla Neugenbauera (?).",
+  "strana": "Sv. Jakub D 819, DGS 008245167, sn. 9 vpravo, list 7",
+  "svazek": "fs_nisa_sv_jakub_d819_dgs8245167",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQ9P",
+  "pozn": "[S] Obraz. Zápis nejmenuje matku, Martinovo povolání ani jeho bydliště. Hedvika, vdova po Martinu Gilerovi (?) téhož roku, může být matkou. Jde o možnou totožnost otce z dalšího dokladu."
+ },
+ {
+  "klic": "n_1590_nisa_melchior_kmotra_hedwig_giler",
+  "druh": "N",
+  "datum": "11. 6. 1590",
+  "nazev": "Nisa · Kmotra Hedvika, vdova po Martinu Gilerovi (?)",
+  "shrnuti": "Při křtu Melchiora je kmotrou Hedvika, pozůstalá vdova po Martinu Gilerovi (?). Shoda místa, doby a podobné grafiky dává možnou vazbu na otce Matěje z dubnového křtu.",
+  "strana": "Sv. Jakub D 819, DGS 008245167, sn. 13 vlevo",
+  "svazek": "fs_nisa_sv_jakub_d819_dgs8245167",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQ9Y",
+  "pozn": "[S] Ztotožnění obou Martinů je pracovní. Zápis z 8. 4. výslovně neříká, zda byl otec Matěje v době křtu naživu. Příjmení otce křtěného Melchiora je pracovní."
+ },
+ {
+  "klic": "j_1629_opava_gillern_matyas_knizeci_rychtar",
+  "druh": "J",
+  "datum": "5. 3. 1629",
+  "nazev": "Opava · Knížecí rychtář Matyáš Gillern při dohodě o příspěvku",
+  "shrnuti": "Dobová zpráva vydaná Tillerem jmenuje Matyáše Gillern(a) jako tehdejšího knížecího rychtáře při dohodě o opavském výkupném dne 5. března 1629.",
+  "strana": "Tiller 1856, s. 169",
+  "svazek": "tisk_tiller_troppau_1856",
+  "odkaz": "https://www.digitalniknihovna.cz/mzk/view/uuid:a720cad0-7044-11e6-a429-001018b5eb5c?page=uuid:ea612900-7a05-11e6-8340-5ef3fc9ae867",
+  "pozn": "[S, tisk] Přímý obraz edice, na s. 161 vydavatel uvádí 98listý pramen vlastněný paní von Elger. Příslušnost ke kunčickému rychtáři Christophovi z tohoto dokladu neplyne."
+ },
+ {
+  "klic": "n_1590_nisa_gortz_catharina_kmotra_anna_gullner",
+  "druh": "N",
+  "datum": "8. 1. 1590",
+  "nazev": "Nisa · Kmotra Anna, manželka Mikuláše Gülnera (?)",
+  "shrnuti": "Při křtu Cathariny, dcery Ondřeje Görtze (?), je jako kmotra jmenována Anna, manželka Mikuláše Gülnera (?).",
+  "strana": "Sv. Jakub D 819, DGS 008245167, sn. 4 vlevo, protější strana listu 2",
+  "svazek": "fs_nisa_sv_jakub_d819_dgs8245167",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQSW",
+  "pozn": "[S] Obraz. Čtení příjmení Gülners (?) zůstává pracovní. Nicolaus Güller z téhož křestního svazku 3. 4. 1590 je srovnávací osoba, totožnost otevřená."
  }
 ]

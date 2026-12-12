@@ -34,6 +34,14 @@ Jediný nejistý kandidát: 3. 2. 1807 (sn. 67, s. 140) ženich Jan … (příjm
 
 Další online cesty: oddavky v sousedních farnostech nevěst (Marianna „ze Stašova/Rašovic (?)“ podle křtu vnuka 1848), u Jakuba Pigla vojenské matriky pěšího pluku č. 11 (FamilySearch / Vojenský ústřední archiv), u Jana Melicha oddavky 1798 (deník 2669) – ověřit, zda šlo o první manželství.
 
+## Jan Angl (Kapl) – prarodiče v Nedražicích (P4-1, deník 3406)
+
+Porta fontium (SOA Plzeň), Kostelec 04, oddaní, oddíl Nedražice s. 1–4 (1773–1783), https://www.portafontium.eu/iipimage/30064047/kostelec-04_0090-o až _0110-o. Prošel jsem všechny zápisy. Sňatek Augustina Angla tam není.
+
+Nová stopa: v květnu 1781 (snímek 10, pravá strana) je svědkem „Matthaeus Kapl, pastor Nedraschicensis“, tedy Matěj Kapl, pastýř v Nedražicích. Jan Angl je v Robousích zapisován i jako Kapl a jeho děd Augustin byl v Nedražicích slouhou. Rodina tam tedy mohla žít pod jménem Kapl. Příbuznost Matěje s Augustinem zatím doložená není.
+
+Další online cesty: oddaní v knize Kostelec 03 (1744–1770, fol. 200–224) a křty Nedražice 1771–1784 v knize Kostelec 04 (s. 1–13), hledat Angl i Kapl. Křest Jana (1800–1801) v knize Kostelec 06.
+
 ## Pravidlo od 12. 12. 2026 (Jan)
 
 V prioritě 4 se neprocházejí archivy, kde nelze práci doložit výřezem na webu – nyní DigiArchiv SOA Třeboň. Jen přes Třeboň jsou dosažitelní: Hřídel, Hejzlová, Pádlová (Mirovice), Myslík, Staněk, Křížová, Šustr (Zdíkovec, Vacov, Stachy), Svátkovi (Šebířov), Teska a Harvaníkovi. Zůstávají otevření, nic se neuzavírá.

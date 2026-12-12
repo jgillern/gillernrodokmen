@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3307
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3310
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -28,7 +28,8 @@ Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodujíc
 
 **Co by rozhodlo a je to online?**
 - Oddavky v Kamnigu (FamilySearch DGS 008023404), křest č. 23/1766 s rodným jménem matky (DGS 008023402) a pohřeb 1793 (DGS 008023405): **obrazy zamčené** (z domu i po přihlášení odmítnuty, ověřeno 12. 12.).
-- Hochkirch 1751–1754 (strany 386–409, snímky 426–437 a 199–210) zůstává nečtený; Caroline by tehdy bylo 14–17 let, proto má nižší přednost.
+- Hochkirch 1751–1754 (strany 386–409) je přečtený celý (č. 3308): NEGATIVNÍ, jen nešlechtické sňatky. Hochkirch je tak prošlý souvisle od roku 1750 do srpna 1763.
+- Lindenau (farnost Hundtova statku Koschpendorf), D 328a, DGS 007993688: oddavky 1759 – I/1764 (s. 435–444) znovu přečteny se zesíleným kontrastem, i dříve rozmazané strany (č. 3309). NEGATIVNÍ. Jediný šlechtický sňatek (1. 2. 1763, s. 442) je důstojník kyrysnického pluku s Johannou Helenou, ne náš pár.
 - Majetková listina o převodu Rettkau (GStA I. HA Rep. 46 B č. 94 a 96, AP Wrocław) jen v katalogu.
 
 ## P3-2 Žmigród
@@ -49,7 +50,7 @@ Další drobnosti z čtení: červen 1752 pohřeb manželky zahradníka „bey I
 
 **Hodnocení:** Maria Apollonia (* 1691) zůstává „pravděpodobně“ dcerou Friedricha Wilhelma I., odhad beze změny pod 90 %; do stromu nepřesunuta. **Co by rozhodlo:** její pohřeb po X/1761 s věkem – je ve druhém filmování Trachenbergu (DGS 8019623, 8019624, 8017097), které je online zamčené. Jiné online cesty: pozůstalostní nebo poručenské spisy Rohrscheidtů v katalogu AP Wrocław (fond Hatzfeld-Trachenberg), případně vdovská penze v knížecích účtech.
 
-**Katalog archivu ve Vratislavi (č. 3307).** Hledáno „Rohrscheidt“, „Rohrscheydt“, „Giller“, „Gillern“ a „Trachenberg Forstamt“. Pozůstalostní ani poručenské spisy Rohrscheidtů z 18. století v katalogu nejsou. Jediná starší stopa: inkolát pro Ludwiga von Rohrscheicht z roku 1729 (AP Wrocław 82/163/0/-/156, bez skenů). Nová, zatím nezařazená položka: „Giller, Handschriftliche Hirschberg'sche Chronik“ 1730–1781 (AP Wrocław 83/3/0/28/3598, bez skenů).
+**Katalog archivu ve Vratislavi (č. 3307).** Hledáno „Rohrscheidt“, „Rohrscheydt“, „Giller“, „Gillern“ a „Trachenberg Forstamt“. Pozůstalostní ani poručenské spisy Rohrscheidtů z 18. století v katalogu nejsou. Jediná starší stopa: inkolát pro Ludwiga von Rohrscheicht z roku 1729 (AP Wrocław 82/163/0/-/156, bez skenů). Nová, zatím nezařazená položka: „Giller, Handschriftliche Hirschberg'sche Chronik“ 1730–1781 (AP Wrocław, pobočka Jelenia Góra, 83/3/0/28/3598, fond města Hirschbergu, bez skenů; tištěná edice nenalezena, č. 3310). [Úsudek] Autor patří spíš k hirschberským měšťanským Gillerům než k našim šlechtickým skupinám.
 
 ## P3-3 Oswald, Moritz a Thekla (Lehnice)
 

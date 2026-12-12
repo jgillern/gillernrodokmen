@@ -878,3 +878,12 @@ Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečné
 - **Deštné a okolí.** Konec 005562120 sn. 421–425. Obnovená 005562121 má přepsané starší účty, domovní rejstřík od sn. 638, Matěj Neumann kupuje od otce Jana (splátky od 1686) a vyrovnává dědice 1704. V edici výslechů nový okruh Eyzakova dvora, originál H 909. Dvorce 162–169 znovu, sn. 170 částečný. Milotice Leonhart Käller roku 1608 jako samostatný srovnávací případ.
 
 [Výsledek](../2026-12-12-nisa-1595-a-destne-neumann/README.md)
+
+### Doplněk 12. 12. 2026 (č. 3052–3061)
+
+- **Nisa.** D 819 sn. 106–174, souvislá obrazová jmenná četba od 24. 9. 1595 do října 1601. Špatně čitelné části 167L a 173L. Bezpečné třetí kmotrovství Jiřího Gelera 1595, křest jeho jmenovce v květnu 1601, odlišně zapsaný Michal Keller v dubnu. Hedvika a Alžběta v opakované síti, sňatkové a majetkové protějšky zůstávají otevřené.
+- **Hedersdorf.** Místo výslovně u Jiřího dítěte roku 1596, opakování osob Meys, Jacobi, Hoppe a Langer. Kolegiáta AP Wrocław 82/95/0 a starší Rep. 102. Online seznam v samém závěru končí vidimem 1568, doložená soudní kniha 1439–1489.
+- **Deštné.** DGS 005562120 sn. 286–329. Nově dva Kellerové společně 10. 10. 1628 v účtu Sieberových, statek Richtera 1. 2. 1638. Srovnána koupě 1603 a prodej 1613. NA inv. 925 kart. 749: konkrétní urbář Jakartovic 1601, bez digitální přílohy. Z právních pramenů navíc DMb VI.3, HALV H 1052 sádecký urbář a další cesty v tomto kole.
+- **Další cílená sonda D 819.** Přesný rozsah, mezery a zjištění jsou v deníku a ve zprávě.
+
+[Výsledek](../2026-12-12-nisa-1601-a-destne-1628/README.md)

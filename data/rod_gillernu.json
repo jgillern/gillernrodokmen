@@ -1201,7 +1201,10 @@
      "vazba": "Jmenovec Jiřího Gellera z Deštného. Původ, povolání a příbuzenství otevřené.",
      "fakta": [
       "Dne 21. 6. 1595 byl kmotrem Adama Ohla. V bezprostředně navazujícím samostatném křtu vystupuje vdova po Martinu Gellerovi Hedvika.",
-      "Před 14. nedělí po Trojici 1595 kmotroval Kašparovi Timmerovi (?) společně s Markétou Nitzscheovou. Stejná žena kmotrovala dceři Adama Tschammera a synovi Jiřího Tschammera."
+      "Před 14. nedělí po Trojici 1595 kmotroval Kašparovi Timmerovi (?) společně s Markétou Nitzscheovou. Stejná žena kmotrovala dceři Adama Tschammera a synovi Jiřího Tschammera.",
+      "Dne 7. 11. 1595 byl zapsán potřetí jako kmotr, u Petra Henigera (?). Příjmení je rozdělené přes řádek jako Ge-ler.",
+      "Dne 7. 5. 1601 se v Nise křtil Jiří, syn muže se jménem Jiří Gellarius (?). Začátek příjmení je Gell-, koncovka nejistá. Totožnost otce s kmotrem z roku 1595 je pracovní, povolání ani matka v křtu nejsou.",
+      "Kandidátský zápis u Voršily dne 14. 10. 1599 má otce Jiřího [G/F]ilera. Iniciála je nejistá, kmotři se od křtu Jiřího 1601 liší."
      ],
      "zdroje": [
       {
@@ -1214,19 +1217,26 @@
       "n_1595_nisa_timmers_caspar_kmotri_georg_geler_nitzsche",
       "n_1595_nisa_schmelzer_joannes_kmotra_hedwig_geller",
       "n_1594_nisa_tschammer_adam_ursula",
-      "n_1592_nisa_tschammer_georg_andreas"
+      "n_1592_nisa_tschammer_georg_andreas",
+      "n_1595_nisa_heniger_petrus_kmotr_georg_geler",
+      "n_1601_nisa_geller_georg_syn_georg",
+      "n_1599_nisa_ursula_georg_giler_kandidat"
      ]
     },
     "christoph_nitzsche_nisa": {
      "jmeno": "Kryštof a Markéta Nitzscheovi v Nise",
      "krest": "Kryštof a Markéta",
-     "roky": "doloženi 1590–1595",
+     "roky": "rodinný okruh doložen 1590–1603",
      "stav": "doc",
      "vazba": "Opakované kmotrovství spojuje domácnost Nitzscheových s niskými Gillery a Tschammery. Rodinný vztah k oběma skupinám zůstává otevřený.",
      "fakta": [
       "Kryštof kmotroval společně s Hedvikou, vdovou po Martinu Gillerovi, a s Markétou, dcerou zesnulého Martina.",
       "V 1593 je jmenována Kryštofova neprovdaná dcera Helena. Kmotrovala dceři Jiřího Rüschera (?), v následujícím křtu dítěte téhož otce kmotroval Jiří Tschammer.",
-      "Markéta kmotrovala dětem Jiřího i Adama Tschammerových a ve dvou křtech je spolu s Anežkou Justovou. Kmotří s Jiřím Gelerem roku 1595."
+      "Markéta kmotrovala dětem Jiřího i Adama Tschammerových a ve dvou křtech je spolu s Anežkou Justovou. Kmotří s Jiřím Gelerem roku 1595.",
+      "Helena je podruhé v roce 1595 výslovně nazvána ženou Kryštofa Nitzscheho, vedle souběžně doložené Markéty s týmž označením. Záznamy o Heleně jako dceři pokračují i v roce 1596. Možnost jmenovců či chyby písaře zůstává otevřená.",
+      "Markéta, zapsaná stejným vztahem, kmotruje dcerám Jiřího Tschammera v letech 1597 a 1599. V roce 1597 je společným kmotrem Kašpar Kretzschmer, stejně jako při zápisu s Jiřím Gelerem v roce 1595.",
+      "Magdaléna je v srpnu 1596 výslovně dcera Kryštofa. Zápisy 1600 s mužem téhož křestního jména a příjmení používají u Magdalény také vztah manželka. Totožnost žen zůstává otevřená. Markéta jako Kryštofova žena 1596 kmotrovala také Anně Henigerové (?).",
+      "Dvě položky ze začátku května 1603 označují Markétu výslovně jako vdovu po Kryštofu Nitzschem. U jedné opět spolu kmotruje s Kašparem Kretzschmerem. Marta je v lednu téhož roku zapsána nejspíš jako Kryštofova pozůstalá dcera."
      ],
      "zdroje": [
       {
@@ -1242,7 +1252,14 @@
       "n_1595_nisa_timmers_caspar_kmotri_georg_geler_nitzsche",
       "n_1594_nisa_tschammer_adam_ursula",
       "n_1592_nisa_hutler_christina_kmotra_margaretha_geller",
-      "n_1592_nisa_tschammer_georg_andreas"
+      "n_1592_nisa_tschammer_georg_andreas",
+      "n_1595_nisa_kmotra_helena_manzelka_nitzsche",
+      "n_1597_nisa_tschammer_georg_magdalena",
+      "n_1599_nisa_tschammer_georg_marina",
+      "n_1596_nisa_hofman_bartholom_kmotra_magdalena_nitzsche",
+      "n_1596_nisa_heniger_anna_kmotra_margaretha_nitzsche",
+      "n_1603_nisa_weller_rosina_kmotra_nitzsche_vdova",
+      "n_1603_nisa_poll_barbara_kmotra_nitzsche_vdova"
      ]
     },
     "nitsch_nisa_neuland_tkalci": {
@@ -1351,6 +1368,28 @@
       "j_1750_destne_neumann_hedwig_dum"
      ]
     },
+    "ondrej_keller_razova_kylesovice": {
+     "jmeno": "Ondřej Keller z Razové",
+     "krest": "Ondřej nebo Andreas",
+     "roky": "doložen ke konci 16. století",
+     "stav": "doc",
+     "vazba": "Dědičný rychtář a nabyvatel mlýna doložený výtahem z opavského urbáře. Příbuznost s deštenskými Kellery nebo kunčickým Christophem zůstává otevřená.",
+     "fakta": [
+      "Urbář Opavy k roku 1594 jmenuje dědičného rychtáře Ondřeje Kellera z Razové jako kupce Kylešovického mlýna. Mlýn zanechal zpustlý a s dluhy.",
+      "Solnický pro stejný mlýn rekonstruuje dřívější držbu Kryštofa a Hanuše Neumannových a následnou správu radního Jiříka Bartsche.",
+      "V edici Zukalova úplného nálezu z 9. 2. 1579 je u téže nemovitosti doložen přímo Hanuš Neymon, jeho mladší sourozenci a otec Kryštof Neymon. Ondřej v listině z roku 1579 uveden není."
+     ],
+     "zdroje": [
+      {
+       "nazev": "Biermannův výtah z opavského urbáře 1594, s. 54",
+       "odkaz": "https://www.digitalniknihovna.cz/mzk/uuid/uuid:f2bb3820-2cec-11e8-b257-005056825209"
+      }
+     ],
+     "zaznamy": [
+      "j_1594_kylesovice_keller_ondrej_mlyn",
+      "j_1579_kylesovice_neymon_hanus_rozsudek"
+     ]
+    },
     "georg_kegler_keller_destne_mlyn": {
      "jmeno": "Georg Kegler/Keller, držitel Dolního mlýna v Deštném",
      "krest": "Georg nebo Jiří",
@@ -1360,7 +1399,8 @@
      "fakta": [
       "12. 2. 1616 koupil Dolní mlýn od Štěpána Tenglera. Roku 1622 je v účtu jmenován Jiřík Eyzak. Roku 1623 jej Jiří prodal Ondřeji Flaugerovi (?).",
       "Stejný majetkový účet má podoby Kegler, Kägler i Keller.",
-      "Jiří ještě osobně přijal splátku na sv. Martina 1626. Na sv. Martina 1628 ji obdržela vdova a sirotci a jejich jménem jednal Jiřího bratr Michal Keller."
+      "Jiří ještě osobně přijal splátku na sv. Martina 1626. Na sv. Martina 1628 ji obdržela vdova a sirotci a jejich jménem jednal Jiřího bratr Michal Keller.",
+      "V říjnu 1628 v Deštném společně svědčí Matěj a Michal Kellerovi. Mají se porovnat s Michalem výslovně zapsaným jako Jiřího bratr v listopadu a s Matějem z Malého mlýna 1630. Svědecký zápis rodinný vztah neříká."
      ],
      "zdroje": [
       {
@@ -1373,7 +1413,8 @@
       "j_1622_destne_eyzak_kegler_dedicove_tengler",
       "j_1623_destne_kaegler_georg_flagner_prodej_mlyna",
       "j_1626_destne_keller_georg_splatka_mlyn",
-      "j_1628_destne_keller_georg_vdova_sirotci_bratr_michal"
+      "j_1628_destne_keller_georg_vdova_sirotci_bratr_michal",
+      "j_1628_destne_sieber_keller_matz_michel_svedci"
      ]
     },
     "michel_keller_geller_destne_jezdec": {
@@ -1385,7 +1426,9 @@
      "fakta": [
       "Ve smíru z 26. 10. 1629 vystupuje Michal Keller jako vojenský jezdec. Zápis zmiňuje jeho nejmenovanou manželku.",
       "Dne 30. 10. 1629 koupil deštenskou vrchní krčmu při cestě k Jakartovicím. Jako bývalý vojenský jezdec je v nadpisu smlouvy Geller a v textu Kaller. Karel z Hüttendorfu ji předtím koupil od Bartla Šuberta.",
-      "Shodně jmenovaný Michal Keller prodal v listopadu 1629 jinou nemovitost, zahradu, Janu Langerovi. V posudku roku 1638 dostává Michal Keller plné osvobození svého statku."
+      "Shodně jmenovaný Michal Keller prodal v listopadu 1629 jinou nemovitost, zahradu, Janu Langerovi. V posudku roku 1638 dostává Michal Keller plné osvobození svého statku.",
+      "Dne 10. 10. 1628 je Michal Keller mezi místními svědky v prodeji po Valentinovi Sieberovi společně s Matějem Kellerem. Vlastní svědecký zápis neuvádí jejich příbuznost. Podle časové a místní shody pravděpodobně týž Michal, který v listopadu jedná za vdovu a děti po bratrovi.",
+      "Další zápis z 1. 2. 1638 u Michala uvádí statek Václava Richtera, který mu vrchnost dříve postoupila z milosti. Tento doklad má stejné datum jako osvobození Michalova statku; přesný vztah k dříve prodané zahradě zůstává otevřený."
      ],
      "zdroje": [
       {
@@ -1401,7 +1444,10 @@
       "j_1638_destne_keller_michal_osvobozeny_statek",
       "j_1616_destne_schubert_krchma_jakartovice",
       "j_1628_destne_schubert_huttendorf_krcma_dultz",
-      "j_1630_destne_keller_matyas_maly_mlyn"
+      "j_1630_destne_keller_matyas_maly_mlyn",
+      "j_1628_destne_sieber_kauf_10_10",
+      "j_1628_destne_sieber_keller_matz_michel_svedci",
+      "j_1638_destne_keller_michal_gutl_richter"
      ]
     },
     "nisa_guller_domacnosti_1590": {
@@ -1415,7 +1461,9 @@
       "Anna, žena Michala Güllera, je doložena 23. 6. 1592. Michal Geller či Galler byl otcem Nikodéma 2. 6. 1593. Ztotožnění obou Michalů je pravděpodobné, matku Nikodéma křest neuvádí.",
       "Jáchym Guler byl otcem Voršily pokřtěné 25. 9. 1592, Abraham Galler otcem Petra pokřtěného 20. 12. 1592. Křest Jakuba Gellera dne 30. 6. 1593 má nejasné otcovo křestní jméno.",
       "Marina Gallers byla pokřtěna 8. 9. 1594. Jejím otcem je Michal a jednou z kmoter Markéta Sontagová, která byla i u křtu Michalova syna Nikodéma roku 1593. Přiřazení ke společné domácnosti má kromě jména otce oporu v opakované kmotře.",
-      "Magnus Giller byl kmotrem 14. 7. 1595. Jeho povolání ani příbuzenství zápis neuvádí."
+      "Magnus Giller byl kmotrem 14. 7. 1595. Jeho povolání ani příbuzenství zápis neuvádí.",
+      "Ve stejné knize je 1. 4. 1601 další domácnost, Martin syn Michala Kellera, s jasným K. Totožnost otce s Michalem Gallerem ze starších křtů nebo s deštenským Michalem Kellerem je otevřená.",
+      "V listopadu 1603 křest Zuzany uvádí Michala [K/G]ellera, přednostně Keller. Mezi kmotry pravděpodobně Voršila, žena Kašpara Kretzschmera. Přiřazení k otci z dubna 1601 není jisté."
      ],
      "zdroje": [
       {
@@ -1433,7 +1481,9 @@
       "n_1593_nisa_guller_nicodemus",
       "n_1593_nisa_geller_jacobus",
       "n_1594_nisa_galler_michael_marina",
-      "n_1595_nisa_martin_georgius_kmotr_magnus_giller"
+      "n_1595_nisa_martin_georgius_kmotr_magnus_giller",
+      "n_1601_nisa_keller_michael_syn_martin",
+      "n_1603_nisa_keller_michael_susanna_kandidat"
      ]
     },
     "nisa_geller_hans_petr_1604": {
@@ -1460,7 +1510,7 @@
     "nisa_tschammer_georg_a_adam_1590": {
      "jmeno": "Jiří a Adam Tschammerovi v Nise",
      "krest": "Georg nebo Jiří a Adam",
-     "roky": "doloženi 1590–1594",
+     "roky": "okruh doložen 1590–1603",
      "stav": "doc",
      "vazba": "Dvě niské domácnosti doložené křty. Rodová větev a příbuznost se ženou uváděnou Gothou zůstávají otevřené.",
      "fakta": [
@@ -1469,7 +1519,12 @@
       "Jiří Chammer je doložen 26. 8. 1593 jako kmotr u dítěte z Hedersdorfu s Markétou, ženou Jakuba Meyse. Jakub Meys a Jiřího manželka Markéta kmotrují společně již roku 1592 a znovu 5. 11. 1593 u dětí téže vsi.",
       "Dne 16. 10. 1594 byla pokřtěna Voršila, Adamova dcera. Kmotrou byla Markéta, žena Kryštofa Nitzscheho.",
       "Michal Thammer a Anna, manželka Michala Thammera, jsou jmenováni jako kmotři v okruhu Hedersdorfu koncem října a začátkem listopadu 1594. Jde o pravděpodobně tutéž manželskou dvojici.",
-      "Daniel Thammer je doložen jako kmotr 22. 9. 1594. Příbuznost s ostatními Tschammery zůstává otevřená."
+      "Daniel Thammer je doložen jako kmotr 22. 9. 1594. Příbuznost s ostatními Tschammery zůstává otevřená.",
+      "Křest Matěje, syna Jiřího, má roku 1596 přímo místní určení Hedersdorf. U dalších dětí ze vsi se opakuje kmotrovství Markéty s Jakubem Meysem a Anny, ženy Michala Tschammera, s Kryštofem Hoppem.",
+      "Magdaléna 1597 a Marina 1599 jsou dcery Jiřího Thammera s týmiž kmotrami Markétou Nitzscheovou a Alžbětou Schügovou (?). U křtu Magdalény je také Kašpar Kretzschmer, který roku 1595 kmotroval s Markétou Nitzscheovou a Jiřím Gelerem. Matky dětí matrika neuvádí. V srpnu 1599 je Markéta výslovně označena jako manželka Jiřího.",
+      "Anna 1597 je dcera Adama Thammera. Daniel Tschammer pokřtil syna Daniela 1595. Kryštof Thammer v roce 1597 kmotruje. Vazby mezi těmito muži zůstávají otevřené.",
+      "V říjnu 1595 je výslovně Anna, žena Adama. Roku 1600 jsou u stejného křtu Jan Thammer a Markéta, manželka Jiřího. Dospělý Ondřej Thammer má dceru Voršilu 1601. U křtu Jiřího dcery Evy roku 1601 je Voršila, žena Šimona Jacobiho, a Marina, dcera Kašpara Langera. Obě domácnosti se jmenovitě objevují ve starších křtech z Hedersdorfu.",
+      "Na začátku roku 1603 je u Šimona Jacobiho znovu kmotrou Markéta, žena Jiřího, s příjmením zapsaným Hammers. Šimon a opakovaný spolukmotr Jakub Schneider podporují souvislost s Markétou Thammerovou z Hedersdorfu."
      ],
      "zdroje": [
       {
@@ -1489,7 +1544,21 @@
       "n_1594_nisa_tschammer_adam_ursula",
       "n_1594_nisa_septner_anna_kmotra_anna_thammer",
       "n_1594_nisa_schwarz_martha_kmotr_michael_thammer",
-      "n_1594_nisa_fest_helena_kmotr_daniel_thammer"
+      "n_1594_nisa_fest_helena_kmotr_daniel_thammer",
+      "n_1595_nisa_tschammer_daniel_syn_daniel",
+      "n_1596_nisa_tschammer_georg_matthaeus_hedersdorf",
+      "n_1596_nisa_jacob_marta_kmotri_meys_tschammer",
+      "n_1596_nisa_schwarzer_magdalena_kmotri_anna_tschammer",
+      "n_1597_nisa_kmotr_christoph_thammer",
+      "n_1597_nisa_tschammer_adam_anna",
+      "n_1597_nisa_tschammer_georg_magdalena",
+      "n_1599_nisa_tschammer_georg_marina",
+      "n_1599_nisa_kmotra_margaretha_georg_thammer",
+      "n_1595_nisa_schwarzer_ursula_kmotra_anna_tschammer",
+      "n_1600_nisa_radig_anna_kmotri_jan_margaretha_tschammer",
+      "n_1601_nisa_thammer_andreas_ursula",
+      "n_1601_nisa_thammer_georg_eva",
+      "n_1603_nisa_jacobi_georg_kmotra_margaretha_hammer"
      ]
     },
     "christof_junge_neumarkt": {
@@ -1532,7 +1601,10 @@
       "Podle Zukala koupil Dolní Deštné 18. 7. 1628 od Eisakových dědiců Karel z Hüttendorfu. Jména dědiců a případné závazky držitelů půdy má objasnit původní deskový zápis.",
       "[úsudek] Další účet téhož lenního pána jmenuje Jiřího Keglera/Kellera v Dolním mlýně 1616–1628. Shoda křestního jména a držitele léna i kolísání K/G v jiné deštenské smlouvě umožňují totožnost. Přímý doklad o obou nemovitostech jednoho muže zatím chybí.",
       "[úsudek] V Nise roku 1595 dvakrát kmotruje jmenovec Jiří Geler, podruhé s Markétou Nitzscheovou. Nový kandidát kvůli shodě celého jména a času. K totožnosti s mužem doloženým v Deštném od 1603 chybí přímý doklad o přesunu, povolání či příbuzenství.",
-      "Retrospektivní výpověď jmenuje roku 1621 Eyzakův dvůr v Deštném a několik přítomných. Fritz von Roß je v další výpovědi Jiřího Oseckého, který při vpádu v Deštném pobýval."
+      "Retrospektivní výpověď jmenuje roku 1621 Eyzakův dvůr v Deštném a několik přítomných. Fritz von Roß je v další výpovědi Jiřího Oseckého, který při vpádu v Deštném pobýval.",
+      "V původním zápisu je roku 1603 Jiří Geler kupcem Prokopova statku, závdavek má dvě splátky po 6 R. Bydliště před koupí není uvedeno.",
+      "Roku 1613 prodává zahradu v Deštném Adamovi [H]engelovi (?). Účet zaznamenává vyrovnání zbývajícího nároku. Jeho koupě z roku 1615 má novou smlouvu.",
+      "[úsudek] Niský křest Jiřího 7. 5. 1601 uvádí jako otce Jiřího Gellera s pravděpodobně polatinizovaným příjmením. Mezera mezi zjištěným niským dokladem a koupí v Deštném je přibližně dva roky, pro totožnost stále chybí přímý doklad."
      ],
      "zdroje": [
       {
@@ -1557,7 +1629,10 @@
       "n_1595_nisa_ohls_adam_kmotr_georg_geler",
       "n_1595_nisa_timmers_caspar_kmotri_georg_geler_nitzsche",
       "j_1621_destne_eyzak_rehele_dvur",
-      "j_1629_destne_osecky_ross_vyslech"
+      "j_1629_destne_osecky_ross_vyslech",
+      "j_1603_destne_geler_jiri_prokopuv_statek",
+      "j_1613_destne_geller_jiri_prodej_adamovi",
+      "n_1601_nisa_geller_georg_syn_georg"
      ]
     },
     "heinrich_bartsch_porucnik_1691": {
@@ -1691,7 +1766,7 @@
     "martin_galler_nisa_1590": {
      "jmeno": "Martin Galler v Nise",
      "krest": "Martin",
-     "roky": "doložený okruh domácnosti 1590–1595",
+     "roky": "doložený okruh domácnosti 1590–1599",
      "stav": "doc",
      "vazba": "V Nise jsou doloženi příbuzní zemřelého Martina. Vazba na kunčického Christopha zůstává otevřená.",
      "fakta": [
@@ -1700,7 +1775,9 @@
       "Kmotra Markéta byla dcerou zesnulého Martina Gilera/Gellera. Je doložená 2. 9. 1591, 30. 3. a 12. 5. 1592. Dne 30. 3. 1592 byla označena za neprovdanou.",
       "[úsudek] Kryštof Nitzsche kmotroval s Hedvikou i s Markétou. To podporuje jejich příslušnost k téže domácnosti. Matějovo přiřazení k této domácnosti je pracovní, mateřství Hedviky zůstává otevřené.",
       "Markéta, žena Kryštofa Nitzscheho, kmotrovala společně s Martinovou dcerou Markétou a také při křtu syna Jiřího Tschammera. Jde o kontakt prostřednictvím kmotrů.",
-      "Markéta je znovu jmenována jako pozůstalá dcera Martina 5. 7. 1593. Hedvika, vdova po Martinu Gellerovi, je doložena ještě ve křtu 22. 6. 1595."
+      "Markéta je znovu jmenována jako pozůstalá dcera Martina 5. 7. 1593. Hedvika, vdova po Martinu Gellerovi, je doložena ještě ve křtu 22. 6. 1595.",
+      "Niskému Baltazarovi Neumannovi kmotrovala u syna Michala roku 1592 Martinova dcera Markéta a u dcery Anny roku 1597 Hedvika. Kmotrovství odlišuje niskou domácnost pro další pramenné hledání.",
+      "Hedvika je dne 4. 8. 1597 a 21. 6. 1599 výslovně vdova po Martinu Gelerovi. Poprvé po boku Ondřeje Frilla, s nímž už kmotrovala roku 1590. Podruhé s Alžbětou Schügovou (?), kmotrou dětí Jiřího Tschammera."
      ],
      "zdroje": [
       {
@@ -1718,7 +1795,10 @@
       "n_1593_nisa_christoph_kmotra_hedwig_giler",
       "n_1593_nisa_kresher_susanna_kmotra_hedwig_giler",
       "n_1593_nisa_greussel_caspar_kmotra_margaretha_giller",
-      "n_1595_nisa_schmelzer_joannes_kmotra_hedwig_geller"
+      "n_1595_nisa_schmelzer_joannes_kmotra_hedwig_geller",
+      "n_1597_nisa_neumann_anna_kmotra_hedwig_geler",
+      "n_1597_nisa_heinisch_marina_kmotry_geler_frill",
+      "n_1599_nisa_weisel_marina_kmotra_hedwig_galer"
      ]
     },
     "christoph_geller_nisa_1629": {

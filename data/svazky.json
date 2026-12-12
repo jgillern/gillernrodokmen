@@ -4997,5 +4997,19 @@
   "svazek": "Pozemková kniha rychty Staré Sedlo, (1662) 1711–1850 (1881)",
   "popis": "V dobovém rejstříku na sn. 5 je pod Dorf Nerestetz Ondřej Hanzlík na fol. 82. Vlastní sled zápisů začíná na sn. 530 vpravo a pokračuje nejméně do sn. 536.",
   "url": "https://digi.ceskearchivy.cz/721225"
+ },
+ "tisk_biermann_urbare_opava_1594_notizen_1868": {
+  "archiv": "Moravská zemská knihovna, Digitální knihovna, Notizen-Blatt 1868",
+  "portal": "MZK",
+  "svazek": "Gottlieb Biermann, Einnahmen u. Ausgaben der Stadt Troppau im Jahre 1594, Notizen-Blatt č. 6–7",
+  "popis": "Tištěný výtah z urbáře v tehdejším královském státním archivu ve Vratislavi. Pro Jakartovice s. 44 a 52, pro Kylešovický mlýn s. 54.",
+  "url": "https://www.digitalniknihovna.cz/mzk/uuid/uuid:f2bb3820-2cec-11e8-b257-005056825209"
+ },
+ "tisk_zukal_vmo_1912_opavske_mlyny": {
+  "archiv": "Digitální knihovna, Věstník Matice Opavské XX, 1912",
+  "portal": "Digitální knihovna",
+  "svazek": "Josef Zukal, Věstník Matice Opavské XX, 1912, výtah listin ke kylešovickému mlýnu",
+  "popis": "Rozsudek ve věci Hanuše Neymona na s. 14–15. Zukalem citované Roky I v dnešním Slezském stavovském archivu v Opavě, inv. č. 815.",
+  "url": "https://www.digitalniknihovna.cz/uuid:377621ba-d433-4b67-8fa3-fbd9efbade25"
  }
 }

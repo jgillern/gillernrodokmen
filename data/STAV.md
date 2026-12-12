@@ -5,6 +5,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 **Stálé pravidlo Jana (10. 12. 2026):** u obou hlavních témat (téma 1 Maximilián a Johanna, téma 2 Christoph) musí být vždy **aspoň dvě otevřené linky s běžícím zadáním**. Když se jedna linka pozastaví, Claude hned vybere a zadá náhradní. Stav 11. 12. večer: téma 1 – T1-41 (česká panství Hatzfeldů, 2. kolo; místo pozastaveného T1-47) a T1-7 (Nisa, 3. kolo připraveno, zatím neodesláno); téma 2 – proběhla cílená práce v T2-35 (Borriho pluk) a T2-37 (Středa Slezská). Oba kroky mají další jmenovité prameny. K T2-33 (Vielguth) je stále připraveno 7. kolo. **T2-34 (Olešnice) je od 10. 12. sloučena s T2-33 (č. 2466, neuzavřena):** 2. kolo Gillera v olešnických seznamech ani v Instantien-Notiz 1745/1747 nenašlo, GESA a VD17 přecházejí do 3. kola T2-33.
 
+**Rozsah rodokmenu (12. 12. 2026):** Na stránkách osob a rodin zobrazujeme jen přímé předky. Údaje o ostatních příbuzných ukládáme do badatelských zpráv a přepisů. Samostatné profily mimo přímou linii patří pouze na stránku Rod z Gillernů. [Oprava rozsahu](badani/2026-12-12-oprava-rozsahu-rodokmenu/README.md)
+
 ## ★ Stav k 12. 12. 2026 (výchozí kontrola 30. 11.–5. 12., deník č. 1102–2013)
 
 - **Původ Christopha:** V Nise třetí Jiří Geler 1595 a křest Jiřího syna Jiřího Gellera 1601, dva roky před deštenskou koupí. Tschammerovi přímo v Hedersdorfu. V Deštném Matěj a Michal Keller spolu ve smlouvě roku 1628. Pro okolí nově signatura urbáře Jakartovic 1601 a převodu sceleného Deštného 1634. Rodiče zůstávají otevření. [Kolo](badani/2026-12-12-nisa-1601-a-destne-1628/README.md) · [Předchozí doklady](badani/2026-12-12-nisa-1595-a-destne-neumann/README.md)

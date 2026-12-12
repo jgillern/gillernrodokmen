@@ -4848,7 +4848,7 @@
   "archiv": "Nisa, sv. Jakub, FamilySearch film 1202524, DGS 008245167, D 819",
   "portal": "FamilySearch",
   "svazek": "Nisa, sv. Jakub, kniha křtů D 819",
-  "popis": "Kniha začíná rokem 1590. Kontrolovány sn. 4–66 do 1. 7. 1593. Přechody ročníků sn. 37 (1591/1592), 55–56 (1592/1593). Datace podle gregoriánského kalendáře.",
+  "popis": "Kniha začíná rokem 1590. Kontrolovány sn. 4–105 do 24. 9. 1595. Záhlaví ročníků sn. 37, 55–56, 75–76, 94–95. V 1595 jsou některé měsíční nadpisy posunuty proti liturgickým rubrikám.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPF-LQSW"
  },
  "fs_nisa_sv_jakub_d821b_dgs8245164": {
@@ -4913,5 +4913,40 @@
   "svazek": "Trnava, oddavky 1744–1779, první část",
   "popis": "S. 345 je na sn. 283 vpravo, s opakovaným záběrem na sn. 284. Konec roku 1770 a začátek roku 1771 na téže straně.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:939F-BCSW-5M"
+ },
+ "fs_nisa_neuland_sv_jan_mikulas_d813_dgs8245178": {
+  "archiv": "Archiv Arcidiecéze ve Vratislavi; FamilySearch katalog koha:352656, DGS 008245178, film 1202519, D 813",
+  "portal": "FamilySearch",
+  "svazek": "Nisa-Neuland, sv. Jan a Mikuláš, oddavky D 813",
+  "popis": "Oddavky od 1613. Film střídá pravé a levé strany v oddělených řadách a s různou orientací. Tištěná čísla stránek a letopočty jsou spolehlivější než pořadí snímků.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSPN-459S"
+ },
+ "tisk_zukal_inquisition_1912": {
+  "archiv": "Josef Zukal (ed.), Die Liechtensteinsche Inquisition in den Fürstentümern Troppau und Jägerndorf, Opava 1912; Google Books a ŚBC",
+  "portal": "Google Books",
+  "svazek": "Zukal, Liechtensteinsche Inquisition, Opava 1912",
+  "popis": "Výslechový protokol č. 62 a příloha č. 16 ke vpádu v letech 1626–1627. Edice výpovědí a příloh.",
+  "url": "https://books.google.cz/books?id=LV0_AQAAMAAJ&pg=PA140&hl=cs"
+ },
+ "ap_wroclaw_82_28_0_14_3896": {
+  "archiv": "Archiwum Państwowe we Wrocławiu, Akta miasta Wrocławia, 82/28/0/14/3896",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Libri definitionum, rozhodnutí městské rady o cechovních věcech 1577–1592",
+  "popis": "Fol. 166v–168v, sn. 173–175 barvíř Ferber. Fol. 261r, sn. 268 cechovní korespondence do Nisy. Koncový abecední věcný a osobní rejstřík.",
+  "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/11065103"
+ },
+ "fs_destne_grunt_dgs5562121": {
+  "archiv": "Zemský archiv v Opavě, gruntovní kniha Deštné u Jakartovic, položka 217000010-0000173-0000169, FamilySearch DGS 005562121",
+  "portal": "FamilySearch",
+  "svazek": "Obnovená gruntovní kniha vsi Deštné 1695–1746",
+  "popis": "704 snímků. Záhlaví na sn. 4, přepsané starší účty i z 1684–1686, rychtářské účty na začátku, mlýny na sn. 36–50, rejstřík usedlostí od sn. 638.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89S7-HD2Q"
+ },
+ "tisk_schneider_milkendorf_s114_115": {
+  "archiv": "Carl Schneider, studie o Milkendorfu, historický časopis opavského muzea, tištěné s. 114–115",
+  "portal": "Opolska Biblioteka Cyfrowa",
+  "svazek": "Schneider, opis zakládací listiny Milotic nad Opavou z roku 1608",
+  "popis": "Tištěné s. 114–115, ve skenu OBC PDF sn. 52–53, v SBC PDF sn. 119–120. Fojtství a držba Leonharta Källera.",
+  "url": "https://obc.opole.pl/Content/7751/D8269-24.pdf#page=52"
  }
 }

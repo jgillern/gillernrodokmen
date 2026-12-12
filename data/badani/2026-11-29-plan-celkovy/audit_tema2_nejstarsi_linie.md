@@ -870,3 +870,11 @@ Brno sv. Jakub 16857 sn. 158–164, 64 a 78 v čitelných křtech bez bezpečné
 - **Další prameny.** Niská cechovní listina 1653 jmenuje dřívější vratislavská pravidla. Digitální /3896 má koncový index F/G/H na sn. 320–322. K.46, pekaři a řezníci v Opolí identifikováni katalogově.
 
 [Výsledek](../2026-12-12-nisa-1591-1593-a-destne/README.md)
+
+### Doplněk 12. 12. 2026 (č. 3009–3016)
+
+- **Nisa.** D 819 sn. 67–105 do 24. 9. 1595, dvě místní události Jiřího Gelera, u Timmerových s Markétou Nitzscheovou. Dceři Adama Voršile kmotrovala přímo roku 1594. V Hedersdorfu křížem domácnosti Tschammer a Meys, a dále Michal s Annou. Vdova Hedvika 1595, Magnus Giller a druhé dítě Michalovy rodiny. Neuland D 813 obě strany ročníků 1613–1620 a kronika sn. 210–237.
+- **Vratislav.** Cechovní Libri definitionum sn. 173–175, 239–272 a cílený konec. Výsada barvíři s měšťanstvím 1584 a přímý dopis mezi cechy Vratislav–Nisa, žádný bezpečný Caspar Galler. Catalogi collegiorum /907–909 bez obrazů.
+- **Deštné a okolí.** Konec 005562120 sn. 421–425. Obnovená 005562121 má přepsané starší účty, domovní rejstřík od sn. 638, Matěj Neumann kupuje od otce Jana (splátky od 1686) a vyrovnává dědice 1704. V edici výslechů nový okruh Eyzakova dvora, originál H 909. Dvorce 162–169 znovu, sn. 170 částečný. Milotice Leonhart Käller roku 1608 jako samostatný srovnávací případ.
+
+[Výsledek](../2026-12-12-nisa-1595-a-destne-neumann/README.md)

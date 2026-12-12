@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3303
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3304
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -39,6 +39,8 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 
 **Co by rozhodlo:** pohřební zápis Marie Apollonie von Rohrscheidt s věkem (narození 1691 by potvrdilo dceru Friedricha Wilhelma I.). Pokud zemřela do roku 1761, je v dostupném D 1151 (pohřby 1737–1761); dosavadní čtení té části hledalo jen jméno Giller, ne Rohrscheidt. To je nejlevnější další krok.
 
+**Příprava čtení (č. 3304).** Pohřby D 1151 (DGS 008245736) jdou střídavě levými a pravými snímky: levý sn. 529 = s. 451 (srpen–září 1748), pravý sn. 224 = s. 454 (leden–únor 1749). Na rok připadá asi 12 stran, od IX/1748 do 1761 tedy asi 150 stran. Zápisy jsou husté a tmavé, spolehlivě se čtou jen po polovinách strany (asi 300 výřezů). Proto jde o samostatné delší kolo; v tomto kole přečteny jen ukázkové strany 451 a 454, bez Rohrscheidtové.
+
 ## P3-3 Oswald, Moritz a Thekla (Lehnice)
 
 **Rozhodující doklad:** prvopis křtu Friedricha Wilhelma Benedicta 30. 3. 1748 v Rawiczi (DGS 007765878, sn. 63), který by jmenoval kmotry a rodné jméno matky. **Ověřeno 12. 12.: obraz zamčený**, k dispozici je jen rejstřík (rodiče Johann Carl Ludwig de Giller a Johanna Eleonora). Dál: Moritzův sňatek 1827 v Goldbergu.
@@ -46,6 +48,17 @@ Johann Carl Ludwig je už doložen jako syn Friedricha Wilhelma I. (oddavky 5. 2
 ## P3-4 Rosnochau (kandidát F, 80 %)
 
 **Rozhodující doklad:** oddací zápis Josepha a Charlotte von Winkler 30. 6. 1818 v Rosnochau (DGS 008020952) nebo pohřeb Carla Josepha 1824 v Ober-Glogau (DGS 007769350). **Ověřeno 12. 12.: oba obrazy zamčené.** Kandidát F zůstává pod Janovou hranicí 90 %.
+
+## Zápisy, které jsou online zamčené (potřebují návštěvu centra FamilySearch nebo partnerské knihovny)
+
+| Skupina | Zápis | Film (DGS) |
+|---|---|---|
+| Rettkau | Kamnig: křty (č. 23/1766), oddavky, pohřeb Caroline 1793 | 008023402, 008023404, 008023405 |
+| Rettkau | Groß Karlowitz: oddavky Carla Josepha 26. 4. 1785 | 004124424 |
+| Lehnice | Rawicz: křest Friedricha Wilhelma Benedicta 30. 3. 1748, sn. 63 | 007765878 |
+| Rosnochau | Rosnochau: oddavky Josepha 30. 6. 1818 | 008020952 |
+| Rosnochau | Ober-Glogau: pohřeb Carla Josepha 14. 4. 1824 | 007769350 |
+| Žmigród | Trachenberg: pohřby 1761–1796 (2. filmování) | 8019624, 8017097 |
 
 ## Jak číst obrazy FamilySearch rychleji (pro další kola)
 

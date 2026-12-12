@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3310
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3312
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -30,6 +30,8 @@ Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodujíc
 - Oddavky v Kamnigu (FamilySearch DGS 008023404), křest č. 23/1766 s rodným jménem matky (DGS 008023402) a pohřeb 1793 (DGS 008023405): **obrazy zamčené** (z domu i po přihlášení odmítnuty, ověřeno 12. 12.).
 - Hochkirch 1751–1754 (strany 386–409) je přečtený celý (č. 3308): NEGATIVNÍ, jen nešlechtické sňatky. Hochkirch je tak prošlý souvisle od roku 1750 do srpna 1763.
 - Lindenau (farnost Hundtova statku Koschpendorf), D 328a, DGS 007993688: oddavky 1759 – I/1764 (s. 435–444) znovu přečteny se zesíleným kontrastem, i dříve rozmazané strany (č. 3309). NEGATIVNÍ. Jediný šlechtický sňatek (1. 2. 1763, s. 442) je důstojník kyrysnického pluku s Johannou Helenou, ne náš pár.
+- Kühschmalz (farnost Hundtova lenního statku Beithmannsdorf), D 1590, DGS 007994150, **dostupný film**: oddavky 1746 – I/1766 (s. 212–234) přečteny celé (č. 3311). NEGATIVNÍ, jen poddanské sňatky. Roky 1762–1763 v knize téměř chybí.
+- Rejstříky Geneteka (Slezsko, Opolsko, Velkopolsko) na jména Giller, Gillern, Hundt a Rohrscheidt: bez zápisu našich skupin (č. 3312).
 - Majetková listina o převodu Rettkau (GStA I. HA Rep. 46 B č. 94 a 96, AP Wrocław) jen v katalogu.
 
 ## P3-2 Žmigród
@@ -54,7 +56,7 @@ Další drobnosti z čtení: červen 1752 pohřeb manželky zahradníka „bey I
 
 ## P3-3 Oswald, Moritz a Thekla (Lehnice)
 
-**Rozhodující doklad:** prvopis křtu Friedricha Wilhelma Benedicta 30. 3. 1748 v Rawiczi (DGS 007765878, sn. 63), který by jmenoval kmotry a rodné jméno matky. **Ověřeno 12. 12.: obraz zamčený**, k dispozici je jen rejstřík (rodiče Johann Carl Ludwig de Giller a Johanna Eleonora). Dál: Moritzův sňatek 1827 v Goldbergu.
+**Rozhodující doklad:** prvopis křtu Friedricha Wilhelma Benedicta 30. 3. 1748 v Rawiczi (DGS 007765878, sn. 63), který by jmenoval kmotry a rodné jméno matky. **Ověřeno 12. 12.: obraz zamčený**, k dispozici je jen rejstřík (rodiče Johann Carl Ludwig de Giller a Johanna Eleonora). Náhradní kopie online není: katolické knihy Rawicze má AP Poznań až od 1837 (53/3476/0), evangelická kniha (53/3844/0) začíná až v červenci 1748 (č. 3024, 3312). Dál: Moritzův sňatek 1827 v Goldbergu.
 
 ## P3-4 Rosnochau (kandidát F, 80 %)
 

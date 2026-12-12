@@ -1,6 +1,6 @@
 # Priorita 3: napojení nezařazených Gillernů, 1. kolo
 
-12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3307
+12. 12. 2026 · Claude (Opus) · plán čtyř priorit z 12. 12., kroky P3-1 až P3-4 · deník č. 3300–3308
 
 Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodující doklad. Nic se neslučuje, všechny skupiny zůstávají ve „Zatím nezařazených“. U každé je níže zapsáno, který doklad by rozhodl a jestli je online.
 
@@ -28,7 +28,7 @@ Podle plánu dostala každá skupina jedno kolo zaměřené na jeden rozhodujíc
 
 **Co by rozhodlo a je to online?**
 - Oddavky v Kamnigu (FamilySearch DGS 008023404), křest č. 23/1766 s rodným jménem matky (DGS 008023402) a pohřeb 1793 (DGS 008023405): **obrazy zamčené** (z domu i po přihlášení odmítnuty, ověřeno 12. 12.).
-- Hochkirch 1751–1754 (strany 386–409, snímky 426–437 a 199–210) zůstává nečtený; Caroline by tehdy bylo 14–17 let, proto má nižší přednost.
+- Hochkirch 1751–1754 (strany 386–409) je přečtený celý (č. 3308): NEGATIVNÍ, jen nešlechtické sňatky. Hochkirch je tak prošlý souvisle od roku 1750 do srpna 1763.
 - Majetková listina o převodu Rettkau (GStA I. HA Rep. 46 B č. 94 a 96, AP Wrocław) jen v katalogu.
 
 ## P3-2 Žmigród

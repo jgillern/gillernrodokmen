@@ -1193,6 +1193,112 @@
     }
   ],
   "profily": {
+    "christof_junge_neumarkt": {
+     "jmeno": "Christof Junge, švec ve Středě Slezské",
+     "krest": "Christof nebo Christoph",
+     "roky": "doložen 1613–1625",
+     "stav": "doc",
+     "vazba": "Kmotrem Christopha Gellera, pokřtěného 14. 8. 1620 ve Středě Slezské. Rodinná vazba na Gillery zůstává otevřená.",
+     "fakta": [
+      "V katolické matrice je švec Christof nebo Christoph Junge otcem Christopha, Ursuly, Caspara, Friedricha a Georga v letech 1613–1625.",
+      "Mezi kmotry jeho dětí se opakují truhlář Adam Scholz a manželé z domácnosti ševce Georga Thomase. Přípisky ke kmotrům vedou pravděpodobně také do Komornik (Kammendorf)."
+     ],
+     "zdroje": [
+      {
+       "nazev": "FamilySearch, Neumarkt, DGS 007993584, sn. 270, 231, 193, 170 a 148",
+       "odkaz": "https://www.familysearch.org/pl/search/catalog/319117"
+      }
+     ],
+     "zaznamy": [
+      "n_1620_neumarkt_geller_christoph",
+      "n_1613_neumarkt_junge_christoph",
+      "n_1616_neumarkt_junge_ursula",
+      "n_1620_neumarkt_junge_caspar",
+      "n_1623_neumarkt_junge_friedrich",
+      "n_1625_neumarkt_junge_george"
+     ]
+    },
+    "georg_geller_destne": {
+     "jmeno": "Georg Geller v Deštném",
+     "krest": "Georg nebo Jiří",
+     "roky": "doložen 1603–1619 v Deštném",
+     "stav": "doc",
+     "vazba": "Držitel v Deštném u Jakartovic. Příbuzenství s kunčickým Christophem zůstává otevřené.",
+     "fakta": [
+      "Roku 1615 koupil zahradu od urozeného Jiřího s predikátem von Richnow za 42 R.",
+      "[úsudek] Prodávající byl nejspíš Jiří Cisak z Rychnova. Podle Schwoye koupil roku 1603 Dolní Deštné od synů Václava Mitrovského. Odpovídá místo, křestní jméno i predikát."
+     ],
+     "zdroje": [
+      {
+       "nazev": "Gruntovní kniha Deštné, DGS 005562120, sn. 319, s. 350",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7S4"
+      }
+     ],
+     "zaznamy": [
+      "j_1615_destne_geller_georg_koupe",
+      "j_1603_destne_cisak_georg_lehen_schwoy"
+     ]
+    },
+    "heinrich_bartsch_porucnik_1691": {
+     "jmeno": "Heinrich Bartsch v leskoveckém účtu z roku 1691",
+     "krest": "Heinrich",
+     "roky": "doložen 1691",
+     "stav": "doc",
+     "vazba": "Poručník jednající v účtu Zieschových. Příbuzenský vztah k bílčickým Bartschům a totožnost s kupcem z roku 1711 zůstávají otevřené.",
+     "fakta": [
+      "V roce 1691 s Thomasem Langerem převzal 27 zlatých na položku Tobiasova Gottfriedova otcovského dědictví."
+     ],
+     "zdroje": [
+      {
+       "nazev": "Leskovec, gruntovní kniha č. 80, sn. 7",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G1R4-YK7?i=6&groupId=1918632"
+      }
+     ],
+     "zaznamy": [
+      "j_1691_leskovec_bartsch_heinrich_porucnik"
+     ]
+    },
+    "maria_bartsch_leskovec_1701": {
+     "jmeno": "Maria Bartschová v leskoveckém účtu Zieschových",
+     "krest": "Maria",
+     "roky": "uvedena 1701 a 1705",
+     "stav": "doc",
+     "vazba": "Příjemkyně splátek z prodeje dědičné rychty v Leskovci. Přesná příbuzenská vazba vyžaduje další doklad.",
+     "fakta": [
+      "Roku 1701 a 1705 je u Marie uvedeno 10 zlatých. V roce 1705 zní jméno „Maria Heinrich Bartschin“.",
+      "[úsudek] Přiřazení jména Heinrich může označovat jejího manžela. Zápis nerozlišuje manželku a vdovu."
+     ],
+     "zdroje": [
+      {
+       "nazev": "Leskovec, gruntovní kniha č. 80, sn. 8–9",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G1R4-YKV?i=8&groupId=1918632"
+      }
+     ],
+     "zaznamy": [
+      "j_1701_leskovec_bartsch_maria_splatka",
+      "j_1705_leskovec_bartsch_maria_splatka"
+     ]
+    },
+    "heinrich_bartsch_leskovec_1711": {
+     "jmeno": "Heinrich Bartsch, kupující zahrady v Leskovci",
+     "krest": "Heinrich",
+     "roky": "uveden v účtu od 1711",
+     "stav": "doc",
+     "vazba": "Leskovecký kupec zahrady. Totožnost s poručníkem z roku 1691 zůstává otevřená.",
+     "fakta": [
+      "Při koupi roku 1711 zaplatil Heinrich Bartsch závdavek. Cena zahrady je 90 zlatých. Předchozí držitel mohl být Andreas Riemer.",
+      "V přední Listě je u stejného čísla podoby jména Florian Bartsch. První přípis přímo v účtu a také přípis z roku 1715 mají jméno Heinrich Bartsch."
+     ],
+     "zdroje": [
+      {
+       "nazev": "Leskovec, gruntovní kniha č. 80, sn. 186, fol. 94r",
+       "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-594?i=185&groupId=1918632"
+      }
+     ],
+     "zaznamy": [
+      "j_1711_leskovec_bartsch_heinrich_koupe"
+     ]
+    },
     "martin_giller_brzeg_1598": {
      "jmeno": "Martin Geller / Giller z Brzegu",
      "krest": "Marten / Martinus",
@@ -1225,7 +1331,7 @@
      "vazba": "Syn Christofa Gellera. Jeho případná totožnost s kunčickým rychtářem zůstává otevřená.",
      "fakta": [
       "Pokřtěn 14. 8. 1620 ve Středě Slezské (Neumarkt) jako Christoph, syn Christofa Gellera.",
-      "Řádek o povolání otce je nejistý a může označovat přepravce pivních sudů (Bierschröter). Jméno a řemeslo kmotra se jeví jako Christof Junge (?), švec."
+      "Řádek o povolání otce je nejistý a může označovat přepravce pivních sudů (Bierschröter). Kmotrem byl švec Christof Junge. Jméno i řemeslo potvrzuje pět křtů jeho dětí v téže farnosti v letech 1613–1625."
      ],
      "zdroje": [
       {

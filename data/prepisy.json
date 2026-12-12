@@ -4284,8 +4284,8 @@
   "cs": "3. ledna: Matyáš, syn Martina Gillera, pivovarského tovaryše, a Margarety. Kmotři: švec Hans Geißler (?), koželuh Jiří Seidel, pekař Hans Drischel, paní Ursula, manželka Adama Springera z městského mlýna, a Anna, manželka řezníka Petera Mentzela (?)."
  },
  "n_1620_neumarkt_geller_christoph": {
-  "orig": "14. Augusti.\nPr. Christof Geller ein bier (?)-\nschröter (?). Inf. Christoph.\nT. Christof Junge (?) Sutor\nHanß … filia Ursula\nDie Todtengräberin (?)",
-  "cs": "14. srpna byl pokřtěn Christoph, syn Christofa Gellera. Povolání otce je nejspíš přepravce pivních sudů (Bierschröter). Mezi kmotry jsou švec Christof Junge (?), Ursula, dcera Hanse s nečitelným příjmením, a snad hrobnice nebo žena hrobníka."
+  "orig": "14. Augusti.\nPr. Christof Geller ein bier (?)-\nschröter (?). Inf. Christoph.\nT. Christof Junge Sutor\nHanß … filia Ursula\nDie Todtengräberin (?)",
+  "cs": "14. srpna byl pokřtěn Christoph, syn Christofa Gellera. Povolání otce je nejspíš přepravce pivních sudů (Bierschröter). Mezi kmotry jsou švec Christof Junge, Ursula, dcera Hanse s nečitelným příjmením, a snad hrobnice nebo žena hrobníka."
  },
  "o_1815_liegnitz_arnold_gillern_hayn": {
   "orig": "Im December. […] Den 4. zu Liegnitz, Arnold, Lieut. der Armee und Kreis-Offizier der Niederschlesischen Brigade, mit Frau Caroline Luise verehl. gewesene Doctor Hayn geb. Freyin von Gillern.",
@@ -4392,8 +4392,8 @@
   "cs": "Změny v držbě statků. Pan baron Siegfried von Hund na Schützendorfu přenechal do vlastnictví svému synovi Hansovi, svobodnému pánu von Hund, lenní statek Boittmannsdorf v kraji Grottkau."
  },
  "n_1631_neumarkt_giller_christoph": {
-  "orig": "10. Octob. / Melchior Giller becker. / Infans Cristoph. / Daniel … / Fr. Ursula … / Matthes … Elisabeth.",
-  "cs": "10. října. Melchior Giller, pekař. Dítě Christoph. Kmotři Daniel, paní Ursula a záznam s Matthesem a Elisabeth."
+  "orig": "10. Octob. / Melchior Giller becker. / Infans Cristoph. / Daniel feige / Fr. Ursula … / Matthes … Elisabeth.",
+  "cs": "10. října. Melchior Giller, pekař. Dítě Christoph. Kmotři Daniel Feige, paní Ursula a záznam s Matthesem a Elisabeth."
  },
  "j_1632_vielguth_goeller_paulus": {
   "orig": "H. Paulu[s] Göllerus / Past. in Peterwitz.",
@@ -4822,5 +4822,49 @@
  "j_1854_dziewin_muhlbauer_august_lesnik": {
   "orig": "K. k. Niepołomicer Forstbezirk. […] In der Niepołomicer Herrschaft. Förster 1ter Cl. […] — — — — August Mühlbauer, in Dziewin.",
   "cs": "Císařsko-královský lesní okres Niepołomice. […] Na panství Niepołomice. Lesník první třídy […] August Mühlbauer v Dziewinu."
+ },
+ "j_1615_destne_geller_georg_koupe": {
+  "orig": "Ao 1615 Hat George geller seinen gartten / erkaufft von dem Edlen gestrengen / undt Ehrenvesten Herren George / Czyza[k?] (?) von Richnow, Herr auf / Deschna. In der Summa umb 42 R / Zum Ersten Angeldt 18 R / bey (?) ein … hat Käuffer erlegt 8 R / Auff Georgi tag des 1616 Jar 6 R / undt in dem folgenden Jar den … / nächsten die letzten angelder 4 R / undt jerlichen 1 R bis zu / völliger bezahlung. … Diese 8 R der ersten angelder hat / der Herr seiner Gnaden empfangen / undt es hat wolgedachter Herr dem / Käuffer zu dem gartten gegeben / zu 5 Scheffel acker (?).",
+  "cs": "Roku 1615 koupil Jiří Geller svou zahradu od urozeného, statečného a ctihodného pána Jiřího Czyza[k?] (?) z Rychnova, pána na Deštném, za 42 R. Závdavek 18 R byl rozdělen do splátek 8, 6 a 4 R, potom po 1 R ročně do úplného zaplacení. Prvních 8 R přijal pán. Kupujícímu přidal k zahradě pole o pěti měřicích (?)."
+ },
+ "j_1603_destne_cisak_georg_lehen_schwoy": {
+  "orig": "Eine Hälfte des Dorfs hieß Unter-Deschna, gehörte im J. 1590 dem Wenzel Mittrowsky von Nemischl, dessen Söhne sie im J. 1603 dem Georg Cisak v. Richnow um 4500 Thl. mähr. verkauften, und fiel nach des letzteren Tod dem Bisthum heim, welches sie darauf im J. 1628 dem olmützer Domherrn Karl v. Hüttendorf um 2000 Thl. mähr. zu Lehen gab.",
+  "cs": "Jedna polovina vsi se nazývala Dolní Deštné. Roku 1590 patřila Václavu Mitrovskému z Nemyšle, jehož synové ji roku 1603 prodali Jiřímu Cisakovi z Rychnova za 4 500 moravských tolarů. Po jeho smrti připadla zpět biskupství, které ji roku 1628 udělilo v léno olomouckému kanovníkovi Karlu von Hüttendorfovi za 2 000 moravských tolarů."
+ },
+ "n_1613_neumarkt_junge_christoph": {
+  "orig": "26. Febr. / Pr. Christof Junge ein Schuster / Inf. Christoph. / T. Christof … von Camer[d.] (?) / Die Scholzin daselbst / Die Georg Thomassin Schusterin.",
+  "cs": "26. února. Otec Christof Junge, švec. Dítě Christoph. Kmotři Christof s nedočteným jménem z Camer[d.] (?), Scholzová odtamtud a žena ševce Georga Thomase."
+ },
+ "n_1616_neumarkt_junge_ursula": {
+  "orig": "8 Novembr. / Pr. Christof Junge ein Schuster / Inf. Ursula / T. Georg Thomas Sutor / die Tobias Ludwigin (?) Ursula / die Casp: … [Scholzin (?)] / von Camer dorff Dorothea.",
+  "cs": "8. listopadu. Otec Christof Junge, švec. Dítě Ursula. Kmotři švec Georg Thomas, Ursula z rodiny Tobiase Ludwiga (?) a Dorothea ze vsi Camer dorff, snad Scholzová."
+ },
+ "n_1620_neumarkt_junge_caspar": {
+  "orig": "20. Sept. / Pr. Christof Junge Sutor / Inf. Caspar / T. Hanß … Sutor / Adam Scholz ein Tischler / Die Casp: … Scholzin (?) / von Camer[dorf] (?)",
+  "cs": "20. září. Otec Christof Junge, švec. Dítě Caspar. Kmotři švec Hans s nedočteným příjmením, truhlář Adam Scholz a Scholzová (?) z Camer[dorfu] (?)."
+ },
+ "n_1623_neumarkt_junge_friedrich": {
+  "orig": "Ao 1623 17 Januarii / Pr. Christoph Junge Schuster / Inf. Friedrich / T. B. Adam Scholz d. Tischler. / Christoph … v. …dorff. / Dorothea … Scholzin zu Camer[d.] (?)",
+  "cs": "17. ledna 1623. Otec Christoph Junge, švec. Dítě Friedrich. Kmotři truhlář Adam Scholz, Christoph s nedočteným příjmením z nejasně čitelné vsi a Dorothea Scholzová z Camer[d.] (?)."
+ },
+ "n_1625_neumarkt_junge_george": {
+  "orig": "5 Sept. / Pr. Christoph Junge Sutor / Inf. George / T. Adam Scholz […] / Hanß Junge (?) zu Camer[d]. (?) / Dorothea … Scholzin zu …",
+  "cs": "5. září. Otec Christoph Junge, švec. Dítě George. Kmotři Adam Scholz, Hans Junge (?) z Camer[d.] (?) a Dorothea Scholzová z nejasně čitelného místa."
+ },
+ "j_1691_leskovec_bartsch_heinrich_porucnik": {
+  "orig": "Anno 1691 Leget dieser laut deß Kauffs 30 fl., welches Empfangen / hat der münder Heinrich Bartsch und Thomaß Langer (?) an Tobiaß Gott- / frieds Vatter Erb[theil?] 27 fl. […] 3 fl. […] 30 fl.",
+  "cs": "Roku 1691 kupující složil podle smlouvy 30 zlatých. Poručník Heinrich Bartsch a Thomas Langer (?) přijali 27 zlatých na Tobiasův Gottfriedův otcovský podíl. Znění rozpisu zbylých tří zlatých není dočteno."
+ },
+ "j_1701_leskovec_bartsch_maria_splatka": {
+  "orig": "Anno 1701 den 9 Martij leget dieser laut deß Kauffs 30 fl. / werden empfangen die Mutter drittheil 10 fl. Maria bartschin / 10 fl. […] Georg Ziesch […] 10 fl., das drittheil / nemb[lich] 3 fl. 12 gr. und deß Georg Ziesches wäysen der / vormünder 6 fl. 24 gr. […]",
+  "cs": "Dne 9. března 1701 složil kupující podle smlouvy 30 zlatých. Matka dostává třetí díl, 10 zlatých. Maria Bartschová dostává 10 zlatých. Díl týkající se Georga Ziesche se rozepisuje na 3 zlaté 12 grošů a 6 zlatých 24 grošů určených poručníkům jeho sirotků."
+ },
+ "j_1705_leskovec_bartsch_maria_splatka": {
+  "orig": "Anno 1705 widerumb 30 fl., die Mutter darvon 10 fl. / Maria Heinrich Bartschin 10 fl. […] Georg Ziesch […] / 3 fl. 12 gr. und deren Kinder 6 fl. 24 gr.",
+  "cs": "Roku 1705 opět 30 zlatých, z nich matka dostává 10 a Maria Heinrich Bartschin 10. U položky kolem Georga Ziesche jsou rozepsány 3 zlaté 12 grošů a pro děti 6 zlatých 24 grošů."
+ },
+ "j_1711_leskovec_bartsch_heinrich_koupe": {
+  "orig": "[Heinrich (?)] Bartschen Kauff / von Andrees Riemers (?) […] garten Kauff / pro […] 90 fl. / an gelt […] 25 fl. / 1712 bey[m] [Johanni?]stag […] 5 fl. / 1713 Jahrgelt […] 3 fl. / Anno 1711 bey dem Kauff Erleget Heinrich bartsch angelt […]",
+  "cs": "Bartschova koupě zahrady od Andrease Riemera (?) za 90 zlatých. Výše závdavku 25 zlatých. V roce 1712 vypsáno pět zlatých, roční splátka od roku 1713 činí tři zlaté. Kupující Heinrich Bartsch složil při koupi roku 1711 závdavek."
  }
 }

@@ -13996,5 +13996,137 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "j_1615_destne_geller_georg_koupe": {
+  "boxes": [
+   [
+    0.09,
+    0.041,
+    0.96,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1603_destne_cisak_georg_lehen_schwoy": {
+  "boxes": [
+   [
+    0.19,
+    0.638,
+    0.914,
+    0.794
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1613_neumarkt_junge_christoph": {
+  "boxes": [
+   [
+    0.015,
+    0.12,
+    0.985,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1616_neumarkt_junge_ursula": {
+  "boxes": [
+   [
+    0.015,
+    0.12,
+    0.985,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1620_neumarkt_junge_caspar": {
+  "boxes": [
+   [
+    0.015,
+    0.12,
+    0.985,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1623_neumarkt_junge_friedrich": {
+  "boxes": [
+   [
+    0.015,
+    0.12,
+    0.985,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1625_neumarkt_junge_george": {
+  "boxes": [
+   [
+    0.015,
+    0.12,
+    0.985,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1691_leskovec_bartsch_heinrich_porucnik": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1701_leskovec_bartsch_maria_splatka": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1705_leskovec_bartsch_maria_splatka": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1711_leskovec_bartsch_heinrich_koupe": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

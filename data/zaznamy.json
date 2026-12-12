@@ -11586,11 +11586,11 @@
   "druh": "N",
   "datum": "14. 8. 1620",
   "nazev": "Neumarkt · Křest Christopha Gellera",
-  "shrnuti": "Dne 14. 8. 1620 byl v Neumarktu (Środa Śląska) pokřtěn Christoph, syn Christofa Gellera. Křest matku nejmenuje. Čtení povolání „Bierschröter“ je nejisté. Vztah ke kunčickému rychtáři stejného jména zůstává otevřený. Kmotrem je podle nového čtení pravděpodobně švec Christof Junge (?).",
+  "shrnuti": "Dne 14. 8. 1620 byl v Neumarktu (Środa Śląska) pokřtěn Christoph, syn Christofa Gellera. Křest matku nejmenuje. Čtení povolání „Bierschröter“ je nejisté. Kmotrem je švec Christof Junge, opakovaně doložený v téže knize. Vztah ke kunčickému rychtáři stejného jména zůstává otevřený.",
   "strana": "sn. 194/283, s. 89 podle rejstříku, pravá strana, zápis 71",
   "svazek": "fs_neumarkt_kat_n_1612_1642",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RCC?view=explore",
-  "pozn": "Zápis ověřen na veřejném snímku. Prosvítající text z rubu ztěžuje čtení povolání a kmotrů."
+  "pozn": "Zápis ověřen na veřejném snímku. Prosvítající text ztěžuje čtení povolání a kmotrů. Jméno ševce má oporu v paralelních pěti křtech jeho dětí, z nichž nejbližší z 20. 9. 1620 je na sn. 193, č. 80."
  },
  {
   "klic": "o_1815_liegnitz_arnold_gillern_hayn",
@@ -11882,7 +11882,7 @@
   "druh": "N",
   "datum": "10. 10. 1631",
   "nazev": "Neumarkt · Křest Christopha Gillera, syna Melchiora",
-  "shrnuti": "Christoph byl pokřtěn ve Středě Slezské. Otec Melchior Giller byl podle opakovaného čtení pravděpodobně pekař („becker“). Při koupi kunčické rychty v březnu 1646 by dítěti bylo čtrnáct let.",
+  "shrnuti": "Christoph byl pokřtěn ve Středě Slezské. Otec Melchior Giller byl pekař („becker“). První kmotr Daniel Feige je jako pekař jmenován v téže farnosti už ve dvou křtech z roku 1620. Při koupi kunčické rychty v březnu 1646 by tomuto Christophovi bylo čtrnáct let.",
   "strana": "AS 1983, sn. 86/283, s. 196 vpravo, č. 87",
   "svazek": "fs_neumarkt_kat_n_1612_1642",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RKN",
@@ -13046,5 +13046,126 @@
   "svazek": "schematismus_galizien_1854",
   "odkaz": "https://www.mtg-malopolska.org.pl/images/skany/schematyzmy/szematyzm_1854.pdf#page=62",
   "pozn": "Čteno na obraze. Funkce je u jmen pod Friedrichovým řádkem opakována pomlčkami. Jde o nezávislou oporu pro čtení bydliště otce v oddacím aktu 1861."
+ },
+ {
+  "klic": "j_1615_destne_geller_georg_koupe",
+  "druh": "J",
+  "datum": "1615",
+  "nazev": "Deštné · Jiří Geller kupuje zahradu od Jiřího z Rychnova",
+  "shrnuti": "Georg Geller koupil v Deštném zahradu za 42 R. Prodávajícím byl Jiří s predikátem von Richnow, pravděpodobně Georg Cisak, držitel Dolního Deštného. Příbuzní kupujícího nejsou v položce uvedeni.",
+  "strana": "DGS 005562120, sn. 319, s. 350",
+  "svazek": "fs_destne_grunt_dgs5562120",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S7-H7S4",
+  "pozn": "Přepis pánova příjmení zůstává pracovní. Jméno Cisak v. Richnow má Schwoy III, s. 34. Dochovaný projektový výřez zachycuje začátek smlouvy. Pokračování přepisu podle starší obrazové četby."
+ },
+ {
+  "klic": "j_1603_destne_cisak_georg_lehen_schwoy",
+  "druh": "J",
+  "datum": "1603–1628",
+  "nazev": "Dolní Deštné · Jiří Cisak z Rychnova a přechod léna",
+  "shrnuti": "Topografie z roku 1794 uvádí, že synové Václava Mitrovského roku 1603 prodali Dolní Deštné Jiřímu Cisakovi z Rychnova. Po jeho smrti léno připadlo biskupství, které je roku 1628 udělilo Karlu von Hüttendorfovi.",
+  "strana": "Schwoy III, s. 34, BSB sn. 42, heslo Deschen",
+  "svazek": "tisk_schwoy_topographie_1794_3",
+  "odkaz": "https://www.digitale-sammlungen.de/en/view/bsb10011320?page=42",
+  "pozn": "Obraz tisku. Přesná podoba jména v dobovém gruntovním rukopisu je nejistá. Horní Deštné na s. 34–35 přešlo na Hüttendorfa zvlášť roku 1622."
+ },
+ {
+  "klic": "n_1613_neumarkt_junge_christoph",
+  "druh": "N",
+  "datum": "26. 2. 1613",
+  "nazev": "Středa Slezská · Křest dítěte jménem Christoph Junge",
+  "shrnuti": "Ve Středě Slezské zapsáno dítě Christoph, jehož otcem byl švec Christof nebo Christoph Junge. Stejné jméno a řemeslo má kmotr Christopha Gellera 14. 8. 1620.",
+  "strana": "AS 1983, DGS 007993584, sn. 270/283, č. 24",
+  "svazek": "fs_neumarkt_kat_n_1612_1642",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8R24",
+  "pozn": "Ověřeno na snímku. Některá jména kmotrů a zkratky jsou zasaženy prosvítáním nebo zůstávají nejisté. Knize náleží Středa Slezská, místo v indexu FamilySearch může být chybně normalizováno."
+ },
+ {
+  "klic": "n_1616_neumarkt_junge_ursula",
+  "druh": "N",
+  "datum": "8. 11. 1616",
+  "nazev": "Středa Slezská · Křest dítěte jménem Ursula Junge",
+  "shrnuti": "Ve Středě Slezské zapsáno dítě Ursula, jehož otcem byl švec Christof nebo Christoph Junge. Stejné jméno a řemeslo má kmotr Christopha Gellera 14. 8. 1620.",
+  "strana": "AS 1983, DGS 007993584, sn. 231/283, č. 96",
+  "svazek": "fs_neumarkt_kat_n_1612_1642",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8R1P",
+  "pozn": "Ověřeno na snímku. Některá jména kmotrů a zkratky jsou zasaženy prosvítáním nebo zůstávají nejisté. Knize náleží Středa Slezská, místo v indexu FamilySearch může být chybně normalizováno."
+ },
+ {
+  "klic": "n_1620_neumarkt_junge_caspar",
+  "druh": "N",
+  "datum": "20. 9. 1620",
+  "nazev": "Středa Slezská · Křest dítěte jménem Caspar Junge",
+  "shrnuti": "Ve Středě Slezské zapsáno dítě Caspar, jehož otcem byl švec Christof nebo Christoph Junge. Stejné jméno a řemeslo má kmotr Christopha Gellera 14. 8. 1620.",
+  "strana": "AS 1983, DGS 007993584, sn. 193/283, s. 90 vlevo, č. 80",
+  "svazek": "fs_neumarkt_kat_n_1612_1642",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8R83",
+  "pozn": "Ověřeno na snímku. Některá jména kmotrů a zkratky jsou zasaženy prosvítáním nebo zůstávají nejisté. Knize náleží Středa Slezská, místo v indexu FamilySearch může být chybně normalizováno."
+ },
+ {
+  "klic": "n_1623_neumarkt_junge_friedrich",
+  "druh": "N",
+  "datum": "17. 1. 1623",
+  "nazev": "Středa Slezská · Křest dítěte jménem Friedrich Junge",
+  "shrnuti": "Ve Středě Slezské zapsáno dítě Friedrich, jehož otcem byl švec Christof nebo Christoph Junge. Stejné jméno a řemeslo má kmotr Christopha Gellera 14. 8. 1620.",
+  "strana": "AS 1983, DGS 007993584, sn. 170/283, č. 9",
+  "svazek": "fs_neumarkt_kat_n_1612_1642",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RH7",
+  "pozn": "Ověřeno na snímku. Některá jména kmotrů a zkratky jsou zasaženy prosvítáním nebo zůstávají nejisté. Knize náleží Středa Slezská, místo v indexu FamilySearch může být chybně normalizováno."
+ },
+ {
+  "klic": "n_1625_neumarkt_junge_george",
+  "druh": "N",
+  "datum": "5. 9. 1625",
+  "nazev": "Středa Slezská · Křest dítěte jménem George Junge",
+  "shrnuti": "Ve Středě Slezské zapsáno dítě George, jehož otcem byl švec Christof nebo Christoph Junge. Stejné jméno a řemeslo má kmotr Christopha Gellera 14. 8. 1620.",
+  "strana": "AS 1983, DGS 007993584, sn. 148/283, č. 87",
+  "svazek": "fs_neumarkt_kat_n_1612_1642",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS64-8RCP",
+  "pozn": "Ověřeno na snímku. Některá jména kmotrů a zkratky jsou zasaženy prosvítáním nebo zůstávají nejisté. Knize náleží Středa Slezská, místo v indexu FamilySearch může být chybně normalizováno."
+ },
+ {
+  "klic": "j_1691_leskovec_bartsch_heinrich_porucnik",
+  "druh": "J",
+  "datum": "1691",
+  "nazev": "Leskovec · Poručník Heinrich Bartsch v účtu Zieschových",
+  "shrnuti": "Heinrich Bartsch označený jako „münder“ a Thomas Langer (?) převzali 27 zlatých na položku Tobiasova Gottfriedova otcovského dědictví. Roční splátka činila 30 zlatých.",
+  "strana": "Gruntovní kniha č. 80, DGS 005330566, sn. 7 vlevo, přípis 1691",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G1R4-YK7?i=6&groupId=1918632",
+  "pozn": "Přímý obraz. Totožnost s kupcem zahrady roku 1711 ani vztah k bílčickým Bartschům zatím doloženy nejsou."
+ },
+ {
+  "klic": "j_1701_leskovec_bartsch_maria_splatka",
+  "druh": "J",
+  "datum": "9. 3. 1701",
+  "nazev": "Leskovec · Maria Bartschová v dědickém účtu Zieschových",
+  "shrnuti": "Při splátce za leskoveckou rychtu je Maria Bartschová příjemkyní 10 zlatých. Stejnou částku dostává žena označená „die Mutter“. Další část účtu řeší sirotky Georga Ziesche.",
+  "strana": "Gruntovní kniha č. 80, DGS 005330566, sn. 8, přípis 9. 3. 1701",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-TCL?i=7&groupId=1918632",
+  "pozn": "Obraz. Zápis nerozepisuje příbuzenský vztah k majiteli rychty. Pozici Marie v témž účetním oddílu zpřesňuje řádek z roku 1705."
+ },
+ {
+  "klic": "j_1705_leskovec_bartsch_maria_splatka",
+  "druh": "J",
+  "datum": "1705",
+  "nazev": "Leskovec · Dědická splátka pro Marii Bartschovou roku 1705",
+  "shrnuti": "U splátky je „Maria Heinrich Bartschin“ s částkou 10 zlatých. Zápisy let 1701 a 1705 spolu v téže položce odpovídají. Formulace může ukazovat na sňatek s Heinrichem Bartschem.",
+  "strana": "Gruntovní kniha č. 80, DGS 005330566, sn. 9, přípis 1705",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G1R4-YKV?i=8&groupId=1918632",
+  "pozn": "Na témž snímku se u roku 1709 objevuje „Heinrich Bartschin“. Chybí výslovný údaj o manželství či ovdovění a bezpečné přiřazení ke kterémukoli z leskoveckých Heinrichů."
+ },
+ {
+  "klic": "j_1711_leskovec_bartsch_heinrich_koupe",
+  "druh": "J",
+  "datum": "1711",
+  "nazev": "Leskovec · Heinrich Bartsch kupuje zahradu",
+  "shrnuti": "Heinrich Bartsch zaplatil při koupi zahrady závdavek. Cena je v účtu 90 zlatých. Předchozí držitel Andreas Riemer (?) a osoba uvedená v přední Listě jako Florian Bartsch mají nejistý vztah k Heinrichovi.",
+  "strana": "Gruntovní kniha č. 80, DGS 005330566, sn. 186, fol. 94r, rukopisné č. 109",
+  "svazek": "leskovec_gruntovni_80_5330566",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-594?i=185&groupId=1918632",
+  "pozn": "Přímý obraz. Jméno Heinrich potvrzuje výslovný přípis roku 1711 a znovu 1715. V Listě sn. 4 je pro stejné číslo jiné čtení jména, proto datum a jméno kupujícího bereme z vlastního účtu."
  }
 ]

@@ -13167,5 +13167,126 @@
   "svazek": "leskovec_gruntovni_80_5330566",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-594?i=185&groupId=1918632",
   "pozn": "Přímý obraz. Jméno Heinrich potvrzuje výslovný přípis roku 1711 a znovu 1715. V Listě sn. 4 je pro stejné číslo jiné čtení jména, proto datum a jméno kupujícího bereme z vlastního účtu."
+ },
+ {
+  "klic": "n_1850_nove_dvory_otradovec_frantisek",
+  "druh": "N",
+  "datum": "11. 10. 1850",
+  "nazev": "František Otradovec, narození v Nových Dvorech č. 26",
+  "shrnuti": "Syn Františka Otradovce (též Wottradovec), chalupníka v Nových Dvorech č. 26 a syna sedláka Jana Otradovce z Řikova č. 2 a Barbory rozené Koblihové. Matka Františka je dcera Vojtěcha Pětivlasa, sedláka z obce čtené jako Žišov (?) č. 3, a Josefy, selské dcery.",
+  "strana": "Červený Újezd 03, s. 101, sn. 104, třetí zápis",
+  "svazek": "cervenyujezd_03",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3732/104",
+  "pozn": "Souhlasí s oddavkami 1874 i se záznamem v indexu. Jméno obce u Vojtěcha a rodné příjmení a obec u Josefy se čtou nejistě. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "n_1825_rikov_otradovec_frantisek",
+  "druh": "N",
+  "datum": "13. 10. 1825",
+  "nazev": "František Otradovec, narození a křest v Řikově č. 2",
+  "shrnuti": "František, narozen a pokřtěn týž den v Řikově č. 2. Otec Jan Otradovec je sedlák. Matka Barbora je dcera Josefa Koblihy, sedláka ze Dvorců, a Kateřiny rozené Harwatové (?) z Řikova č. 5.",
+  "strana": "Červený Újezd 02, s. 81a, sn. 81, vlevo první zápis",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/81",
+  "pozn": "Jeho stejně pojmenovaný bratr z roku 1817 zemřel jako dítě. Křest syna v roce 1850 potvrzuje shodu rodičů i původ z č. 2. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "o_1814_dvorce_otradovec_koblihova",
+  "druh": "O",
+  "datum": "31. 1. 1814",
+  "nazev": "Jan Otradovec a Barbora Koblihová, oddavky",
+  "shrnuti": "Jan, vlastní syn Martina Otradovce, sedláka z Řikova, 22 let. Barbora, vlastní dcera sedláka Koblihy ze Dvorců, 20 let. Zápis oddílu Dvorce uvádí v domovním sloupci č. 9.",
+  "strana": "Červený Újezd 04, s. 17 (fol. 8a), sn. 11, vlevo první zápis",
+  "svazek": "cervenyujezd_04",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3733/11",
+  "pozn": "Jméno otce nevěsty potvrzuje její křest a opakovaně i křty dětí. Číslo 9 v oddavkách a číslo 6 při Barbořině narození ponechány podle originálů. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "n_1792_rikov_otradovec_jan",
+  "druh": "N",
+  "datum": "1792",
+  "nazev": "Jan Křtitel Otradovec, křest v Řikově č. 2",
+  "shrnuti": "Jan Křtitel, syn svobodníka Martina Otradovce a jeho ženy Anny z Řikova č. 2. Shoda otce, obce a domu s oddavkami 1814 a se zápisy následující generace.",
+  "strana": "Červený Újezd 02, s. 75a, sn. 75, vlevo, řádek 1792",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/75",
+  "pozn": "Čitelný je rok 1792 a den 28, měsíc nejistý. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "n_1794_dvorce_koblihova_barbora_katerina",
+  "druh": "N",
+  "datum": "25. 11. 1794",
+  "nazev": "Dvojčata Kateřina a Barbora Koblihovy, křest ve Dvorcích č. 6",
+  "shrnuti": "Dvojčata Kateřina a Barbora, dcery Josefa Koblihy, sedláka poddaného k Prčici, a Kateřiny, dcery Garwata (?) z Řikova. Barbořiny oddavky 1814 a křty dětí potvrzují otce i obec.",
+  "strana": "Červený Újezd 02, s. 31, sn. 31, vpravo, řádek 25. listopadu",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/31",
+  "pozn": "Zápis výslovně neudává číslo domu v Řikově. Doplňují je roky 1793 a 1825. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "o_1793_rikov_kobliha_gerwatova",
+  "druh": "O",
+  "datum": "26. 11. 1793",
+  "nazev": "Josef Kobliha a Kateřina Gerwatová (?), oddavky v Řikově č. 5",
+  "shrnuti": "Josef Kobliha, 28letý svobodný sedlák ze Dvorců poddaný k Prčici, a Kateřina Gerwatová (?), dcera sedláka z Řikova, 25 let. Zápis v oddílu Řikov, č. 5.",
+  "strana": "Červený Újezd 04, fol. 17, sn. 19, vpravo třetí zápis",
+  "svazek": "cervenyujezd_04",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3733/19",
+  "pozn": "Čtení Gerwatová podle rozděleného zápisu Ger-/watowa, ve křtech dětí i jiné tvary. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "n_1798_dvorce_koblihova_marie_magdalena",
+  "druh": "N",
+  "datum": "27. 4. 1798",
+  "nazev": "Marie Magdalena Koblihová, křest ve Dvorcích č. 6",
+  "shrnuti": "Marie Magdalena, dcera Josefa Koblihy, sedláka poddaného k Prčici, a Kateřiny, dcery Jana Garwatta (?) z Řikova. Stejná domácnost jako u dvojčat 1794.",
+  "strana": "Červený Újezd 02, s. 32a, sn. 32, vlevo poslední zápis",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/32",
+  "pozn": "Jméno děda je v originále výslovné. Varianta příjmení je čtená nejistě. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "n_1832_rikov_otradovec_vaclav",
+  "druh": "N",
+  "datum": "1832",
+  "nazev": "Václav Otradovec, křest v Řikově č. 2",
+  "shrnuti": "Jan Otradovec z Řikova č. 2 je syn Martina Otradovce, sedláka ze stejného domu, a Anny. Jeho žena Barbora je dcera Josefa Koblihy, sedláka ve Dvorcích, a Kateřiny rozené Gerwatové (?) z Řikova č. 5.",
+  "strana": "Červený Újezd 02, s. 83, sn. 82, vpravo druhý zápis",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/82",
+  "pozn": "Měsíc a další údaje u Anny nejisté. Zápis opakuje vazbu na obě rodiny v dřívějších pramenech. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "n_1817_rikov_otradovec_frantisek",
+  "druh": "N",
+  "datum": "8. 1. 1817",
+  "nazev": "František Otradovec starší, křest v Řikově č. 2",
+  "shrnuti": "František, syn sedláka Jana Otradovce a Barbory rozené Koblihové ze Dvorců č. 6, oba poddaní ke Smilkovu. Stejný dům a otec jako v pohřbu z listopadu 1817.",
+  "strana": "Červený Újezd 02, s. 79, sn. 78, vpravo předposlední zápis",
+  "svazek": "cervenyujezd_02",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3731/78",
+  "pozn": "Doklad rozlišuje staršího jmenovce od přímého předka narozeného 1825. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "z_1817_rikov_otradovec_frantisek",
+  "druh": "Z",
+  "datum": "4. 11. 1817",
+  "nazev": "František Otradovec starší, pohřeb v Řikově č. 2",
+  "shrnuti": "Dítě František, syn Jana Otradovce, sedláka poddaného ke Smilkovu. Dům č. 2, věk zapsán zlomkem, příčina psotník.",
+  "strana": "Červený Újezd 06, s. 40, sn. 42, vpravo, řádek 4. listopadu",
+  "svazek": "cervenyujezd_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3735/42",
+  "pozn": "Zápis je v knize zemřelých. Výřez z obrazu digitální badatelny."
+ },
+ {
+  "klic": "z_1817_rikov_otradovec_martin",
+  "druh": "Z",
+  "datum": "27. 12. 1817",
+  "nazev": "Martin Otradovec, úmrtí v Řikově č. 2",
+  "shrnuti": "Sedmdesátiletý Martin Otradovec, sedlák poddaný ke Smilkovu, č. 2. Uvedena vodnatelnost. Od věku v zápisu vychází rok narození kolem 1747.",
+  "strana": "Červený Újezd 06, s. 40, sn. 42, vpravo, řádek 27. prosince",
+  "svazek": "cervenyujezd_06",
+  "odkaz": "https://ebadatelna.soapraha.cz/d/3735/42",
+  "pozn": "Přiřazení k otci Jana podle domu a souvisejících oddavek a křtů. Výřez z obrazu digitální badatelny."
  }
 ]

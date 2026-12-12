@@ -543,17 +543,17 @@
     "url": "https://ebadatelna.soapraha.cz/d/13067"
   },
   "cervenyujezd_03": {
-    "archiv": "SOA Praha – Sbírka matrik",
-    "portal": "eBadatelna SOA Praha",
-    "svazek": "Červený Újezd 03 – Kniha narozených 1834–1854 (Červený Újezd, Dvorce, Hatov, Záběhlice aj.)",
-    "popis": "Kniha narozených fary Červený Újezd (okr. Benešov), chronologicky; list 48 = snímek 50. Rejstřík: Červený Újezd 07 (index N 1834–1890).",
-    "url": "https://ebadatelna.soapraha.cz/d/3732"
+   "archiv": "SOA Praha – Sbírka matrik",
+   "portal": "eBadatelna SOA Praha",
+   "svazek": "Červený Újezd 03 – Kniha narozených 1834–1854 (Červený Újezd, Dvorce, Hatov, Záběhlice aj.)",
+   "popis": "Kniha narozených fary Červený Újezd (okr. Benešov), chronologicky. List 48 = sn. 50, strana 101 = sn. 104 (Nové Dvory 1850). Rejstřík Červený Újezd 07.",
+   "url": "https://ebadatelna.soapraha.cz/d/3732/1"
   },
   "cervenyujezd_04": {
    "archiv": "SOA Praha – Sbírka matrik",
    "portal": "eBadatelna SOA Praha",
    "svazek": "Červený Újezd 04 – Kniha oddaných 1784–1832 (oddíly po vesnicích)",
-   "popis": "Kniha oddaných fary Červený Újezd po obcích. Červený Újezd: list 1 = sn. 3, Dvorce: list 7 = snímky 9–10. Jmenný rejstřík: Červený Újezd 08 (1784–1884).",
+   "popis": "Kniha oddaných fary Červený Újezd po obcích. Červený Újezd: list 1 = sn. 3, Dvorce: list 7 = snímky 9–10, s. 17 = sn. 11. Oddíl Řikov včetně oddavek z roku 1793 na sn. 19. Jmenný rejstřík Červený Újezd 08 (1784–1884).",
    "url": "https://ebadatelna.soapraha.cz/d/3733/1"
   },
   "sedlec_13": {
@@ -4372,14 +4372,14 @@
   "archiv": "SOA Praha – Sbírka matrik, Červený Újezd 02",
   "portal": "eBadatelna SOA Praha",
   "svazek": "Červený Újezd 02, N 1784–1834",
-  "popis": "Křestní matrika po vesnicích. Červený Újezd (1784–1833) na fol. 1–27. Na sn. 12 je oddíl Červený Újezd s ročníky kolem 1810–1811.",
+  "popis": "Křestní matrika po vesnicích. Červený Újezd na fol. 1–27. Na sn. 12 jsou místní ročníky kolem 1810–1811. Dvorce s křty 1794 a 1798 na sn. 31–32, Řikov s křty z let 1780–1830 na sn. 74–82.",
   "url": "https://ebadatelna.soapraha.cz/d/3731/1"
  },
  "cervenyujezd_06": {
   "archiv": "SOA Praha – Sbírka matrik, Červený Újezd 06",
   "portal": "eBadatelna SOA Praha",
   "svazek": "Červený Újezd 06, Z 1784–1841",
-  "popis": "Kniha zemřelých po obcích. Červený Újezd fol. 1–14. S. 5 = sn. 5, s. 6 = sn. 6, s. 15 = sn. 10, s. 17 = sn. 11. Jmenný rejstřík je kniha 10.",
+  "popis": "Kniha zemřelých po obcích. Červený Újezd fol. 1–14, s. 5 = sn. 5, s. 6 = sn. 6, s. 15 = sn. 10, s. 17 = sn. 11. Řikov s. 40 = sn. 42, včetně pohřbů z roku 1817. Jmenný rejstřík je kniha 10.",
   "url": "https://ebadatelna.soapraha.cz/d/3735/1"
  },
  "tisk_provinzialblaetter_1786_03": {

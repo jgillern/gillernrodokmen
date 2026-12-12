@@ -7526,11 +7526,11 @@
   "druh": "O",
   "datum": "18. 4. 1861",
   "nazev": "Druhý sňatek Rudolpha Gillern s Teresou Mühlbauerovou",
-  "shrnuti": "Pětapadesátiletý Rudolph Gillern, přednosta stanice Ruda a vdovec po Otylii rozené Rasecké, je uveden jako narozený v Polum (?) v Prusku. Rodiči byli zesnulí Jan a Joanna rozená patrně Soubertová. Jeho druhou ženou se stala Teresa Mühlbauerová, dcera Augusta a Katarzyny, narozená v Haliči.",
+  "shrnuti": "Pětapadesátiletý Rudolph Gillern, přednosta stanice Ruda a vdovec po Otylii rozené Rasecké, je uveden jako narozený v Polum (?) v Prusku. Rodiči byli zesnulí Jan a Joanna rozená patrně Soubertová. Jeho druhou ženou se stala šestatřicetiletá Teresa Mühlbauerová z Muszyny v Haliči, dcera Augusta a Katarzyny rozené Solnické.",
   "strana": "akt č. 28, vlevo, celý akt, 028-029.jpg",
   "svazek": "wiskitki_1861_umz",
   "odkaz": "https://metryki.genealodzy.pl/index.php?op=pg&id=43&sy=1861&kt=2&plik=028-029.jpg",
-  "pozn": "Nejpravděpodobnější čtení je Polum (?). Kandidátem je Połomia, historicky Polom/Pohlom v rybnickém okrese. V oddavkách roku 1839 je výslovně město Rybnik a jiné, také nejisté čtení Joannina rodného příjmení. Rudolfův narozeninový interval podle věku ve třech pramenech je 15. 10. 1805 až 18. 4. 1806, pokud je věk uveden přesně."
+  "pozn": "Zápis má „w Muszynach“, dnešní Muszyna. Křest Teresy i jejího bratra Jakuba v Muszyně potvrzuje oba rodiče. Matka byla v době sňatku zemřelá, otec žil jako penzista v Mikluszowicích (původní pravopis nejistý). U Rudolfa je nejlepší čtení Polum (?), kandidát Połomia (Polom/Pohlom v rybnickém okrese). Oddavky 1839 uvádějí město Rybnik a jiné, také nejisté čtení Joannina rodného příjmení. Rudolfův narozeninový interval podle věku ve třech pramenech je 15. 10. 1805 až 18. 4. 1806 při přesných věcích."
  },
  {
   "klic": "o_1861_wiskitki_grytza_gillern_anna",
@@ -12037,10 +12037,10 @@
   "datum": "18. 6. 1790",
   "nazev": "Maria Josepha von Giller z dědova Rettkau přijata do ústavu v Barschau",
   "shrnuti": "Ve zveřejněném seznamu obdržela katolická slečna Maria Josepha svobodná paní von Giller z dědova rodového sídla Rettkau třetí řádový kříž. Zakladatelkou byla Barbara von Campanini, paní na Barschau, Polach a Borschütz. Správcem ústavu byl Joseph Heinrich von Langenickel na Gurkau. Podle jména a sídla velmi pravděpodobně týž Joseph von Langenickel, který roku 1786 spolu s Barbarou kmotroval při křtu v rodině Gillernů z Kulmikau.",
-  "strana": "s. 116–117, PDF sn. 20–21",
+  "strana": "s. 116–117, výčet s. 117, obraz n135",
   "svazek": "tisk_provinzialblaetter_1792_02",
-  "odkaz": "https://sbc.org.pl/Content/3255/PDF/i4002-1792-02-0001.pdf#page=20",
-  "pozn": "Ověřeno v textové vrstvě digitalizátu. Přímý obraz k výřezu se v tomto kole nepodařilo načíst (HTTP 503). Seznam neříká, kdo byl dědem nebo otcem Marie Josefy."
+  "odkaz": "https://archive.org/details/ruebezahlidersc09unkngoog/page/n135/mode/1up",
+  "pozn": "V tomto kole ověřeno na obraze s. 116–117. Výčet neříká, kdo byl dědem nebo otcem Marie Josefy."
  },
  {
   "klic": "j_1793_koschpendorf_hundt_prodej",
@@ -12925,5 +12925,126 @@
   "svazek": "karlovec_gruntovnice_35_7253010",
   "odkaz": "https://www.familysearch.org/ark:/61903/3:1:3QS7-994V-TQXF?i=73&groupId=1918632",
   "pozn": "Oprava staršího pracovního čtení Gebauer na Schober podle záhlaví a první věty. Výřez zahrnuje i účet."
+ },
+ {
+  "klic": "z_1913_radomsko_gillern_teresa",
+  "druh": "Z",
+  "datum": "7. 12. 1913",
+  "nazev": "Úmrtní akt Teresy Gillernové v Radomsku",
+  "shrnuti": "Teresa Gillernová zemřela v Novoradomsku jako 95letá vdova, která ve městě trvale bydlela. Ohlásili to dva místní kostelní sluhové. Rodiště a jména rodičů jim nebyla známa. [Úsudek] Podle jména, města, stavu a ročníku z nekrologického rejstříku jde velmi pravděpodobně o Rudolfovu druhou manželku Teresu rozenou Mühlbauerovou.",
+  "strana": "rok 1913, akt 512, sn. 237, třetí zápis vlevo",
+  "svazek": "fs_radomsko_lambert_zgony_1912_1914",
+  "odkaz": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6SX9-S9H?cc=2115410",
+  "pozn": "Přečten originál a jmenný seznam na sn. 249. Zápis má dvojí dataci, úmrtí 24. 11./7. 12. a sepsání 26. 11./9. 12. 1913. Křestní jméno manžela, rodné příjmení a číslo domu v aktu nejsou."
+ },
+ {
+  "klic": "n_1819_muszyna_muhlbauer_jacobus",
+  "druh": "N",
+  "datum": "červenec 1819, křest 3. 8. 1819",
+  "nazev": "Jakub Mühlbauer, syn lesníka Augusta a Kateřiny Solnické",
+  "shrnuti": "V Muszyně č. 88 je zapsán katolický manželský syn Jacobus. Otec Augustinus Mühlbauer je označen „sylvanus“, matka Catharina Solnicka. [Úsudek] Shodná obě jména rodičů v oddavkách roku 1861 a shoda obce silně podporují, že Jakub a Teresa byli sourozenci.",
+  "strana": "s. 126, sn. 070.jpg, pátý zápis vlevo",
+  "svazek": "ptg_muszyna_n_1807_1824",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?id=4760&op=pg&plik=070.jpg&sy=3520&kt=1",
+  "pozn": "Přečten obraz. Den narození nejspíš 12. července, číslice není spolehlivě čitelná. Jména a funkce části křestních svědků čekají na ověření. Totožnost rodičů potvrzuje stejný dům a shodný pár u dvojčat 1821."
+ },
+ {
+  "klic": "j_1796_grottkau_hundt_landrat",
+  "druh": "J",
+  "datum": "květen 1796",
+  "nazev": "Baron von Hundt z Boitmansdorfu jmenován zemským radou",
+  "shrnuti": "Dobové oznámení zaznamenává jmenování barona von Hundt na Boitmansdorfu (Bogdanów) zemským radou okresu Grottkau. [Úsudek] Spolu s převodem statku Siegfriedovu synovi Hansovi roku 1786 a s Gothou podporuje totožnost Hanse s Johannem Eugenem von Hundt.",
+  "strana": "s. 493, obraz n622, Dienstveränderungen, Im Civilstande",
+  "svazek": "tisk_provinzialblaetter_1796_05",
+  "odkaz": "https://archive.org/details/bub_gb_yJABAAAAYAAJ/page/n622/mode/1up",
+  "pozn": "Ověřeno na obraze. Křestní jméno nového zemského rady ani jeho rodiče oznámení neuvádí."
+ },
+ {
+  "klic": "j_1800_grottkau_hundt_landrat",
+  "druh": "J",
+  "datum": "1800",
+  "nazev": "Státní příručka vede von Hundta na Boitmannsdorfu jako zemského radu",
+  "shrnuti": "Zemským radou okresu Grottkau je uveden von Hundt na Boitmannsdorfu. Odpovídá oznámení o jmenování z roku 1796.",
+  "strana": "s. 139, obraz 151, rubrika na protější s. 138",
+  "svazek": "bsb_handbuch_preuss_hof_1800",
+  "odkaz": "https://www.digitale-sammlungen.de/de/view/bsb10799146?page=151",
+  "pozn": "Čteno přímo na obraze. Ročník 1801 uvádí stejné jméno a sídlo, ročník 1804 na místě uvádí barona von Henneberg."
+ },
+ {
+  "klic": "j_1868_breslau_gillern_emilie_vdova_adresar",
+  "druh": "J",
+  "datum": "prosinec 1867 (ročník 1868)",
+  "nazev": "Emilie von Gillern jako vdova po rytmistrovi ve vratislavském adresáři",
+  "shrnuti": "Emilie von Gillern je v adresáři vedena jako vdova po rytmistrovi, bytem Kohlenstraße 7, druhé patro. Předmluva je datována prosincem 1867. [Úsudek] S dobovou úmrtní zprávou a záznamem vojenského týdeníku to silně podporuje úmrtí jejího manžela Carla Friedricha Wilhelma 26. 6. 1866.",
+  "strana": "s. 91, sn. 99, předmluva sn. 3, domovní soupis s. 102 sn. 520",
+  "svazek": "mob_adressbuch_breslau_1868",
+  "odkaz": "https://digital.martin-opitz-bibliothek.de/detailseite/id/1794/page/99",
+  "pozn": "Ověřeny oba obrazy. Stejná stránka uvádí i Emilii s odlišným povoláním zesnulého manžela. Vratislavská soudní výzva 1913 udává rozporuplné datum 27. 6. 1868. Původní pohřební zápis rytmistra zatím chybí."
+ },
+ {
+  "klic": "j_1792_liegnitz_gillern_pesi_pluk_anhalt",
+  "druh": "J",
+  "datum": "leden 1792",
+  "nazev": "Von Gillern štábním kapitánem 43. pěšího pluku",
+  "shrnuti": "Na začátku roku 1792 seznam uvádí u 43. pěšího pluku hraběte z Anhaltu štábního kapitána von Gillern. [Úsudek] Pluk a hodnost odpovídají Friedrichu Wilhelmovi z hlohovského křtu syna roku 1793.",
+  "strana": "s. 82–83, vpravo na s. 83",
+  "svazek": "himburg_rangliste_preussen_1792",
+  "odkaz": "https://www.e-rara.ch/zut/content/pageview/9713916",
+  "pozn": "Čteno na obraze. Dvojtečka před příjmením opakuje hodnost St. C. z výše položeného řádku. Křestní jméno chybí."
+ },
+ {
+  "klic": "j_1796_liegnitz_giller_rota_wartensleben",
+  "druh": "J",
+  "datum": "6. 4. 1796",
+  "nazev": "Rota kapitána von Giller v katolických pohřbech Lehnice",
+  "shrnuti": "Při pohřbu Johanny Juliany je její otec Christian Weygoth (?) označen za mušketýra pluku hraběte Wartenslebena v rotě kapitána von Giller. Týž velitel je i v dalších třech pohřbech vojáků či jejich dětí roku 1796. [Úsudek] Pluk, hodnost a město odpovídají Friedrichu Wilhelmovi.",
+  "strana": "s. 118, sn. 120, č. 50",
+  "svazek": "ap_legnica_85_24_0_10_83",
+  "odkaz": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=77355478&jednostkaid=10990548&idjednostkipliku=10990548&liczbawszystkichskanow=144",
+  "pozn": "Přečten v prohlížeči. Samostatnou reprodukci se z archivní čtečky nepodařilo pořídit. Další zápisy na sn. 118 (č. 44), 134 (č. 84) a 136 (č. 88)."
+ },
+ {
+  "klic": "j_1887_breslau_zehge_hermann_technik",
+  "druh": "J",
+  "datum": "1887",
+  "nazev": "Hermann Zehge jako vratislavský zubní technik",
+  "shrnuti": "V adresáři je zubní technik Hermann Zehge na Ring 29. [Domněnka] Může jít o Hermanna Paula Felixe Zehgeho z Bolkenhainu, syna Sophie Friederiky von Gillern.",
+  "strana": "část I, s. 542, sn. 556, první sloupec",
+  "svazek": "mob_adressbuch_breslau_1887",
+  "odkaz": "https://digital.martin-opitz-bibliothek.de/detailseite/id/7677/page/556",
+  "pozn": "Čten na obraze celý blok Zehge. Totožnost v rodokmenu čeká na nezávislý úmrtní nebo jiný civilní akt."
+ },
+ {
+  "klic": "j_1891_breslau_zehge_marie_adresar",
+  "druh": "J",
+  "datum": "1891",
+  "nazev": "Marie Zehge, vdova po vratislavském zubním technikovi",
+  "shrnuti": "V adresáři je Marie Zehgeová, vdova po zubním technikovi, na Ring 56. [Úsudek] V souvislosti s adresářem 1887 je kandidátkou na vdovu po Hermannovi.",
+  "strana": "část I, s. 625, sn. 641, první sloupec",
+  "svazek": "mob_adressbuch_breslau_1891",
+  "odkaz": "https://digital.martin-opitz-bibliothek.de/detailseite/id/7678/page/641",
+  "pozn": "Čten na obraze celý blok Zehge. Totožnost v rodokmenu čeká na nezávislý úmrtní nebo jiný civilní akt."
+ },
+ {
+  "klic": "n_1821_muszyna_muhlbauer_teresia",
+  "druh": "N",
+  "datum": "narození 2. 10. 1821",
+  "nazev": "Křest dvojčat Maxymiliany a Teresy Mühlbauerových v Muszyně",
+  "shrnuti": "V Muszyně č. 88 se 2. 10. 1821 narodila dvojčata Maxymiliana a Teresia. Otcem byl lesník Augustinus Müllbauer a matkou Catharina rozená Solnická. Duplikát uvádí u společného zápisu narození i křest 2. října. Originál má na řádku Teresy navíc 14. říjen v pravém podsloupci. Jméno Teresy, rodiče i obec přesně odpovídají oddacímu aktu s Rudolfem z roku 1861.",
+  "strana": "s. 152, sn. 083.jpg, čtvrtý blok na levé straně",
+  "svazek": "ptg_muszyna_n_1807_1824",
+  "odkaz": "https://skanoteka.genealodzy.pl/index.php?id=4760&op=pg&plik=083.jpg&sy=3520&kt=1",
+  "pozn": "Ověřeno na obou obrazech. Duplikát AD Tarnów, fond 5319, jed. 1820, sn. 007, s. 42, č. 62, potvrzuje narození 2. října. Křest 2. nebo 14. října podle zápisu; nelze rozhodnout, zda 14. říjen zaznamenává opakovaný obřad či jinou událost. Duplikát: https://skanoteka.genealodzy.pl/index.php?id=3350&op=pg&plik=007.jpg&sy=1820&kt=1"
+ },
+ {
+  "klic": "j_1854_dziewin_muhlbauer_august_lesnik",
+  "druh": "J",
+  "datum": "1854",
+  "nazev": "August Mühlbauer, lesník v Dziewinu",
+  "shrnuti": "V úředním schematismu lesního okresu Niepołomice je August Mühlbauer uveden jako lesník první třídy v Dziewinu. [Úsudek] Jméno, povolání a poloha ve farnosti Mikluszowice odpovídají otci Teresy Gillernové z oddavek 1861.",
+  "strana": "s. 121, PDF sn. 62, lesní okres Niepołomice",
+  "svazek": "schematismus_galizien_1854",
+  "odkaz": "https://www.mtg-malopolska.org.pl/images/skany/schematyzmy/szematyzm_1854.pdf#page=62",
+  "pozn": "Čteno na obraze. Funkce je u jmen pod Friedrichovým řádkem opakována pomlčkami. Jde o nezávislou oporu pro čtení bydliště otce v oddacím aktu 1861."
  }
 ]

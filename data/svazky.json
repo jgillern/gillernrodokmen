@@ -4668,5 +4668,75 @@
   "svazek": "Leskovec nad Moravicí, gruntovní kniha 1669–1768",
   "popis": "556 snímků. Karta uvádí 319 folií a absenci indexu. Na sn. 4–5 dochována ručně psaná Lista s odkazy ve starší foliaci.",
   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-L1R4-T6L?i=0&groupId=1918632"
+ },
+ "fs_radomsko_lambert_zgony_1912_1914": {
+  "archiv": "AP Piotrków Trybunalski, římskokatolická farnost sv. Lamberta Radomsko (Novoradomsk)",
+  "portal": "FamilySearch, sbírka 2115410",
+  "svazek": "Radomsko, úmrtí 1912–1914",
+  "popis": "Svazek civilních úmrtí v ruštině, k roku 1913 samostatný abecední seznam od sn. 248.",
+  "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6SX9-SFZ?cc=2115410"
+ },
+ "ptg_muszyna_n_1807_1824": {
+  "archiv": "Farní archiv Muszyna, fond PTG 5319, jednotka 3520",
+  "portal": "PTG Skanoteka, id 4760",
+  "svazek": "Muszyna, katolické křty 1807–1824",
+  "popis": "Latinský tabulkový svazek. Vedle dítěte zaznamenává číslo domu, rodiče, vyznání a kmotry.",
+  "url": "https://skanoteka.genealodzy.pl/id4760-sy3520-kt1"
+ },
+ "tisk_provinzialblaetter_1796_05": {
+  "archiv": "Schlesische Provinzialblätter, sv. 23 (1796), květen",
+  "portal": "Internet Archive, digitalizát tisku",
+  "svazek": "Schlesische Provinzialblätter, Bd. 23: Januar bis Junius 1796",
+  "popis": "Změny ve státní správě v květnovém čísle, s. 493.",
+  "url": "https://archive.org/details/bub_gb_yJABAAAAYAAJ"
+ },
+ "bsb_handbuch_preuss_hof_1800": {
+  "archiv": "Bayerische Staatsbibliothek, bsb10799146",
+  "portal": "MDZ, Digitale Sammlungen",
+  "svazek": "Handbuch über den Königlich Preußischen Hof und Staat, 1800",
+  "popis": "Zemští radové podle okresů, s. 138–139.",
+  "url": "https://www.digitale-sammlungen.de/de/view/bsb10799146"
+ },
+ "mob_adressbuch_breslau_1868": {
+  "archiv": "Martin-Opitz-Bibliothek, digitální identifikátor 1794",
+  "portal": "Martin-Opitz-Bibliothek",
+  "svazek": "Adress-Buch für Breslau, 1868",
+  "popis": "Předmluva z prosince 1867 na sn. 3, abecední seznam domácností.",
+  "url": "https://digital.martin-opitz-bibliothek.de/detailseite/id/1794"
+ },
+ "himburg_rangliste_preussen_1792": {
+  "archiv": "ETH-Bibliothek Zürich, Rar 7673",
+  "portal": "e-rara",
+  "svazek": "Christian Friedrich Himburg, Kurzgefasste Stamm u. Rangliste, 1792",
+  "popis": "Předmluva s. 2, pěší pluk č. 43 s. 82–83.",
+  "url": "https://doi.org/10.3931/e-rara-29721"
+ },
+ "ap_legnica_85_24_0_10_83": {
+  "archiv": "AP Wrocław, Oddział w Legnicy, 85/24/0/10/83",
+  "portal": "Szukaj w Archiwach",
+  "svazek": "Lehnice, duplikáty oddavek a úmrtí 1794–1796",
+  "popis": "Kniha končí 144. snímkem, k úmrtím jsou jmenné strany a protilehlé statistické sloupce.",
+  "url": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10990548"
+ },
+ "mob_adressbuch_breslau_1887": {
+  "archiv": "Martin-Opitz-Bibliothek, digitální identifikátor 7677",
+  "portal": "Martin-Opitz-Bibliothek",
+  "svazek": "Adress-Buch für Breslau, 1887",
+  "popis": "První část, jmenné uspořádání.",
+  "url": "https://digital.martin-opitz-bibliothek.de/detailseite/id/7677"
+ },
+ "mob_adressbuch_breslau_1891": {
+  "archiv": "Martin-Opitz-Bibliothek, digitální identifikátor 7678",
+  "portal": "Martin-Opitz-Bibliothek",
+  "svazek": "Adress-Buch für Breslau, 1891",
+  "popis": "První část, jmenné uspořádání.",
+  "url": "https://digital.martin-opitz-bibliothek.de/detailseite/id/7678"
+ },
+ "schematismus_galizien_1854": {
+  "archiv": "Haličský úřední schematismus 1854",
+  "portal": "Małopolskie Towarzystwo Genealogiczne",
+  "svazek": "Schematismus des Königreiches Galizien und Lodomerien für das Jahr 1854",
+  "popis": "Komorní okres Bochnia a lesní okres Niepołomice na s. 120–121, PDF sn. 62.",
+  "url": "https://www.mtg-malopolska.org.pl/images/skany/schematyzmy/szematyzm_1854.pdf"
  }
 }

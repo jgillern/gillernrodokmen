@@ -1,3 +1,9 @@
+## T6, Muszyna, Grottkau a Lehnice 12. 12. 2026
+
+| # | Zadání | Téma | P | V | Archiv | Model | Stav |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T6-1, T6-3 až T6-6 | Prověřit nové doklady k rodinám mimo hlavní strom | 6 | otevřená | velký | FamilySearch, AP Legnica a Poznań, GStA, PTG, MOB | ChatGPT | Hotovo č. 2846–2868 v tomto kole. Úmrtní akt Teresy, Mühlbauerovi v Muszyně, doklady ke dvěma lehnickým důstojníkům, Hundt na Boitmansdorfu a obraz Barschau. [Výsledek](../2026-12-12-nezarazeni-muszyna-grottkau/README.md) |
+
 ## T6, Bolkenhain, Kobiela a Radomsko 12. 12. 2026
 
 | # | Zadání | Téma | P | V | Archiv | Model | Stav |

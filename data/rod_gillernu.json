@@ -7979,7 +7979,8 @@
         "V říjnu 1798 uvádí slezský měsíčník v oddílu změn ve vojenském stavu, že „kapitán pan von Gillern od pluku hraběte Wartenslebena“ byl dán do penze se 300 tolary ročně. [úsudek] Jde o lehnického kapitána, manžela Mariany rozené von Rochow (pluk Wartensleben 1798), kterého ročenka 1799 vede jako penzionovaného majora.",
         "Jmenný rejstřík lehnické posádkové matriky uvádí 13. 5. 1792 sňatek Friedricha Wilhelma Gillera s nevěstou von Rochow (křestní jméno zkráceno „Willhelm.“), jejímž otcem byl Ernst Ludwig Rochow. [úsudek] Jde o sňatek s Marianou rozenou von Rochow, matkou dětí z let 1793–1798; první dítě se narodilo v červnu 1793.",
         "[úsudek] Rodina dávala děti křtít katolicky: dcera Henriette 1794 je v plukovním rejstříku označena „cathol.“ a pohřbena katolickou městskou farností v Hlohově, syn Carl je ve školní matrice katolík. Katolické vyznání tak lehnickou rodinu od katolického Carla Josepha neodlišuje.",
-        "Dcera Heinrietta Louisa Amalia byla 22. 7. 1794 pokřtěna i v katolické městské farnosti sv. Mikuláše v Hlohově (narozena 21. 7. v půl páté ráno); matka zde „Anna Mariana von Güllern gebohrne von Rochow“. Kmotry byli hlohovští měšťané (vdova Rittlerová, vdova Dittrichová, punčochář Frantz Zweigelt), stejně jako u syna roku 1793; příbuzní mezi nimi nejsou."
+        "Dcera Heinrietta Louisa Amalia byla 22. 7. 1794 pokřtěna i v katolické městské farnosti sv. Mikuláše v Hlohově (narozena 21. 7. v půl páté ráno); matka zde „Anna Mariana von Güllern gebohrne von Rochow“. Kmotry byli hlohovští měšťané (vdova Rittlerová, vdova Dittrichová, punčochář Frantz Zweigelt), stejně jako u syna roku 1793; příbuzní mezi nimi nejsou.",
+        "V lednu 1792 má lehnický 43. pěší pluk hraběte z Anhaltu štábního kapitána von Gillern. Lehnické pohřby roku 1796 uvádějí rotu kapitána von Giller v témže pluku, tehdy pod hrabětem Wartenslebenem. [Úsudek] Je to s vysokou pravděpodobností Friedrich Wilhelm z hlohovských křtů 1793 a 1794."
       ],
       "zaznamy": [
         "j_1795_liegnitz_gillern_kapitan_43_pluk",
@@ -8001,7 +8002,9 @@
         "n_1794_glogau_ir37_giller_henriette_krest",
         "z_1794_glogau_giller_henrietta_pohreb",
         "n_1794_glogau_kat_giller_henriette_krest",
-        "j_1913_breslau_gillern_thekla_dedici"
+        "j_1913_breslau_gillern_thekla_dedici",
+        "j_1792_liegnitz_gillern_pesi_pluk_anhalt",
+        "j_1796_liegnitz_giller_rota_wartensleben"
       ],
       "vztahy": [
         {
@@ -9146,14 +9149,17 @@
         "V březnu 1786 tisk zaznamenal, že její manžel Siegfried přenechal synovi Hansovi lenní statek Boittmannsdorf na Grottkavsku. Hansovu matku oznámení nejmenuje.",
         "Roku 1784 uvádí Zimmermann jejího manžela Carla Siegfrieda jmenovitě jako držitele léna Beithmannsdorf (Bogdanów). Ke katolickým dokladům rodiny vede také farnost Kühschmalz (Kobiela).",
         "V březnu 1793 tisk oznámil, že baron von Hundt ze Schützendorfu prodal Koschpendorf (dnešní Chociebórz) panu von Dobschützovi za 63 000 říšských tolarů. [Úsudek] Podle sídla a držby Schützendorfu šlo pravděpodobně o jejího manžela.",
-        "[Úsudek] Shoda jmen Josepha a Carolina, rodného příjmení a dopočteného roku narození ukazuje na Marii Josefu Elisabethu Carolinu Antonii, pokřtěnou roku 1737 v Rettkau. Rozhodující bude doklad o rodičích nebo původu nevěsty."
+        "[Úsudek] Shoda jmen Josepha a Carolina, rodného příjmení a dopočteného roku narození ukazuje na Marii Josefu Elisabethu Carolinu Antonii, pokřtěnou roku 1737 v Rettkau. Rozhodující bude doklad o rodičích nebo původu nevěsty.",
+        "Dobové oznámení z května 1796 jmenuje barona von Hundta z Boitmansdorfu zemským radou okresu Grottkau. Státní příručky 1800–1801 potvrzují úřad a sídlo. [Úsudek] Podle převodu Boittmannsdorfu 1786 na Hanse a jména Johanna Eugena v Gothě jde velmi pravděpodobně o téhož muže. Caroline jako jeho matka doložena není."
       ],
       "zaznamy": [
         "z_1793_schuetzendorf_hund_caroline_giller_tisk",
         "z_1793_kamnig_hund_caroline_ofb",
         "j_1786_schuetzendorf_hund_boitmannsdorf",
         "j_1793_koschpendorf_hundt_prodej",
-        "j_1784_zimmermann_beithmannsdorf_hundt"
+        "j_1784_zimmermann_beithmannsdorf_hundt",
+        "j_1796_grottkau_hundt_landrat",
+        "j_1800_grottkau_hundt_landrat"
       ]
     },
     "sophie_zehge_bolkenhain": {
@@ -9173,7 +9179,8 @@
         "Evangelická pohřební kniha Bolkenhainu 1848–1859 její úmrtí neuvádí. Zapisuje 17. 11. 1850 smrt vdovy Johanne Friederike Zehge rozené Gelhold (?), 73 let, [domněnka] nejspíš matky nebo tchyně obchodníka Zehgeho, a roku 1850 dítě obchodníka Schlaweho a Eveline (?) rozené von König.",
         "Obchodník Zehge byl v Bolkenhainu ještě v září 1853, kdy složil agenturu Pruské národní pojišťovny. Podle rejstříku polských matrik byl roku 1834 v Bolkenhainu pokřtěn syn Christiana Gottlieba Zehgeho a Johanny Christiany Eleonory rozené Geschwendt. [úsudek] Pokud jde o téhož C. G. Zehgeho, byla Sophie jeho druhou manželkou.",
         "[úsudek] Carl Friedrich Wilhelm von Gillern měl podle oddacího zápisu z prosince 1833 z prvního manželství jen jednu (?) dceru, a to Agnes (* 1820). Sophie Zehgeová mohla být jeho sestrou z lehnické rodiny Friedricha Wilhelma. Evangelické oddavky Bolkenhainu jsou dostupné od 5. 5. 1840.",
-        "Vratislavská soudní výzva roku 1913 uvádí mezi zjištěnými dědici Thekly železničního technika Ernsta Adolfa Oskara Zehgeho a dělníka Paula Zehgeho z Vratislavi, Richarda Eugena Gottloba Zehgeho a Olgu Kataniovou (?) rozenou Zehgeovou v Brémách. Jejich rodiče lze hledat v matrikách podle plných jmen."
+        "Vratislavská soudní výzva roku 1913 uvádí mezi zjištěnými dědici Thekly železničního technika Ernsta Adolfa Oskara Zehgeho a dělníka Paula Zehgeho z Vratislavi, Richarda Eugena Gottloba Zehgeho a Olgu Kataniovou (?) rozenou Zehgeovou v Brémách. Jejich rodiče lze hledat v matrikách podle plných jmen.",
+        "Vratislavský adresář 1887 uvádí zubního technika Hermanna Zehgeho na Ring 29 a adresář 1891 Marii Zehgeovou, vdovu po zubním technikovi, na Ring 56. [Domněnka] Hermann mohl být její syn Hermann Paul Felix. Potvrzení sňatkem nebo úmrtím může rozhodnout, zda je vůbec možný jako dědic Paul z roku 1913."
       ],
       "zaznamy": [
         "o_1837_bolkenhain_zehge_sophie_gillern_pbl",
@@ -9185,7 +9192,9 @@
         "n_1838_bolkenhain_zehge_hermann_paul_felix",
         "n_1840_bolkenhain_zehge_hugo_wilhelm_august_guido",
         "z_1841_bolkenhain_zehge_hugo_wilhelm_august_guido",
-        "j_1849_bolkenhain_zehge_dum38"
+        "j_1849_bolkenhain_zehge_dum38",
+        "j_1887_breslau_zehge_hermann_technik",
+        "j_1891_breslau_zehge_marie_adresar"
       ],
       "vztahy": [
         {
@@ -9296,7 +9305,7 @@
     "carl_friedrich_wilhelm_lehnice": {
       "jmeno": "Carl Friedrich Wilhelm svobodný pán von Gillern",
       "krest": "Carl Friedrich Wilhelm",
-      "roky": "* 29. 6. 1793 Hlohov – † 1866 nebo 1868 Vratislav",
+      "roky": "* 29. 6. 1793 Hlohov – † velmi pravděpodobně 26. 6. 1866 Vratislav",
       "stav": "doc",
       "vazba": "Syn lehnického majora Friedricha Wilhelma a Mariany rozené von Rochow. Rytmistr 1. kyrysnického pluku a pravděpodobný Oswaldův kmotr.",
       "fakta": [
@@ -9322,7 +9331,8 @@
         "Jmenný rejstřík oddavek (nikoli obraz zápisu) uvádí u jeho prvního sňatku 15. 10. 1817 s Friedericke Gottliebe Sophie Caroline von Koenig věk ženicha 25 let a jako otce Friedricha Wilhelma von Gillern, u nevěsty otce Hanse Maximiliana von Koenig; pramenem je kniha křtů, pohřbů a oddavek 1806–1868, s. 18–19. [úsudek] S hlohovským křtem a s oddacím zápisem 1834 je tím syn Friedricha Wilhelma doložen asi na 95 % (dříve 85 %).",
         "Při oddavkách dcery Agnes 22. 8. 1844 ve Vratislavi je uveden jako „Königl. Rittmeister außer Dienst Herr Wilhelm Baron von Gillern“ a Agnes jako dcera z jeho prvního manželství. [úsudek] Podle zápisu z roku 1833 měl z prvního manželství jen jednu (?) dceru; dítě Aug. Friedr. Wilh. z roku 1818 tedy bylo synem nebo zemřelo, a Sophie Zehgeová (× 1837) jeho dcerou nejspíš nebyla.",
         "Týdenní hlášení drážďanského kostela v Neustadtu za 4.–10. 1. 1834 zapisuje sňatek z 5. ledna: „Herr Karl Friedrich Wilhelm Baron von Gillern, Kön. Preuß. Rittmeister von der Armee, in Breslau, ein Wittwer“ se slečnou Emilií Julianou Augustou von Grumbkow, druhou (?) dcerou Ludwiga Heinricha Nicolause von Grumbkow, královského saského vrchního výběrčího (?) v Drážďanech. Rodiče ženicha hlášení neuvádí.",
-        "Vratislavské adresáře ho vedou jako rytmistra ve výslužbě: 1843 „v. Gillern, Baron, Rittmeister a. D.“ na Kurzegasse 14b, 1848 „v. Gillern, W., Rittm. a. D.“ na Friedrich-Wilhelmsstraße 20 a 1852 zkomoleně „v. Gillner, W., Rittm. a. D.“ na Kurzegasse 1 (?). [úsudek] Iniciála W. odpovídá jménu Wilhelm, kterým ho nazývá oddací zápis dcery Agnes 1844. V adresáři 1848 je nad ním ještě „v. Gillern, E. (?), Hauptm. b. 1. Jäger-Abth.“ na Bischofsstraße 8 – nejspíš Dominikus, který ve Vratislavi sloužil jako hejtman myslivců do prosince 1847; iniciála a číslo oddílu tomu ale neodpovídají."
+        "Vratislavské adresáře ho vedou jako rytmistra ve výslužbě: 1843 „v. Gillern, Baron, Rittmeister a. D.“ na Kurzegasse 14b, 1848 „v. Gillern, W., Rittm. a. D.“ na Friedrich-Wilhelmsstraße 20 a 1852 zkomoleně „v. Gillner, W., Rittm. a. D.“ na Kurzegasse 1 (?). [úsudek] Iniciála W. odpovídá jménu Wilhelm, kterým ho nazývá oddací zápis dcery Agnes 1844. V adresáři 1848 je nad ním ještě „v. Gillern, E. (?), Hauptm. b. 1. Jäger-Abth.“ na Bischofsstraße 8 – nejspíš Dominikus, který ve Vratislavi sloužil jako hejtman myslivců do prosince 1847; iniciála a číslo oddílu tomu ale neodpovídají.",
+        "Vratislavský adresář pro rok 1868 s předmluvou z prosince 1867 uvádí Emilii von Gillern jako vdovu po rytmistrovi na Kohlenstraße 7. [Úsudek] S vojenským záznamem z roku 1867 a dobovou úmrtní zprávou je 26. 6. 1866 velmi pravděpodobné datum Carlova úmrtí. Soudní výzva z roku 1913 uvádí 27. 6. 1868."
       ],
       "zaznamy": [
         "j_1832_breslau_gillern_povyseni_rytmistr",
@@ -9353,7 +9363,8 @@
         "j_1913_breslau_gillern_thekla_dedici",
         "z_1889_breslau_gillern_emilie",
         "z_1911_breslau_gillern_thekla",
-        "j_1887_breslau_gillern_emilie_adresar"
+        "j_1887_breslau_gillern_emilie_adresar",
+        "j_1868_breslau_gillern_emilie_vdova_adresar"
       ],
       "vztahy": [
         {
@@ -9623,7 +9634,9 @@
         "[domněnka] V letech 1825–1828 spravoval sekvestrovaný statek Pohlom (Połomia), který Rudolfovy oddavky z roku 1861 nejspíš uvádějí jako jeho rodiště, jako kurátor svobodný pán von Gillern sídlem v sousedních Horních Marklowicích – podle držby statku Joseph baron von Gillern. Gillernové tedy později žili přímo v místě Rudolfova narození. Joseph ale přišel do Marklowic až kolem roku 1818, dvanáct let po Rudolfově narození. Statek Pohlom kolem roku 1805 patřil rodině von Minnigerode a Horní Marklowice paní von Birckhahn, takže Rudolfův otec tam nebyl držitelem statku. Příbuzenství rybnické rodiny s Josephem odhaduje Claude asi na 25 %.",
         "Úřední ročenky Království polského 1851–1862 ho vedou na Varšavsko-vídeňské dráze: 1851 traťový dozorce, 1852 staniční dozorce, 1853–1858 přednosta stanice 3. třídy (s hodností registrátora kolegia), 1859–1862 přednosta stanice 2. třídy. Otcovské jméno tyto ročníky neuvádějí. Kurjer Warszawski 14. 9. 1853 ohlásil, že staniční dozorce Rudolf Gillern byl pověřen vedením stanice 3. třídy.",
         "Statek Pohlom (Połomia) držel do své smrti 17. 10. 1794 podplukovník Wilhelm Carl von Minnigerode, po něm syn George; ještě roku 1816 se „pán na Pohlomi“ zemský starší von Minnigerode oženil. Horní Marklowice patřily 1791–1802 pochodovému komisaři Carlu Josephu von Kalkreuth a od roku 1804 zemské radové Jeanette von Birckhahn rozené von Sebottendorf. Gillernové se v obou statcích objevují teprve od roku 1819 (Horní Marklowice) a 1825 (kurátor Pohlomi).",
-        "Při sňatku dcery Marie Anieli 15. 10. 1878 v Radomsku byl svědkem jako „Rudolf Gillern, 70 let, emeritus, bývalý úředník“ bydlící v Nowo-Radomsku; podepsal se „R. Gillern“. Věk ukazuje na narození asi 1808, jiné prameny na 1805–1806. Oddací akt dcery Olgy z Kompiny z 4. 10. 1878 ho ještě uvádí jako přednostu stanice."
+        "Při sňatku dcery Marie Anieli 15. 10. 1878 v Radomsku byl svědkem jako „Rudolf Gillern, 70 let, emeritus, bývalý úředník“ bydlící v Nowo-Radomsku; podepsal se „R. Gillern“. Věk ukazuje na narození asi 1808, jiné prameny na 1805–1806. Oddací akt dcery Olgy z Kompiny z 4. 10. 1878 ho ještě uvádí jako přednostu stanice.",
+        "[Úsudek] Jeho druhá manželka je velmi pravděpodobně 95letá vdova Teresa Gillernová z aktu 512/1913. Zápis ji uvádí jako stálou obyvatelku města Novoradomska. Oddavky její rodiče určují přesněji jako Augusta Mühlbauera a Katarzynu rozenou Solnickou z okruhu Muszyny.",
+        "Křestní zápis druhé manželky Teresy z Muszyny č. 88 (narození 2. 10. 1821) potvrzuje oba rodiče z oddavek roku 1861 a její dvojče Maxymilianu."
       ],
       "zaznamy": [
         "n_1841_zarki_gillern_celestyna_opis",
@@ -9658,7 +9671,9 @@
         "j_1850_rocznik_gillern_rudolf_syn_fryderyka",
         "j_1825_oppeln_pohlom_gillern_kurator",
         "z_1885_radomsko_gillern_rudolf",
-        "o_1878_radomsko_kowalski_gillern_maria_aniela"
+        "o_1878_radomsko_kowalski_gillern_maria_aniela",
+        "z_1913_radomsko_gillern_teresa",
+        "n_1821_muszyna_muhlbauer_teresia"
       ],
       "vztahy": [
         {
@@ -10190,18 +10205,26 @@
     "teresa_muhlbauer_gillern_ruda": {
       "jmeno": "Teresa Gillernová, rozená Mühlbauerová",
       "krest": "Teresa",
-      "roky": "doložena 1861–1863",
+      "roky": "* 2. 10. 1821 Muszyna – † pravděpodobně 7. 12. 1913 Radomsko",
       "stav": "doc",
       "vazba": "Druhá manželka Rudolpha Gillern a matka Adama Seweryna Ksaweryho.",
       "fakta": [
         "Rudolph Gillern, přednosta stanice Ruda a vdovec po Otylii rozené Rasecké, uvedl za rodiče zesnulé Jana a Joannu rozenou patrně Soubertovou. Jeho druhou ženou se stala Teresa Mühlbauerová, dcera Augusta a Katarzyny, narozená v Haliči.",
-        "Rodné příjmení je v pramenech zapsáno také jako Millbauer a Milbaer."
+        "Rodné příjmení je v pramenech zapsáno také jako Millbauer a Milbaer.",
+        "V oddacím aktu z 18. 4. 1861 je Teresa 36letá, narozená v Muszyně v Haliči, dcera Augusta a Katarzyny rozené Solnické. V Muszyně č. 88 je k roku 1819 doložen syn téhož páru Jacobus. Otec byl lesník. [Úsudek] Jacobus byl velmi pravděpodobně Teresin bratr.",
+        "Dne 7. 12. 1913 zemřela v Novoradomsku 95letá vdova Teresa Gillernová, stálá obyvatelka města. [Úsudek] Velmi pravděpodobně jde o Rudolfovu vdovu z roku 1885. Rodiče, rodiště ani rodné jméno úmrtní akt neuvádí. Věk 95 let se liší od věku podle oddavek.",
+        "Narodila se 2. 10. 1821 v Muszyně č. 88 jako dvojče Maxymiliany. Matrika jmenuje lesníka Augusta Mühlbauera a Kateřinu rozenou Solnickou. Stejná obec a oba rodiče jsou uvedeni v oddavkách s Rudolfem roku 1861. Úmrtní akt kandidátky z roku 1913 by věk zvyšoval o tři roky.",
+        "Schematismus 1854 uvádí Augusta Mühlbauera jako lesníka první třídy v Dziewinu ve farnosti Mikluszowice. [Úsudek] Odpovídá otci nevěsty, podle oddavek roku 1861 penzistovi právě v Mikluszowicích."
       ],
       "zaznamy": [
         "o_1861_wiskitki_gillern_muhlbauer",
         "j_1861_wiskitki_gillern_souhlas_drahy",
         "n_1862_wiskitki_gillern_adam",
-        "z_1916_warszawa_gillern_adam"
+        "z_1916_warszawa_gillern_adam",
+        "n_1819_muszyna_muhlbauer_jacobus",
+        "z_1913_radomsko_gillern_teresa",
+        "n_1821_muszyna_muhlbauer_teresia",
+        "j_1854_dziewin_muhlbauer_august_lesnik"
       ],
       "vztahy": [
         {

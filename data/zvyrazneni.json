@@ -13864,5 +13864,137 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "z_1913_radomsko_gillern_teresa": {
+  "boxes": [
+   [
+    0.01,
+    0.065,
+    0.997,
+    0.965
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1819_muszyna_muhlbauer_jacobus": {
+  "boxes": [
+   [
+    0.02,
+    0.82,
+    0.98,
+    0.997
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1790_barschau_giller_josepha_kanovnice": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1796_grottkau_hundt_landrat": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1800_grottkau_hundt_landrat": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1868_breslau_gillern_emilie_vdova_adresar": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1792_liegnitz_gillern_pesi_pluk_anhalt": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1887_breslau_zehge_hermann_technik": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1891_breslau_zehge_marie_adresar": {
+  "boxes": [
+   [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "n_1821_muszyna_muhlbauer_teresia": {
+  "boxes": [
+   [
+    0.02,
+    0.785,
+    0.99,
+    0.988
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "j_1854_dziewin_muhlbauer_august_lesnik": {
+  "boxes": [
+   [
+    0.04,
+    0.799,
+    0.9,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
